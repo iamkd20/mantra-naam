@@ -695,6 +695,25 @@
         "dhanapati"
       ],
       "image": "kuber.webp"
+    },
+    {
+      "id": "buddha",
+      "name": {
+        "hi": "भगवान बुद्ध",
+        "en": "Buddha"
+      },
+      "file": "buddha.json",
+      "aliases": [
+        "buddha",
+        "buddh",
+        "gautam buddha",
+        "gautama buddha",
+        "buddhism",
+        "बुद्ध",
+        "गौतम बुद्ध",
+        "भगवान बुद्ध"
+      ],
+      "image": "buddha.webp"
     }
   ],
   "metadata": {

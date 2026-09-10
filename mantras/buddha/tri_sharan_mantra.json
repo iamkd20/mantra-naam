@@ -1,0 +1,66 @@
+﻿{
+  "version": 2,
+  "id": "tri_sharan_mantra",
+  "category": "buddha",
+  "title": {
+    "hi": "त्रिशरण मंत्र",
+    "en": "Tri Sharan Mantra"
+  },
+  "mantras": [
+    {
+      "id": "tri_sharan_mantra",
+      "title": {
+        "hi": "त्रिशरण मंत्र",
+        "en": "Tri Sharan Mantra"
+      },
+      "mantra": {
+        "hi": "बुद्धं शरणं गच्छामि। धम्मं शरणं गच्छामि। संघं शरणं गच्छामि॥",
+        "en": "Buddham Saranam Gachchhami. Dhammam Saranam Gachchhami. Sangham Saranam Gachchhami."
+      },
+      "description": {
+        "hi": "बौद्ध धर्म का मूल त्रिशरण मंत्र, जिसमें बुद्ध, धम्म और संघ की शरण ग्रहण की जाती है।",
+        "en": "The foundational Buddhist Three Refuges chant, expressing refuge in the Buddha, the Dhamma, and the Sangha."
+      },
+      "meaning": {
+        "hi": "मैं बुद्ध की शरण में जाता हूँ। मैं धम्म की शरण में जाता हूँ। मैं संघ की शरण में जाता हूँ।",
+        "en": "I take refuge in the Buddha. I take refuge in the Dhamma. I take refuge in the Sangha."
+      },
+      "keywords": {
+        "hi": [
+          "त्रिशरण मंत्र",
+          "बुद्धं शरणं गच्छामि",
+          "धम्मं शरणं गच्छामि",
+          "संघं शरणं गच्छामि",
+          "बुद्ध",
+          "धम्म",
+          "संघ",
+          "तीन शरण",
+          "त्रिरत्न",
+          "बौद्ध मंत्र",
+          "बौद्ध प्रार्थना",
+          "गौतम बुद्ध",
+          "बुद्ध मंत्र",
+          "बौद्ध धर्म"
+        ],
+        "en": [
+          "tri sharan mantra",
+          "three refuges",
+          "buddham saranam gachchhami",
+          "dhammam saranam gachchhami",
+          "sangham saranam gachchhami",
+          "buddha",
+          "dhamma",
+          "sangha",
+          "three jewels",
+          "triratna",
+          "buddhist mantra",
+          "buddhist prayer",
+          "gautama buddha",
+          "buddha mantra",
+          "buddhism"
+        ]
+      },
+      "audio": ""
+    }
+  ]
+}

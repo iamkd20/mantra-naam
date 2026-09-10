@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "id": "sangham_saranam_gacchami",
+  "category": "buddha",
+  "title": {
+    "hi": "संघं शरणं गच्छामि",
+    "en": "Sangham Saranam Gachchhami"
+  },
+  "mantras": [
+    {
+      "id": "sangham_saranam_gacchami",
+      "title": {
+        "hi": "संघं शरणं गच्छामि",
+        "en": "Sangham Saranam Gachchhami"
+      },
+      "mantra": {
+        "hi": "संघं शरणं गच्छामि॥",
+        "en": "Sangham Saranam Gachchhami."
+      },
+      "description": {
+        "hi": "त्रिशरण का तृतीय सूत्र, जिसमें बुद्ध के अनुयायियों के आध्यात्मिक संघ की शरण ग्रहण करने की भावना व्यक्त की जाती है।",
+        "en": "The third of the Three Refuges, expressing the commitment to take refuge in the Sangha, the spiritual community of Buddhist practitioners."
+      },
+      "meaning": {
+        "hi": "मैं संघ की शरण में जाता हूँ।",
+        "en": "I take refuge in the Sangha."
+      },
+      "keywords": {
+        "hi": [
+          "संघं शरणं गच्छामि",
+          "संघ की शरण",
+          "बौद्ध संघ",
+          "आर्य संघ",
+          "संघ मंत्र",
+          "त्रिशरण",
+          "बौद्ध मंत्र",
+          "बौद्ध धर्म"
+        ],
+        "en": [
+          "sangham saranam gachchhami",
+          "refuge in sangha",
+          "buddhist sangha",
+          "noble sangha",
+          "sangha mantra",
+          "three refuges",
+          "buddhist mantra",
+          "buddhism"
+        ]
+      },
+      "audio": ""
+    }
+  ]
+}

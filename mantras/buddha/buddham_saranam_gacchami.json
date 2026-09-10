@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "id": "buddham_saranam_gacchami",
+  "category": "buddha",
+  "title": {
+    "hi": "बुद्धं शरणं गच्छामि",
+    "en": "Buddham Saranam Gachchhami"
+  },
+  "mantras": [
+    {
+      "id": "buddham_saranam_gacchami",
+      "title": {
+        "hi": "बुद्धं शरणं गच्छामि",
+        "en": "Buddham Saranam Gachchhami"
+      },
+      "mantra": {
+        "hi": "बुद्धं शरणं गच्छामि॥",
+        "en": "Buddham Saranam Gachchhami."
+      },
+      "description": {
+        "hi": "त्रिशरण का प्रथम सूत्र, जिसमें भगवान बुद्ध की शरण ग्रहण करने की भावना व्यक्त की जाती है।",
+        "en": "The first of the Three Refuges, expressing the commitment to take refuge in the Buddha, the Awakened One."
+      },
+      "meaning": {
+        "hi": "मैं बुद्ध की शरण में जाता हूँ।",
+        "en": "I take refuge in the Buddha."
+      },
+      "keywords": {
+        "hi": [
+          "बुद्धं शरणं गच्छामि",
+          "बुद्ध की शरण",
+          "बुद्ध मंत्र",
+          "भगवान बुद्ध",
+          "गौतम बुद्ध",
+          "शाक्यमुनि बुद्ध",
+          "त्रिशरण",
+          "बौद्ध मंत्र",
+          "बौद्ध धर्म"
+        ],
+        "en": [
+          "buddham saranam gachchhami",
+          "refuge in buddha",
+          "buddha mantra",
+          "lord buddha",
+          "gautama buddha",
+          "shakyamuni buddha",
+          "three refuges",
+          "buddhist mantra",
+          "buddhism"
+        ]
+      },
+      "audio": ""
+    }
+  ]
+}

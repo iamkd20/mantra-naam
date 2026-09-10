@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "id": "dhammam_saranam_gacchami",
+  "category": "buddha",
+  "title": {
+    "hi": "धम्मं शरणं गच्छामि",
+    "en": "Dhammam Saranam Gachchhami"
+  },
+  "mantras": [
+    {
+      "id": "dhammam_saranam_gacchami",
+      "title": {
+        "hi": "धम्मं शरणं गच्छामि",
+        "en": "Dhammam Saranam Gachchhami"
+      },
+      "mantra": {
+        "hi": "धम्मं शरणं गच्छामि॥",
+        "en": "Dhammam Saranam Gachchhami."
+      },
+      "description": {
+        "hi": "त्रिशरण का द्वितीय सूत्र, जिसमें भगवान बुद्ध की शिक्षाओं और मुक्ति के मार्ग अर्थात धम्म की शरण ग्रहण करने की भावना व्यक्त की जाती है।",
+        "en": "The second of the Three Refuges, expressing the commitment to take refuge in the Dhamma, the teachings and path of the Buddha."
+      },
+      "meaning": {
+        "hi": "मैं धम्म की शरण में जाता हूँ।",
+        "en": "I take refuge in the Dhamma."
+      },
+      "keywords": {
+        "hi": [
+          "धम्मं शरणं गच्छामि",
+          "धम्म की शरण",
+          "बुद्ध का धम्म",
+          "बुद्ध की शिक्षा",
+          "धम्म मंत्र",
+          "त्रिशरण",
+          "बौद्ध मंत्र",
+          "बौद्ध धर्म"
+        ],
+        "en": [
+          "dhammam saranam gachchhami",
+          "refuge in dhamma",
+          "buddha dhamma",
+          "buddha teachings",
+          "dhamma mantra",
+          "three refuges",
+          "buddhist mantra",
+          "buddhism"
+        ]
+      },
+      "audio": ""
+    }
+  ]
+}

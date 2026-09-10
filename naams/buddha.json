@@ -1,0 +1,521 @@
+﻿{
+  "version": 3,
+  "category": "buddha",
+  "title": {
+    "hi": "भगवान बुद्ध",
+    "en": "Bhagwan Buddha"
+  },
+  "names": [
+    {
+      "id": "buddha",
+      "name": {
+        "hi": "बुद्ध",
+        "en": "Buddha"
+      }
+    },
+    {
+      "id": "gautama_buddha",
+      "name": {
+        "hi": "गौतम बुद्ध",
+        "en": "Gautama Buddha"
+      }
+    },
+    {
+      "id": "siddhartha_gautama",
+      "name": {
+        "hi": "सिद्धार्थ गौतम",
+        "en": "Siddhartha Gautama"
+      }
+    },
+    {
+      "id": "shakyamuni",
+      "name": {
+        "hi": "शाक्यमुनि",
+        "en": "Shakyamuni"
+      }
+    },
+    {
+      "id": "shakyamuni_buddha",
+      "name": {
+        "hi": "शाक्यमुनि बुद्ध",
+        "en": "Shakyamuni Buddha"
+      }
+    },
+    {
+      "id": "shakyasimha",
+      "name": {
+        "hi": "शाक्यसिंह",
+        "en": "Shakyasimha"
+      }
+    },
+    {
+      "id": "tathagata",
+      "name": {
+        "hi": "तथागत",
+        "en": "Tathagata"
+      }
+    },
+    {
+      "id": "sugata",
+      "name": {
+        "hi": "सुगत",
+        "en": "Sugata"
+      }
+    },
+    {
+      "id": "arhat",
+      "name": {
+        "hi": "अरहंत",
+        "en": "Arhat"
+      }
+    },
+    {
+      "id": "arahant",
+      "name": {
+        "hi": "अरहंत",
+        "en": "Arahant"
+      }
+    },
+    {
+      "id": "sammasambuddha",
+      "name": {
+        "hi": "सम्मासम्बुद्ध",
+        "en": "Sammasambuddha"
+      }
+    },
+    {
+      "id": "samyak_sambuddha",
+      "name": {
+        "hi": "सम्यक् सम्बुद्ध",
+        "en": "Samyak Sambuddha"
+      }
+    },
+    {
+      "id": "bhagavan",
+      "name": {
+        "hi": "भगवान",
+        "en": "Bhagavan"
+      }
+    },
+    {
+      "id": "bhagavat",
+      "name": {
+        "hi": "भगवत्",
+        "en": "Bhagavat"
+      }
+    },
+    {
+      "id": "lokavid",
+      "name": {
+        "hi": "लोकविद्",
+        "en": "Lokavid"
+      }
+    },
+    {
+      "id": "lokavidu",
+      "name": {
+        "hi": "लोकविदू",
+        "en": "Lokavidu"
+      }
+    },
+    {
+      "id": "anuttara",
+      "name": {
+        "hi": "अनुत्तर",
+        "en": "Anuttara"
+      }
+    },
+    {
+      "id": "purushadamya_sarathi",
+      "name": {
+        "hi": "पुरुषदम्यसारथि",
+        "en": "Purushadamya Sarathi"
+      }
+    },
+    {
+      "id": "purisadammasarathi",
+      "name": {
+        "hi": "पुरिसदम्‍मसारथि",
+        "en": "Purisadammasarathi"
+      }
+    },
+    {
+      "id": "shasta",
+      "name": {
+        "hi": "शास्ता",
+        "en": "Shasta"
+      }
+    },
+    {
+      "id": "sattha",
+      "name": {
+        "hi": "सत्था",
+        "en": "Sattha"
+      }
+    },
+    {
+      "id": "devamanushyanam_shasta",
+      "name": {
+        "hi": "देवमनुष्यों के शास्ता",
+        "en": "Teacher of Gods and Humans"
+      }
+    },
+    {
+      "id": "devamanussanam_sattha",
+      "name": {
+        "hi": "देवमनुस्सानं सत्था",
+        "en": "Sattha of Gods and Humans"
+      }
+    },
+    {
+      "id": "vidyacharanasampanna",
+      "name": {
+        "hi": "विद्याचरणसम्पन्न",
+        "en": "Vidyacharanasampanna"
+      }
+    },
+    {
+      "id": "vijjacharanasampanna",
+      "name": {
+        "hi": "विज्जाचरणसम्पन्न",
+        "en": "Vijjacharanasampanna"
+      }
+    },
+    {
+      "id": "mahamuni",
+      "name": {
+        "hi": "महामुनि",
+        "en": "Mahamuni"
+      }
+    },
+    {
+      "id": "muni",
+      "name": {
+        "hi": "मुनि",
+        "en": "Muni"
+      }
+    },
+    {
+      "id": "maharshi",
+      "name": {
+        "hi": "महर्षि",
+        "en": "Maharshi"
+      }
+    },
+    {
+      "id": "maheshi",
+      "name": {
+        "hi": "महेशी",
+        "en": "Maheshi"
+      }
+    },
+    {
+      "id": "jina",
+      "name": {
+        "hi": "जिन",
+        "en": "Jina"
+      }
+    },
+    {
+      "id": "lokanatha",
+      "name": {
+        "hi": "लोकनाथ",
+        "en": "Lokanatha"
+      }
+    },
+    {
+      "id": "lokajina",
+      "name": {
+        "hi": "लोकजिन",
+        "en": "Lokajina"
+      }
+    },
+    {
+      "id": "dharmaraja",
+      "name": {
+        "hi": "धर्मराज",
+        "en": "Dharmaraja"
+      }
+    },
+    {
+      "id": "dhammaraja",
+      "name": {
+        "hi": "धम्मराज",
+        "en": "Dhammaraja"
+      }
+    },
+    {
+      "id": "dharmasvami",
+      "name": {
+        "hi": "धर्मस्वामी",
+        "en": "Dharmasvami"
+      }
+    },
+    {
+      "id": "dhammasami",
+      "name": {
+        "hi": "धम्मसामी",
+        "en": "Dhammasami"
+      }
+    },
+    {
+      "id": "sarvajna",
+      "name": {
+        "hi": "सर्वज्ञ",
+        "en": "Sarvajna"
+      }
+    },
+    {
+      "id": "sabbannu",
+      "name": {
+        "hi": "सब्बञ्ञू",
+        "en": "Sabbannu"
+      }
+    },
+    {
+      "id": "sarvadarshi",
+      "name": {
+        "hi": "सर्वदर्शी",
+        "en": "Sarvadarshi"
+      }
+    },
+    {
+      "id": "samantachakshu",
+      "name": {
+        "hi": "समन्तचक्षु",
+        "en": "Samantachakshu"
+      }
+    },
+    {
+      "id": "purushottama",
+      "name": {
+        "hi": "पुरुषोत्तम",
+        "en": "Purushottama"
+      }
+    },
+    {
+      "id": "purisuttama",
+      "name": {
+        "hi": "पुरिसुत्तम",
+        "en": "Purisuttama"
+      }
+    },
+    {
+      "id": "devamanushya_shreshtha",
+      "name": {
+        "hi": "देवमनुष्यश्रेष्ठ",
+        "en": "Best of Gods and Humans"
+      }
+    },
+    {
+      "id": "devamanussa_settha",
+      "name": {
+        "hi": "देवमनुस्ससेट्ठ",
+        "en": "Best of Gods and Humans"
+      }
+    },
+    {
+      "id": "bhishak",
+      "name": {
+        "hi": "भिषक्",
+        "en": "Bhishak"
+      }
+    },
+    {
+      "id": "bhisakka",
+      "name": {
+        "hi": "भिसक्क",
+        "en": "Bhisakka"
+      }
+    },
+    {
+      "id": "vaidya",
+      "name": {
+        "hi": "वैद्य",
+        "en": "Vaidya"
+      }
+    },
+    {
+      "id": "sallakatta",
+      "name": {
+        "hi": "सल्लकत्त",
+        "en": "Sallakatta"
+      }
+    },
+    {
+      "id": "vimukta",
+      "name": {
+        "hi": "विमुक्त",
+        "en": "Vimukta"
+      }
+    },
+    {
+      "id": "vimutta",
+      "name": {
+        "hi": "विमुत्त",
+        "en": "Vimutta"
+      }
+    },
+    {
+      "id": "sumedha",
+      "name": {
+        "hi": "सुमेध",
+        "en": "Sumedha"
+      }
+    },
+    {
+      "id": "payatapani",
+      "name": {
+        "hi": "पयतपाणि",
+        "en": "Payatapani"
+      }
+    },
+    {
+      "id": "marasenapramardana",
+      "name": {
+        "hi": "मारसेनप्रमर्दन",
+        "en": "Marasenapramardana"
+      }
+    },
+    {
+      "id": "marasenappamaddi",
+      "name": {
+        "hi": "मारसेनप्पमद्दी",
+        "en": "Marasenappamaddi"
+      }
+    },
+    {
+      "id": "tathavadi",
+      "name": {
+        "hi": "तथावादी",
+        "en": "Tathavadi"
+      }
+    },
+    {
+      "id": "tathakari",
+      "name": {
+        "hi": "तथाकारी",
+        "en": "Tathakari"
+      }
+    },
+    {
+      "id": "mahapurusha",
+      "name": {
+        "hi": "महापुरुष",
+        "en": "Mahapurusha"
+      }
+    },
+    {
+      "id": "narottama",
+      "name": {
+        "hi": "नरोत्तम",
+        "en": "Narottama"
+      }
+    },
+    {
+      "id": "narasrestha",
+      "name": {
+        "hi": "नरश्रेष्ठ",
+        "en": "Narasrestha"
+      }
+    },
+    {
+      "id": "dvipadashrestha",
+      "name": {
+        "hi": "द्विपदश्रेष्ठ",
+        "en": "Dvipadashrestha"
+      }
+    },
+    {
+      "id": "mahashramana",
+      "name": {
+        "hi": "महाश्रमण",
+        "en": "Mahashramana"
+      }
+    },
+    {
+      "id": "shramana",
+      "name": {
+        "hi": "श्रमण",
+        "en": "Shramana"
+      }
+    },
+    {
+      "id": "dharmacharya",
+      "name": {
+        "hi": "धर्माचार्य",
+        "en": "Dharmacharya"
+      }
+    },
+    {
+      "id": "dharmaguru",
+      "name": {
+        "hi": "धर्मगुरु",
+        "en": "Dharmaguru"
+      }
+    },
+    {
+      "id": "dharmadipa",
+      "name": {
+        "hi": "धर्मदीप",
+        "en": "Dharmadipa"
+      }
+    },
+    {
+      "id": "dharmasetu",
+      "name": {
+        "hi": "धर्मसेतु",
+        "en": "Dharmasetu"
+      }
+    },
+    {
+      "id": "dharmabhanaka",
+      "name": {
+        "hi": "धर्मभाणक",
+        "en": "Dharmabhanaka"
+      }
+    },
+    {
+      "id": "bodhisattva",
+      "name": {
+        "hi": "बोधिसत्त्व",
+        "en": "Bodhisattva"
+      }
+    },
+    {
+      "id": "mahabodhisattva",
+      "name": {
+        "hi": "महाबोधिसत्त्व",
+        "en": "Mahabodhisattva"
+      }
+    },
+    {
+      "id": "bodhinatha",
+      "name": {
+        "hi": "बोधिनाथ",
+        "en": "Bodhinatha"
+      }
+    },
+    {
+      "id": "dharmaraja_buddha",
+      "name": {
+        "hi": "धर्मराज बुद्ध",
+        "en": "Dharma Raja Buddha"
+      }
+    },
+    {
+      "id": "shakyendra",
+      "name": {
+        "hi": "शाक्येन्द्र",
+        "en": "Shakyendra"
+      }
+    },
+    {
+      "id": "shakyaraja",
+      "name": {
+        "hi": "शाक्यराज",
+        "en": "Shakya Raja"
+      }
+    }
+  ]
+}
