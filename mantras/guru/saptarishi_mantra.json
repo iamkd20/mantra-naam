@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "id": "saptarishi_mantra",
+  "category": "guru",
+  "title": {
+    "hi": "ॐ सप्तऋषिभ्यो नमः।",
+    "en": "Saptarishi Mantra"
+  },
+  "mantras": [
+    {
+      "id": "saptarishi_mantra",
+      "title": {
+        "hi": "ॐ सप्तऋषिभ्यो नमः।",
+        "en": "Saptarishi Mantra"
+      },
+      "mantra": {
+        "hi": "ॐ सप्तऋषिभ्यो नमः।",
+        "en": "Om Saptarishibhyo Namah"
+      },
+      "description": {
+        "hi": "सप्तऋषियों को नमन करने का मंत्र।",
+        "en": "Mantra for paying obeisance to the Saptarishis (Seven Sages)."
+      },
+      "meaning": {
+        "hi": "मैं सप्तऋषियों को प्रणाम करता हूँ।",
+        "en": "I bow to the seven great sages (Saptarishis)."
+      },
+      "keywords": {
+        "hi": [
+          "saptarishi",
+          "guru",
+          "rishi"
+        ],
+        "en": [
+          "saptarishi",
+          "guru",
+          "rishi"
+        ]
+      },
+      "audio": ""
+    }
+  ]
+}

@@ -271,6 +271,13 @@
         "hi": "रेवणनाथ",
         "en": "Revannath"
       }
+    },
+    {
+      "id": "saptarishi",
+      "name": {
+        "hi": "सप्तऋषि",
+        "en": "Saptarishi"
+      }
     }
   ]
 }
