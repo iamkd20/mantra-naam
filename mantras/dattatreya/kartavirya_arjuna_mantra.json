@@ -10,13 +10,12 @@
     {
       "id": "kartavirya_arjuna_stotram_verse",
       "title": {
-        "hi": "कार्तवीर्यार्जुन मंत्र (कन्नड़ / संस्कृत)",
+        "hi": "कार्तवीर्यार्जुन मंत्र",
         "en": "Kartavirya Arjuna Mantra"
       },
       "mantra": {
         "hi": "ॐ कार्तवीर्यार्जुनो नाम राजा बाहुसहस्रवान् ।\nतस्य स्मरण मात्रेण गतं नष्टं च लभ्यते ॥",
-        "en": "Om Kartaviryarijuno Nama Raja Bahusahasravan |\nTasya Smarana Matrena Gatam Nashtam Cha Labhyate ||",
-        "kn": "ಓಂ ಕಾರ್ತವೀರ್ಯಾರ್ಜುನೋ ನಾಮ ರಾಜಾ ಬಾಹುಸಹಸ್ರವಾನ್ |\nತಸ್ಯ ಸ್ಮರಣ ಮಾತ್ರೇಣ ಗತಂ ನಷ್ಟಂ ಚ ಲಭ್ಯತೇ ॥"
+        "en": "Om Kartaviryarijuno Nama Raja Bahusahasravan |\nTasya Smarana Matrena Gatam Nashtam Cha Labhyate ||"
       },
       "description": {
         "hi": "खोई हुई वस्तु प्राप्त करने, संकट निवारण और रक्षा के लिए भगवान दत्तात्रेय के परम शिष्य एवं सुदर्शन चक्रावतार राजा कार्तवीर्यार्जुन का अत्यंत प्रभावशाली मंत्र।",
@@ -44,11 +43,6 @@
           "lost things",
           "vishnu",
           "dattatreya"
-        ],
-        "kn": [
-          "ಕಾರ್ತವೀರ್ಯಾರ್ಜುನ",
-          "ಕಾರ್ತವೀರ್ಯ",
-          "ಗತಂ ನಷ್ಟಂ ಚ ಲಭ್ಯತೇ"
         ]
       },
       "audio": ""
@@ -61,8 +55,7 @@
       },
       "mantra": {
         "hi": "ॐ कार्तवीर्यार्जुनाय नमः॥",
-        "en": "Om Kartaviryarijunaya Namah.",
-        "kn": "ಓಂ ಕಾರ್ತವೀರ್ಯಾರ್ಜುനായ ನಮಃ॥"
+        "en": "Om Kartaviryarijunaya Namah."
       },
       "description": {
         "hi": "राजा कार्तवीर्यार्जुन का सरल नाम-जप मंत्र।",
