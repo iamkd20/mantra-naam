@@ -1,0 +1,83 @@
+{
+  "version": 2,
+  "id": "aim_beej_mantra",
+  "category": "saraswati",
+  "title": {
+    "hi": "ऐं एकाक्षर बीज मंत्र (वाग्भव बीज)",
+    "en": "Aim Ekakshar Beej Mantra (Vagbhav Beej)"
+  },
+  "mantras": [
+    {
+      "id": "aim_beej",
+      "title": {
+        "hi": "ऐं बीज मंत्र",
+        "en": "Aim Beej Mantra"
+      },
+      "mantra": {
+        "hi": "ऐं॥",
+        "en": "Aim."
+      },
+      "description": {
+        "hi": "माता सरस्वती का दिव्य वाग्भव एकाक्षर बीज मंत्र।",
+        "en": "The sacred single-syllable Vagbhav seed mantra of Goddess Saraswati."
+      },
+      "meaning": {
+        "hi": "'ऐं' विद्या, ज्ञान, प्रज्ञा, बुद्धि, संगीत, वाणी और आध्यात्मिक विवेक का परम बीज है।",
+        "en": "'Aim' embodies wisdom, supreme knowledge, eloquence, intellect, memory, and creative artistic expression."
+      },
+      "keywords": {
+        "hi": [
+          "ऐं",
+          "aim",
+          "वाग्भव बीज",
+          "एकाक्षर",
+          "बीज मंत्र",
+          "सरस्वती",
+          "विद्या"
+        ],
+        "en": [
+          "aim",
+          "vagbhav beej",
+          "ekakshar",
+          "beej mantra",
+          "saraswati",
+          "wisdom"
+        ]
+      },
+      "audio": ""
+    },
+    {
+      "id": "om_aim_namah",
+      "title": {
+        "hi": "ॐ ऐं नमः",
+        "en": "Om Aim Namah"
+      },
+      "mantra": {
+        "hi": "ॐ ऐं नमः॥",
+        "en": "Om Aim Namah."
+      },
+      "description": {
+        "hi": "ऐं बीज युक्त ज्ञान और बुद्धि प्रदायक पावन जप मंत्र।",
+        "en": "Sacred chant infused with Aim Beej for intellect, concentration, and learning."
+      },
+      "meaning": {
+        "hi": "मैं ज्ञान-दायिनी भगवती सरस्वती और उनके ऐं बीज स्वरूप को प्रणाम करता हूँ।",
+        "en": "I bow to Mother Saraswati, the embodiment of divine knowledge, wisdom, and speech."
+      },
+      "keywords": {
+        "hi": [
+          "ॐ ऐं नमः",
+          "om aim namah",
+          "ऐं",
+          "सरस्वती मंत्र"
+        ],
+        "en": [
+          "om aim namah",
+          "aim",
+          "saraswati mantra"
+        ]
+      },
+      "audio": ""
+    }
+  ]
+}

@@ -131,6 +131,20 @@
         "hi": "श्वेताम्बरी",
         "en": "Shwetambari"
       }
+    },
+    {
+      "id": "beej_aim",
+      "name": {
+        "hi": "ऐं",
+        "en": "Aim"
+      }
+    },
+    {
+      "id": "om_aim_namah",
+      "name": {
+        "hi": "ॐ ऐं नमः",
+        "en": "Om Aim Namah"
+      }
     }
   ]
 }

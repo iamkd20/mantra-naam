@@ -201,6 +201,20 @@
         "hi": "परमहंस",
         "en": "Paramahamsa"
       }
+    },
+    {
+      "id": "dattatreya_kartavirya_arjuna",
+      "name": {
+        "hi": "कार्तवीर्यार्जुन",
+        "en": "Kartavirya Arjuna"
+      }
+    },
+    {
+      "id": "dattatreya_om_kartaviryarijunaya_namah",
+      "name": {
+        "hi": "ॐ कार्तवीर्यार्जुनाय नमः",
+        "en": "Om Kartaviryarijunaya Namah"
+      }
     }
   ]
 }

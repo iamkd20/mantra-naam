@@ -474,6 +474,20 @@
         "hi": "महाविद्या",
         "en": "Mahavidya"
       }
+    },
+    {
+      "id": "beej_hreem",
+      "name": {
+        "hi": "ह्रीं",
+        "en": "Hreem"
+      }
+    },
+    {
+      "id": "om_hreem_namah",
+      "name": {
+        "hi": "ॐ ह्रीं नमः",
+        "en": "Om Hreem Namah"
+      }
     }
   ]
 }

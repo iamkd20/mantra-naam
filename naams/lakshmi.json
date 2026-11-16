@@ -194,6 +194,20 @@
         "hi": "इन्दिरा",
         "en": "Indira"
       }
+    },
+    {
+      "id": "beej_shreem",
+      "name": {
+        "hi": "श्रीं",
+        "en": "Shreem"
+      }
+    },
+    {
+      "id": "om_shreem_namah",
+      "name": {
+        "hi": "ॐ श्रीं नमः",
+        "en": "Om Shreem Namah"
+      }
     }
   ]
 }

@@ -278,6 +278,13 @@
         "hi": "सप्तऋषि",
         "en": "Saptarishi"
       }
+    },
+    {
+      "id": "om_saptarishibhyo_namah",
+      "name": {
+        "hi": "ॐ सप्तऋषिभ्यो नमः",
+        "en": "Om Saptarishibhyo Namah"
+      }
     }
   ]
 }

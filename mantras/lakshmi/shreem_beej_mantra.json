@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "id": "shreem_beej_mantra",
+  "category": "lakshmi",
+  "title": {
+    "hi": "श्रीं एकाक्षर बीज मंत्र (लक्ष्मी बीज)",
+    "en": "Shreem Ekakshar Beej Mantra (Lakshmi Beej)"
+  },
+  "mantras": [
+    {
+      "id": "shreem_beej",
+      "title": {
+        "hi": "श्रीं बीज मंत्र",
+        "en": "Shreem Beej Mantra"
+      },
+      "mantra": {
+        "hi": "श्रीं॥",
+        "en": "Shreem."
+      },
+      "description": {
+        "hi": "माता महालक्ष्मी का परम कल्याणकारी एकाक्षर श्रीं बीज मंत्र।",
+        "en": "The supremely auspicious single-syllable Shreem seed mantra of Goddess Mahalakshmi."
+      },
+      "meaning": {
+        "hi": "'श्रीं' धन, ऐश्वर्य, समृद्धि, सौभाग्य, तेज और आध्यात्मिक संपन्नता का मूल बीज है।",
+        "en": "'Shreem' attracts divine grace, abundance, wealth, prosperity, beauty, and inner radiance."
+      },
+      "keywords": {
+        "hi": [
+          "श्रीं",
+          "shreem",
+          "श्री बीज",
+          "लक्ष्मी बीज",
+          "एकाक्षर",
+          "बीज मंत्र",
+          "लक्ष्मी",
+          "समृद्धि"
+        ],
+        "en": [
+          "shreem",
+          "shrim",
+          "shree beej",
+          "lakshmi beej",
+          "ekakshar",
+          "beej mantra",
+          "lakshmi",
+          "prosperity"
+        ]
+      },
+      "audio": ""
+    },
+    {
+      "id": "om_shreem_namah",
+      "title": {
+        "hi": "ॐ श्रीं नमः",
+        "en": "Om Shreem Namah"
+      },
+      "mantra": {
+        "hi": "ॐ श्रीं नमः॥",
+        "en": "Om Shreem Namah."
+      },
+      "description": {
+        "hi": "श्रीं बीज युक्त धन-ऐश्वर्य और सौभाग्य प्रदायक जप मंत्र।",
+        "en": "Devotional mantra infused with Shreem Beej for wealth, joy, and divine auspiciousness."
+      },
+      "meaning": {
+        "hi": "मैं सुख, शांति, समृद्धि और ऐश्वर्य की अधिष्ठात्री माँ महालक्ष्मी को नमन करता हूँ।",
+        "en": "I bow to Goddess Mahalakshmi, the embodiment of joy, prosperity, and spiritual fullness."
+      },
+      "keywords": {
+        "hi": [
+          "ॐ श्रीं नमः",
+          "om shreem namah",
+          "श्रीं",
+          "लक्ष्मी मंत्र"
+        ],
+        "en": [
+          "om shreem namah",
+          "shreem",
+          "lakshmi mantra"
+        ]
+      },
+      "audio": ""
+    }
+  ]
+}

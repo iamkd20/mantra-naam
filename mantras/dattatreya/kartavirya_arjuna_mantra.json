@@ -1,0 +1,88 @@
+{
+  "version": 2,
+  "id": "kartavirya_arjuna_mantra",
+  "category": "dattatreya",
+  "title": {
+    "hi": "कार्तवीर्यार्जुन मंत्र (खोई हुई वस्तु प्राप्ति मंत्र)",
+    "en": "Kartavirya Arjuna Mantra (Lost Items Recovery Mantra)"
+  },
+  "mantras": [
+    {
+      "id": "kartavirya_arjuna_stotram_verse",
+      "title": {
+        "hi": "कार्तवीर्यार्जुन मंत्र (कन्नड़ / संस्कृत)",
+        "en": "Kartavirya Arjuna Mantra"
+      },
+      "mantra": {
+        "hi": "ॐ कार्तवीर्यार्जुनो नाम राजा बाहुसहस्रवान् ।\nतस्य स्मरण मात्रेण गतं नष्टं च लभ्यते ॥",
+        "en": "Om Kartaviryarijuno Nama Raja Bahusahasravan |\nTasya Smarana Matrena Gatam Nashtam Cha Labhyate ||",
+        "kn": "ಓಂ ಕಾರ್ತವೀರ್ಯಾರ್ಜುನೋ ನಾಮ ರಾಜಾ ಬಾಹುಸಹಸ್ರವಾನ್ |\nತಸ್ಯ ಸ್ಮರಣ ಮಾತ್ರೇಣ ಗತಂ ನಷ್ಟಂ ಚ ಲಭ್ಯತೇ ॥"
+      },
+      "description": {
+        "hi": "खोई हुई वस्तु प्राप्त करने, संकट निवारण और रक्षा के लिए भगवान दत्तात्रेय के परम शिष्य एवं सुदर्शन चक्रावतार राजा कार्तवीर्यार्जुन का अत्यंत प्रभावशाली मंत्र।",
+        "en": "A powerful mantra dedicated to King Kartavirya Arjuna (incarnation of Lord Vishnu's Sudarshana Chakra and disciple of Lord Dattatreya), chanted for recovering lost items, protection, and overcoming obstacles."
+      },
+      "meaning": {
+        "hi": "सहस्र भुजाओं वाले राजा कार्तवीर्यार्जुन का केवल स्मरण करने मात्र से खोई हुई, नष्ट हुई अथवा भूली हुई वस्तु पुनः प्राप्त हो जाती है।",
+        "en": "By merely remembering King Kartavirya Arjuna, who possesses a thousand arms, whatever is lost, forgotten, or misplaced is regained."
+      },
+      "keywords": {
+        "hi": [
+          "कार्तवीर्यार्जुन",
+          "कार्तवीर्य",
+          "खोई वस्तु",
+          "kartavirya arjuna",
+          "kartaveerya",
+          "विष्णु",
+          "दत्तात्रेय"
+        ],
+        "en": [
+          "kartavirya arjuna",
+          "kartavirya",
+          "kartaveerya",
+          "lost item mantra",
+          "lost things",
+          "vishnu",
+          "dattatreya"
+        ],
+        "kn": [
+          "ಕಾರ್ತವೀರ್ಯಾರ್ಜುನ",
+          "ಕಾರ್ತವೀರ್ಯ",
+          "ಗತಂ ನಷ್ಟಂ ಚ ಲಭ್ಯತೇ"
+        ]
+      },
+      "audio": ""
+    },
+    {
+      "id": "om_kartaviryarijunaya_namah",
+      "title": {
+        "hi": "ॐ कार्तवीर्यार्जुनाय नमः",
+        "en": "Om Kartaviryarijunaya Namah"
+      },
+      "mantra": {
+        "hi": "ॐ कार्तवीर्यार्जुनाय नमः॥",
+        "en": "Om Kartaviryarijunaya Namah.",
+        "kn": "ಓಂ ಕಾರ್ತವೀರ್ಯಾರ್ಜುനായ ನಮಃ॥"
+      },
+      "description": {
+        "hi": "राजा कार्तवीर्यार्जुन का सरल नाम-जप मंत्र।",
+        "en": "Simple devotional chanting mantra of King Kartavirya Arjuna."
+      },
+      "meaning": {
+        "hi": "मैं पराक्रमी और कल्याणकारी राजा कार्तवीर्यार्जुन को नमन करता हूँ।",
+        "en": "I bow to the valiant and auspicious King Kartavirya Arjuna."
+      },
+      "keywords": {
+        "hi": [
+          "ॐ कार्तवीर्यार्जुनाय नमः",
+          "कार्तवीर्यार्जुन जप"
+        ],
+        "en": [
+          "om kartaviryarijunaya namah",
+          "kartavirya arjuna japa"
+        ]
+      },
+      "audio": ""
+    }
+  ]
+}

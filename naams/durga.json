@@ -272,6 +272,13 @@
         "hi": "दुर्गदारिणी",
         "en": "Durgadarini"
       }
+    },
+    {
+      "id": "durga_beej_hreem",
+      "name": {
+        "hi": "ह्रीं",
+        "en": "Hreem"
+      }
     }
   ]
 }

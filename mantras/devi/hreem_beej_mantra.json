@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "id": "hreem_beej_mantra",
+  "category": "devi",
+  "title": {
+    "hi": "ह्रीं एकाक्षर बीज मंत्र (माया बीज)",
+    "en": "Hreem Ekakshar Beej Mantra (Maya Beej)"
+  },
+  "mantras": [
+    {
+      "id": "hreem_beej",
+      "title": {
+        "hi": "ह्रीं बीज मंत्र",
+        "en": "Hreem Beej Mantra"
+      },
+      "mantra": {
+        "hi": "ह्रीं॥",
+        "en": "Hreem."
+      },
+      "description": {
+        "hi": "भगवती भुवनेश्वरी, महामाया और पराशक्ति का परम शक्तिशाली एकाक्षर माया बीज मंत्र।",
+        "en": "The supreme single-syllable Maya Beej mantra of Goddess Bhuvaneshwari, Mahamaya, and Supreme Shakti."
+      },
+      "meaning": {
+        "hi": "'ह्रीं' शिव, शक्ति और नाद-बिंदु का संयुक्त स्वरूप है जो समस्त सृष्टि की शक्ति, चेतना, आकर्षण और आत्म-साक्षात्कार का प्रतीक है।",
+        "en": "'Hreem' combines Shiva (H), Shakti (R), Nada-Bindu (EEM), representing cosmic creative energy, spiritual illumination, and purification."
+      },
+      "keywords": {
+        "hi": [
+          "ह्रीं",
+          "hreem",
+          "माया बीज",
+          "एकाक्षर",
+          "बीज मंत्र",
+          "देवी",
+          "भुवनेश्वरी",
+          "दुर्गा"
+        ],
+        "en": [
+          "hreem",
+          "hrem",
+          "maya beej",
+          "ekakshar",
+          "beej mantra",
+          "devi",
+          "bhuvaneshwari",
+          "durga"
+        ]
+      },
+      "audio": ""
+    },
+    {
+      "id": "om_hreem_namah",
+      "title": {
+        "hi": "ॐ ह्रीं नमः",
+        "en": "Om Hreem Namah"
+      },
+      "mantra": {
+        "hi": "ॐ ह्रीं नमः॥",
+        "en": "Om Hreem Namah."
+      },
+      "description": {
+        "hi": "ह्रीं बीज युक्त देवी वंदना और जप मंत्र।",
+        "en": "Devotional chanting mantra infused with the divine Hreem Beej."
+      },
+      "meaning": {
+        "hi": "मैं पराशक्ति भगवती और उनके पावन ह्रीं स्वरूप को सादर नमन करता हूँ।",
+        "en": "I bow with deep reverence to the Supreme Divine Mother embodied in the sacred syllable Hreem."
+      },
+      "keywords": {
+        "hi": [
+          "ॐ ह्रीं नमः",
+          "om hreem namah",
+          "ह्रीं",
+          "देवी मंत्र"
+        ],
+        "en": [
+          "om hreem namah",
+          "hreem",
+          "devi mantra"
+        ]
+      },
+      "audio": ""
+    }
+  ]
+}

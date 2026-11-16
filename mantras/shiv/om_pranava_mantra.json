@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "id": "om_pranava_mantra",
+  "category": "shiv",
+  "title": {
+    "hi": "ॐ एकाक्षर प्रणव बीज मंत्र",
+    "en": "Om Ekakshar Pranava Beej Mantra"
+  },
+  "mantras": [
+    {
+      "id": "om_pranava_beej",
+      "title": {
+        "hi": "ॐ (प्रणव बीज मंत्र)",
+        "en": "Om (Pranava Beej Mantra)"
+      },
+      "mantra": {
+        "hi": "ॐ॥",
+        "en": "Om (Aum)."
+      },
+      "description": {
+        "hi": "सृष्टि का मूल नाद, परम ब्रह्म का स्वरूप और महाबीज 'प्रणव' मंत्र।",
+        "en": "The primordial cosmic vibration, representation of Supreme Reality (Brahman), and the primordial seed mantra."
+      },
+      "meaning": {
+        "hi": "'ॐ' अ, उ और म् का संगम है जो सृष्टि, स्थिति और संहार तथा जाग्रत, स्वप्न व सुषुप्ति तीनों अवस्थाओं से परे तुरीय ब्रह्म का द्योतक है।",
+        "en": "'Aum' represents creation, preservation, and dissolution (A-U-M), transcending waking, dream, and deep sleep states to signify the infinite Divine."
+      },
+      "keywords": {
+        "hi": [
+          "ॐ",
+          "ओम्",
+          "aum",
+          "om",
+          "प्रणव",
+          "एकाक्षर",
+          "बीज मंत्र",
+          "शिव",
+          "ब्रह्म"
+        ],
+        "en": [
+          "om",
+          "aum",
+          "pranava",
+          "ekakshar",
+          "beej mantra",
+          "shiva",
+          "brahman"
+        ]
+      },
+      "audio": ""
+    },
+    {
+      "id": "om_om_om",
+      "title": {
+        "hi": "ॐ ॐ ॐ जप",
+        "en": "Om Om Om Japa"
+      },
+      "mantra": {
+        "hi": "ॐ ॐ ॐ॥",
+        "en": "Om Om Om."
+      },
+      "description": {
+        "hi": "मन को शांत करने और आत्म-ज्ञान जाग्रत करने वाला अखंड ओंकार जप।",
+        "en": "Continuous Omkara chanting for deep mental peace, meditation, and spiritual awakening."
+      },
+      "meaning": {
+        "hi": "परमपिता परमात्मा का निरंतर ध्यान और स्मरण।",
+        "en": "Continuous remembrance and meditation upon the Supreme Omnipresent Reality."
+      },
+      "keywords": {
+        "hi": [
+          "ॐ ॐ ॐ",
+          "om om om",
+          "ओंकार",
+          "ध्यान"
+        ],
+        "en": [
+          "om om om",
+          "omkara",
+          "meditation"
+        ]
+      },
+      "audio": ""
+    }
+  ]
+}
