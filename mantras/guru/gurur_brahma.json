@@ -4,26 +4,116 @@
   "category": "guru",
   "title": {
     "hi": "गुरुर ब्रह्मा मंत्र",
-    "en": "Gurur Brahma Mantra"
+    "en": "Gurur Brahma Mantra",
+    "sa": "गुरुर ब्रह्मा मन्त्रः",
+    "pa": "ਗੁਰੁਰ ਬ੍ਰਹਮਾ ਮੰਤਰ",
+    "gu": "ગુરુર બ્રહ્મા મંત્ર",
+    "mr": "गुरुर ब्रह्मा मंत्र",
+    "bn": "গুরুর ব্রহ্মা মন্ত্র",
+    "as": "গুৰুৰ ব্ৰহ্মা মন্ত্ৰ",
+    "ta": "குருர் பிரம்மா மந்திரம்",
+    "te": "గురుర్ బ్రహ్మా మంత్రం",
+    "kn": "ಗುರುರ್ ಬ್ರಹ್ಮಾ ಮಂತ್ರ",
+    "ml": "ഗുരുർ ബ്രഹ്മാ മന്ത്രം",
+    "or": "ଗୁରୁର୍ ବ୍ରହ୍ମା ମନ୍ତ୍ର",
+    "ne": "गुरुर ब्रह्मा मन्त्र",
+    "fr": "Mantra Gurur Brahma",
+    "de": "Gurur-Brahma-Mantra",
+    "es": "Mantra Gurur Brahma",
+    "pt": "Mantra Gurur Brahma",
+    "id": "Mantra Gurur Brahma",
+    "th": "มนต์คุรุพรหมา (Gurur Brahma)"
   },
   "mantras": [
     {
       "id": "gurur_brahma",
       "title": {
         "hi": "गुरुर ब्रह्मा मंत्र",
-        "en": "Gurur Brahma Mantra"
+        "en": "Gurur Brahma Mantra",
+        "sa": "गुरुर ब्रह्मा मन्त्रः",
+        "pa": "ਗੁਰੁਰ ਬ੍ਰਹਮਾ ਮੰਤਰ",
+        "gu": "ગુરુર બ્રહ્મા મંત્ર",
+        "mr": "गुरुर ब्रह्मा मंत्र",
+        "bn": "গুরুর ব্রহ্মা মন্ত্র",
+        "as": "গুৰুৰ ব্ৰহ্মা মন্ত্ৰ",
+        "ta": "குருர் பிரம்மா மந்திரம்",
+        "te": "గురుర్ బ్రహ్మా మంత్రం",
+        "kn": "ಗುರುರ್ ಬ್ರಹ್ಮಾ ಮಂತ್ರ",
+        "ml": "ഗുരുർ ബ്രഹ്മാ മന്ത്രം",
+        "or": "ଗୁରୁର୍ ବ୍ରହ୍ମା ମନ୍ତ୍ର",
+        "ne": "गुरुर ब्रह्मा मन्त्र",
+        "fr": "Mantra Gurur Brahma",
+        "de": "Gurur-Brahma-Mantra",
+        "es": "Mantra Gurur Brahma",
+        "pt": "Mantra Gurur Brahma",
+        "id": "Mantra Gurur Brahma",
+        "th": "มนต์คุรุพรหมา (Gurur Brahma)"
       },
       "mantra": {
         "hi": "गुरुर् ब्रह्मा गुरुर् विष्णुः गुरुर् देवो महेश्वरः । गुरुः साक्षात् परब्रह्म तस्मै श्रीगुरवे नमः ॥",
-        "en": "Gurur Brahma Gurur Vishnuh Gurur Devo Maheshvarah. Guruh Sakshat Parabrahma Tasmai Shri Gurave Namah."
+        "en": "Gurur Brahma Gurur Vishnuh Gurur Devo Maheshvarah. Guruh Sakshat Parabrahma Tasmai Shri Gurave Namah.",
+        "sa": "गुरुर् ब्रह्मा गुरुर् विष्णुः गुरुर् देवो महेश्वरः । गुरुः साक्षात् परब्रह्म तस्मै श्रीगुरवे नमः ॥",
+        "pa": "ਗੁਰੁਰ੍ ਬ੍ਰਹ੍ਮਾ ਗੁਰੁਰ੍ ਵਿਸ਼੍ਣੁਹ ਗੁਰੁਰ੍ ਦੇਵੋ ਮਹੇਸ਼੍ਵਰਹ । ਗੁਰੁਹ ਸਾਕ੍ਸ਼ਾਤ੍ ਪਰਬ੍ਰਹ੍ਮ ਤਸ੍ਮੈ ਸ਼੍ਰੀਗੁਰਵੇ ਨਮਹ ॥",
+        "gu": "ગુરુર્ બ્રહ્મા ગુરુર્ વિષ્ણુઃ ગુરુર્ દેવો મહેશ્વરઃ । ગુરુઃ સાક્ષાત્ પરબ્રહ્મ તસ્મૈ શ્રીગુરવે નમઃ ॥",
+        "mr": "गुरुर् ब्रह्मा गुरुर् विष्णुः गुरुर् देवो महेश्वरः । गुरुः साक्षात् परब्रह्म तस्मै श्रीगुरवे नमः ॥",
+        "bn": "গুরুর্ ব্রহ্মা গুরুর্ বিষ্ণুঃ গুরুর্ দেবো মহেশ্বরঃ । গুরুঃ সাক্ষাত্ পরব্রহ্ম তস্মৈ শ্রীগুরবে নমঃ ॥",
+        "as": "গুৰুৰ্ ব্ৰহ্মা গুৰুৰ্ ৱিষ্ণুঃ গুৰুৰ্ দেৱো মহেশ্ৱৰঃ । গুৰুঃ সাক্ষাত্ পৰব্ৰহ্ম তস্মৈ শ্ৰীগুৰৱে নমঃ ॥",
+        "ta": "குருர் ப்ரஹ்மா குருர் விஷ்ணுஃ குருர் தேவோ மஹேஶ்வரஃ . குருஃ ஸாக்ஷாத் பரப்ரஹ்ம தஸ்மை ஶ்ரீகுரவே நமஃ ..",
+        "te": "గురుర్ బ్రహ్మా గురుర్ విష్ణుః గురుర్ దేవో మహేశ్వరః । గురుః సాక్షాత్ పరబ్రహ్మ తస్మై శ్రీగురవే నమః ॥",
+        "kn": "ಗುರುರ್ ಬ್ರಹ್ಮಾ ಗುರುರ್ ವಿಷ್ಣುಃ ಗುರುರ್ ದೇವೋ ಮಹೇಶ್ವರಃ । ಗುರುಃ ಸಾಕ್ಷಾತ್ ಪರಬ್ರಹ್ಮ ತಸ್ಮೈ ಶ್ರೀಗುರವೇ ನಮಃ ॥",
+        "ml": "ഗുരുര് ബ്രഹ്മാ ഗുരുര് വിഷ്ണുഃ ഗുരുര് ദേവോ മഹേശ്വരഃ । ഗുരുഃ സാക്ഷാത് പരബ്രഹ്മ തസ്മൈ ശ്രീഗുരവേ നമഃ ॥",
+        "or": "ଗୁରୁର୍ ବ୍ରହ୍ମା ଗୁରୁର୍ ବିଷ୍ଣୁଃ ଗୁରୁର୍ ଦେବୋ ମହେଶ୍ବରଃ । ଗୁରୁଃ ସାକ୍ଷାତ୍ ପରବ୍ରହ୍ମ ତସ୍ମୈ ଶ୍ରୀଗୁରବେ ନମଃ ॥",
+        "ne": "गुरुर् ब्रह्मा गुरुर् विष्णुः गुरुर् देवो महेश्वरः । गुरुः साक्षात् परब्रह्म तस्मै श्रीगुरवे नमः ॥",
+        "fr": "Gurur Brahma Gurur Vishnuh Gurur Devo Maheshvarah. Guruh Sakshat Parabrahma Tasmai Shri Gurave Namah.",
+        "de": "Gurur Brahma Gurur Vishnuh Gurur Devo Maheshvarah. Guruh Sakshat Parabrahma Tasmai Shri Gurave Namah.",
+        "es": "Gurur Brahma Gurur Vishnuh Gurur Devo Maheshvarah. Guruh Sakshat Parabrahma Tasmai Shri Gurave Namah.",
+        "pt": "Gurur Brahma Gurur Vishnuh Gurur Devo Maheshvarah. Guruh Sakshat Parabrahma Tasmai Shri Gurave Namah.",
+        "id": "Gurur Brahma Gurur Vishnuh Gurur Devo Maheshvarah. Guruh Sakshat Parabrahma Tasmai Shri Gurave Namah.",
+        "th": "Gurur Brahma Gurur Vishnuh Gurur Devo Maheshvarah. Guruh Sakshat Parabrahma Tasmai Shri Gurave Namah."
       },
       "description": {
         "hi": "गुरु को परम ज्ञान के माध्यम और सम्माननीय आध्यात्मिक मार्गदर्शक के रूप में प्रणाम करने वाला प्रसिद्ध श्लोक।",
-        "en": "A devotional chant associated with Gurur Brahma Mantra, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "en": "A devotional chant associated with Gurur Brahma Mantra, traditionally used for remembrance, reflection, and focused spiritual practice.",
+        "sa": "परमज्ञानस्य माध्यमरूपं पूज्यं चाध्यात्मिकं मार्गदर्शकं गुरुं प्रणम्य प्रसिद्धः श्लोकः।",
+        "pa": "ਗੁਰੂ ਨੂੰ ਪਰਮ ਗਿਆਨ ਦੇ ਮਾਧਿਅਮ ਅਤੇ ਸਤਿਕਾਰਯੋਗ ਅਧਿਆਤਮਿਕ ਮਾਰਗਦਰਸ਼ਕ ਵਜੋਂ ਪ੍ਰਣਾਮ ਕਰਨ ਵਾਲਾ ਪ੍ਰਸਿੱਧ ਸ਼ਲੋਕ।",
+        "gu": "ગુરુને પરમ જ્ઞાનના માધ્યમ અને પૂજનીય આધ્યાત્મિક માર્ગદર્શક તરીકે પ્રણામ કરતો પ્રસિદ્ધ શ્લોક.",
+        "mr": "गुरूंना परम ज्ञानाचे माध्यम आणि आदरणीय आध्यात्मिक मार्गदर्शक म्हणून वंदन करणारा प्रसिद्ध श्लोक.",
+        "bn": "গুরুকে পরম জ্ঞানের মাধ্যম এবং শ্রদ্ধেয় আধ্যাত্মিক পথপ্রদর্শক হিসেবে প্রণাম জানানোর প্রসিদ্ধ শ্লোক।",
+        "as": "গুৰুক পৰম জ্ঞানৰ মাধ্যম আৰু শ্ৰদ্ধেয় আধ্যাত্মিক পথপ্ৰদৰ্শক হিচাপে প্ৰণাম জনোৱা প্ৰসিদ্ধ শ্লোক।",
+        "ta": "பரம ஞானத்தின் ஊடகமாகவும் போற்றத்தக்க ஆன்மீக வழிகாட்டியாகவும் உள்ள குருவை வணங்கும் புகழ்பெற்ற சுலோகம்.",
+        "te": "పరమ జ్ఞానానికి మాధ్యమంగా, పూజనీయమైన ఆధ్యాత్మిక మార్గదర్శకునిగా గురువును ప్రణమిల్లే ప్రసిద్ధ శ్లోకం.",
+        "kn": "ಪರಮ ಜ್ಞಾನದ ಮಾಧ್ಯಮವಾಗಿ ಮತ್ತು ಪೂಜ್ಯ ಆಧ್ಯಾತ್ಮಿಕ ಮಾರ್ಗದರ್ಶಕರಾಗಿ ಗುರುವಿಗೆ ನಮಿಸುವ ಪ್ರಸಿದ್ಧ ಶ್ಲೋಕ.",
+        "ml": "പരമമായ ജ്ഞാനത്തിന്റെ മാധ്യമവും ആദരണീയനായ ആത്മീയ മാർഗ്ഗദർശിയുമായ ഗുരുവിനെ നമിക്കുന്ന പ്രശസ്തമായ ശ്ലോകം.",
+        "or": "ଗୁରୁଙ୍କୁ ପରମ ଜ୍ଞାନର ମାଧ୍ୟମ ଏବଂ ପୂଜନୀୟ ଆଧ୍ୟାତ୍ମିକ ମାର୍ଗଦର୍ଶକ ଭାବେ ପ୍ରଣାମ କରୁଥିବା ପ୍ରସିଦ୍ଧ ଶ୍ଳୋକ।",
+        "ne": "गुरुलाई परम ज्ञानका माध्यम र आदरणीय आध्यात्मिक मार्गदर्शकका रूपमा प्रणाम गर्ने प्रसिद्ध श्लोक।",
+        "fr": "Verset dévotionnel célèbre rendant hommage au Guru en tant que vecteur de la connaissance suprême et guide spirituel vénéré.",
+        "de": "Bekannter Andachtsvers, der den Guru als Mittler höchsten Wissens und verehrten spirituellen Führer ehrt.",
+        "es": "Verso devocional célebre que rinde homenaje al Gurú como vehículo del conocimiento supremo y guía espiritual venerado.",
+        "pt": "Verso devocional célebre que presta reverência ao Guru como veículo do conhecimento supremo e guia espiritual venerado.",
+        "id": "Syair devosi terkenal yang menghormati Guru sebagai perantara pengetahuan tertinggi dan pembimbing spiritual yang mulia.",
+        "th": "บทสวดอันเลื่องชื่อที่นอบน้อมต่อพระคุรุในฐานะสื่อแห่งปัญญาอันสูงสุดและผู้นำทางจิตวิญญาณอันเป็นที่เคารพ"
       },
       "meaning": {
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
+        "sa": "अयं जपः सम्बद्धम् आराध्यम् आध्यात्मिकपरम्परां वा प्रति श्रद्धां स्मरणं दिव्यप्रेरणायाः भावं च प्रकाशयति।",
+        "pa": "ਇਹ ਜਪ ਸਬੰਧਤ ਇਸ਼ਟ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਨਾ ਦੀ ਭਾਵਨਾ ਨੂੰ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જપ સંબંધિત આરાધ્ય અથવા આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप संबंधित आराध्य दैवत किंवा आध्यात्मिक परंपरेबद्दल श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ সংশ্লিষ্ট আরাধ্য বা আধ্যাত্মিক পরম্পরার প্রতি শ্রদ্ধা, স্মরণ এবং আধ্যাত্মিক প্রেরণার ভাব প্রকাশ করে।",
+        "as": "এই জপে সংশ্লিষ্ট আৰাধ্য বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱ প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம் தொடர்புடைய இறைவன் அல்லது ஆன்மீக மரபின் மீதான பக்தி, நினைவுகூரல் மற்றும் ஆன்மீக உத்வேகத்தை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం సంబంధిత ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణ భావాన్ని వ్యక్తపరుస్తుంది.",
+        "kn": "ಈ ಜಪವು ಸಂಬಂಧಿತ ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಬಗ್ಗೆ ಭಕ್ತಿ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ബന്ധപ്പെട്ട ആരാധനാമൂർത്തിയോടോ ആത്മീയ പാരമ്പര്യത്തോടോ ഉള്ള ഭക്തി, സ്മരണ, ആത്മീയ പ്രചോദനം എന്നീ ഭാവങ്ങൾ പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ସମ୍ବନ୍ଧିତ ଆରାଧ୍ୟ କିମ୍ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବ ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप सम्बन्धित आराध्य वा आध्यात्मिक परम्पराप्रतिको श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime la révérence, le souvenir et l'aspiration spirituelle envers la tradition ou la divinité associée.",
+        "de": "Dieser Gesang drückt Ehrfurcht, Erinnerung und die innige Bitte um spirituelle Inspiration durch die jeweilige Tradition oder Gottheit aus.",
+        "es": "Este canto expresa reverencia, recuerdo y la intención devocional de buscar inspiración espiritual en la tradición o deidad asociada.",
+        "pt": "Este canto expressa reverência, lembrança e a intenção devocional de buscar inspiração espiritual na tradição ou divindade associada.",
+        "id": "Nyanyian suci ini mengungkapkan rasa hormat, pengingatan, dan niat tulus untuk memohon inspirasi spiritual melalui tradisi atau dewa terkait.",
+        "th": "บทสวดนี้แสดงถึงความเคารพ การระลึกถึง และความตั้งใจอันเปี่ยมศรัทธาในการน้อมรับแรงบันดาลใจทางจิตวิญญาณจากสายธรรมหรือองค์เทพ"
       },
       "keywords": {
         "hi": [
@@ -60,6 +150,170 @@
           "gurur bramha",
           "gurur brama",
           "gurur brhma"
+        ],
+        "sa": [
+          "गुरुर ब्रह्मा मन्त्रः",
+          "गुरुर ब्रह्मा",
+          "गुरुः",
+          "मन्त्रः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः"
+        ],
+        "pa": [
+          "ਗੁਰੁਰ ਬ੍ਰਹਮਾ ਮੰਤਰ",
+          "ਗੁਰੁਰ ਬ੍ਰਹਮਾ",
+          "ਗੁਰੂ",
+          "ਮੰਤਰ",
+          "ਜਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ"
+        ],
+        "gu": [
+          "ગુરુર બ્રહ્મા મંત્ર",
+          "ગુરુર બ્રહ્મા",
+          "ગુરુ",
+          "મંત્ર",
+          "જપ",
+          "ધ્યાન",
+          "ભક્તિ"
+        ],
+        "mr": [
+          "गुरुर ब्रह्मा मंत्र",
+          "गुरुर ब्रह्मा",
+          "गुरु",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ती"
+        ],
+        "bn": [
+          "গুরুর ব্রহ্মা মন্ত্র",
+          "গুরুর ব্রহ্মা",
+          "গুরু",
+          "মন্ত্র",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "as": [
+          "গুৰুৰ ব্ৰহ্মা মন্ত্ৰ",
+          "গুৰুৰ ব্ৰহ্মা",
+          "গুৰু",
+          "মন্ত্ৰ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "ta": [
+          "குருர் பிரம்மா மந்திரம்",
+          "குருர் பிரம்மா",
+          "குரு",
+          "மந்திரம்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி"
+        ],
+        "te": [
+          "గురుర్ బ్రహ్మా మంత్రం",
+          "గురుర్ బ్రహ్మా",
+          "గురువు",
+          "మంత్రం",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి"
+        ],
+        "kn": [
+          "ಗುರುರ್ ಬ್ರಹ್ಮಾ ಮಂತ್ರ",
+          "ಗುರುರ್ ಬ್ರಹ್ಮಾ",
+          "ಗುರು",
+          "ಮಂತ್ರ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ"
+        ],
+        "ml": [
+          "ഗുരുർ ബ്രഹ്മാ മന്ത്രം",
+          "ഗുരുർ ബ്രഹ്മാ",
+          "ഗുരു",
+          "മന്ത്രം",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി"
+        ],
+        "or": [
+          "ଗୁରୁର୍ ବ୍ରହ୍ମା ମନ୍ତ୍ର",
+          "ଗୁରୁର୍ ବ୍ରହ୍ମା",
+          "ଗୁରୁ",
+          "ମନ୍ତ୍ର",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି"
+        ],
+        "ne": [
+          "गुरुर ब्रह्मा मन्त्र",
+          "गुरुर ब्रह्मा",
+          "गुरु",
+          "मन्त्र",
+          "जप",
+          "ध्यान",
+          "भक्ति"
+        ],
+        "fr": [
+          "mantra gurur brahma",
+          "gurur brahma",
+          "gourou",
+          "guru",
+          "mantra",
+          "japa",
+          "méditation",
+          "dévotion"
+        ],
+        "de": [
+          "gurur brahma mantra",
+          "gurur brahma",
+          "guru",
+          "mantra",
+          "japa",
+          "meditation",
+          "hingabe"
+        ],
+        "es": [
+          "mantra gurur brahma",
+          "gurur brahma",
+          "gurú",
+          "guru",
+          "mantra",
+          "japa",
+          "meditación",
+          "devoción"
+        ],
+        "pt": [
+          "mantra gurur brahma",
+          "gurur brahma",
+          "guru",
+          "mantra",
+          "japa",
+          "meditação",
+          "devoção"
+        ],
+        "id": [
+          "mantra gurur brahma",
+          "gurur brahma",
+          "guru",
+          "mantra",
+          "japa",
+          "meditasi",
+          "bakti"
+        ],
+        "th": [
+          "มนต์คุรุพรหมา",
+          "คุรุพรหมา",
+          "คุรุ",
+          "มนต์",
+          "ภาวนา",
+          "สมาธิ",
+          "ภักดี"
         ]
       },
       "audio": "gurur_brahma.mp3"

@@ -4,26 +4,116 @@
   "category": "jagannath",
   "title": {
     "hi": "जगन्नाथ स्वामी",
-    "en": "Jagannatha Swami"
+    "en": "Jagannatha Swami",
+    "sa": "जगन्नाथस्वामी",
+    "pa": "ਜਗਨਨਾਥ ਸਵਾਮੀ",
+    "gu": "જગન્નાથ સ્વામી",
+    "mr": "जगन्नाथ स्वामी",
+    "bn": "জগন্নাথ স্বামী",
+    "as": "জগন্নাথ স্বামী",
+    "ta": "ஜகந்நாத சுவாமி",
+    "te": "జగన్నాథ స్వామి",
+    "kn": "ಜಗನ್ನಾಥ ಸ್ವಾಮಿ",
+    "ml": "ജഗന്നാഥ സ്വാമി",
+    "or": "ଜଗନ୍ନାଥ ସ୍ୱାମୀ",
+    "ne": "जगन्नाथ स्वामी",
+    "fr": "Jagannatha Swami",
+    "de": "Jagannatha Swami",
+    "es": "Jagannatha Swami",
+    "pt": "Jagannatha Swami",
+    "id": "Jagannatha Swami",
+    "th": "ชคันนาถ สวามี (Jagannatha Swami)"
   },
   "mantras": [
     {
       "id": "jagannatha_swami",
       "title": {
         "hi": "जगन्नाथ स्वामी",
-        "en": "Jagannatha Swami"
+        "en": "Jagannatha Swami",
+        "sa": "जगन्नाथस्वामी",
+        "pa": "ਜਗਨਨਾਥ ਸਵਾਮੀ",
+        "gu": "જગન્નાથ સ્વામી",
+        "mr": "जगन्नाथ स्वामी",
+        "bn": "জগন্নাথ স্বামী",
+        "as": "জগন্নাথ স্বামী",
+        "ta": "ஜகந்நாத சுவாமி",
+        "te": "జగన్నాథ స్వామి",
+        "kn": "ಜಗನ್ನಾಥ ಸ್ವಾಮಿ",
+        "ml": "ജഗന്നാഥ സ്വാമി",
+        "or": "ଜଗନ୍ନାଥ ସ୍ୱାମୀ",
+        "ne": "जगन्नाथ स्वामी",
+        "fr": "Jagannatha Swami",
+        "de": "Jagannatha Swami",
+        "es": "Jagannatha Swami",
+        "pt": "Jagannatha Swami",
+        "id": "Jagannatha Swami",
+        "th": "ชคันนาถ สวามี (Jagannatha Swami)"
       },
       "mantra": {
         "hi": "जगन्नाथ स्वामी नयनपथगामी भवतु मे॥",
-        "en": "Jagannātha Svāmī Nayanapathagāmī Bhavatu Me"
+        "en": "Jagannātha Svāmī Nayanapathagāmī Bhavatu Me",
+        "sa": "जगन्नाथ स्वामी नयनपथगामी भवतु मे॥",
+        "pa": "ਜਗਨ੍ਨਾਥ ਸ੍ਵਾਮੀ ਨਯਨਪਥਗਾਮੀ ਭਵਤੁ ਮੇ॥",
+        "gu": "જગન્નાથ સ્વામી નયનપથગામી ભવતુ મે॥",
+        "mr": "जगन्नाथ स्वामी नयनपथगामी भवतु मे॥",
+        "bn": "জগন্নাথ স্বামী নযনপথগামী ভবতু মে॥",
+        "as": "জগন্নাথ স্ৱামী নযনপথগামী ভৱতু মে॥",
+        "ta": "ஜகந்நாத ஸ்வாமீ நயநபதகாமீ பவது மே..",
+        "te": "జగన్నాథ స్వామీ నయనపథగామీ భవతు మే॥",
+        "kn": "ಜಗನ್ನಾಥ ಸ್ವಾಮೀ ನಯನಪಥಗಾಮೀ ಭವತು ಮೇ॥",
+        "ml": "ജഗന്നാഥ സ്വാമീ നയനപഥഗാമീ ഭവതു മേ॥",
+        "or": "ଜଗନ୍ନାଥ ସ୍ବାମୀ ନଯନପଥଗାମୀ ଭବତୁ ମେ॥",
+        "ne": "जगन्नाथ स्वामी नयनपथगामी भवतु मे॥",
+        "fr": "Jagannātha Svāmī Nayanapathagāmī Bhavatu Me",
+        "de": "Jagannātha Svāmī Nayanapathagāmī Bhavatu Me",
+        "es": "Jagannātha Svāmī Nayanapathagāmī Bhavatu Me",
+        "pt": "Jagannātha Svāmī Nayanapathagāmī Bhavatu Me",
+        "id": "Jagannātha Svāmī Nayanapathagāmī Bhavatu Me",
+        "th": "Jagannātha Svāmī Nayanapathagāmī Bhavatu Me"
       },
       "description": {
         "hi": "भगवान जगन्नाथ की प्रसिद्ध प्रार्थना, जिसमें सदैव उनके दर्शन की कामना की जाती है।",
-        "en": "A famous prayer seeking the constant vision of Lord Jagannath."
+        "en": "A famous prayer seeking the constant vision of Lord Jagannath.",
+        "sa": "सदैव दर्शनलाभं कामयमाना भगवतः जगन्नाथस्य प्रसिद्धा प्रार्थना।",
+        "pa": "ਭਗਵਾਨ ਜਗਨਨਾਥ ਦੀ ਪ੍ਰਸਿੱਧ ਪ੍ਰਾਰਥਨਾ, ਜਿਸ ਵਿੱਚ ਸਦਾ ਉਨ੍ਹਾਂ ਦੇ ਦਰਸ਼ਨਾਂ ਦੀ ਕਾਮਨਾ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।",
+        "gu": "ભગવાન જગન્નાથની પ્રસિદ્ધ પ્રાર્થના, જેમાં સદાય તેમના દર્શનની કામના કરવામાં આવે છે.",
+        "mr": "भगवान जगन्नाथांची प्रसिद्ध प्रार्थना, ज्यामध्ये सदैव त्यांच्या दर्शनाची कामना केली जाते.",
+        "bn": "ভগবান জগন্নাথের প্রসিদ্ধ প্রার্থনা, যেখানে সর্বদা তাঁর দর্শনের কামনা করা হয়।",
+        "as": "ভগৱান জগন্নাথৰ প্ৰসিদ্ধ প্ৰাৰ্থনা, য'ত সদায় তেওঁৰ দৰ্শনৰ কামনা কৰা হয়।",
+        "ta": "பகவான் ஜகந்நாதரின் திருக்காட்சியை எப்போதும் வேண்டிப் பாடப்படும் புகழ்பெற்ற பிரார்த்தனை.",
+        "te": "భగవాన్ జగన్నాథుని నిత్య దర్శనాన్ని కోరుతూ చేసే ప్రసిద్ధ ప్రార్థన.",
+        "kn": "ಭಗವಾನ್ ಜಗನ್ನಾಥರ ನಿರಂತರ ದರ್ಶನವನ್ನು ಕೋರುವ ಪ್ರಸಿದ್ಧ ಪ್ರಾರ್ಥನೆ.",
+        "ml": "ഭഗവാൻ ജഗന്നാഥന്റെ നിരന്തരമായ ദർശനം ആഗ്രഹിച്ചുകൊണ്ടുള്ള പ്രശസ്തമായ പ്രാർത്ഥന.",
+        "or": "ମହାପ୍ରଭୁ ଶ୍ରୀଜଗନ୍ନାଥଙ୍କ ପ୍ରସିଦ୍ଧ ପ୍ରାର୍ଥନା, ଯେଉଁଥିରେ ସର୍ବଦା ତାଙ୍କର ଦର୍ଶନ କାମନା କରାଯାଏ।",
+        "ne": "सदैव दर्शनको कामना गरिने भगवान् जगन्नाथको प्रसिद्ध प्रार्थना।",
+        "fr": "Célèbre prière demandant la vision constante du Seigneur Jagannath.",
+        "de": "Ein bekanntes Gebet um die beständige Schau des Herrn Jagannath.",
+        "es": "Famosa oración que pide la visión constante del Señor Jagannath.",
+        "pt": "Famosa oração pedindo a visão constante do Senhor Jagannath.",
+        "id": "Doa terkenal yang memohon agar senantiasa dapat memandang Dewa Jagannath.",
+        "th": "บทสวดอธิษฐานอันเลื่องชื่อเพื่อขอให้ได้ทัศนาการองค์พระชคันนาถอยู่เป็นนิจ"
       },
       "meaning": {
         "hi": "हे जगन्नाथ स्वामी! आप सदैव मेरी दृष्टि के सम्मुख रहें।",
-        "en": "O Lord Jagannath, may You always remain before my eyes."
+        "en": "O Lord Jagannath, may You always remain before my eyes.",
+        "sa": "हे जगन्नाथस्वामिन्! त्वं सदैव मम नयनपथगामी भव।",
+        "pa": "ਹੇ ਜਗਨਨਾਥ ਸਵਾਮੀ! ਤੁਸੀਂ ਸਦਾ ਮੇਰੀ ਦ੍ਰਿਸ਼ਟੀ ਦੇ ਸਾਹਮਣੇ ਰਹੋ।",
+        "gu": "હે જગન્નાથ સ્વામી! આપ સદાય મારી દૃષ્ટિ સમક્ષ રહો.",
+        "mr": "हे जगन्नाथ स्वामी! आपण सदैव माझ्या दृष्टीसमोर राहा.",
+        "bn": "হে জগন্নাথ স্বামী! আপনি সর্বদা আমার দৃষ্টির সম্মুখে বিরাজ করুন।",
+        "as": "হে জগন্নাথ স্বামী! আপুনি সদায় মোৰ দৃষ্টিৰ সন্মুখত থাকক।",
+        "ta": "ஓ ஜகந்நாத சுவாமி, நீர் எப்போதும் என் கண்களுக்கு முன்பாகத் திகழ்வீராக.",
+        "te": "ఓ జగన్నాథ స్వామీ, మీరు ఎల్లప్పుడూ నా కనుల ఎదుట నిలిచి ఉండండి.",
+        "kn": "ಓ ಜಗನ್ನಾಥ ಸ್ವಾಮಿ, ನೀವು ಸದಾ ನನ್ನ ಕಣ್ಣುಗಳ ಮುಂದೆ ಇರಿ.",
+        "ml": "അല്ലയോ ജഗന്നാഥ സ്വാമി, അവിടുന്ന് എല്ലായ്പ്പോഴും എന്റെ കൺമുന്നിൽ ഉണ്ടായിരിക്കേണമേ.",
+        "or": "ହେ ଜଗନ୍ନାଥ ସ୍ୱାମୀ! ଆପଣ ସର୍ବଦା ମୋର ନୟନପଥଗାମୀ ହୋଇ ରୁହନ୍ତୁ।",
+        "ne": "हे जगन्नाथ स्वामी! हजुर सदैव मेरो दृष्टिसामु रहनुहोस्।",
+        "fr": "Ô Seigneur Jagannath, puissiez-Vous toujours demeurer devant mes yeux.",
+        "de": "O Herr Jagannath, mögest Du stets vor meinen Augen bleiben.",
+        "es": "Oh Señor Jagannath, que siempre permanezcas ante mis ojos.",
+        "pt": "Ó Senhor Jagannath, possas Tu sempre permanecer diante dos meus olhos.",
+        "id": "Ya Tuhan Jagannath, semoga Engkau selalu hadir di hadapan mataku.",
+        "th": "ข้าแต่พระชคันนาถ สวามี ขอพระองค์ทรงสถิตอยู่เบื้องหน้าสายตาของข้าพเจ้าเสมอไป"
       },
       "keywords": {
         "hi": [
@@ -38,6 +128,120 @@
           "puri",
           "krishna",
           "jugganath"
+        ],
+        "sa": [
+          "जगन्नाथस्वामी",
+          "नयनपथगामी",
+          "जगन्नाथः"
+        ],
+        "pa": [
+          "ਜਗਨਨਾਥ ਸਵਾਮੀ",
+          "ਨਯਨਪਥਗਾਮੀ",
+          "ਜਗਨਨਾਥ",
+          "ਪੁਰੀ",
+          "ਕ੍ਰਿਸ਼ਨ"
+        ],
+        "gu": [
+          "જગન્નાથ સ્વામી",
+          "નયનપથગામી",
+          "જગન્નાથ",
+          "પુરી"
+        ],
+        "mr": [
+          "जगन्नाथ स्वामी",
+          "नयनपथगामी",
+          "जगन्नाथ",
+          "पुरी"
+        ],
+        "bn": [
+          "জগন্নাথ স্বামী",
+          "নয়নপথগামী",
+          "জগন্নাথ",
+          "পুরী"
+        ],
+        "as": [
+          "জগন্নাথ স্বামী",
+          "নয়নপথগামী",
+          "জগন্নাথ",
+          "পুৰী"
+        ],
+        "ta": [
+          "ஜகந்நாத சுவாமி",
+          "நயனபதகாமி",
+          "ஜகந்நாதர்",
+          "புரி"
+        ],
+        "te": [
+          "జగన్నాథ స్వామి",
+          "నయనపథగామి",
+          "జగన్నాథుడు",
+          "పురి"
+        ],
+        "kn": [
+          "ಜಗನ್ನಾಥ ಸ್ವಾಮಿ",
+          "ನಯನಪಥಗಾಮಿ",
+          "ಜಗನ್ನಾಥ",
+          "ಪುರಿ"
+        ],
+        "ml": [
+          "ജഗന്നാഥ സ്വാമി",
+          "നയനപഥഗാമി",
+          "ജഗന്നാഥൻ",
+          "പുരി"
+        ],
+        "or": [
+          "ଜଗନ୍ନାଥ ସ୍ୱାମୀ",
+          "ନୟନପଥଗାମୀ",
+          "ଜଗନ୍ନାଥ",
+          "ପୁରୀ"
+        ],
+        "ne": [
+          "जगन्नाथ स्वामी",
+          "नयनपथगामी",
+          "जगन्नाथ",
+          "पुरी"
+        ],
+        "fr": [
+          "jagannatha swami",
+          "nayanapathagami",
+          "jagannath",
+          "puri",
+          "krishna"
+        ],
+        "de": [
+          "jagannatha swami",
+          "nayanapathagami",
+          "jagannath",
+          "puri",
+          "krishna"
+        ],
+        "es": [
+          "jagannatha swami",
+          "nayanapathagami",
+          "jagannath",
+          "puri",
+          "krishna"
+        ],
+        "pt": [
+          "jagannatha swami",
+          "nayanapathagami",
+          "jagannath",
+          "puri",
+          "krishna"
+        ],
+        "id": [
+          "jagannatha swami",
+          "nayanapathagami",
+          "jagannath",
+          "puri",
+          "krishna"
+        ],
+        "th": [
+          "ชคันนาถ สวามี",
+          "นยนปถคามี",
+          "ชคันนาถ",
+          "ปุรี",
+          "กฤษณะ"
         ]
       },
       "audio": ""

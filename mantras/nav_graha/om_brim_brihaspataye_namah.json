@@ -4,26 +4,116 @@
   "category": "nav_graha",
   "title": {
     "hi": "ॐ बृं बृहस्पतये नमः",
-    "en": "Om Brim Brihaspataye Namah"
+    "en": "Om Brim Brihaspataye Namah",
+    "sa": "ॐ बृं बृहस्पतये नमः",
+    "pa": "ਓਮ ਬ੍ਰਿੰ ਬ੍ਰਿਹਸਪਤਯੇ ਨਮਃ",
+    "gu": "ૐ બૃં બૃહસ્પતયે નમઃ",
+    "mr": "ॐ बृं बृहस्पतये नमः",
+    "bn": "ওম্ বৃং বৃহস্পতয়ে নমঃ",
+    "as": "ওঁ বৃং বৃহস্পতয়ে নমঃ",
+    "ta": "ஓம் ப்ரும் பிருஹஸ்பதயே நமஃ",
+    "te": "ఓం బృం బృహస్పతయే నమః",
+    "kn": "ಓಂ ಬೃಂ ಬೃಹಸ್ಪತಯೇ ನಮಃ",
+    "ml": "ഓം ബൃം ബൃഹസ്പതയേ നമഃ",
+    "or": "ଓଁ ବୃଂ ବୃହସ୍ପତୟେ ନମଃ",
+    "ne": "ॐ बृं बृहस्पतये नमः",
+    "fr": "Om Brim Brihaspataye Namah",
+    "de": "Om Brim Brihaspataye Namah",
+    "es": "Om Brim Brihaspataye Namah",
+    "pt": "Om Brim Brihaspataye Namah",
+    "id": "Om Brim Brihaspataye Namah",
+    "th": "โอม พริม พฤหัสปะตะเย นะมะฮา"
   },
   "mantras": [
     {
       "id": "om_brim_brihaspataye_namah",
       "title": {
         "hi": "ॐ बृं बृहस्पतये नमः",
-        "en": "Om Brim Brihaspataye Namah"
+        "en": "Om Brim Brihaspataye Namah",
+        "sa": "ॐ बृं बृहस्पतये नमः",
+        "pa": "ਓਮ ਬ੍ਰਿੰ ਬ੍ਰਿਹਸਪਤਯੇ ਨਮਃ",
+        "gu": "ૐ બૃં બૃહસ્પતયે નમઃ",
+        "mr": "ॐ बृं बृहस्पतये नमः",
+        "bn": "ওম্ বৃং বৃহস্পতয়ে নমঃ",
+        "as": "ওঁ বৃং বৃহস্পতয়ে নমঃ",
+        "ta": "ஓம் ப்ரும் பிருஹஸ்பதயே நமஃ",
+        "te": "ఓం బృం బృహస్పతయే నమః",
+        "kn": "ಓಂ ಬೃಂ ಬೃಹಸ್ಪತಯೇ ನಮಃ",
+        "ml": "ഓം ബൃം ബൃഹസ്പതയേ നമഃ",
+        "or": "ଓଁ ବୃଂ ବୃହସ୍ପତୟେ ନମଃ",
+        "ne": "ॐ बृं बृहस्पतये नमः",
+        "fr": "Om Brim Brihaspataye Namah",
+        "de": "Om Brim Brihaspataye Namah",
+        "es": "Om Brim Brihaspataye Namah",
+        "pt": "Om Brim Brihaspataye Namah",
+        "id": "Om Brim Brihaspataye Namah",
+        "th": "โอม พริม พฤหัสปะตะเย นะมะฮา"
       },
       "mantra": {
         "hi": "ॐ बृं बृहस्पतये नमः॥",
-        "en": "Om Bṛiṁ Bṛhaspataye Namaḥ"
+        "en": "Om Bṛiṁ Bṛhaspataye Namaḥ",
+        "sa": "ॐ बृं बृहस्पतये नमः॥",
+        "pa": "ॐ ਬ੍ਰਿਂ ਬ੍ਰਿਹਸ੍ਪਤਯੇ ਨਮਹ॥",
+        "gu": "ૐ બૃં બૃહસ્પતયે નમઃ॥",
+        "mr": "ॐ बृं बृहस्पतये नमः॥",
+        "bn": "ॐ বৃং বৃহস্পতযে নমঃ॥",
+        "as": "ॐ বৃং বৃহস্পতযে নমঃ॥",
+        "ta": "ஓம் ப்ரிம் ப்ரிஹஸ்பதயே நமஃ..",
+        "te": "ఓం బృం బృహస్పతయే నమః॥",
+        "kn": "ಓಂ ಬೃಂ ಬೃಹಸ್ಪತಯೇ ನಮಃ॥",
+        "ml": "ഓം ബൃം ബൃഹസ്പതയേ നമഃ॥",
+        "or": "ଓଁ ବୃଂ ବୃହସ୍ପତଯେ ନମଃ॥",
+        "ne": "ॐ बृं बृहस्पतये नमः॥",
+        "fr": "Om Bṛiṁ Bṛhaspataye Namaḥ",
+        "de": "Om Bṛiṁ Bṛhaspataye Namaḥ",
+        "es": "Om Bṛiṁ Bṛhaspataye Namaḥ",
+        "pt": "Om Bṛiṁ Bṛhaspataye Namaḥ",
+        "id": "Om Bṛiṁ Bṛhaspataye Namaḥ",
+        "th": "Om Bṛiṁ Bṛhaspataye Namaḥ"
       },
       "description": {
         "hi": "देवगुरु बृहस्पति का प्रसिद्ध बीज मंत्र।",
-        "en": "A popular bija mantra dedicated to Brihaspati."
+        "en": "A popular bija mantra dedicated to Brihaspati.",
+        "sa": "देवगुरोः बृहस्पतेः प्रसिद्धः बीजमन्त्रः।",
+        "pa": "ਦੇਵਗੁਰੂ ਬ੍ਰਿਹਸਪਤੀ ਨੂੰ ਸਮਰਪਿਤ ਪ੍ਰਸਿੱਧ ਬੀਜ ਮੰਤਰ।",
+        "gu": "દેવગુરુ બૃહસ્પતિને સમર્પિત પ્રસિદ્ધ બીજ મંત્ર.",
+        "mr": "देवगुरू बृहस्पतींना समर्पित प्रसिद्ध बीज मंत्र.",
+        "bn": "দেবগুরু বৃহস্পতিকে নিবেদিত প্রসিদ্ধ বীজ মন্ত্র।",
+        "as": "দেৱগুৰু বৃহস্পতিক সমৰ্পিত প্ৰসিদ্ধ বীজ মন্ত্ৰ।",
+        "ta": "பிருஹஸ்பதிக்கு அர்ப்பணிக்கப்பட்ட புகழ்பெற்ற பீஜ மந்திரம்.",
+        "te": "బృహస్పతికి అంకితం చేయబడిన ప్రసిద్ధ బీజ మంత్రం.",
+        "kn": "ಬೃಹಸ್ಪತಿಗೆ ಸಮರ್ಪಿತವಾದ ಪ್ರಸಿದ್ಧ ಬೀಜ ಮಂತ್ರ.",
+        "ml": "ബൃഹസ്പതിക്ക് സമർപ്പിച്ചിട്ടുള്ള പ്രശസ്തമായ ബീജമന്ത്രം.",
+        "or": "ଦେବଗୁରୁ ବୃହସ୍ପତିଙ୍କୁ ସମର୍ପିତ ପ୍ରସିଦ୍ଧ ବୀଜ ମନ୍ତ୍ର।",
+        "ne": "देवगुरु बृहस्पतिको प्रसिद्ध बीज मन्त्र।",
+        "fr": "Un célèbre bija mantra dédié à Brihaspati.",
+        "de": "Ein beliebtes Bija-Mantra, das Brihaspati gewidmet ist.",
+        "es": "Un popular bija mantra dedicado a Brihaspati.",
+        "pt": "Um popular bija mantra dedicado a Brihaspati.",
+        "id": "Bija mantra populer yang dipersembahkan kepada Brihaspati.",
+        "th": "พีชมนต์อันเป็นที่นิยมสำหรับบูชาพระพฤหัสบดี"
       },
       "meaning": {
         "hi": "मैं भगवान बृहस्पति को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Brihaspati."
+        "en": "I bow to Lord Brihaspati.",
+        "sa": "भगवन्तं बृहस्पतिं अहं प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਬ੍ਰਿਹਸਪਤੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન બૃહસ્પતિને પ્રણામ કરું છું.",
+        "mr": "मी भगवान बृहस्पतींना प्रणाम करतो.",
+        "bn": "আমি ভগবান বৃহস্পতিকে প্রণাম করি।",
+        "as": "মই ভগৱান বৃহস্পতিক প্ৰণাম কৰোঁ।",
+        "ta": "பகவான் பிருஹஸ்பதியை வணங்குகிறேன்.",
+        "te": "భగవాన్ బృహస్పతికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಭಗವಾನ್ ಬೃಹಸ್ಪತಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഭഗവാൻ ബൃഹസ്പതിയെ പ്രണമിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ବୃହସ୍ପତିଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् बृहस्पतिलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Brihaspati.",
+        "de": "Ich verneige mich vor Gott Brihaspati.",
+        "es": "Me inclino ante el Señor Brihaspati.",
+        "pt": "Eu me inclino diante do Senhor Brihaspati.",
+        "id": "Aku bersujud kepada Dewa Brihaspati.",
+        "th": "ข้าพเจ้าขอน้อมสักการะพระพฤหัสบดี"
       },
       "keywords": {
         "hi": [
@@ -37,6 +127,114 @@
           "beej mantra",
           "nav",
           "graha"
+        ],
+        "sa": [
+          "बृं",
+          "बृहस्पतिः",
+          "बीजमन्त्रः",
+          "नवग्रह"
+        ],
+        "pa": [
+          "ਬ੍ਰਿੰ",
+          "ਬ੍ਰਿਹਸਪਤੀ",
+          "ਬੀਜ ਮੰਤਰ",
+          "ਨਵਗ੍ਰਹਿ"
+        ],
+        "gu": [
+          "બૃં",
+          "બૃહસ્પતિ",
+          "બીજ મંત્ર",
+          "નવગ્રહ"
+        ],
+        "mr": [
+          "बृं",
+          "बृहस्पती",
+          "बीज मंत्र",
+          "नवग्रह"
+        ],
+        "bn": [
+          "বৃং",
+          "বৃহস্পতি",
+          "বীজ মন্ত্র",
+          "নবগ্রহ"
+        ],
+        "as": [
+          "বৃং",
+          "বৃহস্পতি",
+          "বীজ মন্ত্ৰ",
+          "নৱগ্ৰহ"
+        ],
+        "ta": [
+          "ப்ரும்",
+          "பிருஹஸ்பதி",
+          "பீஜ மந்திரம்",
+          "நவக்கிரகம்"
+        ],
+        "te": [
+          "బృం",
+          "బృహస్పతి",
+          "బీజ మంత్రం",
+          "నవగ్రహాలు"
+        ],
+        "kn": [
+          "ಬೃಂ",
+          "ಬೃಹಸ್ಪತಿ",
+          "ಬೀಜ ಮಂತ್ರ",
+          "ನವಗ್ರಹ"
+        ],
+        "ml": [
+          "ബൃം",
+          "ബൃഹസ്പതി",
+          "ബീജ മന്ത്രം",
+          "നവഗ്രഹം"
+        ],
+        "or": [
+          "ବୃଂ",
+          "ବୃହସ୍ପତି",
+          "ବୀଜ ମନ୍ତ୍ର",
+          "ନବଗ୍ରହ"
+        ],
+        "ne": [
+          "बृं",
+          "बृहस्पति",
+          "बीज मन्त्र",
+          "नवग्रह"
+        ],
+        "fr": [
+          "brim",
+          "brihaspati",
+          "bija mantra",
+          "navagraha"
+        ],
+        "de": [
+          "brim",
+          "brihaspati",
+          "bija mantra",
+          "navagraha"
+        ],
+        "es": [
+          "brim",
+          "brihaspati",
+          "bija mantra",
+          "navagraha"
+        ],
+        "pt": [
+          "brim",
+          "brihaspati",
+          "bija mantra",
+          "navagraha"
+        ],
+        "id": [
+          "brim",
+          "brihaspati",
+          "bija mantra",
+          "nawagraha"
+        ],
+        "th": [
+          "พริม",
+          "พระพฤหัสบดี",
+          "พีชมนต์",
+          "นวเคราะห์"
         ]
       },
       "audio": ""

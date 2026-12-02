@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "महेश्वर मंत्र",
-    "en": "Maheshwara Mantra"
+    "en": "Maheshwara Mantra",
+    "sa": "महेश्वरमन्त्रः",
+    "pa": "ਮਹੇਸ਼ਵਰ ਮੰਤਰ",
+    "gu": "મહેશ્વર મંત્ર",
+    "mr": "महेश्वर मंत्र",
+    "bn": "মহেশ্বর মন্ত্র",
+    "as": "মহেশ্বৰ মন্ত্ৰ",
+    "ta": "மகேஸ்வரர் மந்திரம்",
+    "te": "మహేశ్వర మంత్రం",
+    "kn": "ಮಹೇಶ್ವರ ಮಂತ್ರ",
+    "ml": "മഹേശ്വര മന്ത്രം",
+    "or": "ମହେଶ୍ୱର ମନ୍ତ୍ର",
+    "ne": "महेश्वर मन्त्र",
+    "fr": "Mantra de Maheshwara",
+    "de": "Maheshwara-Mantra",
+    "es": "Mantra de Maheshwara",
+    "pt": "Mantra de Maheshwara",
+    "id": "Mantra Maheshwara",
+    "th": "มนต์พระมเหศวร"
   },
   "mantras": [
     {
       "id": "maheshwara_mantra",
       "title": {
         "hi": "महेश्वर मंत्र",
-        "en": "Maheshwara Mantra"
+        "en": "Maheshwara Mantra",
+        "sa": "महेश्वरमन्त्रः",
+        "pa": "ਮਹੇਸ਼ਵਰ ਮੰਤਰ",
+        "gu": "મહેશ્વર મંત્ર",
+        "mr": "महेश्वर मंत्र",
+        "bn": "মহেশ্বর মন্ত্র",
+        "as": "মহেশ্বৰ মন্ত্ৰ",
+        "ta": "மகேஸ்வரர் மந்திரம்",
+        "te": "మహేశ్వర మంత్రం",
+        "kn": "ಮಹೇಶ್ವರ ಮಂತ್ರ",
+        "ml": "മഹേശ്വര മന്ത്രം",
+        "or": "ମହେଶ୍ୱର ମନ୍ତ୍ର",
+        "ne": "महेश्वर मन्त्र",
+        "fr": "Mantra de Maheshwara",
+        "de": "Maheshwara-Mantra",
+        "es": "Mantra de Maheshwara",
+        "pt": "Mantra de Maheshwara",
+        "id": "Mantra Maheshwara",
+        "th": "มนต์พระมเหศวร"
       },
       "mantra": {
         "hi": "ॐ महेश्वराय नमः ॥",
-        "en": "Om Maheshwaraya Namah."
+        "en": "Om Maheshwaraya Namah.",
+        "sa": "ॐ महेश्वराय नमः ॥",
+        "pa": "ॐ ਮਹੇਸ਼੍ਵਰਾਯ ਨਮਹ ॥",
+        "gu": "ૐ મહેશ્વરાય નમઃ ॥",
+        "mr": "ॐ महेश्वराय नमः ॥",
+        "bn": "ॐ মহেশ্বরায নমঃ ॥",
+        "as": "ॐ মহেশ্ৱৰায নমঃ ॥",
+        "ta": "ஓம் மஹேஶ்வராய நமஃ ..",
+        "te": "ఓం మహేశ్వరాయ నమః ॥",
+        "kn": "ಓಂ ಮಹೇಶ್ವರಾಯ ನಮಃ ॥",
+        "ml": "ഓം മഹേശ്വരായ നമഃ ॥",
+        "or": "ଓଁ ମହେଶ୍ବରାଯ ନମଃ ॥",
+        "ne": "ॐ महेश्वराय नमः ॥",
+        "fr": "Om Maheshwaraya Namah.",
+        "de": "Om Maheshwaraya Namah.",
+        "es": "Om Maheshwaraya Namah.",
+        "pt": "Om Maheshwaraya Namah.",
+        "id": "Om Maheshwaraya Namah.",
+        "th": "Om Maheshwaraya Namah."
       },
       "description": {
         "hi": "ॐ महेश्वराय नमः भगवान शिव के महेश्वर स्वरूप को समर्पित पवित्र नाम-जप मंत्र है। 'महेश्वर' का अर्थ महान ईश्वर या महान प्रभु है और यह शिव के सर्वोच्च ईश्वर स्वरूप का स्मरण कराता है। इसका जप शिव भक्ति, मानसिक शांति, एकाग्रता और दैनिक नाम-स्मरण के लिए किया जाता है।",
-        "en": "Om Maheshwaraya Namah is a sacred devotional name-mantra dedicated to Lord Shiva as Maheshwara. The name 'Maheshwara' means the Great Lord and invokes Shiva in his supreme lordly aspect. It is traditionally chanted for devotion, mental peace, concentration, and daily remembrance."
+        "en": "Om Maheshwaraya Namah is a sacred devotional name-mantra dedicated to Lord Shiva as Maheshwara. The name 'Maheshwara' means the Great Lord and invokes Shiva in his supreme lordly aspect. It is traditionally chanted for devotion, mental peace, concentration, and daily remembrance.",
+        "sa": "ॐ महेश्वराय नमः इति भगवतः शिवस्य महेश्वरस्वरूपाय समर्पितः पवित्रः नामजपमन्त्रः अस्ति। 'महेश्वरः' इत्यस्य अर्थः महान् ईश्वरः प्रभुः वा, एतच्च शिवस्य सर्वोच्चेश्वरस्वरूपं स्मारयति। अस्य जपः शिवभक्तये मानसिकशान्तये एकाग्रतायै नित्यनामस्मरणाय च क्रियते।",
+        "pa": "ॐ ਮਹੇਸ਼ਵਰਾਯ ਨਮਃ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਮਹੇਸ਼ਵਰ ਸਰੂਪ ਨੂੰ ਸਮਰਪਿਤ ਪਵਿੱਤਰ ਨਾਮ-ਜਾਪ ਮੰਤਰ ਹੈ। 'ਮਹੇਸ਼ਵਰ' ਦਾ ਅਰਥ ਮਹਾਨ ਈਸ਼ਵਰ ਜਾਂ ਮਹਾਨ ਪ੍ਰਭੂ ਹੈ ਅਤੇ ਇਹ ਸ਼ਿਵ ਦੇ ਸਰਵਉੱਚ ਈਸ਼ਵਰ ਸਰੂਪ ਦੀ ਯਾਦ ਦਿਵਾਉਂਦਾ ਹੈ। ਇਸ ਦਾ ਜਾਪ ਸ਼ਿਵ ਭਗਤੀ, ਮਾਨਸਿਕ ਸ਼ਾਂਤੀ, ਇਕਾਗਰਤਾ ਅਤੇ ਰੋਜ਼ਾਨਾ ਨਾਮ-ਸਿਮਰਨ ਲਈ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ૐ મહેશ્વરાય નમઃ ભગવાન શિવના મહેશ્વર સ્વરૂપને સમર્પિત પવિત્ર નામ-જાપ મંત્ર છે. 'મહેશ્વર' નો અર્થ મહાન ઈશ્વર અથવા મહાન પ્રભુ થાય છે અને તે શિવના સર્વોચ્ચ ઈશ્વર સ્વરૂપનું સ્મરણ કરાવે છે. તેનો જાપ શિવભક્તિ, માનસિક શાંતિ, એકાગ્રતા અને દૈનિક નામ-સ્મરણ માટે કરવામાં આવે છે.",
+        "mr": "ॐ महेश्वराय नमः हा भगवान शिवाच्या महेश्वर स्वरूपाला समर्पित पवित्र नामजप मंत्र आहे. 'महेश्वर' म्हणजे महान ईश्वर किंवा महान प्रभू, आणि ते शिवाच्या सर्वोच्च ईश्वर स्वरूपाचे स्मरण करून देते. याचा जप शिवभक्ती, मानसिक शांती, एकाग्रता आणि दैनंदिन नामस्मरणासाठी केला जातो.",
+        "bn": "ওম্ মহেশ্বরায় নমঃ ভগবান শিবের মহেশ্বর রূপে উৎসর্গীকৃত পবিত্র নাম-জপ মন্ত্র। 'মহেশ্বর' অর্থ মহান ঈশ্বর বা পরম প্রভু, এবং এটি শিবের সর্বোচ্চ ঐশ্বরিক রূপের স্মরণ করায়। ভক্তি, মানসিক শান্তি, একাগ্রতা ও দৈনন্দিন নাম-স্মরণের জন্য এই মন্ত্র জপ করা হয়।",
+        "as": "ওঁ মহেশ্বৰায় নমঃ ভগৱান শিৱৰ মহেশ্বৰ স্বৰূপত উৎসৰ্গিত পৱিত্ৰ নাম-জপ মন্ত্ৰ। 'মহেশ্বৰ' অৰ্থ হৈছে মহান ঈশ্বৰ বা পৰম প্ৰভু, আৰু ই শিৱৰ সৰ্বোচ্চ ঐশ্বৰিক ৰূপৰ স্মৰণ কৰায়। ভক্তি, মানসিক শান্তি, একাগ্ৰতা আৰু দৈনন্দিন নাম-স্মৰণৰ বাবে এই মন্ত্ৰ জপ কৰা হয়।",
+        "ta": "ஓம் மகேஸ்வராய நமஹ என்பது மகேஸ்வர வடிவமான சிவபெருமானுக்கு அர்ப்பணிக்கப்பட்ட புனித நாம மந்திரமாகும். மகேஸ்வரர் என்றால் மகத்தான இறைவன் என்று பொருள். பக்தி, மன அமைதி, ஒருமுகத்தன்மை மற்றும் தினசரி இறைநினைவிற்காக இந்த மந்திரம் ஜபிக்கப்படுகிறது.",
+        "te": "ఓం మహేశ్వరాయ నమః అనేది మహేశ్వర రూపంలోని శివునికి అంకితమైన పవిత్ర నామ మంత్రం. 'మహేశ్వర' అంటే మహా ప్రభువు అని అర్థం, ఇది శివుని సర్వోత్తమ ఈశ్వర తత్వాన్ని స్మరిస్తుంది. భక్తి, మనశ్శాంతి, ఏకాగ్రత మరియు నిత్య నామస్మరణ కోసం దీనిని జపిస్తారు.",
+        "kn": "ಓಂ ಮಹೇಶ್ವರಾಯ ನಮಃ ಎಂಬುದು ಮಹೇಶ್ವರ ರೂಪದ ಶಿವನಿಗೆ ಸಮರ್ಪಿತವಾದ ಪವಿತ್ರ ನಾಮಮಂತ್ರವಾಗಿದೆ. 'ಮಹೇಶ್ವರ' ಎಂದರೆ ಮಹಾನ್ ಒಡೆಯ ಎಂದರ್ಥ. ಭಕ್ತಿ, ಮನಃಶಾಂತಿ, ಏಕಾಗ್ರತೆ ಮತ್ತು ದೈನಂದಿನ ನಾಮಸ್ಮರಣೆಗಾಗಿ ಇದನ್ನು ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ഓം മഹേശ്വരായ നമഃ എന്നത് മഹേശ്വര രൂപത്തിലുള്ള ശിവന് സമർപ്പിച്ചിട്ടുള്ള പുണ്യ നാമമന്ത്രമാണ്. 'മഹേശ്വരൻ' എന്നാൽ മഹാനായ ഈശ്വരൻ എന്നാണ് അർത്ഥം. ഭക്തി, മനഃശാന്തി, ഏകാഗ്രത, നിത്യനാമസ്മരണ എന്നിവയ്ക്കായി ഇത് ജപിക്കുന്നു.",
+        "or": "ଓଁ ମହେଶ୍ୱରାୟ ନମଃ ଭଗବାନ ଶିବଙ୍କ ମହେଶ୍ୱର ସ୍ୱରୂପଙ୍କୁ ସମର୍ପିତ ପବିତ୍ର ନାମ-ଜପ ମନ୍ତ୍ର। 'ମହେଶ୍ୱର' ଅର୍ଥ ମହାନ ଈଶ୍ୱର ବା ପରମ ପ୍ରଭୁ। ଭକ୍ତି, ମାନସିକ ଶାନ୍ତି, ଏକାଗ୍ରତା ଓ ଦୈନନ୍ଦିନ ନାମ-ସ୍ମରଣ ପାଇଁ ଏହି ମନ୍ତ୍ର ଜପ କରାଯାଏ।",
+        "ne": "ॐ महेश्वराय नमः भगवान् शिवको महेश्वर स्वरूपमा समर्पित पवित्र नाम-जप मन्त्र हो। 'महेश्वर' को अर्थ महान् ईश्वर वा महान् प्रभु हो र यसले शिवको सर्वोच्च ईश्वर स्वरूपको स्मरण गराउँछ। यसको जप शिवभक्ति, मानसिक शान्ति, एकाग्रता र दैनिक नाम-स्मरणका लागि गरिन्छ।",
+        "fr": "Om Maheshwaraya Namah est un mantra sacré dédié au Seigneur Shiva sous sa forme de Maheshwara. Le nom « Maheshwara » signifie le Grand Seigneur et invoque Shiva dans sa souveraineté suprême. Il est récité pour la dévotion, la paix mentale, la concentration et le souvenir quotidien du Divin.",
+        "de": "Om Maheshwaraya Namah ist ein heiliges Namensmantra für Shiva als Maheshwara. Der Name „Maheshwara“ bedeutet der Große Herr und ruft Shiva in seinem höchsten göttlichen Aspekt an. Es wird traditionell für Hingabe, geistigen Frieden, Konzentration und tägliche Besinnung gechantet.",
+        "es": "Om Maheshwaraya Namah es un mantra devocional sagrado dedicado al Señor Shiva como Maheshwara. El nombre «Maheshwara» significa el Gran Señor e invoca a Shiva en su aspecto supremo. Se recita tradicionalmente para la devoción, la paz mental, la concentración y el recuerdo diario.",
+        "pt": "Om Maheshwaraya Namah é um mantra devocional sagrado dedicado ao Senhor Shiva como Maheshwara. O nome «Maheshwara» significa o Grande Senhor e invoca Shiva em seu aspecto supremo. É tradicionalmente entoado para devoção, paz mental, concentração e lembrança diária.",
+        "id": "Om Maheshwaraya Namah adalah mantra nama suci yang dipersembahkan kepada Dewa Siwa sebagai Maheshwara. Nama 'Maheshwara' berarti Tuhan Yang Maha Agung dan menyeru Siwa dalam aspek ketuhanan-Nya yang tertinggi. Mantra ini dilantunkan untuk bakti, ketenangan pikiran, konsentrasi, dan zikir harian.",
+        "th": "โอม มเหศวรายะ นะมะห์ เป็นมนต์อันศักดิ์สิทธิ์ที่อุทิศแด่พระศิวะในพระนามมเหศวร ซึ่งหมายถึงพระผู้เป็นเจ้าผู้ยิ่งใหญ่ นิยมสวดเพื่อความภักดี ความสงบทางจิตใจ สมาธิ และการระลึกถึงพระเป็นเจ้าในชีวิตประจำวัน"
       },
       "meaning": {
         "hi": "महेश्वर भगवान को नमन। यह मंत्र शिव के महान प्रभु स्वरूप के प्रति श्रद्धा और समर्पण व्यक्त करता है।",
-        "en": "Salutations to Maheshwara, the Great Lord. The mantra expresses reverence and devotion to Shiva in his supreme lordly form."
+        "en": "Salutations to Maheshwara, the Great Lord. The mantra expresses reverence and devotion to Shiva in his supreme lordly form.",
+        "sa": "महेश्वराय भगवते नमः। अयं मन्त्रः शिवस्य महान् प्रभुः इति स्वरूपं प्रति श्रद्धां समर्पणं च व्यनक्ति।",
+        "pa": "ਮਹੇਸ਼ਵਰ ਭਗਵਾਨ ਨੂੰ ਨਮਨ। ਇਹ ਮੰਤਰ ਸ਼ਿਵ ਦੇ ਮਹਾਨ ਪ੍ਰਭੂ ਸਰੂਪ ਪ੍ਰਤੀ ਸ਼ਰਧਾ ਅਤੇ ਸਮਰਪਣ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "મહેશ્વર ભગવાનને નમન. આ મંત્ર શિવના મહાન પ્રભુ સ્વરૂપ પ્રત્યે શ્રદ્ધા અને સમર્પણ વ્યક્ત કરે છે.",
+        "mr": "महेश्वर भगवंताला वंदन. हा मंत्र शिवाच्या महान प्रभू स्वरूपाप्रती श्रद्धा आणि समर्पण व्यक्त करतो.",
+        "bn": "মহান প্রভু মহেশ্বরকে প্রণাম। এই মন্ত্র শিবের সর্বোচ্চ ঈশ্বর রূপের প্রতি শ্রদ্ধা ও ভক্তি প্রকাশ করে।",
+        "as": "মহান প্ৰভু মহেশ্বৰক প্ৰণাম। এই মন্ত্ৰই শিৱৰ সৰ্বোচ্চ ঈশ্বৰ স্বৰূপৰ প্ৰতি শ্ৰদ্ধা আৰু সমৰ্পণ প্ৰকাশ কৰে।",
+        "ta": "மகத்தான இறைவனான மகேஸ்வரருக்கு வணக்கம். இந்த மந்திரம் சிவனின் உயரிய இறைவடிவத்தின் மீதான பக்தியையும் சரணாகதியையும் வெளிப்படுத்துகிறது.",
+        "te": "మహా ప్రభువైన మహేశ్వరునికి నమస్కారాలు. ఈ మంత్రం శివుని సర్వోత్తమ రూపానికి గౌరవం మరియు భక్తిని వ్యక్తపరుస్తుంది.",
+        "kn": "ಮಹಾನ್ ಒಡೆಯನಾದ ಮಹೇಶ್ವರನಿಗೆ ನಮನಗಳು. ಈ ಮಂತ್ರವು ಶಿವನ ಪರಮೋಚ್ಚ ರೂಪಕ್ಕೆ ಭಕ್ತಿ ಮತ್ತು ಗೌರವವನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "മഹാനായ ഈശ്വരൻ മഹേശ്വരന് നമസ്കാരം. ഈ മന്ത്രം ശിവന്റെ പരമോന്നത രൂപത്തോടുള്ള ആദരവും ഭക്തിയും പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ମହାନ ପ୍ରଭୁ ମହେଶ୍ୱରଙ୍କୁ ନମସ୍କାର। ଏହି ମନ୍ତ୍ର ଶିବଙ୍କ ପରମ ପ୍ରଭୁ ସ୍ୱରୂପ ପ୍ରତି ଶ୍ରଦ୍ଧା ଓ ସମର୍ପଣ ପ୍ରକାଶ କରେ।",
+        "ne": "महेश्वर भगवान्‌लाई नमन। यो मन्त्रले शिवको महान् प्रभु स्वरूपप्रति श्रद्धा र समर्पण व्यक्त गर्दछ।",
+        "fr": "Salutations à Maheshwara, le Grand Seigneur. Ce mantra exprime révérence et dévotion envers Shiva dans sa forme souveraine suprême.",
+        "de": "Ehrerbietung an Maheshwara, den Großen Herrn. Das Mantra drückt Verehrung und Hingabe an Shiva in seiner höchsten göttlichen Gestalt aus.",
+        "es": "Saludos a Maheshwara, el Gran Señor. El mantra expresa reverencia y devoción hacia Shiva en su forma suprema.",
+        "pt": "Saudações a Maheshwara, o Grande Senhor. O mantra expressa reverência e devoção a Shiva em sua forma suprema.",
+        "id": "Sembah sujud kepada Maheshwara, Tuhan Yang Maha Agung. Mantra ini mengungkapkan rasa hormat dan bakti kepada Siwa dalam wujud tertinggi-Nya.",
+        "th": "ขอนอบน้อมแด่พระมเหศวร พระผู้เป็นเจ้าผู้ยิ่งใหญ่ มนต์นี้แสดงถึงความเคารพและความภักดีต่อพระศิวะในพระรูปอันสูงสุด"
       },
       "keywords": {
         "hi": [
@@ -75,6 +165,149 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "महेश्वरमन्त्रः",
+          "महेश्वराय नमः",
+          "शिवमन्त्रः",
+          "महेश्वरः",
+          "महादेवः",
+          "शिवनामजपः"
+        ],
+        "pa": [
+          "ਮਹੇਸ਼ਵਰ ਮੰਤਰ",
+          "ਮਹੇਸ਼ਵਰਾਯ ਨਮਃ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਮਹੇਸ਼ਵਰ",
+          "ਮਹਾਦੇਵ",
+          "ਸ਼ਿਵ ਨਾਮ ਜਾਪ"
+        ],
+        "gu": [
+          "મહેશ્વર મંત્ર",
+          "મહેશ્વરાય નમઃ",
+          "શિવ મંત્ર",
+          "મહેશ્વર",
+          "મહાદેવ",
+          "શિવ નામ જાપ"
+        ],
+        "mr": [
+          "महेश्वर मंत्र",
+          "महेश्वराय नमः",
+          "शिव मंत्र",
+          "महेश्वर",
+          "महादेव",
+          "शिव नाम जप"
+        ],
+        "bn": [
+          "মহেশ্বর মন্ত্র",
+          "মহেশ্বরায় নমঃ",
+          "শিব মন্ত্র",
+          "মহেশ্বর",
+          "মহাদেব",
+          "শিব নাম জপ"
+        ],
+        "as": [
+          "মহেশ্বৰ মন্ত্ৰ",
+          "মহেশ্বৰায় নমঃ",
+          "শিৱ মন্ত্ৰ",
+          "মহেশ্বৰ",
+          "মহাদেৱ",
+          "শিৱ নাম জপ"
+        ],
+        "ta": [
+          "மகேஸ்வரர் மந்திரம்",
+          "மகேஸ்வராய நமஹ",
+          "சிவ மந்திரம்",
+          "மகேஸ்வரர்",
+          "மகாதேவன்",
+          "சிவ நாம ஜபம்"
+        ],
+        "te": [
+          "మహేశ్వర మంత్రం",
+          "మహేశ్వరాయ నమః",
+          "శివ మంత్రం",
+          "మహేశ్వర",
+          "మహాదేవ",
+          "శివ నామ జపం"
+        ],
+        "kn": [
+          "ಮಹೇಶ್ವರ ಮಂತ್ರ",
+          "ಮಹೇಶ್ವರಾಯ ನಮಃ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಮಹೇಶ್ವರ",
+          "ಮಹಾದೇವ",
+          "ಶಿವ ನಾಮ ಜಪ"
+        ],
+        "ml": [
+          "മഹേശ്വര മന്ത്രം",
+          "മഹേശ്വരായ നമഃ",
+          "ശിവ മന്ത്രം",
+          "മഹേശ്വരൻ",
+          "മഹാദേവൻ",
+          "ശിവ നാമജപം"
+        ],
+        "or": [
+          "ମହେଶ୍ୱର ମନ୍ତ୍ର",
+          "ମହେଶ୍ୱରାୟ ନମଃ",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ମହେଶ୍ୱର",
+          "ମହାଦେବ",
+          "ଶିବ ନାମ ଜପ"
+        ],
+        "ne": [
+          "महेश्वर मन्त्र",
+          "महेश्वराय नमः",
+          "शिव मन्त्र",
+          "महेश्वर",
+          "महादेव",
+          "शिव नाम जप"
+        ],
+        "fr": [
+          "mantra maheshwara",
+          "maheshwaraya namah",
+          "mantra shiva",
+          "maheshwara",
+          "mahadev",
+          "japa shiva"
+        ],
+        "de": [
+          "maheshwara mantra",
+          "maheshwaraya namah",
+          "shiva mantra",
+          "maheshwara",
+          "mahadev",
+          "shiva japa"
+        ],
+        "es": [
+          "mantra maheshwara",
+          "maheshwaraya namah",
+          "mantra shiva",
+          "maheshwara",
+          "mahadev",
+          "japa shiva"
+        ],
+        "pt": [
+          "mantra maheshwara",
+          "maheshwaraya namah",
+          "mantra shiva",
+          "maheshwara",
+          "mahadev",
+          "japa shiva"
+        ],
+        "id": [
+          "mantra maheshwara",
+          "maheshwaraya namah",
+          "mantra siwa",
+          "maheshwara",
+          "mahadewa",
+          "japa siwa"
+        ],
+        "th": [
+          "มนต์พระมเหศวร",
+          "มเหศวรายะ นะมะห์",
+          "มนต์พระศิวะ",
+          "มเหศวร",
+          "มหาเทพ"
         ]
       },
       "audio": "maheshwara_mantra.mp3"

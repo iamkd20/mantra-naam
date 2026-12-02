@@ -4,26 +4,116 @@
   "category": "kartikeya",
   "title": {
     "hi": "ॐ स्कन्दाय नमः",
-    "en": "Om Skandaya Namah"
+    "en": "Om Skandaya Namah",
+    "sa": "ॐ स्कन्दाय नमः",
+    "pa": "ॐ ਸਕੰਦਾਯ ਨਮਹ",
+    "gu": "ૐ સ્કન્દાય નમઃ",
+    "mr": "ॐ स्कन्दाय नमः",
+    "bn": "ॐ স্কন্দায় নমঃ",
+    "as": "ॐ স্কন্দায় নমঃ",
+    "ta": "ஓம் ஸ்கந்தாய நமஃ",
+    "te": "ఓం స్కందాయ నమః",
+    "kn": "ಓಂ ಸ್ಕಂದಾಯ ನಮಃ",
+    "ml": "ഓം സ്കന്ദായ നമഃ",
+    "or": "ଓଁ ସ୍କନ୍ଦାୟ ନମଃ",
+    "ne": "ॐ स्कन्दाय नमः",
+    "fr": "Om Skandaya Namah",
+    "de": "Om Skandaya Namah",
+    "es": "Om Skandaya Namah",
+    "pt": "Om Skandaya Namah",
+    "id": "Om Skandaya Namah",
+    "th": "โอม สกันทายะ นะมะห์"
   },
   "mantras": [
     {
       "id": "om_skandaya_namah",
       "title": {
         "hi": "ॐ स्कन्दाय नमः",
-        "en": "Om Skandaya Namah"
+        "en": "Om Skandaya Namah",
+        "sa": "ॐ स्कन्दाय नमः",
+        "pa": "ॐ ਸਕੰਦਾਯ ਨਮਹ",
+        "gu": "ૐ સ્કન્દાય નમઃ",
+        "mr": "ॐ स्कन्दाय नमः",
+        "bn": "ॐ স্কন্দায় নমঃ",
+        "as": "ॐ স্কন্দায় নমঃ",
+        "ta": "ஓம் ஸ்கந்தாய நமஃ",
+        "te": "ఓం స్కందాయ నమః",
+        "kn": "ಓಂ ಸ್ಕಂದಾಯ ನಮಃ",
+        "ml": "ഓം സ്കന്ദായ നമഃ",
+        "or": "ଓଁ ସ୍କନ୍ଦାୟ ନମଃ",
+        "ne": "ॐ स्कन्दाय नमः",
+        "fr": "Om Skandaya Namah",
+        "de": "Om Skandaya Namah",
+        "es": "Om Skandaya Namah",
+        "pt": "Om Skandaya Namah",
+        "id": "Om Skandaya Namah",
+        "th": "โอม สกันทายะ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ स्कन्दाय नमः॥",
-        "en": "Om Skandaya Namaḥ."
+        "en": "Om Skandaya Namaḥ.",
+        "sa": "ॐ स्कन्दाय नमः॥",
+        "pa": "ॐ ਸ੍ਕਨ੍ਦਾਯ ਨਮਹ॥",
+        "gu": "ૐ સ્કન્દાય નમઃ॥",
+        "mr": "ॐ स्कन्दाय नमः॥",
+        "bn": "ॐ স্কন্দায নমঃ॥",
+        "as": "ॐ স্কন্দায নমঃ॥",
+        "ta": "ஓம் ஸ்கந்தாய நமஃ..",
+        "te": "ఓం స్కన్దాయ నమః॥",
+        "kn": "ಓಂ ಸ್ಕನ್ದಾಯ ನಮಃ॥",
+        "ml": "ഓം സ്കന്ദായ നമഃ॥",
+        "or": "ଓଁ ସ୍କନ୍ଦାଯ ନମଃ॥",
+        "ne": "ॐ स्कन्दाय नमः॥",
+        "fr": "Om Skandaya Namaḥ.",
+        "de": "Om Skandaya Namaḥ.",
+        "es": "Om Skandaya Namaḥ.",
+        "pt": "Om Skandaya Namaḥ.",
+        "id": "Om Skandaya Namaḥ.",
+        "th": "Om Skandaya Namaḥ."
       },
       "description": {
         "hi": "भगवान स्कन्द/कार्तिकेय का सरल नाम मंत्र।",
-        "en": "A simple name mantra of Lord Skanda/Kartikeya."
+        "en": "A simple name mantra of Lord Skanda/Kartikeya.",
+        "sa": "भगवतः स्कन्दस्य कार्तिकेयस्य सरलः नाममन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਸਕੰਦ/ਕਾਰਤਿਕੇਯ ਦਾ ਸਰਲ ਨਾਮ ਮੰਤਰ।",
+        "gu": "ભગવાન સ્કન્દ/કાર્તિકેયનો સરળ નામ મંત્ર.",
+        "mr": "भगवान स्कंद/कार्तिकेय यांचा सोपा नाम मंत्र.",
+        "bn": "ভগবান স্কন্দ/কার্তিকেয়র সরল নাম মন্ত্র।",
+        "as": "ভগৱান স্কন্দ/কাৰ্তিকেয়ৰ সৰল নাম মন্ত্ৰ।",
+        "ta": "பகவான் ஸ்கந்தர்/கார்த்திகேயரின் எளிய நாம மந்திரம்.",
+        "te": "భగవాన్ స్కందుడు/కార్తికేయుని సరళమైన నామ మంత్రం.",
+        "kn": "ಭಗವಾನ್ ಸ್ಕಂದ/ಕಾರ್ತಿಕೇಯನ ಸರಳ ನಾಮ ಮಂತ್ರ.",
+        "ml": "ഭഗവാൻ സ്കന്ദൻ/കാർത്തികേയന്റെ ലളിതമായ നാമ മന്ത്രം.",
+        "or": "ଭଗବାନ ସ୍କନ୍ଦ/କାର୍ତ୍ତିକେୟଙ୍କ ସରଳ ନାମ ମନ୍ତ୍ର।",
+        "ne": "भगवान् स्कन्द/कार्तिकेयको सरल नाम मन्त्र।",
+        "fr": "Un simple mantra de nom du Seigneur Skanda/Kartikeya.",
+        "de": "Ein einfaches Namensmantra des Herrn Skanda/Kartikeya.",
+        "es": "Un sencillo mantra de nombre del Señor Skanda/Kartikeya.",
+        "pt": "Um simples mantra de nome do Senhor Skanda/Kartikeya.",
+        "id": "Mantra nama sederhana dari Dewa Skanda/Kartikeya.",
+        "th": "มนต์พระนามอันเรียบง่ายของพระสกันทะ/พระขันทกุมาร"
       },
       "meaning": {
         "hi": "भगवान स्कन्द को नमस्कार।",
-        "en": "Salutations to Lord Skanda."
+        "en": "Salutations to Lord Skanda.",
+        "sa": "भगवते स्कन्दाय नमस्कारः।",
+        "pa": "ਭਗਵਾਨ ਸਕੰਦ ਨੂੰ ਨਮਸਕਾਰ।",
+        "gu": "ભગવાન સ્કન્દને નમસ્કાર.",
+        "mr": "भगवान स्कंद यांना नमस्कार.",
+        "bn": "ভগবান স্কন্দকে নমস্কার।",
+        "as": "ভগৱান স্কন্দক নমস্কাৰ।",
+        "ta": "பகவான் ஸ்கந்தருக்கு வணக்கங்கள்.",
+        "te": "భగవాన్ స్కందునికి నమస్కారం.",
+        "kn": "ಭಗವಾನ್ ಸ್ಕಂದನಿಗೆ ನಮಸ್ಕಾರಗಳು.",
+        "ml": "ഭഗവാൻ സ്കന്ദന് നമസ്കാരം.",
+        "or": "ଭଗବାନ ସ୍କନ୍ଦଙ୍କୁ ନମସ୍କାର।",
+        "ne": "भगवान् स्कन्दलाई नमस्कार।",
+        "fr": "Salutations au Seigneur Skanda.",
+        "de": "Ehrerbietung an den Herrn Skanda.",
+        "es": "Saludos al Señor Skanda.",
+        "pt": "Saudações ao Senhor Skanda.",
+        "id": "Sembah sujud kepada Dewa Skanda.",
+        "th": "ขอนอบน้อมแด่พระสกันทะ"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,96 @@
           "skanda mantra",
           "kartikeya mantra",
           "om skandaya namah"
+        ],
+        "sa": [
+          "स्कन्दमन्त्रः",
+          "कार्तिकेयमन्त्रः",
+          "स्कन्दाय नमः"
+        ],
+        "pa": [
+          "ਸਕੰਦ ਮੰਤਰ",
+          "ਕਾਰਤਿਕੇਯ ਮੰਤਰ",
+          "ਸਕੰਦਾਯ ਨਮਹ"
+        ],
+        "gu": [
+          "સ્કન્દ મંત્ર",
+          "કાર્તિકેય મંત્ર",
+          "સ્કન્દાય નમઃ"
+        ],
+        "mr": [
+          "स्कंद मंत्र",
+          "कार्तिकेय मंत्र",
+          "स्कन्दाय नमः"
+        ],
+        "bn": [
+          "স্কন্দ মন্ত্র",
+          "কার্তিকেয় মন্ত্র",
+          "স্কন্দায় নমঃ"
+        ],
+        "as": [
+          "স্কন্দ মন্ত্ৰ",
+          "কাৰ্তিকেয় মন্ত্ৰ",
+          "স্কন্দায় নমঃ"
+        ],
+        "ta": [
+          "ஸ்கந்த மந்திரம்",
+          "கார்த்திகேய மந்திரம்",
+          "ஸ்கந்தாய நமஃ"
+        ],
+        "te": [
+          "స్కంద మంత్రం",
+          "కార్తికేయ మంత్రం",
+          "స్కందాయ నమః"
+        ],
+        "kn": [
+          "ಸ್ಕಂದ ಮಂತ್ರ",
+          "ಕಾರ್ತಿಕೇಯ ಮಂತ್ರ",
+          "ಸ್ಕಂದಾಯ ನಮಃ"
+        ],
+        "ml": [
+          "സ്കന്ദ മന്ത്രം",
+          "കാർത്തികേയ മന്ത്രം",
+          "സ്കന്ദായ നമഃ"
+        ],
+        "or": [
+          "ସ୍କନ୍ଦ ମନ୍ତ୍ର",
+          "କାର୍ତ୍ତିକେୟ ମନ୍ତ୍ର",
+          "ସ୍କନ୍ଦାୟ ନମଃ"
+        ],
+        "ne": [
+          "स्कन्द मन्त्र",
+          "कार्तिकेय मन्त्र",
+          "स्कन्दाय नमः"
+        ],
+        "fr": [
+          "mantra skanda",
+          "mantra kartikeya",
+          "om skandaya namah"
+        ],
+        "de": [
+          "skanda mantra",
+          "kartikeya mantra",
+          "om skandaya namah"
+        ],
+        "es": [
+          "mantra skanda",
+          "mantra kartikeya",
+          "om skandaya namah"
+        ],
+        "pt": [
+          "mantra skanda",
+          "mantra kartikeya",
+          "om skandaya namah"
+        ],
+        "id": [
+          "mantra skanda",
+          "mantra kartikeya",
+          "om skandaya namah"
+        ],
+        "th": [
+          "มนต์พระสกันทะ",
+          "มนต์พระขันทกุมาร",
+          "โอม สกันทายะ นะมะห์"
         ]
       },
       "audio": ""

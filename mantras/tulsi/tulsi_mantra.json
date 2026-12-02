@@ -3,38 +3,119 @@
   "id": "tulsi_mantra",
   "category": "tulsi",
   "title": {
+    "en": "Tulsi Mantra",
     "hi": "तुलसी मंत्र",
-    "en": "Tulsi Mantra"
+    "sa": "तुलसीमन्त्रः",
+    "pa": "ਤੁਲਸੀ ਮੰਤਰ",
+    "gu": "તુલસી મંત્ર",
+    "mr": "तुळशी मंत्र",
+    "bn": "তুলসী মন্ত্র",
+    "as": "তুলসী মন্ত্ৰ",
+    "ta": "துளசி மந்திரம்",
+    "te": "తులసి మంత్రం",
+    "kn": "ತುಳಸಿ ಮಂತ್ರ",
+    "ml": "തുളസി മന്ത്രം",
+    "or": "ତୁଳସୀ ମନ୍ତ୍ର",
+    "ne": "तुलसी मन्त्र",
+    "fr": "Mantra de Tulsi",
+    "de": "Tulsi-Mantra",
+    "es": "Mantra de Tulsi",
+    "pt": "Mantra de Tulsi",
+    "id": "Mantra Tulsi",
+    "th": "มนตราพระแม่ตุลซี"
   },
   "mantras": [
     {
       "id": "tulsi_mantra",
       "title": {
+        "en": "Tulsi Mantra",
         "hi": "तुलसी मंत्र",
-        "en": "Tulsi Mantra"
+        "sa": "तुलसीमन्त्रः",
+        "pa": "ਤੁਲਸੀ ਮੰਤਰ",
+        "gu": "તુલસી મંત્ર",
+        "mr": "तुळशी मंत्र",
+        "bn": "তুলসী মন্ত্র",
+        "as": "তুলসী মন্ত্ৰ",
+        "ta": "துளசி மந்திரம்",
+        "te": "తులసి మంత్రం",
+        "kn": "ತುಳಸಿ ಮಂತ್ರ",
+        "ml": "തുളസി മന്ത്രം",
+        "or": "ତୁଳସୀ ମନ୍ତ୍ର",
+        "ne": "तुलसी मन्त्र",
+        "fr": "Mantra de Tulsi",
+        "de": "Tulsi-Mantra",
+        "es": "Mantra de Tulsi",
+        "pt": "Mantra de Tulsi",
+        "id": "Mantra Tulsi",
+        "th": "มนตราพระแม่ตุลซี"
       },
       "mantra": {
         "hi": "ॐ तुलस्यै नमः ॥",
-        "en": "Om Tulasyai Namah."
+        "en": "Om Tulasyai Namah.",
+        "sa": "ॐ तुलस्यै नमः ॥",
+        "pa": "ॐ ਤੁਲਸ੍ਯੈ ਨਮਹ ॥",
+        "gu": "ૐ તુલસ્યૈ નમઃ ॥",
+        "mr": "ॐ तुलस्यै नमः ॥",
+        "bn": "ॐ তুলস্যৈ নমঃ ॥",
+        "as": "ॐ তুলস্যৈ নমঃ ॥",
+        "ta": "ஓம் துலஸ்யை நமஃ ..",
+        "te": "ఓం తులస్యై నమః ॥",
+        "kn": "ಓಂ ತುಲಸ್ಯೈ ನಮಃ ॥",
+        "ml": "ഓം തുലസ്യൈ നമഃ ॥",
+        "or": "ଓଁ ତୁଲସ୍ଯୈ ନମଃ ॥",
+        "ne": "ॐ तुलस्यै नमः ॥",
+        "fr": "Om Tulasyai Namah.",
+        "de": "Om Tulasyai Namah.",
+        "es": "Om Tulasyai Namah.",
+        "pt": "Om Tulasyai Namah.",
+        "id": "Om Tulasyai Namah.",
+        "th": "Om Tulasyai Namah."
       },
       "description": {
+        "en": "A devotional chant associated with Tulsi Mantra, traditionally used for remembrance, reflection, and focused spiritual practice.",
         "hi": "तुलसी माता के प्रति सरल और सम्मानपूर्ण जप।",
-        "en": "A devotional chant associated with Tulsi Mantra, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "sa": "तुलसीमातरं प्रति सरलः आदरपूर्णश्च जपः।",
+        "pa": "ਤੁਲਸੀ ਮਾਤਾ ਪ੍ਰਤੀ ਸਰਲ ਅਤੇ ਆਦਰਪੂਰਨ ਭਗਤੀ ਜਾਪ।",
+        "gu": "તુલસી માતા પ્રત્યે સરળ અને આદરપૂર્ણ ભક્તિ જાપ.",
+        "mr": "तुळशी मातेप्रती सोपा आणि आदरपूर्ण भक्ती जप.",
+        "bn": "মা তুলসীর প্রতি সহজ ও শ্রদ্ধাপূর্ণ ভক্তিমূলক জপ।",
+        "as": "মা তুলসীৰ প্ৰতি সৰল আৰু শ্ৰদ্ধাপূৰ্ণ ভক্তি জপ।",
+        "ta": "துளசி அன்னைக்கான எளிய மற்றும் பக்திபூர்வமான மந்திரம்; நினைவு மற்றும் ஆன்மீகப் பயிற்சிக்காகப் பாரம்பரியமாகப் பயன்படுத்தப்படுகிறது.",
+        "te": "తులసి మాతకు అంకితమైన సరళమైన మరియు గౌరవప్రదమైన భక్తి జపం.",
+        "kn": "ತುಳಸಿ ಮಾತೆಯ ಕುರಿತಾದ ಸರಳ ಮತ್ತು ಗೌರವಪೂರ್ಣ ಭಕ್ತಿ ಜಪ.",
+        "ml": "തുളസി മാതാവിനോടുള്ള ലളിതവും ആദരപൂർണ്ണവുമായ ഭക്തിജപം.",
+        "or": "ମାଆ ତୁଳସୀଙ୍କ ପ୍ରତି ସରଳ ଏବଂ ଆଦରପୂର୍ଣ୍ଣ ଭକ୍ତି ଜପ।",
+        "ne": "तुलसी माताप्रति सरल र आदरपूर्ण भक्ति जप।",
+        "fr": "Un chant dévotionnel associé au Mantra de Tulsi, utilisé traditionnellement pour le recueillement, la réflexion et la pratique spirituelle.",
+        "de": "Ein Andachtsgesang zum Tulsi-Mantra, der traditionell zur Besinnung, Einkehr und spirituellen Praxis verwendet wird.",
+        "es": "Un canto devocional asociado con el Mantra de Tulsi, utilizado tradicionalmente para la reflexión y la práctica espiritual.",
+        "pt": "Um cântico devocional associado ao Mantra de Tulsi, usado tradicionalmente para reflexão e prática espiritual.",
+        "id": "Nyanyian devosi yang terkait dengan Mantra Tulsi, digunakan secara tradisional untuk perenungan dan praktik spiritual.",
+        "th": "บทสวดบูชาอันเกี่ยวเนื่องกับมนตราพระแม่ตุลซี ใช้เพื่อการรำลึก ภาวนา และการปฏิบัติธรรมอย่างมีสมาธิ"
       },
       "meaning": {
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "sa": "अयं जपः आराध्यां देवीं परम्परां च प्रति श्रद्धां स्मरणम् आध्यात्मिकप्रेरणां च अभिव्यनक्ति।",
+        "pa": "ਇਹ ਜਾਪ ਸਬੰਧਿਤ ਆਰਾਧਿਆ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਣਾ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જાપ સંબંધિત આરાધ્ય અથવા આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप संबंधित आराध्य किंवा आध्यात्मिक परंपरेप्रती श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ সংশ্লিষ্ট আরাধ্য বা আধ্যাত্মিক ঐতিহ্যের প্রতি শ্রদ্ধা, স্মরণ এবং আধ্যাত্মিক প্রেরণার ভাব প্রকাশ করে।",
+        "as": "এই জপে সংশ্লিষ্ট আৰাধ্য বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱ প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம், தொடர்புடைய இறைவி அல்லது ஆன்மீக மரபின் மீதான பக்தி, நினைவு மற்றும் ஆன்மீக உத்வேகத்தை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం సంబంధిత ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణను వ్యక్తం చేస్తుంది.",
+        "kn": "ಈ ಜಪವು ಸಂಬಂಧಿತ ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಬಗ್ಗೆ ಭಕ್ತಿ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ബന്ധപ്പെട്ട ആരാധ്യദേവതയോടോ ആത്മീയ പാരമ്പര്യത്തോടോ ഉള്ള ഭക്തിയും സ്മരണയും ആത്മീയ പ്രചോദനവും പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ସମ୍ବନ୍ଧିତ ଆରାଧ୍ୟ କିମ୍ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप सम्बन्धित आराध्य वा आध्यात्मिक परम्पराप्रति श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime la révérence, le recueillement et une intention dévotionnelle de chercher l’inspiration à travers la divinité ou la tradition spirituelle associée.",
+        "de": "Dieser Gesang drückt Ehrfurcht, Erinnerung und die hingebungsvolle Absicht aus, Inspiration durch die jeweilige Gottheit oder spirituelle Tradition zu suchen.",
+        "es": "Este canto expresa reverencia, recuerdo y una intención devocional de buscar inspiración a través de la deidad o tradición espiritual asociada.",
+        "pt": "Este cântico expressa reverência, lembrança e uma intenção devocional de buscar inspiração por meio da divindade ou tradição espiritual associada.",
+        "id": "Nyanyian ini mengungkapkan rasa hormat, pengingatan, dan niat devosi untuk mencari inspirasi melalui dewi atau tradisi spiritual terkait.",
+        "th": "บทสวดนี้แสดงถึงความเคารพ การรำลึก และความตั้งใจอันเปี่ยมด้วยศรัทธาเพื่อแสวงหาแรงบันดาลใจผ่านเทพเจ้าหรือประเพณีทางจิตวิญญาณ"
       },
       "keywords": {
-        "hi": [
-          "तुलसी मंत्र",
-          "tulsi mantra",
-          "tulsi",
-          "मंत्र",
-          "जप",
-          "ध्यान",
-          "भक्ति"
-        ],
         "en": [
           "tulsi mantra",
           "tulsi",
@@ -50,6 +131,159 @@
           "mantr",
           "tulsi matra",
           "matra"
+        ],
+        "hi": [
+          "तुलसी मंत्र",
+          "tulsi mantra",
+          "tulsi",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ति"
+        ],
+        "sa": [
+          "तुलसीमन्त्रः",
+          "तुलसी",
+          "मन्त्रः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः"
+        ],
+        "pa": [
+          "ਤੁਲਸੀ ਮੰਤਰ",
+          "ਤੁਲਸੀ",
+          "ਮੰਤਰ",
+          "ਜਾਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ"
+        ],
+        "gu": [
+          "તુલસી મંત્ર",
+          "તુલસી",
+          "મંત્ર",
+          "જાપ",
+          "ધ્યાન",
+          "ભક્તિ"
+        ],
+        "mr": [
+          "तुळशी मंत्र",
+          "तुळशी",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ती"
+        ],
+        "bn": [
+          "তুলসী মন্ত্র",
+          "তুলসী",
+          "মন্ত্র",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "as": [
+          "তুলসী মন্ত্ৰ",
+          "তুলসী",
+          "মন্ত্ৰ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "ta": [
+          "துளசி மந்திரம்",
+          "துளசி",
+          "மந்திரம்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி"
+        ],
+        "te": [
+          "తులసి మంత్రం",
+          "తులసి",
+          "మంత్రం",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి"
+        ],
+        "kn": [
+          "ತುಳಸಿ ಮಂತ್ರ",
+          "ತುಳಸಿ",
+          "ಮಂತ್ರ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ"
+        ],
+        "ml": [
+          "തുളസി മന്ത്രം",
+          "തുളസി",
+          "മന്ത്രം",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി"
+        ],
+        "or": [
+          "ତୁଳସୀ ମନ୍ତ୍ର",
+          "ତୁଳସୀ",
+          "ମନ୍ତ୍ର",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି"
+        ],
+        "ne": [
+          "तुलसी मन्त्र",
+          "तुलसी",
+          "मन्त्र",
+          "जप",
+          "ध्यान",
+          "भक्ति"
+        ],
+        "fr": [
+          "mantra tulsi",
+          "tulsi",
+          "mantra",
+          "japa",
+          "méditation",
+          "dévotion"
+        ],
+        "de": [
+          "tulsi mantra",
+          "tulsi",
+          "mantra",
+          "japa",
+          "meditation",
+          "hingabe"
+        ],
+        "es": [
+          "mantra tulsi",
+          "tulsi",
+          "mantra",
+          "japa",
+          "meditación",
+          "devoción"
+        ],
+        "pt": [
+          "mantra tulsi",
+          "tulsi",
+          "mantra",
+          "japa",
+          "meditação",
+          "devoção"
+        ],
+        "id": [
+          "mantra tulsi",
+          "tulsi",
+          "mantra",
+          "japa",
+          "meditasi",
+          "bakti"
+        ],
+        "th": [
+          "มนตราพระแม่ตุลซี",
+          "พระแม่ตุลซี",
+          "มนตรา",
+          "บทสวด",
+          "สมาธิ",
+          "ภักดี"
         ]
       },
       "audio": "tulsi_mantra.mp3"

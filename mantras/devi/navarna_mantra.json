@@ -4,26 +4,116 @@
   "category": "devi",
   "title": {
     "hi": "नवार्ण मंत्र",
-    "en": "Navarna Mantra"
+    "en": "Navarna Mantra",
+    "sa": "नवार्णमन्त्रः",
+    "pa": "ਨਵਾਰਣ ਮੰਤਰ",
+    "gu": "નવાર્ણ મંત્ર",
+    "mr": "नवार्ण मंत्र",
+    "bn": "নবার্ণ মন্ত্র",
+    "as": "নৱাৰ্ণ মন্ত্ৰ",
+    "ta": "நவார்ண மந்திரம்",
+    "te": "నవార్ణ మంత్రం",
+    "kn": "ನವಾರ್ಣ ಮಂತ್ರ",
+    "ml": "നവാർണ്ണ മന്ത്രം",
+    "or": "ନବାର୍ଣ୍ଣ ମନ୍ତ୍ର",
+    "ne": "नवार्ण मन्त्र",
+    "fr": "Mantra Navarna",
+    "de": "Navarna-Mantra",
+    "es": "Mantra Navarna",
+    "pt": "Mantra Navarna",
+    "id": "Mantra Navarna",
+    "th": "มนต์นวารณะ"
   },
   "mantras": [
     {
       "id": "navarna_mantra",
       "title": {
         "hi": "नवार्ण मंत्र",
-        "en": "Navarna Mantra"
+        "en": "Navarna Mantra",
+        "sa": "नवार्णमन्त्रः",
+        "pa": "ਨਵਾਰਣ ਮੰਤਰ",
+        "gu": "નવાર્ણ મંત્ર",
+        "mr": "नवार्ण मंत्र",
+        "bn": "নবার্ণ মন্ত্র",
+        "as": "নৱাৰ্ণ মন্ত্ৰ",
+        "ta": "நவார்ண மந்திரம்",
+        "te": "నవార్ణ మంత్రం",
+        "kn": "ನವಾರ್ಣ ಮಂತ್ರ",
+        "ml": "നവാർണ്ണ മന്ത്രം",
+        "or": "ନବାର୍ଣ୍ଣ ମନ୍ତ୍ର",
+        "ne": "नवार्ण मन्त्र",
+        "fr": "Mantra Navarna",
+        "de": "Navarna-Mantra",
+        "es": "Mantra Navarna",
+        "pt": "Mantra Navarna",
+        "id": "Mantra Navarna",
+        "th": "มนต์นวารณะ"
       },
       "mantra": {
         "hi": "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे ॥",
-        "en": "Om Aim Hrim Klim Chamundayai Vichche."
+        "en": "Om Aim Hrim Klim Chamundayai Vichche.",
+        "sa": "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे ॥",
+        "pa": "ॐ ਐਂ ਹ੍ਰੀਂ ਕ੍ਲੀਂ ਚਾਮੁਣ੍ਡਾਯੈ ਵਿਚ੍ਚੇ ॥",
+        "gu": "ૐ ઐં હ્રીં ક્લીં ચામુણ્ડાયૈ વિચ્ચે ॥",
+        "mr": "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे ॥",
+        "bn": "ॐ ঐং হ্রীং ক্লীং চামুণ্ডাযৈ বিচ্চে ॥",
+        "as": "ॐ ঐং হ্ৰীং ক্লীং চামুণ্ডাযৈ ৱিচ্চে ॥",
+        "ta": "ஓம் ஐம் ஹ்ரீம் க்லீம் சாமுண்டாயை விச்சே ..",
+        "te": "ఓం ఐం హ్రీం క్లీం చాముణ్డాయై విచ్చే ॥",
+        "kn": "ಓಂ ಐಂ ಹ್ರೀಂ ಕ್ಲೀಂ ಚಾಮುಣ್ಡಾಯೈ ವಿಚ್ಚೇ ॥",
+        "ml": "ഓം ഐം ഹ്രീം ക്ലീം ചാമുണ്ഡായൈ വിച്ചേ ॥",
+        "or": "ଓଁ ଐଂ ହ୍ରୀଂ କ୍ଲୀଂ ଚାମୁଣ୍ଡାଯୈ ବିଚ୍ଚେ ॥",
+        "ne": "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे ॥",
+        "fr": "Om Aim Hrim Klim Chamundayai Vichche.",
+        "de": "Om Aim Hrim Klim Chamundayai Vichche.",
+        "es": "Om Aim Hrim Klim Chamundayai Vichche.",
+        "pt": "Om Aim Hrim Klim Chamundayai Vichche.",
+        "id": "Om Aim Hrim Klim Chamundayai Vichche.",
+        "th": "Om Aim Hrim Klim Chamundayai Vichche."
       },
       "description": {
         "hi": "शाक्त परंपरा का प्रसिद्ध बीज-मंत्र, जिसे श्रद्धा और परंपरा की मर्यादा के साथ जपा जाता है।",
-        "en": "A devotional chant associated with Navarna Mantra, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "en": "A devotional chant associated with Navarna Mantra, traditionally used for remembrance, reflection, and focused spiritual practice.",
+        "sa": "शाक्तपरम्परायाः प्रसिद्धः नवार्णबीजमन्त्रः, यः श्रद्धया परम्परा-मर्यादया च जप्यते।",
+        "pa": "ਸ਼ਾਕਤ ਪਰੰਪਰਾ ਦਾ ਪ੍ਰਸਿੱਧ ਬੀਜ-ਮੰਤਰ, ਜਿਸ ਨੂੰ ਸ਼ਰਧਾ ਅਤੇ ਪਰੰਪਰਾ ਦੀ ਮਰਿਆਦਾ ਨਾਲ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "શાક્ત પરંપરાનો પ્રસિદ્ધ બીજ-મંત્ર, જે શ્રદ્ધા અને પરંપરાની મર્યાદા સાથે જપવામાં આવે છે.",
+        "mr": "शाक्त परंपरेचा प्रसिद्ध बीज-मंत्र, जो श्रद्धा आणि परंपरेच्या मर्यादेनुसार जपला जातो.",
+        "bn": "শাক্ত পরম্পরার প্রসিদ্ধ বীজ-মন্ত্র, যা শ্রদ্ধা ও পরম্পরার মর্যাদা সহকারে জপ করা হয়।",
+        "as": "শাক্ত পৰম্পৰাৰ প্ৰসিদ্ধ বীজ-মন্ত্ৰ, যাক শ্ৰদ্ধা আৰু পৰম্পৰাৰ মৰ্যাদাৰে জপ কৰা হয়।",
+        "ta": "சாக்த மரபின் புகழ்பெற்ற பீஜ மந்திரம்; இது பக்தியுடனும் பாரம்பரிய ஒழுங்குடனும் ஜபிக்கப்படுகிறது.",
+        "te": "శాక్త సంప్రదాయంలో ప్రసిద్ధి చెందిన బీజ మంత్రం; దీనిని శ్రద్ధ మరియు సంప్రదాయ నియమాలతో జపిస్తారు.",
+        "kn": "ಶಾಕ್ತ ಪರಂಪರೆಯ ಪ್ರಸಿದ್ಧ ಬೀಜ ಮಂತ್ರ; ಇದನ್ನು ಶ್ರದ್ಧೆ ಮತ್ತು ಪರಂಪರೆಯ ಮರ್ಯಾದೆಯೊಂದಿಗೆ ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ശാക്ത പാരമ്പര്യത്തിലെ പ്രസിദ്ധമായ ബീജമന്ത്രം; ഇത് ഭക്തിയോടും പാരമ്പര്യ മര്യാദയോടും കൂടി ജപിക്കുന്നു.",
+        "or": "ଶାକ୍ତ ପରମ୍ପରାର ପ୍ରସିଦ୍ଧ ବୀଜ-ମନ୍ତ୍ର, ଯାହାକୁ ଶ୍ରଦ୍ଧା ଏବଂ ପରମ୍ପରାର ମର୍ଯ୍ୟାଦା ସହିତ ଜପ କରାଯାଏ।",
+        "ne": "शाक्त परम्पराको प्रसिद्ध बीज-मन्त्र, जसलाई श्रद्धा र परम्पराको मर्यादाका साथ जपिन्छ।",
+        "fr": "Un célèbre mantra Bija de la tradition Shakta, récité avec dévotion, recueillement et respect de la tradition spirituelle.",
+        "de": "Ein bekanntes Bija-Mantra der Shakta-Tradition, das mit Hingabe und Achtung vor der spirituellen Überlieferung rezitiert wird.",
+        "es": "Un célebre mantra Bija de la tradición Shakta, recitado con devoción, respeto y práctica espiritual consciente.",
+        "pt": "Um célebre mantra Bija da tradição Shakta, recitado com devoção, respeito e prática espiritual concentrada.",
+        "id": "Mantra Bija terkenal dari tradisi Shakta yang dilafalkan dengan penuh ketulusan, perenungan, dan tata krama tradisi.",
+        "th": "พีชมนต์อันเลื่องชื่อในสายศักติ ใช้สวดภาวนาด้วยความศรัทธา ความสำรวม และความเคารพในจารีตประเพณี"
       },
       "meaning": {
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
+        "sa": "एषः जपः संबद्धाराध्यदेवं आध्यात्मिकपरम्परां च प्रति श्रद्धां, स्मरणं, आध्यात्मिकप्रेरणाभावं च प्रकटयति।",
+        "pa": "ਇਹ ਜਪ ਸਬੰਧਤ ਅਰਾਧਯ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਣਾ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જપ સંબંધિત આરાધ્ય અથવા આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप संबंधित आराध्य देवतेप्रती किंवा आध्यात्मिक परंपरेप्रती श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ সংশ্লিষ্ট আরাধ্য বা আধ্যাত্মিক পরম্পরার প্রতি শ্রদ্ধা, স্মরণ ও আধ্যাত্মিক অনুপ্রেরণার ভাব প্রকাশ করে।",
+        "as": "এই জপে আৰাধ্য দেৱী বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱ প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம் வழிபடும் தெய்வம் அல்லது ஆன்மீக மரபின் மீதான பக்தி, நினைவுகூரல் மற்றும் ஆன்மீக உத்வேகத்தை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణ భావాన్ని వ్యక్తపరుస్తుంది.",
+        "kn": "ಈ ಜಪವು ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಬಗೆಗಿನ ಶ್ರದ್ಧೆ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ആരാധ്യദേവതയോടോ ആത്മീയ പാരമ്പര്യത്തോടോ ഉള്ള ഭക്തിയും സ്മരണയും ആത്മീയ പ്രചോദനവും പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ସମ୍ବନ୍ଧିତ ଆରାଧ୍ୟ କିମ୍ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप सम्बन्धित आराध्य वा आध्यात्मिक परम्पराप्रतिको श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime le respect, le souvenir sacré et l’élan dévotionnel pour recevoir l’inspiration divine à travers la tradition spirituelle.",
+        "de": "Dieses Mantra drückt Verehrung, innere Besinnung und den Wunsch nach spiritueller Inspiration durch die göttliche Tradition aus.",
+        "es": "Este canto expresa reverencia, recuerdo sagrado y la intención devocional de buscar inspiración espiritual a través de la deidad.",
+        "pt": "Este cântico expressa reverência, lembrança sagrada e o propósito devocional de buscar inspiração espiritual pela tradição divina.",
+        "id": "Japa ini mengungkapkan rasa hormat, ingatan suci, dan ketulusan bhakti untuk memohon inspirasi spiritual dari tradisi suci.",
+        "th": "บทสวดนี้แสดงถึงความเคารพศรัทธา การระลึกถึง และความปรารถนาในการรับแรงบันดาลใจทางจิตวิญญาณจากพระแม่เทวี"
       },
       "keywords": {
         "hi": [
@@ -57,6 +147,167 @@
           "ya devi sarva bhuteshu",
           "sarva mangal mangalye",
           "om aing hring kling"
+        ],
+        "sa": [
+          "नवार्णमन्त्रः",
+          "देवी",
+          "मन्त्रः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः",
+          "दुर्गा"
+        ],
+        "pa": [
+          "ਨਵਾਰਣ ਮੰਤਰ",
+          "ਦੇਵੀ",
+          "ਮੰਤਰ",
+          "ਜਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ",
+          "ਦੁਰਗਾ"
+        ],
+        "gu": [
+          "નવાર્ણ મંત્ર",
+          "દેવી",
+          "મંત્ર",
+          "જપ",
+          "ધ્યાન",
+          "ભક્તિ",
+          "દુર્ગા"
+        ],
+        "mr": [
+          "नवार्ण मंत्र",
+          "देवी",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ती",
+          "दुर्गा"
+        ],
+        "bn": [
+          "নবার্ণ মন্ত্র",
+          "দেবী",
+          "মন্ত্র",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি",
+          "দুর্গা"
+        ],
+        "as": [
+          "নৱাৰ্ণ মন্ত্ৰ",
+          "দেৱী",
+          "মন্ত্ৰ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি",
+          "দুৰ্গা"
+        ],
+        "ta": [
+          "நவார்ண மந்திரம்",
+          "தேவி",
+          "மந்திரம்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி",
+          "துர்கா"
+        ],
+        "te": [
+          "నవార్ణ మంత్రం",
+          "దేవి",
+          "మంత్రం",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి",
+          "దుర్గా"
+        ],
+        "kn": [
+          "ನವಾರ್ಣ ಮಂತ್ರ",
+          "ದೇವಿ",
+          "ಮಂತ್ರ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ",
+          "ದುರ್ಗಾ"
+        ],
+        "ml": [
+          "നവാർണ്ണ മന്ത്രം",
+          "ദേവി",
+          "മന്ത്രം",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി",
+          "ദുർഗ്ഗ"
+        ],
+        "or": [
+          "ନବାର୍ଣ୍ଣ ମନ୍ତ୍ର",
+          "ଦେବୀ",
+          "ମନ୍ତ୍ର",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି",
+          "ଦୁର୍ଗା"
+        ],
+        "ne": [
+          "नवार्ण मन्त्र",
+          "देवी",
+          "मन्त्र",
+          "जप",
+          "ध्यान",
+          "भक्ति",
+          "दुर्गा"
+        ],
+        "fr": [
+          "mantra navarna",
+          "devi",
+          "mantra",
+          "japa",
+          "méditation",
+          "dévotion",
+          "durga"
+        ],
+        "de": [
+          "navarna mantra",
+          "devi",
+          "mantra",
+          "japa",
+          "meditation",
+          "hingabe",
+          "durga"
+        ],
+        "es": [
+          "mantra navarna",
+          "devi",
+          "mantra",
+          "japa",
+          "meditación",
+          "devoción",
+          "durga"
+        ],
+        "pt": [
+          "mantra navarna",
+          "devi",
+          "mantra",
+          "japa",
+          "meditação",
+          "devoção",
+          "durga"
+        ],
+        "id": [
+          "mantra navarna",
+          "devi",
+          "mantra",
+          "japa",
+          "meditasi",
+          "bhakti",
+          "durga"
+        ],
+        "th": [
+          "มนต์นวารณะ",
+          "เทวี",
+          "มนต์",
+          "ภาวนา",
+          "สมาธิ",
+          "พระแม่ทุรคา"
         ]
       },
       "audio": "navarna_mantra.mp3"

@@ -3,39 +3,119 @@
   "id": "hariharaputra_mantra",
   "category": "ayyappa",
   "title": {
+    "en": "Hariharaputra Mantra",
     "hi": "हरिहरपुत्र मंत्र",
-    "en": "Hariharaputra Mantra"
+    "sa": "हरिहरपुत्रमन्त्रः",
+    "pa": "ਹਰਿਹਰਪੁੱਤਰ ਮੰਤਰ",
+    "gu": "હરિહરપુત્ર મંત્ર",
+    "mr": "हरिहरपुत्र मंत्र",
+    "bn": "হরিহরপুত্র মন্ত্র",
+    "as": "হৰিহৰপুত্ৰ মন্ত্ৰ",
+    "ta": "ஹரிஹரபுத்ர மந்திரம்",
+    "te": "హరిహరపుత్ర మంత్రం",
+    "kn": "ಹರಿಹರಪುತ್ರ ಮಂತ್ರ",
+    "ml": "ഹരിഹരപുത്ര മന്ത്രം",
+    "or": "ହରିହରପୁତ୍ର ମନ୍ତ୍ର",
+    "ne": "हरिहरपुत्र मन्त्र",
+    "fr": "Mantra de Hariharaputra",
+    "de": "Hariharaputra-Mantra",
+    "es": "Mantra de Hariharaputra",
+    "pt": "Mantra de Hariharaputra",
+    "id": "Mantra Hariharaputra",
+    "th": "มนตราหริหรบุตร"
   },
   "mantras": [
     {
       "id": "hariharaputra_mantra",
       "title": {
+        "en": "Hariharaputra Mantra",
         "hi": "हरिहरपुत्र मंत्र",
-        "en": "Hariharaputra Mantra"
+        "sa": "हरिहरपुत्रमन्त्रः",
+        "pa": "ਹਰਿਹਰਪੁੱਤਰ ਮੰਤਰ",
+        "gu": "હરિહરપુત્ર મંત્ર",
+        "mr": "हरिहरपुत्र मंत्र",
+        "bn": "হরিহরপুত্র মন্ত্র",
+        "as": "হৰিহৰপুত্ৰ মন্ত্ৰ",
+        "ta": "ஹரிஹரபுத்ர மந்திரம்",
+        "te": "హరిహరపుత్ర మంత్రం",
+        "kn": "ಹರಿಹರಪುತ್ರ ಮಂತ್ರ",
+        "ml": "ഹരിഹരപുത്ര മന്ത്രം",
+        "or": "ହରିହରପୁତ୍ର ମନ୍ତ୍ର",
+        "ne": "हरिहरपुत्र मन्त्र",
+        "fr": "Mantra de Hariharaputra",
+        "de": "Hariharaputra-Mantra",
+        "es": "Mantra de Hariharaputra",
+        "pt": "Mantra de Hariharaputra",
+        "id": "Mantra Hariharaputra",
+        "th": "มนตราหริหรบุตร"
       },
       "mantra": {
         "hi": "ॐ श्री हरिहरपुत्राय नमः ॥",
-        "en": "Om Shri Hariharaputraya Namah."
+        "en": "Om Shri Hariharaputraya Namah.",
+        "sa": "ॐ श्री हरिहरपुत्राय नमः ॥",
+        "pa": "ॐ ਸ਼੍ਰੀ ਹਰਿਹਰਪੁਤ੍ਰਾਯ ਨਮਹ ॥",
+        "gu": "ૐ શ્રી હરિહરપુત્રાય નમઃ ॥",
+        "mr": "ॐ श्री हरिहरपुत्राय नमः ॥",
+        "bn": "ॐ শ্রী হরিহরপুত্রায নমঃ ॥",
+        "as": "ॐ শ্ৰী হৰিহৰপুত্ৰায নমঃ ॥",
+        "ta": "ஓம் ஶ்ரீ ஹரிஹரபுத்ராய நமஃ ..",
+        "te": "ఓం శ్రీ హరిహరపుత్రాయ నమః ॥",
+        "kn": "ಓಂ ಶ್ರೀ ಹರಿಹರಪುತ್ರಾಯ ನಮಃ ॥",
+        "ml": "ഓം ശ്രീ ഹരിഹരപുത്രായ നമഃ ॥",
+        "or": "ଓଁ ଶ୍ରୀ ହରିହରପୁତ୍ରାଯ ନମଃ ॥",
+        "ne": "ॐ श्री हरिहरपुत्राय नमः ॥",
+        "fr": "Om Shri Hariharaputraya Namah.",
+        "de": "Om Shri Hariharaputraya Namah.",
+        "es": "Om Shri Hariharaputraya Namah.",
+        "pt": "Om Shri Hariharaputraya Namah.",
+        "id": "Om Shri Hariharaputraya Namah.",
+        "th": "Om Shri Hariharaputraya Namah."
       },
       "description": {
+        "en": "A popular nama mantra dedicated to Lord Ayyappa as Hariharaputra.",
         "hi": "भगवान अय्यप्पा के हरिहरपुत्र स्वरूप को समर्पित प्रसिद्ध नाम मंत्र।",
-        "en": "A popular nama mantra dedicated to Lord Ayyappa as Hariharaputra."
+        "sa": "भगवतः अय्यप्पायाः हरिहरपुत्रस्वरूपं प्रति समर्पितः प्रसिद्धः नाममन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਅਯੱਪਾ ਦੇ ਹਰਿਹਰਪੁੱਤਰ ਰੂਪ ਨੂੰ ਸਮਰਪਿਤ ਪ੍ਰਸਿੱਧ ਨਾਮ ਮੰਤਰ।",
+        "gu": "ભગવાન અય્યપ્પાના હરિહરપુત્ર સ્વરૂપને સમર્પિત પ્રસિદ્ધ નામ મંત્ર.",
+        "mr": "भगवान अय्यप्पा यांच्या हरिहरपुत्र स्वरूपाला समर्पित प्रसिद्ध नाम मंत्र.",
+        "bn": "ভগবান অয়্যপ্পার হরিহরপুত্র রূপে সমর্পিত প্রসিদ্ধ নাম মন্ত্র।",
+        "as": "ভগৱান অয়্যপ্পাৰ হৰিহৰপুত্ৰ ৰূপত সমৰ্পিত প্ৰসিদ্ধ নাম মন্ত্ৰ।",
+        "ta": "ஹரிஹரபுத்திரனாகிய பகவான் ஐயப்பனுக்கு அர்ப்பணிக்கப்பட்ட புகழ்பெற்ற நாம மந்திரம்.",
+        "te": "హరిహరపుత్రుడైన శ్రీ అయ్యప్ప స్వామికి అంకితమైన ప్రసిద్ధ నామ మంత్రం.",
+        "kn": "ಹರಿಹರಪುತ್ರ ರೂಪದ ಭಗವಾನ್ ಅಯ್ಯಪ್ಪನಿಗೆ ಸಮರ್ಪಿತವಾದ ಪ್ರಸಿದ್ಧ ನಾಮ ಮಂತ್ರ.",
+        "ml": "ഹരിഹരപുത്രനായ ഭഗവാൻ അയ്യപ്പന് സമർപ്പിച്ചിട്ടുള്ള പ്രശസ്തമായ നാമമന്ത്രം.",
+        "or": "ଭଗବାନ ଅୟ୍ୟପ୍ପାଙ୍କ ହରିହରପୁତ୍ର ସ୍ୱରୂପକୁ ସମର୍ପିତ ପ୍ରସିଦ୍ଧ ନାମ ମନ୍ତ୍ର।",
+        "ne": "भगवान् अय्यप्पाको हरिहरपुत्र स्वरूपमा समर्पित प्रसिद्ध नाम मन्त्र।",
+        "fr": "Un nama mantra populaire dédié au Seigneur Ayyappa sous sa forme de Hariharaputra.",
+        "de": "Ein beliebtes Nama-Mantra, das Lord Ayyappa als Hariharaputra gewidmet ist.",
+        "es": "Un popular nama mantra dedicado al Señor Ayyappa como Hariharaputra.",
+        "pt": "Um popular nama mantra dedicado ao Senhor Ayyappa como Hariharaputra.",
+        "id": "Nama mantra populer yang dipersembahkan kepada Dewa Ayyappa sebagai Hariharaputra.",
+        "th": "นามมนตราอันเป็นที่นิยมซึ่งอุทิศแด่พระอัยยัปปาในฐานะพระหริหรบุตร"
       },
       "meaning": {
+        "en": "I bow to Lord Ayyappa, revered as Hariharaputra.",
         "hi": "मैं भगवान हरिहरपुत्र अय्यप्पा को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Ayyappa, revered as Hariharaputra."
+        "sa": "अहं भगवन्तं हरिहरपुत्रम् अय्यप्पां प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਹਰਿਹਰਪੁੱਤਰ ਅਯੱਪਾ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન હરિહરપુત્ર અય્યપ્પાને પ્રણામ કરું છું.",
+        "mr": "मी भगवान हरिहरपुत्र अय्यप्पा यांना प्रणाम करतो.",
+        "bn": "আমি ভগবান হরিহরপুত্র অয়্যপ্পাকে প্রণাম করি।",
+        "as": "মই ভগৱান হৰিহৰপুত্ৰ অয়্যপ্পাক প্ৰণাম জনাওঁ।",
+        "ta": "ஹரிஹரபுத்திரனாகப் போற்றப்படும் பகவான் ஐயப்பனை வணங்குகிறேன்.",
+        "te": "హరిహరపుత్రుడిగా పూజింపబడే శ్రీ అయ్యప్ప స్వామికి నమస్కరిస్తున్నాను.",
+        "kn": "ಹರಿಹರಪುತ್ರನೆಂದು ಪೂಜಿಸಲ್ಪಡುವ ಭಗವಾನ್ ಅಯ್ಯಪ್ಪನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഹരിഹരപുത്രനായി ആരാധിക്കപ്പെടുന്ന ഭഗവാൻ അയ്യപ്പനെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ହରିହରପୁତ୍ର ଅୟ୍ୟପ୍ପାଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् हरिहरपुत्र अय्यप्पालाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant le Seigneur Ayyappa, vénéré comme Hariharaputra.",
+        "de": "Ich verneige mich vor Lord Ayyappa, der als Hariharaputra verehrt wird.",
+        "es": "Me inclino ante el Señor Ayyappa, venerado como Hariharaputra.",
+        "pt": "Eu me inclino diante do Senhor Ayyappa, venerado como Hariharaputra.",
+        "id": "Aku bersujud kepada Dewa Ayyappa, yang dipuja sebagai Hariharaputra.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระอัยยัปปา ผู้ทรงได้รับการสักการะในพระนามหริหรบุตร"
       },
       "keywords": {
-        "hi": [
-          "हरिहरपुत्र मंत्र",
-          "ॐ श्री हरिहरपुत्राय नमः",
-          "अय्यप्पा",
-          "हरिहरपुत्र",
-          "मंतर",
-          "मन्त्र",
-          "अय्यपा",
-          "अयप्पा"
-        ],
         "en": [
           "hariharaputra mantra",
           "om shri hariharaputraya namah",
@@ -54,6 +134,129 @@
           "aiyappa",
           "swamiye sharanam ayyappa",
           "om swamiye"
+        ],
+        "hi": [
+          "हरिहरपुत्र मंत्र",
+          "ॐ श्री हरिहरपुत्राय नमः",
+          "अय्यप्पा",
+          "हरिहरपुत्र",
+          "मंतर",
+          "मन्त्र",
+          "अय्यपा",
+          "अयप्पा"
+        ],
+        "sa": [
+          "हरिहरपुत्रमन्त्रः",
+          "ॐ श्रीहरिहरपुत्राय नमः",
+          "अय्यप्पा",
+          "हरिहरपुत्रः"
+        ],
+        "pa": [
+          "ਹਰਿਹਰਪੁੱਤਰ ਮੰਤਰ",
+          "ਓਮ ਸ਼੍ਰੀ ਹਰਿਹਰਪੁੱਤਰਾਏ ਨਮਹ",
+          "ਅਯੱਪਾ",
+          "ਹਰਿਹਰਪੁੱਤਰ"
+        ],
+        "gu": [
+          "હરિહરપુત્ર મંત્ર",
+          "ઓમ શ્રી હરિહરપુત્રાય નમઃ",
+          "અય્યપ્પા",
+          "હરિહરપુત્ર"
+        ],
+        "mr": [
+          "हरिहरपुत्र मंत्र",
+          "ॐ श्री हरिहरपुत्राय नमः",
+          "अय्यप्पा",
+          "हरिहरपुत्र"
+        ],
+        "bn": [
+          "হরিহরপুত্র মন্ত্র",
+          "ওঁ শ্রী হরিহরপুত্রায় নমঃ",
+          "অয়্যপ্পা",
+          "হরিহরপুত্র"
+        ],
+        "as": [
+          "হৰিহৰপুত্ৰ মন্ত্ৰ",
+          "ওঁ শ্ৰী হৰিহৰপুত্ৰায় নমঃ",
+          "অয়্যপ্পা",
+          "হৰিহৰপুত্ৰ"
+        ],
+        "ta": [
+          "ஹரிஹரபுத்ர மந்திரம்",
+          "ஓம் ஸ்ரீ ஹரிஹரபுத்ராய நமஹ",
+          "ஐயப்பன்",
+          "ஹரிஹரபுத்திரன்"
+        ],
+        "te": [
+          "హరిహరపుత్ర మంత్రం",
+          "ఓం శ్రీ హరిహరపుత్రాయ నమః",
+          "అయ్యప్ప",
+          "హరిహరపుత్ర"
+        ],
+        "kn": [
+          "ಹರಿಹರಪುತ್ರ ಮಂತ್ರ",
+          "ಓಂ ಶ್ರೀ ಹರಿಹರಪುತ್ರಾಯ ನಮಃ",
+          "ಅಯ್ಯಪ್ಪ",
+          "ಹರಿಹರಪುತ್ರ"
+        ],
+        "ml": [
+          "ഹരിഹരപുത്ര മന്ത്രം",
+          "ഓം ശ്രീ ഹരിഹരപുത്രായ നമഃ",
+          "അയ്യപ്പൻ",
+          "ഹരിഹരപുത്രൻ"
+        ],
+        "or": [
+          "ହରିହରପୁତ୍ର ମନ୍ତ୍ର",
+          "ଓଁ ଶ୍ରୀ ହରିହରପୁତ୍ରାୟ ନମଃ",
+          "ଅୟ୍ୟପ୍ପା",
+          "ହରିହରପୁତ୍ର"
+        ],
+        "ne": [
+          "हरिहरपुत्र मन्त्र",
+          "ॐ श्री हरिहरपुत्राय नमः",
+          "अय्यप्पा",
+          "हरिहरपुत्र"
+        ],
+        "fr": [
+          "mantra hariharaputra",
+          "om shri hariharaputraya namah",
+          "ayyappa",
+          "hariharaputra",
+          "swamiye sharanam ayyappa"
+        ],
+        "de": [
+          "hariharaputra mantra",
+          "om shri hariharaputraya namah",
+          "ayyappa",
+          "hariharaputra",
+          "swamiye sharanam ayyappa"
+        ],
+        "es": [
+          "mantra hariharaputra",
+          "om shri hariharaputraya namah",
+          "ayyappa",
+          "hariharaputra",
+          "swamiye sharanam ayyappa"
+        ],
+        "pt": [
+          "mantra hariharaputra",
+          "om shri hariharaputraya namah",
+          "ayyappa",
+          "hariharaputra",
+          "swamiye sharanam ayyappa"
+        ],
+        "id": [
+          "mantra hariharaputra",
+          "om shri hariharaputraya namah",
+          "ayyappa",
+          "hariharaputra",
+          "swamiye sharanam ayyappa"
+        ],
+        "th": [
+          "มนตราหริหรบุตร",
+          "โอม ศรี หริหรปุตตรายะ นะมะห์",
+          "พระอัยยัปปา",
+          "หริหรบุตร"
         ]
       },
       "audio": "hariharaputra_mantra.mp3"

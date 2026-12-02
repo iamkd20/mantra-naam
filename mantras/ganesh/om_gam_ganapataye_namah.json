@@ -4,26 +4,116 @@
   "category": "ganesh",
   "title": {
     "hi": "ॐ गं गणपतये नमः",
-    "en": "Om Gam Ganapataye Namah"
+    "en": "Om Gam Ganapataye Namah",
+    "sa": "ॐ गं गणपतये नमः",
+    "pa": "ॐ ਗੰ ਗਣਪਤਯੇ ਨਮਹ",
+    "gu": "ૐ ગં ગણપતયે નમઃ",
+    "mr": "ॐ गं गणपतये नमः",
+    "bn": "ॐ গং গণপতয়ে নমঃ",
+    "as": "ॐ গং গণপতয়ে নমঃ",
+    "ta": "ஓம் கம் கணபதயே நமஹ",
+    "te": "ఓం గం గణపతయే నమః",
+    "kn": "ಓಂ ಗಂ ಗಣಪತಯೇ ನಮಃ",
+    "ml": "ഓം ഗം ഗണപതയേ നമഃ",
+    "or": "ଓଁ ଗଂ ଗଣପତୟେ ନମଃ",
+    "ne": "ॐ गं गणपतये नमः",
+    "fr": "Om Gam Ganapataye Namah",
+    "de": "Om Gam Ganapataye Namah",
+    "es": "Om Gam Ganapataye Namah",
+    "pt": "Om Gam Ganapataye Namah",
+    "id": "Om Gam Ganapataye Namah",
+    "th": "โอม คัม คณปตะเย นะมะห์"
   },
   "mantras": [
     {
       "id": "om_gam_ganapataye_namah",
       "title": {
         "hi": "ॐ गं गणपतये नमः",
-        "en": "Om Gam Ganapataye Namah"
+        "en": "Om Gam Ganapataye Namah",
+        "sa": "ॐ गं गणपतये नमः",
+        "pa": "ॐ ਗੰ ਗਣਪਤਯੇ ਨਮਹ",
+        "gu": "ૐ ગં ગણપતયે નમઃ",
+        "mr": "ॐ गं गणपतये नमः",
+        "bn": "ॐ গং গণপতয়ে নমঃ",
+        "as": "ॐ গং গণপতয়ে নমঃ",
+        "ta": "ஓம் கம் கணபதயே நமஹ",
+        "te": "ఓం గం గణపతయే నమః",
+        "kn": "ಓಂ ಗಂ ಗಣಪತಯೇ ನಮಃ",
+        "ml": "ഓം ഗം ഗണപതയേ നമഃ",
+        "or": "ଓଁ ଗଂ ଗଣପତୟେ ନମଃ",
+        "ne": "ॐ गं गणपतये नमः",
+        "fr": "Om Gam Ganapataye Namah",
+        "de": "Om Gam Ganapataye Namah",
+        "es": "Om Gam Ganapataye Namah",
+        "pt": "Om Gam Ganapataye Namah",
+        "id": "Om Gam Ganapataye Namah",
+        "th": "โอม คัม คณปตะเย นะมะห์"
       },
       "mantra": {
         "hi": "ॐ गं गणपतये नमः॥",
-        "en": "Om Gaṁ Gaṇapataye Namaḥ"
+        "en": "Om Gaṁ Gaṇapataye Namaḥ",
+        "sa": "ॐ गं गणपतये नमः॥",
+        "pa": "ॐ ਗਂ ਗਣਪਤਯੇ ਨਮਹ॥",
+        "gu": "ૐ ગં ગણપતયે નમઃ॥",
+        "mr": "ॐ गं गणपतये नमः॥",
+        "bn": "ॐ গং গণপতযে নমঃ॥",
+        "as": "ॐ গং গণপতযে নমঃ॥",
+        "ta": "ஓம் கம் கணபதயே நமஃ..",
+        "te": "ఓం గం గణపతయే నమః॥",
+        "kn": "ಓಂ ಗಂ ಗಣಪತಯೇ ನಮಃ॥",
+        "ml": "ഓം ഗം ഗണപതയേ നമഃ॥",
+        "or": "ଓଁ ଗଂ ଗଣପତଯେ ନମଃ॥",
+        "ne": "ॐ गं गणपतये नमः॥",
+        "fr": "Om Gaṁ Gaṇapataye Namaḥ",
+        "de": "Om Gaṁ Gaṇapataye Namaḥ",
+        "es": "Om Gaṁ Gaṇapataye Namaḥ",
+        "pt": "Om Gaṁ Gaṇapataye Namaḥ",
+        "id": "Om Gaṁ Gaṇapataye Namaḥ",
+        "th": "Om Gaṁ Gaṇapataye Namaḥ"
       },
       "description": {
         "hi": "भगवान गणपति का सर्वाधिक लोकप्रिय मूल मंत्र।",
-        "en": "The most popular and widely chanted mantra of Lord Ganesha."
+        "en": "The most popular and widely chanted mantra of Lord Ganesha.",
+        "sa": "भगवतः गणपतेः सर्वाधिकलोकप्रियः मूलमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਗਣਪਤੀ ਦਾ ਸਭ ਤੋਂ ਵੱਧ ਪ੍ਰਸਿੱਧ ਮੂਲ ਮੰਤਰ।",
+        "gu": "ભગવાન ગણપતિનો સૌથી વધુ લોકપ્રિય મૂળ મંત્ર.",
+        "mr": "भगवान गणपतीचा सर्वाधिक लोकप्रिय मूळ मंत्र.",
+        "bn": "ভগবান গণপতির সর্বাধিক জনপ্রিয় মূল মন্ত্র।",
+        "as": "ভগৱান গণপতিৰ সৰ্বাধিক জনপ্ৰিয় মূল মন্ত্ৰ।",
+        "ta": "விநாயகப் பெருமானின் மிகவும் புகழ்பெற்ற மற்றும் பரவலாக ஜபிக்கப்படும் மூல மந்திரம்.",
+        "te": "గణేశుడి అత్యంత ప్రజాదరణ పొందిన మరియు విస్తృతంగా జపించే మూల మంత్రం.",
+        "kn": "ಭಗವಾನ್ ಗಣೇಶನ ಅತ್ಯಂತ ಜನಪ್ರಿಯ ಮತ್ತು ವ್ಯಾಪಕವಾಗಿ ಜಪಿಸುವ ಮೂಲ ಮಂತ್ರ.",
+        "ml": "ഗണപതി ഭഗവാന്റെ ഏറ്റവും ജനപ്രിയവും വ്യാപകമായി ജപിക്കപ്പെടുന്നതുമായ മൂലമന്ത്രം.",
+        "or": "ଭଗବାନ ଗଣପତିଙ୍କ ସର୍ବାଧିକ ଲୋକପ୍ରିୟ ମୂଳ ମନ୍ତ୍ର।",
+        "ne": "भगवान् गणपतिको सर्वाधिक लोकप्रिय मूल मन्त्र।",
+        "fr": "Le mantra le plus populaire et le plus largement récité du Seigneur Ganesh.",
+        "de": "Das beliebteste und am weitesten verbreitete Mantra des Herrn Ganesha.",
+        "es": "El mantra más popular y ampliamente recitado del Señor Ganesha.",
+        "pt": "O mantra mais popular e amplamente recitado do Senhor Ganesha.",
+        "id": "Mantra Dewa Ganesha yang paling populer dan paling luas dilafalkan.",
+        "th": "มูลมนต์ของพระพิฆเนศที่ได้รับความนิยมและสวดภาวนากันอย่างแพร่หลายที่สุด"
       },
       "meaning": {
         "hi": "मैं भगवान गणपति को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Ganapati."
+        "en": "I bow to Lord Ganapati.",
+        "sa": "अहं भगवन्तं गणपतिं प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਗਣਪਤੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન ગણપતિને પ્રણામ કરું છું.",
+        "mr": "मी भगवान गणपतीला वंदन करतो.",
+        "bn": "আমি ভগবান গণপতিকে প্রণাম করি।",
+        "as": "মই ভগৱান গণপতিক প্ৰণাম জনাইছোঁ।",
+        "ta": "கணபதி பெருமானை நான் வணங்குகிறேன்.",
+        "te": "భగవాన్ గణపతికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಭಗವಾನ್ ಗಣಪತಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഭഗവാൻ ഗണപതിയെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ଗଣପତିଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् गणपतिलाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant le Seigneur Ganapati.",
+        "de": "Ich verneige mich vor Herrn Ganapati.",
+        "es": "Me inclino ante el Señor Ganapati.",
+        "pt": "Eu me inclino diante do Senhor Ganapati.",
+        "id": "Aku bersujud kepada Tuhan Ganapati.",
+        "th": "ข้าพเจ้าขอน้อมสักการะแด่องค์พระคณปติ"
       },
       "keywords": {
         "hi": [
@@ -41,6 +131,97 @@
           "gnesh",
           "ganpati",
           "ganeshji"
+        ],
+        "sa": [
+          "गं गणपतये",
+          "गणपतिः",
+          "गणेशः",
+          "मूलमन्त्रः"
+        ],
+        "pa": [
+          "ਗੰ ਗਣਪਤਯੇ",
+          "ਗਣਪਤੀ",
+          "ਗਣੇਸ਼"
+        ],
+        "gu": [
+          "ગં ગણપતયે",
+          "ગણપતિ",
+          "ગણેશ"
+        ],
+        "mr": [
+          "गं गणपतये",
+          "गणपती",
+          "गणेश"
+        ],
+        "bn": [
+          "গং গণপতয়ে",
+          "গণপতি",
+          "গণেশ"
+        ],
+        "as": [
+          "গং গণপতয়ে",
+          "গণপতি",
+          "গণেশ"
+        ],
+        "ta": [
+          "கம் கணபதயே",
+          "கணபதி",
+          "விநாயகர்"
+        ],
+        "te": [
+          "గం గణపతయే",
+          "గణపతి",
+          "గణేశుడు"
+        ],
+        "kn": [
+          "ಗಂ ಗಣಪತಯೇ",
+          "ಗಣಪತಿ",
+          "ಗಣೇಶ"
+        ],
+        "ml": [
+          "ഗം ഗണപതയേ",
+          "ഗണപതി",
+          "ഗണേശൻ"
+        ],
+        "or": [
+          "ଗଂ ଗଣପତୟେ",
+          "ଗଣପତି",
+          "ଗଣେଶ"
+        ],
+        "ne": [
+          "गं गणपतये",
+          "गणपति",
+          "गणेश"
+        ],
+        "fr": [
+          "gam ganapataye",
+          "ganapati",
+          "ganesh"
+        ],
+        "de": [
+          "gam ganapataye",
+          "ganapati",
+          "ganesha"
+        ],
+        "es": [
+          "gam ganapataye",
+          "ganapati",
+          "ganesha"
+        ],
+        "pt": [
+          "gam ganapataye",
+          "ganapati",
+          "ganesha"
+        ],
+        "id": [
+          "gam ganapataye",
+          "ganapati",
+          "ganesha"
+        ],
+        "th": [
+          "คัม คณปตะเย",
+          "คณปติ",
+          "พระพิฆเนศ"
         ]
       },
       "audio": ""

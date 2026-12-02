@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "ॐ रुद्राय नमः",
-    "en": "Om Rudraya Namah"
+    "en": "Om Rudraya Namah",
+    "sa": "ॐ रुद्राय नमः",
+    "pa": "ॐ ਰੁਦ੍ਰਾਯ ਨਮਃ",
+    "gu": "ૐ રુદ્રાય નમઃ",
+    "mr": "ॐ रुद्राय नमः",
+    "bn": "ওম্ রুদ্রায় নমঃ",
+    "as": "ওঁ ৰুদ্ৰায় নমঃ",
+    "ta": "ஓம் ருத்ராய நமஹ",
+    "te": "ఓం రుద్రాయ నమః",
+    "kn": "ಓಂ ರುದ್ರಾಯ ನಮಃ",
+    "ml": "ഓം രുദ്രായ നമഃ",
+    "or": "ଓଁ ରୁଦ୍ରାୟ ନମଃ",
+    "ne": "ॐ रुद्राय नमः",
+    "fr": "Om Rudraya Namah",
+    "de": "Om Rudraya Namah",
+    "es": "Om Rudraya Namah",
+    "pt": "Om Rudraya Namah",
+    "id": "Om Rudraya Namah",
+    "th": "โอม รุทรายะ นะมะห์"
   },
   "mantras": [
     {
       "id": "om_rudraya_namah",
       "title": {
         "hi": "ॐ रुद्राय नमः",
-        "en": "Om Rudraya Namah"
+        "en": "Om Rudraya Namah",
+        "sa": "ॐ रुद्राय नमः",
+        "pa": "ॐ ਰੁਦ੍ਰਾਯ ਨਮਃ",
+        "gu": "ૐ રુદ્રાય નમઃ",
+        "mr": "ॐ रुद्राय नमः",
+        "bn": "ওম্ রুদ্রায় নমঃ",
+        "as": "ওঁ ৰুদ্ৰায় নমঃ",
+        "ta": "ஓம் ருத்ராய நமஹ",
+        "te": "ఓం రుద్రాయ నమః",
+        "kn": "ಓಂ ರುದ್ರಾಯ ನಮಃ",
+        "ml": "ഓം രുദ്രായ നമഃ",
+        "or": "ଓଁ ରୁଦ୍ରାୟ ନମଃ",
+        "ne": "ॐ रुद्राय नमः",
+        "fr": "Om Rudraya Namah",
+        "de": "Om Rudraya Namah",
+        "es": "Om Rudraya Namah",
+        "pt": "Om Rudraya Namah",
+        "id": "Om Rudraya Namah",
+        "th": "โอม รุทรายะ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ रुद्राय नमः ॥",
-        "en": "Om Rudraya Namah."
+        "en": "Om Rudraya Namah.",
+        "sa": "ॐ रुद्राय नमः ॥",
+        "pa": "ॐ ਰੁਦ੍ਰਾਯ ਨਮਹ ॥",
+        "gu": "ૐ રુદ્રાય નમઃ ॥",
+        "mr": "ॐ रुद्राय नमः ॥",
+        "bn": "ॐ রুদ্রায নমঃ ॥",
+        "as": "ॐ ৰুদ্ৰায নমঃ ॥",
+        "ta": "ஓம் ருத்ராய நமஃ ..",
+        "te": "ఓం రుద్రాయ నమః ॥",
+        "kn": "ಓಂ ರುದ್ರಾಯ ನಮಃ ॥",
+        "ml": "ഓം രുദ്രായ നമഃ ॥",
+        "or": "ଓଁ ରୁଦ୍ରାଯ ନମଃ ॥",
+        "ne": "ॐ रुद्राय नमः ॥",
+        "fr": "Om Rudraya Namah.",
+        "de": "Om Rudraya Namah.",
+        "es": "Om Rudraya Namah.",
+        "pt": "Om Rudraya Namah.",
+        "id": "Om Rudraya Namah.",
+        "th": "Om Rudraya Namah."
       },
       "description": {
         "hi": "भगवान शिव के रुद्र स्वरूप को नमन करने का मंत्र।",
-        "en": "Mantra to bow to the Rudra form of Lord Shiva."
+        "en": "Mantra to bow to the Rudra form of Lord Shiva.",
+        "sa": "भगवतः शिवस्य रुद्रस्वरूपाय नमस्कारमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਰੁਦਰ ਸਰੂਪ ਨੂੰ ਨਮਨ ਕਰਨ ਦਾ ਮੰਤਰ।",
+        "gu": "ભગવાન શિવના રુદ્ર સ્વરૂપને નમન કરવાનો મંત્ર.",
+        "mr": "भगवान शिवाच्या रुद्र स्वरूपाला वंदन करण्याचा मंत्र.",
+        "bn": "ভগবান শিবের রুদ্র রূপকে প্রণাম করার মন্ত্র।",
+        "as": "ভগৱান শিৱৰ ৰুদ্ৰ স্বৰূপক প্ৰণাম কৰাৰ মন্ত্ৰ।",
+        "ta": "சிவபெருமானின் ருத்ர வடிவத்தை வணங்கும் மந்திரம்.",
+        "te": "శివుని రుద్ర రూపానికి నమస్కరించే మంత్రం.",
+        "kn": "ಶಿವನ ರುದ್ರ ರೂಪಕ್ಕೆ ನಮಸ್ಕರಿಸುವ ಮಂತ್ರ.",
+        "ml": "ശിവന്റെ രുദ്രരൂപത്തെ വന്ദിക്കുന്ന മന്ത്രം.",
+        "or": "ଭଗବାନ ଶିବଙ୍କ ରୁଦ୍ର ସ୍ୱରୂପଙ୍କୁ ପ୍ରଣାମ କରିବାର ମନ୍ତ୍ର।",
+        "ne": "भगवान् शिवको रुद्र स्वरूपलाई नमन गर्ने मन्त्र।",
+        "fr": "Mantra pour s'incliner devant la forme Rudra du Seigneur Shiva.",
+        "de": "Mantra zur Verehrung der Rudra-Gestalt des Herrn Shiva.",
+        "es": "Mantra para inclinarse ante la forma Rudra del Señor Shiva.",
+        "pt": "Mantra para curvar-se diante da forma Rudra do Senhor Shiva.",
+        "id": "Mantra untuk bersujud kepada wujud Rudra dari Dewa Siwa.",
+        "th": "มนต์สำหรับน้อมสักการะพระศิวะในปางพระรุทระ"
       },
       "meaning": {
         "hi": "रुद्र को नमन।",
-        "en": "Salutations to Rudra."
+        "en": "Salutations to Rudra.",
+        "sa": "रुद्राय नमः।",
+        "pa": "ਰੁਦਰ ਨੂੰ ਨਮਨ।",
+        "gu": "રુદ્રને નમન.",
+        "mr": "रुद्राला वंदन.",
+        "bn": "রুদ্রকে প্রণাম।",
+        "as": "ৰুদ্ৰক প্ৰণাম।",
+        "ta": "ருத்ரருக்கு வணக்கம்.",
+        "te": "రుద్రునికి నమస్కారాలు.",
+        "kn": "ರುದ್ರರಿಗೆ ನಮನಗಳು.",
+        "ml": "രുദ്രന് നമസ്കാരം.",
+        "or": "ରୁଦ୍ରଙ୍କୁ ନମସ୍କାର।",
+        "ne": "रुद्रलाई नमन।",
+        "fr": "Salutations à Rudra.",
+        "de": "Ehrerbietung an Rudra.",
+        "es": "Saludos a Rudra.",
+        "pt": "Saudações a Rudra.",
+        "id": "Sembah sujud kepada Rudra.",
+        "th": "ขอนอบน้อมแด่พระรุทระ"
       },
       "keywords": {
         "hi": [
@@ -43,6 +133,132 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "ॐ रुद्राय नमः",
+          "रुद्रः",
+          "शिवः",
+          "शिवमन्त्रः",
+          "महादेवः"
+        ],
+        "pa": [
+          "ॐ ਰੁਦ੍ਰਾਯ ਨਮਃ",
+          "ਰੁਦਰ",
+          "ਸ਼ਿਵ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ"
+        ],
+        "gu": [
+          "ૐ રુદ્રાય નમઃ",
+          "રુદ્ર",
+          "શિવ",
+          "શિવ મંત્ર",
+          "મહાદેવ"
+        ],
+        "mr": [
+          "ॐ रुद्राय नमः",
+          "रुद्र",
+          "शिव",
+          "शिव मंत्र",
+          "महादेव"
+        ],
+        "bn": [
+          "ওম্ রুদ্রায় নমঃ",
+          "রুদ্র",
+          "শিব",
+          "শিব মন্ত্র",
+          "মহাদেব"
+        ],
+        "as": [
+          "ওঁ ৰুদ্ৰায় নমঃ",
+          "ৰুদ্ৰ",
+          "শিৱ",
+          "শিৱ মন্ত্ৰ",
+          "মহাদেৱ"
+        ],
+        "ta": [
+          "ஓம் ருத்ராய நமஹ",
+          "ருத்ரர்",
+          "சிவன்",
+          "சிவ மந்திரம்",
+          "மகாதேவன்"
+        ],
+        "te": [
+          "ఓం రుద్రాయ నమః",
+          "రుద్ర",
+          "శివుడు",
+          "శివ మంత్రం",
+          "మహాదేవ"
+        ],
+        "kn": [
+          "ಓಂ ರುದ್ರಾಯ ನಮಃ",
+          "ರುದ್ರ",
+          "ಶಿವ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಮಹಾದೇವ"
+        ],
+        "ml": [
+          "ഓം രുദ്രായ നമഃ",
+          "രുദ്രൻ",
+          "ശിവൻ",
+          "ശിവ മന്ത്രം",
+          "മഹാദേവൻ"
+        ],
+        "or": [
+          "ଓଁ ରୁଦ୍ରାୟ ନମଃ",
+          "ରୁଦ୍ର",
+          "ଶିବ",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ମହାଦେବ"
+        ],
+        "ne": [
+          "ॐ रुद्राय नमः",
+          "रुद्र",
+          "शिव",
+          "शिव मन्त्र",
+          "महादेव"
+        ],
+        "fr": [
+          "om rudraya namah",
+          "rudra",
+          "shiva",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "de": [
+          "om rudraya namah",
+          "rudra",
+          "shiva",
+          "shiva mantra",
+          "mahadev"
+        ],
+        "es": [
+          "om rudraya namah",
+          "rudra",
+          "shiva",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "pt": [
+          "om rudraya namah",
+          "rudra",
+          "shiva",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "id": [
+          "om rudraya namah",
+          "rudra",
+          "siwa",
+          "mantra siwa",
+          "mahadewa"
+        ],
+        "th": [
+          "โอม รุทรายะ นะมะห์",
+          "พระรุทระ",
+          "พระศิวะ",
+          "มนต์พระศิวะ",
+          "มหาเทพ"
         ]
       },
       "audio": "om_rudraya_namah.mp3"

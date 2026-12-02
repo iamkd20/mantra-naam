@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "ॐ हौं नमः शिवाय",
-    "en": "Om Haum Namah Shivaya"
+    "en": "Om Haum Namah Shivaya",
+    "sa": "ॐ हौं नमः शिवाय",
+    "pa": "ॐ ਹੌਂ ਨਮਃ ਸ਼ਿਵਾਯ",
+    "gu": "ૐ હૌં નમઃ શિવાય",
+    "mr": "ॐ हौं नमः शिवाय",
+    "bn": "ওম্ হৌঁ নমঃ শিবায়",
+    "as": "ওঁ হৌঁ নমঃ শিৱায়",
+    "ta": "ஓம் ஹௌம் நமஹ சிவாய",
+    "te": "ఓం హౌం నమః శివాయ",
+    "kn": "ಓಂ ಹೌಂ ನಮಃ ಶಿವಾಯ",
+    "ml": "ഓം ഹൗം നമഃ ശിവായ",
+    "or": "ଓଁ ହୌଂ ନମଃ ଶିବାୟ",
+    "ne": "ॐ हौं नमः शिवाय",
+    "fr": "Om Haum Namah Shivaya",
+    "de": "Om Haum Namah Shivaya",
+    "es": "Om Haum Namah Shivaya",
+    "pt": "Om Haum Namah Shivaya",
+    "id": "Om Haum Namah Shivaya",
+    "th": "โอม เฮาม์ นะมะห์ ศิวายะ"
   },
   "mantras": [
     {
       "id": "om_haum_namah_shivaya",
       "title": {
         "hi": "ॐ हौं नमः शिवाय",
-        "en": "Om Haum Namah Shivaya"
+        "en": "Om Haum Namah Shivaya",
+        "sa": "ॐ हौं नमः शिवाय",
+        "pa": "ॐ ਹੌਂ ਨਮਃ ਸ਼ਿਵਾਯ",
+        "gu": "ૐ હૌં નમઃ શિવાય",
+        "mr": "ॐ हौं नमः शिवाय",
+        "bn": "ওম্ হৌঁ নমঃ শিবায়",
+        "as": "ওঁ হৌঁ নমঃ শিৱায়",
+        "ta": "ஓம் ஹௌம் நமஹ சிவாய",
+        "te": "ఓం హౌం నమః శివాయ",
+        "kn": "ಓಂ ಹೌಂ ನಮಃ ಶಿವಾಯ",
+        "ml": "ഓം ഹൗം നമഃ ശിവായ",
+        "or": "ଓଁ ହୌଂ ନମଃ ଶିବାୟ",
+        "ne": "ॐ हौं नमः शिवाय",
+        "fr": "Om Haum Namah Shivaya",
+        "de": "Om Haum Namah Shivaya",
+        "es": "Om Haum Namah Shivaya",
+        "pt": "Om Haum Namah Shivaya",
+        "id": "Om Haum Namah Shivaya",
+        "th": "โอม เฮาม์ นะมะห์ ศิวายะ"
       },
       "mantra": {
         "hi": "ॐ हौं नमः शिवाय ॥",
-        "en": "Om Haum Namah Shivaya."
+        "en": "Om Haum Namah Shivaya.",
+        "sa": "ॐ हौं नमः शिवाय ॥",
+        "pa": "ॐ ਹੌਂ ਨਮਹ ਸ਼ਿਵਾਯ ॥",
+        "gu": "ૐ હૌં નમઃ શિવાય ॥",
+        "mr": "ॐ हौं नमः शिवाय ॥",
+        "bn": "ॐ হৌং নমঃ শিবায ॥",
+        "as": "ॐ হৌং নমঃ শিৱায ॥",
+        "ta": "ஓம் ஹௌம் நமஃ ஶிவாய ..",
+        "te": "ఓం హౌం నమః శివాయ ॥",
+        "kn": "ಓಂ ಹೌಂ ನಮಃ ಶಿವಾಯ ॥",
+        "ml": "ഓം ഹൌം നമഃ ശിവായ ॥",
+        "or": "ଓଁ ହୌଂ ନମଃ ଶିବାଯ ॥",
+        "ne": "ॐ हौं नमः शिवाय ॥",
+        "fr": "Om Haum Namah Shivaya.",
+        "de": "Om Haum Namah Shivaya.",
+        "es": "Om Haum Namah Shivaya.",
+        "pt": "Om Haum Namah Shivaya.",
+        "id": "Om Haum Namah Shivaya.",
+        "th": "Om Haum Namah Shivaya."
       },
       "description": {
         "hi": "यह भगवान शिव का एक शक्तिशाली बीज मंत्र युक्त जप है।",
-        "en": "A powerful Shiva mantra containing the Haum beej."
+        "en": "A powerful Shiva mantra containing the Haum beej.",
+        "sa": "अयं हौं बीजमन्त्रयुक्तः भगवतः शिवस्य शक्तिशाली मन्त्रः अस्ति।",
+        "pa": "ਇਹ 'ਹੌਂ' ਬੀਜ ਮੰਤਰ ਯੁਕਤ ਭਗਵਾਨ ਸ਼ਿਵ ਦਾ ਇੱਕ ਸ਼ਕਤੀਸ਼ਾਲੀ ਮੰਤਰ ਹੈ।",
+        "gu": "આ 'હૌં' બીજ મંત્ર સહિત ભગવાન શિવનો એક શક્તિશાળી મંત્ર છે.",
+        "mr": "हा 'हौं' बीजमंत्र असलेला भगवान शिवाचा एक शक्तिशाली मंत्र आहे.",
+        "bn": "এটি 'হৌঁ' বীজযুক্ত ভগবান শিবের একটি শক্তিশালী মন্ত্র।",
+        "as": "এইটো 'হৌঁ' বীজ মন্ত্ৰযুক্ত ভগৱান শিৱৰ এটা শক্তিশালী মন্ত্ৰ।",
+        "ta": "இது 'ஹௌம்' பீஜ மந்திரத்தைக் கொண்ட சிவபெருமானின் சக்திவாய்ந்த மந்திரமாகும்.",
+        "te": "ఇది 'హౌం' బీజాక్షరంతో కూడిన శక్తివంతమైన శివ మంత్రం.",
+        "kn": "ಇದು 'ಹೌಂ' ಬೀಜಾಕ್ಷರವನ್ನು ಒಳಗೊಂಡಿರುವ ಶಕ್ತಿಶಾಲಿ ಶಿವ ಮಂತ್ರವಾಗಿದೆ.",
+        "ml": "ഇത് 'ഹൗം' ബീജമന്ത്രം അടങ്ങിയ ശക്തമായ ശിവമന്ത്രമാണ്.",
+        "or": "ଏହା 'ହୌଂ' ବୀଜମନ୍ତ୍ର ଯୁକ୍ତ ଭଗବାନ ଶିବଙ୍କର ଏକ ଶକ୍ତିଶାଳୀ ମନ୍ତ୍ର।",
+        "ne": "यो 'हौं' बीजमन्त्र युक्त भगवान् शिवको एक शक्तिशाली मन्त्र हो।",
+        "fr": "Un puissant mantra de Shiva contenant la syllabe germe (beej) Haum.",
+        "de": "Ein kraftvolles Shiva-Mantra mit dem Keimlaut (Beej) Haum.",
+        "es": "Un poderoso mantra de Shiva que contiene la sílaba semilla (beej) Haum.",
+        "pt": "Um poderoso mantra de Shiva que contém a sílaba-semente (beej) Haum.",
+        "id": "Mantra Siwa yang kuat dan mengandung aksara benih (beej) Haum.",
+        "th": "มนต์พระศิวะอันทรงพลังที่ประกอบด้วยพีชมนต์ 'เฮาม์'"
       },
       "meaning": {
         "hi": "शिव को नमन।",
-        "en": "Salutations to Shiva."
+        "en": "Salutations to Shiva.",
+        "sa": "शिवाय नमः।",
+        "pa": "ਸ਼ਿਵ ਨੂੰ ਨਮਨ।",
+        "gu": "શિવને નમન.",
+        "mr": "शिवाला वंदन.",
+        "bn": "শিবকে প্রণাম।",
+        "as": "শিৱক প্ৰণাম।",
+        "ta": "சிவபெருமானுக்கு வணக்கம்.",
+        "te": "శివునికి నమస్కారాలు.",
+        "kn": "ಶಿವನಿಗೆ ನಮನಗಳು.",
+        "ml": "ശിവന് നമസ്കാരം.",
+        "or": "ଶିବଙ୍କୁ ନମସ୍କାର।",
+        "ne": "शिवलाई नमन।",
+        "fr": "Salutations à Shiva.",
+        "de": "Ehrerbietung an Shiva.",
+        "es": "Saludos a Shiva.",
+        "pt": "Saudações a Shiva.",
+        "id": "Sembah sujud kepada Siwa.",
+        "th": "ขอนอบน้อมแด่พระศิวะ"
       },
       "keywords": {
         "hi": [
@@ -43,6 +133,132 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "ॐ हौं नमः शिवाय",
+          "हौं बीजमन्त्रः",
+          "शिवः",
+          "शिवमन्त्रः",
+          "महादेवः"
+        ],
+        "pa": [
+          "ॐ ਹੌਂ ਨਮਃ ਸ਼ਿਵਾਯ",
+          "ਹੌਂ ਬੀਜ ਮੰਤਰ",
+          "ਸ਼ਿਵ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ"
+        ],
+        "gu": [
+          "ૐ હૌં નમઃ શિવાય",
+          "હૌં બીજ મંત્ર",
+          "શિવ",
+          "શિવ મંત્ર",
+          "મહાદેવ"
+        ],
+        "mr": [
+          "ॐ हौं नमः शिवाय",
+          "हौं बीज मंत्र",
+          "शिव",
+          "शिव मंत्र",
+          "महादेव"
+        ],
+        "bn": [
+          "ওম্ হৌঁ নমঃ শিবায়",
+          "হৌঁ বীজ মন্ত্র",
+          "শিব",
+          "শিব মন্ত্র",
+          "মহাদেব"
+        ],
+        "as": [
+          "ওঁ হৌঁ নমঃ শিৱায়",
+          "হৌঁ বীজ মন্ত্ৰ",
+          "শিৱ",
+          "শিৱ মন্ত্ৰ",
+          "মহাদেৱ"
+        ],
+        "ta": [
+          "ஓம் ஹௌம் நமஹ சிவாய",
+          "ஹௌம் பீஜ மந்திரம்",
+          "சிவன்",
+          "சிவ மந்திரம்",
+          "மகாதேவன்"
+        ],
+        "te": [
+          "ఓం హౌం నమః శివాయ",
+          "హౌం బీజ మంత్రం",
+          "శివ",
+          "శివ మంత్రం",
+          "మహాదేవ"
+        ],
+        "kn": [
+          "ಓಂ ಹೌಂ ನಮಃ ಶಿವಾಯ",
+          "ಹೌಂ ಬೀಜ ಮಂತ್ರ",
+          "ಶಿವ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಮಹಾದೇವ"
+        ],
+        "ml": [
+          "ഓം ഹൗം നമഃ ശിവായ",
+          "ഹൗം ബീജ മന്ത്രം",
+          "ശിവൻ",
+          "ശിവ മന്ത്രം",
+          "മഹാദേവൻ"
+        ],
+        "or": [
+          "ଓଁ ହୌଂ ନମଃ ଶିବାୟ",
+          "ହୌଂ ବୀଜ ମନ୍ତ୍ର",
+          "ଶିବ",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ମହାଦେବ"
+        ],
+        "ne": [
+          "ॐ हौं नमः शिवाय",
+          "हौं बीज मन्त्र",
+          "शिव",
+          "शिव मन्त्र",
+          "महादेव"
+        ],
+        "fr": [
+          "om haum namah shivaya",
+          "haum beej",
+          "shiva",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "de": [
+          "om haum namah shivaya",
+          "haum beej",
+          "shiva",
+          "shiva mantra",
+          "mahadev"
+        ],
+        "es": [
+          "om haum namah shivaya",
+          "haum beej",
+          "shiva",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "pt": [
+          "om haum namah shivaya",
+          "haum beej",
+          "shiva",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "id": [
+          "om haum namah shivaya",
+          "haum beej",
+          "siwa",
+          "mantra siwa",
+          "mahadewa"
+        ],
+        "th": [
+          "โอม เฮาม์ นะมะห์ ศิวายะ",
+          "พีชมนต์เฮาม์",
+          "พระศิวะ",
+          "มนต์พระศิวะ",
+          "มหาเทพ"
         ]
       },
       "audio": "om_haum_namah_shivaya.mp3"

@@ -4,26 +4,116 @@
   "category": "shani_deva",
   "title": {
     "hi": "शनि गायत्री",
-    "en": "Shani Gayatri"
+    "en": "Shani Gayatri",
+    "sa": "शनिगायत्री",
+    "pa": "ਸ਼ਨੀ ਗਾਇਤਰੀ",
+    "gu": "શનિ ગાયત્રી",
+    "mr": "शनि गायत्री",
+    "bn": "শনি গায়ত্রী",
+    "as": "শনি গায়ত্ৰী",
+    "ta": "சனி காயத்ரி",
+    "te": "శని గాయత్రి",
+    "kn": "ಶನಿ ಗಾಯತ್ರಿ",
+    "ml": "ശനി ഗായത്രി",
+    "or": "ଶନି ଗାୟତ୍ରୀ",
+    "ne": "शनि गायत्री",
+    "fr": "Shani Gayatri",
+    "de": "Shani Gayatri",
+    "es": "Shani Gayatri",
+    "pt": "Shani Gayatri",
+    "id": "Shani Gayatri",
+    "th": "ศนิ คายตรี"
   },
   "mantras": [
     {
       "id": "shani_gayatri",
       "title": {
         "hi": "शनि गायत्री",
-        "en": "Shani Gayatri"
+        "en": "Shani Gayatri",
+        "sa": "शनिगायत्री",
+        "pa": "ਸ਼ਨੀ ਗਾਇਤਰੀ",
+        "gu": "શનિ ગાયત્રી",
+        "mr": "शनि गायत्री",
+        "bn": "শনি গায়ত্রী",
+        "as": "শনি গায়ত্ৰী",
+        "ta": "சனி காயத்ரி",
+        "te": "శని గాయత్రి",
+        "kn": "ಶನಿ ಗಾಯತ್ರಿ",
+        "ml": "ശനി ഗായത്രി",
+        "or": "ଶନି ଗାୟତ୍ରୀ",
+        "ne": "शनि गायत्री",
+        "fr": "Shani Gayatri",
+        "de": "Shani Gayatri",
+        "es": "Shani Gayatri",
+        "pt": "Shani Gayatri",
+        "id": "Shani Gayatri",
+        "th": "ศนิ คายตรี"
       },
       "mantra": {
         "hi": "ॐ काकध्वजाय विद्महे खड्गहस्ताय धीमहि। तन्नः मन्दः प्रचोदयात्॥",
-        "en": "Om Kākadhvajāya Vidmahe Khaḍgahastāya Dhīmahi Tanno Mandaḥ Pracodayāt"
+        "en": "Om Kākadhvajāya Vidmahe Khaḍgahastāya Dhīmahi Tanno Mandaḥ Pracodayāt",
+        "sa": "ॐ काकध्वजाय विद्महे खड्गहस्ताय धीमहि। तन्नः मन्दः प्रचोदयात्॥",
+        "pa": "ॐ ਕਾਕਧ੍ਵਜਾਯ ਵਿਦ੍ਮਹੇ ਖਡ੍ਗਹਸ੍ਤਾਯ ਧੀਮਹਿ। ਤਨ੍ਨਹ ਮਨ੍ਦਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ કાકધ્વજાય વિદ્મહે ખડ્ગહસ્તાય ધીમહિ। તન્નઃ મન્દઃ પ્રચોદયાત્॥",
+        "mr": "ॐ काकध्वजाय विद्महे खड्गहस्ताय धीमहि। तन्नः मन्दः प्रचोदयात्॥",
+        "bn": "ॐ কাকধ্বজায বিদ্মহে খড্গহস্তায ধীমহি। তন্নঃ মন্দঃ প্রচোদযাত্॥",
+        "as": "ॐ কাকধ্ৱজায ৱিদ্মহে খড্গহস্তায ধীমহি। তন্নঃ মন্দঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் காகத்வஜாய வித்மஹே கட்கஹஸ்தாய தீமஹி. தந்நஃ மந்தஃ ப்ரசோதயாத்..",
+        "te": "ఓం కాకధ్వజాయ విద్మహే ఖడ్గహస్తాయ ధీమహి। తన్నః మన్దః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಕಾಕಧ್ವಜಾಯ ವಿದ್ಮಹೇ ಖಡ್ಗಹಸ್ತಾಯ ಧೀಮಹಿ। ತನ್ನಃ ಮನ್ದಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം കാകധ്വജായ വിദ്മഹേ ഖഡ്ഗഹസ്തായ ധീമഹി। തന്നഃ മന്ദഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ କାକଧ୍ବଜାଯ ବିଦ୍ମହେ ଖଡ୍ଗହସ୍ତାଯ ଧୀମହି। ତନ୍ନଃ ମନ୍ଦଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ काकध्वजाय विद्महे खड्गहस्ताय धीमहि। तन्नः मन्दः प्रचोदयात्॥",
+        "fr": "Om Kākadhvajāya Vidmahe Khaḍgahastāya Dhīmahi Tanno Mandaḥ Pracodayāt",
+        "de": "Om Kākadhvajāya Vidmahe Khaḍgahastāya Dhīmahi Tanno Mandaḥ Pracodayāt",
+        "es": "Om Kākadhvajāya Vidmahe Khaḍgahastāya Dhīmahi Tanno Mandaḥ Pracodayāt",
+        "pt": "Om Kākadhvajāya Vidmahe Khaḍgahastāya Dhīmahi Tanno Mandaḥ Pracodayāt",
+        "id": "Om Kākadhvajāya Vidmahe Khaḍgahastāya Dhīmahi Tanno Mandaḥ Pracodayāt",
+        "th": "Om Kākadhvajāya Vidmahe Khaḍgahastāya Dhīmahi Tanno Mandaḥ Pracodayāt"
       },
       "description": {
         "hi": "भगवान शनिदेव की कृपा, धैर्य एवं सद्बुद्धि के लिए प्रसिद्ध गायत्री मंत्र।",
-        "en": "A Gayatri mantra invoking Lord Shani for wisdom, patience, and divine grace."
+        "en": "A Gayatri mantra invoking Lord Shani for wisdom, patience, and divine grace.",
+        "sa": "भगवतः शनिदेवस्य कृपां धैर्यं सद्बुद्धिं च प्राप्तुं प्रसिद्धः गायत्रीमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਸ਼ਨੀਦੇਵ ਦੀ ਕਿਰਪਾ, ਧੀਰਜ ਅਤੇ ਸਦਬੁੱਧੀ ਲਈ ਪ੍ਰਸਿੱਧ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "ભગવાન શનિદેવની કૃપા, ધૈર્ય અને સદ્બુદ્ધિ માટે પ્રસિદ્ધ ગાયત્રી મંત્ર.",
+        "mr": "भगवान शनिदेवांची कृपा, धैर्य आणि सद्बुद्धीसाठी प्रसिद्ध गायत्री मंत्र.",
+        "bn": "ভগবান শনিদেবের কৃপা, ধৈর্য ও সদ্‌বুদ্ধির জন্য প্রসিদ্ধ গায়ত্রী মন্ত্র।",
+        "as": "ভগৱান শনিদেৱৰ কৃপা, ধৈৰ্য আৰু সদ্‌বুদ্ধিৰ বাবে প্ৰসিদ্ধ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "சனி பகவானின் அருள், பொறுமை மற்றும் விவேகம் பெற உச்சரிக்கப்படும் புகழ்பெற்ற காயத்ரி மந்திரம்.",
+        "te": "శనిదేవుని కృప, సహనం మరియు సద్బుద్ధిని పొందడానికి పఠించే ప్రసిద్ధ గాయత్రీ మంత్రం.",
+        "kn": "ಭಗವಾನ್ ಶನಿದೇವರ ಕೃಪೆ, ತಾಳ್ಮೆ ಮತ್ತು ಸದ್ಬುದ್ಧಿಗಾಗಿ ಪಠಿಸುವ ಪ್ರಸಿದ್ಧ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "ഭഗവാൻ ശനിദേവന്റെ കൃപയും ക്ഷമയും സദ്ബുദ്ധിയും ലഭിക്കുന്നതിനുള്ള പ്രശസ്തമായ ഗായത്രി മന്ത്രം.",
+        "or": "ଭଗବାନ ଶନିଦେବଙ୍କ କୃପା, ଧୈର୍ଯ୍ୟ ଏବଂ ସଦ୍‌ବୁଦ୍ଧି ପାଇଁ ପ୍ରସିଦ୍ଧ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "भगवान शनिदेवको कृपा, धैर्य र सद्बुद्धिका लागि प्रसिद्ध गायत्री मन्त्र।",
+        "fr": "Un mantra Gayatri invoquant le Seigneur Shani pour obtenir sagesse, patience et grâce divine.",
+        "de": "Ein Gayatri-Mantra, das Gott Shani um Weisheit, Geduld und göttliche Gnade bittet.",
+        "es": "Un mantra Gayatri que invoca al Señor Shani para pedir sabiduría, paciencia y gracia divina.",
+        "pt": "Um mantra Gayatri que invoca o Senhor Shani pedindo sabedoria, paciência e graça divina.",
+        "id": "Mantra Gayatri yang memohon kepada Dewa Shani untuk kebijaksanaan, kesabaran, dan rahmat ilahi.",
+        "th": "มนต์คายตรีที่อัญเชิญพระศนิเทวะ เพื่อขอปัญญา ความอดทน และพระเมตตา"
       },
       "meaning": {
         "hi": "हम काकध्वजधारी भगवान शनि का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon Lord Shani. May He enlighten our intellect."
+        "en": "We meditate upon Lord Shani. May He enlighten our intellect.",
+        "sa": "काकध्वजं भगवन्तं शनिं वयं ध्यामहे। सः अस्माकं बुद्धिं प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਕਾਕਧਵਜਧਾਰੀ ਭਗਵਾਨ ਸ਼ਨੀ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "અમે કાકધ્વજધારી ભગવાન શનિનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "आम्ही काकध्वजधारी भगवान शनीचे ध्यान करतो. ते आमच्या बुद्धीला प्रेरित करोत.",
+        "bn": "আমরা কাকধ্বজধারী ভগবান শনির ধ্যান করি। তিনি আমাদের বুদ্ধিকে আলোকিত করুন।",
+        "as": "আমি কাকধ্বজধাৰী ভগৱান শনিৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক আলোকিত কৰক।",
+        "ta": "பகவான் சனி பகவானை நாம் தியானிக்கிறோம். அவர் நமது அறிவை ஒளிரச் செய்வாராக.",
+        "te": "శనీశ్వరుని మేము ధ్యానిస్తున్నాము. ఆయన మా బుద్ధిని ప్రకాశింపజేయుగాక.",
+        "kn": "ನಾವು ಭಗವಾನ್ ಶನಿಯನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಅವರು ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಪ್ರಕಾಶಿಸಲಿ.",
+        "ml": "ഭഗവാൻ ശനിയെ നാം ധ്യാനിക്കുന്നു. അവിടുന്ന് നമ്മുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ କାକଧ୍ୱଜଧାରୀ ଭଗବାନ ଶନିଙ୍କର ଧ୍ୟାନ କରୁଛୁ। ସେ ଆମର ବୁଦ୍ଧିକୁ ପ୍ରେରିତ କରନ୍ତୁ।",
+        "ne": "हामी काकध्वजधारी भगवान शनिको ध्यान गर्दछौँ। उहाँले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous méditons sur le Seigneur Shani. Puisse-t-il éclairer notre intellect.",
+        "de": "Wir meditieren über Gott Shani. Möge er unseren Geist erleuchten.",
+        "es": "Meditamos en el Señor Shani. Que Él ilumine nuestro intelecto.",
+        "pt": "Meditamos no Senhor Shani. Que Ele ilumine nosso intelecto.",
+        "id": "Kami bermeditasi pada Dewa Shani. Semoga Beliau menerangi akal budi kami.",
+        "th": "เราขอน้อมจิตทำสมาธิระลึกถึงพระศนิเทวะ ขอพระองค์ทรงประทานแสงสว่างแก่ปัญญาของเรา"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,114 @@
           "kakadhwaja",
           "shani",
           "deva"
+        ],
+        "sa": [
+          "शनिगायत्री",
+          "काकध्वजः",
+          "शनिः",
+          "शनिदेवः"
+        ],
+        "pa": [
+          "ਸ਼ਨੀ ਗਾਇਤਰੀ",
+          "ਕਾਕਧਵਜ",
+          "ਸ਼ਨੀ",
+          "ਸ਼ਨੀਦੇਵ"
+        ],
+        "gu": [
+          "શનિ ગાયત્રી",
+          "કાકધ્વજ",
+          "શનિ",
+          "શનિદેવ"
+        ],
+        "mr": [
+          "शनि गायत्री",
+          "काकध्वज",
+          "शनि",
+          "शनिदेव"
+        ],
+        "bn": [
+          "শনি গায়ত্রী",
+          "কাকধ্বজ",
+          "শনি",
+          "শনিদেব"
+        ],
+        "as": [
+          "শনি গায়ত্ৰী",
+          "কাকধ্বজ",
+          "শনি",
+          "শনিদেৱ"
+        ],
+        "ta": [
+          "சனி காயத்ரி",
+          "காகத்வஜன்",
+          "சனி",
+          "சனி பகவான்"
+        ],
+        "te": [
+          "శని గాయత్రి",
+          "కాకధ్వజుడు",
+          "శని",
+          "శనిదేవుడు"
+        ],
+        "kn": [
+          "ಶನಿ ಗಾಯತ್ರಿ",
+          "ಕಾಕಧ್ವಜ",
+          "ಶನಿ",
+          "ಶನಿದೇವ"
+        ],
+        "ml": [
+          "ശനി ഗായത്രി",
+          "കാകധ്വജൻ",
+          "ശനി",
+          "ശനിദേവൻ"
+        ],
+        "or": [
+          "ଶନି ଗାୟତ୍ରୀ",
+          "କାକଧ୍ୱଜ",
+          "ଶନି",
+          "ଶନିଦେବ"
+        ],
+        "ne": [
+          "शनि गायत्री",
+          "काकध्वज",
+          "शनि",
+          "शनिदेव"
+        ],
+        "fr": [
+          "shani gayatri",
+          "kakadhwaja",
+          "shani",
+          "deva"
+        ],
+        "de": [
+          "shani gayatri",
+          "kakadhwaja",
+          "shani",
+          "deva"
+        ],
+        "es": [
+          "shani gayatri",
+          "kakadhwaja",
+          "shani",
+          "deva"
+        ],
+        "pt": [
+          "shani gayatri",
+          "kakadhwaja",
+          "shani",
+          "deva"
+        ],
+        "id": [
+          "shani gayatri",
+          "kakadhwaja",
+          "shani",
+          "deva"
+        ],
+        "th": [
+          "ศนิ คายตรี",
+          "กากธวัช",
+          "พระเสาร์",
+          "พระศนิเทวะ"
         ]
       },
       "audio": ""

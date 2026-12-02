@@ -4,26 +4,116 @@
   "category": "nav_graha",
   "title": {
     "hi": "गुरु गायत्री",
-    "en": "Guru Gayatri"
+    "en": "Guru Gayatri",
+    "sa": "गुरु गायत्री",
+    "pa": "ਗੁਰੂ ਗਾਇਤਰੀ",
+    "gu": "ગુરુ ગાયત્રી",
+    "mr": "गुरू गायत्री",
+    "bn": "গুরু গায়ত্রী",
+    "as": "গুৰু গায়ত্ৰী",
+    "ta": "குரு காயத்ரி",
+    "te": "గురు గాయత్రి",
+    "kn": "ಗುರು ಗಾಯತ್ರಿ",
+    "ml": "ഗുരു ഗായത്രി",
+    "or": "ଗୁରୁ ଗାୟତ୍ରୀ",
+    "ne": "गुरु गायत्री",
+    "fr": "Guru Gayatri",
+    "de": "Guru Gayatri",
+    "es": "Guru Gayatri",
+    "pt": "Guru Gayatri",
+    "id": "Guru Gayatri",
+    "th": "คุรุ คายตรี"
   },
   "mantras": [
     {
       "id": "guru_gayatri",
       "title": {
         "hi": "गुरु गायत्री",
-        "en": "Guru Gayatri"
+        "en": "Guru Gayatri",
+        "sa": "गुरु गायत्री",
+        "pa": "ਗੁਰੂ ਗਾਇਤਰੀ",
+        "gu": "ગુરુ ગાયત્રી",
+        "mr": "गुरू गायत्री",
+        "bn": "গুরু গায়ত্রী",
+        "as": "গুৰু গায়ত্ৰী",
+        "ta": "குரு காயத்ரி",
+        "te": "గురు గాయత్రి",
+        "kn": "ಗುರು ಗಾಯತ್ರಿ",
+        "ml": "ഗുരു ഗായത്രി",
+        "or": "ଗୁରୁ ଗାୟତ୍ରୀ",
+        "ne": "गुरु गायत्री",
+        "fr": "Guru Gayatri",
+        "de": "Guru Gayatri",
+        "es": "Guru Gayatri",
+        "pt": "Guru Gayatri",
+        "id": "Guru Gayatri",
+        "th": "คุรุ คายตรี"
       },
       "mantra": {
         "hi": "ॐ गुरुदेवाय विद्महे परब्रह्मणे धीमहि। तन्नो गुरुः प्रचोदयात्॥",
-        "en": "Om Gurudevāya Vidmahe Parabrahmaṇe Dhīmahi Tanno Guruḥ Pracodayāt"
+        "en": "Om Gurudevāya Vidmahe Parabrahmaṇe Dhīmahi Tanno Guruḥ Pracodayāt",
+        "sa": "ॐ गुरुदेवाय विद्महे परब्रह्मणे धीमहि। तन्नो गुरुः प्रचोदयात्॥",
+        "pa": "ॐ ਗੁਰੁਦੇਵਾਯ ਵਿਦ੍ਮਹੇ ਪਰਬ੍ਰਹ੍ਮਣੇ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਗੁਰੁਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ ગુરુદેવાય વિદ્મહે પરબ્રહ્મણે ધીમહિ। તન્નો ગુરુઃ પ્રચોદયાત્॥",
+        "mr": "ॐ गुरुदेवाय विद्महे परब्रह्मणे धीमहि। तन्नो गुरुः प्रचोदयात्॥",
+        "bn": "ॐ গুরুদেবায বিদ্মহে পরব্রহ্মণে ধীমহি। তন্নো গুরুঃ প্রচোদযাত্॥",
+        "as": "ॐ গুৰুদেৱায ৱিদ্মহে পৰব্ৰহ্মণে ধীমহি। তন্নো গুৰুঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் குருதேவாய வித்மஹே பரப்ரஹ்மணே தீமஹி. தந்நோ குருஃ ப்ரசோதயாத்..",
+        "te": "ఓం గురుదేవాయ విద్మహే పరబ్రహ్మణే ధీమహి। తన్నో గురుః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಗುರುದೇವಾಯ ವಿದ್ಮಹೇ ಪರಬ್ರಹ್ಮಣೇ ಧೀಮಹಿ। ತನ್ನೋ ಗುರುಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം ഗുരുദേവായ വിദ്മഹേ പരബ്രഹ്മണേ ധീമഹി। തന്നോ ഗുരുഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ ଗୁରୁଦେବାଯ ବିଦ୍ମହେ ପରବ୍ରହ୍ମଣେ ଧୀମହି। ତନ୍ନୋ ଗୁରୁଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ गुरुदेवाय विद्महे परब्रह्मणे धीमहि। तन्नो गुरुः प्रचोदयात्॥",
+        "fr": "Om Gurudevāya Vidmahe Parabrahmaṇe Dhīmahi Tanno Guruḥ Pracodayāt",
+        "de": "Om Gurudevāya Vidmahe Parabrahmaṇe Dhīmahi Tanno Guruḥ Pracodayāt",
+        "es": "Om Gurudevāya Vidmahe Parabrahmaṇe Dhīmahi Tanno Guruḥ Pracodayāt",
+        "pt": "Om Gurudevāya Vidmahe Parabrahmaṇe Dhīmahi Tanno Guruḥ Pracodayāt",
+        "id": "Om Gurudevāya Vidmahe Parabrahmaṇe Dhīmahi Tanno Guruḥ Pracodayāt",
+        "th": "Om Gurudevāya Vidmahe Parabrahmaṇe Dhīmahi Tanno Guruḥ Pracodayāt"
       },
       "description": {
         "hi": "गुरु के दिव्य स्वरूप का ध्यान करने वाला गायत्री मंत्र।",
-        "en": "A Gayatri mantra meditating upon the divine Guru."
+        "en": "A Gayatri mantra meditating upon the divine Guru.",
+        "sa": "गुरोः दिव्यस्वरूपस्य ध्यानकारकः गायत्रीमन्त्रः।",
+        "pa": "ਗੁਰੂ ਦੇ ਦਿਵਯ ਸਰੂਪ ਦਾ ਧਿਆਨ ਕਰਨ ਵਾਲਾ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "ગુરુના દિવ્ય સ્વરૂપનું ધ્યાન કરતો ગાયત્રી મંત્ર.",
+        "mr": "गुरूंच्या दिव्य स्वरूपाचे ध्यान करणारा गायत्री मंत्र.",
+        "bn": "গুরুর দিব্য স্বরূপের ধ্যান করার গায়ত্রী মন্ত্র।",
+        "as": "গুৰুৰ দিব্য স্বৰূপৰ ধ্যান কৰা গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "குருவின் தெய்வீக வடிவைத் தியானிக்கும் காயத்ரி மந்திரம்.",
+        "te": "గురువు యొక్క దివ్య స్వరూపాన్ని ధ్యానించే గాయత్రీ మంత్రం.",
+        "kn": "ಗುರುವಿನ ದಿವ್ಯ ಸ್ವರೂಪವನ್ನು ಧ್ಯಾನಿಸುವ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "ഗുരുവിന്റെ ദിവ്യസ്വരൂപത്തെ ധ്യാനിക്കുന്ന ഗായത്രി മന്ത്രം.",
+        "or": "ଗୁରୁଙ୍କ ଦିବ୍ୟ ସ୍ୱରୂପର ଧ୍ୟାନ କରୁଥିବା ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "गुरुको दिव्य स्वरूपको ध्यान गर्ने गायत्री मन्त्र।",
+        "fr": "Un mantra Gayatri méditant sur le divin Guru.",
+        "de": "Ein Gayatri-Mantra zur Meditation über den göttlichen Guru.",
+        "es": "Un mantra Gayatri que medita en el divino Gurú.",
+        "pt": "Um mantra Gayatri meditando no divino Guru.",
+        "id": "Mantra Gayatri untuk bermeditasi kepada Guru ilahi.",
+        "th": "มนต์คายตรีเพื่อภาวนาถึงพระคุรุอันศักดิ์สิทธิ์"
       },
       "meaning": {
         "hi": "हम गुरु का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon the Guru. May the Guru enlighten our intellect."
+        "en": "We meditate upon the Guru. May the Guru enlighten our intellect.",
+        "sa": "वयं गुरुं ध्यायामः। सः अस्माकं बुद्धिं प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਗੁਰੂ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "અમે ગુરુનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "आम्ही गुरूंचे ध्यान करतो. ते आमच्या बुद्धीला प्रेरित करोत.",
+        "bn": "আমরা গুরুর ধ্যান করি। তিনি আমাদের বুদ্ধিকে প্রেরণা দান করুন।",
+        "as": "আমি গুৰুৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক প্ৰেৰিত কৰক।",
+        "ta": "குருவை நாம் தியானிக்கிறோம். குரு நமது அறிவை ஒளிரச் செய்வாராக.",
+        "te": "మేము గురువును ధ్యానిస్తున్నాము. గురువు మా బుద్ధిని ప్రకాశింపజేయుగాక.",
+        "kn": "ನಾವು ಗುರುವನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಗುರುವು ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಪ್ರೇರೇಪಿಸಲಿ.",
+        "ml": "ഞങ്ങൾ ഗുരുവിനെ ധ്യാനിക്കുന്നു. ഗുരു ഞങ്ങളുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ଗୁରୁଙ୍କୁ ଧ୍ୟାନ କରୁଛୁ। ସେ ଆମର ବୁଦ୍ଧିକୁ ପ୍ରେରିତ କରନ୍ତୁ।",
+        "ne": "हामी गुरुको ध्यान गर्दछौँ। गुरुले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous méditons sur le Guru. Puisse le Guru illuminer notre intellect.",
+        "de": "Wir meditieren über den Guru. Möge der Guru unseren Intellekt erleuchten.",
+        "es": "Meditamos en el Gurú. Que el Gurú ilumine nuestro intelecto.",
+        "pt": "Meditamos no Guru. Que o Guru ilumine nosso intelecto.",
+        "id": "Kami bermeditasi kepada Guru. Semoga Guru menerangi akal budi kami.",
+        "th": "ข้าพเจ้าทั้งหลายขอภาวนาถึงพระคุรุ ขอพระคุรุทรงประทานแสงสว่างแห่งปัญญา"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,96 @@
           "gurudeva",
           "nav",
           "graha"
+        ],
+        "sa": [
+          "गुरु गायत्री",
+          "गुरुदेवः",
+          "नवग्रह"
+        ],
+        "pa": [
+          "ਗੁਰੂ ਗਾਇਤਰੀ",
+          "ਗੁਰੂਦੇਵ",
+          "ਨਵਗ੍ਰਹਿ"
+        ],
+        "gu": [
+          "ગુરુ ગાયત્રી",
+          "ગુરુદેવ",
+          "નવગ્રહ"
+        ],
+        "mr": [
+          "गुरू गायत्री",
+          "गुरुदेव",
+          "नवग्रह"
+        ],
+        "bn": [
+          "গুরু গায়ত্রী",
+          "গুরুদেব",
+          "নবগ্রহ"
+        ],
+        "as": [
+          "গুৰু গায়ত্ৰী",
+          "গুৰুদেৱ",
+          "নৱগ্ৰহ"
+        ],
+        "ta": [
+          "குரு காயத்ரி",
+          "குருதேவர்",
+          "நவக்கிரகம்"
+        ],
+        "te": [
+          "గురు గాయత్రి",
+          "గురుదేవుడు",
+          "నవగ్రహాలు"
+        ],
+        "kn": [
+          "ಗುರು ಗಾಯತ್ರಿ",
+          "ಗುರುದೇವ",
+          "ನವಗ್ರಹ"
+        ],
+        "ml": [
+          "ഗുരു ഗായത്രി",
+          "ഗുരുദേവൻ",
+          "നവഗ്രഹം"
+        ],
+        "or": [
+          "ଗୁରୁ ଗାୟତ୍ରୀ",
+          "ଗୁରୁଦେବ",
+          "ନବଗ୍ରହ"
+        ],
+        "ne": [
+          "गुरु गायत्री",
+          "गुरुदेव",
+          "नवग्रह"
+        ],
+        "fr": [
+          "guru gayatri",
+          "gurudeva",
+          "navagraha"
+        ],
+        "de": [
+          "guru gayatri",
+          "gurudeva",
+          "navagraha"
+        ],
+        "es": [
+          "guru gayatri",
+          "gurudeva",
+          "navagraha"
+        ],
+        "pt": [
+          "guru gayatri",
+          "gurudeva",
+          "navagraha"
+        ],
+        "id": [
+          "guru gayatri",
+          "gurudeva",
+          "nawagraha"
+        ],
+        "th": [
+          "คุรุ คายตรี",
+          "คุรุเทพ",
+          "นวเคราะห์"
         ]
       },
       "audio": ""

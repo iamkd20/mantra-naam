@@ -4,26 +4,116 @@
   "category": "saraswati",
   "title": {
     "hi": "सरस्वति नमस्तुभ्यं",
-    "en": "Saraswati Namastubhyam"
+    "en": "Saraswati Namastubhyam",
+    "sa": "सरस्वति नमस्तुभ्यम्",
+    "pa": "ਸਰਸਵਤੀ ਨਮਸਤੁਭਯੰ",
+    "gu": "સરસ્વતિ નમસ્તુભ્યં",
+    "mr": "सरस्वति नमस्तुभ्यं",
+    "bn": "সরস্বতি নমস্তুভ্যং",
+    "as": "সৰস্বতি নমস্তুভ্যং",
+    "ta": "சரஸ்வதி நமஸ்துப்யம்",
+    "te": "సరస్వతి నమస్తుభ్యం",
+    "kn": "ಸರಸ್ವತಿ ನಮಸ್ತುಭ್ಯಂ",
+    "ml": "സരസ്വതി നമസ്തുഭ്യം",
+    "or": "ସରସ୍ୱତି ନମସ୍ତୁଭ୍ୟଂ",
+    "ne": "सरस्वति नमस्तुभ्यं",
+    "fr": "Saraswati Namastubhyam",
+    "de": "Saraswati Namastubhyam",
+    "es": "Saraswati Namastubhyam",
+    "pt": "Saraswati Namastubhyam",
+    "id": "Saraswati Namastubhyam",
+    "th": "สรัสวตี นะมัสตุภยัม"
   },
   "mantras": [
     {
       "id": "saraswati_namastubhyam",
       "title": {
         "hi": "सरस्वति नमस्तुभ्यं",
-        "en": "Saraswati Namastubhyam"
+        "en": "Saraswati Namastubhyam",
+        "sa": "सरस्वति नमस्तुभ्यम्",
+        "pa": "ਸਰਸਵਤੀ ਨਮਸਤੁਭਯੰ",
+        "gu": "સરસ્વતિ નમસ્તુભ્યં",
+        "mr": "सरस्वति नमस्तुभ्यं",
+        "bn": "সরস্বতি নমস্তুভ্যং",
+        "as": "সৰস্বতি নমস্তুভ্যং",
+        "ta": "சரஸ்வதி நமஸ்துப்யம்",
+        "te": "సరస్వతి నమస్తుభ్యం",
+        "kn": "ಸರಸ್ವತಿ ನಮಸ್ತುಭ್ಯಂ",
+        "ml": "സരസ്വതി നമസ്തുഭ്യം",
+        "or": "ସରସ୍ୱତି ନମସ୍ତୁଭ୍ୟଂ",
+        "ne": "सरस्वति नमस्तुभ्यं",
+        "fr": "Saraswati Namastubhyam",
+        "de": "Saraswati Namastubhyam",
+        "es": "Saraswati Namastubhyam",
+        "pt": "Saraswati Namastubhyam",
+        "id": "Saraswati Namastubhyam",
+        "th": "สรัสวตี นะมัสตุภยัม"
       },
       "mantra": {
         "hi": "सरस्वति नमस्तुभ्यं वरदे कामरूपिणि। विद्यारम्भं करिष्यामि सिद्धिर्भवतु मे सदा॥",
-        "en": "Sarasvati Namastubhyaṁ Varade Kāmarūpiṇi Vidyārambhaṁ Kariṣyāmi Siddhir Bhavatu Me Sadā"
+        "en": "Sarasvati Namastubhyaṁ Varade Kāmarūpiṇi Vidyārambhaṁ Kariṣyāmi Siddhir Bhavatu Me Sadā",
+        "sa": "सरस्वति नमस्तुभ्यं वरदे कामरूपिणि। विद्यारम्भं करिष्यामि सिद्धिर्भवतु मे सदा॥",
+        "pa": "ਸਰਸ੍ਵਤਿ ਨਮਸ੍ਤੁਭ੍ਯਂ ਵਰਦੇ ਕਾਮਰੂਪਿਣਿ। ਵਿਦ੍ਯਾਰਮ੍ਭਂ ਕਰਿਸ਼੍ਯਾਮਿ ਸਿਦ੍ਧਿਰ੍ਭਵਤੁ ਮੇ ਸਦਾ॥",
+        "gu": "સરસ્વતિ નમસ્તુભ્યં વરદે કામરૂપિણિ। વિદ્યારમ્ભં કરિષ્યામિ સિદ્ધિર્ભવતુ મે સદા॥",
+        "mr": "सरस्वति नमस्तुभ्यं वरदे कामरूपिणि। विद्यारम्भं करिष्यामि सिद्धिर्भवतु मे सदा॥",
+        "bn": "সরস্বতি নমস্তুভ্যং বরদে কামরূপিণি। বিদ্যারম্ভং করিষ্যামি সিদ্ধির্ভবতু মে সদা॥",
+        "as": "সৰস্ৱতি নমস্তুভ্যং ৱৰদে কামৰূপিণি। ৱিদ্যাৰম্ভং কৰিষ্যামি সিদ্ধিৰ্ভৱতু মে সদা॥",
+        "ta": "ஸரஸ்வதி நமஸ்துப்யம் வரதே காமரூபிணி. வித்யாரம்பம் கரிஷ்யாமி ஸித்திர்பவது மே ஸதா..",
+        "te": "సరస్వతి నమస్తుభ్యం వరదే కామరూపిణి। విద్యారమ్భం కరిష్యామి సిద్ధిర్భవతు మే సదా॥",
+        "kn": "ಸರಸ್ವತಿ ನಮಸ್ತುಭ್ಯಂ ವರದೇ ಕಾಮರೂಪಿಣಿ। ವಿದ್ಯಾರಮ್ಭಂ ಕರಿಷ್ಯಾಮಿ ಸಿದ್ಧಿರ್ಭವತು ಮೇ ಸದಾ॥",
+        "ml": "സരസ്വതി നമസ്തുഭ്യം വരദേ കാമരൂപിണി। വിദ്യാരമ്ഭം കരിഷ്യാമി സിദ്ധിര്ഭവതു മേ സദാ॥",
+        "or": "ସରସ୍ବତି ନମସ୍ତୁଭ୍ଯଂ ବରଦେ କାମରୂପିଣି। ବିଦ୍ଯାରମ୍ଭଂ କରିଷ୍ଯାମି ସିଦ୍ଧିର୍ଭବତୁ ମେ ସଦା॥",
+        "ne": "सरस्वति नमस्तुभ्यं वरदे कामरूपिणि। विद्यारम्भं करिष्यामि सिद्धिर्भवतु मे सदा॥",
+        "fr": "Sarasvati Namastubhyaṁ Varade Kāmarūpiṇi Vidyārambhaṁ Kariṣyāmi Siddhir Bhavatu Me Sadā",
+        "de": "Sarasvati Namastubhyaṁ Varade Kāmarūpiṇi Vidyārambhaṁ Kariṣyāmi Siddhir Bhavatu Me Sadā",
+        "es": "Sarasvati Namastubhyaṁ Varade Kāmarūpiṇi Vidyārambhaṁ Kariṣyāmi Siddhir Bhavatu Me Sadā",
+        "pt": "Sarasvati Namastubhyaṁ Varade Kāmarūpiṇi Vidyārambhaṁ Kariṣyāmi Siddhir Bhavatu Me Sadā",
+        "id": "Sarasvati Namastubhyaṁ Varade Kāmarūpiṇi Vidyārambhaṁ Kariṣyāmi Siddhir Bhavatu Me Sadā",
+        "th": "Sarasvati Namastubhyaṁ Varade Kāmarūpiṇi Vidyārambhaṁ Kariṣyāmi Siddhir Bhavatu Me Sadā"
       },
       "description": {
         "hi": "विद्यारम्भ एवं अध्ययन से पहले बोली जाने वाली अत्यंत लोकप्रिय प्रार्थना।",
-        "en": "A popular invocation recited before beginning studies."
+        "en": "A popular invocation recited before beginning studies.",
+        "sa": "विद्यारम्भात् अध्ययनात् च पूर्वम् उच्चार्यमाणा अत्यन्तं लोकप्रिया प्रार्थना।",
+        "pa": "ਵਿੱਦਿਆ ਆਰੰਭ ਕਰਨ ਅਤੇ ਪੜ੍ਹਾਈ ਤੋਂ ਪਹਿਲਾਂ ਬੋਲੀ ਜਾਣ ਵਾਲੀ ਬਹੁਤ ਹੀ ਪ੍ਰਸਿੱਧ ਪ੍ਰਾਰਥਨਾ।",
+        "gu": "વિદ્યારંભ અને અભ્યાસ પહેલાં બોલાતી અત્યંત લોકપ્રિય પ્રાર્થના.",
+        "mr": "विद्यारंभ आणि अभ्यासापूर्वी म्हटली जाणारी अत्यंत लोकप्रिय प्रार्थना.",
+        "bn": "বিদ্যারম্ভ ও অধ্যয়নের পূর্বে উচ্চারিত অত্যন্ত জনপ্রিয় প্রার্থনা।",
+        "as": "বিদ্যাৰম্ভ আৰু অধ্যয়নৰ পূৰ্বে উচ্চাৰিত অতি জনপ্ৰিয় প্ৰাৰ্থনা।",
+        "ta": "கல்வியைத் தொடங்குவதற்கு முன்பு பாராயணம் செய்யப்படும் மிகவும் பிரபலமான பிரார்த்தனை.",
+        "te": "విద్యాభ్యాసం మరియు అధ్యయనానికి ముందు పఠించే అత్యంత ప్రసిద్ధ ప్రార్థన.",
+        "kn": "ವಿದ್ಯಾರಂಭ ಮತ್ತು ಅಧ್ಯಯನಕ್ಕೂ ಮುನ್ನ ಪಠಿಸುವ ಅತ್ಯಂತ ಜನಪ್ರಿಯ ಪ್ರಾರ್ಥನೆ.",
+        "ml": "പഠനവും വിദ്യാരംഭവും തുടങ്ങുന്നതിനു മുൻപായി ചൊല്ലുന്ന ഏറെ ജനപ്രിയമായ പ്രാർത്ഥന.",
+        "or": "ବିଦ୍ୟାରମ୍ଭ ଏବଂ ଅଧ୍ୟୟନ ପୂର୍ବରୁ ବୋଲାଯାଉଥିବା ଅତ୍ୟନ୍ତ ଲୋକପ୍ରିୟ ପ୍ରାର୍ଥନା।",
+        "ne": "विद्यारम्भ र अध्ययनअघि वाचन गरिने अत्यन्त लोकप्रिय प्रार्थना।",
+        "fr": "Une invocation populaire récitée avant de commencer ses études.",
+        "de": "Eine beliebte Anrufung, die vor Beginn des Studiums oder Lernens rezitiert wird.",
+        "es": "Una invocación popular recitada antes de comenzar los estudios.",
+        "pt": "Uma invocação popular recitada antes de iniciar os estudos.",
+        "id": "Seruan doa populer yang dibacakan sebelum memulai belajar.",
+        "th": "บทสวดอัญเชิญอันเป็นที่นิยมซึ่งสวดก่อนเริ่มต้นการศึกษาเล่าเรียน"
       },
       "meaning": {
         "hi": "हे वरदायिनी माता सरस्वती! मैं विद्यारम्भ करता हूँ, कृपया मुझे सदैव सफलता प्रदान करें।",
-        "en": "O Bestower of boons, Goddess Saraswati, may my pursuit of knowledge always be successful."
+        "en": "O Bestower of boons, Goddess Saraswati, may my pursuit of knowledge always be successful.",
+        "sa": "हे वरदायिनि मातः सरस्वति, अहं विद्यारम्भं करोमि, कृपया मह्यं सदैव सिद्धिं देहि।",
+        "pa": "ਹੇ ਵਰਦਾਨ ਦੇਣ ਵਾਲੀ ਮਾਤਾ ਸਰਸਵਤੀ! ਮੈਂ ਵਿੱਦਿਆ ਆਰੰਭ ਕਰਦਾ ਹਾਂ, ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਸਦਾ ਸਫਲਤਾ ਪ੍ਰਦਾਨ ਕਰੋ।",
+        "gu": "હે વરદાયિની માતા સરસ્વતી! હું વિદ્યારંભ કરું છું, કૃપા કરીને મને સદૈવ સફળતા પ્રદાન કરો.",
+        "mr": "हे वरदायिनी माता सरस्वती! मी विद्यारंभ करत आहे, कृपया मला सदैव यश प्रदान कर.",
+        "bn": "হে বরদায়িনী মাতা সরস্বতী! আমি বিদ্যারম্ভ করছি, অনুগ্রহ করে আমাকে সর্বদা সফলতা দান করো।",
+        "as": "হে বৰদায়িনী মাতা সৰস্বতী! মই বিদ্যাৰম্ভ কৰিছোঁ, অনুগ্ৰহ কৰি মোক সদায় সফলতা প্ৰদান কৰা।",
+        "ta": "வரங்களை அருளும் சரஸ்வதி தேவியே, எனது கல்வித் தேடல் என்றும் வெற்றியடைய அருள்வாயாக.",
+        "te": "వరాలనిచ్చే సరస్వతీ దేవీ, నా విద్యాభ్యాసం ఎల్లప్పుడూ సఫలమయ్యేలా ఆశీర్వదించు.",
+        "kn": "ವರಪ್ರದಾಯಿನಿಯಾದ ಸರಸ್ವತಿ ದೇವಿಯೇ, ನನ್ನ ಜ್ಞಾನಾರ್ಜನೆಯು ಸದಾ ಯಶಸ್ವಿಯಾಗಲಿ.",
+        "ml": "വരദായിനിയായ സരസ്വതീ ദേവീ, എന്റെ അറിവ് തേടിയുള്ള യാത്ര എന്നും വിജയിക്കട്ടെ.",
+        "or": "ହେ ବରଦାୟିନୀ ମାତା ସରସ୍ୱତୀ! ମୁଁ ବିଦ୍ୟାରମ୍ଭ କରୁଛି, ଦୟାକରି ମୋତେ ସର୍ବଦା ସଫଳତା ପ୍ରଦାନ କରନ୍ତୁ।",
+        "ne": "हे वरदायिनी माता सरस्वती! म विद्यारम्भ गर्दैछु, कृपया मलाई सदैव सफलता प्रदान गर्नुहोस्।",
+        "fr": "Ô Déesse Saraswati qui accordez les bienfaits, puisse ma quête de connaissance toujours être couronnée de succès.",
+        "de": "O Spenderin der Segnungen, Göttin Saraswati, möge mein Streben nach Wissen stets von Erfolg gekrönt sein.",
+        "es": "Oh Diosa Saraswati, otorgante de dones, que mi búsqueda del conocimiento tenga siempre éxito.",
+        "pt": "Ó Deusa Saraswati, concedente de bênçãos, que minha busca pelo conhecimento seja sempre bem-sucedida.",
+        "id": "Wahai Dewi Saraswati pemberi anugerah, semoga perjalananku menuntut ilmu selalu berhasil.",
+        "th": "ข้าแต่พระแม่สุรัสวดีผู้ประทานพร ขอให้การแสวงหาความรู้ของข้าพเจ้าจงประสบความสำเร็จเสมอไป"
       },
       "keywords": {
         "hi": [
@@ -48,6 +138,101 @@
           "raam",
           "ya kundendu tushar",
           "om aim saraswatyai"
+        ],
+        "sa": [
+          "सरस्वति नमस्तुभ्यम्",
+          "विद्यारम्भः",
+          "सरस्वती"
+        ],
+        "pa": [
+          "ਸਰਸਵਤੀ ਨਮਸਤੁਭਯੰ",
+          "ਵਿੱਦਿਆ ਆਰੰਭ",
+          "ਸਰਸਵਤੀ"
+        ],
+        "gu": [
+          "સરસ્વતિ નમસ્તુભ્યં",
+          "વિદ્યારંભ",
+          "સરસ્વતી"
+        ],
+        "mr": [
+          "सरस्वति नमस्तुभ्यं",
+          "विद्यारंभ",
+          "सरस्वती"
+        ],
+        "bn": [
+          "সরস্বতি নমস্তুভ্যং",
+          "বিদ্যারম্ভ",
+          "সরস্বতী"
+        ],
+        "as": [
+          "সৰস্বতি নমস্তুভ্যং",
+          "বিদ্যাৰম্ভ",
+          "সৰস্বতী"
+        ],
+        "ta": [
+          "சரஸ்வதி நமஸ்துப்யம்",
+          "வித்யாரம்பம்",
+          "சரஸ்வதி"
+        ],
+        "te": [
+          "సరస్వతి నమస్తుభ్యం",
+          "విద్యారంభం",
+          "సరస్వతి"
+        ],
+        "kn": [
+          "ಸರಸ್ವತಿ ನಮಸ್ತುಭ್ಯಂ",
+          "ವಿದ್ಯಾರಂಭ",
+          "ಸರಸ್ವತಿ"
+        ],
+        "ml": [
+          "സരസ്വതി നമസ്തുഭ്യം",
+          "വിദ്യാരംഭം",
+          "സരസ്വതി"
+        ],
+        "or": [
+          "ସରସ୍ୱତି ନମସ୍ତୁଭ୍ୟଂ",
+          "ବିଦ୍ୟାରମ୍ଭ",
+          "ସରସ୍ୱତୀ"
+        ],
+        "ne": [
+          "सरस्वति नमस्तुभ्यं",
+          "विद्यारम्भ",
+          "सरस्वती"
+        ],
+        "fr": [
+          "saraswati namastubhyam",
+          "vidyarambha",
+          "saraswati",
+          "études"
+        ],
+        "de": [
+          "saraswati namastubhyam",
+          "vidyarambha",
+          "saraswati",
+          "lernen"
+        ],
+        "es": [
+          "saraswati namastubhyam",
+          "vidyarambha",
+          "saraswati",
+          "estudios"
+        ],
+        "pt": [
+          "saraswati namastubhyam",
+          "vidyarambha",
+          "saraswati",
+          "estudos"
+        ],
+        "id": [
+          "saraswati namastubhyam",
+          "vidyarambha",
+          "saraswati",
+          "belajar"
+        ],
+        "th": [
+          "สรัสวตี นะมัสตุภยัม",
+          "เริ่มต้นการศึกษา",
+          "พระแม่สุรัสวดี"
         ]
       },
       "audio": ""

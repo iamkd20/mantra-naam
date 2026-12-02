@@ -4,26 +4,116 @@
   "category": "devi",
   "title": {
     "hi": "अन्नपूर्णा मंत्र",
-    "en": "Annapurna Mantra"
+    "en": "Annapurna Mantra",
+    "sa": "अन्नपूर्णामन्त्रः",
+    "pa": "ਅੰਨਪੂਰਣਾ ਮੰਤਰ",
+    "gu": "અન્નપૂર્ણા મંત્ર",
+    "mr": "अन्नपूर्णा मंत्र",
+    "bn": "অন্নপূর্ণা মন্ত্র",
+    "as": "অন্নপূৰ্ণা মন্ত্ৰ",
+    "ta": "அன்னபூர்ணா மந்திரம்",
+    "te": "అన్నపూర్ణా మంత్రం",
+    "kn": "ಅನ್ನಪೂರ್ಣಾ ಮಂತ್ರ",
+    "ml": "അന്നപൂർണ്ണാ മന്ത്രം",
+    "or": "ଅନ୍ନପୂର୍ଣ୍ଣା ମନ୍ତ୍ର",
+    "ne": "अन्नपूर्णा मन्त्र",
+    "fr": "Mantra d’Annapurna",
+    "de": "Annapurna-Mantra",
+    "es": "Mantra de Annapurna",
+    "pt": "Mantra de Annapurna",
+    "id": "Mantra Annapurna",
+    "th": "มนต์พระแม่อันนปูรณา"
   },
   "mantras": [
     {
       "id": "annapurna_stotram",
       "title": {
         "hi": "अन्नपूर्णा मंत्र",
-        "en": "Annapurna Mantra"
+        "en": "Annapurna Mantra",
+        "sa": "अन्नपूर्णामन्त्रः",
+        "pa": "ਅੰਨਪੂਰਣਾ ਮੰਤਰ",
+        "gu": "અન્નપૂર્ણા મંત્ર",
+        "mr": "अन्नपूर्णा मंत्र",
+        "bn": "অন্নপূর্ণা মন্ত্র",
+        "as": "অন্নপূৰ্ণা মন্ত্ৰ",
+        "ta": "அன்னபூர்ணா மந்திரம்",
+        "te": "అన్నపూర్ణా మంత్రం",
+        "kn": "ಅನ್ನಪೂರ್ಣಾ ಮಂತ್ರ",
+        "ml": "അന്നപൂർണ്ണാ മന്ത്രം",
+        "or": "ଅନ୍ନପୂର୍ଣ୍ଣା ମନ୍ତ୍ର",
+        "ne": "अन्नपूर्णा मन्त्र",
+        "fr": "Mantra d’Annapurna",
+        "de": "Annapurna-Mantra",
+        "es": "Mantra de Annapurna",
+        "pt": "Mantra de Annapurna",
+        "id": "Mantra Annapurna",
+        "th": "มนต์พระแม่อันนปูรณา"
       },
       "mantra": {
         "hi": "ॐ ह्रीं नमो भगवति अन्नपूर्णेश्वरी॥",
-        "en": "Om Hreem Namo Bhagavati Annapurneshwari"
+        "en": "Om Hreem Namo Bhagavati Annapurneshwari",
+        "sa": "ॐ ह्रीं नमो भगवति अन्नपूर्णेश्वरी॥",
+        "pa": "ॐ ਹ੍ਰੀਂ ਨਮੋ ਭਗਵਤਿ ਅਨ੍ਨਪੂਰ੍ਣੇਸ਼੍ਵਰੀ॥",
+        "gu": "ૐ હ્રીં નમો ભગવતિ અન્નપૂર્ણેશ્વરી॥",
+        "mr": "ॐ ह्रीं नमो भगवति अन्नपूर्णेश्वरी॥",
+        "bn": "ॐ হ্রীং নমো ভগবতি অন্নপূর্ণেশ্বরী॥",
+        "as": "ॐ হ্ৰীং নমো ভগৱতি অন্নপূৰ্ণেশ্ৱৰী॥",
+        "ta": "ஓம் ஹ்ரீம் நமோ பகவதி அந்நபூர்ணேஶ்வரீ..",
+        "te": "ఓం హ్రీం నమో భగవతి అన్నపూర్ణేశ్వరీ॥",
+        "kn": "ಓಂ ಹ್ರೀಂ ನಮೋ ಭಗವತಿ ಅನ್ನಪೂರ್ಣೇಶ್ವರೀ॥",
+        "ml": "ഓം ഹ്രീം നമോ ഭഗവതി അന്നപൂര്ണേശ്വരീ॥",
+        "or": "ଓଁ ହ୍ରୀଂ ନମୋ ଭଗବତି ଅନ୍ନପୂର୍ଣେଶ୍ବରୀ॥",
+        "ne": "ॐ ह्रीं नमो भगवति अन्नपूर्णेश्वरी॥",
+        "fr": "Om Hreem Namo Bhagavati Annapurneshwari",
+        "de": "Om Hreem Namo Bhagavati Annapurneshwari",
+        "es": "Om Hreem Namo Bhagavati Annapurneshwari",
+        "pt": "Om Hreem Namo Bhagavati Annapurneshwari",
+        "id": "Om Hreem Namo Bhagavati Annapurneshwari",
+        "th": "Om Hreem Namo Bhagavati Annapurneshwari"
       },
       "description": {
         "hi": "माता अन्नपूर्णा का बीज मंत्र।",
-        "en": "Beej mantra of Mother Annapurna."
+        "en": "Beej mantra of Mother Annapurna.",
+        "sa": "मातुः अन्नपूर्णायाः बीजमन्त्रः।",
+        "pa": "ਮਾਤਾ ਅੰਨਪੂਰਣਾ ਦਾ ਬੀਜ ਮੰਤਰ।",
+        "gu": "માતા અન્નપૂર્ણાનો બીજ મંત્ર.",
+        "mr": "माता अन्नपूर्णेचा बीज मंत्र.",
+        "bn": "মাতা অন্নপূর্ণার বীজ মন্ত্র।",
+        "as": "মাতা অন্নপূৰ্ণাৰ বীজ মন্ত্ৰ।",
+        "ta": "அன்னை அன்னபூர்ணாவின் பீஜ மந்திரம்.",
+        "te": "అన్నపూర్ణ మాత బీజ మంత్రం.",
+        "kn": "ಮಾತೆ ಅನ್ನಪೂರ್ಣೆಯ ಬೀಜ ಮಂತ್ರ.",
+        "ml": "മാതാ അന്നപൂർണ്ണയുടെ ബീജ മന്ത്രം.",
+        "or": "ମାତା ଅନ୍ନପୂର୍ଣ୍ଣାଙ୍କ ବୀଜ ମନ୍ତ୍ର।",
+        "ne": "माता अन्नपूर्णाको बीज मन्त्र।",
+        "fr": "Mantra Bija de la Mère Annapurna.",
+        "de": "Bija-Mantra der Mutter Annapurna.",
+        "es": "Mantra Bija de la Madre Annapurna.",
+        "pt": "Mantra Bija da Mãe Annapurna.",
+        "id": "Mantra Bija Dewi Annapurna.",
+        "th": "พีชมนต์ของพระแม่อันนปูรณา"
       },
       "meaning": {
         "hi": "हे अन्नपूर्णेश्वरी माता, मुझे भिक्षा (ज्ञान और अन्न) प्रदान करें।",
-        "en": "O Mother Annapurneshwari, grant me alms (of knowledge and food)."
+        "en": "O Mother Annapurneshwari, grant me alms (of knowledge and food).",
+        "sa": "हे अन्नपूर्णेश्वरि मातः, मह्यं ज्ञानं अन्नं च भिक्षां देहि।",
+        "pa": "ਹੇ ਅੰਨਪੂਰਣੇਸ਼ਵਰੀ ਮਾਤਾ, ਮੈਨੂੰ ਗਿਆਨ ਅਤੇ ਅੰਨ ਦੀ ਭਿੱਖਿਆ ਪ੍ਰਦਾਨ ਕਰੋ।",
+        "gu": "હે અન્નપૂર્ણેશ્વરી માતા, મને જ્ઞાન અને અન્નની ભિક્ષા પ્રદાન કરો.",
+        "mr": "हे अन्नपूर्णेश्वरी माते, मला ज्ञान आणि अन्नाची भिक्षा प्रदान कर.",
+        "bn": "হে অন্নপূর্ণেশ্বরী মাতা, আমাকে জ্ঞান ও অন্নের ভিক্ষা প্রদান করুন।",
+        "as": "হে অন্নপূৰ্ণেশ্বৰী মাতা, মোক জ্ঞান আৰু অন্নৰ ভিক্ষা প্ৰদান কৰক।",
+        "ta": "அன்னபூர்ணேஸ்வரி தாயே, எனக்கு அறிவும் உணவும் பிச்சையாக அருள்வாயாக.",
+        "te": "ఓ అన్నపూర్ణేశ్వరి మాతా, నాకు జ్ఞానాన్ని మరియు అన్నాన్ని భిక్షగా ప్రసాదించు.",
+        "kn": "ಹೇ ಅನ್ನಪೂರ್ಣೇಶ್ವರಿ ಮಾತೆಯೇ, ನನಗೆ ಜ್ಞಾನ ಮತ್ತು ಅನ್ನದ ಭಿಕ್ಷೆಯನ್ನು ನೀಡು.",
+        "ml": "അല്ലയോ അന്നപൂർണ്ണേശ്വരി മാതാവേ, എനിക്ക് ജ്ഞാനവും അന്നവും ഭിക്ഷയായി നൽകണമേ.",
+        "or": "ହେ ଅନ୍ନପୂର୍ଣ୍ଣେଶ୍ୱରୀ ମାତା, ମୋତେ ଜ୍ଞାନ ଏବଂ ଅନ୍ନର ଭିକ୍ଷା ପ୍ରଦାନ କର।",
+        "ne": "हे अन्नपूर्णेश्वरी माता, मलाई ज्ञान र अन्नको भिक्षा प्रदान गर्नुहोस्।",
+        "fr": "Ô Mère Annapurneshwari, accorde-moi l’aumône de la connaissance et de la nourriture.",
+        "de": "O Mutter Annapurneshwari, gewähre mir die Gabe von Wissen und Nahrung.",
+        "es": "Oh Madre Annapurneshwari, concédeme la limosna del conocimiento y del alimento.",
+        "pt": "Ó Mãe Annapurneshwari, concede-me a dádiva do conhecimento e do alimento.",
+        "id": "Wahai Ibu Annapurneshwari, karuniakanlah kepadaku anugerah pengetahuan dan pangan.",
+        "th": "ข้าแต่พระแม่อันนปูรเณศวรี โปรดประทานปัญญาและอาหารแก่ข้าพเจ้าด้วยเถิด"
       },
       "keywords": {
         "hi": [
@@ -31,6 +121,102 @@
         ],
         "en": [
           "annapurna"
+        ],
+        "sa": [
+          "अन्नपूर्णा",
+          "अन्नपूर्णेश्वरी",
+          "अन्नपूर्णामन्त्रः",
+          "देवीमन्त्रः"
+        ],
+        "pa": [
+          "ਅੰਨਪੂਰਣਾ",
+          "ਅੰਨਪੂਰਣੇਸ਼ਵਰੀ",
+          "ਅੰਨਪੂਰਣਾ ਮੰਤਰ"
+        ],
+        "gu": [
+          "અન્નપૂર્ણા",
+          "અન્નપૂર્ણેશ્વરી",
+          "અન્નપૂર્ણા મંત્ર"
+        ],
+        "mr": [
+          "अन्नपूर्णा",
+          "अन्नपूर्णेश्वरी",
+          "अन्नपूर्णा मंत्र"
+        ],
+        "bn": [
+          "অন্নপূর্ণা",
+          "অন্নপূর্ণেশ্বরী",
+          "অন্নপূর্ণা মন্ত্র"
+        ],
+        "as": [
+          "অন্নপূৰ্ণা",
+          "অন্নপূৰ্ণেশ্বৰী",
+          "অন্নপূৰ্ণা মন্ত্ৰ"
+        ],
+        "ta": [
+          "அன்னபூர்ணா",
+          "அன்னபூர்ணேஸ்வரி",
+          "அன்னபூர்ணா மந்திரம்"
+        ],
+        "te": [
+          "అన్నపూర్ణ",
+          "అన్నపూర్ణేశ్వరి",
+          "అన్నపూర్ణా మంత్రం"
+        ],
+        "kn": [
+          "ಅನ್ನಪೂರ್ಣ",
+          "ಅನ್ನಪೂರ್ಣೇಶ್ವರಿ",
+          "ಅನ್ನಪೂರ್ಣಾ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "അന്നപൂർണ്ണ",
+          "അന്നപൂർണ്ണേശ്വരി",
+          "അന്നപൂർണ്ണാ മന്ത്രം"
+        ],
+        "or": [
+          "ଅନ୍ନପୂର୍ଣ୍ଣା",
+          "ଅନ୍ନପୂର୍ଣ୍ଣେଶ୍ୱରୀ",
+          "ଅନ୍ନପୂର୍ଣ୍ଣା ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "अन्नपूर्णा",
+          "अन्नपूर्णेश्वरी",
+          "अन्नपूर्णा मन्त्र"
+        ],
+        "fr": [
+          "annapurna",
+          "annapurneshwari",
+          "mantra annapurna",
+          "déesse"
+        ],
+        "de": [
+          "annapurna",
+          "annapurneshwari",
+          "annapurna mantra",
+          "göttin"
+        ],
+        "es": [
+          "annapurna",
+          "annapurneshwari",
+          "mantra annapurna",
+          "diosa"
+        ],
+        "pt": [
+          "annapurna",
+          "annapurneshwari",
+          "mantra annapurna",
+          "deusa"
+        ],
+        "id": [
+          "annapurna",
+          "annapurneshwari",
+          "mantra annapurna",
+          "dewi"
+        ],
+        "th": [
+          "อันนปูรณา",
+          "พระแม่อันนปูรณา",
+          "มนต์อันนปูรณา"
         ]
       },
       "audio": ""

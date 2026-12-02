@@ -4,26 +4,116 @@
   "category": "ganesh",
   "title": {
     "hi": "गणेश मंत्र",
-    "en": "Ganesha Mantra"
+    "en": "Ganesha Mantra",
+    "sa": "गणेशमन्त्रः",
+    "pa": "ਗਣੇਸ਼ ਮੰਤਰ",
+    "gu": "ગણેશ મંત્ર",
+    "mr": "गणेश मंत्र",
+    "bn": "গণেশ মন্ত্র",
+    "as": "গণেশ মন্ত্ৰ",
+    "ta": "கணேச மந்திரம்",
+    "te": "గణేశ మంత్రం",
+    "kn": "ಗಣೇಶ ಮಂತ್ರ",
+    "ml": "ഗണേശ മന്ത്രം",
+    "or": "ଗଣେଶ ମନ୍ତ୍ର",
+    "ne": "गणेश मन्त्र",
+    "fr": "Mantra de Ganesh",
+    "de": "Ganesha-Mantra",
+    "es": "Mantra de Ganesha",
+    "pt": "Mantra de Ganesha",
+    "id": "Mantra Ganesha",
+    "th": "มนต์พระพิฆเนศ"
   },
   "mantras": [
     {
       "id": "ganesha_mantra",
       "title": {
         "hi": "गणेश मंत्र",
-        "en": "Ganesha Mantra"
+        "en": "Ganesha Mantra",
+        "sa": "गणेशमन्त्रः",
+        "pa": "ਗਣੇਸ਼ ਮੰਤਰ",
+        "gu": "ગણેશ મંત્ર",
+        "mr": "गणेश मंत्र",
+        "bn": "গণেশ মন্ত্র",
+        "as": "গণেশ মন্ত্ৰ",
+        "ta": "கணேச மந்திரம்",
+        "te": "గణేశ మంత్రం",
+        "kn": "ಗಣೇಶ ಮಂತ್ರ",
+        "ml": "ഗണേശ മന്ത്രം",
+        "or": "ଗଣେଶ ମନ୍ତ୍ର",
+        "ne": "गणेश मन्त्र",
+        "fr": "Mantra de Ganesh",
+        "de": "Ganesha-Mantra",
+        "es": "Mantra de Ganesha",
+        "pt": "Mantra de Ganesha",
+        "id": "Mantra Ganesha",
+        "th": "มนต์พระพิฆเนศ"
       },
       "mantra": {
         "hi": "ॐ श्रीं ह्रीं क्लीं ग्लौं गं गणपतये वर वरद सर्वजनं मे वशमानय स्वाहा॥",
-        "en": "Om Śrīṁ Hrīṁ Klīṁ Glauṁ Gaṁ Gaṇapataye Vara Varada Sarvajanaṁ Me Vaśamānaya Svāhā"
+        "en": "Om Śrīṁ Hrīṁ Klīṁ Glauṁ Gaṁ Gaṇapataye Vara Varada Sarvajanaṁ Me Vaśamānaya Svāhā",
+        "sa": "ॐ श्रीं ह्रीं क्लीं ग्लौं गं गणपतये वर वरद सर्वजनं मे वशमानय स्वाहा॥",
+        "pa": "ॐ ਸ਼੍ਰੀਂ ਹ੍ਰੀਂ ਕ੍ਲੀਂ ਗ੍ਲੌਂ ਗਂ ਗਣਪਤਯੇ ਵਰ ਵਰਦ ਸਰ੍ਵਜਨਂ ਮੇ ਵਸ਼ਮਾਨਯ ਸ੍ਵਾਹਾ॥",
+        "gu": "ૐ શ્રીં હ્રીં ક્લીં ગ્લૌં ગં ગણપતયે વર વરદ સર્વજનં મે વશમાનય સ્વાહા॥",
+        "mr": "ॐ श्रीं ह्रीं क्लीं ग्लौं गं गणपतये वर वरद सर्वजनं मे वशमानय स्वाहा॥",
+        "bn": "ॐ শ্রীং হ্রীং ক্লীং গ্লৌং গং গণপতযে বর বরদ সর্বজনং মে বশমানয স্বাহা॥",
+        "as": "ॐ শ্ৰীং হ্ৰীং ক্লীং গ্লৌং গং গণপতযে ৱৰ ৱৰদ সৰ্ৱজনং মে ৱশমানয স্ৱাহা॥",
+        "ta": "ஓம் ஶ்ரீம் ஹ்ரீம் க்லீம் க்லௌம் கம் கணபதயே வர வரத ஸர்வஜநம் மே வஶமாநய ஸ்வாஹா..",
+        "te": "ఓం శ్రీం హ్రీం క్లీం గ్లౌం గం గణపతయే వర వరద సర్వజనం మే వశమానయ స్వాహా॥",
+        "kn": "ಓಂ ಶ್ರೀಂ ಹ್ರೀಂ ಕ್ಲೀಂ ಗ್ಲೌಂ ಗಂ ಗಣಪತಯೇ ವರ ವರದ ಸರ್ವಜನಂ ಮೇ ವಶಮಾನಯ ಸ್ವಾಹಾ॥",
+        "ml": "ഓം ശ്രീം ഹ്രീം ക്ലീം ഗ്ലൌം ഗം ഗണപതയേ വര വരദ സര്വജനം മേ വശമാനയ സ്വാഹാ॥",
+        "or": "ଓଁ ଶ୍ରୀଂ ହ୍ରୀଂ କ୍ଲୀଂ ଗ୍ଲୌଂ ଗଂ ଗଣପତଯେ ବର ବରଦ ସର୍ବଜନଂ ମେ ବଶମାନଯ ସ୍ବାହା॥",
+        "ne": "ॐ श्रीं ह्रीं क्लीं ग्लौं गं गणपतये वर वरद सर्वजनं मे वशमानय स्वाहा॥",
+        "fr": "Om Śrīṁ Hrīṁ Klīṁ Glauṁ Gaṁ Gaṇapataye Vara Varada Sarvajanaṁ Me Vaśamānaya Svāhā",
+        "de": "Om Śrīṁ Hrīṁ Klīṁ Glauṁ Gaṁ Gaṇapataye Vara Varada Sarvajanaṁ Me Vaśamānaya Svāhā",
+        "es": "Om Śrīṁ Hrīṁ Klīṁ Glauṁ Gaṁ Gaṇapataye Vara Varada Sarvajanaṁ Me Vaśamānaya Svāhā",
+        "pt": "Om Śrīṁ Hrīṁ Klīṁ Glauṁ Gaṁ Gaṇapataye Vara Varada Sarvajanaṁ Me Vaśamānaya Svāhā",
+        "id": "Om Śrīṁ Hrīṁ Klīṁ Glauṁ Gaṁ Gaṇapataye Vara Varada Sarvajanaṁ Me Vaśamānaya Svāhā",
+        "th": "Om Śrīṁ Hrīṁ Klīṁ Glauṁ Gaṁ Gaṇapataye Vara Varada Sarvajanaṁ Me Vaśamānaya Svāhā"
       },
       "description": {
         "hi": "भगवान श्रीगणेश का प्रसिद्ध सिद्धि मंत्र, जो विघ्नों की निवृत्ति, बुद्धि, सफलता एवं शुभारम्भ के लिए जपा जाता है।",
-        "en": "A renowned Siddhi mantra of Lord Ganesha for removing obstacles, gaining wisdom, success, and auspicious beginnings."
+        "en": "A renowned Siddhi mantra of Lord Ganesha for removing obstacles, gaining wisdom, success, and auspicious beginnings.",
+        "sa": "भगवतः श्रीगणेशस्य प्रसिद्धः सिद्धिमन्त्रः, यः विघ्ननिवृत्तये, बुद्धये, साफल्यस्य, शुभारम्भस्य च जप्यते।",
+        "pa": "ਭਗਵਾਨ ਸ੍ਰੀ ਗਣੇਸ਼ ਦਾ ਪ੍ਰਸਿੱਧ ਸਿੱਧੀ ਮੰਤਰ, ਜੋ ਵਿਘਨਾਂ ਦੀ ਨਿਵਿਰਤੀ, ਬੁੱਧੀ, ਸਫਲਤਾ ਅਤੇ ਸ਼ੁਭ ਆਰੰਭ ਲਈ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ભગવાન શ્રીગણેશનો પ્રસિદ્ધ સિદ્ધિ મંત્ર, જે વિઘ્નોની નિવૃત્તિ, બુદ્ધિ, સફળતા અને શુભારંભ માટે જપવામાં આવે છે.",
+        "mr": "भगवान श्रीगणेशाचा प्रसिद्ध सिद्धी मंत्र, जो विघ्नांचे निवारण, बुद्धी, यश आणि शुभारंभासाठी जपला जातो.",
+        "bn": "ভগবান শ্রীগণেশের প্রসিদ্ধ সিদ্ধি মন্ত্র, যা বিঘ্ন নিবারণ, বুদ্ধি, সাফল্য ও শুভ আরম্ভের জন্য জপ করা হয়।",
+        "as": "ভগৱান শ্ৰীগণেশৰ প্ৰসিদ্ধ সিদ্ধি মন্ত্ৰ, যাক বিঘ্ন নিবাৰণ, বুদ্ধি, সফলতা আৰু শুভ আৰম্ভণিৰ বাবে জপ কৰা হয়।",
+        "ta": "தடைகளை நீக்கவும், அறிவு, வெற்றி மற்றும் மங்களகரமான தொடக்கத்திற்காகவும் ஜபிக்கப்படும் விநாயகப் பெருமானின் புகழ்பெற்ற சித்தி மந்திரம்.",
+        "te": "విఘ్నాలను తొలగించడానికి, బుద్ధి, విజయం మరియు శుభారంభాల కోసం జపించే గణేశుడి ప్రసిద్ధ సిద్ధి మంత్రం.",
+        "kn": "ವಿಘ್ನ ನಿವಾರಣೆ, ಬುದ್ಧಿ, ಯಶಸ್ಸು ಮತ್ತು ಶುಭಾರಂಭಕ್ಕಾಗಿ ಜಪಿಸುವ ಭಗವಾನ್ ಶ್ರೀಗಣೇಶನ ಪ್ರಸಿದ್ಧ ಸಿದ್ಧಿ ಮಂತ್ರ.",
+        "ml": "വിഘ്നങ്ങൾ നീങ്ങുന്നതിനും ബുദ്ധി, വിജയം, ശുഭാരംഭം എന്നിവയ്ക്കുമായി ജപിക്കുന്ന ശ്രീഗണപതിയുടെ പ്രസിദ്ധമായ സിദ്ധി മന്ത്രം.",
+        "or": "ଭଗବାନ ଶ୍ରୀଗଣେଶଙ୍କ ପ୍ରସିଦ୍ଧ ସିଦ୍ଧି ମନ୍ତ୍ର, ଯାହା ବିଘ୍ନ ନିବାରଣ, ବୁଦ୍ଧି, ସଫଳତା ଏବଂ ଶୁଭାରମ୍ଭ ପାଇଁ ଜପ କରାଯାଏ।",
+        "ne": "भगवान् श्रीगणेशको प्रसिद्ध सिद्धि मन्त्र, जुन विघ्न निवारण, बुद्धि, सफलता र शुभारम्भका लागि जपिन्छ।",
+        "fr": "Un célèbre mantra Siddhi du Seigneur Ganesh pour lever les obstacles et obtenir sagesse, succès et bons commencements.",
+        "de": "Ein bekanntes Siddhi-Mantra des Herrn Ganesha zur Beseitigung von Hindernissen sowie für Weisheit, Erfolg und einen glückverheißenden Neubeginn.",
+        "es": "Un renombrado mantra Siddhi del Señor Ganesha para eliminar obstáculos y obtener sabiduría, éxito y comienzos auspiciosos.",
+        "pt": "Um renomado mantra Siddhi do Senhor Ganesha para remover obstáculos e alcançar sabedoria, sucesso e começos auspiciosos.",
+        "id": "Mantra Siddhi terkenal milik Dewa Ganesha untuk menyingkirkan rintangan serta meraih kebijaksanaan, kesuksesan, dan awal yang baik.",
+        "th": "สิทธิมนต์อันเลื่องชื่อของพระพิฆเนศ เพื่อขจัดอุปสรรค เสริมสร้างปัญญา ความสำเร็จ และการเริ่มต้นอันเป็นมงคล"
       },
       "meaning": {
         "hi": "हे वरदायक गणपति! मेरे कार्यों में सफलता दें तथा सभी विघ्नों को दूर करें।",
-        "en": "O Bestower of boons, Lord Ganesha, remove obstacles and bless my endeavors with success."
+        "en": "O Bestower of boons, Lord Ganesha, remove obstacles and bless my endeavors with success.",
+        "sa": "हे वरदायक गणपते! मम कार्येषु साफल्यं देहि सर्वाणि विघ्नानि च दूरीकुरु।",
+        "pa": "ਹੇ ਵਰਦਾਇਕ ਗਣਪਤੀ! ਮੇਰੇ ਕਾਰਜਾਂ ਵਿੱਚ ਸਫਲਤਾ ਦਿਓ ਅਤੇ ਸਾਰੇ ਵਿਘਨ ਦੂਰ ਕਰੋ।",
+        "gu": "હે વરદાયક ગણપતિ! મારાં કાર્યોમાં સફળતા આપો અને સર્વ વિઘ્નો દૂર કરો.",
+        "mr": "हे वरदायक गणपती! माझ्या कार्यात यश दे आणि सर्व विघ्ने दूर कर.",
+        "bn": "হে বরদায়ক গণপতি! আমার কর্মে সাফল্য দান করো এবং সমস্ত বিঘ্ন দূর করো।",
+        "as": "হে বৰদায়ক গণপতি! মোৰ কামত সফলতা দিয়া আৰু সকলো বিঘ্ন দূৰ কৰা।",
+        "ta": "வரங்களை அருளும் விநாயகப் பெருமானே! தடைகளை நீக்கி என் முயற்சிகளுக்கு வெற்றியைத் தந்தருள்வாயாக.",
+        "te": "వరాలిచ్చే గణేశుడా! సకల విఘ్నాలను తొలగించి నా ప్రయత్నాలకు విజయాన్ని ప్రసాదించు.",
+        "kn": "ವರಪ್ರದಾಯಕನಾದ ಗಣೇಶನೇ! ಎಲ್ಲಾ ವಿಘ್ನಗಳನ್ನು ದೂರ ಮಾಡಿ ನನ್ನ ಪ್ರಯತ್ನಗಳಿಗೆ ಯಶಸ್ಸನ್ನು ಅನುಗ್ರಹಿಸು.",
+        "ml": "വരദായകനായ ഗണപതി ഭഗവാനേ! എല്ലാ തടസ്സങ്ങളും നീക്കി എന്റെ പ്രയത്നങ്ങൾക്ക് വിജയം നൽകണമേ.",
+        "or": "ହେ ବରଦାୟକ ଗଣପତି! ମୋର କାର୍ଯ୍ୟରେ ସଫଳତା ଦିଅ ଏବଂ ସମସ୍ତ ବିଘ୍ନ ଦୂର କର।",
+        "ne": "हे वरदायक गणपति! मेरा कार्यहरूमा सफलता दिनुहोस् र सबै विघ्नहरू दूर गर्नुहोस्।",
+        "fr": "Ô Seigneur Ganesh qui accordes les grâces, lève les obstacles et bénis mes entreprises de succès.",
+        "de": "O Gabenspender Ganesha, beseitige alle Hindernisse und segne meine Vorhaben mit Erfolg.",
+        "es": "Oh Señor Ganesha, dador de bendiciones, elimina los obstáculos y bendice mis esfuerzos con éxito.",
+        "pt": "Ó Senhor Ganesha, doador de bênçãos, remove os obstáculos e abençoa os meus esforços com sucesso.",
+        "id": "Wahai Dewa Ganesha pemberi anugerah, singkirkanlah rintangan dan berkahilah segala usahaku dengan kesuksesan.",
+        "th": "ข้าแต่พระพิฆเนศผู้ประทานพร โปรดขจัดอุปสรรคทั้งปวงและอำนวยพรให้ความเพียรของข้าพเจ้าประสบความสำเร็จ"
       },
       "keywords": {
         "hi": [
@@ -42,6 +132,114 @@
           "gnesh",
           "ganpati",
           "ganeshji"
+        ],
+        "sa": [
+          "गणेशमन्त्रः",
+          "गणपतिः",
+          "गं",
+          "गणेशः"
+        ],
+        "pa": [
+          "ਗਣੇਸ਼ ਮੰਤਰ",
+          "ਗਣਪਤੀ",
+          "ਗੰ",
+          "ਗਣੇਸ਼"
+        ],
+        "gu": [
+          "ગણેશ મંત્ર",
+          "ગણપતિ",
+          "ગં",
+          "ગણેશ"
+        ],
+        "mr": [
+          "गणेश मंत्र",
+          "गणपती",
+          "गं",
+          "गणेश"
+        ],
+        "bn": [
+          "গণেশ মন্ত্র",
+          "গণপতি",
+          "গং",
+          "গণেশ"
+        ],
+        "as": [
+          "গণেশ মন্ত্ৰ",
+          "গণপতি",
+          "গং",
+          "গণেশ"
+        ],
+        "ta": [
+          "கணேச மந்திரம்",
+          "கணபதி",
+          "கம்",
+          "விநாயகர்"
+        ],
+        "te": [
+          "గణేశ మంత్రం",
+          "గణపతి",
+          "గం",
+          "గణేశుడు"
+        ],
+        "kn": [
+          "ಗಣೇಶ ಮಂತ್ರ",
+          "ಗಣಪತಿ",
+          "ಗಂ",
+          "ಗಣೇಶ"
+        ],
+        "ml": [
+          "ഗണേശ മന്ത്രം",
+          "ഗണപതി",
+          "ഗം",
+          "ഗണേശൻ"
+        ],
+        "or": [
+          "ଗଣେଶ ମନ୍ତ୍ର",
+          "ଗଣପତି",
+          "ଗଂ",
+          "ଗଣେଶ"
+        ],
+        "ne": [
+          "गणेश मन्त्र",
+          "गणपति",
+          "गं",
+          "गणेश"
+        ],
+        "fr": [
+          "mantra ganesh",
+          "ganapati",
+          "gam",
+          "ganesh"
+        ],
+        "de": [
+          "ganesha mantra",
+          "ganapati",
+          "gam",
+          "ganesha"
+        ],
+        "es": [
+          "mantra ganesha",
+          "ganapati",
+          "gam",
+          "ganesha"
+        ],
+        "pt": [
+          "mantra ganesha",
+          "ganapati",
+          "gam",
+          "ganesha"
+        ],
+        "id": [
+          "mantra ganesha",
+          "ganapati",
+          "gam",
+          "ganesha"
+        ],
+        "th": [
+          "มนต์พระพิฆเนศ",
+          "คณปติ",
+          "คัม",
+          "พระพิฆเนศ"
         ]
       },
       "audio": ""

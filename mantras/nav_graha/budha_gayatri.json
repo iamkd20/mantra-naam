@@ -4,26 +4,116 @@
   "category": "nav_graha",
   "title": {
     "hi": "बुध गायत्री",
-    "en": "Budha Gayatri"
+    "en": "Budha Gayatri",
+    "sa": "बुध गायत्री",
+    "pa": "ਬੁੱਧ ਗਾਇਤਰੀ",
+    "gu": "બુધ ગાયત્રી",
+    "mr": "बुध गायत्री",
+    "bn": "বুধ গায়ত্রী",
+    "as": "বুধ গায়ত্ৰী",
+    "ta": "புதன் காயத்ரி",
+    "te": "బుధ గాయత్రి",
+    "kn": "ಬುಧ ಗಾಯತ್ರಿ",
+    "ml": "ബുധ ഗായത്രി",
+    "or": "ବୁଧ ଗାୟତ୍ରୀ",
+    "ne": "बुध गायत्री",
+    "fr": "Budha Gayatri",
+    "de": "Budha Gayatri",
+    "es": "Budha Gayatri",
+    "pt": "Budha Gayatri",
+    "id": "Budha Gayatri",
+    "th": "พระพุธ คายตรี"
   },
   "mantras": [
     {
       "id": "budha_gayatri",
       "title": {
         "hi": "बुध गायत्री",
-        "en": "Budha Gayatri"
+        "en": "Budha Gayatri",
+        "sa": "बुध गायत्री",
+        "pa": "ਬੁੱਧ ਗਾਇਤਰੀ",
+        "gu": "બુધ ગાયત્રી",
+        "mr": "बुध गायत्री",
+        "bn": "বুধ গায়ত্রী",
+        "as": "বুধ গায়ত্ৰী",
+        "ta": "புதன் காயத்ரி",
+        "te": "బుధ గాయత్రి",
+        "kn": "ಬುಧ ಗಾಯತ್ರಿ",
+        "ml": "ബുധ ഗായത്രി",
+        "or": "ବୁଧ ଗାୟତ୍ରୀ",
+        "ne": "बुध गायत्री",
+        "fr": "Budha Gayatri",
+        "de": "Budha Gayatri",
+        "es": "Budha Gayatri",
+        "pt": "Budha Gayatri",
+        "id": "Budha Gayatri",
+        "th": "พระพุธ คายตรี"
       },
       "mantra": {
         "hi": "ॐ सौम्यरूपाय विद्महे वाणीशाय धीमहि। तन्नो बुधः प्रचोदयात्॥",
-        "en": "Om Saumyarūpāya Vidmahe Vāṇīśāya Dhīmahi Tanno Budhaḥ Pracodayāt"
+        "en": "Om Saumyarūpāya Vidmahe Vāṇīśāya Dhīmahi Tanno Budhaḥ Pracodayāt",
+        "sa": "ॐ सौम्यरूपाय विद्महे वाणीशाय धीमहि। तन्नो बुधः प्रचोदयात्॥",
+        "pa": "ॐ ਸੌਮ੍ਯਰੂਪਾਯ ਵਿਦ੍ਮਹੇ ਵਾਣੀਸ਼ਾਯ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਬੁਧਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ સૌમ્યરૂપાય વિદ્મહે વાણીશાય ધીમહિ। તન્નો બુધઃ પ્રચોદયાત્॥",
+        "mr": "ॐ सौम्यरूपाय विद्महे वाणीशाय धीमहि। तन्नो बुधः प्रचोदयात्॥",
+        "bn": "ॐ সৌম্যরূপায বিদ্মহে বাণীশায ধীমহি। তন্নো বুধঃ প্রচোদযাত্॥",
+        "as": "ॐ সৌম্যৰূপায ৱিদ্মহে ৱাণীশায ধীমহি। তন্নো বুধঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் ஸௌம்யரூபாய வித்மஹே வாணீஶாய தீமஹி. தந்நோ புதஃ ப்ரசோதயாத்..",
+        "te": "ఓం సౌమ్యరూపాయ విద్మహే వాణీశాయ ధీమహి। తన్నో బుధః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಸೌಮ್ಯರೂಪಾಯ ವಿದ್ಮಹೇ ವಾಣೀಶಾಯ ಧೀಮಹಿ। ತನ್ನೋ ಬುಧಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം സൌമ്യരൂപായ വിദ്മഹേ വാണീശായ ധീമഹി। തന്നോ ബുധഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ ସୌମ୍ଯରୂପାଯ ବିଦ୍ମହେ ବାଣୀଶାଯ ଧୀମହି। ତନ୍ନୋ ବୁଧଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ सौम्यरूपाय विद्महे वाणीशाय धीमहि। तन्नो बुधः प्रचोदयात्॥",
+        "fr": "Om Saumyarūpāya Vidmahe Vāṇīśāya Dhīmahi Tanno Budhaḥ Pracodayāt",
+        "de": "Om Saumyarūpāya Vidmahe Vāṇīśāya Dhīmahi Tanno Budhaḥ Pracodayāt",
+        "es": "Om Saumyarūpāya Vidmahe Vāṇīśāya Dhīmahi Tanno Budhaḥ Pracodayāt",
+        "pt": "Om Saumyarūpāya Vidmahe Vāṇīśāya Dhīmahi Tanno Budhaḥ Pracodayāt",
+        "id": "Om Saumyarūpāya Vidmahe Vāṇīśāya Dhīmahi Tanno Budhaḥ Pracodayāt",
+        "th": "Om Saumyarūpāya Vidmahe Vāṇīśāya Dhīmahi Tanno Budhaḥ Pracodayāt"
       },
       "description": {
         "hi": "भगवान बुध की कृपा, वाणी की मधुरता, विद्या एवं सद्बुद्धि के लिए प्रसिद्ध गायत्री मंत्र।",
-        "en": "A Gayatri mantra invoking Lord Budha for eloquence, learning, wisdom, and divine guidance."
+        "en": "A Gayatri mantra invoking Lord Budha for eloquence, learning, wisdom, and divine guidance.",
+        "sa": "भगवतः बुधस्य कृपां वाङ्माधुर्यं विद्यां सद्बुद्धिं च प्राप्तुं प्रसिद्धः गायत्रीमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਬੁੱਧ ਦੀ ਕਿਰਪਾ, ਬਾਣੀ ਦੀ ਮਿਠਾਸ, ਵਿੱਦਿਆ ਅਤੇ ਸਦਬੁੱਧੀ ਲਈ ਪ੍ਰਸਿੱਧ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "ભગવાન બુધની કૃપા, વાણીની મધુરતા, વિદ્યા અને સદ્બુદ્ધિ માટે પ્રસિદ્ધ ગાયત્રી મંત્ર.",
+        "mr": "भगवान बुधांची कृपा, वाणीची मधुरता, विद्या आणि सद्बुद्धीसाठी प्रसिद्ध गायत्री मंत्र.",
+        "bn": "ভগবান বুধের কৃপা, বাক্-মাধুর্য, বিদ্যা ও সদ্‌বুদ্ধির জন্য প্রসিদ্ধ গায়ত্রী মন্ত্র।",
+        "as": "ভগৱান বুধৰ কৃপা, বাণীৰ মাধুৰ্য, বিদ্যা আৰু সদ্‌বুদ্ধিৰ বাবে প্ৰসিদ্ধ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "சொல்வன்மை, கல்வி, ஞானம் மற்றும் தெய்வீக வழிகாட்டுதலுக்காக புத பகவானை வழிபடும் காயத்ரி மந்திரம்.",
+        "te": "వాక్చాతుర్యం, విద్య, జ్ఞానం మరియు దైవ అనుగ్రహం కోసం బుధ భగవానుడిని ఆరాధించే గాయత్రీ మంత్రం.",
+        "kn": "ವಾಗ್ಮಿತೆ, ವಿದ್ಯೆ, ಜ್ಞಾನ ಮತ್ತು ದೈವಿಕ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಬುಧ ಭಗವಂತನನ್ನು ಪ್ರಾರ್ಥಿಸುವ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "വാക്ചാതുര്യത്തിനും വിദ്യയ്ക്കും ജ്ഞാനത്തിനും ദൈവികാനുഗ്രഹത്തിനുമായി ബുധഭഗവാനെ ആരാധിക്കുന്ന ഗായത്രി മന്ത്രം.",
+        "or": "ଭଗବାନ ବୁଧଙ୍କ କୃପା, ବାଣୀର ମଧୁରତା, ବିଦ୍ୟା ଓ ସଦ୍‌ବୁଦ୍ଧି ପାଇଁ ପ୍ରସିଦ୍ଧ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "भगवान् बुधको कृपा, वाणीको मधुरता, विद्या र सद्बुद्धिका लागि प्रसिद्ध गायत्री मन्त्र।",
+        "fr": "Un mantra Gayatri invoquant le Seigneur Budha pour l'éloquence, le savoir, la sagesse et la guidance divine.",
+        "de": "Ein Gayatri-Mantra zur Anrufung von Gott Budha für Beredsamkeit, Wissen, Weisheit und göttliche Führung.",
+        "es": "Un mantra Gayatri que invoca al Señor Budha para obtener elocuencia, aprendizaje, sabiduría y guía divina.",
+        "pt": "Um mantra Gayatri invocando o Senhor Budha para eloquência, aprendizado, sabedoria e orientação divina.",
+        "id": "Mantra Gayatri yang memohon kepada Dewa Budha untuk kefasihan, pengetahuan, kebijaksanaan, dan bimbingan ilahi.",
+        "th": "มนต์คายตรีบูชาพระพุธเพื่อวาทศิลป์ การเรียนรู้ ปัญญา และการนำทางอันศักดิ์สิทธิ์"
       },
       "meaning": {
         "hi": "हम सौम्य स्वरूप भगवान बुध का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon the gentle Lord Budha. May He enlighten our intellect."
+        "en": "We meditate upon the gentle Lord Budha. May He enlighten our intellect.",
+        "sa": "वयं सौम्यस्वरूपं भगवन्तं बुधं ध्यायामः। सः अस्माकं बुद्धिं प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਸੌਮਿਆ ਸਰੂਪ ਭਗਵਾਨ ਬੁੱਧ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "અમે સૌમ્ય સ્વરૂપ ભગવાન બુધનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "आम्ही सौम्य स्वरूप भगवान बुधांचे ध्यान करतो. ते आमच्या बुद्धीला प्रेरित करोत.",
+        "bn": "আমরা সৌম্যস্বরূপ ভগবান বুধের ধ্যান করি। তিনি আমাদের বুদ্ধিকে প্রেরণা দান করুন।",
+        "as": "আমি সৌম্য স্বৰূপ ভগৱান বুধৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক প্ৰেৰিত কৰক।",
+        "ta": "சாந்த வடிவமான புத பகவானை நாம் தியானிக்கிறோம். அவர் நமது அறிவை ஒளிரச் செய்வாராக.",
+        "te": "సౌమ్య స్వరూపుడైన బుధ భగవానుడిని మేము ధ్యానిస్తున్నాము. ఆయన మా బుద్ధిని ప్రకాశింపజేయుగాక.",
+        "kn": "ನಾವು ಸೌಮ್ಯ ಸ್ವರೂಪರಾದ ಭಗವಾನ್ ಬುಧನನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಅವರು ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಪ್ರೇರೇಪಿಸಲಿ.",
+        "ml": "സൗമ്യസ്വരൂപനായ ഭഗവാൻ ബുധനെ ഞങ്ങൾ ധ്യാനിക്കുന്നു. അവിടുന്ന് ഞങ്ങളുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ସୌମ୍ୟ ସ୍ୱରୂପ ଭଗବାନ ବୁଧଙ୍କୁ ଧ୍ୟାନ କରୁଛୁ। ସେ ଆମର ବୁଦ୍ଧିକୁ ପ୍ରେରିତ କରନ୍ତୁ।",
+        "ne": "हामी सौम्य स्वरूप भगवान् बुधको ध्यान गर्दछौँ। उहाँले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous méditons sur le doux Seigneur Budha. Puisse-t-il illuminer notre intellect.",
+        "de": "Wir meditieren über den sanften Gott Budha. Möge er unseren Intellekt erleuchten.",
+        "es": "Meditamos en el apacible Señor Budha. Que Él ilumine nuestro intelecto.",
+        "pt": "Meditamos no gentil Senhor Budha. Que Ele ilumine nosso intelecto.",
+        "id": "Kami bermeditasi kepada Dewa Budha yang lembut. Semoga Dia menerangi akal budi kami.",
+        "th": "ข้าพเจ้าทั้งหลายขอภาวนาถึงพระพุธผู้สงบงาม ขอพระองค์ทรงประทานแสงสว่างแห่งปัญญา"
       },
       "keywords": {
         "hi": [
@@ -37,6 +127,114 @@
           "mercury",
           "nav",
           "graha"
+        ],
+        "sa": [
+          "बुध गायत्री",
+          "बुधदेवः",
+          "बुध ग्रहः",
+          "नवग्रह"
+        ],
+        "pa": [
+          "ਬੁੱਧ ਗਾਇਤਰੀ",
+          "ਬੁੱਧਦੇਵ",
+          "ਬੁੱਧ ਗ੍ਰਹਿ",
+          "ਨਵਗ੍ਰਹਿ"
+        ],
+        "gu": [
+          "બુધ ગાયત્રી",
+          "બુધદેવ",
+          "બુધ ગ્રહ",
+          "નવગ્રહ"
+        ],
+        "mr": [
+          "बुध गायत्री",
+          "बुधदेव",
+          "बुध ग्रह",
+          "नवग्रह"
+        ],
+        "bn": [
+          "বুধ গায়ত্রী",
+          "বুধদেব",
+          "বুধ গ্রহ",
+          "নবগ্রহ"
+        ],
+        "as": [
+          "বুধ গায়ত্ৰী",
+          "বুধদেৱ",
+          "বুধ গ্ৰহ",
+          "নৱগ্ৰহ"
+        ],
+        "ta": [
+          "புதன் காயத்ரி",
+          "புதன்",
+          "புத பகவான்",
+          "நவக்கிரகம்"
+        ],
+        "te": [
+          "బుధ గాయత్రి",
+          "బుధుడు",
+          "బుధ గ్రహం",
+          "నవగ్రహాలు"
+        ],
+        "kn": [
+          "ಬುಧ ಗಾಯತ್ರಿ",
+          "ಬುಧ",
+          "ಬುಧ ಗ್ರಹ",
+          "ನವಗ್ರಹ"
+        ],
+        "ml": [
+          "ബുധ ഗായത്രി",
+          "ബുധൻ",
+          "ബുധ ഗ്രഹം",
+          "നവഗ്രഹം"
+        ],
+        "or": [
+          "ବୁଧ ଗାୟତ୍ରୀ",
+          "ବୁଧଦେବ",
+          "ବୁଧ ଗ୍ରହ",
+          "ନବଗ୍ରହ"
+        ],
+        "ne": [
+          "बुध गायत्री",
+          "बुधदेव",
+          "बुध ग्रह",
+          "नवग्रह"
+        ],
+        "fr": [
+          "budha gayatri",
+          "budha",
+          "mercure",
+          "navagraha"
+        ],
+        "de": [
+          "budha gayatri",
+          "budha",
+          "merkur",
+          "navagraha"
+        ],
+        "es": [
+          "budha gayatri",
+          "budha",
+          "mercurio",
+          "navagraha"
+        ],
+        "pt": [
+          "budha gayatri",
+          "budha",
+          "mercúrio",
+          "navagraha"
+        ],
+        "id": [
+          "budha gayatri",
+          "budha",
+          "merkurius",
+          "nawagraha"
+        ],
+        "th": [
+          "พระพุธ คายตรี",
+          "ดาวพุธ",
+          "พระพุธ",
+          "นวเคราะห์"
         ]
       },
       "audio": ""

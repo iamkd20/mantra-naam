@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "पशुपति मंत्र",
-    "en": "Pashupati Mantra"
+    "en": "Pashupati Mantra",
+    "sa": "पशुपतिमन्त्रः",
+    "pa": "ਪਸ਼ੂਪਤੀ ਮੰਤਰ",
+    "gu": "પશુપતિ મંત્ર",
+    "mr": "पशुपती मंत्र",
+    "bn": "পশুপতি মন্ত্র",
+    "as": "পশুপতি মন্ত্ৰ",
+    "ta": "பசுபதி மந்திரம்",
+    "te": "పశుపతి మంత్రం",
+    "kn": "ಪಶುಪತಿ ಮಂತ್ರ",
+    "ml": "പശുപതി മന്ത്രം",
+    "or": "ପଶୁପତି ମନ୍ତ୍ର",
+    "ne": "पशुपति मन्त्र",
+    "fr": "Mantra de Pashupati",
+    "de": "Pashupati-Mantra",
+    "es": "Mantra de Pashupati",
+    "pt": "Mantra de Pashupati",
+    "id": "Mantra Pashupati",
+    "th": "มนต์พระปศุปติ"
   },
   "mantras": [
     {
       "id": "pashupati_mantra",
       "title": {
         "hi": "पशुपति मंत्र",
-        "en": "Pashupati Mantra"
+        "en": "Pashupati Mantra",
+        "sa": "पशुपतिमन्त्रः",
+        "pa": "ਪਸ਼ੂਪਤੀ ਮੰਤਰ",
+        "gu": "પશુપતિ મંત્ર",
+        "mr": "पशुपती मंत्र",
+        "bn": "পশুপতি মন্ত্র",
+        "as": "পশুপতি মন্ত্ৰ",
+        "ta": "பசுபதி மந்திரம்",
+        "te": "పశుపతి మంత్రం",
+        "kn": "ಪಶುಪತಿ ಮಂತ್ರ",
+        "ml": "പശുപതി മന്ത്രം",
+        "or": "ପଶୁପତି ମନ୍ତ୍ର",
+        "ne": "पशुपति मन्त्र",
+        "fr": "Mantra de Pashupati",
+        "de": "Pashupati-Mantra",
+        "es": "Mantra de Pashupati",
+        "pt": "Mantra de Pashupati",
+        "id": "Mantra Pashupati",
+        "th": "มนต์พระปศุปติ"
       },
       "mantra": {
         "hi": "ॐ पशुपतये नमः ॥",
-        "en": "Om Pashupataye Namah."
+        "en": "Om Pashupataye Namah.",
+        "sa": "ॐ पशुपतये नमः ॥",
+        "pa": "ॐ ਪਸ਼ੁਪਤਯੇ ਨਮਹ ॥",
+        "gu": "ૐ પશુપતયે નમઃ ॥",
+        "mr": "ॐ पशुपतये नमः ॥",
+        "bn": "ॐ পশুপতযে নমঃ ॥",
+        "as": "ॐ পশুপতযে নমঃ ॥",
+        "ta": "ஓம் பஶுபதயே நமஃ ..",
+        "te": "ఓం పశుపతయే నమః ॥",
+        "kn": "ಓಂ ಪಶುಪತಯೇ ನಮಃ ॥",
+        "ml": "ഓം പശുപതയേ നമഃ ॥",
+        "or": "ଓଁ ପଶୁପତଯେ ନମଃ ॥",
+        "ne": "ॐ पशुपतये नमः ॥",
+        "fr": "Om Pashupataye Namah.",
+        "de": "Om Pashupataye Namah.",
+        "es": "Om Pashupataye Namah.",
+        "pt": "Om Pashupataye Namah.",
+        "id": "Om Pashupataye Namah.",
+        "th": "Om Pashupataye Namah."
       },
       "description": {
         "hi": "ॐ पशुपतये नमः भगवान शिव के पशुपति (समस्त जीवों के स्वामी) स्वरूप को समर्पित पवित्र मंत्र है। 'पशु' का अर्थ है अज्ञान और पाश (बंधन) से बंधे हुए जीव, और 'पति' का अर्थ है स्वामी। यह मंत्र पाशविक प्रवृत्तियों (क्रोध, लोभ, मोह) पर विजय प्राप्त करने और शिव के प्रति आत्मसमर्पण के लिए जपा जाता है।",
-        "en": "The Pashupati Mantra is a sacred chant dedicated to Lord Shiva as Pashupati, the Lord of all living beings (Pashu). It is chanted to overcome lower animalistic instincts (anger, greed, delusion) and to realize the divine self by surrendering to the supreme Lord."
+        "en": "The Pashupati Mantra is a sacred chant dedicated to Lord Shiva as Pashupati, the Lord of all living beings (Pashu). It is chanted to overcome lower animalistic instincts (anger, greed, delusion) and to realize the divine self by surrendering to the supreme Lord.",
+        "sa": "ॐ पशुपतये नमः इति भगवतः शिवस्य पशुपतिस्वरूपाय (समस्तजीवनाथाय) समर्पितः पवित्रः मन्त्रः अस्ति। 'पशुः' इत्यस्य अर्थः अज्ञानपाशबद्धः जीवः, 'पतिः' इत्यस्य अर्थः स्वामी। अयं मन्त्रः पाशविकप्रवृत्तीनां (क्रोध-लोभ-मोहानां) जयाय शिवाय आत्मसमर्पणाय च जप्यते।",
+        "pa": "ॐ ਪਸ਼ੂਪਤਯੇ ਨਮਃ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਪਸ਼ੂਪਤੀ (ਸਾਰੇ ਜੀਵਾਂ ਦੇ ਸੁਆਮੀ) ਸਰੂਪ ਨੂੰ ਸਮਰਪਿਤ ਪਵਿੱਤਰ ਮੰਤਰ ਹੈ। 'ਪਸ਼ੂ' ਦਾ ਅਰਥ ਅਗਿਆਨ ਅਤੇ ਬੰਧਨਾਂ ਵਿੱਚ ਬੱਝਿਆ ਜੀਵ, ਅਤੇ 'ਪਤੀ' ਦਾ ਅਰਥ ਸੁਆਮੀ ਹੈ। ਇਹ ਮੰਤਰ ਕ੍ਰੋਧ, ਲੋਭ, ਮੋਹ ਵਰਗੀਆਂ ਪ੍ਰਵਿਰਤੀਆਂ 'ਤੇ ਜਿੱਤ ਪਾਉਣ ਅਤੇ ਸ਼ਿਵ ਪ੍ਰਤੀ ਆਤਮ-ਸਮਰਪਣ ਲਈ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ૐ પશુપતયે નમઃ ભગવાન શિવના પશુપતિ (સર્વ જીવોના સ્વામી) સ્વરૂપને સમર્પિત પવિત્ર મંત્ર છે. ક્રોધ, લોભ અને મોહ જેવી વૃત્તિઓ પર વિજય મેળવવા તથા શિવને આત્મસમર્પણ કરીને દિવ્ય સ્વરૂપનો બોધ પામવા આ મંત્રનો જાપ કરવામાં આવે છે.",
+        "mr": "ॐ पशुपतये नमः हा भगवान शिवाच्या पशुपती (सर्व जीवांचे स्वामी) स्वरूपाला समर्पित पवित्र मंत्र आहे. क्रोध, लोभ, मोह यांसारख्या प्रवृत्तींवर विजय मिळवण्यासाठी आणि शिवाला आत्मसमर्पण करण्यासाठी या मंत्राचा जप केला जातो.",
+        "bn": "ওম্ পশুপতয়ে নমঃ ভগবান শিবের পশুপতি (সকল প্রাণীর অধিপতি) রূপে নিবেদিত পবিত্র মন্ত্র। ক্রোধ, লোভ ও মোহের মতো আসক্তি জয় করে শিবের কাছে আত্মসমর্পণের মাধ্যমে দিব্য আত্মোপলব্ধি লাভের জন্য এই মন্ত্র জপ করা হয়।",
+        "as": "ওঁ পশুপতয়ে নমঃ ভগৱান শিৱৰ পশুপতি (সকলো জীৱৰ স্বামী) স্বৰূপত উৎসৰ্গিত পৱিত্ৰ মন্ত্ৰ। ক্ৰোধ, লোভ, মোহ আদি প্ৰবৃত্তি জয় কৰি শিৱৰ ওচৰত আত্মসমৰ্পণ কৰিবলৈ এই মন্ত্ৰ জপ কৰা হয়।",
+        "ta": "பசுபதி மந்திரம் அனைத்து உயிர்களுக்கும் தலைவனான (பசு) பசுபதி வடிவ சிவபெருமானுக்கு அர்ப்பணிக்கப்பட்ட புனித மந்திரமாகும். கோபம், பேராசை, மாயை போன்ற கீழ்மை குணங்களை வென்று, இறைவனிடம் சரணடைந்து ஆன்ம உணர்வு பெற இது ஜபிக்கப்படுகிறது.",
+        "te": "పశుపతి మంత్రం సకల ప్రాణులకు అధిపతి అయిన పశుపతి రూపంలోని శివునికి అంకితమైన పవిత్ర మంత్రం. క్రోధం, లోభం, మోహం వంటి ప్రవృత్తులను జయించి, పరమాత్మకు శరణాగతి పొందడానికి దీనిని జపిస్తారు.",
+        "kn": "ಪಶುಪತಿ ಮಂತ್ರವು ಸಕಲ ಜೀವಿಗಳ ಒಡೆಯನಾದ ಪಶುಪತಿ ರೂಪದ ಶಿವನಿಗೆ ಸಮರ್ಪಿತವಾದ ಪವಿತ್ರ ಮಂತ್ರವಾಗಿದೆ. ಕೋಪ, ಲೋಭ, ಮೋಹಗಳಂತಹ ಪ್ರವೃತ್ತಿಗಳನ್ನು ಗೆದ್ದು ಶಿವನಲ್ಲಿ ಶರಣಾಗಲು ಇದನ್ನು ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "പശുപതി മന്ത്രം സകല ജീവജാലങ്ങളുടെയും നാഥനായ പശുപതി രൂപത്തിലുള്ള ശിവന് സമർപ്പിച്ചിട്ടുള്ള പുണ്യമന്ത്രമാണ്. ക്രോധം, ലോഭം, മോഹം തുടങ്ങിയ വികാരങ്ങളെ അതിജീവിച്ച് പരമേശ്വരനിൽ സമർപ്പിക്കാൻ ഇത് ജപിക്കുന്നു.",
+        "or": "ପଶୁପତି ମନ୍ତ୍ର ଭଗବାନ ଶିବଙ୍କ ପଶୁପତି (ସମସ୍ତ ଜୀବଙ୍କ ସ୍ୱାମୀ) ସ୍ୱରୂପଙ୍କୁ ସମର୍ପିତ ପବିତ୍ର ମନ୍ତ୍ର। କ୍ରୋଧ, ଲୋଭ ଓ ମୋହ ଉପରେ ବିଜୟ ଲାଭ କରି ଶିବଙ୍କ ନିକଟରେ ଆତ୍ମସମର୍ପଣ କରିବା ପାଇଁ ଏହା ଜପ କରାଯାଏ।",
+        "ne": "ॐ पशुपतये नमः भगवान् शिवको पशुपति (समस्त जीवका स्वामी) स्वरूपमा समर्पित पवित्र मन्त्र हो। 'पशु' को अर्थ अज्ञान र पाश (बन्धन) ले बाँधिएको जीव र 'पति' को अर्थ स्वामी हो। यो मन्त्र पाशविक प्रवृत्ति (क्रोध, लोभ, मोह) माथि विजय प्राप्त गर्न र शिवप्रति आत्मसमर्पणका लागि जपिन्छ।",
+        "fr": "Le mantra de Pashupati est un chant sacré dédié au Seigneur Shiva en tant que Pashupati, le Seigneur de tous les êtres vivants (Pashu). Il est récité pour surmonter les instincts inférieurs (colère, avidité, illusion) et réaliser le soi divin par l'abandon au Seigneur suprême.",
+        "de": "Das Pashupati-Mantra ist ein heiliger Gesang an Shiva als Pashupati, den Herrn aller Lebewesen (Pashu). Es wird gechantet, um niedere Triebe wie Zorn, Gier und Verblendung zu überwinden und durch Hingabe an den höchsten Herrn zum göttlichen Selbst zu erwachen.",
+        "es": "El mantra de Pashupati es un canto sagrado dedicado al Señor Shiva como Pashupati, el Señor de todos los seres vivos (Pashu). Se recita para superar los instintos inferiores (ira, codicia, engaño) y realizar el ser divino mediante la entrega al Señor supremo.",
+        "pt": "O mantra de Pashupati é um canto sagrado dedicado ao Senhor Shiva como Pashupati, o Senhor de todos os seres vivos (Pashu). É entoado para superar os instintos inferiores (raiva, ganância, ilusão) e realizar o eu divino por meio da entrega ao Senhor supremo.",
+        "id": "Mantra Pashupati adalah lantunan suci yang dipersembahkan kepada Dewa Siwa sebagai Pashupati, Penguasa semua makhluk hidup (Pashu). Mantra ini dilantunkan untuk menaklukkan sifat rendah (amarah, keserakahan, khayalan) dan menyadari diri ilahi melalui penyerahan diri kepada Tuhan.",
+        "th": "มนต์พระปศุปติเป็นบทสวดอันศักดิ์สิทธิ์ที่อุทิศแด่พระศิวะในพระนามปศุปติ ผู้เป็นใหญ่เหนือสรรพสัตว์ทั้งปวง นิยมสวดเพื่อเอาชนะกิเลสเบื้องต่ำ (ความโกรธ ความโลภ ความหลง) และน้อมถวายตนต่อองค์พระผู้เป็นเจ้าสูงสุด"
       },
       "meaning": {
         "hi": "मैं समस्त जीवों के स्वामी भगवान पशुपति को प्रणाम करता हूँ। वे हमें करुणा, संरक्षण, आत्मसंयम, धर्म एवं आध्यात्मिक जीवन का मार्ग प्रदान करें।",
-        "en": "I bow to Lord Pashupati, the Lord of all living beings. May He bless us with compassion, protection, self-discipline, righteousness, and guidance on the spiritual path."
+        "en": "I bow to Lord Pashupati, the Lord of all living beings. May He bless us with compassion, protection, self-discipline, righteousness, and guidance on the spiritual path.",
+        "sa": "अहं सर्वजीवस्वामिनं भगवन्तं पशुपतिं प्रणमामि। सः अस्मभ्यं करुणां रक्षणम् आत्मसंयमं धर्मम् आध्यात्मिकजीवनमार्गं च प्रयच्छतु।",
+        "pa": "ਮੈਂ ਸਾਰੇ ਜੀਵਾਂ ਦੇ ਸੁਆਮੀ ਭਗਵਾਨ ਪਸ਼ੂਪਤੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ। ਉਹ ਸਾਨੂੰ ਕਰੁਣਾ, ਰੱਖਿਆ, ਆਤਮ-ਸੰਜਮ, ਧਰਮ ਅਤੇ ਅਧਿਆਤਮਿਕ ਜੀਵਨ ਦਾ ਮਾਰਗ ਪ੍ਰਦਾਨ ਕਰਨ।",
+        "gu": "હું સર્વ જીવોના સ્વામી ભગવાન પશુપતિને પ્રણામ કરું છું. તેઓ અમને કરુણા, રક્ષણ, આત્મસંયમ, ધર્મ અને આધ્યાત્મિક માર્ગ પ્રદાન કરે.",
+        "mr": "मी सर्व जीवांचे स्वामी भगवान पशुपतींना वंदन करतो. ते आम्हाला करुणा, रक्षण, आत्मसंयम, धर्म आणि आध्यात्मिक जीवनाचा मार्ग देवोत.",
+        "bn": "আমি সকল প্রাণীর অধিপতি ভগবান পশুপতিকে প্রণাম করি। তিনি যেন আমাদের করুণা, সুরক্ষা, আত্মসংযম, ধর্ম ও আধ্যাত্মিক পথের দিশা দান করেন।",
+        "as": "মই সকলো জীৱৰ স্বামী ভগৱান পশুপতিক প্ৰণাম কৰোঁ। তেওঁ আমাক কৰুণা, সুৰক্ষা, আত্মসংযম, ধৰ্ম আৰু আধ্যাত্মিক পথৰ দিশা প্ৰদান কৰক।",
+        "ta": "அனைத்து உயிர்களுக்கும் தலைவனான பகவான் பசுபதியை வணங்குகிறேன். அவர் நமக்குக் கருணை, பாதுகாப்பு, தன்னடக்கம், தர்மம் மற்றும் ஆன்மீக வழிகாட்டுதலை அருள்வாராக.",
+        "te": "సకల ప్రాణులకు అధిపతి అయిన భగవాన్ పశుపతికి నమస్కరిస్తున్నాను. ఆయన మాకు కరుణ, రక్షణ, ఆత్మసంయమనం, ధర్మం మరియు ఆధ్యాత్మిక మార్గదర్శకత్వం ప్రసాదించుగాక.",
+        "kn": "ಸಕಲ ಜೀವಿಗಳ ಒಡೆಯನಾದ ಭಗವಾನ್ ಪಶುಪತಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ. ಅವರು ನಮಗೆ ಕರುಣೆ, ರಕ್ಷಣೆ, ಆತ್ಮಸಂಯಮ, ಧರ್ಮ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಮಾರ್ಗವನ್ನು ಅನುಗ್ರಹಿಸಲಿ.",
+        "ml": "സകല ജീവജാലങ്ങളുടെയും നാഥനായ ഭഗവാൻ പശുപതിയെ ഞാൻ നമിക്കുന്നു. അദ്ദേഹം നമുക്ക് കരുണയും സംരക്ഷണവും ആത്മസംയമനവും ധർമ്മവും ആത്മീയ മാർഗ്ഗനിർദ്ദേശവും നൽകട്ടെ.",
+        "or": "ମୁଁ ସମସ୍ତ ଜୀବଙ୍କ ସ୍ୱାମୀ ଭଗବାନ ପଶୁପତିଙ୍କୁ ପ୍ରଣାମ କରୁଛି। ସେ ଆମକୁ କରୁଣା, ସୁରକ୍ଷା, ଆତ୍ମସଂଯମ, ଧର୍ମ ଓ ଆଧ୍ୟାତ୍ମିକ ମାର୍ଗ ପ୍ରଦାନ କରନ୍ତୁ।",
+        "ne": "म समस्त जीवका स्वामी भगवान् पशुपतिलाई प्रणाम गर्दछु। उहाँले हामीलाई करुणा, संरक्षण, आत्मसंयम, धर्म एवं आध्यात्मिक जीवनको मार्ग प्रदान गरून्।",
+        "fr": "Je m'incline devant le Seigneur Pashupati, le Seigneur de tous les êtres vivants. Puisse-t-il nous bénir de compassion, de protection, de maîtrise de soi, de droiture et de guidance sur le chemin spirituel.",
+        "de": "Ich verneige mich vor Pashupati, dem Herrn aller Lebewesen. Möge er uns mit Mitgefühl, Schutz, Selbstdisziplin, Rechtschaffenheit und Führung auf dem spirituellen Weg segnen.",
+        "es": "Me inclino ante el Señor Pashupati, el Señor de todos los seres vivos. Que nos bendiga con compasión, protección, autodisciplina, rectitud y guía en el camino espiritual.",
+        "pt": "Curvo-me diante do Senhor Pashupati, o Senhor de todos os seres vivos. Que ele nos abençoe com compaixão, proteção, autodisciplina, retidão e orientação no caminho espiritual.",
+        "id": "Aku bersujud kepada Dewa Pashupati, Penguasa semua makhluk hidup. Semoga Beliau memberkahi kami dengan kasih sayang, perlindungan, pengendalian diri, kebenaran, dan bimbingan di jalan spiritual.",
+        "th": "ข้าพเจ้าขอน้อมสักการะแด่พระปศุปติ เจ้าแห่งสรรพสัตว์ทั้งปวง ขอพระองค์ทรงประทานความเมตตา การคุ้มครอง การควบคุมตนเอง ธรรมะ และแนวทางบนเส้นทางแห่งจิตวิญญาณแก่เราด้วยเทอญ"
       },
       "keywords": {
         "hi": [
@@ -87,6 +177,155 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "पशुपतिमन्त्रः",
+          "ॐ पशुपतये नमः",
+          "पशुपतिः",
+          "पशुपतिनाथः",
+          "शिवः",
+          "महादेवः"
+        ],
+        "pa": [
+          "ਪਸ਼ੂਪਤੀ ਮੰਤਰ",
+          "ॐ ਪਸ਼ੂਪਤਯੇ ਨਮਃ",
+          "ਪਸ਼ੂਪਤੀ",
+          "ਪਸ਼ੂਪਤੀਨਾਥ",
+          "ਸ਼ਿਵ",
+          "ਮਹਾਦੇਵ",
+          "ਨੇਪਾਲ ਪਸ਼ੂਪਤੀਨਾਥ"
+        ],
+        "gu": [
+          "પશુપતિ મંત્ર",
+          "ૐ પશુપતયે નમઃ",
+          "પશુપતિ",
+          "પશુપતિનાથ",
+          "શિવ",
+          "મહાદેવ",
+          "નેપાળ પશુપતિનાથ"
+        ],
+        "mr": [
+          "पशुपती मंत्र",
+          "ॐ पशुपतये नमः",
+          "पशुपती",
+          "पशुपतीनाथ",
+          "शिव",
+          "महादेव",
+          "नेपाळ पशुपतीनाथ"
+        ],
+        "bn": [
+          "পশুপতি মন্ত্র",
+          "ওম্ পশুপতয়ে নমঃ",
+          "পশুপতি",
+          "পশুপতিনাথ",
+          "শিব",
+          "মহাদেব",
+          "নেপাল পশুপতিনাথ"
+        ],
+        "as": [
+          "পশুপতি মন্ত্ৰ",
+          "ওঁ পশুপতয়ে নমঃ",
+          "পশুপতি",
+          "পশুপতিনাথ",
+          "শিৱ",
+          "মহাদেৱ"
+        ],
+        "ta": [
+          "பசுபதி மந்திரம்",
+          "ஓம் பசுபதயே நமஹ",
+          "பசுபதி",
+          "பசுபதிநாத்",
+          "சிவன்",
+          "மகாதேவன்"
+        ],
+        "te": [
+          "పశుపతి మంత్రం",
+          "ఓం పశుపతయే నమః",
+          "పశుపతి",
+          "పశుపతినాథ్",
+          "శివుడు",
+          "మహాదేవ"
+        ],
+        "kn": [
+          "ಪಶುಪತಿ ಮಂತ್ರ",
+          "ಓಂ ಪಶುಪತಯೇ ನಮಃ",
+          "ಪಶುಪತಿ",
+          "ಪಶುಪತಿನಾಥ",
+          "ಶಿವ",
+          "ಮಹಾದೇವ"
+        ],
+        "ml": [
+          "പശുപതി മന്ത്രം",
+          "ഓം പശുപതയേ നമഃ",
+          "പശുപതി",
+          "പശുപതിനാഥ്",
+          "ശിവൻ",
+          "മഹാദേവൻ"
+        ],
+        "or": [
+          "ପଶୁପତି ମନ୍ତ୍ର",
+          "ଓଁ ପଶୁପତୟେ ନମଃ",
+          "ପଶୁପତି",
+          "ପଶୁପତିନାଥ",
+          "ଶିବ",
+          "ମହାଦେବ"
+        ],
+        "ne": [
+          "पशुपति मन्त्र",
+          "ॐ पशुपतये नमः",
+          "पशुपति",
+          "पशुपतिनाथ",
+          "नेपाल पशुपतिनाथ",
+          "शिव",
+          "महादेव"
+        ],
+        "fr": [
+          "mantra pashupati",
+          "om pashupataye namah",
+          "pashupati",
+          "pashupatinath",
+          "shiva",
+          "mahadev"
+        ],
+        "de": [
+          "pashupati mantra",
+          "om pashupataye namah",
+          "pashupati",
+          "pashupatinath",
+          "shiva",
+          "mahadev"
+        ],
+        "es": [
+          "mantra pashupati",
+          "om pashupataye namah",
+          "pashupati",
+          "pashupatinath",
+          "shiva",
+          "mahadev"
+        ],
+        "pt": [
+          "mantra pashupati",
+          "om pashupataye namah",
+          "pashupati",
+          "pashupatinath",
+          "shiva",
+          "mahadev"
+        ],
+        "id": [
+          "mantra pashupati",
+          "om pashupataye namah",
+          "pashupati",
+          "pashupatinath",
+          "siwa",
+          "mahadewa"
+        ],
+        "th": [
+          "มนต์พระปศุปติ",
+          "โอม ปศุปตเย นะมะห์",
+          "ปศุปติ",
+          "ปศุปตินาถ",
+          "พระศิวะ",
+          "มหาเทพ"
         ]
       },
       "audio": "pashupati_mantra.mp3"

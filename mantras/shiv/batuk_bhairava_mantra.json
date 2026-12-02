@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "बटुक भैरव मंत्र",
-    "en": "Batuk Bhairava Mantra"
+    "en": "Batuk Bhairava Mantra",
+    "sa": "बटुकभैरवमन्त्रः",
+    "pa": "ਬਟੁਕ ਭੈਰਵ ਮੰਤਰ",
+    "gu": "બટુક ભૈરવ મંત્ર",
+    "mr": "बटुक भैरव मंत्र",
+    "bn": "বটুক ভৈরব মন্ত্র",
+    "as": "বটুক ভৈৰৱ মন্ত্ৰ",
+    "ta": "படுக பைரவர் மந்திரம்",
+    "te": "బటుక భైరవ మంత్రం",
+    "kn": "ಬಟುಕ ಭೈರವ ಮಂತ್ರ",
+    "ml": "ബടുക ഭൈരവ മന്ത്രം",
+    "or": "ବଟୁକ ଭୈରବ ମନ୍ତ୍ର",
+    "ne": "बटुक भैरव मन्त्र",
+    "fr": "Mantra de Batuk Bhairava",
+    "de": "Batuk-Bhairava-Mantra",
+    "es": "Mantra de Batuk Bhairava",
+    "pt": "Mantra de Batuk Bhairava",
+    "id": "Mantra Batuk Bhairava",
+    "th": "มนต์พระพตุกไภรวะ"
   },
   "mantras": [
     {
       "id": "batuk_bhairava_mantra",
       "title": {
         "hi": "बटुक भैरव मंत्र",
-        "en": "Batuk Bhairava Mantra"
+        "en": "Batuk Bhairava Mantra",
+        "sa": "बटुकभैरवमन्त्रः",
+        "pa": "ਬਟੁਕ ਭੈਰਵ ਮੰਤਰ",
+        "gu": "બટુક ભૈરવ મંત્ર",
+        "mr": "बटुक भैरव मंत्र",
+        "bn": "বটুক ভৈরব মন্ত্র",
+        "as": "বটুক ভৈৰৱ মন্ত্ৰ",
+        "ta": "படுக பைரவர் மந்திரம்",
+        "te": "బటుక భైరవ మంత్రం",
+        "kn": "ಬಟುಕ ಭೈರವ ಮಂತ್ರ",
+        "ml": "ബടുക ഭൈരവ മന്ത്രം",
+        "or": "ବଟୁକ ଭୈରବ ମନ୍ତ୍ର",
+        "ne": "बटुक भैरव मन्त्र",
+        "fr": "Mantra de Batuk Bhairava",
+        "de": "Batuk-Bhairava-Mantra",
+        "es": "Mantra de Batuk Bhairava",
+        "pt": "Mantra de Batuk Bhairava",
+        "id": "Mantra Batuk Bhairava",
+        "th": "มนต์พระพตุกไภรวะ"
       },
       "mantra": {
         "hi": "ॐ ह्रीं बटुकाय आपदुद्धारणाय कुरु कुरु बटुकाय ह्रीं ॥",
-        "en": "Om Hreem Batukaya Apaduddharanaya Kuru Kuru Batukaya Hreem."
+        "en": "Om Hreem Batukaya Apaduddharanaya Kuru Kuru Batukaya Hreem.",
+        "sa": "ॐ ह्रीं बटुकाय आपदुद्धारणाय कुरु कुरु बटुकाय ह्रीं ॥",
+        "pa": "ॐ ਹ੍ਰੀਂ ਬਟੁਕਾਯ ਆਪਦੁਦ੍ਧਾਰਣਾਯ ਕੁਰੁ ਕੁਰੁ ਬਟੁਕਾਯ ਹ੍ਰੀਂ ॥",
+        "gu": "ૐ હ્રીં બટુકાય આપદુદ્ધારણાય કુરુ કુરુ બટુકાય હ્રીં ॥",
+        "mr": "ॐ ह्रीं बटुकाय आपदुद्धारणाय कुरु कुरु बटुकाय ह्रीं ॥",
+        "bn": "ॐ হ্রীং বটুকায আপদুদ্ধারণায কুরু কুরু বটুকায হ্রীং ॥",
+        "as": "ॐ হ্ৰীং বটুকায আপদুদ্ধাৰণায কুৰু কুৰু বটুকায হ্ৰীং ॥",
+        "ta": "ஓம் ஹ்ரீம் படுகாய ஆபதுத்தாரணாய குரு குரு படுகாய ஹ்ரீம் ..",
+        "te": "ఓం హ్రీం బటుకాయ ఆపదుద్ధారణాయ కురు కురు బటుకాయ హ్రీం ॥",
+        "kn": "ಓಂ ಹ್ರೀಂ ಬಟುಕಾಯ ಆಪದುದ್ಧಾರಣಾಯ ಕುರು ಕುರು ಬಟುಕಾಯ ಹ್ರೀಂ ॥",
+        "ml": "ഓം ഹ്രീം ബടുകായ ആപദുദ്ധാരണായ കുരു കുരു ബടുകായ ഹ്രീം ॥",
+        "or": "ଓଁ ହ୍ରୀଂ ବଟୁକାଯ ଆପଦୁଦ୍ଧାରଣାଯ କୁରୁ କୁରୁ ବଟୁକାଯ ହ୍ରୀଂ ॥",
+        "ne": "ॐ ह्रीं बटुकाय आपदुद्धारणाय कुरु कुरु बटुकाय ह्रीं ॥",
+        "fr": "Om Hreem Batukaya Apaduddharanaya Kuru Kuru Batukaya Hreem.",
+        "de": "Om Hreem Batukaya Apaduddharanaya Kuru Kuru Batukaya Hreem.",
+        "es": "Om Hreem Batukaya Apaduddharanaya Kuru Kuru Batukaya Hreem.",
+        "pt": "Om Hreem Batukaya Apaduddharanaya Kuru Kuru Batukaya Hreem.",
+        "id": "Om Hreem Batukaya Apaduddharanaya Kuru Kuru Batukaya Hreem.",
+        "th": "Om Hreem Batukaya Apaduddharanaya Kuru Kuru Batukaya Hreem."
       },
       "description": {
         "hi": "बटुक भैरव मंत्र भगवान शिव के बाल भैरव स्वरूप को समर्पित एक शक्तिशाली तांत्रिक मंत्र है। बटुक भैरव अत्यंत दयालु और शीघ्र प्रसन्न होने वाले देवता हैं। इस मंत्र का विशेष रूप से उपयोग अचानक आने वाले संकटों को टालने, भय से मुक्ति, और तंत्र साधना में शीघ्र सफलता और सुरक्षा प्राप्त करने के लिए किया जाता है।",
-        "en": "The Batuk Bhairava Mantra is a powerful Tantrik mantra dedicated to the youthful form of Lord Bhairava. Known for His swift compassion, Batuk Bhairava is invoked to immediately avert sudden crises, overcome fear, and ensure absolute protection and rapid success in spiritual or Tantrik practices."
+        "en": "The Batuk Bhairava Mantra is a powerful Tantrik mantra dedicated to the youthful form of Lord Bhairava. Known for His swift compassion, Batuk Bhairava is invoked to immediately avert sudden crises, overcome fear, and ensure absolute protection and rapid success in spiritual or Tantrik practices.",
+        "sa": "बटुकभैरवमन्त्रः भगवतः शिवस्य बालभैरवस्वरूपाय समर्पितः शक्तिशाली तान्त्रिकमन्त्रः अस्ति। बटुकभैरवः अत्यन्तं दयालुः शीघ्रप्रसन्नश्च देवः अस्ति। अस्य मन्त्रस्य जपः आकस्मिकसङ्कटनिवारणाय, भयमुक्तये, तन्त्रसाधनायां च शीघ्रसाफल्याय रक्षणाय च क्रियते।",
+        "pa": "ਬਟੁਕ ਭੈਰਵ ਮੰਤਰ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਬਾਲ ਭੈਰਵ ਸਰੂਪ ਨੂੰ ਸਮਰਪਿਤ ਇੱਕ ਸ਼ਕਤੀਸ਼ਾਲੀ ਤਾਂਤਰਿਕ ਮੰਤਰ ਹੈ। ਬਟੁਕ ਭੈਰਵ ਬਹੁਤ ਦਿਆਲੂ ਅਤੇ ਜਲਦੀ ਪ੍ਰਸੰਨ ਹੋਣ ਵਾਲੇ ਦੇਵਤਾ ਹਨ। ਇਸ ਮੰਤਰ ਦਾ ਜਾਪ ਅਚਾਨਕ ਆਉਣ ਵਾਲੇ ਸੰਕਟਾਂ ਨੂੰ ਟਾਲਣ, ਡਰ ਤੋਂ ਮੁਕਤੀ, ਅਤੇ ਸਾਧਨਾ ਵਿੱਚ ਸੁਰੱਖਿਆ ਤੇ ਸਫਲਤਾ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
+        "gu": "બટુક ભૈરવ મંત્ર ભગવાન શિવના બાલ ભૈરવ સ્વરૂપને સમર્પિત એક શક્તિશાળી તાંત્રિક મંત્ર છે. બટુક ભૈરવ અત્યંત દયાળુ અને શીઘ્ર પ્રસન્ન થનારા દેવ છે. આ મંત્રનો જાપ અચાનક આવતા સંકટોને ટાળવા, ભયથી મુક્તિ અને સાધનામાં સુરક્ષા તથા સફળતા મેળવવા માટે કરવામાં આવે છે.",
+        "mr": "बटुक भैरव मंत्र हा भगवान शिवाच्या बाल भैरव स्वरूपाला समर्पित एक शक्तिशाली तांत्रिक मंत्र आहे. बटुक भैरव अत्यंत दयाळू आणि शीघ्र प्रसन्न होणारे देव आहेत. या मंत्राचा जप अचानक येणारी संकटे टाळण्यासाठी, भयातून मुक्तीसाठी आणि साधनेत रक्षण व यश मिळवण्यासाठी केला जातो.",
+        "bn": "বটুক ভৈরব মন্ত্র ভগবান শিবের বালক ভৈরব রূপে উৎসর্গীকৃত এক শক্তিশালী তান্ত্রিক মন্ত্র। বটুক ভৈরব অত্যন্ত করুণাময় ও শীঘ্র প্রসন্ন হন। আকস্মিক বিপদ এড়াতে, ভয় থেকে মুক্তি পেতে এবং সাধনায় পূর্ণ সুরক্ষা ও সাফল্য লাভের জন্য এই মন্ত্র জপ করা হয়।",
+        "as": "বটুক ভৈৰৱ মন্ত্ৰ ভগৱান শিৱৰ বাল ভৈৰৱ স্বৰূপত উৎসৰ্গিত এটা শক্তিশালী তান্ত্ৰিক মন্ত্ৰ। বটুক ভৈৰৱ অত্যন্ত দয়ালু আৰু শীঘ্ৰে প্ৰসন্ন হোৱা দেৱতা। হঠাৎ অহা সংকট আঁতৰাবলৈ, ভয়ৰ পৰা মুক্তি পাবলৈ আৰু সাধনাত সুৰক্ষা তথা সফলতা লাভৰ বাবে এই মন্ত্ৰ জপ কৰা হয়।",
+        "ta": "படுக பைரவர் மந்திரம் சிவபெருமானின் இளமை வடிவான படுக பைரவருக்கு அர்ப்பணிக்கப்பட்ட சக்திவாய்ந்த தாந்திரீக மந்திரமாகும். விரைவில் அருள்புரியும் கருணையுள்ள தெய்வமான படுக பைரவரை, திடீர் நெருக்கடிகளைத் தவிர்க்கவும், பயத்தை நீக்கவும், ஆன்மீக சாதனையில் பாதுகாப்பும் வெற்றியும் பெறவும் வழிபடுகிறார்கள்.",
+        "te": "బటుక భైరవ మంత్రం శివుని బాల భైరవ రూపానికి అంకితమైన శక్తివంతమైన తాంత్రిక మంత్రం. అమిత దయామయుడైన బటుక భైరవుని ఆరాధన ద్వారా ఆకస్మిక ఆపదలు తొలగుతాయి, భయం నశిస్తుంది మరియు సాధనలో సంపూర్ణ రక్షణ, విజయం లభిస్తాయి.",
+        "kn": "ಬಟುಕ ಭೈರವ ಮಂತ್ರವು ಶಿವನ ಬಾಲ ಭೈರವ ರೂಪಕ್ಕೆ ಸಮರ್ಪಿತವಾದ ಶಕ್ತಿಶಾಲಿ ತಾಂತ್ರಿಕ ಮಂತ್ರವಾಗಿದೆ. ಶೀಘ್ರ ಪ್ರಸನ್ನರಾಗುವ ಕರುಣಾಮಯಿ ಬಟುಕ ಭೈರವರನ್ನು ಹಠಾತ್ ಸಂಕಷ್ಟಗಳನ್ನು ನಿವಾರಿಸಲು, ಭಯದಿಂದ ಮುಕ್ತಿ ಪಡೆಯಲು ಮತ್ತು ಸಾಧನೆಯಲ್ಲಿ ರಕ್ಷಣೆ ಹಾಗೂ ಯಶಸ್ಸು ಪಡೆಯಲು ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ബടുക ഭൈരവ മന്ത്രം ശിവന്റെ ബാല ഭൈരവ രൂപത്തിന് സമർപ്പിച്ചിട്ടുള്ള ശക്തമായ താന്ത്രിക മന്ത്രമാണ്. വേഗത്തിൽ പ്രസാദിക്കുന്ന കരുണാമയനായ ബടുക ഭൈരവനെ അപ്രതീക്ഷിത പ്രതിസന്ധികൾ ഒഴിവാക്കാനും ഭയം അകറ്റാനും ആത്മീയ സാധനയിൽ സംരക്ഷണവും വിജയവും നേടാനും ജപിക്കുന്നു.",
+        "or": "ବଟୁକ ଭୈରବ ମନ୍ତ୍ର ଭଗବାନ ଶିବଙ୍କ ବାଳ ଭୈରବ ସ୍ୱରୂପଙ୍କୁ ସମର୍ପିତ ଏକ ଶକ୍ତିଶାଳୀ ତାନ୍ତ୍ରିକ ମନ୍ତ୍ର। ବଟୁକ ଭୈରବ ଅତ୍ୟନ୍ତ ଦୟାଳୁ ଓ ଶୀଘ୍ର ପ୍ରସନ୍ନ ହେଉଥିବା ଦେବତା। ହଠାତ୍ ଆସୁଥିବା ସଙ୍କଟ ଟାଳିବା, ଭୟରୁ ମୁକ୍ତି ଏବଂ ସାଧନାରେ ସୁରକ୍ଷା ଓ ସଫଳତା ପାଇଁ ଏହି ମନ୍ତ୍ର ଜପ କରାଯାଏ।",
+        "ne": "बटुक भैरव मन्त्र भगवान् शिवको बाल भैरव स्वरूपमा समर्पित एक शक्तिशाली तान्त्रिक मन्त्र हो। बटुक भैरव अत्यन्त दयालु र शीघ्र प्रसन्न हुने देवता हुनुहुन्छ। आकस्मिक सङ्कट टार्न, भयबाट मुक्ति पाउन र साधनामा सुरक्षा तथा सफलता प्राप्त गर्न यो मन्त्र जपिन्छ।",
+        "fr": "Le mantra de Batuk Bhairava est un puissant mantra tantrique dédié à la forme juvénile du Seigneur Bhairava. Connu pour sa prompte compassion, Batuk Bhairava est invoqué pour écarter les crises soudaines, surmonter la peur et assurer protection et succès dans la pratique spirituelle.",
+        "de": "Das Batuk-Bhairava-Mantra ist ein kraftvolles tantrisches Mantra, das der jugendlichen Form von Bhairava gewidmet ist. Bekannt für sein rasches Mitgefühl, wird Batuk Bhairava angerufen, um plötzliche Krisen abzuwenden, Ängste zu überwinden und Schutz sowie Erfolg in der spirituellen Praxis zu erlangen.",
+        "es": "El mantra de Batuk Bhairava es un poderoso mantra tántrico dedicado a la forma juvenil del Señor Bhairava. Conocido por su rápida compasión, se invoca a Batuk Bhairava para evitar crisis repentinas, superar el miedo y obtener protección y éxito en la práctica espiritual.",
+        "pt": "O mantra de Batuk Bhairava é um poderoso mantra tântrico dedicado à forma jovem do Senhor Bhairava. Conhecido por sua pronta compaixão, Batuk Bhairava é invocado para afastar crises súbitas, superar o medo e garantir proteção e êxito na prática espiritual.",
+        "id": "Mantra Batuk Bhairava adalah mantra tantra yang kuat dan dipersembahkan bagi wujud muda Dewa Bhairava. Dikenal karena kasih sayang-Nya yang cepat, Batuk Bhairava dipuja untuk menangkal krisis mendadak, mengatasi rasa takut, serta memperoleh perlindungan dan keberhasilan dalam praktik spiritual.",
+        "th": "มนต์พระพตุกไภรวะเป็นมนต์ตันตระอันทรงพลังที่อุทิศแด่ปางเยาว์วัยของพระไภรวะ ผู้เปี่ยมด้วยพระเมตตาอันรวดเร็ว นิยมสวดเพื่อปัดเป่าวิกฤตฉับพลัน ขจัดความหวาดกลัว และเสริมความคุ้มครองและความสำเร็จในการปฏิบัติธรรม"
       },
       "meaning": {
         "hi": "मैं भगवान बटुक भैरव को प्रणाम करता हूँ। हे प्रभु! आप सभी संकटों एवं बाधाओं से रक्षा करें, हमें साहस, विवेक, आत्मबल तथा धर्म के मार्ग पर चलने की प्रेरणा प्रदान करें।",
-        "en": "I bow to Lord Batuk Bhairava. O Lord, kindly protect us from difficulties and obstacles, and bless us with courage, wisdom, inner strength, and guidance on the path of righteousness."
+        "en": "I bow to Lord Batuk Bhairava. O Lord, kindly protect us from difficulties and obstacles, and bless us with courage, wisdom, inner strength, and guidance on the path of righteousness.",
+        "sa": "अहं भगवन्तं बटुकभैरवं प्रणमामि। हे प्रभो, भवान् सर्वेभ्यः सङ्कटेभ्यः विघ्नेभ्यश्च अस्मान् रक्षतु, अस्मभ्यं साहसं विवेकम् आत्मबलं धर्ममार्गानुसरणप्रेरणां च प्रयच्छतु।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਬਟੁਕ ਭੈਰਵ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ। ਹੇ ਪ੍ਰਭੂ, ਤੁਸੀਂ ਸਾਨੂੰ ਸਾਰੇ ਸੰਕਟਾਂ ਅਤੇ ਰੁਕਾਵਟਾਂ ਤੋਂ ਬਚਾਓ, ਸਾਨੂੰ ਸਾਹਸ, ਵਿਵੇਕ, ਆਤਮ-ਬਲ ਅਤੇ ਧਰਮ ਦੇ ਮਾਰਗ 'ਤੇ ਚੱਲਣ ਦੀ ਪ੍ਰੇਰਨਾ ਦਿਓ।",
+        "gu": "હું ભગવાન બટુક ભૈરવને પ્રણામ કરું છું. હે પ્રભુ! આપ અમને સર્વ સંકટો અને વિઘ્નોથી રક્ષણ આપો, અમને સાહસ, વિવેક, આત્મબળ તથા ધર્મના માર્ગ પર ચાલવાની પ્રેરણા પ્રદાન કરો.",
+        "mr": "मी भगवान बटुक भैरवांना वंदन करतो. हे प्रभू, आपण सर्व संकटे आणि अडथळ्यांपासून आमचे रक्षण करावे आणि आम्हाला धैर्य, विवेक, आत्मबल व धर्माच्या मार्गावर चालण्याची प्रेरणा द्यावी.",
+        "bn": "আমি ভগবান বটুক ভৈরবকে প্রণাম করি। হে প্রভু, আপনি সমস্ত বিপদ ও বাধা থেকে আমাদের রক্ষা করুন এবং আমাদের সাহস, বিবেক, আত্মবল ও ধর্মের পথে চলার প্রেরণা দান করুন।",
+        "as": "মই ভগৱান বটুক ভৈৰৱক প্ৰণাম কৰোঁ। হে প্ৰভু, আপুনি সকলো সংকট আৰু বাধাৰ পৰা আমাক ৰক্ষা কৰক, আমাক সাহস, বিবেক, আত্মবল আৰু ধৰ্মৰ পথত চলাৰ প্ৰেৰণা প্ৰদান কৰক।",
+        "ta": "பகவான் படுக பைரவரை வணங்குகிறேன். இறைவா, அனைத்துத் துன்பங்களிலிருந்தும் தடைகளிலிருந்தும் எங்களைக் காத்தருளி, துணிவு, விவேகம், மனவலிமை மற்றும் தர்மத்தின் வழியில் நடக்கும் வழிகாட்டுதலை அருள்வீராக.",
+        "te": "భగవాన్ బటుక భైరవునికి నమస్కరిస్తున్నాను. ఓ ప్రభూ, మమ్మల్ని కష్టాలు మరియు ఆటంకాల నుండి రక్షించి, ధైర్యం, వివేకం, ఆత్మబలం మరియు ధర్మ మార్గంలో నడిచే ప్రేరణను ప్రసాదించు.",
+        "kn": "ಭಗವಾನ್ ಬಟುಕ ಭೈರವರಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ. ಓ ಪ್ರಭು, ಎಲ್ಲಾ ಸಂಕಷ್ಟಗಳು ಮತ್ತು ಅಡೆತಡೆಗಳಿಂದ ನಮ್ಮನ್ನು ರಕ್ಷಿಸಿ, ಧೈರ್ಯ, ವಿವೇಕ, ಆತ್ಮಬಲ ಮತ್ತು ಧರ್ಮಮಾರ್ಗದಲ್ಲಿ ನಡೆಯುವ ಪ್ರೇರಣೆಯನ್ನು ಅನುಗ್ರಹಿಸಿ.",
+        "ml": "ഭഗവാൻ ബടുക ഭൈരവനെ ഞാൻ നമിക്കുന്നു. അല്ലയോ പ്രഭോ, എല്ലാ പ്രതിസന്ധികളിൽ നിന്നും തടസ്സങ്ങളിൽ നിന്നും ഞങ്ങളെ കാത്തുരക്ഷിച്ച്, ധൈര്യവും വിവേകവും ആത്മബലവും ധർമ്മമാർഗ്ഗത്തിൽ ചരിക്കാനുള്ള പ്രചോദനവും നൽകേണമേ.",
+        "or": "ମୁଁ ଭଗବାନ ବଟୁକ ଭୈରବଙ୍କୁ ପ୍ରଣାମ କରୁଛି। ହେ ପ୍ରଭୁ! ଆପଣ ସମସ୍ତ ସଙ୍କଟ ଓ ବାଧାବିଘ୍ନରୁ ଆମକୁ ରକ୍ଷା କରନ୍ତୁ ଏବଂ ଆମକୁ ସାହସ, ବିବେକ, ଆତ୍ମବଳ ଓ ଧର୍ମମାର୍ଗରେ ଚାଲିବାର ପ୍ରେରଣା ଦିଅନ୍ତୁ।",
+        "ne": "म भगवान् बटुक भैरवलाई प्रणाम गर्दछु। हे प्रभु! हजुरले सबै सङ्कट र बाधाहरूबाट हाम्रो रक्षा गर्नुहोस् र हामीलाई साहस, विवेक, आत्मबल तथा धर्मको मार्गमा हिँड्ने प्रेरणा प्रदान गर्नुहोस्।",
+        "fr": "Je m'incline devant le Seigneur Batuk Bhairava. Ô Seigneur, protège-nous des difficultés et des obstacles, et bénis-nous de courage, de sagesse, de force intérieure et de guidance sur le chemin de la droiture.",
+        "de": "Ich verneige mich vor Batuk Bhairava. O Herr, beschütze uns vor Schwierigkeiten und Hindernissen und segne uns mit Mut, Weisheit, innerer Stärke und Führung auf dem Pfad der Rechtschaffenheit.",
+        "es": "Me inclino ante el Señor Batuk Bhairava. Oh Señor, protégenos de las dificultades y los obstáculos, y bendícenos con valentía, sabiduría, fuerza interior y guía en el camino de la rectitud.",
+        "pt": "Curvo-me diante do Senhor Batuk Bhairava. Ó Senhor, protege-nos das dificuldades e dos obstáculos e abençoa-nos com coragem, sabedoria, força interior e orientação no caminho da retidão.",
+        "id": "Aku bersujud kepada Dewa Batuk Bhairava. Ya Tuhan, lindungilah kami dari kesulitan dan rintangan, serta berkahilah kami dengan keberanian, kebijaksanaan, kekuatan batin, dan bimbingan di jalan kebenaran.",
+        "th": "ข้าพเจ้าขอน้อมสักการะแด่พระพตุกไภรวะ ข้าแต่องค์พระผู้เป็นเจ้า โปรดทรงคุ้มครองเราจากความยากลำบากและอุปสรรคทั้งปวง และประทานความกล้าหาญ ปัญญา พลังใจ และแนวทางแห่งธรรมะแก่เราด้วยเทอญ"
       },
       "keywords": {
         "hi": [
@@ -91,6 +181,180 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "बटुकभैरवमन्त्रः",
+          "बटुकभैरवः",
+          "ॐ बटुकाय",
+          "आपदुद्धारणाय",
+          "भैरवमन्त्रः",
+          "कालभैरवः",
+          "महादेवः",
+          "शिवः",
+          "शिवमन्त्रः"
+        ],
+        "pa": [
+          "ਬਟੁਕ ਭੈਰਵ ਮੰਤਰ",
+          "ਬਟੁਕ ਭੈਰਵ",
+          "ਭੈਰਵ ਮੰਤਰ",
+          "ਕਾਲ ਭੈਰਵ",
+          "ਮਹਾਦੇਵ",
+          "ਸ਼ਿਵ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਸੁਰੱਖਿਆ ਮੰਤਰ"
+        ],
+        "gu": [
+          "બટુક ભૈરવ મંત્ર",
+          "બટુક ભૈરવ",
+          "ભૈરવ મંત્ર",
+          "કાળભૈરવ",
+          "મહાદેવ",
+          "શિવ",
+          "શિવ મંત્ર",
+          "આપદુદ્ધારણ"
+        ],
+        "mr": [
+          "बटुक भैरव मंत्र",
+          "बटुक भैरव",
+          "भैरव मंत्र",
+          "कालभैरव",
+          "महादेव",
+          "शिव",
+          "शिव मंत्र",
+          "तांत्रिक मंत्र"
+        ],
+        "bn": [
+          "বটুক ভৈরব মন্ত্র",
+          "বটুক ভৈরব",
+          "ভৈরব মন্ত্র",
+          "কালভৈরব",
+          "মহাদেব",
+          "শিব",
+          "শিব মন্ত্র",
+          "সুরক্ষা মন্ত্র"
+        ],
+        "as": [
+          "বটুক ভৈৰৱ মন্ত্ৰ",
+          "বটুক ভৈৰৱ",
+          "ভৈৰৱ মন্ত্ৰ",
+          "কালভৈৰৱ",
+          "মহাদেৱ",
+          "শিৱ",
+          "শিৱ মন্ত্ৰ",
+          "সুৰক্ষা মন্ত্ৰ"
+        ],
+        "ta": [
+          "படுக பைரவர் மந்திரம்",
+          "படுக பைரவர்",
+          "பைரவர் மந்திரம்",
+          "காலபைரவர்",
+          "மகாதேவன்",
+          "சிவன்",
+          "சிவ மந்திரம்"
+        ],
+        "te": [
+          "బటుక భైరవ మంత్రం",
+          "బటుక భైరవ",
+          "భైరవ మంత్రం",
+          "కాలభైరవ",
+          "మహాదేవ",
+          "శివ",
+          "శివ మంత్రం"
+        ],
+        "kn": [
+          "ಬಟುಕ ಭೈರವ ಮಂತ್ರ",
+          "ಬಟುಕ ಭೈರವ",
+          "ಭೈರವ ಮಂತ್ರ",
+          "ಕಾಲಭೈರವ",
+          "ಮಹಾದೇವ",
+          "ಶಿವ",
+          "ಶಿವ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ബടുക ഭൈരവ മന്ത്രം",
+          "ബടുക ഭൈരവൻ",
+          "ഭൈരവ മന്ത്രം",
+          "കാലഭൈരവൻ",
+          "മഹാദേവൻ",
+          "ശിവൻ",
+          "ശിവ മന്ത്രം"
+        ],
+        "or": [
+          "ବଟୁକ ଭୈରବ ମନ୍ତ୍ର",
+          "ବଟୁକ ଭୈରବ",
+          "ଭୈରବ ମନ୍ତ୍ର",
+          "କାଳଭୈରବ",
+          "ମହାଦେବ",
+          "ଶିବ",
+          "ଶିବ ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "बटुक भैरव मन्त्र",
+          "बटुक भैरव",
+          "भैरव मन्त्र",
+          "कालभैरव",
+          "महादेव",
+          "शिव",
+          "शिव मन्त्र"
+        ],
+        "fr": [
+          "mantra batuk bhairava",
+          "batuk bhairava",
+          "mantra bhairava",
+          "kalabhairava",
+          "mahadev",
+          "shiva",
+          "mantra shiva",
+          "protection"
+        ],
+        "de": [
+          "batuk bhairava mantra",
+          "batuk bhairava",
+          "bhairava mantra",
+          "kalabhairava",
+          "mahadev",
+          "shiva",
+          "shiva mantra",
+          "schutz"
+        ],
+        "es": [
+          "mantra batuk bhairava",
+          "batuk bhairava",
+          "mantra bhairava",
+          "kalabhairava",
+          "mahadev",
+          "shiva",
+          "mantra shiva",
+          "protección"
+        ],
+        "pt": [
+          "mantra batuk bhairava",
+          "batuk bhairava",
+          "mantra bhairava",
+          "kalabhairava",
+          "mahadev",
+          "shiva",
+          "mantra shiva",
+          "proteção"
+        ],
+        "id": [
+          "mantra batuk bhairava",
+          "batuk bhairava",
+          "mantra bhairava",
+          "kalabhairava",
+          "mahadewa",
+          "siwa",
+          "mantra siwa",
+          "perlindungan"
+        ],
+        "th": [
+          "มนต์พระพตุกไภรวะ",
+          "พระพตุกไภรวะ",
+          "มนต์พระไภรวะ",
+          "พระกาลไภรวะ",
+          "มหาเทพ",
+          "พระศิวะ",
+          "มนต์พระศิวะ"
         ]
       },
       "audio": "batuk_bhairava_mantra.mp3"

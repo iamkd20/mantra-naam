@@ -4,26 +4,116 @@
   "category": "hanuman",
   "title": {
     "hi": "हनुमान बीज मंत्र",
-    "en": "Hanuman Beej Mantra"
+    "en": "Hanuman Beej Mantra",
+    "sa": "हनुमान् बीजमन्त्रः",
+    "pa": "ਹਨੂੰਮਾਨ ਬੀਜ ਮੰਤਰ",
+    "gu": "હનુમાન બીજ મંત્ર",
+    "mr": "हनुमान बीज मंत्र",
+    "bn": "হনুমান বীজ মন্ত্র",
+    "as": "হনুমান বীজ মন্ত্ৰ",
+    "ta": "ஹனுமான் பீஜ மந்திரம்",
+    "te": "హనుమాన్ బీజ మంత్రం",
+    "kn": "ಹನುಮಾನ್ ಬೀಜ ಮಂತ್ರ",
+    "ml": "ഹനുമാൻ ബീജ മന്ത്രം",
+    "or": "ହନୁମାନ ବୀଜ ମନ୍ତ୍ର",
+    "ne": "हनुमान् बीज मन्त्र",
+    "fr": "Mantra Bija d'Hanuman",
+    "de": "Hanuman-Bija-Mantra",
+    "es": "Mantra Bija de Hanuman",
+    "pt": "Mantra Bija de Hanuman",
+    "id": "Mantra Bija Hanuman",
+    "th": "พีชะมนต์หนุมาน (Hanuman Beej Mantra)"
   },
   "mantras": [
     {
       "id": "hanuman_beej_mantra",
       "title": {
         "hi": "हनुमान बीज मंत्र",
-        "en": "Hanuman Beej Mantra"
+        "en": "Hanuman Beej Mantra",
+        "sa": "हनुमान् बीजमन्त्रः",
+        "pa": "ਹਨੂੰਮਾਨ ਬੀਜ ਮੰਤਰ",
+        "gu": "હનુમાન બીજ મંત્ર",
+        "mr": "हनुमान बीज मंत्र",
+        "bn": "হনুমান বীজ মন্ত্র",
+        "as": "হনুমান বীজ মন্ত্ৰ",
+        "ta": "ஹனுமான் பீஜ மந்திரம்",
+        "te": "హనుమాన్ బీజ మంత్రం",
+        "kn": "ಹನುಮಾನ್ ಬೀಜ ಮಂತ್ರ",
+        "ml": "ഹനുമാൻ ബീജ മന്ത്രം",
+        "or": "ହନୁମାନ ବୀଜ ମନ୍ତ୍ର",
+        "ne": "हनुमान् बीज मन्त्र",
+        "fr": "Mantra Bija d'Hanuman",
+        "de": "Hanuman-Bija-Mantra",
+        "es": "Mantra Bija de Hanuman",
+        "pt": "Mantra Bija de Hanuman",
+        "id": "Mantra Bija Hanuman",
+        "th": "พีชะมนต์หนุมาน (Hanuman Beej Mantra)"
       },
       "mantra": {
         "hi": "ॐ ऐं भ्रीम हनुमते श्रीरामदूताय नमः॥",
-        "en": "Om Aiṁ Bhrīṁ Hanumate Śrīrāmadūtāya Namaḥ"
+        "en": "Om Aiṁ Bhrīṁ Hanumate Śrīrāmadūtāya Namaḥ",
+        "sa": "ॐ ऐं भ्रीम हनुमते श्रीरामदूताय नमः॥",
+        "pa": "ॐ ਐਂ ਭ੍ਰੀਮ ਹਨੁਮਤੇ ਸ਼੍ਰੀਰਾਮਦੂਤਾਯ ਨਮਹ॥",
+        "gu": "ૐ ઐં ભ્રીમ હનુમતે શ્રીરામદૂતાય નમઃ॥",
+        "mr": "ॐ ऐं भ्रीम हनुमते श्रीरामदूताय नमः॥",
+        "bn": "ॐ ঐং ভ্রীম হনুমতে শ্রীরামদূতায নমঃ॥",
+        "as": "ॐ ঐং ভ্ৰীম হনুমতে শ্ৰীৰামদূতায নমঃ॥",
+        "ta": "ஓம் ஐம் ப்ரீம ஹநுமதே ஶ்ரீராமதூதாய நமஃ..",
+        "te": "ఓం ఐం భ్రీమ హనుమతే శ్రీరామదూతాయ నమః॥",
+        "kn": "ಓಂ ಐಂ ಭ್ರೀಮ ಹನುಮತೇ ಶ್ರೀರಾಮದೂತಾಯ ನಮಃ॥",
+        "ml": "ഓം ഐം ഭ്രീമ ഹനുമതേ ശ്രീരാമദൂതായ നമഃ॥",
+        "or": "ଓଁ ଐଂ ଭ୍ରୀମ ହନୁମତେ ଶ୍ରୀରାମଦୂତାଯ ନମଃ॥",
+        "ne": "ॐ ऐं भ्रीम हनुमते श्रीरामदूताय नमः॥",
+        "fr": "Om Aiṁ Bhrīṁ Hanumate Śrīrāmadūtāya Namaḥ",
+        "de": "Om Aiṁ Bhrīṁ Hanumate Śrīrāmadūtāya Namaḥ",
+        "es": "Om Aiṁ Bhrīṁ Hanumate Śrīrāmadūtāya Namaḥ",
+        "pt": "Om Aiṁ Bhrīṁ Hanumate Śrīrāmadūtāya Namaḥ",
+        "id": "Om Aiṁ Bhrīṁ Hanumate Śrīrāmadūtāya Namaḥ",
+        "th": "Om Aiṁ Bhrīṁ Hanumate Śrīrāmadūtāya Namaḥ"
       },
       "description": {
         "hi": "भगवान हनुमान का बीज मंत्र, जो साहस, रक्षा, बुद्धि एवं आध्यात्मिक शक्ति के लिए जपा जाता है।",
-        "en": "A bija mantra of Lord Hanuman for courage, protection, wisdom, and spiritual strength."
+        "en": "A bija mantra of Lord Hanuman for courage, protection, wisdom, and spiritual strength.",
+        "sa": "साहस-रक्षा-बुद्धि-आध्यात्मिकशक्त्यर्थं जप्यमानः भगवतः हनुमतः बीजमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਹਨੂੰਮਾਨ ਦਾ ਬੀਜ ਮੰਤਰ, ਜੋ ਸਾਹਸ, ਰੱਖਿਆ, ਬੁੱਧੀ ਅਤੇ ਅਧਿਆਤਮਿਕ ਸ਼ਕਤੀ ਲਈ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ભગવાન હનુમાનનો બીજ મંત્ર, જે સાહસ, રક્ષા, બુદ્ધિ અને આધ્યાત્મિક શક્તિ માટે જપાય છે.",
+        "mr": "धैर्य, संरक्षण, बुद्धी आणि आध्यात्मिक शक्तीसाठी जपला जाणारा भगवान हनुमानाचा बीज मंत्र.",
+        "bn": "সাহস, সুরক্ষা, বুদ্ধি এবং আধ্যাত্মিক শক্তির জন্য জপ করা ভগবান হনুমানের বীজ মন্ত্র।",
+        "as": "সাহস, সুৰক্ষা, বুদ্ধি আৰু আধ্যাত্মিক শক্তিৰ বাবে জপ কৰা ভগৱান হনুমানৰ বীজ মন্ত্ৰ।",
+        "ta": "தைரியம், பாதுகாப்பு, அறிவு மற்றும் ஆன்மீக வலிமைக்காக உச்சரிக்கப்படும் பகவான் ஹனுமானின் பீஜ மந்திரம்.",
+        "te": "ధైర్యం, రక్షణ, బుద్ధి మరియు ఆధ్యాత్మిక శక్తి కోసం జపించే భగవాన్ హనుమాన్ బీజ మంత్రం.",
+        "kn": "ಧೈರ್ಯ, ರಕ್ಷಣೆ, ಬುದ್ಧಿವಂತಿಕೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಶಕ್ತಿಗಾಗಿ ಜಪಿಸಲಾಗುವ ಭಗವಾನ್ ಹನುಮಂತನ ಬೀಜ ಮಂತ್ರ.",
+        "ml": "ധൈര്യം, സംരക്ഷണം, ബുദ്ധി, ആത്മീയ ശക്തി എന്നിവയ്ക്കായി ജപിക്കുന്ന ഭഗവാൻ ഹനുമാന്റെ ബീജ മന്ത്രം.",
+        "or": "ସାହସ, ରକ୍ଷା, ବୁଦ୍ଧି ଏବଂ ଆଧ୍ୟାତ୍ମିକ ଶକ୍ତି ପାଇଁ ଜପ କରାଯାଉଥିବା ଭଗବାନ ହନୁମାନଙ୍କ ବୀଜ ମନ୍ତ୍ର।",
+        "ne": "साहस, रक्षा, बुद्धि र आध्यात्मिक शक्तिका लागि जपिने भगवान् हनुमान्‌को बीज मन्त्र।",
+        "fr": "Un mantra bija du Seigneur Hanuman pour le courage, la protection, la sagesse et la force spirituelle.",
+        "de": "Ein Bija-Mantra von Herrn Hanuman für Mut, Schutz, Weisheit und spirituelle Stärke.",
+        "es": "Un mantra bija del Señor Hanuman para el coraje, la protección, la sabiduría y la fuerza espiritual.",
+        "pt": "Um mantra bija do Senhor Hanuman para coragem, proteção, sabedoria e força espiritual.",
+        "id": "Mantra bija Dewa Hanuman untuk memohon keberanian, perlindungan, kebijaksanaan, dan kekuatan spiritual.",
+        "th": "พีชะมนต์แห่งองค์หนุมานเพื่อความกล้าหาญ การคุ้มครอง ปัญญา และพลังทางจิตวิญญาณ"
       },
       "meaning": {
         "hi": "मैं श्रीरामदूत भगवान हनुमान को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Hanuman, the divine messenger of Lord Rama."
+        "en": "I bow to Lord Hanuman, the divine messenger of Lord Rama.",
+        "sa": "अहं श्रीरामदूतं भगवन्तं हनुमन्तं प्रणमामि।",
+        "pa": "ਮੈਂ ਸ੍ਰੀ ਰਾਮ ਦੇ ਦੂਤ ਭਗਵਾਨ ਹਨੂੰਮਾਨ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું શ્રીરામદૂત ભગવાન હનુમાનને પ્રણામ કરું છું.",
+        "mr": "मी श्रीरामदूत भगवान हनुमानांना प्रणाम करतो.",
+        "bn": "আমি শ্রীরামদূত ভগবান হনুমানকে প্রণাম করি।",
+        "as": "মই শ্ৰীৰামদূত ভগৱান হনুমানক প্ৰণাম জনাওঁ।",
+        "ta": "ஸ்ரீ ராமரின் தூதரான பகவான் ஹனுமானை நான் வணங்குகிறேன்.",
+        "te": "శ్రీరామదూత అయిన భగవాన్ హనుమంతునికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಶ್ರೀರಾಮದೂತರಾದ ಭಗವಾನ್ ಹನುಮಂತನಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ശ്രീരാമദൂതനായ ഭഗവാൻ ഹനുമാനെ ഞാൻ നമസ്കരിക്കുന്നു.",
+        "or": "ମୁଁ ଶ୍ରୀରାମଦୂତ ଭଗବାନ ହନୁମାନଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म श्रीरामदूत भगवान् हनुमान्‌लाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Hanuman, le messager divin du Seigneur Rama.",
+        "de": "Ich verneige mich vor Herrn Hanuman, dem göttlichen Boten von Herrn Rama.",
+        "es": "Me inclino ante el Señor Hanuman, el mensajero divino del Señor Rama.",
+        "pt": "Eu me inclino diante do Senhor Hanuman, o mensageiro divino do Senhor Rama.",
+        "id": "Saya bersujud kepada Dewa Hanuman, utusan suci Sri Rama.",
+        "th": "ข้าพเจ้าขอนอบน้อมต่อพระหนุมาน ทูตสวรรค์แห่งองค์พระราม"
       },
       "keywords": {
         "hi": [
@@ -43,6 +133,112 @@
           "hanumant",
           "ram doot",
           "ramdoot"
+        ],
+        "sa": [
+          "हनुमान् बीजम्",
+          "श्रीरामदूतः",
+          "हनुमते"
+        ],
+        "pa": [
+          "ਹਨੂੰਮਾਨ ਬੀਜ",
+          "ਸ੍ਰੀ ਰਾਮਦੂਤ",
+          "ਹਨੁਮਤੇ",
+          "ਹਨੂੰਮਾਨ ਜੀ"
+        ],
+        "gu": [
+          "હનુમાન બીજ",
+          "શ્રીરામદૂત",
+          "હનુમતે",
+          "હનુમાન જી"
+        ],
+        "mr": [
+          "हनुमान बीज",
+          "श्रीरामदूत",
+          "हनुमते",
+          "हनुमान"
+        ],
+        "bn": [
+          "হনুমান বীজ",
+          "শ্রীরামদূত",
+          "হনুমতে",
+          "হনুমানজি"
+        ],
+        "as": [
+          "হনুমান বীজ",
+          "শ্ৰীৰামদূত",
+          "হনুমতে",
+          "হনুমান"
+        ],
+        "ta": [
+          "ஹனுமான் பீஜம்",
+          "ராமதூதன்",
+          "ஹனுமதே",
+          "ஹனுமான்"
+        ],
+        "te": [
+          "హనుమాన్ బీజం",
+          "రామదూత",
+          "హనుమతే",
+          "హనుమంతుడు"
+        ],
+        "kn": [
+          "ಹನುಮಾನ್ ಬೀಜ",
+          "ರಾಮದೂತ",
+          "ಹನುಮತೇ",
+          "ಹನುಮಾನ್"
+        ],
+        "ml": [
+          "ഹനുമാൻ ബീജം",
+          "രാമദൂതൻ",
+          "ഹനുമതേ",
+          "ഹനുമാൻ"
+        ],
+        "or": [
+          "ହନୁମାନ ବୀଜ",
+          "ଶ୍ରୀରାମଦୂତ",
+          "ହନୁମତେ",
+          "ହନୁମାନ"
+        ],
+        "ne": [
+          "हनुमान् बीज",
+          "श्रीरामदूत",
+          "हनुमते",
+          "हनुमान्"
+        ],
+        "fr": [
+          "hanuman bija",
+          "hanumate",
+          "ramaduta",
+          "hanuman"
+        ],
+        "de": [
+          "hanuman bija",
+          "hanumate",
+          "ramaduta",
+          "hanuman"
+        ],
+        "es": [
+          "hanuman bija",
+          "hanumate",
+          "ramaduta",
+          "hanuman"
+        ],
+        "pt": [
+          "hanuman bija",
+          "hanumate",
+          "ramaduta",
+          "hanuman"
+        ],
+        "id": [
+          "hanuman bija",
+          "hanumate",
+          "ramaduta",
+          "hanuman"
+        ],
+        "th": [
+          "หนุมานพีชะ",
+          "รามทูต",
+          "หนุมาน"
         ]
       },
       "audio": ""

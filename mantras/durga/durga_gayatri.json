@@ -4,26 +4,116 @@
   "category": "durga",
   "title": {
     "hi": "दुर्गा गायत्री मंत्र",
-    "en": "Durga Gayatri Mantra"
+    "en": "Durga Gayatri Mantra",
+    "sa": "दुर्गागायत्रीमन्त्रः",
+    "pa": "ਦੁਰਗਾ ਗਾਇਤਰੀ ਮੰਤਰ",
+    "gu": "દુર્ગા ગાયત્રી મંત્ર",
+    "mr": "दुर्गा गायत्री मंत्र",
+    "bn": "দুর্গা গায়ত্রী মন্ত্র",
+    "as": "দুৰ্গা গায়ত্ৰী মন্ত্ৰ",
+    "ta": "துர்கா காயத்ரி மந்திரம்",
+    "te": "దుర్గా గాయత్రీ మంత్రం",
+    "kn": "ದುರ್ಗಾ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+    "ml": "ദുർഗ്ഗാ ഗായത്രി മന്ത്രം",
+    "or": "ଦୁର୍ଗା ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+    "ne": "दुर्गा गायत्री मन्त्र",
+    "fr": "Mantra Durga Gayatri",
+    "de": "Durga-Gayatri-Mantra",
+    "es": "Mantra Durga Gayatri",
+    "pt": "Mantra Durga Gayatri",
+    "id": "Mantra Durga Gayatri",
+    "th": "มนต์พระแม่ทุรคาคายตรี"
   },
   "mantras": [
     {
       "id": "durga_gayatri",
       "title": {
         "hi": "दुर्गा गायत्री मंत्र",
-        "en": "Durga Gayatri Mantra"
+        "en": "Durga Gayatri Mantra",
+        "sa": "दुर्गागायत्रीमन्त्रः",
+        "pa": "ਦੁਰਗਾ ਗਾਇਤਰੀ ਮੰਤਰ",
+        "gu": "દુર્ગા ગાયત્રી મંત્ર",
+        "mr": "दुर्गा गायत्री मंत्र",
+        "bn": "দুর্গা গায়ত্রী মন্ত্র",
+        "as": "দুৰ্গা গায়ত্ৰী মন্ত্ৰ",
+        "ta": "துர்கா காயத்ரி மந்திரம்",
+        "te": "దుర్గా గాయత్రీ మంత్రం",
+        "kn": "ದುರ್ಗಾ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+        "ml": "ദുർഗ്ഗാ ഗായത്രി മന്ത്രം",
+        "or": "ଦୁର୍ଗା ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+        "ne": "दुर्गा गायत्री मन्त्र",
+        "fr": "Mantra Durga Gayatri",
+        "de": "Durga-Gayatri-Mantra",
+        "es": "Mantra Durga Gayatri",
+        "pt": "Mantra Durga Gayatri",
+        "id": "Mantra Durga Gayatri",
+        "th": "มนต์พระแม่ทุรคาคายตรี"
       },
       "mantra": {
         "hi": "ॐ गिरिजायै विद्महे शिवप्रियायै धीमहि । तन्नो दुर्गा प्रचोदयात् ॥",
-        "en": "Om Girijayai Vidmahe Shivapriyayai Dhimahi. Tanno Durga Prachodayat."
+        "en": "Om Girijayai Vidmahe Shivapriyayai Dhimahi. Tanno Durga Prachodayat.",
+        "sa": "ॐ गिरिजायै विद्महे शिवप्रियायै धीमहि । तन्नो दुर्गा प्रचोदयात् ॥",
+        "pa": "ॐ ਗਿਰਿਜਾਯੈ ਵਿਦ੍ਮਹੇ ਸ਼ਿਵਪ੍ਰਿਯਾਯੈ ਧੀਮਹਿ । ਤਨ੍ਨੋ ਦੁਰ੍ਗਾ ਪ੍ਰਚੋਦਯਾਤ੍ ॥",
+        "gu": "ૐ ગિરિજાયૈ વિદ્મહે શિવપ્રિયાયૈ ધીમહિ । તન્નો દુર્ગા પ્રચોદયાત્ ॥",
+        "mr": "ॐ गिरिजायै विद्महे शिवप्रियायै धीमहि । तन्नो दुर्गा प्रचोदयात् ॥",
+        "bn": "ॐ গিরিজাযৈ বিদ্মহে শিবপ্রিযাযৈ ধীমহি । তন্নো দুর্গা প্রচোদযাত্ ॥",
+        "as": "ॐ গিৰিজাযৈ ৱিদ্মহে শিৱপ্ৰিযাযৈ ধীমহি । তন্নো দুৰ্গা প্ৰচোদযাত্ ॥",
+        "ta": "ஓம் கிரிஜாயை வித்மஹே ஶிவப்ரியாயை தீமஹி . தந்நோ துர்கா ப்ரசோதயாத் ..",
+        "te": "ఓం గిరిజాయై విద్మహే శివప్రియాయై ధీమహి । తన్నో దుర్గా ప్రచోదయాత్ ॥",
+        "kn": "ಓಂ ಗಿರಿಜಾಯೈ ವಿದ್ಮಹೇ ಶಿವಪ್ರಿಯಾಯೈ ಧೀಮಹಿ । ತನ್ನೋ ದುರ್ಗಾ ಪ್ರಚೋದಯಾತ್ ॥",
+        "ml": "ഓം ഗിരിജായൈ വിദ്മഹേ ശിവപ്രിയായൈ ധീമഹി । തന്നോ ദുര്ഗാ പ്രചോദയാത് ॥",
+        "or": "ଓଁ ଗିରିଜାଯୈ ବିଦ୍ମହେ ଶିବପ୍ରିଯାଯୈ ଧୀମହି । ତନ୍ନୋ ଦୁର୍ଗା ପ୍ରଚୋଦଯାତ୍ ॥",
+        "ne": "ॐ गिरिजायै विद्महे शिवप्रियायै धीमहि । तन्नो दुर्गा प्रचोदयात् ॥",
+        "fr": "Om Girijayai Vidmahe Shivapriyayai Dhimahi. Tanno Durga Prachodayat.",
+        "de": "Om Girijayai Vidmahe Shivapriyayai Dhimahi. Tanno Durga Prachodayat.",
+        "es": "Om Girijayai Vidmahe Shivapriyayai Dhimahi. Tanno Durga Prachodayat.",
+        "pt": "Om Girijayai Vidmahe Shivapriyayai Dhimahi. Tanno Durga Prachodayat.",
+        "id": "Om Girijayai Vidmahe Shivapriyayai Dhimahi. Tanno Durga Prachodayat.",
+        "th": "Om Girijayai Vidmahe Shivapriyayai Dhimahi. Tanno Durga Prachodayat."
       },
       "description": {
         "hi": "माँ दुर्गा के शक्ति और संरक्षणकारी स्वरूप के ध्यान हेतु प्रचलित गायत्री शैली का मंत्र।",
-        "en": "A devotional chant associated with Durga Gayatri Mantra, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "en": "A devotional chant associated with Durga Gayatri Mantra, traditionally used for remembrance, reflection, and focused spiritual practice.",
+        "sa": "मातुः दुर्गायाः शक्ति-संरक्षणकारि-स्वरूपस्य ध्यानार्थं प्रचलितः गायत्रीशैल्याः मन्त्रः।",
+        "pa": "ਮਾਂ ਦੁਰਗਾ ਦੇ ਸ਼ਕਤੀ ਅਤੇ ਰੱਖਿਆਕਾਰੀ ਸਰੂਪ ਦੇ ਧਿਆਨ ਲਈ ਪ੍ਰਚਲਿਤ ਗਾਇਤਰੀ ਸ਼ੈਲੀ ਦਾ ਮੰਤਰ।",
+        "gu": "માતા દુર્ગાના શક્તિ અને રક્ષણાત્મક સ્વરૂપના ધ્યાન માટે પ્રચલિત ગાયત્રી શૈલીનો મંત્ર.",
+        "mr": "माँ दुर्गेच्या शक्ती आणि संरक्षणकारी स्वरूपाच्या ध्यानासाठी प्रचलित गायत्री शैलीचा मंत्र.",
+        "bn": "মা দুর্গার শক্তি ও রক্ষাকারী স্বরূপের ধ্যানের জন্য প্রচলিত গায়ত্রী শৈলীর মন্ত্র।",
+        "as": "মা দুৰ্গাৰ শক্তি আৰু ৰক্ষাকাৰী স্বৰূপৰ ধ্যানৰ বাবে প্ৰচলিত গায়ত্ৰী শৈলীৰ মন্ত্ৰ।",
+        "ta": "அன்னை துர்காவின் சக்தி மற்றும் பாதுகாக்கும் வடிவத்தைத் தியானிக்க பாராயணம் செய்யப்படும் காயத்ரி மந்திரம்.",
+        "te": "దుర్గా మాత యొక్క శక్తి మరియు రక్షణాత్మక స్వరూపాన్ని ధ్యానించడానికి పఠించే గాయత్రీ శైలి మంత్రం.",
+        "kn": "ಮಾತೆ ದುರ್ಗೆಯ ಶಕ್ತಿ ಮತ್ತು ರಕ್ಷಣಾತ್ಮಕ ಸ್ವರೂಪದ ಧ್ಯಾನಕ್ಕಾಗಿ ಪಠಿಸುವ ಗಾಯತ್ರಿ ಶೈಲಿಯ ಮಂತ್ರ.",
+        "ml": "ദുർഗ്ഗാ മാതാവിന്റെ ശക്തിയും സംരക്ഷണസ്വരൂപവും ധ്യാനിക്കുന്നതിനായി ജപിക്കുന്ന ഗായത്രി ശൈലിയിലുള്ള മന്ത്രം.",
+        "or": "ମାଆ ଦୁର୍ଗାଙ୍କ ଶକ୍ତି ଏବଂ ସୁରକ୍ଷାକାରୀ ସ୍ୱରୂପର ଧ୍ୟାନ ପାଇଁ ପ୍ରଚଳିତ ଗାୟତ୍ରୀ ଶୈଳୀର ମନ୍ତ୍ର।",
+        "ne": "माँ दुर्गाको शक्ति र संरक्षणकारी स्वरूपको ध्यानका लागि प्रचलित गायत्री शैलीको मन्त्र।",
+        "fr": "Un chant dévotionnel de style Gayatri dédié à la méditation sur la puissance et la grâce protectrice de Maa Durga.",
+        "de": "Ein hingebungsvoller Gesang im Gayatri-Stil zur Meditation über die Kraft und den Schutz von Maa Durga.",
+        "es": "Un canto devocional de estilo Gayatri para meditar en el poder y la protección de Maa Durga.",
+        "pt": "Um cântico devocional no estilo Gayatri para meditar sobre o poder e a proteção de Maa Durga.",
+        "id": "Kidung devosional bergaya Gayatri untuk bermeditasi pada kekuatan dan perlindungan suci Maa Durga.",
+        "th": "บทสวดคายตรีเพื่อการเพ่งสมาธิถึงพลังอำนาจและการคุ้มครองของพระแม่ทุรคา"
       },
       "meaning": {
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
+        "sa": "एषः जपः संबद्धाराध्यदेवं आध्यात्मिकपरम्परां च प्रति श्रद्धां, स्मरणं, आध्यात्मिकप्रेरणाभावं च प्रकटयति।",
+        "pa": "ਇਹ ਜਪ ਸਬੰਧਤ ਅਰਾਧਯ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਣਾ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જપ સંબંધિત આરાધ્ય અથવા આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप संबंधित आराध्य देवतेप्रती किंवा आध्यात्मिक परंपरेप्रती श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ সংশ্লিষ্ট আরাধ্য বা আধ্যাত্মিক পরম্পরার প্রতি শ্রদ্ধা, স্মরণ ও আধ্যাত্মিক অনুপ্রেরণার ভাব প্রকাশ করে।",
+        "as": "এই জপে আৰাধ্য দেৱী বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱ প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம் வழிபடும் தெய்வம் அல்லது ஆன்மீக மரபின் மீதான பக்தி, நினைவுகூரல் மற்றும் ஆன்மீக உத்வேகத்தை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణ భావాన్ని వ్యక్తపరుస్తుంది.",
+        "kn": "ಈ ಜಪವು ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಬಗೆಗಿನ ಶ್ರದ್ಧೆ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ആരാധ്യദേവതയോടോ ആത്മീയ പാരമ്പര്യത്തോടോ ഉള്ള ഭക്തിയും സ്മരണയും ആത്മീയ പ്രചോദനവും പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ସମ୍ବନ୍ଧିତ ଆରାଧ୍ୟ କିମ୍ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप सम्बन्धित आराध्य वा आध्यात्मिक परम्पराप्रतिको श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime le respect, le souvenir sacré et l’élan dévotionnel pour recevoir l’inspiration divine à travers la tradition spirituelle.",
+        "de": "Dieses Mantra drückt Verehrung, innere Besinnung und den Wunsch nach spiritueller Inspiration durch die göttliche Tradition aus.",
+        "es": "Este canto expresa reverencia, recuerdo sagrado y la intención devocional de buscar inspiración espiritual a través de la deidad.",
+        "pt": "Este cântico expressa reverência, lembrança sagrada e o propósito devocional de buscar inspiração espiritual pela tradição divina.",
+        "id": "Japa ini mengungkapkan rasa hormat, ingatan suci, dan ketulusan bhakti untuk memohon inspirasi spiritual dari tradisi suci.",
+        "th": "บทสวดนี้แสดงถึงความเคารพศรัทธา การระลึกถึง และความปรารถนาในการรับแรงบันดาลใจทางจิตวิญญาณจากพระแม่ทุรคา"
       },
       "keywords": {
         "hi": [
@@ -70,6 +160,168 @@
           "ya devi sarva bhuteshu",
           "sarva mangal mangalye",
           "om aing hring kling"
+        ],
+        "sa": [
+          "दुर्गागायत्रीमन्त्रः",
+          "दुर्गा",
+          "नवदुर्गा",
+          "मन्त्रः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः"
+        ],
+        "pa": [
+          "ਦੁਰਗਾ ਗਾਇਤਰੀ ਮੰਤਰ",
+          "ਦੁਰਗਾ",
+          "ਨਵਦੁਰਗਾ",
+          "ਮੰਤਰ",
+          "ਜਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ"
+        ],
+        "gu": [
+          "દુર્ગા ગાયત્રી મંત્ર",
+          "દુર્ગા",
+          "નવદુર્ગા",
+          "મંત્ર",
+          "જપ",
+          "ધ્યાન",
+          "ભક્તિ"
+        ],
+        "mr": [
+          "दुर्गा गायत्री मंत्र",
+          "दुर्गा",
+          "नवदुर्गा",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ती"
+        ],
+        "bn": [
+          "দুর্গা গায়ত্রী মন্ত্র",
+          "দুর্গা",
+          "নবদুর্গা",
+          "মন্ত্র",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "as": [
+          "দুৰ্গা গায়ত্ৰী মন্ত্ৰ",
+          "দুৰ্গা",
+          "নৱদুৰ্গা",
+          "মন্ত্ৰ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "ta": [
+          "துர்கா காயத்ரி மந்திரம்",
+          "துர்கா",
+          "நவதுர்கா",
+          "மந்திரம்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி"
+        ],
+        "te": [
+          "దుర్గా గాయత్రీ మంత్రం",
+          "దుర్గా",
+          "నవదుర్గా",
+          "మంత్రం",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి"
+        ],
+        "kn": [
+          "ದುರ್ಗಾ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+          "ದುರ್ಗಾ",
+          "ನವದುರ್ಗಾ",
+          "ಮಂತ್ರ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ"
+        ],
+        "ml": [
+          "ദുർഗ്ഗാ ഗായത്രി മന്ത്രം",
+          "ദുർഗ്ഗ",
+          "നവദുർഗ്ഗ",
+          "മന്ത്രം",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി"
+        ],
+        "or": [
+          "ଦୁର୍ଗା ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+          "ଦୁର୍ଗା",
+          "ନବଦୁର୍ଗା",
+          "ମନ୍ତ୍ର",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି"
+        ],
+        "ne": [
+          "दुर्गा गायत्री मन्त्र",
+          "दुर्गा",
+          "नवदुर्गा",
+          "मन्त्र",
+          "जप",
+          "ध्यान",
+          "भक्ति"
+        ],
+        "fr": [
+          "mantra durga gayatri",
+          "durga gayatri",
+          "navadurga",
+          "mantra",
+          "japa",
+          "méditation",
+          "dévotion"
+        ],
+        "de": [
+          "durga gayatri mantra",
+          "durga gayatri",
+          "navadurga",
+          "mantra",
+          "japa",
+          "meditation",
+          "hingabe"
+        ],
+        "es": [
+          "mantra durga gayatri",
+          "durga gayatri",
+          "navadurga",
+          "mantra",
+          "japa",
+          "meditación",
+          "devoción"
+        ],
+        "pt": [
+          "mantra durga gayatri",
+          "durga gayatri",
+          "navadurga",
+          "mantra",
+          "japa",
+          "meditação",
+          "devoção"
+        ],
+        "id": [
+          "mantra durga gayatri",
+          "durga gayatri",
+          "navadurga",
+          "mantra",
+          "japa",
+          "meditasi",
+          "bhakti"
+        ],
+        "th": [
+          "มนต์ทุรคาคายตรี",
+          "ทุรคาคายตรี",
+          "นวทุรคา",
+          "มนต์",
+          "ภาวนา",
+          "สมาธิ",
+          "พระแม่ทุรคา"
         ]
       },
       "audio": "durga_gayatri.mp3",

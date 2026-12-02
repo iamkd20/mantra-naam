@@ -4,26 +4,116 @@
   "category": "nav_graha",
   "title": {
     "hi": "ॐ द्रां द्रीं द्रौं सः शुक्राय नमः",
-    "en": "Om Dram Drim Draum Sah Shukraya Namah"
+    "en": "Om Dram Drim Draum Sah Shukraya Namah",
+    "sa": "ॐ द्रां द्रीं द्रौं सः शुक्राय नमः",
+    "pa": "ਓਮ ਦ੍ਰਾਂ ਦ੍ਰੀਂ ਦ੍ਰੌਂ ਸਃ ਸ਼ੁਕਰਾਯ ਨਮਃ",
+    "gu": "ૐ દ્રાં દ્રીં દ્રૌં સઃ શુક્રાય નમઃ",
+    "mr": "ॐ द्रां द्रीं द्रौं सः शुक्राय नमः",
+    "bn": "ওম্ দ্রাং দ্রীং দ্রৌং সঃ শুক্রায় নমঃ",
+    "as": "ওঁ দ্ৰাং দ্ৰীং দ্ৰৌং সঃ শুক্ৰায় নমঃ",
+    "ta": "ஓம் த்ராம் த்ரீம் த்ரௌம் ஸஃ சுக்ராய நமஃ",
+    "te": "ఓం ద్రాం ద్రీం ద్రౌం సః శుక్రాయ నమః",
+    "kn": "ಓಂ ದ್ರಾಂ ದ್ರೀಂ ದ್ರೌಂ ಸಃ ಶುಕ್ರಾಯ ನಮಃ",
+    "ml": "ഓം ദ്രാം ദ്രീം ദ്രൗം സഃ ശുക്രായ നമഃ",
+    "or": "ଓଁ ଦ୍ରାଂ ଦ୍ରୀଂ ଦ୍ରୌଂ ସଃ ଶୁକ୍ରାୟ ନମଃ",
+    "ne": "ॐ द्रां द्रीं द्रौं सः शुक्राय नमः",
+    "fr": "Om Dram Drim Draum Sah Shukraya Namah",
+    "de": "Om Dram Drim Draum Sah Shukraya Namah",
+    "es": "Om Dram Drim Draum Sah Shukraya Namah",
+    "pt": "Om Dram Drim Draum Sah Shukraya Namah",
+    "id": "Om Dram Drim Draum Sah Shukraya Namah",
+    "th": "โอม ทราม ทรีม เทรา สะหะ ศุกรายะ นะมะฮา"
   },
   "mantras": [
     {
       "id": "om_dram_drim_draum_sah_shukraya_namah",
       "title": {
         "hi": "ॐ द्रां द्रीं द्रौं सः शुक्राय नमः",
-        "en": "Om Dram Drim Draum Sah Shukraya Namah"
+        "en": "Om Dram Drim Draum Sah Shukraya Namah",
+        "sa": "ॐ द्रां द्रीं द्रौं सः शुक्राय नमः",
+        "pa": "ਓਮ ਦ੍ਰਾਂ ਦ੍ਰੀਂ ਦ੍ਰੌਂ ਸਃ ਸ਼ੁਕਰਾਯ ਨਮਃ",
+        "gu": "ૐ દ્રાં દ્રીં દ્રૌં સઃ શુક્રાય નમઃ",
+        "mr": "ॐ द्रां द्रीं द्रौं सः शुक्राय नमः",
+        "bn": "ওম্ দ্রাং দ্রীং দ্রৌং সঃ শুক্রায় নমঃ",
+        "as": "ওঁ দ্ৰাং দ্ৰীং দ্ৰৌং সঃ শুক্ৰায় নমঃ",
+        "ta": "ஓம் த்ராம் த்ரீம் த்ரௌம் ஸஃ சுக்ராய நமஃ",
+        "te": "ఓం ద్రాం ద్రీం ద్రౌం సః శుక్రాయ నమః",
+        "kn": "ಓಂ ದ್ರಾಂ ದ್ರೀಂ ದ್ರೌಂ ಸಃ ಶುಕ್ರಾಯ ನಮಃ",
+        "ml": "ഓം ദ്രാം ദ്രീം ദ്രൗം സഃ ശുക്രായ നമഃ",
+        "or": "ଓଁ ଦ୍ରାଂ ଦ୍ରୀଂ ଦ୍ରୌଂ ସଃ ଶୁକ୍ରାୟ ନମଃ",
+        "ne": "ॐ द्रां द्रीं द्रौं सः शुक्राय नमः",
+        "fr": "Om Dram Drim Draum Sah Shukraya Namah",
+        "de": "Om Dram Drim Draum Sah Shukraya Namah",
+        "es": "Om Dram Drim Draum Sah Shukraya Namah",
+        "pt": "Om Dram Drim Draum Sah Shukraya Namah",
+        "id": "Om Dram Drim Draum Sah Shukraya Namah",
+        "th": "โอม ทราม ทรีม เทรา สะหะ ศุกรายะ นะมะฮา"
       },
       "mantra": {
         "hi": "ॐ द्रां द्रीं द्रौं सः शुक्राय नमः॥",
-        "en": "Om Drāṁ Drīṁ Drauṁ Saḥ Śukrāya Namaḥ"
+        "en": "Om Drāṁ Drīṁ Drauṁ Saḥ Śukrāya Namaḥ",
+        "sa": "ॐ द्रां द्रीं द्रौं सः शुक्राय नमः॥",
+        "pa": "ॐ ਦ੍ਰਾਂ ਦ੍ਰੀਂ ਦ੍ਰੌਂ ਸਹ ਸ਼ੁਕ੍ਰਾਯ ਨਮਹ॥",
+        "gu": "ૐ દ્રાં દ્રીં દ્રૌં સઃ શુક્રાય નમઃ॥",
+        "mr": "ॐ द्रां द्रीं द्रौं सः शुक्राय नमः॥",
+        "bn": "ॐ দ্রাং দ্রীং দ্রৌং সঃ শুক্রায নমঃ॥",
+        "as": "ॐ দ্ৰাং দ্ৰীং দ্ৰৌং সঃ শুক্ৰায নমঃ॥",
+        "ta": "ஓம் த்ராம் த்ரீம் த்ரௌம் ஸஃ ஶுக்ராய நமஃ..",
+        "te": "ఓం ద్రాం ద్రీం ద్రౌం సః శుక్రాయ నమః॥",
+        "kn": "ಓಂ ದ್ರಾಂ ದ್ರೀಂ ದ್ರೌಂ ಸಃ ಶುಕ್ರಾಯ ನಮಃ॥",
+        "ml": "ഓം ദ്രാം ദ്രീം ദ്രൌം സഃ ശുക്രായ നമഃ॥",
+        "or": "ଓଁ ଦ୍ରାଂ ଦ୍ରୀଂ ଦ୍ରୌଂ ସଃ ଶୁକ୍ରାଯ ନମଃ॥",
+        "ne": "ॐ द्रां द्रीं द्रौं सः शुक्राय नमः॥",
+        "fr": "Om Drāṁ Drīṁ Drauṁ Saḥ Śukrāya Namaḥ",
+        "de": "Om Drāṁ Drīṁ Drauṁ Saḥ Śukrāya Namaḥ",
+        "es": "Om Drāṁ Drīṁ Drauṁ Saḥ Śukrāya Namaḥ",
+        "pt": "Om Drāṁ Drīṁ Drauṁ Saḥ Śukrāya Namaḥ",
+        "id": "Om Drāṁ Drīṁ Drauṁ Saḥ Śukrāya Namaḥ",
+        "th": "Om Drāṁ Drīṁ Drauṁ Saḥ Śukrāya Namaḥ"
       },
       "description": {
         "hi": "भगवान शुक्र का प्रसिद्ध बीज मंत्र, जो समृद्धि, सौभाग्य, दाम्पत्य सुख एवं कलात्मक प्रतिभा के लिए जपा जाता है।",
-        "en": "A renowned bija mantra of Lord Shukra, chanted for prosperity, marital harmony, artistic excellence, and good fortune."
+        "en": "A renowned bija mantra of Lord Shukra, chanted for prosperity, marital harmony, artistic excellence, and good fortune.",
+        "sa": "भगवतः शुक्रस्य प्रसिद्धः बीजमन्त्रः, यः समृद्धये सौभाग्याय दाम्पत्यसुखाय कलात्मकप्रतिभायै च जप्यते।",
+        "pa": "ਭਗਵਾਨ ਸ਼ੁਕਰ ਦਾ ਪ੍ਰਸਿੱਧ ਬੀਜ ਮੰਤਰ, ਜੋ ਖੁਸ਼ਹਾਲੀ, ਸੁਭਾਗ, ਵਿਆਹੁਤਾ ਸੁੱਖ ਅਤੇ ਕਲਾਤਮਕ ਨਿਪੁੰਨਤਾ ਲਈ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ભગવાન શુક્રનો પ્રસિદ્ધ બીજ મંત્ર, જે સમૃદ્ધિ, સૌભાગ્ય, દાંપત્ય સુખ અને કલાત્મક પ્રતિભા માટે જપવામાં આવે છે.",
+        "mr": "भगवान शुक्रांचा प्रसिद्ध बीज मंत्र, जो समृद्धी, सौभाग्य, दाम्पत्य सुख आणि कलात्मक प्रतिभेसाठी जपला जातो.",
+        "bn": "ভগবান শুক্রের প্রসিদ্ধ বীজ মন্ত্র, যা সমৃদ্ধি, সৌভাগ্য, দাম্পত্য সুখ ও শৈল্পিক উৎকর্ষের জন্য জপ করা হয়।",
+        "as": "ভগৱান শুক্ৰৰ প্ৰসিদ্ধ বীজ মন্ত্ৰ, যি সমৃদ্ধি, সৌভাগ্য, দাম্পত্য সুখ আৰু কলাত্মক প্ৰতিভাৰ বাবে জপ কৰা হয়।",
+        "ta": "செல்வம், இல்லற இணக்கம், கலைத்திறன் மற்றும் நல்வாய்ப்பிற்காக ஜபிக்கப்படும் சுக்கிர பகவானின் புகழ்பெற்ற பீஜ மந்திரம்.",
+        "te": "ఐశ్వర్యం, దాంపత్య సామరస్యం, కళాత్మక నైపుణ్యం మరియు అదృష్టం కోసం జపించే శుక్ర భగవానుడి ప్రసిద్ధ బీజ మంత్రం.",
+        "kn": "ಸಮೃದ್ಧಿ, ದಾಂಪತ್ಯ ಸೌಹಾರ್ದ, ಕಲಾತ್ಮಕ ಪ್ರತಿಭೆ ಮತ್ತು ಸೌಭಾಗ್ಯಕ್ಕಾಗಿ ಜಪಿಸುವ ಶುಕ್ರ ಭಗವಂತನ ಪ್ರಸಿದ್ಧ ಬೀಜ ಮಂತ್ರ.",
+        "ml": "സമൃദ്ധിക്കും ദാമ്പത്യ ഐക്യത്തിനും കലാപരമായ മികവിനും സൗഭാഗ്യത്തിനുമായി ജപിക്കുന്ന ശുക്രഭഗവാന്റെ പ്രശസ്തമായ ബീജമന്ത്രം.",
+        "or": "ଭଗବାନ ଶୁକ୍ରଙ୍କ ପ୍ରସିଦ୍ଧ ବୀଜ ମନ୍ତ୍ର, ଯାହା ସମୃଦ୍ଧି, ସୌଭାଗ୍ୟ, ଦାମ୍ପତ୍ୟ ସୁଖ ଓ କଳାତ୍ମକ ପ୍ରତିଭା ପାଇଁ ଜପ କରାଯାଏ।",
+        "ne": "भगवान् शुक्रको प्रसिद्ध बीज मन्त्र, जुन समृद्धि, सौभाग्य, दाम्पत्य सुख र कलात्मक प्रतिभाका लागि जपिन्छ।",
+        "fr": "Un célèbre bija mantra du Seigneur Shukra, récité pour la prospérité, l'harmonie conjugale, l'excellence artistique et la bonne fortune.",
+        "de": "Ein bekanntes Bija-Mantra von Gott Shukra, das für Wohlstand, eheliche Harmonie, künstlerische Meisterschaft und Glück rezitiert wird.",
+        "es": "Un reconocido bija mantra del Señor Shukra, recitado para la prosperidad, la armonía conyugal, la excelencia artística y la buena fortuna.",
+        "pt": "Um renomado bija mantra do Senhor Shukra, entoado para prosperidade, harmonia conjugal, excelência artística e boa sorte.",
+        "id": "Bija mantra terkenal dari Dewa Shukra, yang dilantunkan untuk kemakmuran, keharmonisan rumah tangga, keunggulan seni, dan keberuntungan.",
+        "th": "พีชมนต์อันเลื่องชื่อของพระศุกร์ นิยมสวดเพื่อความมั่งคั่ง ความปรองดองในชีวิตคู่ ความเป็นเลิศทางศิลปะ และโชคลาภ"
       },
       "meaning": {
         "hi": "मैं भगवान शुक्र को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Shukra."
+        "en": "I bow to Lord Shukra.",
+        "sa": "भगवन्तं शुक्रं अहं प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਸ਼ੁਕਰ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન શુક્રને પ્રણામ કરું છું.",
+        "mr": "मी भगवान शुक्रांना प्रणाम करतो.",
+        "bn": "আমি ভগবান শুক্রকে প্রণাম করি।",
+        "as": "মই ভগৱান শুক্ৰক প্ৰণাম কৰোঁ।",
+        "ta": "சுக்கிர பகவானை வணங்குகிறேன்.",
+        "te": "శుక్ర భగవానుడికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಭಗವಾನ್ ಶುಕ್ರನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഭഗവാൻ ശുക്രനെ പ്രണമിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ଶୁକ୍ରଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् शुक्रलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Shukra.",
+        "de": "Ich verneige mich vor Gott Shukra.",
+        "es": "Me inclino ante el Señor Shukra.",
+        "pt": "Eu me inclino diante do Senhor Shukra.",
+        "id": "Aku bersujud kepada Dewa Shukra.",
+        "th": "ข้าพเจ้าขอน้อมสักการะพระศุกร์"
       },
       "keywords": {
         "hi": [
@@ -37,6 +127,114 @@
           "beej mantra",
           "nav",
           "graha"
+        ],
+        "sa": [
+          "शुक्रः",
+          "शुक्र ग्रहः",
+          "बीजमन्त्रः",
+          "नवग्रह"
+        ],
+        "pa": [
+          "ਸ਼ੁਕਰ",
+          "ਸ਼ੁਕਰ ਗ੍ਰਹਿ",
+          "ਬੀਜ ਮੰਤਰ",
+          "ਨਵਗ੍ਰਹਿ"
+        ],
+        "gu": [
+          "શુક્ર",
+          "શુક્ર ગ્રહ",
+          "બીજ મંત્ર",
+          "નવગ્રહ"
+        ],
+        "mr": [
+          "शुक्र",
+          "शुक्र ग्रह",
+          "बीज मंत्र",
+          "नवग्रह"
+        ],
+        "bn": [
+          "শুক্র",
+          "শুক্র গ্রহ",
+          "বীজ মন্ত্র",
+          "নবগ্রহ"
+        ],
+        "as": [
+          "শুক্ৰ",
+          "শুক্ৰ গ্ৰহ",
+          "বীজ মন্ত্ৰ",
+          "নৱগ্ৰহ"
+        ],
+        "ta": [
+          "சுக்கிரன்",
+          "சுக்கிர கிரகம்",
+          "பீஜ மந்திரம்",
+          "நவக்கிரகம்"
+        ],
+        "te": [
+          "శుక్రుడు",
+          "శుక్ర గ్రహం",
+          "బీజ మంత్రం",
+          "నవగ్రహాలు"
+        ],
+        "kn": [
+          "ಶುಕ್ರ",
+          "ಶುಕ್ರ ಗ್ರಹ",
+          "ಬೀಜ ಮಂತ್ರ",
+          "ನವಗ್ರಹ"
+        ],
+        "ml": [
+          "ശുക്രൻ",
+          "ശുക്ര ഗ്രഹം",
+          "ബീജ മന്ത്രം",
+          "നവഗ്രഹം"
+        ],
+        "or": [
+          "ଶୁକ୍ର",
+          "ଶୁକ୍ର ଗ୍ରହ",
+          "ବୀଜ ମନ୍ତ୍ର",
+          "ନବଗ୍ରହ"
+        ],
+        "ne": [
+          "शुक्र",
+          "शुक्र ग्रह",
+          "बीज मन्त्र",
+          "नवग्रह"
+        ],
+        "fr": [
+          "shukra",
+          "vénus",
+          "bija mantra",
+          "navagraha"
+        ],
+        "de": [
+          "shukra",
+          "venus",
+          "bija mantra",
+          "navagraha"
+        ],
+        "es": [
+          "shukra",
+          "venus",
+          "bija mantra",
+          "navagraha"
+        ],
+        "pt": [
+          "shukra",
+          "vênus",
+          "bija mantra",
+          "navagraha"
+        ],
+        "id": [
+          "shukra",
+          "venus",
+          "bija mantra",
+          "nawagraha"
+        ],
+        "th": [
+          "พระศุกร์",
+          "ดาวศุกร์",
+          "พีชมนต์",
+          "นวเคราะห์"
         ]
       },
       "audio": ""

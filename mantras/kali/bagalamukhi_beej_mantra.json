@@ -4,26 +4,116 @@
   "category": "kali",
   "title": {
     "hi": "बगलामुखी बीज मंत्र",
-    "en": "Bagalamukhi Beej Mantra"
+    "en": "Bagalamukhi Beej Mantra",
+    "sa": "बगलामुखी बीजमन्त्रः",
+    "pa": "ਬਗਲਾਮੁਖੀ ਬੀਜ ਮੰਤਰ",
+    "gu": "બગલામુખી બીજ મંત્ર",
+    "mr": "बगलामुखी बीज मंत्र",
+    "bn": "বগলামুখী বীজ মন্ত্র",
+    "as": "বগলামুখী বীজ মন্ত্ৰ",
+    "ta": "பகளாமுகி பீஜ மந்திரம்",
+    "te": "బగళాముఖి బీజ మంత్రం",
+    "kn": "ಬಗಳಾಮುಖಿ ಬೀಜ ಮಂತ್ರ",
+    "ml": "ബഗളാമുഖി ബീജ മന്ത്രം",
+    "or": "ବଗଳାମୁଖୀ ବୀଜ ମନ୍ତ୍ର",
+    "ne": "बगलामुखी बीज मन्त्र",
+    "fr": "Mantra Bija de Bagalamukhi",
+    "de": "Bagalamukhi-Bija-Mantra",
+    "es": "Mantra Bija de Bagalamukhi",
+    "pt": "Mantra Bija de Bagalamukhi",
+    "id": "Mantra Bija Bagalamukhi",
+    "th": "พีชะมนต์พระแม่พคลามุขี (Bagalamukhi Beej Mantra)"
   },
   "mantras": [
     {
       "id": "bagalamukhi_beej_mantra",
       "title": {
         "hi": "बगलामुखी बीज मंत्र",
-        "en": "Bagalamukhi Beej Mantra"
+        "en": "Bagalamukhi Beej Mantra",
+        "sa": "बगलामुखी बीजमन्त्रः",
+        "pa": "ਬਗਲਾਮੁਖੀ ਬੀਜ ਮੰਤਰ",
+        "gu": "બગલામુખી બીજ મંત્ર",
+        "mr": "बगलामुखी बीज मंत्र",
+        "bn": "বগলামুখী বীজ মন্ত্র",
+        "as": "বগলামুখী বীজ মন্ত্ৰ",
+        "ta": "பகளாமுகி பீஜ மந்திரம்",
+        "te": "బగళాముఖి బీజ మంత్రం",
+        "kn": "ಬಗಳಾಮುಖಿ ಬೀಜ ಮಂತ್ರ",
+        "ml": "ബഗളാമുഖി ബീജ മന്ത്രം",
+        "or": "ବଗଳାମୁଖୀ ବୀଜ ମନ୍ତ୍ର",
+        "ne": "बगलामुखी बीज मन्त्र",
+        "fr": "Mantra Bija de Bagalamukhi",
+        "de": "Bagalamukhi-Bija-Mantra",
+        "es": "Mantra Bija de Bagalamukhi",
+        "pt": "Mantra Bija de Bagalamukhi",
+        "id": "Mantra Bija Bagalamukhi",
+        "th": "พีชะมนต์พระแม่พคลามุขี (Bagalamukhi Beej Mantra)"
       },
       "mantra": {
         "hi": "ॐ ह्लीं बगलामुख्यै नमः॥",
-        "en": "Om Hlīṁ Bagalāmukhyai Namaḥ"
+        "en": "Om Hlīṁ Bagalāmukhyai Namaḥ",
+        "sa": "ॐ ह्लीं बगलामुख्यै नमः॥",
+        "pa": "ॐ ਹ੍ਲੀਂ ਬਗਲਾਮੁਖ੍ਯੈ ਨਮਹ॥",
+        "gu": "ૐ હ્લીં બગલામુખ્યૈ નમઃ॥",
+        "mr": "ॐ ह्लीं बगलामुख्यै नमः॥",
+        "bn": "ॐ হ্লীং বগলামুখ্যৈ নমঃ॥",
+        "as": "ॐ হ্লীং বগলামুখ্যৈ নমঃ॥",
+        "ta": "ஓம் ஹ்லீம் பகலாமுக்யை நமஃ..",
+        "te": "ఓం హ్లీం బగలాముఖ్యై నమః॥",
+        "kn": "ಓಂ ಹ್ಲೀಂ ಬಗಲಾಮುಖ್ಯೈ ನಮಃ॥",
+        "ml": "ഓം ഹ്ലീം ബഗലാമുഖ്യൈ നമഃ॥",
+        "or": "ଓଁ ହ୍ଲୀଂ ବଗଲାମୁଖ୍ଯୈ ନମଃ॥",
+        "ne": "ॐ ह्लीं बगलामुख्यै नमः॥",
+        "fr": "Om Hlīṁ Bagalāmukhyai Namaḥ",
+        "de": "Om Hlīṁ Bagalāmukhyai Namaḥ",
+        "es": "Om Hlīṁ Bagalāmukhyai Namaḥ",
+        "pt": "Om Hlīṁ Bagalāmukhyai Namaḥ",
+        "id": "Om Hlīṁ Bagalāmukhyai Namaḥ",
+        "th": "Om Hlīṁ Bagalāmukhyai Namaḥ"
       },
       "description": {
         "hi": "देवी बगलामुखी का बीज मंत्र।",
-        "en": "The bija mantra of Goddess Bagalamukhi."
+        "en": "The bija mantra of Goddess Bagalamukhi.",
+        "sa": "देव्याः बगलामुख्याः बीजमन्त्रः।",
+        "pa": "ਦੇਵੀ ਬਗਲਾਮੁਖੀ ਦਾ ਬੀਜ ਮੰਤਰ।",
+        "gu": "દેવી બગલામુખીનો બીજ મંત્ર.",
+        "mr": "देवी बगलामुखींचा बीज मंत्र.",
+        "bn": "দেবী বগলামুখীর বীজ মন্ত্র।",
+        "as": "দেৱী বগলামুখীৰ বীজ মন্ত্ৰ।",
+        "ta": "பகளாமுகி தேவியின் பீஜ மந்திரம்.",
+        "te": "బగళాముఖి దేవి యొక్క బీజ మంత్రం.",
+        "kn": "ಬಗಳಾಮುಖಿ ದೇವಿಯ ಬೀಜ ಮಂತ್ರ.",
+        "ml": "ബഗളാമുഖി ദേവിയുടെ ബീജ മന്ത്രം.",
+        "or": "ଦେବୀ ବଗଳାମୁଖୀଙ୍କ ବୀଜ ମନ୍ତ୍ର।",
+        "ne": "देवी बगलामुखीको बीज मन्त्र।",
+        "fr": "Le mantra bija de la Déesse Bagalamukhi.",
+        "de": "Das Bija-Mantra der Göttin Bagalamukhi.",
+        "es": "El mantra bija de la Diosa Bagalamukhi.",
+        "pt": "O mantra bija da Deusa Bagalamukhi.",
+        "id": "Mantra bija Dewi Bagalamukhi.",
+        "th": "พีชะมนต์แห่งพระแม่พคลามุขี"
       },
       "meaning": {
         "hi": "मैं देवी बगलामुखी को प्रणाम करता हूँ।",
-        "en": "I bow to Goddess Bagalamukhi."
+        "en": "I bow to Goddess Bagalamukhi.",
+        "sa": "अहं देवीं बगलामुखीं प्रणमामि।",
+        "pa": "ਮੈਂ ਦੇਵੀ ਬਗਲਾਮੁਖੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું દેવી બગલામુખીને પ્રણામ કરું છું.",
+        "mr": "मी देवी बगलामुखींना प्रणाम करतो.",
+        "bn": "আমি দেবী বগলামুখীকে প্রণাম করি।",
+        "as": "মই দেৱী বগলামুখীক প্ৰণাম জনাওঁ।",
+        "ta": "பகளாமுகி தேவியை நான் வணங்குகிறேன்.",
+        "te": "నేను బగళాముఖి దేవికి నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಬಗಳಾಮುಖಿ ದೇವಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ബഗളാമുഖി ദേവിയെ നമസ്കരിക്കുന്നു.",
+        "or": "ମୁଁ ଦେବୀ ବଗଳାମୁଖୀଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म देवी बगलामुखीलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant la Déesse Bagalamukhi.",
+        "de": "Ich verneige mich vor der Göttin Bagalamukhi.",
+        "es": "Me inclino ante la Diosa Bagalamukhi.",
+        "pt": "Eu me inclino diante da Deusa Bagalamukhi.",
+        "id": "Saya bersujud kepada Dewi Bagalamukhi.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระแม่พคลามุขี"
       },
       "keywords": {
         "hi": [
@@ -39,6 +129,114 @@
           "bagalamukhi",
           "om krim kalyai",
           "om kreem kali"
+        ],
+        "sa": [
+          "ह्लीम्",
+          "बगलामुखी",
+          "मन्त्रः",
+          "काली"
+        ],
+        "pa": [
+          "ਹਲੀਂ",
+          "ਬਗਲਾਮੁਖੀ",
+          "ਮੰਤਰ",
+          "ਕਾਲੀ"
+        ],
+        "gu": [
+          "હ્લીં",
+          "બગલામુખી",
+          "મંત્ર",
+          "કાલી"
+        ],
+        "mr": [
+          "ह्लीं",
+          "बगलामुखी",
+          "मंत्र",
+          "काली"
+        ],
+        "bn": [
+          "হ্লীং",
+          "বগলামুখী",
+          "মন্ত্র",
+          "কালী"
+        ],
+        "as": [
+          "হ্লীং",
+          "বগলামুখী",
+          "মন্ত্ৰ",
+          "কালী"
+        ],
+        "ta": [
+          "ஹ்லீம்",
+          "பகளாமுகி",
+          "மந்திரம்",
+          "காளி"
+        ],
+        "te": [
+          "హ్రీం",
+          "బగళాముఖి",
+          "మంత్రం",
+          "కాళి"
+        ],
+        "kn": [
+          "ಹ್ಲೀಂ",
+          "ಬಗಳಾಮುಖಿ",
+          "ಮಂತ್ರ",
+          "ಕಾಳಿ"
+        ],
+        "ml": [
+          "ഹ്ലീം",
+          "ബഗളാമുഖി",
+          "മന്ത്രം",
+          "കാളി"
+        ],
+        "or": [
+          "ହ୍ଲୀଂ",
+          "ବଗଳାମୁଖୀ",
+          "ମନ୍ତ୍ର",
+          "କାଳୀ"
+        ],
+        "ne": [
+          "ह्लीं",
+          "बगलामुखी",
+          "मन्त्र",
+          "काली"
+        ],
+        "fr": [
+          "hleem",
+          "bagalamukhi",
+          "mantra bija",
+          "kali"
+        ],
+        "de": [
+          "hleem",
+          "bagalamukhi",
+          "bija mantra",
+          "kali"
+        ],
+        "es": [
+          "hleem",
+          "bagalamukhi",
+          "mantra bija",
+          "kali"
+        ],
+        "pt": [
+          "hleem",
+          "bagalamukhi",
+          "mantra bija",
+          "kali"
+        ],
+        "id": [
+          "hleem",
+          "bagalamukhi",
+          "mantra bija",
+          "kali"
+        ],
+        "th": [
+          "หรีม",
+          "พคลามุขี",
+          "พีชะมนต์",
+          "กาลี"
         ]
       },
       "audio": ""

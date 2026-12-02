@@ -3,39 +3,119 @@
   "id": "hariharaputra_ayyappa_sharanam",
   "category": "ayyappa",
   "title": {
+    "en": "Hariharaputra Ayyappa Sharanam",
     "hi": "हरिहरपुत्र अय्यप्पा शरणम्",
-    "en": "Hariharaputra Ayyappa Sharanam"
+    "sa": "हरिहरपुत्र अय्यप्पा शरणम्",
+    "pa": "ਹਰਿਹਰਪੁੱਤਰ ਅਯੱਪਾ ਸ਼ਰਣਮ੍",
+    "gu": "હરિહરપુત્ર અય્યપ્પા શરણમ્",
+    "mr": "हरिहरपुत्र अय्यप्पा शरणम्",
+    "bn": "হরিহরপুত্র অয়্যপ্পা শরণম্",
+    "as": "হৰিহৰপুত্ৰ অয়্যপ্পা শৰণম্",
+    "ta": "ஹரிஹரபுத்ர ஐயப்பா சரணம்",
+    "te": "హరిహరపుత్ర అయ్యప్ప శరణం",
+    "kn": "ಹರಿಹರಪುತ್ರ ಅಯ್ಯಪ್ಪ ಶರಣಂ",
+    "ml": "ഹരിഹരപുത്ര അയ്യപ്പാ ശരണം",
+    "or": "ହରିହରପୁତ୍ର ଅୟ୍ୟପ୍ପା ଶରଣମ୍",
+    "ne": "हरिहरपुत्र अय्यप्पा शरणम्",
+    "fr": "Hariharaputra Ayyappa Sharanam",
+    "de": "Hariharaputra Ayyappa Sharanam",
+    "es": "Hariharaputra Ayyappa Sharanam",
+    "pt": "Hariharaputra Ayyappa Sharanam",
+    "id": "Hariharaputra Ayyappa Sharanam",
+    "th": "หริหรบุตร อัยยัปปา ศะระณัม"
   },
   "mantras": [
     {
       "id": "hariharaputra_ayyappa_sharanam",
       "title": {
+        "en": "Hariharaputra Ayyappa Sharanam",
         "hi": "हरिहरपुत्र अय्यप्पा शरणम्",
-        "en": "Hariharaputra Ayyappa Sharanam"
+        "sa": "हरिहरपुत्र अय्यप्पा शरणम्",
+        "pa": "ਹਰਿਹਰਪੁੱਤਰ ਅਯੱਪਾ ਸ਼ਰਣਮ੍",
+        "gu": "હરિહરપુત્ર અય્યપ્પા શરણમ્",
+        "mr": "हरिहरपुत्र अय्यप्पा शरणम्",
+        "bn": "হরিহরপুত্র অয়্যপ্পা শরণম্",
+        "as": "হৰিহৰপুত্ৰ অয়্যপ্পা শৰণম্",
+        "ta": "ஹரிஹரபுத்ர ஐயப்பா சரணம்",
+        "te": "హరిహరపుత్ర అయ్యప్ప శరణం",
+        "kn": "ಹರಿಹರಪುತ್ರ ಅಯ್ಯಪ್ಪ ಶರಣಂ",
+        "ml": "ഹരിഹരപുത്ര അയ്യപ്പാ ശരണം",
+        "or": "ହରିହରପୁତ୍ର ଅୟ୍ୟପ୍ପା ଶରଣମ୍",
+        "ne": "हरिहरपुत्र अय्यप्पा शरणम्",
+        "fr": "Hariharaputra Ayyappa Sharanam",
+        "de": "Hariharaputra Ayyappa Sharanam",
+        "es": "Hariharaputra Ayyappa Sharanam",
+        "pt": "Hariharaputra Ayyappa Sharanam",
+        "id": "Hariharaputra Ayyappa Sharanam",
+        "th": "หริหรบุตร อัยยัปปา ศะระณัม"
       },
       "mantra": {
         "hi": "हरिहरपुत्र अय्यप्पा शरणम् ॥",
-        "en": "Hariharaputra Ayyappa Sharanam."
+        "en": "Hariharaputra Ayyappa Sharanam.",
+        "sa": "हरिहरपुत्र अय्यप्पा शरणम् ॥",
+        "pa": "ਹਰਿਹਰਪੁਤ੍ਰ ਅਯ੍ਯਪ੍ਪਾ ਸ਼ਰਣਮ੍ ॥",
+        "gu": "હરિહરપુત્ર અય્યપ્પા શરણમ્ ॥",
+        "mr": "हरिहरपुत्र अय्यप्पा शरणम् ॥",
+        "bn": "হরিহরপুত্র অয্যপ্পা শরণম্ ॥",
+        "as": "হৰিহৰপুত্ৰ অয্যপ্পা শৰণম্ ॥",
+        "ta": "ஹரிஹரபுத்ர அய்யப்பா ஶரணம் ..",
+        "te": "హరిహరపుత్ర అయ్యప్పా శరణమ్ ॥",
+        "kn": "ಹರಿಹರಪುತ್ರ ಅಯ್ಯಪ್ಪಾ ಶರಣಮ್ ॥",
+        "ml": "ഹരിഹരപുത്ര അയ്യപ്പാ ശരണമ് ॥",
+        "or": "ହରିହରପୁତ୍ର ଅଯ୍ଯପ୍ପା ଶରଣମ୍ ॥",
+        "ne": "हरिहरपुत्र अय्यप्पा शरणम् ॥",
+        "fr": "Hariharaputra Ayyappa Sharanam.",
+        "de": "Hariharaputra Ayyappa Sharanam.",
+        "es": "Hariharaputra Ayyappa Sharanam.",
+        "pt": "Hariharaputra Ayyappa Sharanam.",
+        "id": "Hariharaputra Ayyappa Sharanam.",
+        "th": "Hariharaputra Ayyappa Sharanam."
       },
       "description": {
+        "en": "This devotional chant invokes Lord Ayyappa as Hariharaputra while expressing a भावना of surrender and refuge.",
         "hi": "यह भगवान अय्यप्पा को हरिहरपुत्र स्वरूप में स्मरण करते हुए उनकी शरण ग्रहण करने की भावना व्यक्त करने वाला भक्तिपूर्ण जप है।",
-        "en": "This devotional chant invokes Lord Ayyappa as Hariharaputra while expressing a भावना of surrender and refuge."
+        "sa": "भगवन्तम् अय्यप्पां हरिहरपुत्रस्वरूपे स्मरन् तस्य शरणागतिभावं प्रकटयन् भक्तिमन्त्रः।",
+        "pa": "ਇਹ ਭਗਵਾਨ ਅਯੱਪਾ ਨੂੰ ਹਰਿਹਰਪੁੱਤਰ ਰੂਪ ਵਿੱਚ ਯਾਦ ਕਰਦੇ ਹੋਏ ਉਨ੍ਹਾਂ ਦੀ ਸ਼ਰਣ ਲੈਣ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਨ ਵਾਲਾ ਭਗਤੀਪੂਰਨ ਜਾਪ ਹੈ।",
+        "gu": "આ ભગવાન અય્યપ્પાને હરિહરપુત્ર સ્વરૂપમાં સ્મરણ કરીને તેમના શરણમાં જવાની ભાવના વ્યક્ત કરતો ભક્તિપૂર્ણ જાપ છે.",
+        "mr": "हा भगवान अय्यप्पा यांचे हरिहरपुत्र स्वरूपात स्मरण करून त्यांची शरण घेण्याची भावना व्यक्त करणारा भक्तिपूर्ण जप आहे.",
+        "bn": "এটি ভগবান অয়্যপ্পাকে হরিহরপুত্র রূপে স্মরণ করে তাঁর শরণ নেওয়ার ভাবনা প্রকাশকারী ভক্তিমূলক জপ।",
+        "as": "এইটো ভগৱান অয়্যপ্পাক হৰিহৰপুত্ৰ ৰূপত স্মৰণ কৰি তেওঁৰ শৰণ লোৱাৰ ভাৱনা প্ৰকাশ কৰা ভক্তিপূৰ্ণ জপ।",
+        "ta": "பகவான் ஐயப்பனை ஹரிஹரபுத்திரனாக நினைந்து சரணாகதி உணர்வை வெளிப்படுத்தும் பக்தி மந்திரம் இதுவாகும்.",
+        "te": "శ్రీ అయ్యప్ప స్వామిని హరిహరపుత్రుడిగా స్మరిస్తూ ఆయన శరణు కోరే భక్తిభావాన్ని వ్యక్తం చేసే మంత్రం ఇది.",
+        "kn": "ಭಗವಾನ್ ಅಯ್ಯಪ್ಪನನ್ನು ಹರಿಹರಪುತ್ರನ ರೂಪದಲ್ಲಿ ಸ್ಮರಿಸುತ್ತಾ ಅವರ ಶರಣಾಗತಿ ಭಾವವನ್ನು ವ್ಯಕ್ತಪಡಿಸುವ ಭಕ್ತಿಪೂರ್ಣ ಜಪವಿದು.",
+        "ml": "ഭഗവാൻ അയ്യപ്പനെ ഹരിഹരപുത്രനായി സ്മരിച്ചുകൊണ്ട് ശരണാഗതി ഭാവം പ്രകടിപ്പിക്കുന്ന ഭക്തിമന്ത്രമാണിത്.",
+        "or": "ଏହା ଭଗବାନ ଅୟ୍ୟପ୍ପାଙ୍କୁ ହରିହରପୁତ୍ର ସ୍ୱରୂପରେ ସ୍ମରଣ କରି ତାଙ୍କର ଶରଣ ନେବାର ଭାବନା ପ୍ରକାଶ କରୁଥିବା ଭକ୍ତିମୟ ଜପ।",
+        "ne": "यो भगवान् अय्यप्पालाई हरिहरपुत्र स्वरूपमा स्मरण गर्दै उहाँको शरण ग्रहण गर्ने भावना व्यक्त गर्ने भक्तिपूर्ण जप हो।",
+        "fr": "Ce chant dévotionnel invoque le Seigneur Ayyappa en tant que Hariharaputra tout en exprimant un sentiment d’abandon et de refuge.",
+        "de": "Dieser Andachtsgesang ruft Lord Ayyappa als Hariharaputra an und drückt ein Gefühl der Hingabe und Zuflucht aus.",
+        "es": "Este canto devocional invoca al Señor Ayyappa como Hariharaputra mientras expresa un sentimiento de entrega y refugio.",
+        "pt": "Este cântico devocional invoca o Senhor Ayyappa como Hariharaputra, expressando um sentimento de entrega e refúgio.",
+        "id": "Nyanyian devosi ini memanggil Dewa Ayyappa sebagai Hariharaputra sambil mengungkapkan perasaan penyerahan diri dan perlindungan.",
+        "th": "บทสวดบูชานี้รำลึกถึงพระอัยยัปปาในฐานะพระหริหรบุตร พร้อมทั้งแสดงความรู้สึกแห่งการน้อมถวายตัวและขอพึ่งพิง"
       },
       "meaning": {
+        "en": "O Lord Ayyappa, revered as Hariharaputra, I take refuge in You.",
         "hi": "हरिहरपुत्र भगवान अय्यप्पा, मैं आपकी शरण में हूँ।",
-        "en": "O Lord Ayyappa, revered as Hariharaputra, I take refuge in You."
+        "sa": "हे हरिहरपुत्र भगवन् अय्यप्पा, अहं तव शरणं गच्छामि।",
+        "pa": "ਹਰਿਹਰਪੁੱਤਰ ਭਗਵਾਨ ਅਯੱਪਾ, ਮੈਂ ਤੁਹਾਡੀ ਸ਼ਰਣ ਵਿੱਚ ਹਾਂ।",
+        "gu": "હરિહરપુત્ર ભગવાન અય્યપ્પા, હું તમારા શરણમાં છું.",
+        "mr": "हरिहरपुत्र भगवान अय्यप्पा, मी तुमच्या शरण आलो आहे.",
+        "bn": "হরিহরপুত্র ভগবান অয়্যপ্পা, আমি আপনার শরণাগত।",
+        "as": "হৰিহৰপুত্ৰ ভগৱান অয়্যপ্পা, মই আপোনাৰ শৰণত আছোঁ।",
+        "ta": "ஹரிஹரபுத்திரனான பகவான் ஐயப்பா, உம்மைச் சரணடைகிறேன்.",
+        "te": "హరిహరపుత్రుడైన ఓ అయ్యప్ప స్వామీ, నేను నీ శరణు కోరుతున్నాను.",
+        "kn": "ಹರಿಹರಪುತ್ರ ಭಗವಾನ್ ಅಯ್ಯಪ್ಪ, ನಾನು ನಿನ್ನ ಶರಣಾಗಿದ್ದೇನೆ.",
+        "ml": "ഹരിഹരപുത്രനായ അയ്യപ്പ ഭഗവാനേ, ഞാൻ അങ്ങയെ ശരണം പ്രാപിക്കുന്നു.",
+        "or": "ହରିହରପୁତ୍ର ଭଗବାନ ଅୟ୍ୟପ୍ପା, ମୁଁ ଆପଣଙ୍କ ଶରଣରେ ଅଛି।",
+        "ne": "हरिहरपुत्र भगवान् अय्यप्पा, म तपाईंको शरणमा छु।",
+        "fr": "Ô Seigneur Ayyappa, vénéré comme Hariharaputra, je prends refuge en Toi.",
+        "de": "O Lord Ayyappa, verehrt als Hariharaputra, ich suche Zuflucht bei Dir.",
+        "es": "Oh Señor Ayyappa, venerado como Hariharaputra, me refugio en Ti.",
+        "pt": "Ó Senhor Ayyappa, venerado como Hariharaputra, busco refúgio em Ti.",
+        "id": "Ya Dewa Ayyappa, yang dipuja sebagai Hariharaputra, aku berlindung kepada-Mu.",
+        "th": "ข้าแต่พระอัยยัปปา ผู้ทรงเป็นพระหริหรบุตร ข้าพเจ้าขอพึ่งพาอาศัยในพระองค์"
       },
       "keywords": {
-        "hi": [
-          "हरिहरपुत्र अय्यप्पा शरणम्",
-          "हरिहरपुत्र",
-          "अय्यप्पा शरणम्",
-          "अय्यप्पा मंत्र",
-          "मंतर",
-          "मन्त्र",
-          "अय्यपा",
-          "अयप्पा"
-        ],
         "en": [
           "hariharaputra ayyappa sharanam",
           "hariharaputra",
@@ -63,6 +143,129 @@
           "aiyappa mantra",
           "swamiye sharanam ayyappa",
           "om swamiye"
+        ],
+        "hi": [
+          "हरिहरपुत्र अय्यप्पा शरणम्",
+          "हरिहरपुत्र",
+          "अय्यप्पा शरणम्",
+          "अय्यप्पा मंत्र",
+          "मंतर",
+          "मन्त्र",
+          "अय्यपा",
+          "अयप्पा"
+        ],
+        "sa": [
+          "हरिहरपुत्र अय्यप्पा शरणम्",
+          "हरिहरपुत्रः",
+          "अय्यप्पा शरणम्",
+          "अय्यप्पा मन्त्रः"
+        ],
+        "pa": [
+          "ਹਰਿਹਰਪੁੱਤਰ ਅਯੱਪਾ ਸ਼ਰਣਮ੍",
+          "ਹਰਿਹਰਪੁੱਤਰ",
+          "ਅਯੱਪਾ ਸ਼ਰਣਮ੍",
+          "ਅਯੱਪਾ ਮੰਤਰ"
+        ],
+        "gu": [
+          "હરિહરપુત્ર અય્યપ્પા શરણમ્",
+          "હરિહરપુત્ર",
+          "અય્યપ્પા શરણમ્",
+          "અય્યપ્પા મંત્ર"
+        ],
+        "mr": [
+          "हरिहरपुत्र अय्यप्पा शरणम्",
+          "हरिहरपुत्र",
+          "अय्यप्पा शरणम्",
+          "अय्यप्पा मंत्र"
+        ],
+        "bn": [
+          "হরিহরপুত্র অয়্যপ্পা শরণম্",
+          "হরিহরপুত্র",
+          "অয়্যপ্পা শরণম্",
+          "অয়্যপ্পা মন্ত্র"
+        ],
+        "as": [
+          "হৰিহৰপুত্ৰ অয়্যপ্পা শৰণম্",
+          "হৰিহৰপুত্ৰ",
+          "অয়্যপ্পা শৰণম্",
+          "অয়্যপ্পা মন্ত্ৰ"
+        ],
+        "ta": [
+          "ஹரிஹரபுத்ர ஐயப்பா சரணம்",
+          "ஹரிஹரபுத்திரன்",
+          "ஐயப்பா சரணம்",
+          "ஐயப்பன் மந்திரம்"
+        ],
+        "te": [
+          "హరిహరపుత్ర అయ్యప్ప శరణం",
+          "హరిహరపుత్ర",
+          "అయ్యప్ప శరణం",
+          "అయ్యప్ప మంత్రం"
+        ],
+        "kn": [
+          "ಹರಿಹರಪುತ್ರ ಅಯ್ಯಪ್ಪ ಶರಣಂ",
+          "ಹರಿಹರಪುತ್ರ",
+          "ಅಯ್ಯಪ್ಪ ಶರಣಂ",
+          "ಅಯ್ಯಪ್ಪ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ഹരിഹരപുത്ര അയ്യപ്പാ ശരണം",
+          "ഹരിഹരപുത്രൻ",
+          "അയ്യപ്പാ ശരണം",
+          "അയ്യപ്പ മന്ത്രം"
+        ],
+        "or": [
+          "ହରିହରପୁତ୍ର ଅୟ୍ୟପ୍ପା ଶରଣମ୍",
+          "ହରିହରପୁତ୍ର",
+          "ଅୟ୍ୟପ୍ପା ଶରଣମ୍",
+          "ଅୟ୍ୟପ୍ପା ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "हरिहरपुत्र अय्यप्पा शरणम्",
+          "हरिहरपुत्र",
+          "अय्यप्पा शरणम्",
+          "अय्यप्पा मन्त्र"
+        ],
+        "fr": [
+          "hariharaputra ayyappa sharanam",
+          "hariharaputra",
+          "ayyappa sharanam",
+          "mantra ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "de": [
+          "hariharaputra ayyappa sharanam",
+          "hariharaputra",
+          "ayyappa sharanam",
+          "ayyappa mantra",
+          "swamiye sharanam ayyappa"
+        ],
+        "es": [
+          "hariharaputra ayyappa sharanam",
+          "hariharaputra",
+          "ayyappa sharanam",
+          "mantra ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "pt": [
+          "hariharaputra ayyappa sharanam",
+          "hariharaputra",
+          "ayyappa sharanam",
+          "mantra ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "id": [
+          "hariharaputra ayyappa sharanam",
+          "hariharaputra",
+          "ayyappa sharanam",
+          "mantra ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "th": [
+          "หริหรบุตร อัยยัปปา ศะระณัม",
+          "หริหรบุตร",
+          "อัยยัปปา ศะระณัม",
+          "มนตราพระอัยยัปปา"
         ]
       },
       "audio": "hariharaputra_ayyappa_sharanam.mp3"

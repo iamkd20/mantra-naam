@@ -4,26 +4,116 @@
   "category": "nav_graha",
   "title": {
     "hi": "केतु गायत्री",
-    "en": "Ketu Gayatri"
+    "en": "Ketu Gayatri",
+    "sa": "केतु गायत्री",
+    "pa": "ਕੇਤੂ ਗਾਇਤਰੀ",
+    "gu": "કેતુ ગાયત્રી",
+    "mr": "केतू गायत्री",
+    "bn": "কেতু গায়ত্রী",
+    "as": "কেতু গায়ত্ৰী",
+    "ta": "கேது காயத்ரி",
+    "te": "కేతు గాయత్రి",
+    "kn": "ಕೇತು ಗಾಯತ್ರಿ",
+    "ml": "കേതു ഗായത്രി",
+    "or": "କେତୁ ଗାୟତ୍ରୀ",
+    "ne": "केतु गायत्री",
+    "fr": "Ketu Gayatri",
+    "de": "Ketu Gayatri",
+    "es": "Ketu Gayatri",
+    "pt": "Ketu Gayatri",
+    "id": "Ketu Gayatri",
+    "th": "พระเกตุ คายตรี"
   },
   "mantras": [
     {
       "id": "ketu_gayatri",
       "title": {
         "hi": "केतु गायत्री",
-        "en": "Ketu Gayatri"
+        "en": "Ketu Gayatri",
+        "sa": "केतु गायत्री",
+        "pa": "ਕੇਤੂ ਗਾਇਤਰੀ",
+        "gu": "કેતુ ગાયત્રી",
+        "mr": "केतू गायत्री",
+        "bn": "কেতু গায়ত্রী",
+        "as": "কেতু গায়ত্ৰী",
+        "ta": "கேது காயத்ரி",
+        "te": "కేతు గాయత్రి",
+        "kn": "ಕೇತು ಗಾಯತ್ರಿ",
+        "ml": "കേതു ഗായത്രി",
+        "or": "କେତୁ ଗାୟତ୍ରୀ",
+        "ne": "केतु गायत्री",
+        "fr": "Ketu Gayatri",
+        "de": "Ketu Gayatri",
+        "es": "Ketu Gayatri",
+        "pt": "Ketu Gayatri",
+        "id": "Ketu Gayatri",
+        "th": "พระเกตุ คายตรี"
       },
       "mantra": {
         "hi": "ॐ धूम्रकेतवे विद्महे ध्वजस्थाय धीमहि। तन्नः केतुः प्रचोदयात्॥",
-        "en": "Om Dhūmraketave Vidmahe Dhvajasthāya Dhīmahi Tanno Ketuḥ Pracodayāt"
+        "en": "Om Dhūmraketave Vidmahe Dhvajasthāya Dhīmahi Tanno Ketuḥ Pracodayāt",
+        "sa": "ॐ धूम्रकेतवे विद्महे ध्वजस्थाय धीमहि। तन्नः केतुः प्रचोदयात्॥",
+        "pa": "ॐ ਧੂਮ੍ਰਕੇਤਵੇ ਵਿਦ੍ਮਹੇ ਧ੍ਵਜਸ੍ਥਾਯ ਧੀਮਹਿ। ਤਨ੍ਨਹ ਕੇਤੁਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ ધૂમ્રકેતવે વિદ્મહે ધ્વજસ્થાય ધીમહિ। તન્નઃ કેતુઃ પ્રચોદયાત્॥",
+        "mr": "ॐ धूम्रकेतवे विद्महे ध्वजस्थाय धीमहि। तन्नः केतुः प्रचोदयात्॥",
+        "bn": "ॐ ধূম্রকেতবে বিদ্মহে ধ্বজস্থায ধীমহি। তন্নঃ কেতুঃ প্রচোদযাত্॥",
+        "as": "ॐ ধূম্ৰকেতৱে ৱিদ্মহে ধ্ৱজস্থায ধীমহি। তন্নঃ কেতুঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் தூம்ரகேதவே வித்மஹே த்வஜஸ்தாய தீமஹி. தந்நஃ கேதுஃ ப்ரசோதயாத்..",
+        "te": "ఓం ధూమ్రకేతవే విద్మహే ధ్వజస్థాయ ధీమహి। తన్నః కేతుః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಧೂಮ್ರಕೇತವೇ ವಿದ್ಮಹೇ ಧ್ವಜಸ್ಥಾಯ ಧೀಮಹಿ। ತನ್ನಃ ಕೇತುಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം ധൂമ്രകേതവേ വിദ്മഹേ ധ്വജസ്ഥായ ധീമഹി। തന്നഃ കേതുഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ ଧୂମ୍ରକେତବେ ବିଦ୍ମହେ ଧ୍ବଜସ୍ଥାଯ ଧୀମହି। ତନ୍ନଃ କେତୁଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ धूम्रकेतवे विद्महे ध्वजस्थाय धीमहि। तन्नः केतुः प्रचोदयात्॥",
+        "fr": "Om Dhūmraketave Vidmahe Dhvajasthāya Dhīmahi Tanno Ketuḥ Pracodayāt",
+        "de": "Om Dhūmraketave Vidmahe Dhvajasthāya Dhīmahi Tanno Ketuḥ Pracodayāt",
+        "es": "Om Dhūmraketave Vidmahe Dhvajasthāya Dhīmahi Tanno Ketuḥ Pracodayāt",
+        "pt": "Om Dhūmraketave Vidmahe Dhvajasthāya Dhīmahi Tanno Ketuḥ Pracodayāt",
+        "id": "Om Dhūmraketave Vidmahe Dhvajasthāya Dhīmahi Tanno Ketuḥ Pracodayāt",
+        "th": "Om Dhūmraketave Vidmahe Dhvajasthāya Dhīmahi Tanno Ketuḥ Pracodayāt"
       },
       "description": {
         "hi": "भगवान केतु की कृपा, आध्यात्मिक जागरण एवं ग्रहदोष शांति के लिए प्रसिद्ध गायत्री मंत्र।",
-        "en": "A Gayatri mantra invoking Lord Ketu for spiritual awakening, divine grace, and relief from planetary afflictions."
+        "en": "A Gayatri mantra invoking Lord Ketu for spiritual awakening, divine grace, and relief from planetary afflictions.",
+        "sa": "भगवतः केतोः कृपां आध्यात्मिकजागरणं ग्रहदोषशान्तिं च प्राप्तुं प्रसिद्धः गायत्रीमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਕੇਤੂ ਦੀ ਕਿਰਪਾ, ਅਧਿਆਤਮਿਕ ਜਾਗ੍ਰਿਤੀ ਅਤੇ ਗ੍ਰਹਿ ਦੋਸ਼ ਸ਼ਾਂਤੀ ਲਈ ਪ੍ਰਸਿੱਧ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "ભગવાન કેતુની કૃપા, આધ્યાત્મિક જાગરણ અને ગ્રહદોષ શાંતિ માટે પ્રસિદ્ધ ગાયત્રી મંત્ર.",
+        "mr": "भगवान केतूंची कृपा, आध्यात्मिक जागरण आणि ग्रहदोष शांतीसाठी प्रसिद्ध गायत्री मंत्र.",
+        "bn": "ভগবান কেতুর কৃপা, আধ্যাত্মিক জাগরণ ও গ্রহদোষ শান্তির জন্য প্রসিদ্ধ গায়ত্রী মন্ত্র।",
+        "as": "ভগৱান কেতুৰ কৃপা, আধ্যাত্মিক জাগৰণ আৰু গ্ৰহদোষ শান্তিৰ বাবে প্ৰসিদ্ধ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "ஆன்மீக விழிப்புணர்வு, தெய்வீக அருள் மற்றும் கிரக தோஷ நிவாரணத்திற்காக கேது பகவானை வழிபடும் காயத்ரி மந்திரம்.",
+        "te": "ఆధ్యాత్మిక మేల్కొలుపు, దైవ అనుగ్రహం మరియు గ్రహ దోష నివారణ కోసం కేతు భగవానుడిని ఆరాధించే గాయత్రీ మంత్రం.",
+        "kn": "ಆಧ್ಯಾತ್ಮಿಕ ಜಾಗೃತಿ, ದೈವಿಕ ಕೃಪೆ ಮತ್ತು ಗ್ರಹದೋಷ ನಿವಾರಣೆಗಾಗಿ ಕೇತು ಭಗವಂತನನ್ನು ಪ್ರಾರ್ಥಿಸುವ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "ആത്മീയ ഉണർവിനും ദൈവാനുഗ്രഹത്തിനും ഗ്രഹദോഷ ശാന്തിക്കുമായി കേതുഭഗവാനെ ആരാധിക്കുന്ന ഗായത്രി മന്ത്രം.",
+        "or": "ଭଗବାନ କେତୁଙ୍କ କୃପା, ଆଧ୍ୟାତ୍ମିକ ଜାଗରଣ ଓ ଗ୍ରହଦୋଷ ଶାନ୍ତି ପାଇଁ ପ୍ରସିଦ୍ଧ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "भगवान् केतुको कृपा, आध्यात्मिक जागरण र ग्रहदोष शान्तिका लागि प्रसिद्ध गायत्री मन्त्र।",
+        "fr": "Un mantra Gayatri invoquant le Seigneur Ketu pour l'éveil spirituel, la grâce divine et le soulagement des afflictions planétaires.",
+        "de": "Ein Gayatri-Mantra zur Anrufung von Gott Ketu für spirituelles Erwachen, göttliche Gnade und Linderung planetarer Leiden.",
+        "es": "Un mantra Gayatri que invoca al Señor Ketu para el despertar espiritual, la gracia divina y el alivio de las aflicciones planetarias.",
+        "pt": "Um mantra Gayatri invocando o Senhor Ketu para despertar espiritual, graça divina e alívio de aflições planetárias.",
+        "id": "Mantra Gayatri yang memohon kepada Dewa Ketu untuk kebangkitan spiritual, rahmat ilahi, dan kelegaan dari gangguan planet.",
+        "th": "มนต์คายตรีบูชาพระเกตุเพื่อการตื่นรู้ทางจิตวิญญาณ พระเมตตา และบรรเทาเคราะห์กรรมจากดวงดาว"
       },
       "meaning": {
         "hi": "हम धूम्रकेतु स्वरूप भगवान केतु का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon Lord Ketu, the smoky-bannered one. May He enlighten our intellect."
+        "en": "We meditate upon Lord Ketu, the smoky-bannered one. May He enlighten our intellect.",
+        "sa": "वयं धूम्रकेतुस्वरूपं भगवन्तं केतुं ध्यायामः। सः अस्माकं बुद्धिं प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਧੂਮਰਕੇਤੂ ਸਰੂਪ ਭਗਵਾਨ ਕੇਤੂ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "અમે ધૂમ્રકેતુ સ્વરૂપ ભગવાન કેતુનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "आम्ही धूम्रकेतू स्वरूप भगवान केतूंचे ध्यान करतो. ते आमच्या बुद्धीला प्रेरित करोत.",
+        "bn": "আমরা ধূম্রকেতুস্বরূপ ভগবান কেতুর ধ্যান করি। তিনি আমাদের বুদ্ধিকে প্রেরণা দান করুন।",
+        "as": "আমি ধূম্ৰকেতু স্বৰূপ ভগৱান কেতুৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক প্ৰেৰিত কৰক।",
+        "ta": "புகைக்கொடியுடைய கேது பகவானை நாம் தியானிக்கிறோம். அவர் நமது அறிவை ஒளிரச் செய்வாராக.",
+        "te": "ధూమ్రకేతు స్వరూపుడైన కేతు భగవానుడిని మేము ధ్యానిస్తున్నాము. ఆయన మా బుద్ధిని ప్రకాశింపజేయుగాక.",
+        "kn": "ನಾವು ಧೂಮ್ರಕೇತು ಸ್ವರೂಪರಾದ ಭಗವಾನ್ ಕೇತುವನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಅವರು ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಪ್ರೇರೇಪಿಸಲಿ.",
+        "ml": "ധൂമ്രകേതുവായ ഭഗവാൻ കേതുവിനെ ഞങ്ങൾ ധ്യാനിക്കുന്നു. അവിടുന്ന് ഞങ്ങളുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ଧୂମ୍ରକେତୁ ସ୍ୱରୂପ ଭଗବାନ କେତୁଙ୍କୁ ଧ୍ୟାନ କରୁଛୁ। ସେ ଆମର ବୁଦ୍ଧିକୁ ପ୍ରେରିତ କରନ୍ତୁ।",
+        "ne": "हामी धूम्रकेतु स्वरूप भगवान् केतुको ध्यान गर्दछौँ। उहाँले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous méditons sur le Seigneur Ketu, celui à la bannière de fumée. Puisse-t-il illuminer notre intellect.",
+        "de": "Wir meditieren über Gott Ketu, den mit dem Rauchbanner. Möge er unseren Intellekt erleuchten.",
+        "es": "Meditamos en el Señor Ketu, el del estandarte de humo. Que Él ilumine nuestro intelecto.",
+        "pt": "Meditamos no Senhor Ketu, o do estandarte de fumaça. Que Ele ilumine nosso intelecto.",
+        "id": "Kami bermeditasi kepada Dewa Ketu, pembawa panji asap. Semoga Dia menerangi akal budi kami.",
+        "th": "ข้าพเจ้าทั้งหลายขอภาวนาถึงพระเกตุผู้ทรงธงควันไฟ ขอพระองค์ทรงประทานแสงสว่างแห่งปัญญา"
       },
       "keywords": {
         "hi": [
@@ -37,6 +127,114 @@
           "ketu",
           "nav",
           "graha"
+        ],
+        "sa": [
+          "केतु गायत्री",
+          "धूम्रकेतुः",
+          "केतुः",
+          "नवग्रह"
+        ],
+        "pa": [
+          "ਕੇਤੂ ਗਾਇਤਰੀ",
+          "ਧੂਮਰਕੇਤੂ",
+          "ਕੇਤੂ",
+          "ਨਵਗ੍ਰਹਿ"
+        ],
+        "gu": [
+          "કેતુ ગાયત્રી",
+          "ધૂમ્રકેતુ",
+          "કેતુ",
+          "નવગ્રહ"
+        ],
+        "mr": [
+          "केतू गायत्री",
+          "धूम्रकेतू",
+          "केतू",
+          "नवग्रह"
+        ],
+        "bn": [
+          "কেতু গায়ত্রী",
+          "ধূম্রকেতু",
+          "কেতু",
+          "নবগ্রহ"
+        ],
+        "as": [
+          "কেতু গায়ত্ৰী",
+          "ধূম্ৰকেতু",
+          "কেতু",
+          "নৱগ্ৰহ"
+        ],
+        "ta": [
+          "கேது காயத்ரி",
+          "தூமகேது",
+          "கேது",
+          "நவக்கிரகம்"
+        ],
+        "te": [
+          "కేతు గాయత్రి",
+          "ధూమ్రకేతు",
+          "కేతువు",
+          "నవగ్రహాలు"
+        ],
+        "kn": [
+          "ಕೇತು ಗಾಯತ್ರಿ",
+          "ಧೂಮ್ರಕೇತು",
+          "ಕೇತು",
+          "ನವಗ್ರಹ"
+        ],
+        "ml": [
+          "കേതു ഗായത്രി",
+          "ധൂമ്രകേതു",
+          "കേതു",
+          "നവഗ്രഹം"
+        ],
+        "or": [
+          "କେତୁ ଗାୟତ୍ରୀ",
+          "ଧୂମ୍ରକେତୁ",
+          "କେତୁ",
+          "ନବଗ୍ରହ"
+        ],
+        "ne": [
+          "केतु गायत्री",
+          "धूम्रकेतु",
+          "केतु",
+          "नवग्रह"
+        ],
+        "fr": [
+          "ketu gayatri",
+          "dhumraketu",
+          "ketu",
+          "navagraha"
+        ],
+        "de": [
+          "ketu gayatri",
+          "dhumraketu",
+          "ketu",
+          "navagraha"
+        ],
+        "es": [
+          "ketu gayatri",
+          "dhumraketu",
+          "ketu",
+          "navagraha"
+        ],
+        "pt": [
+          "ketu gayatri",
+          "dhumraketu",
+          "ketu",
+          "navagraha"
+        ],
+        "id": [
+          "ketu gayatri",
+          "dhumraketu",
+          "ketu",
+          "nawagraha"
+        ],
+        "th": [
+          "พระเกตุ คายตรี",
+          "ธูมเกตุ",
+          "พระเกตุ",
+          "นวเคราะห์"
         ]
       },
       "audio": ""

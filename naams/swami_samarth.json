@@ -3,91 +3,325 @@
   "category": "swami_samarth",
   "title": {
     "hi": "स्वामी समर्थ",
-    "en": "Swami Samarth"
+    "en": "Swami Samarth",
+    "sa": "स्वामी समर्थ",
+    "pa": "ਸਵਾਮੀ ਸਮਰਥ",
+    "gu": "સ્વામી સમર્થ",
+    "mr": "स्वामी समर्थ",
+    "bn": "স্বামী সমর্থ",
+    "as": "স্বামী সমৰ্থ",
+    "ta": "சுவாமி சமர்த்",
+    "te": "స్వామి సమర్థ్",
+    "kn": "ಸ್ವಾಮಿ ಸಮರ್ಥ್",
+    "ml": "സ്വാമി സമർത്ഥ്",
+    "or": "ସ୍ୱାମୀ ସମର୍ଥ",
+    "ne": "स्वामी समर्थ",
+    "fr": "Swami Samarth",
+    "de": "Swami Samarth",
+    "es": "Swami Samarth",
+    "pt": "Swami Samarth",
+    "id": "Swami Samarth",
+    "th": "สวามี สมัรถ์"
   },
   "names": [
     {
       "id": "swami_samarth_swami_samarth",
       "name": {
         "hi": "स्वामी समर्थ",
-        "en": "Swami Samarth"
+        "en": "Swami Samarth",
+        "sa": "स्वामी समर्थ",
+        "pa": "ਸ੍ਵਾਮੀ ਸਮਰ੍ਥ",
+        "gu": "સ્વામી સમર્થ",
+        "mr": "स्वामी समर्थ",
+        "bn": "স্বামী সমর্থ",
+        "as": "স্ৱামী সমৰ্থ",
+        "ta": "ஸ்வாமீ ஸமர்த",
+        "te": "స్వామీ సమర్థ",
+        "kn": "ಸ್ವಾಮೀ ಸಮರ್ಥ",
+        "ml": "സ്വാമീ സമര്ഥ",
+        "or": "ସ୍ବାମୀ ସମର୍ଥ",
+        "ne": "स्वामी समर्थ",
+        "fr": "Swami Samarth",
+        "de": "Swami Samarth",
+        "es": "Swami Samarth",
+        "pt": "Swami Samarth",
+        "id": "Swami Samarth",
+        "th": "Swami Samarth"
       }
     },
     {
       "id": "swami_samarth_shri_swami_samarth",
       "name": {
         "hi": "श्री स्वामी समर्थ",
-        "en": "Shri Swami Samarth"
+        "en": "Shri Swami Samarth",
+        "sa": "श्री स्वामी समर्थ",
+        "pa": "ਸ਼੍ਰੀ ਸ੍ਵਾਮੀ ਸਮਰ੍ਥ",
+        "gu": "શ્રી સ્વામી સમર્થ",
+        "mr": "श्री स्वामी समर्थ",
+        "bn": "শ্রী স্বামী সমর্থ",
+        "as": "শ্ৰী স্ৱামী সমৰ্থ",
+        "ta": "ஶ்ரீ ஸ்வாமீ ஸமர்த",
+        "te": "శ్రీ స్వామీ సమర్థ",
+        "kn": "ಶ್ರೀ ಸ್ವಾಮೀ ಸಮರ್ಥ",
+        "ml": "ശ്രീ സ്വാമീ സമര്ഥ",
+        "or": "ଶ୍ରୀ ସ୍ବାମୀ ସମର୍ଥ",
+        "ne": "श्री स्वामी समर्थ",
+        "fr": "Shri Swami Samarth",
+        "de": "Shri Swami Samarth",
+        "es": "Shri Swami Samarth",
+        "pt": "Shri Swami Samarth",
+        "id": "Shri Swami Samarth",
+        "th": "Shri Swami Samarth"
       }
     },
     {
       "id": "swami_samarth_jai_swami_samarth",
       "name": {
         "hi": "जय स्वामी समर्थ",
-        "en": "Jai Swami Samarth"
+        "en": "Jai Swami Samarth",
+        "sa": "जय स्वामी समर्थ",
+        "pa": "ਜਯ ਸ੍ਵਾਮੀ ਸਮਰ੍ਥ",
+        "gu": "જય સ્વામી સમર્થ",
+        "mr": "जय स्वामी समर्थ",
+        "bn": "জয স্বামী সমর্থ",
+        "as": "জয স্ৱামী সমৰ্থ",
+        "ta": "ஜய ஸ்வாமீ ஸமர்த",
+        "te": "జయ స్వామీ సమర్థ",
+        "kn": "ಜಯ ಸ್ವಾಮೀ ಸಮರ್ಥ",
+        "ml": "ജയ സ്വാമീ സമര്ഥ",
+        "or": "ଜଯ ସ୍ବାମୀ ସମର୍ଥ",
+        "ne": "जय स्वामी समर्थ",
+        "fr": "Jai Swami Samarth",
+        "de": "Jai Swami Samarth",
+        "es": "Jai Swami Samarth",
+        "pt": "Jai Swami Samarth",
+        "id": "Jai Swami Samarth",
+        "th": "Jai Swami Samarth"
       }
     },
     {
       "id": "swami_samarth_swami",
       "name": {
         "hi": "स्वामी",
-        "en": "Swami"
+        "en": "Swami",
+        "sa": "स्वामी",
+        "pa": "ਸ੍ਵਾਮੀ",
+        "gu": "સ્વામી",
+        "mr": "स्वामी",
+        "bn": "স্বামী",
+        "as": "স্ৱামী",
+        "ta": "ஸ்வாமீ",
+        "te": "స్వామీ",
+        "kn": "ಸ್ವಾಮೀ",
+        "ml": "സ്വാമീ",
+        "or": "ସ୍ବାମୀ",
+        "ne": "स्वामी",
+        "fr": "Swami",
+        "de": "Swami",
+        "es": "Swami",
+        "pt": "Swami",
+        "id": "Swami",
+        "th": "Swami"
       }
     },
     {
       "id": "swami_samarth_akkalkot_swami",
       "name": {
         "hi": "अक्कलकोट स्वामी",
-        "en": "Akkalkot Swami"
+        "en": "Akkalkot Swami",
+        "sa": "अक्कलकोट स्वामी",
+        "pa": "ਅਕ੍ਕਲਕੋਟ ਸ੍ਵਾਮੀ",
+        "gu": "અક્કલકોટ સ્વામી",
+        "mr": "अक्कलकोट स्वामी",
+        "bn": "অক্কলকোট স্বামী",
+        "as": "অক্কলকোট স্ৱামী",
+        "ta": "அக்கலகோட ஸ்வாமீ",
+        "te": "అక్కలకోట స్వామీ",
+        "kn": "ಅಕ್ಕಲಕೋಟ ಸ್ವಾಮೀ",
+        "ml": "അക്കലകോട സ്വാമീ",
+        "or": "ଅକ୍କଲକୋଟ ସ୍ବାମୀ",
+        "ne": "अक्कलकोट स्वामी",
+        "fr": "Akkalkot Swami",
+        "de": "Akkalkot Swami",
+        "es": "Akkalkot Swami",
+        "pt": "Akkalkot Swami",
+        "id": "Akkalkot Swami",
+        "th": "Akkalkot Swami"
       }
     },
     {
       "id": "swami_samarth_akkalkot_maharaj",
       "name": {
         "hi": "अक्कलकोट महाराज",
-        "en": "Akkalkot Maharaj"
+        "en": "Akkalkot Maharaj",
+        "sa": "अक्कलकोट महाराज",
+        "pa": "ਅਕ੍ਕਲਕੋਟ ਮਹਾਰਾਜ",
+        "gu": "અક્કલકોટ મહારાજ",
+        "mr": "अक्कलकोट महाराज",
+        "bn": "অক্কলকোট মহারাজ",
+        "as": "অক্কলকোট মহাৰাজ",
+        "ta": "அக்கலகோட மஹாராஜ",
+        "te": "అక్కలకోట మహారాజ",
+        "kn": "ಅಕ್ಕಲಕೋಟ ಮಹಾರಾಜ",
+        "ml": "അക്കലകോട മഹാരാജ",
+        "or": "ଅକ୍କଲକୋଟ ମହାରାଜ",
+        "ne": "अक्कलकोट महाराज",
+        "fr": "Akkalkot Maharaj",
+        "de": "Akkalkot Maharaj",
+        "es": "Akkalkot Maharaj",
+        "pt": "Akkalkot Maharaj",
+        "id": "Akkalkot Maharaj",
+        "th": "Akkalkot Maharaj"
       }
     },
     {
       "id": "swami_samarth_digambara_swami",
       "name": {
         "hi": "दिगम्बरा स्वामी",
-        "en": "Digambara Swami"
+        "en": "Digambara Swami",
+        "sa": "दिगम्बरा स्वामी",
+        "pa": "ਦਿਗਮ੍ਬਰਾ ਸ੍ਵਾਮੀ",
+        "gu": "દિગમ્બરા સ્વામી",
+        "mr": "दिगम्बरा स्वामी",
+        "bn": "দিগম্বরা স্বামী",
+        "as": "দিগম্বৰা স্ৱামী",
+        "ta": "திகம்பரா ஸ்வாமீ",
+        "te": "దిగమ్బరా స్వామీ",
+        "kn": "ದಿಗಮ್ಬರಾ ಸ್ವಾಮೀ",
+        "ml": "ദിഗമ്ബരാ സ്വാമീ",
+        "or": "ଦିଗମ୍ବରା ସ୍ବାମୀ",
+        "ne": "दिगम्बरा स्वामी",
+        "fr": "Digambara Swami",
+        "de": "Digambara Swami",
+        "es": "Digambara Swami",
+        "pt": "Digambara Swami",
+        "id": "Digambara Swami",
+        "th": "Digambara Swami"
       }
     },
     {
       "id": "swami_samarth_digambara_digambara_shripada_vallabha_digambara",
       "name": {
         "hi": "दिगम्बरा दिगम्बरा श्रीपादवल्लभ दिगम्बरा",
-        "en": "Digambara Digambara Shripada Vallabha Digambara"
+        "en": "Digambara Digambara Shripada Vallabha Digambara",
+        "sa": "दिगम्बरा दिगम्बरा श्रीपादवल्लभ दिगम्बरा",
+        "pa": "ਦਿਗਮ੍ਬਰਾ ਦਿਗਮ੍ਬਰਾ ਸ਼੍ਰੀਪਾਦਵਲ੍ਲਭ ਦਿਗਮ੍ਬਰਾ",
+        "gu": "દિગમ્બરા દિગમ્બરા શ્રીપાદવલ્લભ દિગમ્બરા",
+        "mr": "दिगम्बरा दिगम्बरा श्रीपादवल्लभ दिगम्बरा",
+        "bn": "দিগম্বরা দিগম্বরা শ্রীপাদবল্লভ দিগম্বরা",
+        "as": "দিগম্বৰা দিগম্বৰা শ্ৰীপাদৱল্লভ দিগম্বৰা",
+        "ta": "திகம்பரா திகம்பரா ஶ்ரீபாதவல்லப திகம்பரா",
+        "te": "దిగమ్బరా దిగమ్బరా శ్రీపాదవల్లభ దిగమ్బరా",
+        "kn": "ದಿಗಮ್ಬರಾ ದಿಗಮ್ಬರಾ ಶ್ರೀಪಾದವಲ್ಲಭ ದಿಗಮ್ಬರಾ",
+        "ml": "ദിഗമ്ബരാ ദിഗമ്ബരാ ശ്രീപാദവല്ലഭ ദിഗമ്ബരാ",
+        "or": "ଦିଗମ୍ବରା ଦିଗମ୍ବରା ଶ୍ରୀପାଦବଲ୍ଲଭ ଦିଗମ୍ବରା",
+        "ne": "दिगम्बरा दिगम्बरा श्रीपादवल्लभ दिगम्बरा",
+        "fr": "Digambara Digambara Shripada Vallabha Digambara",
+        "de": "Digambara Digambara Shripada Vallabha Digambara",
+        "es": "Digambara Digambara Shripada Vallabha Digambara",
+        "pt": "Digambara Digambara Shripada Vallabha Digambara",
+        "id": "Digambara Digambara Shripada Vallabha Digambara",
+        "th": "Digambara Digambara Shripada Vallabha Digambara"
       }
     },
     {
       "id": "swami_samarth_shri_swami_samarth_maharaj",
       "name": {
         "hi": "श्री स्वामी समर्थ महाराज",
-        "en": "Shri Swami Samarth Maharaj"
+        "en": "Shri Swami Samarth Maharaj",
+        "sa": "श्री स्वामी समर्थ महाराज",
+        "pa": "ਸ਼੍ਰੀ ਸ੍ਵਾਮੀ ਸਮਰ੍ਥ ਮਹਾਰਾਜ",
+        "gu": "શ્રી સ્વામી સમર્થ મહારાજ",
+        "mr": "श्री स्वामी समर्थ महाराज",
+        "bn": "শ্রী স্বামী সমর্থ মহারাজ",
+        "as": "শ্ৰী স্ৱামী সমৰ্থ মহাৰাজ",
+        "ta": "ஶ்ரீ ஸ்வாமீ ஸமர்த மஹாராஜ",
+        "te": "శ్రీ స్వామీ సమర్థ మహారాజ",
+        "kn": "ಶ್ರೀ ಸ್ವಾಮೀ ಸಮರ್ಥ ಮಹಾರಾಜ",
+        "ml": "ശ്രീ സ്വാമീ സമര്ഥ മഹാരാജ",
+        "or": "ଶ୍ରୀ ସ୍ବାମୀ ସମର୍ଥ ମହାରାଜ",
+        "ne": "श्री स्वामी समर्थ महाराज",
+        "fr": "Shri Swami Samarth Maharaj",
+        "de": "Shri Swami Samarth Maharaj",
+        "es": "Shri Swami Samarth Maharaj",
+        "pt": "Shri Swami Samarth Maharaj",
+        "id": "Shri Swami Samarth Maharaj",
+        "th": "Shri Swami Samarth Maharaj"
       }
     },
     {
       "id": "swami_samarth_jai_jai_swami_samarth",
       "name": {
         "hi": "जय जय स्वामी समर्थ",
-        "en": "Jai Jai Swami Samarth"
+        "en": "Jai Jai Swami Samarth",
+        "sa": "जय जय स्वामी समर्थ",
+        "pa": "ਜਯ ਜਯ ਸ੍ਵਾਮੀ ਸਮਰ੍ਥ",
+        "gu": "જય જય સ્વામી સમર્થ",
+        "mr": "जय जय स्वामी समर्थ",
+        "bn": "জয জয স্বামী সমর্থ",
+        "as": "জয জয স্ৱামী সমৰ্থ",
+        "ta": "ஜய ஜய ஸ்வாமீ ஸமர்த",
+        "te": "జయ జయ స్వామీ సమర్థ",
+        "kn": "ಜಯ ಜಯ ಸ್ವಾಮೀ ಸಮರ್ಥ",
+        "ml": "ജയ ജയ സ്വാമീ സമര്ഥ",
+        "or": "ଜଯ ଜଯ ସ୍ବାମୀ ସମର୍ଥ",
+        "ne": "जय जय स्वामी समर्थ",
+        "fr": "Jai Jai Swami Samarth",
+        "de": "Jai Jai Swami Samarth",
+        "es": "Jai Jai Swami Samarth",
+        "pt": "Jai Jai Swami Samarth",
+        "id": "Jai Jai Swami Samarth",
+        "th": "Jai Jai Swami Samarth"
       }
     },
     {
       "id": "swami_samarth_anantakoti_brahmandanayak",
       "name": {
         "hi": "अनंतकोटि ब्रह्मांडनायक",
-        "en": "Anantakoti Brahmandanayak"
+        "en": "Anantakoti Brahmandanayak",
+        "sa": "अनंतकोटि ब्रह्मांडनायक",
+        "pa": "ਅਨਂਤਕੋਟਿ ਬ੍ਰਹ੍ਮਾਂਡਨਾਯਕ",
+        "gu": "અનંતકોટિ બ્રહ્માંડનાયક",
+        "mr": "अनंतकोटि ब्रह्मांडनायक",
+        "bn": "অনংতকোটি ব্রহ্মাংডনাযক",
+        "as": "অনংতকোটি ব্ৰহ্মাংডনাযক",
+        "ta": "அநம்தகோடி ப்ரஹ்மாம்டநாயக",
+        "te": "అనంతకోటి బ్రహ్మాండనాయక",
+        "kn": "ಅನಂತಕೋಟಿ ಬ್ರಹ್ಮಾಂಡನಾಯಕ",
+        "ml": "അനംതകോടി ബ്രഹ്മാംഡനായക",
+        "or": "ଅନଂତକୋଟି ବ୍ରହ୍ମାଂଡନାଯକ",
+        "ne": "अनंतकोटि ब्रह्मांडनायक",
+        "fr": "Anantakoti Brahmandanayak",
+        "de": "Anantakoti Brahmandanayak",
+        "es": "Anantakoti Brahmandanayak",
+        "pt": "Anantakoti Brahmandanayak",
+        "id": "Anantakoti Brahmandanayak",
+        "th": "Anantakoti Brahmandanayak"
       }
     },
     {
       "id": "swami_samarth_anantakoti_brahmandanayak_shri_swami_samarth",
       "name": {
         "hi": "अनंतकोटि ब्रह्मांडनायक श्री स्वामी समर्थ",
-        "en": "Anantakoti Brahmandanayak Shri Swami Samarth"
+        "en": "Anantakoti Brahmandanayak Shri Swami Samarth",
+        "sa": "अनंतकोटि ब्रह्मांडनायक श्री स्वामी समर्थ",
+        "pa": "ਅਨਂਤਕੋਟਿ ਬ੍ਰਹ੍ਮਾਂਡਨਾਯਕ ਸ਼੍ਰੀ ਸ੍ਵਾਮੀ ਸਮਰ੍ਥ",
+        "gu": "અનંતકોટિ બ્રહ્માંડનાયક શ્રી સ્વામી સમર્થ",
+        "mr": "अनंतकोटि ब्रह्मांडनायक श्री स्वामी समर्थ",
+        "bn": "অনংতকোটি ব্রহ্মাংডনাযক শ্রী স্বামী সমর্থ",
+        "as": "অনংতকোটি ব্ৰহ্মাংডনাযক শ্ৰী স্ৱামী সমৰ্থ",
+        "ta": "அநம்தகோடி ப்ரஹ்மாம்டநாயக ஶ்ரீ ஸ்வாமீ ஸமர்த",
+        "te": "అనంతకోటి బ్రహ్మాండనాయక శ్రీ స్వామీ సమర్థ",
+        "kn": "ಅನಂತಕೋಟಿ ಬ್ರಹ್ಮಾಂಡನಾಯಕ ಶ್ರೀ ಸ್ವಾಮೀ ಸಮರ್ಥ",
+        "ml": "അനംതകോടി ബ്രഹ്മാംഡനായക ശ്രീ സ്വാമീ സമര്ഥ",
+        "or": "ଅନଂତକୋଟି ବ୍ରହ୍ମାଂଡନାଯକ ଶ୍ରୀ ସ୍ବାମୀ ସମର୍ଥ",
+        "ne": "अनंतकोटि ब्रह्मांडनायक श्री स्वामी समर्थ",
+        "fr": "Anantakoti Brahmandanayak Shri Swami Samarth",
+        "de": "Anantakoti Brahmandanayak Shri Swami Samarth",
+        "es": "Anantakoti Brahmandanayak Shri Swami Samarth",
+        "pt": "Anantakoti Brahmandanayak Shri Swami Samarth",
+        "id": "Anantakoti Brahmandanayak Shri Swami Samarth",
+        "th": "Anantakoti Brahmandanayak Shri Swami Samarth"
       }
     }
   ]

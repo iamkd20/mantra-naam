@@ -3,35 +3,119 @@
   "id": "ganga_gayatri",
   "category": "ganga",
   "title": {
+    "en": "Ganga Gayatri",
     "hi": "गंगा गायत्री",
-    "en": "Ganga Gayatri"
+    "sa": "गङ्गागायत्री",
+    "pa": "ਗੰਗਾ ਗਾਇਤ੍ਰੀ",
+    "gu": "ગંગા ગાયત્રી",
+    "mr": "गंगा गायत्री",
+    "bn": "গঙ্গা গায়ত্রী",
+    "as": "গংগা গায়ত্ৰী",
+    "ta": "கங்கை காயத்ரி",
+    "te": "గంగా గాయత్రి",
+    "kn": "ಗಂಗಾ ಗಾಯತ್ರಿ",
+    "ml": "ഗംഗാ ഗായത്രി",
+    "or": "ଗଙ୍ଗା ଗାୟତ୍ରୀ",
+    "ne": "गङ्गा गायत्री",
+    "fr": "Gayatri de Ganga",
+    "de": "Ganga-Gayatri",
+    "es": "Gayatri de Ganga",
+    "pt": "Gayatri de Ganga",
+    "id": "Gayatri Gangga",
+    "th": "คายตรีพระแม่คงคา"
   },
   "mantras": [
     {
       "id": "ganga_gayatri",
       "title": {
+        "en": "Ganga Gayatri",
         "hi": "गंगा गायत्री",
-        "en": "Ganga Gayatri"
+        "sa": "गङ्गागायत्री",
+        "pa": "ਗੰਗਾ ਗਾਇਤ੍ਰੀ",
+        "gu": "ગંગા ગાયત્રી",
+        "mr": "गंगा गायत्री",
+        "bn": "গঙ্গা গায়ত্রী",
+        "as": "গংগা গায়ত্ৰী",
+        "ta": "கங்கை காயத்ரி",
+        "te": "గంగా గాయత్రి",
+        "kn": "ಗಂಗಾ ಗಾಯತ್ರಿ",
+        "ml": "ഗംഗാ ഗായത്രി",
+        "or": "ଗଙ୍ଗା ଗାୟତ୍ରୀ",
+        "ne": "गङ्गा गायत्री",
+        "fr": "Gayatri de Ganga",
+        "de": "Ganga-Gayatri",
+        "es": "Gayatri de Ganga",
+        "pt": "Gayatri de Ganga",
+        "id": "Gayatri Gangga",
+        "th": "คายตรีพระแม่คงคา"
       },
       "mantra": {
         "hi": "ॐ भगीरथ्यै विद्महे विष्णुपत्न्यै धीमहि। तन्नो गङ्गा प्रचोदयात्॥",
-        "en": "Om Bhagirathyai Vidmahe Vishnupatnyai Dhimahi, Tanno Ganga Prachodayat"
+        "en": "Om Bhagirathyai Vidmahe Vishnupatnyai Dhimahi, Tanno Ganga Prachodayat",
+        "sa": "ॐ भगीरथ्यै विद्महे विष्णुपत्न्यै धीमहि। तन्नो गङ्गा प्रचोदयात्॥",
+        "pa": "ॐ ਭਗੀਰਥ੍ਯੈ ਵਿਦ੍ਮਹੇ ਵਿਸ਼੍ਣੁਪਤ੍ਨ੍ਯੈ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਗਙ੍ਗਾ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ ભગીરથ્યૈ વિદ્મહે વિષ્ણુપત્ન્યૈ ધીમહિ। તન્નો ગઙ્ગા પ્રચોદયાત્॥",
+        "mr": "ॐ भगीरथ्यै विद्महे विष्णुपत्न्यै धीमहि। तन्नो गङ्गा प्रचोदयात्॥",
+        "bn": "ॐ ভগীরথ্যৈ বিদ্মহে বিষ্ণুপত্ন্যৈ ধীমহি। তন্নো গঙ্গা প্রচোদযাত্॥",
+        "as": "ॐ ভগীৰথ্যৈ ৱিদ্মহে ৱিষ্ণুপত্ন্যৈ ধীমহি। তন্নো গঙ্গা প্ৰচোদযাত্॥",
+        "ta": "ஓம் பகீரத்யை வித்மஹே விஷ்ணுபத்ந்யை தீமஹி. தந்நோ கங்கா ப்ரசோதயாத்..",
+        "te": "ఓం భగీరథ్యై విద్మహే విష్ణుపత్న్యై ధీమహి। తన్నో గఙ్గా ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಭಗೀರಥ್ಯೈ ವಿದ್ಮಹೇ ವಿಷ್ಣುಪತ್ನ್ಯೈ ಧೀಮಹಿ। ತನ್ನೋ ಗಙ್ಗಾ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം ഭഗീരഥ്യൈ വിദ്മഹേ വിഷ്ണുപത്ന്യൈ ധീമഹി। തന്നോ ഗങ്ഗാ പ്രചോദയാത്॥",
+        "or": "ଓଁ ଭଗୀରଥ୍ଯୈ ବିଦ୍ମହେ ବିଷ୍ଣୁପତ୍ନ୍ଯୈ ଧୀମହି। ତନ୍ନୋ ଗଙ୍ଗା ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ भगीरथ्यै विद्महे विष्णुपत्न्यै धीमहि। तन्नो गङ्गा प्रचोदयात्॥",
+        "fr": "Om Bhagirathyai Vidmahe Vishnupatnyai Dhimahi, Tanno Ganga Prachodayat",
+        "de": "Om Bhagirathyai Vidmahe Vishnupatnyai Dhimahi, Tanno Ganga Prachodayat",
+        "es": "Om Bhagirathyai Vidmahe Vishnupatnyai Dhimahi, Tanno Ganga Prachodayat",
+        "pt": "Om Bhagirathyai Vidmahe Vishnupatnyai Dhimahi, Tanno Ganga Prachodayat",
+        "id": "Om Bhagirathyai Vidmahe Vishnupatnyai Dhimahi, Tanno Ganga Prachodayat",
+        "th": "Om Bhagirathyai Vidmahe Vishnupatnyai Dhimahi, Tanno Ganga Prachodayat"
       },
       "description": {
+        "en": "Meditation mantra for Goddess Ganga.",
         "hi": "गंगा माता का ध्यान मंत्र।",
-        "en": "Meditation mantra for Goddess Ganga."
+        "sa": "गङ्गादेव्याः ध्यानमन्त्रः।",
+        "pa": "ਗੰਗਾ ਮਾਤਾ ਦਾ ਧਿਆਨ ਮੰਤਰ।",
+        "gu": "ગંગા માતાનો ધ્યાન મંત્ર.",
+        "mr": "गंगा मातेचा ध्यान मंत्र.",
+        "bn": "মা গঙ্গার ধ্যানমন্ত্র।",
+        "as": "মা গংগাৰ ধ্যান মন্ত্ৰ।",
+        "ta": "கங்கை அன்னையைத் தியானிக்கும் மந்திரம்.",
+        "te": "గంగా దేవిని ధ్యానించే మంత్రం.",
+        "kn": "ಗಂಗಾ ದೇವಿಯ ಧ್ಯಾನ ಮಂತ್ರ.",
+        "ml": "ഗംഗാദേവിയെ ധ്യാനിക്കുന്ന മന്ത്രം.",
+        "or": "ମାଆ ଗଙ୍ଗାଙ୍କ ଧ୍ୟାନ ମନ୍ତ୍ର।",
+        "ne": "गङ्गा माताको ध्यान मन्त्र।",
+        "fr": "Mantra de méditation dédié à la Déesse Ganga.",
+        "de": "Meditationsmantra für die Göttin Ganga.",
+        "es": "Mantra de meditación para la Diosa Ganga.",
+        "pt": "Mantra de meditação para a Deusa Ganga.",
+        "id": "Mantra meditasi untuk Dewi Gangga.",
+        "th": "มนตราสมาธิภาวนาสำหรับพระแม่คงคา"
       },
       "meaning": {
+        "en": "We know Goddess Bhagirathi and meditate on the consort of Vishnu. May Goddess Ganga inspire our minds.",
         "hi": "हम भगीरथी माता को जानते हैं और विष्णुपत्नी का ध्यान करते हैं। गंगा माता हमारी बुद्धि को प्रेरित करें।",
-        "en": "We know Goddess Bhagirathi and meditate on the consort of Vishnu. May Goddess Ganga inspire our minds."
+        "sa": "वयं भागीरथीं देवीं जानीमः, विष्णुपत्नीं च ध्यायामः। गङ्गा माता अस्माकं बुद्धिं प्रेरयतु।",
+        "pa": "ਅਸੀਂ ਭਗੀਰਥੀ ਮਾਤਾ ਨੂੰ ਜਾਣਦੇ ਹਾਂ ਅਤੇ ਵਿਸ਼ਨੂੰਪਤਨੀ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਗੰਗਾ ਮਾਤਾ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "આપણે ભગીરથી માતાને જાણીએ છીએ અને વિષ્ણુપત્નીનું ધ્યાન ધરીએ છીએ. ગંગા માતા આપણી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "आपण भगीरथी मातेला जाणतो आणि विष्णुपत्नीचे ध्यान करतो. गंगा माता आपली बुद्धी प्रेरित करो.",
+        "bn": "আমরা দেবী ভগীরথীকে জানি এবং বিষ্ণুপত্নীর ধ্যান করি। মা গঙ্গা আমাদের মন ও বুদ্ধিকে অনুপ্রাণিত করুন।",
+        "as": "আমি দেৱী ভগীৰথীক জানো আৰু বিষ্ণুপত্নীৰ ধ্যান কৰোঁ। মা গংগাই আমাৰ বুদ্ধিক অনুপ্ৰাণিত কৰক।",
+        "ta": "பகீரதி தேவியை நாம் அறிவோம், விஷ்ணுவின் பத்தினியைத் தியானிக்கிறோம். கங்கை அன்னை நம் அறிவை வழிநடத்துவாராக.",
+        "te": "భగీరథి దేవిని తెలుసుకుందాం, విష్ణుపత్నిని ధ్యానిద్దాం. గంగా మాత మన మనస్సును ప్రేరేపించుగాక.",
+        "kn": "ಭಗೀರಥಿ ದೇವಿಯನ್ನು ನಾವು ಅರಿಯುತ್ತೇವೆ ಮತ್ತು ವಿಷ್ಣುಪತ್ನಿಯನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಗಂಗಾ ಮಾತೆ ನಮ್ಮ ಮನಸ್ಸನ್ನು ಪ್ರೇರೇಪಿಸಲಿ.",
+        "ml": "ഭഗീരഥി ദേവിയെ നാം അറിയുന്നു, വിഷ്ണുപത്നിയെ ധ്യാനിക്കുന്നു. ഗംഗാമാതാവ് നമ്മുടെ മനസ്സിനെ പ്രചോദിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ଦେବୀ ଭଗୀରଥୀଙ୍କୁ ଜାଣୁ ଏବଂ ବିଷ୍ଣୁପତ୍ନୀଙ୍କୁ ଧ୍ୟାନ କରୁ। ମାଆ ଗଙ୍ଗା ଆମ ବୁଦ୍ଧିକୁ ପ୍ରେରିତ କରନ୍ତୁ।",
+        "ne": "हामी भगीरथी मातालाई जान्दछौँ र विष्णुपत्नीको ध्यान गर्दछौँ। गङ्गा माताले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous connaissons la Déesse Bhagirathi et méditons sur la compagne de Vishnou. Puisse la Déesse Ganga inspirer nos esprits.",
+        "de": "Wir erkennen Göttin Bhagirathi und meditieren über die Gefährtin Vishnus. Möge Göttin Ganga unseren Geist inspirieren.",
+        "es": "Conocemos a la Diosa Bhagirathi y meditamos en la consorte de Vishnu. Que la Diosa Ganga inspire nuestras mentes.",
+        "pt": "Conhecemos a Deusa Bhagirathi e meditamos na consorte de Vishnu. Que a Deusa Ganga inspire nossas mentes.",
+        "id": "Kami mengenal Dewi Bhagirathi dan bermeditasi pada permaisuri Wisnu. Semoga Dewi Gangga mengilhami pikiran kami.",
+        "th": "ขอให้เราได้รู้จักพระแม่ภคีรถี และทำสมาธิภาวนาถึงพระชายาแห่งพระวิษณุ ขอพระแม่คงคาโปรดดลบันดาลปัญญาแก่จิตใจของเรา"
       },
       "keywords": {
-        "hi": [
-          "गंगा",
-          "गायत्री",
-          "गंगे",
-          "हर हर गंगे"
-        ],
         "en": [
           "ganga",
           "gayatri",
@@ -39,6 +123,142 @@
           "ganges",
           "bhagirathi",
           "har har gange"
+        ],
+        "hi": [
+          "गंगा",
+          "गायत्री",
+          "गंगे",
+          "हर हर गंगे"
+        ],
+        "sa": [
+          "गङ्गा",
+          "गायत्री",
+          "गङ्गे",
+          "हर हर गङ्गे",
+          "भागीरथी"
+        ],
+        "pa": [
+          "ਗੰਗਾ",
+          "ਗਾਇਤ੍ਰੀ",
+          "ਗੰਗੇ",
+          "ਹਰ ਹਰ ਗੰਗੇ",
+          "ਭਗੀਰਥੀ"
+        ],
+        "gu": [
+          "ગંગા",
+          "ગાયત્રી",
+          "ગંગે",
+          "હર હર ગંગે",
+          "ભગીરથી"
+        ],
+        "mr": [
+          "गंगा",
+          "गायत्री",
+          "गंगे",
+          "हर हर गंगे",
+          "भागीरथी"
+        ],
+        "bn": [
+          "গঙ্গা",
+          "গায়ত্রী",
+          "গঙ্গে",
+          "হর হর গঙ্গে",
+          "ভাগীরথী"
+        ],
+        "as": [
+          "গংগা",
+          "গায়ত্ৰী",
+          "গংগে",
+          "হৰ হৰ গংগে",
+          "ভাগীৰথী"
+        ],
+        "ta": [
+          "கங்கை",
+          "காயத்ரி",
+          "கங்கே",
+          "ஹர ஹர கங்கே",
+          "பகீரதி"
+        ],
+        "te": [
+          "గంగ",
+          "గాయత్రి",
+          "గంగే",
+          "హర హర గంగే",
+          "భగీరథి"
+        ],
+        "kn": [
+          "ಗಂಗಾ",
+          "ಗಾಯತ್ರಿ",
+          "ಗಂಗೆ",
+          "ಹರ ಹರ ಗಂಗೆ",
+          "ಭಗೀರಥಿ"
+        ],
+        "ml": [
+          "ഗംഗ",
+          "ഗായത്രി",
+          "ഗംഗേ",
+          "ഹര ഹര ഗംഗേ",
+          "ഭഗീരഥി"
+        ],
+        "or": [
+          "ଗଙ୍ଗା",
+          "ଗାୟତ୍ରୀ",
+          "ଗଙ୍ଗେ",
+          "ହର ହର ଗଙ୍ଗେ",
+          "ଭାଗୀରଥୀ"
+        ],
+        "ne": [
+          "गङ्गा",
+          "गायत्री",
+          "गङ्गे",
+          "हर हर गङ्गे",
+          "भगीरथी"
+        ],
+        "fr": [
+          "ganga",
+          "gayatri",
+          "gange",
+          "gange",
+          "bhagirathi",
+          "har har gange"
+        ],
+        "de": [
+          "ganga",
+          "gayatri",
+          "gange",
+          "ganges",
+          "bhagirathi",
+          "har har gange"
+        ],
+        "es": [
+          "ganga",
+          "gayatri",
+          "gange",
+          "ganges",
+          "bhagirathi",
+          "har har gange"
+        ],
+        "pt": [
+          "ganga",
+          "gayatri",
+          "gange",
+          "ganges",
+          "bhagirathi",
+          "har har gange"
+        ],
+        "id": [
+          "gangga",
+          "gayatri",
+          "ganga",
+          "bhagirathi",
+          "har har gange"
+        ],
+        "th": [
+          "พระแม่คงคา",
+          "คายตรี",
+          "แม่น้ำคงคา",
+          "ภคีรถี",
+          "หร หร คงเค"
         ]
       },
       "audio": ""

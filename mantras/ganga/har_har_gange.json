@@ -3,40 +3,243 @@
   "id": "har_har_gange",
   "category": "ganga",
   "title": {
+    "en": "Har Har Gange",
     "hi": "हर हर गंगे",
-    "en": "Har Har Gange"
+    "sa": "हर हर गङ्गे",
+    "pa": "ਹਰ ਹਰ ਗੰਗੇ",
+    "gu": "હર હર ગંગે",
+    "mr": "हर हर गंगे",
+    "bn": "হর হর গঙ্গে",
+    "as": "হৰ হৰ গংগে",
+    "ta": "ஹர ஹர கங்கே",
+    "te": "హర హర గంగే",
+    "kn": "ಹರ ಹರ ಗಂಗೆ",
+    "ml": "ഹര ഹര ഗംഗേ",
+    "or": "ହର ହର ଗଙ୍ଗେ",
+    "ne": "हर हर गङ्गे",
+    "fr": "Har Har Gange",
+    "de": "Har Har Gange",
+    "es": "Har Har Gange",
+    "pt": "Har Har Gange",
+    "id": "Har Har Gange",
+    "th": "หร หร คงเค"
   },
   "mantras": [
     {
       "id": "har_har_gange",
       "title": {
+        "en": "Har Har Gange",
         "hi": "हर हर गंगे",
-        "en": "Har Har Gange"
+        "sa": "हर हर गङ्गे",
+        "pa": "ਹਰ ਹਰ ਗੰਗੇ",
+        "gu": "હર હર ગંગે",
+        "mr": "हर हर गंगे",
+        "bn": "হর হর গঙ্গে",
+        "as": "হৰ হৰ গংগে",
+        "ta": "ஹர ஹர கங்கே",
+        "te": "హర హర గంగే",
+        "kn": "ಹರ ಹರ ಗಂಗೆ",
+        "ml": "ഹര ഹര ഗംഗേ",
+        "or": "ହର ହର ଗଙ୍ଗେ",
+        "ne": "हर हर गङ्गे",
+        "fr": "Har Har Gange",
+        "de": "Har Har Gange",
+        "es": "Har Har Gange",
+        "pt": "Har Har Gange",
+        "id": "Har Har Gange",
+        "th": "หร หร คงเค"
       },
       "mantra": {
         "hi": "हर हर गंगे, जय माँ गंगे।",
-        "en": "Har Har Gange, Jai Maa Gange."
+        "en": "Har Har Gange, Jai Maa Gange.",
+        "sa": "हर हर गंगे, जय माँ गंगे।",
+        "pa": "ਹਰ ਹਰ ਗਂਗੇ, ਜਯ ਮਾਁ ਗਂਗੇ।",
+        "gu": "હર હર ગંગે, જય માઁ ગંગે।",
+        "mr": "हर हर गंगे, जय माँ गंगे।",
+        "bn": "হর হর গংগে, জয মাঁ গংগে।",
+        "as": "হৰ হৰ গংগে, জয মাঁ গংগে।",
+        "ta": "ஹர ஹர கம்கே, ஜய மாம் கம்கே.",
+        "te": "హర హర గంగే, జయ మాఀ గంగే।",
+        "kn": "ಹರ ಹರ ಗಂಗೇ, ಜಯ ಮಾಁ ಗಂಗೇ।",
+        "ml": "ഹര ഹര ഗംഗേ, ജയ മാഁ ഗംഗേ।",
+        "or": "ହର ହର ଗଂଗେ, ଜଯ ମାଁ ଗଂଗେ।",
+        "ne": "हर हर गंगे, जय माँ गंगे।",
+        "fr": "Har Har Gange, Jai Maa Gange.",
+        "de": "Har Har Gange, Jai Maa Gange.",
+        "es": "Har Har Gange, Jai Maa Gange.",
+        "pt": "Har Har Gange, Jai Maa Gange.",
+        "id": "Har Har Gange, Jai Maa Gange.",
+        "th": "Har Har Gange, Jai Maa Gange."
       },
       "description": {
+        "en": "Chant for Goddess Ganga.",
         "hi": "गंगा माता का जयकारा।",
-        "en": "Chant for Goddess Ganga."
+        "sa": "गङ्गामातुः जयघोषः।",
+        "pa": "ਗੰਗਾ ਮਾਤਾ ਦਾ ਜੈਕਾਰਾ।",
+        "gu": "ગંગા માતાનો જયકારો.",
+        "mr": "गंगा मातेचा जयघोष.",
+        "bn": "মা গঙ্গার জয়ধ্বনি।",
+        "as": "মা গংগাৰ জয়ধ্বনি।",
+        "ta": "கங்கை அன்னையைப் போற்றும் புனித முழக்கம்.",
+        "te": "గంగా మాత యొక్క జయజయధ్వానం.",
+        "kn": "ಗಂಗಾ ಮಾತೆಯ ಜಯಘೋಷ.",
+        "ml": "ഗംഗാമാതാവിന്റെ ജയഘോഷം.",
+        "or": "ମାଆ ଗଙ୍ଗାଙ୍କ ଜୟକାର।",
+        "ne": "गङ्गा माताको जयकारा।",
+        "fr": "Acclamation dévotionnelle pour la Déesse Ganga.",
+        "de": "Lobpreisgesang für Göttin Ganga.",
+        "es": "Canto de alabanza para la Diosa Ganga.",
+        "pt": "Cântico de louvor para a Deusa Ganga.",
+        "id": "Seruan pujian untuk Dewi Gangga.",
+        "th": "คำสรรเสริญบูชาแด่พระแม่คงคา"
       },
       "meaning": {
+        "en": "I bow to the purifying Mother Ganga.",
         "hi": "मैं पतित पावनी माँ गंगा को प्रणाम करता हूँ।",
-        "en": "I bow to the purifying Mother Ganga."
+        "sa": "अहं पतितपावनीं मातरं गङ्गां प्रणमामि।",
+        "pa": "ਮੈਂ ਪਤਿਤ ਪਾਵਨੀ ਮਾਂ ਗੰਗਾ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું પતિત પાવની મા ગંગાને પ્રણામ કરું છું.",
+        "mr": "मी पतित पावनी आई गंगेला प्रणाम करतो.",
+        "bn": "আমি পতিত পাবনী মা গঙ্গাকে প্রণাম করি।",
+        "as": "মই পতিত পাৱনী মা গংগাক প্ৰণাম জনাওঁ।",
+        "ta": "பாவங்களைப் போக்கிப் புனிதப்படுத்தும் அன்னை கங்கையை வணங்குகிறேன்.",
+        "te": "పతిత పావని అయిన గంగా మాతకు నమస్కరిస్తున్నాను.",
+        "kn": "ಪತಿತ ಪಾವನಿಯಾದ ತಾಯಿ ಗಂಗೆಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "പാപങ്ങളെ ശുദ്ധീകരിക്കുന്ന അമ്മ ഗംഗയെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ପତିତ ପାବନୀ ମାଆ ଗଙ୍ଗାଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म पतित पावनी आमा गङ्गालाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant la Mère Ganga qui purifie.",
+        "de": "Ich verneige mich vor der reinigenden Mutter Ganga.",
+        "es": "Me inclino ante la purificadora Madre Ganga.",
+        "pt": "Eu me inclino diante da purificadora Mãe Ganga.",
+        "id": "Aku bersujud kepada Ibu Gangga yang menyucikan.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระแม่คงคา ผู้ทรงชำระล้างมลทินให้บริสุทธิ์"
       },
       "keywords": {
-        "hi": [
-          "गंगा",
-          "गंगे",
-          "हर हर गंगे"
-        ],
         "en": [
           "ganga",
           "gange",
           "har har gange",
           "ganges",
           "bhagirathi"
+        ],
+        "hi": [
+          "गंगा",
+          "गंगे",
+          "हर हर गंगे"
+        ],
+        "sa": [
+          "गङ्गा",
+          "गङ्गे",
+          "हर हर गङ्गे",
+          "भागीरथी"
+        ],
+        "pa": [
+          "ਗੰਗਾ",
+          "ਗੰਗੇ",
+          "ਹਰ ਹਰ ਗੰਗੇ",
+          "ਭਗੀਰਥੀ"
+        ],
+        "gu": [
+          "ગંગા",
+          "ગંગે",
+          "હર હર ગંગે",
+          "ભગીરથી"
+        ],
+        "mr": [
+          "गंगा",
+          "गंगे",
+          "हर हर गंगे",
+          "भागीरथी"
+        ],
+        "bn": [
+          "গঙ্গা",
+          "গঙ্গে",
+          "হর হর গঙ্গে",
+          "ভাগীরথী"
+        ],
+        "as": [
+          "গংগা",
+          "গংগে",
+          "হৰ হৰ গংগে",
+          "ভাগীৰথী"
+        ],
+        "ta": [
+          "கங்கை",
+          "கங்கே",
+          "ஹர ஹர கங்கே",
+          "பகீரதி"
+        ],
+        "te": [
+          "గంగ",
+          "గంగే",
+          "హర హర గంగే",
+          "భగీరథి"
+        ],
+        "kn": [
+          "ಗಂಗಾ",
+          "ಗಂಗೆ",
+          "ಹರ ಹರ ಗಂಗೆ",
+          "ಭಗೀರಥಿ"
+        ],
+        "ml": [
+          "ഗംഗ",
+          "ഗംഗേ",
+          "ഹര ഹര ഗംഗേ",
+          "ഭഗീരഥി"
+        ],
+        "or": [
+          "ଗଙ୍ଗା",
+          "ଗଙ୍ଗେ",
+          "ହର ହର ଗଙ୍ଗେ",
+          "ଭାଗୀରଥୀ"
+        ],
+        "ne": [
+          "गङ्गा",
+          "गङ्गे",
+          "हर हर गङ्गे",
+          "भगीरथी"
+        ],
+        "fr": [
+          "ganga",
+          "gange",
+          "har har gange",
+          "gange sacré",
+          "bhagirathi"
+        ],
+        "de": [
+          "ganga",
+          "gange",
+          "har har gange",
+          "ganges",
+          "bhagirathi"
+        ],
+        "es": [
+          "ganga",
+          "gange",
+          "har har gange",
+          "ganges",
+          "bhagirathi"
+        ],
+        "pt": [
+          "ganga",
+          "gange",
+          "har har gange",
+          "ganges",
+          "bhagirathi"
+        ],
+        "id": [
+          "gangga",
+          "gange",
+          "har har gange",
+          "ganga",
+          "bhagirathi"
+        ],
+        "th": [
+          "พระแม่คงคา",
+          "หร หร คงเค",
+          "แม่น้ำคงคา",
+          "ภคีรถี"
         ]
       },
       "audio": ""

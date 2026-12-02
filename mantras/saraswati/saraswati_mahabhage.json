@@ -4,26 +4,116 @@
   "category": "saraswati",
   "title": {
     "hi": "सरस्वती महाभागे",
-    "en": "Saraswati Mahabhage"
+    "en": "Saraswati Mahabhage",
+    "sa": "सरस्वति महाभागे",
+    "pa": "ਸਰਸਵਤੀ ਮਹਾਭਾਗੇ",
+    "gu": "સરસ્વતી મહાભાગે",
+    "mr": "सरस्वती महाभागे",
+    "bn": "সরস্বতী মহাভাগে",
+    "as": "সৰস্বতী মহাভাগে",
+    "ta": "சரஸ்வதி மஹாபாகே",
+    "te": "సరస్వతి మహాభాగే",
+    "kn": "ಸರಸ್ವತಿ ಮಹಾಭಾಗೇ",
+    "ml": "സരസ്വതി മഹാഭാഗേ",
+    "or": "ସରସ୍ୱତୀ ମହାଭାଗେ",
+    "ne": "सरस्वति महाभागे",
+    "fr": "Saraswati Mahabhage",
+    "de": "Saraswati Mahabhage",
+    "es": "Saraswati Mahabhage",
+    "pt": "Saraswati Mahabhage",
+    "id": "Saraswati Mahabhage",
+    "th": "สรัสวตี มหาภาเค"
   },
   "mantras": [
     {
       "id": "saraswati_mahabhage",
       "title": {
         "hi": "सरस्वती महाभागे",
-        "en": "Saraswati Mahabhage"
+        "en": "Saraswati Mahabhage",
+        "sa": "सरस्वति महाभागे",
+        "pa": "ਸਰਸਵਤੀ ਮਹਾਭਾਗੇ",
+        "gu": "સરસ્વતી મહાભાગે",
+        "mr": "सरस्वती महाभागे",
+        "bn": "সরস্বতী মহাভাগে",
+        "as": "সৰস্বতী মহাভাগে",
+        "ta": "சரஸ்வதி மஹாபாகே",
+        "te": "సరస్వతి మహాభాగే",
+        "kn": "ಸರಸ್ವತಿ ಮಹಾಭಾಗೇ",
+        "ml": "സരസ്വതി മഹാഭാഗേ",
+        "or": "ସରସ୍ୱତୀ ମହାଭାଗେ",
+        "ne": "सरस्वति महाभागे",
+        "fr": "Saraswati Mahabhage",
+        "de": "Saraswati Mahabhage",
+        "es": "Saraswati Mahabhage",
+        "pt": "Saraswati Mahabhage",
+        "id": "Saraswati Mahabhage",
+        "th": "สรัสวตี มหาภาเค"
       },
       "mantra": {
         "hi": "सरस्वति महाभागे विद्ये कमललोचने। विद्यां देहि विशालाक्षि नमस्तुभ्यं नमो नमः॥",
-        "en": "Sarasvati Mahābhāge Vidye Kamalalocane Vidyāṁ Dehi Viśālākṣi Namastubhyaṁ Namo Namaḥ"
+        "en": "Sarasvati Mahābhāge Vidye Kamalalocane Vidyāṁ Dehi Viśālākṣi Namastubhyaṁ Namo Namaḥ",
+        "sa": "सरस्वति महाभागे विद्ये कमललोचने। विद्यां देहि विशालाक्षि नमस्तुभ्यं नमो नमः॥",
+        "pa": "ਸਰਸ੍ਵਤਿ ਮਹਾਭਾਗੇ ਵਿਦ੍ਯੇ ਕਮਲਲੋਚਨੇ। ਵਿਦ੍ਯਾਂ ਦੇਹਿ ਵਿਸ਼ਾਲਾਕ੍ਸ਼ਿ ਨਮਸ੍ਤੁਭ੍ਯਂ ਨਮੋ ਨਮਹ॥",
+        "gu": "સરસ્વતિ મહાભાગે વિદ્યે કમલલોચને। વિદ્યાં દેહિ વિશાલાક્ષિ નમસ્તુભ્યં નમો નમઃ॥",
+        "mr": "सरस्वति महाभागे विद्ये कमललोचने। विद्यां देहि विशालाक्षि नमस्तुभ्यं नमो नमः॥",
+        "bn": "সরস্বতি মহাভাগে বিদ্যে কমললোচনে। বিদ্যাং দেহি বিশালাক্ষি নমস্তুভ্যং নমো নমঃ॥",
+        "as": "সৰস্ৱতি মহাভাগে ৱিদ্যে কমললোচনে। ৱিদ্যাং দেহি ৱিশালাক্ষি নমস্তুভ্যং নমো নমঃ॥",
+        "ta": "ஸரஸ்வதி மஹாபாகே வித்யே கமலலோசநே. வித்யாம் தேஹி விஶாலாக்ஷி நமஸ்துப்யம் நமோ நமஃ..",
+        "te": "సరస్వతి మహాభాగే విద్యే కమలలోచనే। విద్యాం దేహి విశాలాక్షి నమస్తుభ్యం నమో నమః॥",
+        "kn": "ಸರಸ್ವತಿ ಮಹಾಭಾಗೇ ವಿದ್ಯೇ ಕಮಲಲೋಚನೇ। ವಿದ್ಯಾಂ ದೇಹಿ ವಿಶಾಲಾಕ್ಷಿ ನಮಸ್ತುಭ್ಯಂ ನಮೋ ನಮಃ॥",
+        "ml": "സരസ്വതി മഹാഭാഗേ വിദ്യേ കമലലോചനേ। വിദ്യാം ദേഹി വിശാലാക്ഷി നമസ്തുഭ്യം നമോ നമഃ॥",
+        "or": "ସରସ୍ବତି ମହାଭାଗେ ବିଦ୍ଯେ କମଲଲୋଚନେ। ବିଦ୍ଯାଂ ଦେହି ବିଶାଲାକ୍ଷି ନମସ୍ତୁଭ୍ଯଂ ନମୋ ନମଃ॥",
+        "ne": "सरस्वति महाभागे विद्ये कमललोचने। विद्यां देहि विशालाक्षि नमस्तुभ्यं नमो नमः॥",
+        "fr": "Sarasvati Mahābhāge Vidye Kamalalocane Vidyāṁ Dehi Viśālākṣi Namastubhyaṁ Namo Namaḥ",
+        "de": "Sarasvati Mahābhāge Vidye Kamalalocane Vidyāṁ Dehi Viśālākṣi Namastubhyaṁ Namo Namaḥ",
+        "es": "Sarasvati Mahābhāge Vidye Kamalalocane Vidyāṁ Dehi Viśālākṣi Namastubhyaṁ Namo Namaḥ",
+        "pt": "Sarasvati Mahābhāge Vidye Kamalalocane Vidyāṁ Dehi Viśālākṣi Namastubhyaṁ Namo Namaḥ",
+        "id": "Sarasvati Mahābhāge Vidye Kamalalocane Vidyāṁ Dehi Viśālākṣi Namastubhyaṁ Namo Namaḥ",
+        "th": "Sarasvati Mahābhāge Vidye Kamalalocane Vidyāṁ Dehi Viśālākṣi Namastubhyaṁ Namo Namaḥ"
       },
       "description": {
         "hi": "विद्या, बुद्धि एवं वाणी की अधिष्ठात्री देवी सरस्वती की प्रसिद्ध प्रार्थना।",
-        "en": "A celebrated prayer to Goddess Saraswati for knowledge, wisdom, and eloquence."
+        "en": "A celebrated prayer to Goddess Saraswati for knowledge, wisdom, and eloquence.",
+        "sa": "विद्यायाः बुद्धेः वाण्याश्च अधिष्ठात्र्याः देव्याः सरस्वत्याः प्रसिद्धा प्रार्थना।",
+        "pa": "ਵਿੱਦਿਆ, ਬੁੱਧੀ ਅਤੇ ਬਾਣੀ ਦੀ ਅਧਿਸ਼ਠਾਤਰੀ ਦੇਵੀ ਸਰਸਵਤੀ ਦੀ ਪ੍ਰਸਿੱਧ ਪ੍ਰਾਰਥਨਾ।",
+        "gu": "વિદ્યા, બુદ્ધિ અને વાણીની અધિષ્ઠાત્રી દેવી સરસ્વતીની પ્રસિદ્ધ પ્રાર્થના.",
+        "mr": "विद्या, बुद्धी आणि वाणीची अधिष्ठात्री देवी सरस्वतीची प्रसिद्ध प्रार्थना.",
+        "bn": "বিদ্যা, বুদ্ধি ও বাণীর অধিষ্ঠাত্রী দেবী সরস্বতীর প্রসিদ্ধ প্রার্থনা।",
+        "as": "বিদ্যা, বুদ্ধি আৰু বাণীৰ অধিষ্ঠাত্ৰী দেৱী সৰস্বতীৰ প্ৰসিদ্ধ প্ৰাৰ্থনা।",
+        "ta": "கல்வி, ஞானம் மற்றும் வாக்குவன்மைக்காக சரஸ்வதி தேவியிடம் வேண்டப்படும் புகழ்பெற்ற பிரார்த்தனை.",
+        "te": "విద్య, వివేకం మరియు వాక్చాతుర్యం కోసం సరస్వతీ దేవికి చేసే ప్రసిద్ధ ప్రార్థన.",
+        "kn": "ವಿದ್ಯೆ, ವಿವೇಕ ಮತ್ತು ವಾಕ್ಚಾತುರ್ಯಕ್ಕಾಗಿ ಸರಸ್ವತಿ ದೇವಿಗೆ ಸಲ್ಲಿಸುವ ಪ್ರಸಿದ್ಧ ಪ್ರಾರ್ಥನೆ.",
+        "ml": "അറിവിനും വിവേകത്തിനും വാഗ്ചാതുര്യത്തിനുമായി സരസ്വതീ ദേവിയോട് പ്രാർത്ഥിക്കുന്ന പ്രശസ്തമായ സ്തുതി.",
+        "or": "ବିଦ୍ୟା, ବୁଦ୍ଧି ଏବଂ ବାଣୀର ଅଧିଷ୍ଠାତ୍ରୀ ଦେବୀ ସରସ୍ୱତୀଙ୍କର ପ୍ରସିଦ୍ଧ ପ୍ରାର୍ଥନା।",
+        "ne": "विद्या, बुद्धि र वाणीकी अधिष्ठात्री देवी सरस्वतीको प्रसिद्ध प्रार्थना।",
+        "fr": "Une prière célèbre adressée à la Déesse Saraswati pour le savoir, la sagesse et l’éloquence.",
+        "de": "Ein berühmtes Gebet an die Göttin Saraswati für Wissen, Weisheit und Beredsamkeit.",
+        "es": "Una célebre oración a la Diosa Saraswati para pedir conocimiento, sabiduría y elocuencia.",
+        "pt": "Uma célebre oração à Deusa Saraswati pedindo conhecimento, sabedoria e eloquência.",
+        "id": "Doa terkenal kepada Dewi Saraswati untuk memohon ilmu pengetahuan, kebijaksanaan, dan kefasihan.",
+        "th": "บทสวดอ้อนวอนอันเลื่องชื่อแด่พระแม่สุรัสวดี เพื่อขอความรู้ ปัญญา และวาทศิลป์"
       },
       "meaning": {
         "hi": "हे विशाल नेत्रों वाली देवी सरस्वती! मुझे ज्ञान एवं विद्या प्रदान करें।",
-        "en": "O Goddess Saraswati, bless me with knowledge and wisdom."
+        "en": "O Goddess Saraswati, bless me with knowledge and wisdom.",
+        "sa": "हे विशालनेत्रे देवि सरस्वति, मह्यं ज्ञानं विद्यां च देहि।",
+        "pa": "ਹੇ ਵਿਸ਼ਾਲ ਨੇਤਰਾਂ ਵਾਲੀ ਦੇਵੀ ਸਰਸਵਤੀ! ਮੈਨੂੰ ਗਿਆਨ ਅਤੇ ਵਿੱਦਿਆ ਪ੍ਰਦਾਨ ਕਰੋ।",
+        "gu": "હે વિશાળ નેત્રોવાળી દેવી સરસ્વતી! મને જ્ઞાન અને વિદ્યા પ્રદાન કરો.",
+        "mr": "हे विशाल नेत्रांच्या देवी सरस्वती! मला ज्ञान आणि विद्या प्रदान कर.",
+        "bn": "হে বিশাল নয়না দেবী সরস্বতী! আমাকে জ্ঞান ও বিদ্যা দান করো।",
+        "as": "হে বিশাল নয়না দেৱী সৰস্বতী! মোক জ্ঞান আৰু বিদ্যা প্ৰদান কৰা।",
+        "ta": "அருள்நிறைந்த சரஸ்வதி தேவியே, எனக்கு அறிவையும் ஞானத்தையும் அருள்வாயாக.",
+        "te": "ఓ విశాల నేత్రాలు గల సరస్వతీ దేవీ, నాకు జ్ఞానాన్ని మరియు విద్యను ప్రసాదించు.",
+        "kn": "ಹೇ ವಿಶಾಲ ನೇತ್ರೆಯಾದ ಸರಸ್ವತಿ ದೇವಿಯೇ, ನನಗೆ ಜ್ಞಾನ ಮತ್ತು ವಿದ್ಯೆಯನ್ನು ಅನುಗ್ರಹಿಸು.",
+        "ml": "ഹേ സരസ്വതീ ദേവീ, അവിടുന്ന് എനിക്ക് അറിവും വിവേകവും നൽകിയാലും.",
+        "or": "ହେ ବିଶାଳନୟନା ଦେବୀ ସରସ୍ୱତୀ! ମୋତେ ଜ୍ଞାନ ଏବଂ ବିଦ୍ୟା ପ୍ରଦାନ କରନ୍ତୁ।",
+        "ne": "हे विशाल नेत्र भएकी देवी सरस्वती! मलाई ज्ञान र विद्या प्रदान गर्नुहोस्।",
+        "fr": "Ô Déesse Saraswati, bénissez-moi de connaissance et de sagesse.",
+        "de": "O Göttin Saraswati, segne mich mit Wissen und Weisheit.",
+        "es": "Oh Diosa Saraswati, bendíceme con conocimiento y sabiduría.",
+        "pt": "Ó Deusa Saraswati, abençoe-me com conhecimento e sabedoria.",
+        "id": "Wahai Dewi Saraswati, berkahilah aku dengan ilmu pengetahuan dan kebijaksanaan.",
+        "th": "ข้าแต่พระแม่สุรัสวดี โปรดประทานความรู้และสติปัญญาแก่ข้าพเจ้าด้วยเถิด"
       },
       "keywords": {
         "hi": [
@@ -43,6 +133,96 @@
           "sharaswati",
           "ya kundendu tushar",
           "om aim saraswatyai"
+        ],
+        "sa": [
+          "सरस्वती",
+          "विद्या",
+          "महाभागे"
+        ],
+        "pa": [
+          "ਸਰਸਵਤੀ",
+          "ਵਿੱਦਿਆ",
+          "ਮਹਾਭਾਗੇ"
+        ],
+        "gu": [
+          "સરસ્વતી",
+          "વિદ્યા",
+          "મહાભાગે"
+        ],
+        "mr": [
+          "सरस्वती",
+          "विद्या",
+          "महाभागे"
+        ],
+        "bn": [
+          "সরস্বতী",
+          "বিদ্যা",
+          "মহাভাগে"
+        ],
+        "as": [
+          "সৰস্বতী",
+          "বিদ্যা",
+          "মহাভাগে"
+        ],
+        "ta": [
+          "சரஸ்வதி",
+          "அறிவு",
+          "மஹாபாகே"
+        ],
+        "te": [
+          "సరస్వతి",
+          "విద్య",
+          "మహాభాగే"
+        ],
+        "kn": [
+          "ಸರಸ್ವತಿ",
+          "ಜ್ಞಾನ",
+          "ಮಹಾಭಾಗೇ"
+        ],
+        "ml": [
+          "സരസ്വതി",
+          "അറിവ്",
+          "മഹാഭാഗേ"
+        ],
+        "or": [
+          "ସରସ୍ୱତୀ",
+          "ବିଦ୍ୟା",
+          "ମହାଭାଗେ"
+        ],
+        "ne": [
+          "सरस्वती",
+          "विद्या",
+          "महाभागे"
+        ],
+        "fr": [
+          "saraswati",
+          "connaissance",
+          "mahabhage"
+        ],
+        "de": [
+          "saraswati",
+          "wissen",
+          "mahabhage"
+        ],
+        "es": [
+          "saraswati",
+          "conocimiento",
+          "mahabhage"
+        ],
+        "pt": [
+          "saraswati",
+          "conhecimento",
+          "mahabhage"
+        ],
+        "id": [
+          "saraswati",
+          "pengetahuan",
+          "mahabhage"
+        ],
+        "th": [
+          "พระแม่สุรัสวดี",
+          "ความรู้",
+          "มหาภาเค"
         ]
       },
       "audio": ""

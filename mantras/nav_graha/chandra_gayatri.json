@@ -4,26 +4,116 @@
   "category": "nav_graha",
   "title": {
     "hi": "चन्द्र गायत्री",
-    "en": "Chandra Gayatri"
+    "en": "Chandra Gayatri",
+    "sa": "चन्द्र गायत्री",
+    "pa": "ਚੰਦਰ ਗਾਇਤਰੀ",
+    "gu": "ચંદ્ર ગાયત્રી",
+    "mr": "चंद्र गायत्री",
+    "bn": "চন্দ্র গায়ত্রী",
+    "as": "চন্দ্ৰ গায়ত্ৰী",
+    "ta": "சந்திர காயத்ரி",
+    "te": "చంద్ర గాయత్రి",
+    "kn": "ಚಂದ್ರ ಗಾಯತ್ರಿ",
+    "ml": "ചന്ദ്ര ഗായത്രി",
+    "or": "ଚନ୍ଦ୍ର ଗାୟତ୍ରୀ",
+    "ne": "चन्द्र गायत्री",
+    "fr": "Chandra Gayatri",
+    "de": "Chandra Gayatri",
+    "es": "Chandra Gayatri",
+    "pt": "Chandra Gayatri",
+    "id": "Chandra Gayatri",
+    "th": "พระจันทร์ คายตรี"
   },
   "mantras": [
     {
       "id": "chandra_gayatri",
       "title": {
         "hi": "चन्द्र गायत्री",
-        "en": "Chandra Gayatri"
+        "en": "Chandra Gayatri",
+        "sa": "चन्द्र गायत्री",
+        "pa": "ਚੰਦਰ ਗਾਇਤਰੀ",
+        "gu": "ચંદ્ર ગાયત્રી",
+        "mr": "चंद्र गायत्री",
+        "bn": "চন্দ্র গায়ত্রী",
+        "as": "চন্দ্ৰ গায়ত্ৰী",
+        "ta": "சந்திர காயத்ரி",
+        "te": "చంద్ర గాయత్రి",
+        "kn": "ಚಂದ್ರ ಗಾಯತ್ರಿ",
+        "ml": "ചന്ദ്ര ഗായത്രി",
+        "or": "ଚନ୍ଦ୍ର ଗାୟତ୍ରୀ",
+        "ne": "चन्द्र गायत्री",
+        "fr": "Chandra Gayatri",
+        "de": "Chandra Gayatri",
+        "es": "Chandra Gayatri",
+        "pt": "Chandra Gayatri",
+        "id": "Chandra Gayatri",
+        "th": "พระจันทร์ คายตรี"
       },
       "mantra": {
         "hi": "ॐ क्षीरपुत्राय विद्महे अमृततत्त्वाय धीमहि। तन्नः सोमः प्रचोदयात्॥",
-        "en": "Om Kṣīraputrāya Vidmahe Amṛtatattvāya Dhīmahi Tanno Somaḥ Pracodayāt"
+        "en": "Om Kṣīraputrāya Vidmahe Amṛtatattvāya Dhīmahi Tanno Somaḥ Pracodayāt",
+        "sa": "ॐ क्षीरपुत्राय विद्महे अमृततत्त्वाय धीमहि। तन्नः सोमः प्रचोदयात्॥",
+        "pa": "ॐ ਕ੍ਸ਼ੀਰਪੁਤ੍ਰਾਯ ਵਿਦ੍ਮਹੇ ਅਮ੍ਰਿਤਤਤ੍ਤ੍ਵਾਯ ਧੀਮਹਿ। ਤਨ੍ਨਹ ਸੋਮਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ ક્ષીરપુત્રાય વિદ્મહે અમૃતતત્ત્વાય ધીમહિ। તન્નઃ સોમઃ પ્રચોદયાત્॥",
+        "mr": "ॐ क्षीरपुत्राय विद्महे अमृततत्त्वाय धीमहि। तन्नः सोमः प्रचोदयात्॥",
+        "bn": "ॐ ক্ষীরপুত্রায বিদ্মহে অমৃততত্ত্বায ধীমহি। তন্নঃ সোমঃ প্রচোদযাত্॥",
+        "as": "ॐ ক্ষীৰপুত্ৰায ৱিদ্মহে অমৃততত্ত্ৱায ধীমহি। তন্নঃ সোমঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் க்ஷீரபுத்ராய வித்மஹே அம்ரிததத்த்வாய தீமஹி. தந்நஃ ஸோமஃ ப்ரசோதயாத்..",
+        "te": "ఓం క్షీరపుత్రాయ విద్మహే అమృతతత్త్వాయ ధీమహి। తన్నః సోమః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಕ್ಷೀರಪುತ್ರಾಯ ವಿದ್ಮಹೇ ಅಮೃತತತ್ತ್ವಾಯ ಧೀಮಹಿ। ತನ್ನಃ ಸೋಮಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം ക്ഷീരപുത്രായ വിദ്മഹേ അമൃതതത്ത്വായ ധീമഹി। തന്നഃ സോമഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ କ୍ଷୀରପୁତ୍ରାଯ ବିଦ୍ମହେ ଅମୃତତତ୍ତ୍ବାଯ ଧୀମହି। ତନ୍ନଃ ସୋମଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ क्षीरपुत्राय विद्महे अमृततत्त्वाय धीमहि। तन्नः सोमः प्रचोदयात्॥",
+        "fr": "Om Kṣīraputrāya Vidmahe Amṛtatattvāya Dhīmahi Tanno Somaḥ Pracodayāt",
+        "de": "Om Kṣīraputrāya Vidmahe Amṛtatattvāya Dhīmahi Tanno Somaḥ Pracodayāt",
+        "es": "Om Kṣīraputrāya Vidmahe Amṛtatattvāya Dhīmahi Tanno Somaḥ Pracodayāt",
+        "pt": "Om Kṣīraputrāya Vidmahe Amṛtatattvāya Dhīmahi Tanno Somaḥ Pracodayāt",
+        "id": "Om Kṣīraputrāya Vidmahe Amṛtatattvāya Dhīmahi Tanno Somaḥ Pracodayāt",
+        "th": "Om Kṣīraputrāya Vidmahe Amṛtatattvāya Dhīmahi Tanno Somaḥ Pracodayāt"
       },
       "description": {
         "hi": "भगवान चन्द्र की कृपा, मानसिक शांति एवं सद्बुद्धि के लिए प्रसिद्ध गायत्री मंत्र।",
-        "en": "A Gayatri mantra invoking Lord Chandra for peace, emotional balance, and wisdom."
+        "en": "A Gayatri mantra invoking Lord Chandra for peace, emotional balance, and wisdom.",
+        "sa": "भगवतः चन्द्रस्य कृपां मानसिकशान्तिं सद्बुद्धिं च प्राप्तुं प्रसिद्धः गायत्रीमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਚੰਦਰ ਦੀ ਕਿਰਪਾ, ਮਾਨਸਿਕ ਸ਼ਾਂਤੀ ਅਤੇ ਸਦਬੁੱਧੀ ਲਈ ਪ੍ਰਸਿੱਧ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "ભગવાન ચંદ્રની કૃપા, માનસિક શાંતિ અને સદ્બુદ્ધિ માટે પ્રસિદ્ધ ગાયત્રી મંત્ર.",
+        "mr": "भगवान चंद्रांची कृपा, मानसिक शांतता आणि सद्बुद्धीसाठी प्रसिद्ध गायत्री मंत्र.",
+        "bn": "ভগবান চন্দ্রের কৃপা, মানসিক শান্তি ও সদ্‌বুদ্ধির জন্য প্রসিদ্ধ গায়ত্রী মন্ত্র।",
+        "as": "ভগৱান চন্দ্ৰৰ কৃপা, মানসিক শান্তি আৰু সদ্‌বুদ্ধিৰ বাবে প্ৰসিদ্ধ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "மன அமைதி, உணர்வு சமநிலை மற்றும் ஞானத்திற்காக சந்திர பகவானை வழிபடும் காயத்ரி மந்திரம்.",
+        "te": "శాంతి, మానసిక సమతుల్యత మరియు జ్ఞానం కోసం చంద్ర భగవానుడిని ఆరాధించే గాయత్రీ మంత్రం.",
+        "kn": "ಶಾಂತಿ, ಭಾವನಾತ್ಮಕ ಸಮತೋಲನ ಮತ್ತು ಜ್ಞಾನಕ್ಕಾಗಿ ಚಂದ್ರ ಭಗವಂತನನ್ನು ಪ್ರಾರ್ಥಿಸುವ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "സമാധാനത്തിനും മാനസിക സന്തുലിതാവസ്ഥയ്ക്കും ജ്ഞാനത്തിനുമായി ചന്ദ്രഭഗവാനെ ആരാധിക്കുന്ന ഗായത്രി മന്ത്രം.",
+        "or": "ଭଗବାନ ଚନ୍ଦ୍ରଙ୍କ କୃପା, ମାନସିକ ଶାନ୍ତି ଓ ସଦ୍‌ବୁଦ୍ଧି ପାଇଁ ପ୍ରସିଦ୍ଧ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "भगवान् चन्द्रको कृपा, मानसिक शान्ति र सद्बुद्धिका लागि प्रसिद्ध गायत्री मन्त्र।",
+        "fr": "Un mantra Gayatri invoquant le Seigneur Chandra pour la paix, l'équilibre émotionnel et la sagesse.",
+        "de": "Ein Gayatri-Mantra zur Anrufung von Gott Chandra für Frieden, emotionale Ausgeglichenheit und Weisheit.",
+        "es": "Un mantra Gayatri que invoca al Señor Chandra para obtener paz, equilibrio emocional y sabiduría.",
+        "pt": "Um mantra Gayatri invocando o Senhor Chandra para paz, equilíbrio emocional e sabedoria.",
+        "id": "Mantra Gayatri yang memohon kepada Dewa Chandra untuk kedamaian, keseimbangan emosi, dan kebijaksanaan.",
+        "th": "มนต์คายตรีบูชาพระจันทร์เพื่อความสงบสุข ความสมดุลทางอารมณ์ และปัญญา"
       },
       "meaning": {
         "hi": "हम अमृतस्वरूप भगवान सोम का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon Lord Soma, the immortal one. May He enlighten our intellect."
+        "en": "We meditate upon Lord Soma, the immortal one. May He enlighten our intellect.",
+        "sa": "वयं अमृतस्वरूपं भगवन्तं सोमं ध्यायामः। सः अस्माकं बुद्धिं प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਅੰਮ੍ਰਿਤ ਸਰੂਪ ਭਗਵਾਨ ਸੋਮ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "અમે અમૃત સ્વરૂપ ભગવાન સોમનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "आम्ही अमृतस्वरूप भगवान सोमांचे ध्यान करतो. ते आमच्या बुद्धीला प्रेरित करोत.",
+        "bn": "আমরা অমৃতস্বরূপ ভগবান সোমের ধ্যান করি। তিনি আমাদের বুদ্ধিকে প্রেরণা দান করুন।",
+        "as": "আমি অমৃত স্বৰূপ ভগৱান সোমৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক প্ৰেৰিত কৰক।",
+        "ta": "அமிர்த வடிவான சோம பகவானை நாம் தியானிக்கிறோம். அவர் நமது அறிவை ஒளிரச் செய்வாராக.",
+        "te": "అమృత స్వరూపుడైన సోమ భగవానుడిని మేము ధ్యానిస్తున్నాము. ఆయన మా బుద్ధిని ప్రకాశింపజేయుగాక.",
+        "kn": "ನಾವು ಅಮೃತ ಸ್ವರೂಪರಾದ ಭಗವಾನ್ ಸೋಮನನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಅವರು ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಪ್ರೇರೇಪಿಸಲಿ.",
+        "ml": "അമൃതസ്വരൂപനായ ഭഗവാൻ സോമനെ ഞങ്ങൾ ധ്യാനിക്കുന്നു. അവിടുന്ന് ഞങ്ങളുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ଅମୃତସ୍ୱରୂପ ଭଗବାନ ସୋମଙ୍କୁ ଧ୍ୟାନ କରୁଛୁ। ସେ ଆମର ବୁଦ୍ଧିକୁ ପ୍ରେରିତ କରନ୍ତୁ।",
+        "ne": "हामी अमृतस्वरूप भगवान् सोमको ध्यान गर्दछौँ। उहाँले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous méditons sur le Seigneur Soma, l'immortel. Puisse-t-il illuminer notre intellect.",
+        "de": "Wir meditieren über Gott Soma, den Unsterblichen. Möge er unseren Intellekt erleuchten.",
+        "es": "Meditamos en el Señor Soma, el inmortal. Que Él ilumine nuestro intelecto.",
+        "pt": "Meditamos no Senhor Soma, o imortal. Que Ele ilumine nosso intelecto.",
+        "id": "Kami bermeditasi kepada Dewa Soma yang abadi. Semoga Dia menerangi akal budi kami.",
+        "th": "ข้าพเจ้าทั้งหลายขอภาวนาถึงพระโสมผู้เป็นอมตะ ขอพระองค์ทรงประทานแสงสว่างแห่งปัญญา"
       },
       "keywords": {
         "hi": [
@@ -37,6 +127,114 @@
           "moon",
           "nav",
           "graha"
+        ],
+        "sa": [
+          "चन्द्र गायत्री",
+          "सोमः",
+          "चन्द्रदेवः",
+          "नवग्रह"
+        ],
+        "pa": [
+          "ਚੰਦਰ ਗਾਇਤਰੀ",
+          "ਸੋਮ",
+          "ਚੰਦਰਦੇਵ",
+          "ਨਵਗ੍ਰਹਿ"
+        ],
+        "gu": [
+          "ચંદ્ર ગાયત્રી",
+          "સોમ",
+          "ચંદ્રદેવ",
+          "નવગ્રહ"
+        ],
+        "mr": [
+          "चंद्र गायत्री",
+          "सोम",
+          "चंद्रदेव",
+          "नवग्रह"
+        ],
+        "bn": [
+          "চন্দ্র গায়ত্রী",
+          "সোম",
+          "চন্দ্রদেব",
+          "নবগ্রহ"
+        ],
+        "as": [
+          "চন্দ্ৰ গায়ত্ৰী",
+          "সোম",
+          "চন্দ্ৰদেৱ",
+          "নৱগ্ৰহ"
+        ],
+        "ta": [
+          "சந்திர காயத்ரி",
+          "சோமன்",
+          "சந்திரன்",
+          "நவக்கிரகம்"
+        ],
+        "te": [
+          "చంద్ర గాయత్రి",
+          "సోముడు",
+          "చంద్రుడు",
+          "నవగ్రహాలు"
+        ],
+        "kn": [
+          "ಚಂದ್ರ ಗಾಯತ್ರಿ",
+          "ಸೋಮ",
+          "ಚಂದ್ರ",
+          "ನವಗ್ರಹ"
+        ],
+        "ml": [
+          "ചന്ദ്ര ഗായത്രി",
+          "സോമൻ",
+          "ചന്ദ്രൻ",
+          "നവഗ്രഹം"
+        ],
+        "or": [
+          "ଚନ୍ଦ୍ର ଗାୟତ୍ରୀ",
+          "ସୋମ",
+          "ଚନ୍ଦ୍ରଦେବ",
+          "ନବଗ୍ରହ"
+        ],
+        "ne": [
+          "चन्द्र गायत्री",
+          "सोम",
+          "चन्द्रदेव",
+          "नवग्रह"
+        ],
+        "fr": [
+          "chandra gayatri",
+          "soma",
+          "lune",
+          "navagraha"
+        ],
+        "de": [
+          "chandra gayatri",
+          "soma",
+          "mond",
+          "navagraha"
+        ],
+        "es": [
+          "chandra gayatri",
+          "soma",
+          "luna",
+          "navagraha"
+        ],
+        "pt": [
+          "chandra gayatri",
+          "soma",
+          "lua",
+          "navagraha"
+        ],
+        "id": [
+          "chandra gayatri",
+          "soma",
+          "bulan",
+          "nawagraha"
+        ],
+        "th": [
+          "พระจันทร์ คายตรี",
+          "พระโสม",
+          "ดวงจันทร์",
+          "นวเคราะห์"
         ]
       },
       "audio": ""

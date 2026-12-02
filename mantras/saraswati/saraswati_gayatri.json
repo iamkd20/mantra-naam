@@ -4,26 +4,116 @@
   "category": "saraswati",
   "title": {
     "hi": "सरस्वती गायत्री",
-    "en": "Saraswati Gayatri"
+    "en": "Saraswati Gayatri",
+    "sa": "सरस्वतीगायत्री",
+    "pa": "ਸਰਸਵਤੀ ਗਾਇਤਰੀ",
+    "gu": "સરસ્વતી ગાયત્રી",
+    "mr": "सरस्वती गायत्री",
+    "bn": "সরস্বতী গায়ত্রী",
+    "as": "সৰস্বতী গায়ত্ৰী",
+    "ta": "சரஸ்வதி காயத்ரி",
+    "te": "సరస్వతి గాయత్రి",
+    "kn": "ಸರಸ್ವತಿ ಗಾಯತ್ರಿ",
+    "ml": "സരസ്വതി ഗായത്രി",
+    "or": "ସରସ୍ୱତୀ ଗାୟତ୍ରୀ",
+    "ne": "सरस्वती गायत्री",
+    "fr": "Saraswati Gayatri",
+    "de": "Saraswati Gayatri",
+    "es": "Saraswati Gayatri",
+    "pt": "Saraswati Gayatri",
+    "id": "Saraswati Gayatri",
+    "th": "สุรัสวดี คายตรี"
   },
   "mantras": [
     {
       "id": "saraswati_gayatri",
       "title": {
         "hi": "सरस्वती गायत्री",
-        "en": "Saraswati Gayatri"
+        "en": "Saraswati Gayatri",
+        "sa": "सरस्वतीगायत्री",
+        "pa": "ਸਰਸਵਤੀ ਗਾਇਤਰੀ",
+        "gu": "સરસ્વતી ગાયત્રી",
+        "mr": "सरस्वती गायत्री",
+        "bn": "সরস্বতী গায়ত্রী",
+        "as": "সৰস্বতী গায়ত্ৰী",
+        "ta": "சரஸ்வதி காயத்ரி",
+        "te": "సరస్వతి గాయత్రి",
+        "kn": "ಸರಸ್ವತಿ ಗಾಯತ್ರಿ",
+        "ml": "സരസ്വതി ഗായത്രി",
+        "or": "ସରସ୍ୱତୀ ଗାୟତ୍ରୀ",
+        "ne": "सरस्वती गायत्री",
+        "fr": "Saraswati Gayatri",
+        "de": "Saraswati Gayatri",
+        "es": "Saraswati Gayatri",
+        "pt": "Saraswati Gayatri",
+        "id": "Saraswati Gayatri",
+        "th": "สุรัสวดี คายตรี"
       },
       "mantra": {
         "hi": "ॐ सरस्वत्यै विद्महे ब्रह्मपुत्र्यै धीमहि। तन्नो देवी प्रचोदयात्॥",
-        "en": "Om Sarasvatyai Vidmahe Brahmaputryai Dhīmahi Tanno Devī Pracodayāt"
+        "en": "Om Sarasvatyai Vidmahe Brahmaputryai Dhīmahi Tanno Devī Pracodayāt",
+        "sa": "ॐ सरस्वत्यै विद्महे ब्रह्मपुत्र्यै धीमहि। तन्नो देवी प्रचोदयात्॥",
+        "pa": "ॐ ਸਰਸ੍ਵਤ੍ਯੈ ਵਿਦ੍ਮਹੇ ਬ੍ਰਹ੍ਮਪੁਤ੍ਰ੍ਯੈ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਦੇਵੀ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ સરસ્વત્યૈ વિદ્મહે બ્રહ્મપુત્ર્યૈ ધીમહિ। તન્નો દેવી પ્રચોદયાત્॥",
+        "mr": "ॐ सरस्वत्यै विद्महे ब्रह्मपुत्र्यै धीमहि। तन्नो देवी प्रचोदयात्॥",
+        "bn": "ॐ সরস্বত্যৈ বিদ্মহে ব্রহ্মপুত্র্যৈ ধীমহি। তন্নো দেবী প্রচোদযাত্॥",
+        "as": "ॐ সৰস্ৱত্যৈ ৱিদ্মহে ব্ৰহ্মপুত্ৰ্যৈ ধীমহি। তন্নো দেৱী প্ৰচোদযাত্॥",
+        "ta": "ஓம் ஸரஸ்வத்யை வித்மஹே ப்ரஹ்மபுத்ர்யை தீமஹி. தந்நோ தேவீ ப்ரசோதயாத்..",
+        "te": "ఓం సరస్వత్యై విద్మహే బ్రహ్మపుత్ర్యై ధీమహి। తన్నో దేవీ ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಸರಸ್ವತ್ಯೈ ವಿದ್ಮಹೇ ಬ್ರಹ್ಮಪುತ್ರ್ಯೈ ಧೀಮಹಿ। ತನ್ನೋ ದೇವೀ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം സരസ്വത്യൈ വിദ്മഹേ ബ്രഹ്മപുത്ര്യൈ ധീമഹി। തന്നോ ദേവീ പ്രചോദയാത്॥",
+        "or": "ଓଁ ସରସ୍ବତ୍ଯୈ ବିଦ୍ମହେ ବ୍ରହ୍ମପୁତ୍ର୍ଯୈ ଧୀମହି। ତନ୍ନୋ ଦେବୀ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ सरस्वत्यै विद्महे ब्रह्मपुत्र्यै धीमहि। तन्नो देवी प्रचोदयात्॥",
+        "fr": "Om Sarasvatyai Vidmahe Brahmaputryai Dhīmahi Tanno Devī Pracodayāt",
+        "de": "Om Sarasvatyai Vidmahe Brahmaputryai Dhīmahi Tanno Devī Pracodayāt",
+        "es": "Om Sarasvatyai Vidmahe Brahmaputryai Dhīmahi Tanno Devī Pracodayāt",
+        "pt": "Om Sarasvatyai Vidmahe Brahmaputryai Dhīmahi Tanno Devī Pracodayāt",
+        "id": "Om Sarasvatyai Vidmahe Brahmaputryai Dhīmahi Tanno Devī Pracodayāt",
+        "th": "Om Sarasvatyai Vidmahe Brahmaputryai Dhīmahi Tanno Devī Pracodayāt"
       },
       "description": {
         "hi": "देवी सरस्वती की कृपा, ज्ञान एवं वाणी की सिद्धि हेतु प्रसिद्ध गायत्री मंत्र।",
-        "en": "A revered Gayatri mantra invoking Goddess Saraswati for wisdom, learning, and eloquence."
+        "en": "A revered Gayatri mantra invoking Goddess Saraswati for wisdom, learning, and eloquence.",
+        "sa": "देव्याः सरस्वत्याः कृपां ज्ञानं वाक्सिद्धिं च प्राप्तुं प्रसिद्धः गायत्रीमन्त्रः।",
+        "pa": "ਮਾਤਾ ਸਰਸਵਤੀ ਦੀ ਕਿਰਪਾ, ਗਿਆਨ ਅਤੇ ਬਾਣੀ ਦੀ ਸਿੱਧੀ ਲਈ ਪ੍ਰਸਿੱਧ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "દેવી સરસ્વતીની કૃપા, જ્ઞાન અને વાણીની સિદ્ધિ માટે પ્રસિદ્ધ ગાયત્રી મંત્ર.",
+        "mr": "देवी सरस्वतीची कृपा, ज्ञान आणि वाणीची सिद्धी मिळवण्यासाठी प्रसिद्ध गायत्री मंत्र.",
+        "bn": "দেবী সরস্বতীর কৃপা, জ্ঞান ও বাক্‌সিদ্ধি লাভের জন্য প্রসিদ্ধ গায়ত্রী মন্ত্র।",
+        "as": "দেৱী সৰস্বতীৰ কৃপা, জ্ঞান আৰু বাক্‌সিদ্ধি লাভৰ বাবে প্ৰসিদ্ধ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "ஞானம், கல்வி மற்றும் வாக்குவன்மைக்காக சரஸ்வதி தேவியைப் போற்றும் புகழ்பெற்ற காயத்ரி மந்திரம்.",
+        "te": "వివేకం, విద్య మరియు వాక్సిద్ధి కోసం సరస్వతీ దేవిని ప్రార్థించే ప్రసిద్ధ గాయత్రీ మంత్రం.",
+        "kn": "ಜ್ಞಾನ, ವಿದ್ಯೆ ಮತ್ತು ವಾಕ್ಸಿದ್ಧಿಗಾಗಿ ಸರಸ್ವತಿ ದೇವಿಯನ್ನು ಪ್ರಾರ್ಥಿಸುವ ಪ್ರಸಿದ್ಧ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "ജ്ഞാനത്തിനും വിദ്യയ്ക്കും വാക്സാമർത്ഥ്യത്തിനുമായി സരസ്വതീ ദേവിയെ പ്രാർത്ഥിക്കുന്ന പ്രശസ്തമായ ഗായത്രി മന്ത്രം.",
+        "or": "ଦେବୀ ସରସ୍ୱତୀଙ୍କ କୃପା, ଜ୍ଞାନ ଏବଂ ବାକ୍‌ସିଦ୍ଧି ପାଇଁ ପ୍ରସିଦ୍ଧ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "देवी सरस्वतीको कृपा, ज्ञान र वाणीको सिद्धिका लागि प्रसिद्ध गायत्री मन्त्र।",
+        "fr": "Un mantra Gayatri vénéré invoquant la Déesse Saraswati pour la sagesse, le savoir et l’éloquence.",
+        "de": "Ein verehrtes Gayatri-Mantra, das die Göttin Saraswati um Weisheit, Wissen und Beredsamkeit bittet.",
+        "es": "Un venerado mantra Gayatri que invoca a la Diosa Saraswati para pedir sabiduría, aprendizaje y elocuencia.",
+        "pt": "Um venerado mantra Gayatri que invoca a Deusa Saraswati para sabedoria, aprendizado e eloquência.",
+        "id": "Mantra Gayatri yang dimuliakan untuk memohon kebijaksanaan, ilmu pengetahuan, dan kefasihan kepada Dewi Saraswati.",
+        "th": "มนต์คายตรีอันศักดิ์สิทธิ์ที่อัญเชิญพระแม่สุรัสวดีเพื่อขอปัญญา การเรียนรู้ และวาทศิลป์"
       },
       "meaning": {
         "hi": "हम देवी सरस्वती का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon Goddess Saraswati. May She inspire our intellect."
+        "en": "We meditate upon Goddess Saraswati. May She inspire our intellect.",
+        "sa": "वयं देवीं सरस्वतीं ध्यामहे। सा अस्माकं बुद्धिं प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਦੇਵੀ ਸਰਸਵਤੀ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "અમે દેવી સરસ્વતીનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "आम्ही देवी सरस्वतीचे ध्यान करतो. ती आमच्या बुद्धीला प्रेरित करो.",
+        "bn": "আমরা দেবী সরস্বতীর ধ্যান করি। তিনি আমাদের বুদ্ধিকে অনুপ্রাণিত করুন।",
+        "as": "আমি দেৱী সৰস্বতীৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক অনুপ্ৰাণিত কৰক।",
+        "ta": "சரஸ்வதி தேவியை நாம் தியானிக்கிறோம். அவள் நமது அறிவைத் தூண்டி ஒளிரச் செய்வாளாக.",
+        "te": "సరస్వతీ దేవిని మేము ధ్యానిస్తున్నాము. ఆమె మా బుద్ధిని ప్రేరేపించుగాక.",
+        "kn": "ನಾವು ಸರಸ್ವತಿ ದೇವಿಯನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಆಕೆ ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಪ್ರೇರೇಪಿಸಲಿ.",
+        "ml": "സരസ്വതീ ദേവിയെ നാം ധ്യാനിക്കുന്നു. അവിടുന്ന് നമ്മുടെ ബുദ്ധിയെ പ്രചോദിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ଦେବୀ ସରସ୍ୱତୀଙ୍କର ଧ୍ୟାନ କରୁଛୁ। ସେ ଆମର ବୁଦ୍ଧିକୁ ପ୍ରେରିତ କରନ୍ତୁ।",
+        "ne": "हामी देवी सरस्वतीको ध्यान गर्दछौँ। उहाँले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous méditons sur la Déesse Saraswati. Puisse-t-elle inspirer notre intellect.",
+        "de": "Wir meditieren über die Göttin Saraswati. Möge sie unseren Geist inspirieren.",
+        "es": "Meditamos en la Diosa Saraswati. Que Ella inspire nuestro intelecto.",
+        "pt": "Meditamos na Deusa Saraswati. Que Ela inspire nosso intelecto.",
+        "id": "Kami bermeditasi pada Dewi Saraswati. Semoga Beliau menginspirasi akal budi kami.",
+        "th": "เราขอน้อมจิตทำสมาธิระลึกถึงพระแม่สุรัสวดี ขอพระองค์ทรงบันดาลปัญญาแก่เรา"
       },
       "keywords": {
         "hi": [
@@ -46,6 +136,114 @@
           "sharaswati",
           "ya kundendu tushar",
           "om aim saraswatyai"
+        ],
+        "sa": [
+          "सरस्वतीगायत्री",
+          "विद्या",
+          "सरस्वती",
+          "मन्त्रः"
+        ],
+        "pa": [
+          "ਸਰਸਵਤੀ ਗਾਇਤਰੀ",
+          "ਵਿੱਦਿਆ",
+          "ਸਰਸਵਤੀ",
+          "ਮੰਤਰ"
+        ],
+        "gu": [
+          "સરસ્વતી ગાયત્રી",
+          "વિદ્યા",
+          "સરસ્વતી",
+          "મંત્ર"
+        ],
+        "mr": [
+          "सरस्वती गायत्री",
+          "विद्या",
+          "सरस्वती",
+          "मंत्र"
+        ],
+        "bn": [
+          "সরস্বতী গায়ত্রী",
+          "বিদ্যা",
+          "সরস্বতী",
+          "মন্ত্র"
+        ],
+        "as": [
+          "সৰস্বতী গায়ত্ৰী",
+          "বিদ্যা",
+          "সৰস্বতী",
+          "মন্ত্ৰ"
+        ],
+        "ta": [
+          "சரஸ்வதி காயத்ரி",
+          "அறிவு",
+          "சரஸ்வதி",
+          "மந்திரம்"
+        ],
+        "te": [
+          "సరస్వతి గాయత్రి",
+          "విద్య",
+          "సరస్వతి",
+          "మంత్రం"
+        ],
+        "kn": [
+          "ಸರಸ್ವತಿ ಗಾಯತ್ರಿ",
+          "ಜ್ಞಾನ",
+          "ಸರಸ್ವತಿ",
+          "ಮಂತ್ರ"
+        ],
+        "ml": [
+          "സരസ്വതി ഗായത്രി",
+          "വിദ്യ",
+          "സരസ്വതി",
+          "മന്ത്രം"
+        ],
+        "or": [
+          "ସରସ୍ୱତୀ ଗାୟତ୍ରୀ",
+          "ବିଦ୍ୟା",
+          "ସରସ୍ୱତୀ",
+          "ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "सरस्वती गायत्री",
+          "विद्या",
+          "सरस्वती",
+          "मन्त्र"
+        ],
+        "fr": [
+          "saraswati gayatri",
+          "connaissance",
+          "saraswati",
+          "mantra"
+        ],
+        "de": [
+          "saraswati gayatri",
+          "wissen",
+          "saraswati",
+          "mantra"
+        ],
+        "es": [
+          "saraswati gayatri",
+          "conocimiento",
+          "saraswati",
+          "mantra"
+        ],
+        "pt": [
+          "saraswati gayatri",
+          "conhecimento",
+          "saraswati",
+          "mantra"
+        ],
+        "id": [
+          "saraswati gayatri",
+          "pengetahuan",
+          "saraswati",
+          "mantra"
+        ],
+        "th": [
+          "สุรัสวดี คายตรี",
+          "ความรู้",
+          "พระแม่สุรัสวดี",
+          "มนต์"
         ]
       },
       "audio": ""

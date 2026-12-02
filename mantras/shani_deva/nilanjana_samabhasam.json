@@ -4,26 +4,116 @@
   "category": "shani_deva",
   "title": {
     "hi": "नीलाञ्जनसमाभासं",
-    "en": "Nilanjana Samabhasam"
+    "en": "Nilanjana Samabhasam",
+    "sa": "नीलाञ्जनसमाभासम्",
+    "pa": "ਨੀਲਾਂਜਨ ਸਮਾਭਾਸੰ",
+    "gu": "નીલાંજનસમાભાસં",
+    "mr": "नीलाञ्जनसमाभासं",
+    "bn": "নীলাঞ্জনসমাভাসং",
+    "as": "নীলাঞ্জনসমাভাসং",
+    "ta": "நீலாஞ்ஜன ஸமாபாஸம்",
+    "te": "నీలాంజన సమాభాసం",
+    "kn": "ನೀಲಾಂಜನ ಸಮಾಭಾಸಂ",
+    "ml": "നീലാഞ്ജന സമാഭാസം",
+    "or": "ନୀଳାଞ୍ଜନସମାଭାସଂ",
+    "ne": "नीलाञ्जनसमाभासं",
+    "fr": "Nilanjana Samabhasam",
+    "de": "Nilanjana Samabhasam",
+    "es": "Nilanjana Samabhasam",
+    "pt": "Nilanjana Samabhasam",
+    "id": "Nilanjana Samabhasam",
+    "th": "นีลัญชนะ สมาภาสัม"
   },
   "mantras": [
     {
       "id": "nilanjana_samabhasam",
       "title": {
         "hi": "नीलाञ्जनसमाभासं",
-        "en": "Nilanjana Samabhasam"
+        "en": "Nilanjana Samabhasam",
+        "sa": "नीलाञ्जनसमाभासम्",
+        "pa": "ਨੀਲਾਂਜਨ ਸਮਾਭਾਸੰ",
+        "gu": "નીલાંજનસમાભાસં",
+        "mr": "नीलाञ्जनसमाभासं",
+        "bn": "নীলাঞ্জনসমাভাসং",
+        "as": "নীলাঞ্জনসমাভাসং",
+        "ta": "நீலாஞ்ஜன ஸமாபாஸம்",
+        "te": "నీలాంజన సమాభాసం",
+        "kn": "ನೀಲಾಂಜನ ಸಮಾಭಾಸಂ",
+        "ml": "നീലാഞ്ജന സമാഭാസം",
+        "or": "ନୀଳାଞ୍ଜନସମାଭାସଂ",
+        "ne": "नीलाञ्जनसमाभासं",
+        "fr": "Nilanjana Samabhasam",
+        "de": "Nilanjana Samabhasam",
+        "es": "Nilanjana Samabhasam",
+        "pt": "Nilanjana Samabhasam",
+        "id": "Nilanjana Samabhasam",
+        "th": "นีลัญชนะ สมาภาสัม"
       },
       "mantra": {
         "hi": "नीलाञ्जनसमाभासं रविपुत्रं यमाग्रजम्। छायामार्तण्डसम्भूतं तं नमामि शनैश्चरम्॥",
-        "en": "Nīlāñjana Samābhāsaṁ Raviputraṁ Yamāgrajam Chāyāmārtaṇḍa Sambhūtaṁ Taṁ Namāmi Śanaiścaram"
+        "en": "Nīlāñjana Samābhāsaṁ Raviputraṁ Yamāgrajam Chāyāmārtaṇḍa Sambhūtaṁ Taṁ Namāmi Śanaiścaram",
+        "sa": "नीलाञ्जनसमाभासं रविपुत्रं यमाग्रजम्। छायामार्तण्डसम्भूतं तं नमामि शनैश्चरम्॥",
+        "pa": "ਨੀਲਾਞ੍ਜਨਸਮਾਭਾਸਂ ਰਵਿਪੁਤ੍ਰਂ ਯਮਾਗ੍ਰਜਮ੍। ਛਾਯਾਮਾਰ੍ਤਣ੍ਡਸਮ੍ਭੂਤਂ ਤਂ ਨਮਾਮਿ ਸ਼ਨੈਸ਼੍ਚਰਮ੍॥",
+        "gu": "નીલાઞ્જનસમાભાસં રવિપુત્રં યમાગ્રજમ્। છાયામાર્તણ્ડસમ્ભૂતં તં નમામિ શનૈશ્ચરમ્॥",
+        "mr": "नीलाञ्जनसमाभासं रविपुत्रं यमाग्रजम्। छायामार्तण्डसम्भूतं तं नमामि शनैश्चरम्॥",
+        "bn": "নীলাঞ্জনসমাভাসং রবিপুত্রং যমাগ্রজম্। ছাযামার্তণ্ডসম্ভূতং তং নমামি শনৈশ্চরম্॥",
+        "as": "নীলাঞ্জনসমাভাসং ৰৱিপুত্ৰং যমাগ্ৰজম্। ছাযামাৰ্তণ্ডসম্ভূতং তং নমামি শনৈশ্চৰম্॥",
+        "ta": "நீலாஞ்ஜநஸமாபாஸம் ரவிபுத்ரம் யமாக்ரஜம். சாயாமார்தண்டஸம்பூதம் தம் நமாமி ஶநைஶ்சரம்..",
+        "te": "నీలాఞ్జనసమాభాసం రవిపుత్రం యమాగ్రజమ్। ఛాయామార్తణ్డసమ్భూతం తం నమామి శనైశ్చరమ్॥",
+        "kn": "ನೀಲಾಞ್ಜನಸಮಾಭಾಸಂ ರವಿಪುತ್ರಂ ಯಮಾಗ್ರಜಮ್। ಛಾಯಾಮಾರ್ತಣ್ಡಸಮ್ಭೂತಂ ತಂ ನಮಾಮಿ ಶನೈಶ್ಚರಮ್॥",
+        "ml": "നീലാഞ്ജനസമാഭാസം രവിപുത്രം യമാഗ്രജമ്। ഛായാമാര്തണ്ഡസമ്ഭൂതം തം നമാമി ശനൈശ്ചരമ്॥",
+        "or": "ନୀଲାଞ୍ଜନସମାଭାସଂ ରବିପୁତ୍ରଂ ଯମାଗ୍ରଜମ୍। ଛାଯାମାର୍ତଣ୍ଡସମ୍ଭୂତଂ ତଂ ନମାମି ଶନୈଶ୍ଚରମ୍॥",
+        "ne": "नीलाञ्जनसमाभासं रविपुत्रं यमाग्रजम्। छायामार्तण्डसम्भूतं तं नमामि शनैश्चरम्॥",
+        "fr": "Nīlāñjana Samābhāsaṁ Raviputraṁ Yamāgrajam Chāyāmārtaṇḍa Sambhūtaṁ Taṁ Namāmi Śanaiścaram",
+        "de": "Nīlāñjana Samābhāsaṁ Raviputraṁ Yamāgrajam Chāyāmārtaṇḍa Sambhūtaṁ Taṁ Namāmi Śanaiścaram",
+        "es": "Nīlāñjana Samābhāsaṁ Raviputraṁ Yamāgrajam Chāyāmārtaṇḍa Sambhūtaṁ Taṁ Namāmi Śanaiścaram",
+        "pt": "Nīlāñjana Samābhāsaṁ Raviputraṁ Yamāgrajam Chāyāmārtaṇḍa Sambhūtaṁ Taṁ Namāmi Śanaiścaram",
+        "id": "Nīlāñjana Samābhāsaṁ Raviputraṁ Yamāgrajam Chāyāmārtaṇḍa Sambhūtaṁ Taṁ Namāmi Śanaiścaram",
+        "th": "Nīlāñjana Samābhāsaṁ Raviputraṁ Yamāgrajam Chāyāmārtaṇḍa Sambhūtaṁ Taṁ Namāmi Śanaiścaram"
       },
       "description": {
         "hi": "भगवान शनिदेव का सर्वाधिक प्रसिद्ध ध्यान श्लोक।",
-        "en": "The most famous meditation verse dedicated to Lord Shani."
+        "en": "The most famous meditation verse dedicated to Lord Shani.",
+        "sa": "भगवतः शनिदेवस्य सर्वाधिकप्रसिद्धः ध्यानश्लोकः।",
+        "pa": "ਭਗਵਾਨ ਸ਼ਨੀਦੇਵ ਦਾ ਸਭ ਤੋਂ ਪ੍ਰਸਿੱਧ ਧਿਆਨ ਸ਼ਲੋਕ।",
+        "gu": "ભગવાન શનિદેવનો સૌથી પ્રસિદ્ધ ધ્યાન શ્લોક.",
+        "mr": "भगवान शनिदेवांचा सर्वाधिक प्रसिद्ध ध्यान श्लोक.",
+        "bn": "ভগবান শনিদেবের সর্বাধিক প্রসিদ্ধ ধ্যান শ্লোক।",
+        "as": "ভগৱান শনিদেৱৰ সৰ্বাধিক প্ৰসিদ্ধ ধ্যান শ্লোক।",
+        "ta": "பகவான் சனி பகவானுக்கு அர்ப்பணிக்கப்பட்ட மிகவும் புகழ்பெற்ற தியான சுலோகம்.",
+        "te": "శనీశ్వరునికి అంకితమైన అత్యంత ప్రసిద్ధ ధ్యాన శ్లోకం.",
+        "kn": "ಭಗವಾನ್ ಶನಿದೇವರಿಗೆ ಸಮರ್ಪಿತವಾದ ಅತ್ಯಂತ ಪ್ರಸಿದ್ಧ ಧ್ಯಾನ ಶ್ಲೋಕ.",
+        "ml": "ഭഗവാൻ ശനിദേവന് സമർപ്പിച്ചിട്ടുള്ള ഏറ്റവും പ്രശസ്തമായ ധ്യാനശ്ലോകം.",
+        "or": "ଭଗବାନ ଶନିଦେବଙ୍କର ସର୍ବାଧିକ ପ୍ରସିଦ୍ଧ ଧ୍ୟାନ ଶ୍ଲୋକ।",
+        "ne": "भगवान शनिदेवको सर्वाधिक प्रसिद्ध ध्यान श्लोक।",
+        "fr": "Le verset de méditation le plus célèbre dédié au Seigneur Shani.",
+        "de": "Der berühmteste Meditationsvers, der Gott Shani gewidmet ist.",
+        "es": "El verso de meditación más famoso dedicado al Señor Shani.",
+        "pt": "O verso de meditação mais famoso dedicado ao Senhor Shani.",
+        "id": "Syair meditasi paling terkenal yang dipersembahkan kepada Dewa Shani.",
+        "th": "บทโศลกทำสมาธิที่เลื่องชื่อที่สุดซึ่งอุทิศแด่พระเสาร์ (พระศนิเทวะ)"
       },
       "meaning": {
         "hi": "मैं सूर्यपुत्र, छाया से उत्पन्न एवं तेजस्वी भगवान शनिदेव को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Shani, the radiant son of Surya and Chhaya."
+        "en": "I bow to Lord Shani, the radiant son of Surya and Chhaya.",
+        "sa": "सूर्यपुत्राय छायात्मजाय तेजस्विने भगवते शनिदेवाय प्रणमामि।",
+        "pa": "ਮੈਂ ਸੂਰਜ ਪੁੱਤਰ, ਛਾਇਆ ਤੋਂ ਪੈਦਾ ਹੋਏ ਅਤੇ ਤੇਜੱਸਵੀ ਭਗਵਾਨ ਸ਼ਨੀਦੇਵ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું સૂર્યપુત્ર, છાયાથી ઉત્પન્ન અને તેજસ્વી ભગવાન શનિદેવને પ્રણામ કરું છું.",
+        "mr": "सूर्यपुत्र, छायापुत्र आणि तेजस्वी भगवान शनिदेवांना मी वंदन करतो.",
+        "bn": "আমি সূর্যপুত্র, ছায়াতনয় এবং তেজস্বী ভগবান শনিদেবকে প্রণাম করি।",
+        "as": "মই সূৰ্যপুত্ৰ, ছায়াপুত্ৰ আৰু তেজস্বী ভগৱান শনিদেৱক প্ৰণাম জনাওঁ।",
+        "ta": "சூரியன் மற்றும் சாயா தேவியின் ஒளிமயமான புதல்வரான பகவான் சனி பகவானை நான் வணங்குகிறேன்.",
+        "te": "సూర్య మరియు ఛాయా దేవి యొక్క తేజోవంతుడైన పుత్రుడైన శనీశ్వరునికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಸೂರ್ಯ ಮತ್ತು ಛಾಯಾ ದೇವಿಯ ತೇಜಸ್ವಿ ಪುತ್ರನಾದ ಭಗವಾನ್ ಶನಿದೇವನಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "സൂര്യന്റെയും ഛായാദേവിയുടെയും തേജസ്സുറ്റ പുത്രനായ ഭഗവാൻ ശനിദേവനെ ഞാൻ വന്ദിക്കുന്നു.",
+        "or": "ମୁଁ ସୂର୍ଯ୍ୟପୁତ୍ର, ଛାୟାଙ୍କଠାରୁ ଉତ୍ପନ୍ନ ଏବଂ ତେଜସ୍ୱୀ ଭଗବାନ ଶନିଦେବଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म सूर्यपुत्र, छायाबाट उत्पन्न तथा तेजस्वी भगवान शनिदेवलाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant le Seigneur Shani, fils radieux de Surya et de Chhaya.",
+        "de": "Ich verneige mich vor Gott Shani, dem strahlenden Sohn von Surya und Chhaya.",
+        "es": "Me inclino ante el Señor Shani, el radiante hijo de Surya y Chhaya.",
+        "pt": "Eu me curvo diante do Senhor Shani, o radiante filho de Surya e Chhaya.",
+        "id": "Saya bersujud kepada Dewa Shani, putra cemerlang dari Surya dan Chhaya.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระศนิเทวะ ผู้ทรงเป็นโอรสอันเรืองรองแห่งพระสุริยะและพระนางฉายา"
       },
       "keywords": {
         "hi": [
@@ -34,6 +124,101 @@
           "nilanjana samabhasam",
           "shani",
           "deva"
+        ],
+        "sa": [
+          "नीलाञ्जनसमाभासम्",
+          "शनिदेवः",
+          "सूर्यपुत्रः"
+        ],
+        "pa": [
+          "ਨੀਲਾਂਜਨ ਸਮਾਭਾਸਮ",
+          "ਸ਼ਨੀਦੇਵ",
+          "ਸ਼ਨੀ"
+        ],
+        "gu": [
+          "નીલાંજનસમાભાસં",
+          "શનિદેવ",
+          "શનિ"
+        ],
+        "mr": [
+          "नीलाञ्जनसमाभासं",
+          "शनिदेव",
+          "शनि"
+        ],
+        "bn": [
+          "নীলাঞ্জনসমাভাসং",
+          "শনিদেব",
+          "শনি"
+        ],
+        "as": [
+          "নীলাঞ্জনসমাভাসং",
+          "শনিদেৱ",
+          "শনি"
+        ],
+        "ta": [
+          "நீலாஞ்ஜன ஸமாபாஸம்",
+          "சனி பகவான்",
+          "சனி"
+        ],
+        "te": [
+          "నీలాంజన సమాభాసం",
+          "శనిదేవుడు",
+          "శని"
+        ],
+        "kn": [
+          "ನೀಲಾಂಜನ ಸಮಾಭಾಸಂ",
+          "ಶನಿದೇವ",
+          "ಶನಿ"
+        ],
+        "ml": [
+          "നീലാഞ്ജന സമാഭാസം",
+          "ശനിദേവൻ",
+          "ശനി"
+        ],
+        "or": [
+          "ନୀଳାଞ୍ଜନସମାଭାସଂ",
+          "ଶନିଦେବ",
+          "ଶନି"
+        ],
+        "ne": [
+          "नीलाञ्जनसमाभासं",
+          "शनिदेव",
+          "शनि"
+        ],
+        "fr": [
+          "nilanjana samabhasam",
+          "shani",
+          "deva",
+          "shani deva"
+        ],
+        "de": [
+          "nilanjana samabhasam",
+          "shani",
+          "deva",
+          "shani deva"
+        ],
+        "es": [
+          "nilanjana samabhasam",
+          "shani",
+          "deva",
+          "shani deva"
+        ],
+        "pt": [
+          "nilanjana samabhasam",
+          "shani",
+          "deva",
+          "shani deva"
+        ],
+        "id": [
+          "nilanjana samabhasam",
+          "shani",
+          "deva",
+          "shani deva"
+        ],
+        "th": [
+          "นีลัญชนะ สมาภาสัม",
+          "พระศนิเทวะ",
+          "พระเสาร์"
         ]
       },
       "audio": ""

@@ -4,26 +4,116 @@
   "category": "devi",
   "title": {
     "hi": "मातंगी मंत्र",
-    "en": "Matangi Mantra"
+    "en": "Matangi Mantra",
+    "sa": "मातङ्गीमन्त्रः",
+    "pa": "ਮਾਤੰਗੀ ਮੰਤਰ",
+    "gu": "માતંગી મંત્ર",
+    "mr": "मातंगी मंत्र",
+    "bn": "মাতঙ্গী মন্ত্র",
+    "as": "মাতংগী মন্ত্ৰ",
+    "ta": "மாதங்கி மந்திரம்",
+    "te": "మాతంగీ మంత్రం",
+    "kn": "ಮಾತಂಗಿ ಮಂತ್ರ",
+    "ml": "മാതംഗി മന്ത്രം",
+    "or": "ମାତଙ୍ଗୀ ମନ୍ତ୍ର",
+    "ne": "मातङ्गी मन्त्र",
+    "fr": "Mantra de Matangi",
+    "de": "Matangi-Mantra",
+    "es": "Mantra de Matangi",
+    "pt": "Mantra de Matangi",
+    "id": "Mantra Matangi",
+    "th": "มนต์พระแม่มาตังคี"
   },
   "mantras": [
     {
       "id": "matangi_mantra",
       "title": {
         "hi": "मातंगी मंत्र",
-        "en": "Matangi Mantra"
+        "en": "Matangi Mantra",
+        "sa": "मातङ्गीमन्त्रः",
+        "pa": "ਮਾਤੰਗੀ ਮੰਤਰ",
+        "gu": "માતંગી મંત્ર",
+        "mr": "मातंगी मंत्र",
+        "bn": "মাতঙ্গী মন্ত্র",
+        "as": "মাতংগী মন্ত্ৰ",
+        "ta": "மாதங்கி மந்திரம்",
+        "te": "మాతంగీ మంత్రం",
+        "kn": "ಮಾತಂಗಿ ಮಂತ್ರ",
+        "ml": "മാതംഗി മന്ത്രം",
+        "or": "ମାତଙ୍ଗୀ ମନ୍ତ୍ର",
+        "ne": "मातङ्गी मन्त्र",
+        "fr": "Mantra de Matangi",
+        "de": "Matangi-Mantra",
+        "es": "Mantra de Matangi",
+        "pt": "Mantra de Matangi",
+        "id": "Mantra Matangi",
+        "th": "มนต์พระแม่มาตังคี"
       },
       "mantra": {
         "hi": "ॐ ह्रीं क्लीं हूं मातंग्यै फट् स्वाहा॥",
-        "en": "Om Hreem Kleem Hoom Matangyai Phat Swaha"
+        "en": "Om Hreem Kleem Hoom Matangyai Phat Swaha",
+        "sa": "ॐ ह्रीं क्लीं हूं मातंग्यै फट् स्वाहा॥",
+        "pa": "ॐ ਹ੍ਰੀਂ ਕ੍ਲੀਂ ਹੂਂ ਮਾਤਂਗ੍ਯੈ ਫਟ੍ ਸ੍ਵਾਹਾ॥",
+        "gu": "ૐ હ્રીં ક્લીં હૂં માતંગ્યૈ ફટ્ સ્વાહા॥",
+        "mr": "ॐ ह्रीं क्लीं हूं मातंग्यै फट् स्वाहा॥",
+        "bn": "ॐ হ্রীং ক্লীং হূং মাতংগ্যৈ ফট্ স্বাহা॥",
+        "as": "ॐ হ্ৰীং ক্লীং হূং মাতংগ্যৈ ফট্ স্ৱাহা॥",
+        "ta": "ஓம் ஹ்ரீம் க்லீம் ஹூம் மாதம்க்யை பட் ஸ்வாஹா..",
+        "te": "ఓం హ్రీం క్లీం హూం మాతంగ్యై ఫట్ స్వాహా॥",
+        "kn": "ಓಂ ಹ್ರೀಂ ಕ್ಲೀಂ ಹೂಂ ಮಾತಂಗ್ಯೈ ಫಟ್ ಸ್ವಾಹಾ॥",
+        "ml": "ഓം ഹ്രീം ക്ലീം ഹൂം മാതംഗ്യൈ ഫട് സ്വാഹാ॥",
+        "or": "ଓଁ ହ୍ରୀଂ କ୍ଲୀଂ ହୂଂ ମାତଂଗ୍ଯୈ ଫଟ୍ ସ୍ବାହା॥",
+        "ne": "ॐ ह्रीं क्लीं हूं मातंग्यै फट् स्वाहा॥",
+        "fr": "Om Hreem Kleem Hoom Matangyai Phat Swaha",
+        "de": "Om Hreem Kleem Hoom Matangyai Phat Swaha",
+        "es": "Om Hreem Kleem Hoom Matangyai Phat Swaha",
+        "pt": "Om Hreem Kleem Hoom Matangyai Phat Swaha",
+        "id": "Om Hreem Kleem Hoom Matangyai Phat Swaha",
+        "th": "Om Hreem Kleem Hoom Matangyai Phat Swaha"
       },
       "description": {
         "hi": "माता मातंगी का मंत्र।",
-        "en": "Mantra of Mother Matangi."
+        "en": "Mantra of Mother Matangi.",
+        "sa": "मातुः मातङ्ग्याः मन्त्रः।",
+        "pa": "ਮਾਤਾ ਮਾਤੰਗੀ ਦਾ ਮੰਤਰ।",
+        "gu": "માતા માતંગીનો મંત્ર.",
+        "mr": "माता मातंगीचा मंत्र.",
+        "bn": "মাতা মাতঙ্গীর মন্ত্র।",
+        "as": "মাতা মাতংগীৰ মন্ত্ৰ।",
+        "ta": "அன்னை மாதங்கியின் மந்திரம்.",
+        "te": "మాతంగీ మాత మంత్రం.",
+        "kn": "ಮಾತೆ ಮಾತಂಗಿಯ ಮಂತ್ರ.",
+        "ml": "മാതാ മാതംഗിയുടെ മന്ത്രം.",
+        "or": "ମାତା ମାତଙ୍ଗୀଙ୍କ ମନ୍ତ୍ର।",
+        "ne": "माता मातङ्गीको मन्त्र।",
+        "fr": "Mantra de la Mère Matangi.",
+        "de": "Mantra der Mutter Matangi.",
+        "es": "Mantra de la Madre Matangi.",
+        "pt": "Mantra da Mãe Matangi.",
+        "id": "Mantra Dewi Matangi.",
+        "th": "มนต์ของพระแม่มาตังคี"
       },
       "meaning": {
         "hi": "माता मातंगी को प्रणाम।",
-        "en": "Salutations to Mother Matangi."
+        "en": "Salutations to Mother Matangi.",
+        "sa": "मातुः मातङ्ग्यै नमः।",
+        "pa": "ਮਾਤਾ ਮਾਤੰਗੀ ਨੂੰ ਪ੍ਰਣਾਮ।",
+        "gu": "માતા માતંગીને પ્રણામ.",
+        "mr": "माता मातंगीला नमस्कार.",
+        "bn": "মাতা মাতঙ্গীকে প্রণাম।",
+        "as": "মাতা মাতংগীক প্ৰণাম।",
+        "ta": "அன்னை மாதங்கிக்கு வணக்கம்.",
+        "te": "మాతంగీ మాతకు నమస్కారములు.",
+        "kn": "ಮಾತೆ ಮಾತಂಗಿಗೆ ನಮಸ್ಕಾರಗಳು.",
+        "ml": "മാതാ മാതംഗിക്ക് നമസ്കാരം.",
+        "or": "ମାତା ମାତଙ୍ଗୀଙ୍କୁ ପ୍ରଣାମ।",
+        "ne": "माता मातङ्गीलाई प्रणाम।",
+        "fr": "Salutations à la Mère Matangi.",
+        "de": "Ehrerbietung an Mutter Matangi.",
+        "es": "Saludos a la Madre Matangi.",
+        "pt": "Saudações à Mãe Matangi.",
+        "id": "Sembah sujud kepada Ibu Matangi.",
+        "th": "ขอนอบน้อมแด่พระแม่มาตังคี"
       },
       "keywords": {
         "hi": [
@@ -33,6 +123,96 @@
         "en": [
           "matangi",
           "mahavidya"
+        ],
+        "sa": [
+          "मातङ्गी",
+          "महाविद्या",
+          "मातङ्गीमन्त्रः"
+        ],
+        "pa": [
+          "ਮਾਤੰਗੀ",
+          "ਮਹਾਵਿਦਿਆ",
+          "ਮਾਤੰਗੀ ਮੰਤਰ"
+        ],
+        "gu": [
+          "માતંગી",
+          "મહાવિદ્યા",
+          "માતંગી મંત્ર"
+        ],
+        "mr": [
+          "मातंगी",
+          "महाविद्या",
+          "मातंगी मंत्र"
+        ],
+        "bn": [
+          "মাতঙ্গী",
+          "মহাবিদ্যা",
+          "মাতঙ্গী মন্ত্র"
+        ],
+        "as": [
+          "মাতংগী",
+          "মহাবিদ্যা",
+          "মাতংগী মন্ত্ৰ"
+        ],
+        "ta": [
+          "மாதங்கி",
+          "மகாவித்யா",
+          "மாதங்கி மந்திரம்"
+        ],
+        "te": [
+          "మాతంగి",
+          "మహావిద్య",
+          "మాతంగీ మంత్రం"
+        ],
+        "kn": [
+          "ಮಾತಂಗಿ",
+          "ಮಹಾವಿದ್ಯಾ",
+          "ಮಾತಂಗಿ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "മാതംഗി",
+          "മഹാവിദ്യ",
+          "മാതംഗി മന്ത്രം"
+        ],
+        "or": [
+          "ମାତଙ୍ଗୀ",
+          "ମହାବିଦ୍ୟା",
+          "ମାତଙ୍ଗୀ ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "मातङ्गी",
+          "महाविद्या",
+          "मातङ्गी मन्त्र"
+        ],
+        "fr": [
+          "matangi",
+          "mahavidya",
+          "mantra matangi"
+        ],
+        "de": [
+          "matangi",
+          "mahavidya",
+          "matangi mantra"
+        ],
+        "es": [
+          "matangi",
+          "mahavidya",
+          "mantra matangi"
+        ],
+        "pt": [
+          "matangi",
+          "mahavidya",
+          "mantra matangi"
+        ],
+        "id": [
+          "matangi",
+          "mahavidya",
+          "mantra matangi"
+        ],
+        "th": [
+          "มาตังคี",
+          "มหาวิทยา",
+          "มนต์มาตังคี"
         ]
       },
       "audio": ""

@@ -4,26 +4,116 @@
   "category": "nav_graha",
   "title": {
     "hi": "मंगल गायत्री",
-    "en": "Mangala Gayatri"
+    "en": "Mangala Gayatri",
+    "sa": "मङ्गल गायत्री",
+    "pa": "ਮੰਗਲ ਗਾਇਤਰੀ",
+    "gu": "મંગળ ગાયત્રી",
+    "mr": "मंगळ गायत्री",
+    "bn": "মঙ্গল গায়ত্রী",
+    "as": "মঙ্গল গায়ত্ৰী",
+    "ta": "செவ்வாய் காயத்ரி",
+    "te": "మంగళ గాయత్రి",
+    "kn": "ಮಂಗಳ ಗಾಯತ್ರಿ",
+    "ml": "മംഗള ഗായത്രി",
+    "or": "ମଙ୍ଗଳ ଗାୟତ୍ରୀ",
+    "ne": "मंगल गायत्री",
+    "fr": "Mangala Gayatri",
+    "de": "Mangala Gayatri",
+    "es": "Mangala Gayatri",
+    "pt": "Mangala Gayatri",
+    "id": "Mangala Gayatri",
+    "th": "พระอังคาร คายตรี"
   },
   "mantras": [
     {
       "id": "mangala_gayatri",
       "title": {
         "hi": "मंगल गायत्री",
-        "en": "Mangala Gayatri"
+        "en": "Mangala Gayatri",
+        "sa": "मङ्गल गायत्री",
+        "pa": "ਮੰਗਲ ਗਾਇਤਰੀ",
+        "gu": "મંગળ ગાયત્રી",
+        "mr": "मंगळ गायत्री",
+        "bn": "মঙ্গল গায়ত্রী",
+        "as": "মঙ্গল গায়ত্ৰী",
+        "ta": "செவ்வாய் காயத்ரி",
+        "te": "మంగళ గాయత్రి",
+        "kn": "ಮಂಗಳ ಗಾಯತ್ರಿ",
+        "ml": "മംഗള ഗായത്രി",
+        "or": "ମଙ୍ଗଳ ଗାୟତ୍ରୀ",
+        "ne": "मंगल गायत्री",
+        "fr": "Mangala Gayatri",
+        "de": "Mangala Gayatri",
+        "es": "Mangala Gayatri",
+        "pt": "Mangala Gayatri",
+        "id": "Mangala Gayatri",
+        "th": "พระอังคาร คายตรี"
       },
       "mantra": {
         "hi": "ॐ अङ्गारकाय विद्महे शक्तिहस्ताय धीमहि। तन्नो भौमः प्रचोदयात्॥",
-        "en": "Om Aṅgārakāya Vidmahe Śaktihastāya Dhīmahi Tanno Bhaumaḥ Pracodayāt"
+        "en": "Om Aṅgārakāya Vidmahe Śaktihastāya Dhīmahi Tanno Bhaumaḥ Pracodayāt",
+        "sa": "ॐ अङ्गारकाय विद्महे शक्तिहस्ताय धीमहि। तन्नो भौमः प्रचोदयात्॥",
+        "pa": "ॐ ਅਙ੍ਗਾਰਕਾਯ ਵਿਦ੍ਮਹੇ ਸ਼ਕ੍ਤਿਹਸ੍ਤਾਯ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਭੌਮਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ અઙ્ગારકાય વિદ્મહે શક્તિહસ્તાય ધીમહિ। તન્નો ભૌમઃ પ્રચોદયાત્॥",
+        "mr": "ॐ अङ्गारकाय विद्महे शक्तिहस्ताय धीमहि। तन्नो भौमः प्रचोदयात्॥",
+        "bn": "ॐ অঙ্গারকায বিদ্মহে শক্তিহস্তায ধীমহি। তন্নো ভৌমঃ প্রচোদযাত্॥",
+        "as": "ॐ অঙ্গাৰকায ৱিদ্মহে শক্তিহস্তায ধীমহি। তন্নো ভৌমঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் அங்காரகாய வித்மஹே ஶக்திஹஸ்தாய தீமஹி. தந்நோ பௌமஃ ப்ரசோதயாத்..",
+        "te": "ఓం అఙ్గారకాయ విద్మహే శక్తిహస్తాయ ధీమహి। తన్నో భౌమః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಅಙ್ಗಾರಕಾಯ ವಿದ್ಮಹೇ ಶಕ್ತಿಹಸ್ತಾಯ ಧೀಮಹಿ। ತನ್ನೋ ಭೌಮಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം അങ്ഗാരകായ വിദ്മഹേ ശക്തിഹസ്തായ ധീമഹി। തന്നോ ഭൌമഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ ଅଙ୍ଗାରକାଯ ବିଦ୍ମହେ ଶକ୍ତିହସ୍ତାଯ ଧୀମହି। ତନ୍ନୋ ଭୌମଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ अङ्गारकाय विद्महे शक्तिहस्ताय धीमहि। तन्नो भौमः प्रचोदयात्॥",
+        "fr": "Om Aṅgārakāya Vidmahe Śaktihastāya Dhīmahi Tanno Bhaumaḥ Pracodayāt",
+        "de": "Om Aṅgārakāya Vidmahe Śaktihastāya Dhīmahi Tanno Bhaumaḥ Pracodayāt",
+        "es": "Om Aṅgārakāya Vidmahe Śaktihastāya Dhīmahi Tanno Bhaumaḥ Pracodayāt",
+        "pt": "Om Aṅgārakāya Vidmahe Śaktihastāya Dhīmahi Tanno Bhaumaḥ Pracodayāt",
+        "id": "Om Aṅgārakāya Vidmahe Śaktihastāya Dhīmahi Tanno Bhaumaḥ Pracodayāt",
+        "th": "Om Aṅgārakāya Vidmahe Śaktihastāya Dhīmahi Tanno Bhaumaḥ Pracodayāt"
       },
       "description": {
         "hi": "भगवान मंगल (अंगारक) की कृपा, साहस एवं धर्मयुक्त शक्ति के लिए प्रसिद्ध गायत्री मंत्र।",
-        "en": "A Gayatri mantra invoking Lord Mangala (Angaraka) for courage, righteous strength, and divine grace."
+        "en": "A Gayatri mantra invoking Lord Mangala (Angaraka) for courage, righteous strength, and divine grace.",
+        "sa": "भगवतः मङ्गलस्य (अङ्गारकस्य) कृपां साहसं धर्मयुक्तां शक्तिं च प्राप्तुं प्रसिद्धः गायत्रीमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਮੰਗਲ (ਅੰਗਾਰਕ) ਦੀ ਕਿਰਪਾ, ਸਾਹਸ ਅਤੇ ਧਰਮ-ਯੁਕਤ ਸ਼ਕਤੀ ਲਈ ਪ੍ਰਸਿੱਧ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "ભગવાન મંગળ (અંગારક) ની કૃપા, સાહસ અને ધર્મયુક્ત શક્તિ માટે પ્રસિદ્ધ ગાયત્રી મંત્ર.",
+        "mr": "भगवान मंगळ (अंगारक) यांची कृपा, धैर्य आणि धर्मयुक्त शक्तीसाठी प्रसिद्ध गायत्री मंत्र.",
+        "bn": "ভগবান মঙ্গল (অঙ্গারক)-এর কৃপা, সাহস ও ধর্মীয় শক্তির জন্য প্রসিদ্ধ গায়ত্রী মন্ত্র।",
+        "as": "ভগৱান মঙ্গল (অঙ্গাৰক)ৰ কৃপা, সাহস আৰু ধৰ্মীয় শক্তিৰ বাবে প্ৰসিদ্ধ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "துணிவு, தர்ம பலம் மற்றும் தெய்வீக அருளுக்காக செவ்வாய் பகவானை (அங்காரகன்) வழிபடும் காயத்ரி மந்திரம்.",
+        "te": "ధైర్యం, ధర్మబలం మరియు దైవ అనుగ్రహం కోసం మంగళ భగవానుడిని (అంగారకుడు) ఆరాధించే గాయత్రీ మంత్రం.",
+        "kn": "ಧೈರ್ಯ, ಧರ್ಮಬಲ ಮತ್ತು ದೈವಿಕ ಕೃಪೆಗಾಗಿ ಮಂಗಳ ಭಗವಂತನನ್ನು (ಅಂಗಾರಕ) ಪ್ರಾರ್ಥಿಸುವ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "ധൈര്യത്തിനും ധാർമ്മിക ശക്തിക്കും ദൈവാനുഗ്രഹത്തിനുമായി മംഗളഭഗവാനെ (അംഗാരകൻ) ആരാധിക്കുന്ന ഗായത്രി മന്ത്രം.",
+        "or": "ଭଗବାନ ମଙ୍ଗଳ (ଅଙ୍ଗାରକ)ଙ୍କ କୃପା, ସାହସ ଓ ଧର୍ମଯୁକ୍ତ ଶକ୍ତି ପାଇଁ ପ୍ରସିଦ୍ଧ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "भगवान् मंगल (अंगारक) को कृपा, साहस र धर्मयुक्त शक्तिका लागि प्रसिद्ध गायत्री मन्त्र।",
+        "fr": "Un mantra Gayatri invoquant le Seigneur Mangala (Angaraka) pour le courage, la force juste et la grâce divine.",
+        "de": "Ein Gayatri-Mantra zur Anrufung von Gott Mangala (Angaraka) für Mut, rechtschaffene Stärke und göttliche Gnade.",
+        "es": "Un mantra Gayatri que invoca al Señor Mangala (Angaraka) para obtener valor, fuerza justa y gracia divina.",
+        "pt": "Um mantra Gayatri invocando o Senhor Mangala (Angaraka) para coragem, força justa e graça divina.",
+        "id": "Mantra Gayatri yang memohon kepada Dewa Mangala (Angaraka) untuk keberanian, kekuatan yang benar, dan rahmat ilahi.",
+        "th": "มนต์คายตรีบูชาพระอังคาร (อังคารกะ) เพื่อความกล้าหาญ พลังแห่งธรรม และพระเมตตา"
       },
       "meaning": {
         "hi": "हम भगवान अंगारक का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon Lord Angaraka. May He enlighten our intellect."
+        "en": "We meditate upon Lord Angaraka. May He enlighten our intellect.",
+        "sa": "वयं भगवन्तं अङ्गारकं ध्यायामः। सः अस्माकं बुद्धिं प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਭਗਵਾਨ ਅੰਗਾਰਕ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "અમે ભગવાન અંગારકનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "आम्ही भगवान अंगारकांचे ध्यान करतो. ते आमच्या बुद्धीला प्रेरित करोत.",
+        "bn": "আমরা ভগবান অঙ্গারকের ধ্যান করি। তিনি আমাদের বুদ্ধিকে প্রেরণা দান করুন।",
+        "as": "আমি ভগৱান অঙ্গাৰকৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক প্ৰেৰিত কৰক।",
+        "ta": "அங்காரக பகவானை நாம் தியானிக்கிறோம். அவர் நமது அறிவை ஒளிரச் செய்வாராக.",
+        "te": "అంగారక భగవానుడిని మేము ధ్యానిస్తున్నాము. ఆయన మా బుద్ధిని ప్రకాశింపజేయుగాక.",
+        "kn": "ನಾವು ಭಗವಾನ್ ಅಂಗಾರಕನನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಅವರು ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಪ್ರೇರೇಪಿಸಲಿ.",
+        "ml": "ഭഗവാൻ അംഗാരകനെ ഞങ്ങൾ ധ്യാനിക്കുന്നു. അവിടുന്ന് ഞങ്ങളുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ଭଗବାନ ଅଙ୍ଗାରକଙ୍କୁ ଧ୍ୟାନ କରୁଛୁ। ସେ ଆମର ବୁଦ୍ଧିକୁ ପ୍ରେରିତ କରନ୍ତୁ।",
+        "ne": "हामी भगवान् अंगारकको ध्यान गर्दछौँ। उहाँले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous méditons sur le Seigneur Angaraka. Puisse-t-il illuminer notre intellect.",
+        "de": "Wir meditieren über Gott Angaraka. Möge er unseren Intellekt erleuchten.",
+        "es": "Meditamos en el Señor Angaraka. Que Él ilumine nuestro intelecto.",
+        "pt": "Meditamos no Senhor Angaraka. Que Ele ilumine nosso intelecto.",
+        "id": "Kami bermeditasi kepada Dewa Angaraka. Semoga Dia menerangi akal budi kami.",
+        "th": "ข้าพเจ้าทั้งหลายขอภาวนาถึงพระอังคารกะ ขอพระองค์ทรงประทานแสงสว่างแห่งปัญญา"
       },
       "keywords": {
         "hi": [
@@ -37,6 +127,114 @@
           "bhauma",
           "nav",
           "graha"
+        ],
+        "sa": [
+          "मङ्गल गायत्री",
+          "अङ्गारकः",
+          "भौमः",
+          "नवग्रह"
+        ],
+        "pa": [
+          "ਮੰਗਲ ਗਾਇਤਰੀ",
+          "ਅੰਗਾਰਕ",
+          "ਭੌਮ",
+          "ਨਵਗ੍ਰਹਿ"
+        ],
+        "gu": [
+          "મંગળ ગાયત્રી",
+          "અંગારક",
+          "ભૌમ",
+          "નવગ્રહ"
+        ],
+        "mr": [
+          "मंगळ गायत्री",
+          "अंगारक",
+          "भौम",
+          "नवग्रह"
+        ],
+        "bn": [
+          "মঙ্গল গায়ত্রী",
+          "অঙ্গারক",
+          "ভৌম",
+          "নবগ্রহ"
+        ],
+        "as": [
+          "মঙ্গল গায়ত্ৰী",
+          "অঙ্গাৰক",
+          "ভৌম",
+          "নৱগ্ৰহ"
+        ],
+        "ta": [
+          "செவ்வாய் காயத்ரி",
+          "அங்காரகன்",
+          "பௌமன்",
+          "நவக்கிரகம்"
+        ],
+        "te": [
+          "మంగళ గాయత్రి",
+          "అంగారకుడు",
+          "భౌముడు",
+          "నవగ్రహాలు"
+        ],
+        "kn": [
+          "ಮಂಗಳ ಗಾಯತ್ರಿ",
+          "ಅಂಗಾರಕ",
+          "ಭೌಮ",
+          "ನವಗ್ರಹ"
+        ],
+        "ml": [
+          "മംഗള ഗായത്രി",
+          "അംഗാരകൻ",
+          "ഭൗമൻ",
+          "നവഗ്രഹം"
+        ],
+        "or": [
+          "ମଙ୍ଗଳ ଗାୟତ୍ରୀ",
+          "ଅଙ୍ଗାରକ",
+          "ଭୌମ",
+          "ନବଗ୍ରହ"
+        ],
+        "ne": [
+          "मंगल गायत्री",
+          "अंगारक",
+          "भौम",
+          "नवग्रह"
+        ],
+        "fr": [
+          "mangala gayatri",
+          "angaraka",
+          "bhauma",
+          "navagraha"
+        ],
+        "de": [
+          "mangala gayatri",
+          "angaraka",
+          "bhauma",
+          "navagraha"
+        ],
+        "es": [
+          "mangala gayatri",
+          "angaraka",
+          "bhauma",
+          "navagraha"
+        ],
+        "pt": [
+          "mangala gayatri",
+          "angaraka",
+          "bhauma",
+          "navagraha"
+        ],
+        "id": [
+          "mangala gayatri",
+          "angaraka",
+          "bhauma",
+          "nawagraha"
+        ],
+        "th": [
+          "พระอังคาร คายตรี",
+          "อังคารกะ",
+          "เภามะ",
+          "นวเคราะห์"
         ]
       },
       "audio": ""

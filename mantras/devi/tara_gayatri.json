@@ -4,26 +4,116 @@
   "category": "devi",
   "title": {
     "hi": "तारा गायत्री मंत्र",
-    "en": "Tara Gayatri Mantra"
+    "en": "Tara Gayatri Mantra",
+    "sa": "तारागायत्रीमन्त्रः",
+    "pa": "ਤਾਰਾ ਗਾਇਤਰੀ ਮੰਤਰ",
+    "gu": "તારા ગાયત્રી મંત્ર",
+    "mr": "तारा गायत्री मंत्र",
+    "bn": "তারা গায়ত্রী মন্ত্র",
+    "as": "তাৰা গায়ত্ৰী মন্ত্ৰ",
+    "ta": "தாரா காயத்ரி மந்திரம்",
+    "te": "తారా గాయత్రీ మంత్రం",
+    "kn": "ತಾರಾ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+    "ml": "താരാ ഗായത്രി മന്ത്രം",
+    "or": "ତାରା ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+    "ne": "तारा गायत्री मन्त्र",
+    "fr": "Mantra Tara Gayatri",
+    "de": "Tara-Gayatri-Mantra",
+    "es": "Mantra Tara Gayatri",
+    "pt": "Mantra Tara Gayatri",
+    "id": "Mantra Tara Gayatri",
+    "th": "มนต์พระแม่ตาราคายตรี"
   },
   "mantras": [
     {
       "id": "tara_gayatri",
       "title": {
         "hi": "तारा गायत्री मंत्र",
-        "en": "Tara Gayatri Mantra"
+        "en": "Tara Gayatri Mantra",
+        "sa": "तारागायत्रीमन्त्रः",
+        "pa": "ਤਾਰਾ ਗਾਇਤਰੀ ਮੰਤਰ",
+        "gu": "તારા ગાયત્રી મંત્ર",
+        "mr": "तारा गायत्री मंत्र",
+        "bn": "তারা গায়ত্রী মন্ত্র",
+        "as": "তাৰা গায়ত্ৰী মন্ত্ৰ",
+        "ta": "தாரா காயத்ரி மந்திரம்",
+        "te": "తారా గాయత్రీ మంత్రం",
+        "kn": "ತಾರಾ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+        "ml": "താരാ ഗായത്രി മന്ത്രം",
+        "or": "ତାରା ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+        "ne": "तारा गायत्री मन्त्र",
+        "fr": "Mantra Tara Gayatri",
+        "de": "Tara-Gayatri-Mantra",
+        "es": "Mantra Tara Gayatri",
+        "pt": "Mantra Tara Gayatri",
+        "id": "Mantra Tara Gayatri",
+        "th": "มนต์พระแม่ตาราคายตรี"
       },
       "mantra": {
         "hi": "ॐ तारायै विद्महे महोग्रायै धीमहि। तन्नो देवी प्रचोदयात्॥",
-        "en": "Om Tarayai Vidmahe Mahograyai Dhimahi Tanno Devi Prachodayat"
+        "en": "Om Tarayai Vidmahe Mahograyai Dhimahi Tanno Devi Prachodayat",
+        "sa": "ॐ तारायै विद्महे महोग्रायै धीमहि। तन्नो देवी प्रचोदयात्॥",
+        "pa": "ॐ ਤਾਰਾਯੈ ਵਿਦ੍ਮਹੇ ਮਹੋਗ੍ਰਾਯੈ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਦੇਵੀ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ તારાયૈ વિદ્મહે મહોગ્રાયૈ ધીમહિ। તન્નો દેવી પ્રચોદયાત્॥",
+        "mr": "ॐ तारायै विद्महे महोग्रायै धीमहि। तन्नो देवी प्रचोदयात्॥",
+        "bn": "ॐ তারাযৈ বিদ্মহে মহোগ্রাযৈ ধীমহি। তন্নো দেবী প্রচোদযাত্॥",
+        "as": "ॐ তাৰাযৈ ৱিদ্মহে মহোগ্ৰাযৈ ধীমহি। তন্নো দেৱী প্ৰচোদযাত্॥",
+        "ta": "ஓம் தாராயை வித்மஹே மஹோக்ராயை தீமஹி. தந்நோ தேவீ ப்ரசோதயாத்..",
+        "te": "ఓం తారాయై విద్మహే మహోగ్రాయై ధీమహి। తన్నో దేవీ ప్రచోదయాత్॥",
+        "kn": "ಓಂ ತಾರಾಯೈ ವಿದ್ಮಹೇ ಮಹೋಗ್ರಾಯೈ ಧೀಮಹಿ। ತನ್ನೋ ದೇವೀ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം താരായൈ വിദ്മഹേ മഹോഗ്രായൈ ധീമഹി। തന്നോ ദേവീ പ്രചോദയാത്॥",
+        "or": "ଓଁ ତାରାଯୈ ବିଦ୍ମହେ ମହୋଗ୍ରାଯୈ ଧୀମହି। ତନ୍ନୋ ଦେବୀ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ तारायै विद्महे महोग्रायै धीमहि। तन्नो देवी प्रचोदयात्॥",
+        "fr": "Om Tarayai Vidmahe Mahograyai Dhimahi Tanno Devi Prachodayat",
+        "de": "Om Tarayai Vidmahe Mahograyai Dhimahi Tanno Devi Prachodayat",
+        "es": "Om Tarayai Vidmahe Mahograyai Dhimahi Tanno Devi Prachodayat",
+        "pt": "Om Tarayai Vidmahe Mahograyai Dhimahi Tanno Devi Prachodayat",
+        "id": "Om Tarayai Vidmahe Mahograyai Dhimahi Tanno Devi Prachodayat",
+        "th": "Om Tarayai Vidmahe Mahograyai Dhimahi Tanno Devi Prachodayat"
       },
       "description": {
         "hi": "माता तारा का गायत्री मंत्र।",
-        "en": "Gayatri mantra of Mother Tara."
+        "en": "Gayatri mantra of Mother Tara.",
+        "sa": "मातुः तारायाः गायत्रीमन्त्रः।",
+        "pa": "ਮਾਤਾ ਤਾਰਾ ਦਾ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "માતા તારાનો ગાયત્રી મંત્ર.",
+        "mr": "माता ताराचा गायत्री मंत्र.",
+        "bn": "মাতা তারার গায়ত্রী মন্ত্র।",
+        "as": "মাতা তাৰাৰ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "அன்னை தாராவின் காயத்ரி மந்திரம்.",
+        "te": "తారా మాత గాయత్రీ మంత్రం.",
+        "kn": "ಮಾತೆ ತಾರಾಳ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "മാതാ താരയുടെ ഗായത്രി മന്ത്രം.",
+        "or": "ମାତା ତାରାଙ୍କ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "माता ताराको गायत्री मन्त्र।",
+        "fr": "Mantra Gayatri de la Mère Tara.",
+        "de": "Gayatri-Mantra der Mutter Tara.",
+        "es": "Mantra Gayatri de la Madre Tara.",
+        "pt": "Mantra Gayatri da Mãe Tara.",
+        "id": "Mantra Gayatri Dewi Tara.",
+        "th": "มนต์คายตรีของพระแม่ตารา"
       },
       "meaning": {
         "hi": "हम माता तारा को जानते हैं, उग्र देवी का ध्यान करते हैं, वह हमें प्रेरित करें।",
-        "en": "We know Mother Tara, meditate on the fierce Goddess, may she inspire us."
+        "en": "We know Mother Tara, meditate on the fierce Goddess, may she inspire us.",
+        "sa": "वयं मातरं तारां जानीमः, उग्रां देवीं ध्यायामः, सा नः प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਮਾਤਾ ਤਾਰਾ ਨੂੰ ਜਾਣਦੇ ਹਾਂ, ਉਗਰ ਦੇਵੀ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ, ਉਹ ਸਾਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "અમે માતા તારાને જાણીએ છીએ, ઉગ્ર દેવીનું ધ્યાન ધરીએ છીએ, તે અમને પ્રેરણા આપે.",
+        "mr": "आम्ही माता तारा हिला जाणतो, उग्र देवीचे ध्यान करतो, ती आम्हाला प्रेरित करो.",
+        "bn": "আমরা মাতা তারাকে জানি, উগ্র দেবীর ধ্যান করি, তিনি আমাদের প্রেরণা দিন।",
+        "as": "আমি মাতা তাৰাক জানো, উগ্ৰ দেৱীৰ ধ্যান কৰোঁ, তেওঁ আমাক প্ৰেৰণা দিয়ক।",
+        "ta": "அன்னை தாராவை நாம் அறிகிறோம், உக்கிர தேவியைத் தியானிக்கிறோம், அவர் நம்மை வழிநடத்தி ஊக்குவிப்பாராக.",
+        "te": "మేము తారా మాతను ఎరుగుదుము, ఉగ్ర దేవిని ధ్యానించుచున్నాము, ఆమె మమ్ము ప్రేరేపించుగాక.",
+        "kn": "ನಾವು ಮಾತೆ ತಾರಾಳನ್ನು ಅರಿಯುತ್ತೇವೆ, ಉಗ್ರ ದೇವಿಯನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ, ಆಕೆ ನಮ್ಮನ್ನು ಪ್ರೇರೇಪಿಸಲಿ.",
+        "ml": "ഞങ്ങൾ മാതാ താരയെ അറിയുന്നു, ഉഗ്രദേവിയെ ധ്യാനിക്കുന്നു, അവിടുന്ന് ഞങ്ങളെ പ്രചോദിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ମାତା ତାରାଙ୍କୁ ଜାଣୁ, ଉଗ୍ର ଦେବୀଙ୍କ ଧ୍ୟାନ କରୁ, ସେ ଆମକୁ ପ୍ରେରଣା ଦିଅନ୍ତୁ।",
+        "ne": "हामी माता तारालाई जान्दछौं, उग्र देवीको ध्यान गर्दछौं, उहाँले हामीलाई प्रेरित गरून्।",
+        "fr": "Nous connaissons la Mère Tara, nous méditons sur la Déesse ardente, puisse-t-elle nous inspirer.",
+        "de": "Wir erkennen Mutter Tara, wir meditieren über die ungestüme Göttin, möge sie uns erleuchten.",
+        "es": "Conocemos a la Madre Tara, meditamos en la Diosa feroz, que ella nos inspire.",
+        "pt": "Conhecemos a Mãe Tara, meditamos na Deusa feroz, que ela nos inspire.",
+        "id": "Kami mengenal Ibu Tara, bermeditasi pada Dewi yang penuh daya, semoga Beliau membimbing dan mengilhami kami.",
+        "th": "เราตระหนักรู้ในพระแม่ตาราและเพ่งสมาธิถึงพระเทวีผู้ทรงพลานุภาพ ขอพระองค์ทรงบันดาลปัญญาแก่เรา"
       },
       "keywords": {
         "hi": [
@@ -33,6 +123,96 @@
         "en": [
           "tara",
           "mahavidya"
+        ],
+        "sa": [
+          "तारा",
+          "महाविद्या",
+          "तारागायत्रीमन्त्रः"
+        ],
+        "pa": [
+          "ਤਾਰਾ",
+          "ਮਹਾਵਿਦਿਆ",
+          "ਤਾਰਾ ਗਾਇਤਰੀ"
+        ],
+        "gu": [
+          "તારા",
+          "મહાવિદ્યા",
+          "તારા ગાયત્રી"
+        ],
+        "mr": [
+          "तारा",
+          "महाविद्या",
+          "तारा गायत्री"
+        ],
+        "bn": [
+          "তারা",
+          "মহাবিদ্যা",
+          "তারা গায়ত্রী"
+        ],
+        "as": [
+          "তাৰা",
+          "মহাবিদ্যা",
+          "তাৰা গায়ত্ৰী"
+        ],
+        "ta": [
+          "தாரா",
+          "மகாவித்யா",
+          "தாரா காயத்ரி"
+        ],
+        "te": [
+          "తార",
+          "మహావిద్య",
+          "తారా గాయత్రి"
+        ],
+        "kn": [
+          "ತಾರಾ",
+          "ಮಹಾವಿದ್ಯಾ",
+          "ತಾರಾ ಗಾಯತ್ರಿ"
+        ],
+        "ml": [
+          "താര",
+          "മഹാവിദ്യ",
+          "താരാ ഗായത്രി"
+        ],
+        "or": [
+          "ତାରା",
+          "ମହାବିଦ୍ୟା",
+          "ତାରା ଗାୟତ୍ରୀ"
+        ],
+        "ne": [
+          "तारा",
+          "महाविद्या",
+          "तारा गायत्री"
+        ],
+        "fr": [
+          "tara",
+          "mahavidya",
+          "tara gayatri"
+        ],
+        "de": [
+          "tara",
+          "mahavidya",
+          "tara gayatri"
+        ],
+        "es": [
+          "tara",
+          "mahavidya",
+          "tara gayatri"
+        ],
+        "pt": [
+          "tara",
+          "mahavidya",
+          "tara gayatri"
+        ],
+        "id": [
+          "tara",
+          "mahavidya",
+          "tara gayatri"
+        ],
+        "th": [
+          "ตารา",
+          "มหาวิทยา",
+          "ตาราคายตรี"
         ]
       },
       "audio": ""

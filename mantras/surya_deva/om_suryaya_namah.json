@@ -4,26 +4,116 @@
   "category": "surya_deva",
   "title": {
     "hi": "ॐ सूर्याय नमः",
-    "en": "Om Suryaya Namah"
+    "en": "Om Suryaya Namah",
+    "sa": "ॐ सूर्याय नमः",
+    "pa": "ਓਮ ਸੂਰਿਆਯ ਨਮਹ",
+    "gu": "ૐ સૂર્યાય નમઃ",
+    "mr": "ॐ सूर्याय नमः",
+    "bn": "ওঁ সূর্যায় নমঃ",
+    "as": "ওঁ সূৰ্যায় নমঃ",
+    "ta": "ஓம் சூர்யாய நமஃ",
+    "te": "ఓం సూర్యాయ నమః",
+    "kn": "ಓಂ ಸೂರ್ಯಾಯ ನಮಃ",
+    "ml": "ഓം സൂര്യായ നമഃ",
+    "or": "ଓଁ ସୂର୍ଯ୍ୟାୟ ନମଃ",
+    "ne": "ॐ सूर्याय नमः",
+    "fr": "Om Suryaya Namah",
+    "de": "Om Suryaya Namah",
+    "es": "Om Suryaya Namah",
+    "pt": "Om Suryaya Namah",
+    "id": "Om Suryaya Namah",
+    "th": "โอม สูรยายะ นะมะห์"
   },
   "mantras": [
     {
       "id": "om_suryaya_namah",
       "title": {
         "hi": "ॐ सूर्याय नमः",
-        "en": "Om Suryaya Namah"
+        "en": "Om Suryaya Namah",
+        "sa": "ॐ सूर्याय नमः",
+        "pa": "ਓਮ ਸੂਰਿਆਯ ਨਮਹ",
+        "gu": "ૐ સૂર્યાય નમઃ",
+        "mr": "ॐ सूर्याय नमः",
+        "bn": "ওঁ সূর্যায় নমঃ",
+        "as": "ওঁ সূৰ্যায় নমঃ",
+        "ta": "ஓம் சூர்யாய நமஃ",
+        "te": "ఓం సూర్యాయ నమః",
+        "kn": "ಓಂ ಸೂರ್ಯಾಯ ನಮಃ",
+        "ml": "ഓം സൂര്യായ നമഃ",
+        "or": "ଓଁ ସୂର୍ଯ୍ୟାୟ ନମଃ",
+        "ne": "ॐ सूर्याय नमः",
+        "fr": "Om Suryaya Namah",
+        "de": "Om Suryaya Namah",
+        "es": "Om Suryaya Namah",
+        "pt": "Om Suryaya Namah",
+        "id": "Om Suryaya Namah",
+        "th": "โอม สูรยายะ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ सूर्याय नमः॥",
-        "en": "Om Suryaya Namaḥ."
+        "en": "Om Suryaya Namaḥ.",
+        "sa": "ॐ सूर्याय नमः॥",
+        "pa": "ॐ ਸੂਰ੍ਯਾਯ ਨਮਹ॥",
+        "gu": "ૐ સૂર્યાય નમઃ॥",
+        "mr": "ॐ सूर्याय नमः॥",
+        "bn": "ॐ সূর্যায নমঃ॥",
+        "as": "ॐ সূৰ্যায নমঃ॥",
+        "ta": "ஓம் ஸூர்யாய நமஃ..",
+        "te": "ఓం సూర్యాయ నమః॥",
+        "kn": "ಓಂ ಸೂರ್ಯಾಯ ನಮಃ॥",
+        "ml": "ഓം സൂര്യായ നമഃ॥",
+        "or": "ଓଁ ସୂର୍ଯାଯ ନମଃ॥",
+        "ne": "ॐ सूर्याय नमः॥",
+        "fr": "Om Suryaya Namaḥ.",
+        "de": "Om Suryaya Namaḥ.",
+        "es": "Om Suryaya Namaḥ.",
+        "pt": "Om Suryaya Namaḥ.",
+        "id": "Om Suryaya Namaḥ.",
+        "th": "Om Suryaya Namaḥ."
       },
       "description": {
         "hi": "भगवान सूर्य का सरल नाम मंत्र।",
-        "en": "A simple name mantra of Lord Surya."
+        "en": "A simple name mantra of Lord Surya.",
+        "sa": "भगवतः सूर्यस्य सरलः नाममन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਸੂਰਜ ਦਾ ਸਰਲ ਨਾਮ ਮੰਤਰ।",
+        "gu": "ભગવાન સૂર્યનો સરળ નામ મંત્ર.",
+        "mr": "भगवान सूर्याचा सोपा नाममंत्र.",
+        "bn": "ভগবান সূর্যের সরল নাম মন্ত্র।",
+        "as": "ভগৱান সূৰ্যৰ সৰল নাম মন্ত্ৰ।",
+        "ta": "சூரிய பகவானின் எளிய நாம மந்திரம்.",
+        "te": "సూర్య భగవానుని సరళమైన నామ మంత్రం.",
+        "kn": "ಭಗವಾನ್ ಸೂರ್ಯನ ಸರಳ ನಾಮಮಂತ್ರ.",
+        "ml": "സൂര്യഭഗവാന്റെ ലളിതമായ നാമമന്ത്രം.",
+        "or": "ଭଗବାନ ସୂର୍ଯ୍ୟଙ୍କର ସରଳ ନାମ ମନ୍ତ୍ର।",
+        "ne": "भगवान् सूर्यको सरल नाम मन्त्र।",
+        "fr": "Un mantra simple dédié au nom du Seigneur Surya.",
+        "de": "Ein einfaches Namen-Mantra von Gott Surya.",
+        "es": "Un mantra sencillo con el nombre del Señor Surya.",
+        "pt": "Um mantra simples com o nome do Senhor Surya.",
+        "id": "Mantra nama sederhana untuk memuja Dewa Surya.",
+        "th": "มนตรานามอันเรียบง่ายเพื่อบูชาพระอาทิตย์"
       },
       "meaning": {
         "hi": "भगवान सूर्य को नमस्कार।",
-        "en": "Salutations to Lord Surya."
+        "en": "Salutations to Lord Surya.",
+        "sa": "भगवते सूर्याय नमस्कारः।",
+        "pa": "ਭਗਵਾਨ ਸੂਰਜ ਨੂੰ ਨਮਸਕਾਰ।",
+        "gu": "ભગવાન સૂર્યને નમસ્કાર.",
+        "mr": "भगवान सूर्याला नमस्कार.",
+        "bn": "ভগবান সূর্যকে নমস্কার।",
+        "as": "ভগৱান সূৰ্যক নমস্কাৰ।",
+        "ta": "சூரிய பகவானுக்கு நமஸ்காரம்.",
+        "te": "సూర్య భగవానునికి నమస్కారము.",
+        "kn": "ಭಗವಾನ್ ಸೂರ್ಯನಿಗೆ ನಮಸ್ಕಾರ.",
+        "ml": "സൂര്യഭഗവാന് നമസ്കാരം.",
+        "or": "ଭଗବାନ ସୂର୍ଯ୍ୟଙ୍କୁ ନମସ୍କାର।",
+        "ne": "भगवान् सूर्यलाई नमस्कार।",
+        "fr": "Salutations au Seigneur Surya.",
+        "de": "Ehrerbietung an Gott Surya.",
+        "es": "Saludos al Señor Surya.",
+        "pt": "Saudações ao Senhor Surya.",
+        "id": "Sembah sujud kepada Dewa Surya.",
+        "th": "ขอนอบน้อมแด่พระอาทิตย์"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,96 @@
           "surya mantra",
           "surya nama japa",
           "om suryaya namah"
+        ],
+        "sa": [
+          "सूर्यमन्त्रः",
+          "सूर्यनामजपः",
+          "सूर्याय नमः"
+        ],
+        "pa": [
+          "ਸੂਰਜ ਮੰਤਰ",
+          "ਸੂਰਜ ਨਾਮ ਜਾਪ",
+          "ਸੂਰਿਆਯ ਨਮਹ"
+        ],
+        "gu": [
+          "સૂર્ય મંત્ર",
+          "સૂર્ય નામ જપ",
+          "સૂર્યાય નમઃ"
+        ],
+        "mr": [
+          "सूर्य मंत्र",
+          "सूर्य नामजप",
+          "सूर्याय नमः"
+        ],
+        "bn": [
+          "সূর্য মন্ত্র",
+          "সূর্য নাম জপ",
+          "সূর্যায় নমঃ"
+        ],
+        "as": [
+          "সূৰ্য মন্ত্ৰ",
+          "সূৰ্য নাম জপ",
+          "সূৰ্যায় নমঃ"
+        ],
+        "ta": [
+          "சூரிய மந்திரம்",
+          "சூரிய நாம ஜபம்",
+          "சூர்யாய நமஃ"
+        ],
+        "te": [
+          "సూర్య మంత్రం",
+          "సూర్య నామ జపం",
+          "సూర్యాయ నమః"
+        ],
+        "kn": [
+          "ಸೂರ್ಯ ಮಂತ್ರ",
+          "ಸೂರ್ಯ ನಾಮ ಜಪ",
+          "ಸೂರ್ಯಾಯ ನಮಃ"
+        ],
+        "ml": [
+          "സൂര്യ മന്ത്രം",
+          "സൂര്യ നാമ ജപം",
+          "സൂര്യായ നമഃ"
+        ],
+        "or": [
+          "ସୂର୍ଯ୍ୟ ମନ୍ତ୍ର",
+          "ସୂର୍ଯ୍ୟ ନାମ ଜପ",
+          "ସୂର୍ଯ୍ୟାୟ ନମଃ"
+        ],
+        "ne": [
+          "सूर्य मन्त्र",
+          "सूर्य नाम जप",
+          "सूर्याय नमः"
+        ],
+        "fr": [
+          "mantra de surya",
+          "surya nama japa",
+          "om suryaya namah"
+        ],
+        "de": [
+          "surya mantra",
+          "surya nama japa",
+          "om suryaya namah"
+        ],
+        "es": [
+          "mantra de surya",
+          "surya nama japa",
+          "om suryaya namah"
+        ],
+        "pt": [
+          "mantra de surya",
+          "surya nama japa",
+          "om suryaya namah"
+        ],
+        "id": [
+          "mantra surya",
+          "japa nama surya",
+          "om suryaya namah"
+        ],
+        "th": [
+          "มนตราพระอาทิตย์",
+          "สวดบูชาพระอาทิตย์",
+          "โอม สูรยายะ นะมะห์"
         ]
       },
       "audio": ""

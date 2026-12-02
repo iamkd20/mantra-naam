@@ -3,39 +3,119 @@
   "id": "bija_sachchidananda_brahma",
   "category": "brahma",
   "title": {
+    "en": "Bija Sachchidananda Brahma Mantra",
     "hi": "बीज सच्चिदानंद ब्रह्म मंत्र",
-    "en": "Bija Sachchidananda Brahma Mantra"
+    "sa": "बीजसच्चिदानन्दब्रह्ममन्त्रः",
+    "pa": "ਬੀਜ ਸੱਚਿਦਾਨੰਦ ਬ੍ਰਹਮ ਮੰਤਰ",
+    "gu": "બીજ સચ્ચિદાનંદ બ્રહ્મ મંત્ર",
+    "mr": "बीज सच्चिदानंद ब्रह्म मंत्र",
+    "bn": "বীজ সচ্চিদানন্দ ব্রহ্ম মন্ত্র",
+    "as": "বীজ সচ্চিদানন্দ ব্ৰহ্ম মন্ত্ৰ",
+    "ta": "பீஜ சச்சிதானந்த பிரம்ம மந்திரம்",
+    "te": "బీజ సచ్చిదానంద బ్రహ్మ మంత్రం",
+    "kn": "ಬೀಜ ಸಚ್ಚಿದಾನಂದ ಬ್ರಹ್ಮ ಮಂತ್ರ",
+    "ml": "ബീജ സച്ചിദാനന്ദ ബ്രഹ്മ മന്ത്രം",
+    "or": "ବୀଜ ସଚ୍ଚିଦାନନ୍ଦ ବ୍ରହ୍ମ ମନ୍ତ୍ର",
+    "ne": "बीज सच्चिदानन्द ब्रह्म मन्त्र",
+    "fr": "Mantra Bija Sachchidananda Brahma",
+    "de": "Bija-Sachchidananda-Brahma-Mantra",
+    "es": "Mantra Bija Sachchidananda Brahma",
+    "pt": "Mantra Bija Sachchidananda Brahma",
+    "id": "Mantra Bija Sachchidananda Brahma",
+    "th": "มนตราพีชะสัจจิดานันทะพรหม"
   },
   "mantras": [
     {
       "id": "bija_sachchidananda_brahma",
       "title": {
+        "en": "Bija Sachchidananda Brahma Mantra",
         "hi": "बीज सच्चिदानंद ब्रह्म मंत्र",
-        "en": "Bija Sachchidananda Brahma Mantra"
+        "sa": "बीजसच्चिदानन्दब्रह्ममन्त्रः",
+        "pa": "ਬੀਜ ਸੱਚਿਦਾਨੰਦ ਬ੍ਰਹਮ ਮੰਤਰ",
+        "gu": "બીજ સચ્ચિદાનંદ બ્રહ્મ મંત્ર",
+        "mr": "बीज सच्चिदानंद ब्रह्म मंत्र",
+        "bn": "বীজ সচ্চিদানন্দ ব্রহ্ম মন্ত্র",
+        "as": "বীজ সচ্চিদানন্দ ব্ৰহ্ম মন্ত্ৰ",
+        "ta": "பீஜ சச்சிதானந்த பிரம்ம மந்திரம்",
+        "te": "బీజ సచ్చిదానంద బ్రహ్మ మంత్రం",
+        "kn": "ಬೀಜ ಸಚ್ಚಿದಾನಂದ ಬ್ರಹ್ಮ ಮಂತ್ರ",
+        "ml": "ബീജ സച്ചിദാനന്ദ ബ്രഹ്മ മന്ത്രം",
+        "or": "ବୀଜ ସଚ୍ଚିଦାନନ୍ଦ ବ୍ରହ୍ମ ମନ୍ତ୍ର",
+        "ne": "बीज सच्चिदानन्द ब्रह्म मन्त्र",
+        "fr": "Mantra Bija Sachchidananda Brahma",
+        "de": "Bija-Sachchidananda-Brahma-Mantra",
+        "es": "Mantra Bija Sachchidananda Brahma",
+        "pt": "Mantra Bija Sachchidananda Brahma",
+        "id": "Mantra Bija Sachchidananda Brahma",
+        "th": "มนตราพีชะสัจจิดานันทะพรหม"
       },
       "mantra": {
         "hi": "ॐ ऐं ह्रीं श्रीं क्लीं सौह सच्चिद् एकं ब्रह्मे ॥",
-        "en": "Om Aim Hreem Shreem Kleem Sauh Sachchid Ekam Brahme."
+        "en": "Om Aim Hreem Shreem Kleem Sauh Sachchid Ekam Brahme.",
+        "sa": "ॐ ऐं ह्रीं श्रीं क्लीं सौह सच्चिद् एकं ब्रह्मे ॥",
+        "pa": "ॐ ਐਂ ਹ੍ਰੀਂ ਸ਼੍ਰੀਂ ਕ੍ਲੀਂ ਸੌਹ ਸਚ੍ਚਿਦ੍ ਏਕਂ ਬ੍ਰਹ੍ਮੇ ॥",
+        "gu": "ૐ ઐં હ્રીં શ્રીં ક્લીં સૌહ સચ્ચિદ્ એકં બ્રહ્મે ॥",
+        "mr": "ॐ ऐं ह्रीं श्रीं क्लीं सौह सच्चिद् एकं ब्रह्मे ॥",
+        "bn": "ॐ ঐং হ্রীং শ্রীং ক্লীং সৌহ সচ্চিদ্ একং ব্রহ্মে ॥",
+        "as": "ॐ ঐং হ্ৰীং শ্ৰীং ক্লীং সৌহ সচ্চিদ্ একং ব্ৰহ্মে ॥",
+        "ta": "ஓம் ஐம் ஹ்ரீம் ஶ்ரீம் க்லீம் ஸௌஹ ஸச்சித் ஏகம் ப்ரஹ்மே ..",
+        "te": "ఓం ఐం హ్రీం శ్రీం క్లీం సౌహ సచ్చిద్ ఏకం బ్రహ్మే ॥",
+        "kn": "ಓಂ ಐಂ ಹ್ರೀಂ ಶ್ರೀಂ ಕ್ಲೀಂ ಸೌಹ ಸಚ್ಚಿದ್ ಏಕಂ ಬ್ರಹ್ಮೇ ॥",
+        "ml": "ഓം ഐം ഹ്രീം ശ്രീം ക്ലീം സൌഹ സച്ചിദ് ഏകം ബ്രഹ്മേ ॥",
+        "or": "ଓଁ ଐଂ ହ୍ରୀଂ ଶ୍ରୀଂ କ୍ଲୀଂ ସୌହ ସଚ୍ଚିଦ୍ ଏକଂ ବ୍ରହ୍ମେ ॥",
+        "ne": "ॐ ऐं ह्रीं श्रीं क्लीं सौह सच्चिद् एकं ब्रह्मे ॥",
+        "fr": "Om Aim Hreem Shreem Kleem Sauh Sachchid Ekam Brahme.",
+        "de": "Om Aim Hreem Shreem Kleem Sauh Sachchid Ekam Brahme.",
+        "es": "Om Aim Hreem Shreem Kleem Sauh Sachchid Ekam Brahme.",
+        "pt": "Om Aim Hreem Shreem Kleem Sauh Sachchid Ekam Brahme.",
+        "id": "Om Aim Hreem Shreem Kleem Sauh Sachchid Ekam Brahme.",
+        "th": "Om Aim Hreem Shreem Kleem Sauh Sachchid Ekam Brahme."
       },
       "description": {
+        "en": "Infused with seed syllables (Aim, Hreem, Shreem, Kleem), this energetic Brahma mantra awakens knowledge, power, and supreme consciousness.",
         "hi": "बीज मंत्रों (ऐं, ह्रीं, श्रीं, क्लीं) से युक्त यह ब्रह्म मंत्र अत्यधिक ऊर्जावान है, जो ज्ञान, शक्ति, और सर्वोच्च चेतना को जाग्रत करता है।",
-        "en": "Infused with seed syllables (Aim, Hreem, Shreem, Kleem), this energetic Brahma mantra awakens knowledge, power, and supreme consciousness."
+        "sa": "बीजमन्त्रैः (ऐं, ह्रीं, श्रीं, क्लीं) युक्तः अयं ब्रह्ममन्त्रः अत्यन्तम् ऊर्जावान् अस्ति, यः ज्ञानं शक्तिं सर्वोच्चां चेतनां च जागर्ति।",
+        "pa": "ਬੀਜ ਮੰਤਰਾਂ (ਐਂ, ਹ੍ਰੀਂ, ਸ਼੍ਰੀਂ, ਕਲੀਂ) ਨਾਲ ਭਰਪੂਰ ਇਹ ਬ੍ਰਹਮ ਮੰਤਰ ਬਹੁਤ ਊਰਜਾਵਾਨ ਹੈ, ਜੋ ਗਿਆਨ, ਸ਼ਕਤੀ ਅਤੇ ਸਰਵਉੱਚ ਚੇਤਨਾ ਨੂੰ ਜਾਗ੍ਰਿਤ ਕਰਦਾ ਹੈ।",
+        "gu": "બીજ મંત્રો (ઐં, હ્રીં, શ્રીં, ક્લીં) થી યુક્ત આ બ્રહ્મ મંત્ર અત્યંત ઊર્જાવાન છે, જે જ્ઞાન, શક્તિ અને સર્વોચ્ચ ચેતનાને જાગ્રત કરે છે.",
+        "mr": "बीज मंत्रांनी (ऐं, ह्रीं, श्रीं, क्लीं) युक्त असलेला हा ब्रह्म मंत्र अत्यंत ऊर्जावान आहे, जो ज्ञान, शक्ती आणि सर्वोच्च चेतना जागृत करतो.",
+        "bn": "বীজ মন্ত্রে (ঐং, হ্রীং, শ্রীং, ক্লীং) সমৃদ্ধ এই ব্রহ্ম মন্ত্রটি অত্যন্ত শক্তিশালী, যা জ্ঞান, শক্তি এবং পরম চেতনাকে জাগ্রত করে।",
+        "as": "বীজ মন্ত্ৰেৰে (ঐং, হ্ৰীং, শ্ৰীং, ক্লীং) যুক্ত এই ব্ৰহ্ম মন্ত্ৰটো অত্যন্ত শক্তিশালী, যিয়ে জ্ঞান, শক্তি আৰু পৰম চেতনাক জাগ্ৰত কৰে।",
+        "ta": "பீஜ மந்திரங்கள் (ஐம், ஹ்ரீம், ஸ்ரீம், க்லீம்) நிறைந்த இந்த ஆற்றல்மிகு பிரம்ம மந்திரம், ஞானம், சக்தி மற்றும் பரம உணர்வை விழித்தெழச் செய்கிறது.",
+        "te": "బీజ మంత్రాలతో (ఐం, హ్రీం, శ్రీం, క్లీం) కూడిన ఈ శక్తివంతమైన బ్రహ్మ మంత్రం జ్ఞానం, శక్తి మరియు పరమ చైతన్యాన్ని జాగృతం చేస్తుంది.",
+        "kn": "ಬೀಜ ಮಂತ್ರಗಳಿಂದ (ಐಂ, ಹ್ರೀಂ, ಶ್ರೀಂ, ಕ್ಲೀಂ) ಕೂಡಿದ ಈ ಶಕ್ತಿಶಾಲಿ ಬ್ರಹ್ಮ ಮಂತ್ರವು ಜ್ಞಾನ, ಶಕ್ತಿ ಮತ್ತು ಪರಮ ಚೈತನ್ಯವನ್ನು ಜಾಗೃತಗೊಳಿಸುತ್ತದೆ.",
+        "ml": "ബീജമന്ത്രങ്ങൾ (ഐം, ഹ്രീം, ശ്രീം, ക്ലീം) ഉൾക്കൊള്ളുന്ന ഈ ഊർജ്ജസ്വലമായ ബ്രഹ്മമന്ത്രം ജ്ഞാനം, ശക്തി, പരമചൈതന്യം എന്നിവയെ ഉണർത്തുന്നു.",
+        "or": "ବୀଜ ମନ୍ତ୍ର (ଐଂ, ହ୍ରୀଂ, ଶ୍ରୀଂ, କ୍ଲୀଂ) ଯୁକ୍ତ ଏହି ବ୍ରହ୍ମ ମନ୍ତ୍ର ଅତ୍ୟନ୍ତ ଶକ୍ତିଶାଳୀ, ଯାହା ଜ୍ଞାନ, ଶକ୍ତି ଏବଂ ସର୍ବୋଚ୍ଚ ଚେତନାକୁ ଜାଗ୍ରତ କରେ।",
+        "ne": "बीज मन्त्रहरू (ऐं, ह्रीं, श्रीं, क्लीं) ले युक्त यो ब्रह्म मन्त्र अत्यन्त ऊर्जावान् छ, जसले ज्ञान, शक्ति र सर्वोच्च चेतनालाई जागृत गर्दछ।",
+        "fr": "Imprégné de syllabes germes (Aim, Hreem, Shreem, Kleem), ce mantra énergétique de Brahma éveille la connaissance, la puissance et la conscience suprême.",
+        "de": "Dieses kraftvolle Brahma-Mantra, durchdrungen von Keimsilben (Aim, Hreem, Shreem, Kleem), erweckt Erkenntnis, Kraft und höchstes Bewusstsein.",
+        "es": "Infundido con sílabas semilla (Aim, Hreem, Shreem, Kleem), este enérgico mantra de Brahma despierta el conocimiento, el poder y la conciencia suprema.",
+        "pt": "Infundido com sílabas-semente (Aim, Hreem, Shreem, Kleem), este energético mantra de Brahma desperta o conhecimento, o poder e a consciência suprema.",
+        "id": "Dipenuhi dengan suku kata benih (Aim, Hreem, Shreem, Kleem), mantra Brahma yang penuh energi ini membangkitkan pengetahuan, kekuatan, dan kesadaran tertinggi.",
+        "th": "มนตราแห่งพระพรหมอันทรงพลังที่ผสานพยางค์พีชะ (ไอม์, หรีม, ศรีม, กลีม) เพื่อปลุกปัญญา พลังอำนาจ และจิตสำนึกอันสูงสุด"
       },
       "meaning": {
+        "en": "Brahman is the one and only supreme and absolute consciousness (invoked with the power of Bija mantras).",
         "hi": "ब्रह्म ही एकमात्र सर्वोच्च और परम चेतना है। (बीज मंत्रों की शक्ति के साथ)",
-        "en": "Brahman is the one and only supreme and absolute consciousness (invoked with the power of Bija mantras)."
+        "sa": "ब्रह्म एव एकमात्रं सर्वोच्चं परमं च चैतन्यम् अस्ति (बीजमन्त्राणां शक्त्या सह आवाहितम्)।",
+        "pa": "ਬ੍ਰਹਮ ਹੀ ਇੱਕੋ-ਇੱਕ ਸਰਵਉੱਚ ਅਤੇ ਪਰਮ ਚੇਤਨਾ ਹੈ (ਬੀਜ ਮੰਤਰਾਂ ਦੀ ਸ਼ਕਤੀ ਨਾਲ)।",
+        "gu": "બ્રહ્મ જ એકમાત્ર સર્વોચ્ચ અને પરમ ચેતના છે (બીજ મંત્રોની શક્તિ સાથે).",
+        "mr": "ब्रह्म हीच एकमेव सर्वोच्च आणि परम चेतना आहे (बीज मंत्रांच्या शक्तीसह).",
+        "bn": "ব্রহ্মই একমাত্র সর্বোচ্চ এবং পরম চেতনা (বীজ মন্ত্রের শক্তিসহ)।",
+        "as": "ব্ৰহ্মই একমাত্ৰ সৰ্বোচ্চ আৰু পৰম চেতনা (বীজ মন্ত্ৰৰ শক্তিৰে)।",
+        "ta": "பிரம்மமே ஒரே உயர்ந்த மற்றும் பரம உணர்வாகும் (பீஜ மந்திரங்களின் ஆற்றலுடன் போற்றப்படுகிறது).",
+        "te": "బ్రహ్మమే ఏకైక సర్వోన్నత మరియు పరమ చైతన్యం (బీజ మంత్రాల శక్తితో ఆవాహన చేయబడినది).",
+        "kn": "ಬ್ರಹ್ಮವೇ ಏಕೈಕ ಸರ್ವೋಚ್ಚ ಮತ್ತು ಪರಮ ಚೈತನ್ಯವಾಗಿದೆ (ಬೀಜ ಮಂತ್ರಗಳ ಶಕ್ತಿಯೊಂದಿಗೆ).",
+        "ml": "ബ്രഹ്മം തന്നെയാണ് ഏകവും പരമവുമായ ചൈതന്യം (ബീജമന്ത്രങ്ങളുടെ ശക്തിയോടെ ആവാഹിക്കപ്പെടുന്നു).",
+        "or": "ବ୍ରହ୍ମ ହିଁ ଏକମାତ୍ର ସର୍ବୋଚ୍ଚ ଏବଂ ପରମ ଚେତନା ଅଟନ୍ତି (ବୀଜ ମନ୍ତ୍ରର ଶକ୍ତି ସହିତ)।",
+        "ne": "ब्रह्म नै एकमात्र सर्वोच्च र परम चेतना हुनुहुन्छ (बीज मन्त्रको शक्तिका साथ)।",
+        "fr": "Le Brahman est l’unique conscience suprême et absolue (invoquée avec la puissance des Bija mantras).",
+        "de": "Brahman ist das eine und einzige höchste und absolute Bewusstsein (angerufen mit der Kraft der Bija-Mantras).",
+        "es": "Brahman es la única conciencia suprema y absoluta (invocada con el poder de los mantras Bija).",
+        "pt": "Brahman é a única consciência suprema e absoluta (invocada com o poder dos mantras Bija).",
+        "id": "Brahman adalah satu-satunya kesadaran tertinggi dan mutlak (dipanggil dengan kekuatan mantra Bija).",
+        "th": "พรหมันคือหนึ่งเดียวแห่งจิตสำนึกสูงสุดและสัมบูรณ์ (อันเชิญด้วยพลังแห่งพีชะมนตรา)"
       },
       "keywords": {
-        "hi": [
-          "ऐं ह्रीं श्रीं",
-          "सच्चिद् एकं",
-          "बीज मंत्र",
-          "ब्रह्म",
-          "मंतर",
-          "मन्त्र",
-          "बरम्हा",
-          "ब्रम्हा"
-        ],
         "en": [
           "aim hreem shreem",
           "sachchid ekam",
@@ -54,6 +134,141 @@
           "brhma",
           "om vedatmane vidmahe",
           "gurur brahma"
+        ],
+        "hi": [
+          "ऐं ह्रीं श्रीं",
+          "सच्चिद् एकं",
+          "बीज मंत्र",
+          "ब्रह्म",
+          "मंतर",
+          "मन्त्र",
+          "बरम्हा",
+          "ब्रम्हा"
+        ],
+        "sa": [
+          "ऐं ह्रीं श्रीं",
+          "सच्चिद् एकम्",
+          "बीजमन्त्रः",
+          "ब्रह्म",
+          "मन्त्रः"
+        ],
+        "pa": [
+          "ਐਂ ਹ੍ਰੀਂ ਸ਼੍ਰੀਂ",
+          "ਸੱਚਿਦ ਏਕਮ੍",
+          "ਬੀਜ ਮੰਤਰ",
+          "ਬ੍ਰਹਮ",
+          "ਮੰਤਰ"
+        ],
+        "gu": [
+          "ઐં હ્રીં શ્રીં",
+          "સચ્ચિદ્ એકમ્",
+          "બીજ મંત્ર",
+          "બ્રહ્મ",
+          "મંત્ર"
+        ],
+        "mr": [
+          "ऐं ह्रीं श्रीं",
+          "सच्चिद् एकम्",
+          "बीज मंत्र",
+          "ब्रह्म",
+          "मंत्र"
+        ],
+        "bn": [
+          "ঐং হ্রীং শ্রীং",
+          "সচ্চিদ্ একম্",
+          "বীজ মন্ত্র",
+          "ব্রহ্ম",
+          "মন্ত্র"
+        ],
+        "as": [
+          "ঐং হ্ৰীং শ্ৰীং",
+          "সচ্চিদ্ একম্",
+          "বীজ মন্ত্ৰ",
+          "ব্ৰহ্ম",
+          "মন্ত্ৰ"
+        ],
+        "ta": [
+          "ஐம் ஹ்ரீம் ஸ்ரீம்",
+          "சச்சித் ஏகம்",
+          "பீஜ மந்திரம்",
+          "பிரம்மம்",
+          "மந்திரம்"
+        ],
+        "te": [
+          "ఐం హ్రీం శ్రీం",
+          "సచ్చిద్ ఏకం",
+          "బీజ మంత్రం",
+          "బ్రహ్మ",
+          "మంత్రం"
+        ],
+        "kn": [
+          "ಐಂ ಹ್ರೀಂ ಶ್ರೀಂ",
+          "ಸಚ್ಚಿದ್ ಏಕಂ",
+          "ಬೀಜ ಮಂತ್ರ",
+          "ಬ್ರಹ್ಮ",
+          "ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ഐം ഹ്രീം ശ്രീം",
+          "സച്ചിദ് ഏകം",
+          "ബീജമന്ത്രം",
+          "ബ്രഹ്മം",
+          "മന്ത്രം"
+        ],
+        "or": [
+          "ଐଂ ହ୍ରୀଂ ଶ୍ରୀଂ",
+          "ସଚ୍ଚିଦ୍ ଏକମ୍",
+          "ବୀଜ ମନ୍ତ୍ର",
+          "ବ୍ରହ୍ମ",
+          "ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "ऐं ह्रीं श्रीं",
+          "सच्चिद् एकम्",
+          "बीज मन्त्र",
+          "ब्रह्म",
+          "मन्त्र"
+        ],
+        "fr": [
+          "aim hreem shreem",
+          "sachchid ekam",
+          "bija mantra",
+          "brahma",
+          "mantra"
+        ],
+        "de": [
+          "aim hreem shreem",
+          "sachchid ekam",
+          "bija mantra",
+          "brahma",
+          "mantra"
+        ],
+        "es": [
+          "aim hreem shreem",
+          "sachchid ekam",
+          "bija mantra",
+          "brahma",
+          "mantra"
+        ],
+        "pt": [
+          "aim hreem shreem",
+          "sachchid ekam",
+          "bija mantra",
+          "brahma",
+          "mantra"
+        ],
+        "id": [
+          "aim hreem shreem",
+          "sachchid ekam",
+          "bija mantra",
+          "brahma",
+          "mantra"
+        ],
+        "th": [
+          "ไอม์ หรีม ศรีม",
+          "สัจจิท เอกัม",
+          "พีชะมนตรา",
+          "พรหม"
         ]
       },
       "audio": "bija_sachchidananda_brahma.mp3"

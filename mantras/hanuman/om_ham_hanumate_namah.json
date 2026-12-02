@@ -4,26 +4,116 @@
   "category": "hanuman",
   "title": {
     "hi": "ॐ हं हनुमते नमः",
-    "en": "Om Ham Hanumate Namah"
+    "en": "Om Ham Hanumate Namah",
+    "sa": "ॐ हं हनुमते नमः",
+    "pa": "ॐ ਹੰ ਹਨੁਮਤੇ ਨਮਹ",
+    "gu": "ૐ હં હનુમતે નમઃ",
+    "mr": "ॐ हं हनुमते नमः",
+    "bn": "ওম হং হনুমতে নমঃ",
+    "as": "ওম হং হনুমতে নমঃ",
+    "ta": "ஓம் ஹம் ஹனுமதே நமஃ",
+    "te": "ఓం హం హనుమతే నమః",
+    "kn": "ಓಂ ಹಂ ಹನುಮತೇ ನಮಃ",
+    "ml": "ഓം ഹം ഹനുമതേ നമഃ",
+    "or": "ଓଁ ହଂ ହନୁମତେ ନମଃ",
+    "ne": "ॐ हं हनुमते नमः",
+    "fr": "Om Ham Hanumate Namah",
+    "de": "Om Ham Hanumate Namah",
+    "es": "Om Ham Hanumate Namah",
+    "pt": "Om Ham Hanumate Namah",
+    "id": "Om Ham Hanumate Namah",
+    "th": "โอม ฮัม หะนุมะเต นะมะห์ (Om Ham Hanumate Namah)"
   },
   "mantras": [
     {
       "id": "om_ham_hanumate_namah",
       "title": {
         "hi": "ॐ हं हनुमते नमः",
-        "en": "Om Ham Hanumate Namah"
+        "en": "Om Ham Hanumate Namah",
+        "sa": "ॐ हं हनुमते नमः",
+        "pa": "ॐ ਹੰ ਹਨੁਮਤੇ ਨਮਹ",
+        "gu": "ૐ હં હનુમતે નમઃ",
+        "mr": "ॐ हं हनुमते नमः",
+        "bn": "ওম হং হনুমতে নমঃ",
+        "as": "ওম হং হনুমতে নমঃ",
+        "ta": "ஓம் ஹம் ஹனுமதே நமஃ",
+        "te": "ఓం హం హనుమతే నమః",
+        "kn": "ಓಂ ಹಂ ಹನುಮತೇ ನಮಃ",
+        "ml": "ഓം ഹം ഹനുമതേ നമഃ",
+        "or": "ଓଁ ହଂ ହନୁମତେ ନମଃ",
+        "ne": "ॐ हं हनुमते नमः",
+        "fr": "Om Ham Hanumate Namah",
+        "de": "Om Ham Hanumate Namah",
+        "es": "Om Ham Hanumate Namah",
+        "pt": "Om Ham Hanumate Namah",
+        "id": "Om Ham Hanumate Namah",
+        "th": "โอม ฮัม หะนุมะเต นะมะห์ (Om Ham Hanumate Namah)"
       },
       "mantra": {
         "hi": "ॐ हं हनुमते नमः॥",
-        "en": "Om Haṁ Hanumate Namaḥ."
+        "en": "Om Haṁ Hanumate Namaḥ.",
+        "sa": "ॐ हं हनुमते नमः॥",
+        "pa": "ॐ ਹਂ ਹਨੁਮਤੇ ਨਮਹ॥",
+        "gu": "ૐ હં હનુમતે નમઃ॥",
+        "mr": "ॐ हं हनुमते नमः॥",
+        "bn": "ॐ হং হনুমতে নমঃ॥",
+        "as": "ॐ হং হনুমতে নমঃ॥",
+        "ta": "ஓம் ஹம் ஹநுமதே நமஃ..",
+        "te": "ఓం హం హనుమతే నమః॥",
+        "kn": "ಓಂ ಹಂ ಹನುಮತೇ ನಮಃ॥",
+        "ml": "ഓം ഹം ഹനുമതേ നമഃ॥",
+        "or": "ଓଁ ହଂ ହନୁମତେ ନମଃ॥",
+        "ne": "ॐ हं हनुमते नमः॥",
+        "fr": "Om Haṁ Hanumate Namaḥ.",
+        "de": "Om Haṁ Hanumate Namaḥ.",
+        "es": "Om Haṁ Hanumate Namaḥ.",
+        "pt": "Om Haṁ Hanumate Namaḥ.",
+        "id": "Om Haṁ Hanumate Namaḥ.",
+        "th": "Om Haṁ Hanumate Namaḥ."
       },
       "description": {
         "hi": "भगवान हनुमान का प्रचलित संक्षिप्त बीज-जप।",
-        "en": "A commonly used concise bija japa for Lord Hanuman."
+        "en": "A commonly used concise bija japa for Lord Hanuman.",
+        "sa": "भगवतः हनुमतः प्रचलितः संक्षिप्तः बीजजपः।",
+        "pa": "ਭਗਵਾਨ ਹਨੂੰਮਾਨ ਦਾ ਪ੍ਰਚਲਿਤ ਸੰਖੇਪ ਬੀਜ-ਜਪ।",
+        "gu": "ભગવાન હનુમાનનો પ્રચલિત સંક્ષિપ્ત બીજ-જપ.",
+        "mr": "भगवान हनुमानांचा प्रचलित संक्षिप्त बीज-जप.",
+        "bn": "ভগবান হনুমানের প্রচলিত সংক্ষিপ্ত বীজ-জপ।",
+        "as": "ভগৱান হনুমানৰ প্ৰচলিত চমু বীজ-জপ।",
+        "ta": "பகவான் ஹனுமானுக்காகப் பரவலாக உச்சரிக்கப்படும் சுருக்கமான பீஜ ஜபம்.",
+        "te": "భగవాన్ హనుమంతుని కోసం సాధారణంగా చేసే సంక్షిప్త బీజ జపం.",
+        "kn": "ಭಗವಾನ್ ಹನುಮಂತನಿಗಾಗಿ ಸಾಮಾನ್ಯವಾಗಿ ಬಳಸುವ ಸಂಕ್ಷಿಪ್ತ ಬೀಜ ಜಪ.",
+        "ml": "ഭഗവാൻ ഹനുമാനുവേണ്ടി പൊതുവായി ചൊല്ലുന്ന ഹ്രസ്വമായ ബീജ ജപം.",
+        "or": "ଭଗବାନ ହନୁମାନଙ୍କ ପ୍ରଚଳିତ ସଂକ୍ଷିପ୍ତ ବୀଜ-ଜପ।",
+        "ne": "भगवान् हनुमान्‌को प्रचलित संक्षिप्त बीज-जप।",
+        "fr": "Un bref japa bija couramment pratiqué pour le Seigneur Hanuman.",
+        "de": "Ein häufig verwendetes kurzes Bija-Japa für Herrn Hanuman.",
+        "es": "Un breve japa bija comúnmente utilizado para el Señor Hanuman.",
+        "pt": "Um japa bija conciso comumente usado para o Senhor Hanuman.",
+        "id": "Japa bija ringkas yang umum dilantunkan untuk Dewa Hanuman.",
+        "th": "บทภาวนาพีชะมนต์แบบย่อที่นิยมสวดเพื่อบูชาองค์พระหนุมาน"
       },
       "meaning": {
         "hi": "भगवान हनुमान को नमस्कार।",
-        "en": "Salutations to Lord Hanuman."
+        "en": "Salutations to Lord Hanuman.",
+        "sa": "भगवते हनुमते नमः।",
+        "pa": "ਭਗਵਾਨ ਹਨੂੰਮਾਨ ਨੂੰ ਨਮਸਕਾਰ।",
+        "gu": "ભગવાન હનુમાનને નમસ્કાર.",
+        "mr": "भगवान हनुमानांना नमस्कार.",
+        "bn": "ভগবান হনুমানকে নমস্কার।",
+        "as": "ভগৱান হনুমানক নমস্কাৰ।",
+        "ta": "பகவான் ஹனுமானுக்கு வணக்கங்கள்.",
+        "te": "భగవాన్ హనుమంతునికి నమస్కారాలు.",
+        "kn": "ಭಗವಾನ್ ಹನುಮಂತನಿಗೆ ನಮಸ್ಕಾರಗಳು.",
+        "ml": "ഭഗവാൻ ഹനുമാന് പ്രണാമം.",
+        "or": "ଭଗବାନ ହନୁମାନଙ୍କୁ ନମସ୍କାର।",
+        "ne": "भगवान् हनुमान्‌लाई नमस्कार।",
+        "fr": "Salutations au Seigneur Hanuman.",
+        "de": "Ehrerbietung an Herrn Hanuman.",
+        "es": "Saludos al Señor Hanuman.",
+        "pt": "Saudações ao Senhor Hanuman.",
+        "id": "Salam hormat kepada Dewa Hanuman.",
+        "th": "ขอนอบน้อมแด่องค์พระหนุมาน"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,96 @@
           "ham hanumate",
           "hanuman bija mantra",
           "hanuman japa"
+        ],
+        "sa": [
+          "हं हनुमते",
+          "हनुमान् बीजमन्त्रः",
+          "हनुमज्जपः"
+        ],
+        "pa": [
+          "ਹੰ ਹਨੁਮਤੇ",
+          "ਹਨੂੰਮਾਨ ਬੀਜ ਮੰਤਰ",
+          "ਹਨੂੰਮਾਨ ਜਪ"
+        ],
+        "gu": [
+          "હં હનુમતે",
+          "હનુમાન બીજ મંત્ર",
+          "હનુમાન જપ"
+        ],
+        "mr": [
+          "हं हनुमते",
+          "हनुमान बीज मंत्र",
+          "हनुमान जप"
+        ],
+        "bn": [
+          "হং হনুমতে",
+          "হনুমান বীজ মন্ত্র",
+          "হনুমান জপ"
+        ],
+        "as": [
+          "হং হনুমতে",
+          "হনুমান বীজ মন্ত্ৰ",
+          "হনুমান জপ"
+        ],
+        "ta": [
+          "ஹம் ஹனுமதே",
+          "ஹனுமான் பீஜ மந்திரம்",
+          "ஹனுமான் ஜபம்"
+        ],
+        "te": [
+          "హం హనుమతే",
+          "హనుమాన్ బీజ మంత్రం",
+          "హనుమాన్ జపం"
+        ],
+        "kn": [
+          "ಹಂ ಹನುಮತೇ",
+          "ಹನುಮಾನ್ ಬೀಜ ಮಂತ್ರ",
+          "ಹನುಮಾನ್ ಜಪ"
+        ],
+        "ml": [
+          "ഹം ഹനുമതേ",
+          "ഹനുമാൻ ബീജ മന്ത്രം",
+          "ഹനുമാൻ ജപം"
+        ],
+        "or": [
+          "ହଂ ହନୁମତେ",
+          "ହନୁମାନ ବୀଜ ମନ୍ତ୍ର",
+          "ହନୁମାନ ଜପ"
+        ],
+        "ne": [
+          "हं हनुमते",
+          "हनुमान् बीज मन्त्र",
+          "हनुमान् जप"
+        ],
+        "fr": [
+          "ham hanumate",
+          "mantra bija hanuman",
+          "hanuman japa"
+        ],
+        "de": [
+          "ham hanumate",
+          "hanuman bija mantra",
+          "hanuman japa"
+        ],
+        "es": [
+          "ham hanumate",
+          "mantra bija hanuman",
+          "hanuman japa"
+        ],
+        "pt": [
+          "ham hanumate",
+          "mantra bija hanuman",
+          "hanuman japa"
+        ],
+        "id": [
+          "ham hanumate",
+          "mantra bija hanuman",
+          "hanuman japa"
+        ],
+        "th": [
+          "ฮัม หะนุมะเต",
+          "หนุมานพีชะมนต์",
+          "ภาวนาหนุมาน"
         ]
       },
       "audio": ""

@@ -4,26 +4,116 @@
   "category": "ganesh",
   "title": {
     "hi": "गणेश गायत्री",
-    "en": "Ganesha Gayatri"
+    "en": "Ganesha Gayatri",
+    "sa": "गणेशगायत्री",
+    "pa": "ਗਣੇਸ਼ ਗਾਇਤਰੀ",
+    "gu": "ગણેશ ગાયત્રી",
+    "mr": "गणेश गायत्री",
+    "bn": "গণেশ গায়ত্রী",
+    "as": "গণেশ গায়ত্ৰী",
+    "ta": "கணேச காயத்ரி",
+    "te": "గణేశ గాయత్రి",
+    "kn": "ಗಣೇಶ ಗಾಯತ್ರಿ",
+    "ml": "ഗണേശ ഗായത്രി",
+    "or": "ଗଣେଶ ଗାୟତ୍ରୀ",
+    "ne": "गणेश गायत्री",
+    "fr": "Ganesha Gayatri",
+    "de": "Ganesha-Gayatri",
+    "es": "Ganesha Gayatri",
+    "pt": "Ganesha Gayatri",
+    "id": "Ganesha Gayatri",
+    "th": "คเณศคายตรี"
   },
   "mantras": [
     {
       "id": "ganesha_gayatri",
       "title": {
         "hi": "गणेश गायत्री",
-        "en": "Ganesha Gayatri"
+        "en": "Ganesha Gayatri",
+        "sa": "गणेशगायत्री",
+        "pa": "ਗਣੇਸ਼ ਗਾਇਤਰੀ",
+        "gu": "ગણેશ ગાયત્રી",
+        "mr": "गणेश गायत्री",
+        "bn": "গণেশ গায়ত্রী",
+        "as": "গণেশ গায়ত্ৰী",
+        "ta": "கணேச காயத்ரி",
+        "te": "గణేశ గాయత్రి",
+        "kn": "ಗಣೇಶ ಗಾಯತ್ರಿ",
+        "ml": "ഗണേശ ഗായത്രി",
+        "or": "ଗଣେଶ ଗାୟତ୍ରୀ",
+        "ne": "गणेश गायत्री",
+        "fr": "Ganesha Gayatri",
+        "de": "Ganesha-Gayatri",
+        "es": "Ganesha Gayatri",
+        "pt": "Ganesha Gayatri",
+        "id": "Ganesha Gayatri",
+        "th": "คเณศคายตรี"
       },
       "mantra": {
         "hi": "ॐ एकदन्ताय विद्महे वक्रतुण्डाय धीमहि। तन्नो दन्तिः प्रचोदयात्॥",
-        "en": "Om Ekadantāya Vidmahe Vakratuṇḍāya Dhīmahi Tanno Dantiḥ Pracodayāt"
+        "en": "Om Ekadantāya Vidmahe Vakratuṇḍāya Dhīmahi Tanno Dantiḥ Pracodayāt",
+        "sa": "ॐ एकदन्ताय विद्महे वक्रतुण्डाय धीमहि। तन्नो दन्तिः प्रचोदयात्॥",
+        "pa": "ॐ ਏਕਦਨ੍ਤਾਯ ਵਿਦ੍ਮਹੇ ਵਕ੍ਰਤੁਣ੍ਡਾਯ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਦਨ੍ਤਿਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ એકદન્તાય વિદ્મહે વક્રતુણ્ડાય ધીમહિ। તન્નો દન્તિઃ પ્રચોદયાત્॥",
+        "mr": "ॐ एकदन्ताय विद्महे वक्रतुण्डाय धीमहि। तन्नो दन्तिः प्रचोदयात्॥",
+        "bn": "ॐ একদন্তায বিদ্মহে বক্রতুণ্ডায ধীমহি। তন্নো দন্তিঃ প্রচোদযাত্॥",
+        "as": "ॐ একদন্তায ৱিদ্মহে ৱক্ৰতুণ্ডায ধীমহি। তন্নো দন্তিঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் ஏகதந்தாய வித்மஹே வக்ரதுண்டாய தீமஹி. தந்நோ தந்திஃ ப்ரசோதயாத்..",
+        "te": "ఓం ఏకదన్తాయ విద్మహే వక్రతుణ్డాయ ధీమహి। తన్నో దన్తిః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಏಕದನ್ತಾಯ ವಿದ್ಮಹೇ ವಕ್ರತುಣ್ಡಾಯ ಧೀಮಹಿ। ತನ್ನೋ ದನ್ತಿಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം ഏകദന്തായ വിദ്മഹേ വക്രതുണ്ഡായ ധീമഹി। തന്നോ ദന്തിഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ ଏକଦନ୍ତାଯ ବିଦ୍ମହେ ବକ୍ରତୁଣ୍ଡାଯ ଧୀମହି। ତନ୍ନୋ ଦନ୍ତିଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ एकदन्ताय विद्महे वक्रतुण्डाय धीमहि। तन्नो दन्तिः प्रचोदयात्॥",
+        "fr": "Om Ekadantāya Vidmahe Vakratuṇḍāya Dhīmahi Tanno Dantiḥ Pracodayāt",
+        "de": "Om Ekadantāya Vidmahe Vakratuṇḍāya Dhīmahi Tanno Dantiḥ Pracodayāt",
+        "es": "Om Ekadantāya Vidmahe Vakratuṇḍāya Dhīmahi Tanno Dantiḥ Pracodayāt",
+        "pt": "Om Ekadantāya Vidmahe Vakratuṇḍāya Dhīmahi Tanno Dantiḥ Pracodayāt",
+        "id": "Om Ekadantāya Vidmahe Vakratuṇḍāya Dhīmahi Tanno Dantiḥ Pracodayāt",
+        "th": "Om Ekadantāya Vidmahe Vakratuṇḍāya Dhīmahi Tanno Dantiḥ Pracodayāt"
       },
       "description": {
         "hi": "भगवान गणेश की कृपा, बुद्धि एवं विघ्नों की निवृत्ति हेतु प्रसिद्ध गायत्री मंत्र।",
-        "en": "A revered Gayatri mantra invoking Lord Ganesha for wisdom and removal of obstacles."
+        "en": "A revered Gayatri mantra invoking Lord Ganesha for wisdom and removal of obstacles.",
+        "sa": "भगवतः गणेशस्य कृपा-बुद्धि-विघ्ननिवृत्तये प्रसिद्धः गायत्रीमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਗਣੇਸ਼ ਦੀ ਕਿਰਪਾ, ਬੁੱਧੀ ਅਤੇ ਵਿਘਨਾਂ ਦੀ ਨਿਵਿਰਤੀ ਲਈ ਪ੍ਰਸਿੱਧ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "ભગવાન ગણેશની કૃપા, બુદ્ધિ અને વિઘ્નોની નિવૃત્તિ માટે પ્રસિદ્ધ ગાયત્રી મંત્ર.",
+        "mr": "भगवान गणेशाची कृपा, बुद्धी आणि विघ्नांच्या निवारणासाठी प्रसिद्ध गायत्री मंत्र.",
+        "bn": "ভগবান গণেশের কৃপা, বুদ্ধি ও বিঘ্ন নিবারণের জন্য প্রসিদ্ধ গায়ত্রী মন্ত্র।",
+        "as": "ভগৱান গণেশৰ কৃপা, বুদ্ধি আৰু বিঘ্ন নিবাৰণৰ বাবে প্ৰসিদ্ধ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "விநாயகப் பெருமானின் அருள், அறிவு மற்றும் தடைகள் நீங்குவதற்காகப் போற்றப்படும் புகழ்பெற்ற காயத்ரி மந்திரம்.",
+        "te": "గణేశుని కృప, బుద్ధి మరియు విఘ్న నివారణ కోసం పఠించే ప్రసిద్ధ గాయత్రీ మంత్రం.",
+        "kn": "ಭಗವಾನ್ ಗಣೇಶನ ಕೃಪೆ, ಬುದ್ಧಿ ಮತ್ತು ವಿಘ್ನ ನಿವಾರಣೆಗಾಗಿ ಪಠಿಸುವ ಪ್ರಸಿದ್ಧ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "ഗണപതി ഭഗവാന്റെ കൃപ, ബുദ്ധി, വിഘ്ന നിവാരണം എന്നിവയ്ക്കായി ജപിക്കുന്ന പ്രസിദ്ധമായ ഗായത്രി മന്ത്രം.",
+        "or": "ଭଗବାନ ଗଣେଶଙ୍କ କୃପା, ବୁଦ୍ଧି ଏବଂ ବିଘ୍ନ ନିବାରଣ ପାଇଁ ପ୍ରସିଦ୍ଧ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "भगवान् गणेशको कृपा, बुद्धि र विघ्न निवारणका लागि प्रसिद्ध गायत्री मन्त्र।",
+        "fr": "Un mantra Gayatri vénéré invoquant le Seigneur Ganesh pour la sagesse et la suppression des obstacles.",
+        "de": "Ein verehrtes Gayatri-Mantra zur Anrufung von Herrn Ganesha für Weisheit und die Beseitigung von Hindernissen.",
+        "es": "Un venerado mantra Gayatri que invoca al Señor Ganesha para obtener sabiduría y eliminar obstáculos.",
+        "pt": "Um reverenciado mantra Gayatri que invoca o Senhor Ganesha por sabedoria e remoção de obstáculos.",
+        "id": "Mantra Gayatri yang dimuliakan untuk memohon kebijaksanaan dan penyingkiran rintangan dari Dewa Ganesha.",
+        "th": "มนต์คายตรีอันศักดิ์สิทธิ์เพื่ออัญเชิญพระเมตตา ปัญญา และการขจัดอุปสรรคจากพระพิฆเนศ"
       },
       "meaning": {
         "hi": "हम एकदन्त भगवान गणेश का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon Lord Ekadanta. May He enlighten our intellect."
+        "en": "We meditate upon Lord Ekadanta. May He enlighten our intellect.",
+        "sa": "वयं एकदन्तं भगवन्तं गणेशं ध्यामः। सः अस्माकं बुद्धिं प्रेरयेत्।",
+        "pa": "ਅਸੀਂ ਏਕਦੰਤ ਭਗਵਾਨ ਗਣੇਸ਼ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "અમે એકદંત ભગવાન ગણેશનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "आम्ही एकदंत भगवान गणेशाचे ध्यान करतो. ते आमच्या बुद्धीला प्रेरित करोत.",
+        "bn": "আমরা একদন্ত ভগবান গণেশের ধ্যান করি। তিনি আমাদের বুদ্ধিকে উদ্ভাসিত করুন।",
+        "as": "আমি একদন্ত ভগৱান গণেশৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক প্ৰেৰণা দিয়ক।",
+        "ta": "ஏகதந்தனாகிய விநாயகரை நாம் தியானிக்கிறோம். அவர் நமது அறிவைப் பிரகாசிக்கச் செய்வாராக.",
+        "te": "ఏకదంతుడైన గణేశుడిని మేము ధ్యానిస్తున్నాము. ఆయన మా బుద్ధిని ప్రకాశింపజేయుగాక.",
+        "kn": "ಏಕದಂತನಾದ ಭಗವಾನ್ ಗಣೇಶನನ್ನು ನಾವು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಆತ ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಬೆಳಗಿಸಲಿ.",
+        "ml": "ഏകദന്തനായ ഗണപതിയെ ഞങ്ങൾ ധ്യാനിക്കുന്നു. അവിടുന്ന് ഞങ്ങളുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ଏକଦନ୍ତ ଭଗବାନ ଗଣେଶଙ୍କ ଧ୍ୟାନ କରୁ। ସେ ଆମ ବୁଦ୍ଧିକୁ ପ୍ରେରିତ କରନ୍ତୁ।",
+        "ne": "हामी एकदन्त भगवान् गणेशको ध्यान गर्दछौं। उहाँले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous méditons sur le Seigneur Ekadanta. Puisse-t-il illuminer notre intellect.",
+        "de": "Wir meditieren über den Herrn Ekadanta. Möge er unseren Verstand erleuchten.",
+        "es": "Meditamos en el Señor Ekadanta. Que Él ilumine nuestro intelecto.",
+        "pt": "Meditamos no Senhor Ekadanta. Que Ele ilumine o nosso intelecto.",
+        "id": "Kami bermeditasi pada Dewa Ekadanta. Semoga Beliau menerangi kecerdasan budi kami.",
+        "th": "เราเพ่งสมาธิถึงองค์พระเอกทันตะ ขอพระองค์ทรงบันดาลแสงสว่างแห่งปัญญาแก่เรา"
       },
       "keywords": {
         "hi": [
@@ -48,6 +138,132 @@
           "ganeshji",
           "vakartunda",
           "vakra tunda"
+        ],
+        "sa": [
+          "गणेशगायत्री",
+          "एकदन्तः",
+          "वक्रतुण्डः",
+          "गणेशः",
+          "गणपतिः"
+        ],
+        "pa": [
+          "ਗਣੇਸ਼ ਗਾਇਤਰੀ",
+          "ਏਕਦੰਤ",
+          "ਵਕਰਤੁੰਡ",
+          "ਗਣੇਸ਼",
+          "ਗਣਪਤੀ"
+        ],
+        "gu": [
+          "ગણેશ ગાયત્રી",
+          "એકદંત",
+          "વક્રતુંડ",
+          "ગણેશ",
+          "ગણપતિ"
+        ],
+        "mr": [
+          "गणेश गायत्री",
+          "एकदंत",
+          "वक्रतुंड",
+          "गणेश",
+          "गणपती"
+        ],
+        "bn": [
+          "গণেশ গায়ত্রী",
+          "একদন্ত",
+          "বক্রতুণ্ড",
+          "গণেশ",
+          "গণপতি"
+        ],
+        "as": [
+          "গণেশ গায়ত্ৰী",
+          "একদন্ত",
+          "বক্ৰতুণ্ড",
+          "গণেশ",
+          "গণপতি"
+        ],
+        "ta": [
+          "கணேச காயத்ரி",
+          "ஏகதந்தன்",
+          "வக்ரதுண்டன்",
+          "விநாயகர்",
+          "கணபதி"
+        ],
+        "te": [
+          "గణేశ గాయత్రి",
+          "ఏకదంతుడు",
+          "వక్రతుండుడు",
+          "గణేశుడు",
+          "గణపతి"
+        ],
+        "kn": [
+          "ಗಣೇಶ ಗಾಯತ್ರಿ",
+          "ಏಕದಂತ",
+          "ವಕ್ರತುಂಡ",
+          "ಗಣೇಶ",
+          "ಗಣಪತಿ"
+        ],
+        "ml": [
+          "ഗണേശ ഗായത്രി",
+          "ഏകദന്തൻ",
+          "വക്രതുണ്ഡൻ",
+          "ഗണേശൻ",
+          "ഗണപതി"
+        ],
+        "or": [
+          "ଗଣେଶ ଗାୟତ୍ରୀ",
+          "ଏକଦନ୍ତ",
+          "ବକ୍ରତୁଣ୍ଡ",
+          "ଗଣେଶ",
+          "ଗଣପତି"
+        ],
+        "ne": [
+          "गणेश गायत्री",
+          "एकदन्त",
+          "वक्रतुण्ड",
+          "गणेश",
+          "गणपति"
+        ],
+        "fr": [
+          "ganesha gayatri",
+          "ekadanta",
+          "vakratunda",
+          "ganesh",
+          "ganapati"
+        ],
+        "de": [
+          "ganesha gayatri",
+          "ekadanta",
+          "vakratunda",
+          "ganesha",
+          "ganapati"
+        ],
+        "es": [
+          "ganesha gayatri",
+          "ekadanta",
+          "vakratunda",
+          "ganesha",
+          "ganapati"
+        ],
+        "pt": [
+          "ganesha gayatri",
+          "ekadanta",
+          "vakratunda",
+          "ganesha",
+          "ganapati"
+        ],
+        "id": [
+          "ganesha gayatri",
+          "ekadanta",
+          "vakratunda",
+          "ganesha",
+          "ganapati"
+        ],
+        "th": [
+          "คเณศคายตรี",
+          "เอกทันตะ",
+          "วักรตุณฑะ",
+          "พระพิฆเนศ",
+          "คณปติ"
         ]
       },
       "audio": ""

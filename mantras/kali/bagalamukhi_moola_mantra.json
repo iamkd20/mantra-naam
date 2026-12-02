@@ -4,26 +4,116 @@
   "category": "kali",
   "title": {
     "hi": "बगलामुखी मूल मंत्र",
-    "en": "Bagalamukhi Moola Mantra"
+    "en": "Bagalamukhi Moola Mantra",
+    "sa": "बगलामुखी मूलमन्त्रः",
+    "pa": "ਬਗਲਾਮੁਖੀ ਮੂਲ ਮੰਤਰ",
+    "gu": "બગલામુખી મૂળ મંત્ર",
+    "mr": "बगलामुखी मूळ मंत्र",
+    "bn": "বগলামুখী মূল মন্ত্র",
+    "as": "বগলামুখী মূল মন্ত্ৰ",
+    "ta": "பகளாமுகி மூல மந்திரம்",
+    "te": "బగళాముఖి మూల మంత్రం",
+    "kn": "ಬಗಳಾಮುಖಿ ಮೂಲ ಮಂತ್ರ",
+    "ml": "ബഗളാമുഖി മൂല മന്ത്രം",
+    "or": "ବଗଳାମୁଖୀ ମୂଳ ମନ୍ତ୍ର",
+    "ne": "बगलामुखी मूल मन्त्र",
+    "fr": "Mantra Moola de Bagalamukhi",
+    "de": "Bagalamukhi-Moola-Mantra",
+    "es": "Mantra Moola de Bagalamukhi",
+    "pt": "Mantra Moola de Bagalamukhi",
+    "id": "Mantra Moola Bagalamukhi",
+    "th": "มูลมนต์พระแม่พคลามุขี (Bagalamukhi Moola Mantra)"
   },
   "mantras": [
     {
       "id": "bagalamukhi_moola_mantra",
       "title": {
         "hi": "बगलामुखी मूल मंत्र",
-        "en": "Bagalamukhi Moola Mantra"
+        "en": "Bagalamukhi Moola Mantra",
+        "sa": "बगलामुखी मूलमन्त्रः",
+        "pa": "ਬਗਲਾਮੁਖੀ ਮੂਲ ਮੰਤਰ",
+        "gu": "બગલામુખી મૂળ મંત્ર",
+        "mr": "बगलामुखी मूळ मंत्र",
+        "bn": "বগলামুখী মূল মন্ত্র",
+        "as": "বগলামুখী মূল মন্ত্ৰ",
+        "ta": "பகளாமுகி மூல மந்திரம்",
+        "te": "బగళాముఖి మూల మంత్రం",
+        "kn": "ಬಗಳಾಮುಖಿ ಮೂಲ ಮಂತ್ರ",
+        "ml": "ബഗളാമുഖി മൂല മന്ത്രം",
+        "or": "ବଗଳାମୁଖୀ ମୂଳ ମନ୍ତ୍ର",
+        "ne": "बगलामुखी मूल मन्त्र",
+        "fr": "Mantra Moola de Bagalamukhi",
+        "de": "Bagalamukhi-Moola-Mantra",
+        "es": "Mantra Moola de Bagalamukhi",
+        "pt": "Mantra Moola de Bagalamukhi",
+        "id": "Mantra Moola Bagalamukhi",
+        "th": "มูลมนต์พระแม่พคลามุขี (Bagalamukhi Moola Mantra)"
       },
       "mantra": {
         "hi": "ॐ ह्लीं बगलामुखि सर्वदुष्टानां वाचं मुखं पदं स्तम्भय जिह्वां कीलय बुद्धिं विनाशय ह्लीं ॐ स्वाहा॥",
-        "en": "Om Hlīṁ Bagalāmukhi Sarvaduṣṭānāṁ Vācaṁ Mukhaṁ Padaṁ Stambhaya Jihvāṁ Kīlaya Buddhiṁ Vināśaya Hlīṁ Om Svāhā"
+        "en": "Om Hlīṁ Bagalāmukhi Sarvaduṣṭānāṁ Vācaṁ Mukhaṁ Padaṁ Stambhaya Jihvāṁ Kīlaya Buddhiṁ Vināśaya Hlīṁ Om Svāhā",
+        "sa": "ॐ ह्लीं बगलामुखि सर्वदुष्टानां वाचं मुखं पदं स्तम्भय जिह्वां कीलय बुद्धिं विनाशय ह्लीं ॐ स्वाहा॥",
+        "pa": "ॐ ਹ੍ਲੀਂ ਬਗਲਾਮੁਖਿ ਸਰ੍ਵਦੁਸ਼੍ਟਾਨਾਂ ਵਾਚਂ ਮੁਖਂ ਪਦਂ ਸ੍ਤਮ੍ਭਯ ਜਿਹ੍ਵਾਂ ਕੀਲਯ ਬੁਦ੍ਧਿਂ ਵਿਨਾਸ਼ਯ ਹ੍ਲੀਂ ॐ ਸ੍ਵਾਹਾ॥",
+        "gu": "ૐ હ્લીં બગલામુખિ સર્વદુષ્ટાનાં વાચં મુખં પદં સ્તમ્ભય જિહ્વાં કીલય બુદ્ધિં વિનાશય હ્લીં ૐ સ્વાહા॥",
+        "mr": "ॐ ह्लीं बगलामुखि सर्वदुष्टानां वाचं मुखं पदं स्तम्भय जिह्वां कीलय बुद्धिं विनाशय ह्लीं ॐ स्वाहा॥",
+        "bn": "ॐ হ্লীং বগলামুখি সর্বদুষ্টানাং বাচং মুখং পদং স্তম্ভয জিহ্বাং কীলয বুদ্ধিং বিনাশয হ্লীং ॐ স্বাহা॥",
+        "as": "ॐ হ্লীং বগলামুখি সৰ্ৱদুষ্টানাং ৱাচং মুখং পদং স্তম্ভয জিহ্ৱাং কীলয বুদ্ধিং ৱিনাশয হ্লীং ॐ স্ৱাহা॥",
+        "ta": "ஓம் ஹ்லீம் பகலாமுகி ஸர்வதுஷ்டாநாம் வாசம் முகம் பதம் ஸ்தம்பய ஜிஹ்வாம் கீலய புத்திம் விநாஶய ஹ்லீம் ஓம் ஸ்வாஹா..",
+        "te": "ఓం హ్లీం బగలాముఖి సర్వదుష్టానాం వాచం ముఖం పదం స్తమ్భయ జిహ్వాం కీలయ బుద్ధిం వినాశయ హ్లీం ఓం స్వాహా॥",
+        "kn": "ಓಂ ಹ್ಲೀಂ ಬಗಲಾಮುಖಿ ಸರ್ವದುಷ್ಟಾನಾಂ ವಾಚಂ ಮುಖಂ ಪದಂ ಸ್ತಮ್ಭಯ ಜಿಹ್ವಾಂ ಕೀಲಯ ಬುದ್ಧಿಂ ವಿನಾಶಯ ಹ್ಲೀಂ ಓಂ ಸ್ವಾಹಾ॥",
+        "ml": "ഓം ഹ്ലീം ബഗലാമുഖി സര്വദുഷ്ടാനാം വാചം മുഖം പദം സ്തമ്ഭയ ജിഹ്വാം കീലയ ബുദ്ധിം വിനാശയ ഹ്ലീം ഓം സ്വാഹാ॥",
+        "or": "ଓଁ ହ୍ଲୀଂ ବଗଲାମୁଖି ସର୍ବଦୁଷ୍ଟାନାଂ ବାଚଂ ମୁଖଂ ପଦଂ ସ୍ତମ୍ଭଯ ଜିହ୍ବାଂ କୀଲଯ ବୁଦ୍ଧିଂ ବିନାଶଯ ହ୍ଲୀଂ ଓଁ ସ୍ବାହା॥",
+        "ne": "ॐ ह्लीं बगलामुखि सर्वदुष्टानां वाचं मुखं पदं स्तम्भय जिह्वां कीलय बुद्धिं विनाशय ह्लीं ॐ स्वाहा॥",
+        "fr": "Om Hlīṁ Bagalāmukhi Sarvaduṣṭānāṁ Vācaṁ Mukhaṁ Padaṁ Stambhaya Jihvāṁ Kīlaya Buddhiṁ Vināśaya Hlīṁ Om Svāhā",
+        "de": "Om Hlīṁ Bagalāmukhi Sarvaduṣṭānāṁ Vācaṁ Mukhaṁ Padaṁ Stambhaya Jihvāṁ Kīlaya Buddhiṁ Vināśaya Hlīṁ Om Svāhā",
+        "es": "Om Hlīṁ Bagalāmukhi Sarvaduṣṭānāṁ Vācaṁ Mukhaṁ Padaṁ Stambhaya Jihvāṁ Kīlaya Buddhiṁ Vināśaya Hlīṁ Om Svāhā",
+        "pt": "Om Hlīṁ Bagalāmukhi Sarvaduṣṭānāṁ Vācaṁ Mukhaṁ Padaṁ Stambhaya Jihvāṁ Kīlaya Buddhiṁ Vināśaya Hlīṁ Om Svāhā",
+        "id": "Om Hlīṁ Bagalāmukhi Sarvaduṣṭānāṁ Vācaṁ Mukhaṁ Padaṁ Stambhaya Jihvāṁ Kīlaya Buddhiṁ Vināśaya Hlīṁ Om Svāhā",
+        "th": "Om Hlīṁ Bagalāmukhi Sarvaduṣṭānāṁ Vācaṁ Mukhaṁ Padaṁ Stambhaya Jihvāṁ Kīlaya Buddhiṁ Vināśaya Hlīṁ Om Svāhā"
       },
       "description": {
         "hi": "देवी बगलामुखी का प्रसिद्ध मूल स्तम्भन मंत्र।",
-        "en": "The principal mantra of Goddess Bagalamukhi."
+        "en": "The principal mantra of Goddess Bagalamukhi.",
+        "sa": "देव्याः बगलामुख्याः प्रसिद्धः मूलः स्तम्भनमन्त्रः।",
+        "pa": "ਦੇਵੀ ਬਗਲਾਮੁਖੀ ਦਾ ਪ੍ਰਸਿੱਧ ਮੂਲ ਮੰਤਰ।",
+        "gu": "દેવી બગલામુખીનો પ્રસિદ્ધ મૂળ સ્તંભન મંત્ર.",
+        "mr": "देवी बगलामुखींचा प्रसिद्ध मूळ स्तंभन मंत्र.",
+        "bn": "দেবী বগলামুখীর প্রসিদ্ধ মূল স্তম্ভন মন্ত্র।",
+        "as": "দেৱী বগলামুখীৰ প্ৰসিদ্ধ মূল স্তম্ভন মন্ত্ৰ।",
+        "ta": "பகளாமுகி தேவியின் முதன்மை மூல மந்திரம்.",
+        "te": "బగళాముఖి దేవి యొక్క ప్రసిద్ధ మూల మంత్రం.",
+        "kn": "ಬಗಳಾಮುಖಿ ದೇವಿಯ ಪ್ರಸಿದ್ಧ ಮೂಲ ಮಂತ್ರ.",
+        "ml": "ബഗളാമുഖി ദേവിയുടെ പ്രധാന മൂല മന്ത്രം.",
+        "or": "ଦେବୀ ବଗଳାମୁଖୀଙ୍କ ପ୍ରସିଦ୍ଧ ମୂଳ ସ୍ତମ୍ଭନ ମନ୍ତ୍ର।",
+        "ne": "देवी बगलामुखीको प्रसिद्ध मूल स्तम्भन मन्त्र।",
+        "fr": "Le mantra principal de la Déesse Bagalamukhi.",
+        "de": "Das Hauptmantra der Göttin Bagalamukhi.",
+        "es": "El mantra principal de la Diosa Bagalamukhi.",
+        "pt": "O mantra principal da Deusa Bagalamukhi.",
+        "id": "Mantra utama Dewi Bagalamukhi.",
+        "th": "มูลมนต์หลักอันศักดิ์สิทธิ์แห่งพระแม่พคลามุขี"
       },
       "meaning": {
         "hi": "हे देवी! दुष्टों की वाणी एवं बुद्धि को निष्प्रभावी करें।",
-        "en": "O Goddess, restrain harmful speech and negative intentions."
+        "en": "O Goddess, restrain harmful speech and negative intentions.",
+        "sa": "हे देवि! दुष्टानां वाणीं बुद्धिं च स्तम्भय।",
+        "pa": "ਹੇ ਦੇਵੀ! ਨੁਕਸਾਨਦੇਹ ਬਾਣੀ ਅਤੇ ਨਕਾਰਾਤਮਕ ਇਰਾਦਿਆਂ ਨੂੰ ਰੋਕੋ।",
+        "gu": "હે દેવી! દુષ્ટોની વાણી અને નકારાત્મક બુદ્ધિને નિષ્પ્રભાવ કરો.",
+        "mr": "हे देवी! दुष्टांची वाणी आणि नकारात्मक बुद्धी निष्प्रभ कर.",
+        "bn": "হে দেবী! দুষ্টদের বাণী ও অশুভ বুদ্ধিকে স্তব্ধ করুন।",
+        "as": "হে দেৱী! দুষ্টৰ বাণী আৰু অশুভ বুদ্ধি নিষ্ফল কৰক।",
+        "ta": "தேவியே, தீய சொற்களையும் எதிர்மறை எண்ணங்களையும் தடுத்து நிறுத்துவாயாக.",
+        "te": "ఓ దేవీ! హానికరమైన మాటలను మరియు దుష్ట బుద్ధిని అరికట్టుము.",
+        "kn": "ಓ ದೇವಿ, ಹಾನಿಕಾರಕ ಮಾತುಗಳನ್ನು ಮತ್ತು ನಕಾರಾತ್ಮಕ ಆಲೋಚನೆಗಳನ್ನು ತಡೆಗಟ್ಟು.",
+        "ml": "അല്ലയോ ദേവി, ദോഷകരമായ വാക്കുകളെയും മോശം ഉദ്ദേശ്യങ്ങളെയും തടയേണമേ.",
+        "or": "ହେ ଦେବୀ! ଦୁଷ୍ଟମାନଙ୍କର ବାଣୀ ଓ ଅଶୁଭ ବୁଦ୍ଧିକୁ ନିଷ୍ପ୍ରଭ କରନ୍ତୁ।",
+        "ne": "हे देवी! दुष्टहरूको वाणी र नकारात्मक विचारलाई निष्प्रभावी पारिदिनुहोस्।",
+        "fr": "Ô Déesse, retiens les paroles nuisibles et les intentions négatives.",
+        "de": "O Göttin, halte schädliche Worte und negative Absichten zurück.",
+        "es": "Oh Diosa, frena las palabras dañinas y las intenciones negativas.",
+        "pt": "Ó Deusa, detenha as palavras nocivas e as intenções negativas.",
+        "id": "Ya Dewi, tahanlah ucapan yang merugikan dan niat-niat negatif.",
+        "th": "ข้าแต่พระแม่ โปรดทรงยับยั้งวาจาอันเป็นภัยและเจตนาอันชั่วร้ายทั้งปวง"
       },
       "keywords": {
         "hi": [
@@ -39,6 +129,114 @@
           "hleem",
           "om krim kalyai",
           "om kreem kali"
+        ],
+        "sa": [
+          "बगलामुखी",
+          "ह्लीम्",
+          "मूलमन्त्रः",
+          "काली"
+        ],
+        "pa": [
+          "ਬਗਲਾਮੁਖੀ",
+          "ਹਲੀਂ",
+          "ਮੂਲ ਮੰਤਰ",
+          "ਕਾਲੀ"
+        ],
+        "gu": [
+          "બગલામુખી",
+          "હ્લીં",
+          "મૂળ મંત્ર",
+          "કાલી"
+        ],
+        "mr": [
+          "बगलामुखी",
+          "ह्लीं",
+          "मूळ मंत्र",
+          "काली"
+        ],
+        "bn": [
+          "বগলামুখী",
+          "হ্লীং",
+          "মূল মন্ত্র",
+          "কালী"
+        ],
+        "as": [
+          "বগলামুখী",
+          "হ্লীং",
+          "মূল মন্ত্ৰ",
+          "কালী"
+        ],
+        "ta": [
+          "பகளாமுகி",
+          "ஹ்லீம்",
+          "மூல மந்திரம்",
+          "காளி"
+        ],
+        "te": [
+          "బగళాముఖి",
+          "హ్రీం",
+          "మూల మంత్రం",
+          "కాళి"
+        ],
+        "kn": [
+          "ಬಗಳಾಮುಖಿ",
+          "ಹ್ಲೀಂ",
+          "ಮೂಲ ಮಂತ್ರ",
+          "ಕಾಳಿ"
+        ],
+        "ml": [
+          "ബഗളാമുഖി",
+          "ഹ്ലീം",
+          "മൂല മന്ത്രം",
+          "കാളി"
+        ],
+        "or": [
+          "ବଗଳାମୁଖୀ",
+          "ହ୍ଲୀଂ",
+          "ମୂଳ ମନ୍ତ୍ର",
+          "କାଳୀ"
+        ],
+        "ne": [
+          "बगलामुखी",
+          "ह्लीं",
+          "मूल मन्त्र",
+          "काली"
+        ],
+        "fr": [
+          "bagalamukhi",
+          "hleem",
+          "moola mantra",
+          "kali"
+        ],
+        "de": [
+          "bagalamukhi",
+          "hleem",
+          "moola mantra",
+          "kali"
+        ],
+        "es": [
+          "bagalamukhi",
+          "hleem",
+          "moola mantra",
+          "kali"
+        ],
+        "pt": [
+          "bagalamukhi",
+          "hleem",
+          "moola mantra",
+          "kali"
+        ],
+        "id": [
+          "bagalamukhi",
+          "hleem",
+          "moola mantra",
+          "kali"
+        ],
+        "th": [
+          "พคลามุขี",
+          "หรีม",
+          "มูลมนต์",
+          "กาลี"
         ]
       },
       "audio": ""

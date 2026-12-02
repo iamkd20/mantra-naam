@@ -4,26 +4,116 @@
   "category": "ram",
   "title": {
     "hi": "ॐ रामचन्द्राय नमः",
-    "en": "Om Ramachandraya Namah"
+    "en": "Om Ramachandraya Namah",
+    "sa": "ॐ रामचन्द्राय नमः",
+    "pa": "ਓਮ ਰਾਮਚੰਦ੍ਰਾਯ ਨਮਹ",
+    "gu": "ૐ રામચંદ્રાય નમઃ",
+    "mr": "ॐ रामचन्द्राय नमः",
+    "bn": "ওঁ রামচন্দ্রায় নমঃ",
+    "as": "ওঁ ৰামচন্দ্ৰায় নমঃ",
+    "ta": "ஓம் ராமசந்த்ராய நமஹ",
+    "te": "ఓం రామచంద్రాయ నమః",
+    "kn": "ಓಂ ರಾಮಚಂದ್ರಾಯ ನಮಃ",
+    "ml": "ഓം രാമചന്ദ്രായ നമഃ",
+    "or": "ଓଁ ରାମଚନ୍ଦ୍ରାୟ ନମଃ",
+    "ne": "ॐ रामचन्द्राय नमः",
+    "fr": "Om Ramachandraya Namah",
+    "de": "Om Ramachandraya Namah",
+    "es": "Om Ramachandraya Namah",
+    "pt": "Om Ramachandraya Namah",
+    "id": "Om Ramachandraya Namah",
+    "th": "โอม รามจันทรายะ นะมะห์"
   },
   "mantras": [
     {
       "id": "om_ramachandraya_namah",
       "title": {
         "hi": "ॐ रामचन्द्राय नमः",
-        "en": "Om Ramachandraya Namah"
+        "en": "Om Ramachandraya Namah",
+        "sa": "ॐ रामचन्द्राय नमः",
+        "pa": "ਓਮ ਰਾਮਚੰਦ੍ਰਾਯ ਨਮਹ",
+        "gu": "ૐ રામચંદ્રાય નમઃ",
+        "mr": "ॐ रामचन्द्राय नमः",
+        "bn": "ওঁ রামচন্দ্রায় নমঃ",
+        "as": "ওঁ ৰামচন্দ্ৰায় নমঃ",
+        "ta": "ஓம் ராமசந்த்ராய நமஹ",
+        "te": "ఓం రామచంద్రాయ నమః",
+        "kn": "ಓಂ ರಾಮಚಂದ್ರಾಯ ನಮಃ",
+        "ml": "ഓം രാമചന്ദ്രായ നമഃ",
+        "or": "ଓଁ ରାମଚନ୍ଦ୍ରାୟ ନମଃ",
+        "ne": "ॐ रामचन्द्राय नमः",
+        "fr": "Om Ramachandraya Namah",
+        "de": "Om Ramachandraya Namah",
+        "es": "Om Ramachandraya Namah",
+        "pt": "Om Ramachandraya Namah",
+        "id": "Om Ramachandraya Namah",
+        "th": "โอม รามจันทรายะ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ रामचन्द्राय नमः॥",
-        "en": "Om Rāmacandrāya Namaḥ"
+        "en": "Om Rāmacandrāya Namaḥ",
+        "sa": "ॐ रामचन्द्राय नमः॥",
+        "pa": "ॐ ਰਾਮਚਨ੍ਦ੍ਰਾਯ ਨਮਹ॥",
+        "gu": "ૐ રામચન્દ્રાય નમઃ॥",
+        "mr": "ॐ रामचन्द्राय नमः॥",
+        "bn": "ॐ রামচন্দ্রায নমঃ॥",
+        "as": "ॐ ৰামচন্দ্ৰায নমঃ॥",
+        "ta": "ஓம் ராமசந்த்ராய நமஃ..",
+        "te": "ఓం రామచన్ద్రాయ నమః॥",
+        "kn": "ಓಂ ರಾಮಚನ್ದ್ರಾಯ ನಮಃ॥",
+        "ml": "ഓം രാമചന്ദ്രായ നമഃ॥",
+        "or": "ଓଁ ରାମଚନ୍ଦ୍ରାଯ ନମଃ॥",
+        "ne": "ॐ रामचन्द्राय नमः॥",
+        "fr": "Om Rāmacandrāya Namaḥ",
+        "de": "Om Rāmacandrāya Namaḥ",
+        "es": "Om Rāmacandrāya Namaḥ",
+        "pt": "Om Rāmacandrāya Namaḥ",
+        "id": "Om Rāmacandrāya Namaḥ",
+        "th": "Om Rāmacandrāya Namaḥ"
       },
       "description": {
         "hi": "भगवान श्रीराम के रामचन्द्र स्वरूप का पवित्र नाममंत्र।",
-        "en": "A sacred mantra dedicated to Lord Rama in His Ramachandra form."
+        "en": "A sacred mantra dedicated to Lord Rama in His Ramachandra form.",
+        "sa": "भगवतः श्रीरामस्य रामचन्द्रस्वरूपस्य पवित्रः नाममन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਸ੍ਰੀ ਰਾਮ ਦੇ ਰਾਮਚੰਦਰ ਸਰੂਪ ਨੂੰ ਸਮਰਪਿਤ ਪਵਿੱਤਰ ਨਾਮ ਮੰਤਰ।",
+        "gu": "ભગવાન શ્રીરામના રામચંદ્ર સ્વરૂપને સમર્પિત પવિત્ર નામમંત્ર.",
+        "mr": "भगवान श्रीरामांच्या रामचंद्र रूपाला समर्पित पवित्र नाममंत्र.",
+        "bn": "ভগবান শ্রী রামের রামচন্দ্র স্বরূপের পবিত্র নামমন্ত্র।",
+        "as": "ভগৱান শ্ৰীৰামৰ ৰামচন্দ্ৰ স্বৰূপলৈ সমৰ্পিত পৱিত্ৰ নামমন্ত্ৰ।",
+        "ta": "பகவான் ஸ்ரீ ராமரின் ராமச்சந்திர வடிவத்திற்கு அர்ப்பணிக்கப்பட்ட புனித நாம மந்திரம்.",
+        "te": "శ్రీరాముని రామచంద్ర స్వరూపానికి అంకితమైన పవిత్ర నామమంత్రం.",
+        "kn": "ಭಗವಾನ್ ಶ್ರೀರಾಮನ ರಾಮಚಂದ್ರ ಸ್ವರೂಪಕ್ಕೆ ಸಮರ್ಪಿತವಾದ ಪವಿತ್ರ ನಾಮಮಂತ್ರ.",
+        "ml": "ഭഗവാൻ ശ്രീരാമന്റെ രാമചന്ദ്ര രൂപത്തിന് സമർപ്പിച്ചിട്ടുള്ള പുണ്യ നാമമന്ത്രം.",
+        "or": "ଭଗବାନ ଶ୍ରୀରାମଙ୍କ ରାମଚନ୍ଦ୍ର ସ୍ୱରୂପକୁ ସମର୍ପିତ ପବିତ୍ର ନାମମନ୍ତ୍ର।",
+        "ne": "भगवान श्रीरामको रामचन्द्र स्वरूपमा समर्पित पवित्र नाममन्त्र।",
+        "fr": "Un mantra sacré dédié au Seigneur Rama sous sa forme de Ramachandra.",
+        "de": "Ein heiliges Mantra, das Gott Rama in seiner Gestalt als Ramachandra gewidmet ist.",
+        "es": "Un mantra sagrado dedicado al Señor Rama en su forma de Ramachandra.",
+        "pt": "Um mantra sagrado dedicado ao Senhor Rama em sua forma de Ramachandra.",
+        "id": "Mantra suci yang dipersembahkan kepada Dewa Rama dalam wujud Ramachandra.",
+        "th": "มนต์ศักดิ์สิทธิ์ที่อุทิศแด่พระรามในปางพระรามจันทร์"
       },
       "meaning": {
         "hi": "मैं भगवान रामचन्द्र को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Ramachandra."
+        "en": "I bow to Lord Ramachandra.",
+        "sa": "अहं भगवते रामचन्द्राय प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਰਾਮਚੰਦਰ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન રામચંદ્રને પ્રણામ કરું છું.",
+        "mr": "मी भगवान रामचंद्रांना वंदन करतो.",
+        "bn": "আমি ভগবান রামচন্দ্রকে প্রণাম করি।",
+        "as": "মই ভগৱান ৰামচন্দ্ৰক প্ৰণাম জনাওঁ।",
+        "ta": "பகவான் ராமச்சந்திரரை நான் வணங்குகிறேன்.",
+        "te": "నేను శ్రీరామచంద్ర భగవానునికి నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಭಗವಾನ್ ರಾಮಚಂದ್ರನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഭഗവാൻ രാമചന്ദ്രനെ വന്ദിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ରାମଚନ୍ଦ୍ରଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान रामचन्द्रलाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant le Seigneur Ramachandra.",
+        "de": "Ich verneige mich vor Gott Ramachandra.",
+        "es": "Me inclino ante el Señor Ramachandra.",
+        "pt": "Eu me curvo diante do Senhor Ramachandra.",
+        "id": "Saya bersujud kepada Dewa Ramachandra.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระรามจันทร์"
       },
       "keywords": {
         "hi": [
@@ -34,6 +124,96 @@
           "ramachandra",
           "ramachandraya namah",
           "ram"
+        ],
+        "sa": [
+          "रामचन्द्रः",
+          "रामचन्द्राय नमः",
+          "रामः"
+        ],
+        "pa": [
+          "ਰਾਮਚੰਦਰ",
+          "ਰਾਮਚੰਦ੍ਰਾਯ ਨਮਹ",
+          "ਰਾਮ"
+        ],
+        "gu": [
+          "રામચંદ્ર",
+          "રામચંદ્રાય નમઃ",
+          "રામ"
+        ],
+        "mr": [
+          "रामचंद्र",
+          "रामचन्द्राय नमः",
+          "राम"
+        ],
+        "bn": [
+          "রামচন্দ্র",
+          "রামচন্দ্রায় নমঃ",
+          "রাম"
+        ],
+        "as": [
+          "ৰামচন্দ্ৰ",
+          "ৰামচন্দ্ৰায় নমঃ",
+          "ৰাম"
+        ],
+        "ta": [
+          "ராமச்சந்திரர்",
+          "ராமசந்த்ராய நமஹ",
+          "ராமர்"
+        ],
+        "te": [
+          "రామచంద్ర",
+          "రామచంద్రాయ నమః",
+          "రాముడు"
+        ],
+        "kn": [
+          "ರಾಮಚಂದ್ರ",
+          "ರಾಮಚಂದ್ರಾಯ ನಮಃ",
+          "ರಾಮ"
+        ],
+        "ml": [
+          "രാമചന്ദ്രൻ",
+          "രാമചന്ദ്രായ നമഃ",
+          "രാമൻ"
+        ],
+        "or": [
+          "ରାମଚନ୍ଦ୍ର",
+          "ରାମଚନ୍ଦ୍ରାୟ ନମଃ",
+          "ରାମ"
+        ],
+        "ne": [
+          "रामचन्द्र",
+          "रामचन्द्राय नमः",
+          "राम"
+        ],
+        "fr": [
+          "ramachandra",
+          "ramachandraya namah",
+          "rama"
+        ],
+        "de": [
+          "ramachandra",
+          "ramachandraya namah",
+          "rama"
+        ],
+        "es": [
+          "ramachandra",
+          "ramachandraya namah",
+          "rama"
+        ],
+        "pt": [
+          "ramachandra",
+          "ramachandraya namah",
+          "rama"
+        ],
+        "id": [
+          "ramachandra",
+          "ramachandraya namah",
+          "rama"
+        ],
+        "th": [
+          "พระรามจันทร์",
+          "รามจันทรายะ นะมะห์",
+          "พระราม"
         ]
       },
       "audio": ""

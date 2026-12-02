@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "मृत्युंजय महादेव मंत्र",
-    "en": "Mrityunjaya Mahadeva Mantra"
+    "en": "Mrityunjaya Mahadeva Mantra",
+    "sa": "मृत्युञ्जयमहादेवमन्त्रः",
+    "pa": "ਮ੍ਰਿਤਯੁੰਜਯ ਮਹਾਦੇਵ ਮੰਤਰ",
+    "gu": "મૃત્યુંજય મહાદેવ મંત્ર",
+    "mr": "मृत्युंजय महादेव मंत्र",
+    "bn": "মৃত্যুঞ্জয় মহাদেব মন্ত্র",
+    "as": "মৃত্যুঞ্জয় মহাদেৱ মন্ত্ৰ",
+    "ta": "மிருத்யுஞ்சய மகாதேவ மந்திரம்",
+    "te": "మృత్యుంజయ మహాదేవ మంత్రం",
+    "kn": "ಮೃತ್ಯುಂಜಯ ಮಹಾದೇವ ಮಂತ್ರ",
+    "ml": "മൃത്യുഞ്ജയ മഹാദേവ മന്ത്രം",
+    "or": "ମୃତ୍ୟୁଞ୍ଜୟ ମହାଦେବ ମନ୍ତ୍ର",
+    "ne": "मृत्युञ्जय महादेव मन्त्र",
+    "fr": "Mantra de Mrityunjaya Mahadeva",
+    "de": "Mrityunjaya-Mahadeva-Mantra",
+    "es": "Mantra de Mrityunjaya Mahadeva",
+    "pt": "Mantra de Mrityunjaya Mahadeva",
+    "id": "Mantra Mrityunjaya Mahadeva",
+    "th": "มนต์มฤตยูญชัยมหาเทพ"
   },
   "mantras": [
     {
       "id": "mrityunjaya_mahadeva_mantra",
       "title": {
         "hi": "मृत्युंजय महादेव मंत्र",
-        "en": "Mrityunjaya Mahadeva Mantra"
+        "en": "Mrityunjaya Mahadeva Mantra",
+        "sa": "मृत्युञ्जयमहादेवमन्त्रः",
+        "pa": "ਮ੍ਰਿਤਯੁੰਜਯ ਮਹਾਦੇਵ ਮੰਤਰ",
+        "gu": "મૃત્યુંજય મહાદેવ મંત્ર",
+        "mr": "मृत्युंजय महादेव मंत्र",
+        "bn": "মৃত্যুঞ্জয় মহাদেব মন্ত্র",
+        "as": "মৃত্যুঞ্জয় মহাদেৱ মন্ত্ৰ",
+        "ta": "மிருத்யுஞ்சய மகாதேவ மந்திரம்",
+        "te": "మృత్యుంజయ మహాదేవ మంత్రం",
+        "kn": "ಮೃತ್ಯುಂಜಯ ಮಹಾದೇವ ಮಂತ್ರ",
+        "ml": "മൃത്യുഞ്ജയ മഹാദേവ മന്ത്രം",
+        "or": "ମୃତ୍ୟୁଞ୍ଜୟ ମହାଦେବ ମନ୍ତ୍ର",
+        "ne": "मृत्युञ्जय महादेव मन्त्र",
+        "fr": "Mantra de Mrityunjaya Mahadeva",
+        "de": "Mrityunjaya-Mahadeva-Mantra",
+        "es": "Mantra de Mrityunjaya Mahadeva",
+        "pt": "Mantra de Mrityunjaya Mahadeva",
+        "id": "Mantra Mrityunjaya Mahadeva",
+        "th": "มนต์มฤตยูญชัยมหาเทพ"
       },
       "mantra": {
         "hi": "ॐ मृत्युञ्जय महादेव त्राहि मां शरणागतम् । जन्म-मृत्यु-जरा-व्याधिपीडितं कर्मबन्धनैः ॥",
-        "en": "Om Mrityunjaya Mahadeva Trahi Mam Sharanagatam, Janma-Mrityu-Jara-Vyadhipiditam Karma-Bandhanaih."
+        "en": "Om Mrityunjaya Mahadeva Trahi Mam Sharanagatam, Janma-Mrityu-Jara-Vyadhipiditam Karma-Bandhanaih.",
+        "sa": "ॐ मृत्युञ्जय महादेव त्राहि मां शरणागतम् । जन्म-मृत्यु-जरा-व्याधिपीडितं कर्मबन्धनैः ॥",
+        "pa": "ॐ ਮ੍ਰਿਤ੍ਯੁਞ੍ਜਯ ਮਹਾਦੇਵ ਤ੍ਰਾਹਿ ਮਾਂ ਸ਼ਰਣਾਗਤਮ੍ । ਜਨ੍ਮ-ਮ੍ਰਿਤ੍ਯੁ-ਜਰਾ-ਵ੍ਯਾਧਿਪੀਡਿਤਂ ਕਰ੍ਮਬਨ੍ਧਨੈਹ ॥",
+        "gu": "ૐ મૃત્યુઞ્જય મહાદેવ ત્રાહિ માં શરણાગતમ્ । જન્મ-મૃત્યુ-જરા-વ્યાધિપીડિતં કર્મબન્ધનૈઃ ॥",
+        "mr": "ॐ मृत्युञ्जय महादेव त्राहि मां शरणागतम् । जन्म-मृत्यु-जरा-व्याधिपीडितं कर्मबन्धनैः ॥",
+        "bn": "ॐ মৃত্যুঞ্জয মহাদেব ত্রাহি মাং শরণাগতম্ । জন্ম-মৃত্যু-জরা-ব্যাধিপীডিতং কর্মবন্ধনৈঃ ॥",
+        "as": "ॐ মৃত্যুঞ্জয মহাদেৱ ত্ৰাহি মাং শৰণাগতম্ । জন্ম-মৃত্যু-জৰা-ৱ্যাধিপীডিতং কৰ্মবন্ধনৈঃ ॥",
+        "ta": "ஓம் ம்ரித்யுஞ்ஜய மஹாதேவ த்ராஹி மாம் ஶரணாகதம் . ஜந்ம-ம்ரித்யு-ஜரா-வ்யாதிபீடிதம் கர்மபந்தநைஃ ..",
+        "te": "ఓం మృత్యుఞ్జయ మహాదేవ త్రాహి మాం శరణాగతమ్ । జన్మ-మృత్యు-జరా-వ్యాధిపీడితం కర్మబన్ధనైః ॥",
+        "kn": "ಓಂ ಮೃತ್ಯುಞ್ಜಯ ಮಹಾದೇವ ತ್ರಾಹಿ ಮಾಂ ಶರಣಾಗತಮ್ । ಜನ್ಮ-ಮೃತ್ಯು-ಜರಾ-ವ್ಯಾಧಿಪೀಡಿತಂ ಕರ್ಮಬನ್ಧನೈಃ ॥",
+        "ml": "ഓം മൃത്യുഞ്ജയ മഹാദേവ ത്രാഹി മാം ശരണാഗതമ് । ജന്മ-മൃത്യു-ജരാ-വ്യാധിപീഡിതം കര്മബന്ധനൈഃ ॥",
+        "or": "ଓଁ ମୃତ୍ଯୁଞ୍ଜଯ ମହାଦେବ ତ୍ରାହି ମାଂ ଶରଣାଗତମ୍ । ଜନ୍ମ-ମୃତ୍ଯୁ-ଜରା-ବ୍ଯାଧିପୀଡିତଂ କର୍ମବନ୍ଧନୈଃ ॥",
+        "ne": "ॐ मृत्युञ्जय महादेव त्राहि मां शरणागतम् । जन्म-मृत्यु-जरा-व्याधिपीडितं कर्मबन्धनैः ॥",
+        "fr": "Om Mrityunjaya Mahadeva Trahi Mam Sharanagatam, Janma-Mrityu-Jara-Vyadhipiditam Karma-Bandhanaih.",
+        "de": "Om Mrityunjaya Mahadeva Trahi Mam Sharanagatam, Janma-Mrityu-Jara-Vyadhipiditam Karma-Bandhanaih.",
+        "es": "Om Mrityunjaya Mahadeva Trahi Mam Sharanagatam, Janma-Mrityu-Jara-Vyadhipiditam Karma-Bandhanaih.",
+        "pt": "Om Mrityunjaya Mahadeva Trahi Mam Sharanagatam, Janma-Mrityu-Jara-Vyadhipiditam Karma-Bandhanaih.",
+        "id": "Om Mrityunjaya Mahadeva Trahi Mam Sharanagatam, Janma-Mrityu-Jara-Vyadhipiditam Karma-Bandhanaih.",
+        "th": "Om Mrityunjaya Mahadeva Trahi Mam Sharanagatam, Janma-Mrityu-Jara-Vyadhipiditam Karma-Bandhanaih."
       },
       "description": {
         "hi": "मृत्युंजय महादेव मंत्र भगवान शिव के मृत्युंजय स्वरूप से संरक्षण और शरण की प्रार्थना करने वाला प्रार्थनात्मक मंत्र है। इसमें जन्म, मृत्यु, जरा, व्याधि और कर्मबंधन से पीड़ित साधक भगवान महादेव की शरण ग्रहण करता है। यह मंत्र शिव भक्ति, साहस, आध्यात्मिक साधना और कल्याण की भावना से जपा जाता है।",
-        "en": "The Mrityunjaya Mahadeva Mantra is a prayerful invocation seeking refuge in Lord Shiva as Mrityunjaya, the conqueror of death. The practitioner seeks refuge from the burdens of birth, death, aging, illness, and karmic bondage. It is chanted in the spirit of devotion, courage, spiritual practice, and prayer for well-being."
+        "en": "The Mrityunjaya Mahadeva Mantra is a prayerful invocation seeking refuge in Lord Shiva as Mrityunjaya, the conqueror of death. The practitioner seeks refuge from the burdens of birth, death, aging, illness, and karmic bondage. It is chanted in the spirit of devotion, courage, spiritual practice, and prayer for well-being.",
+        "sa": "मृत्युञ्जयमहादेवमन्त्रः भगवतः शिवस्य मृत्युञ्जयस्वरूपात् रक्षणं शरणं च प्रार्थयन् प्रार्थनात्मकः मन्त्रः अस्ति। अस्मिन् जन्म-मृत्यु-जरा-व्याधि-कर्मबन्धनपीडितः साधकः भगवतः महादेवस्य शरणं गृह्णाति। अयं मन्त्रः शिवभक्त्या साहसेन आध्यात्मिकसाधनया कल्याणभावनेन च जप्यते।",
+        "pa": "ਮ੍ਰਿਤਯੁੰਜਯ ਮਹਾਦੇਵ ਮੰਤਰ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਮ੍ਰਿਤਯੁੰਜਯ ਸਰੂਪ ਤੋਂ ਰੱਖਿਆ ਅਤੇ ਸ਼ਰਨ ਦੀ ਪ੍ਰਾਰਥਨਾ ਕਰਨ ਵਾਲਾ ਮੰਤਰ ਹੈ। ਇਸ ਵਿੱਚ ਜਨਮ, ਮੌਤ, ਬੁਢਾਪਾ, ਰੋਗ ਅਤੇ ਕਰਮ-ਬੰਧਨ ਤੋਂ ਪੀੜਤ ਸਾਧਕ ਭਗਵਾਨ ਮਹਾਦੇਵ ਦੀ ਸ਼ਰਨ ਲੈਂਦਾ ਹੈ। ਇਹ ਮੰਤਰ ਸ਼ਿਵ ਭਗਤੀ, ਸਾਹਸ, ਅਧਿਆਤਮਿਕ ਸਾਧਨਾ ਅਤੇ ਕਲਿਆਣ ਦੀ ਭਾਵਨਾ ਨਾਲ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "મૃત્યુંજય મહાદેવ મંત્ર ભગવાન શિવના મૃત્યુંજય સ્વરૂપ પાસે રક્ષણ અને શરણની પ્રાર્થના કરતો મંત્ર છે. તેમાં જન્મ, મૃત્યુ, જરા, વ્યાધિ અને કર્મબંધનથી પીડિત સાધક ભગવાન મહાદેવનું શરણ ગ્રહણ કરે છે. આ મંત્ર શિવભક્તિ, સાહસ, આધ્યાત્મિક સાધના અને કલ્યાણની ભાવનાથી જપવામાં આવે છે.",
+        "mr": "मृत्युंजय महादेव मंत्र हा भगवान शिवाच्या मृत्युंजय स्वरूपाकडे संरक्षण आणि शरणागतीची प्रार्थना करणारा मंत्र आहे. यामध्ये जन्म, मृत्यू, वार्धक्य, व्याधी आणि कर्मबंधनाने पीडित साधक महादेवांची शरण घेतो. हा मंत्र शिवभक्ती, धैर्य, आध्यात्मिक साधना आणि कल्याणाच्या भावनेने जपला जातो.",
+        "bn": "মৃত্যুঞ্জয় মহাদেব মন্ত্র ভগবান শিবের মৃত্যুঞ্জয় রূপের কাছে সুরক্ষা ও আশ্রয় প্রার্থনার ভক্তিমূলক মন্ত্র। এতে জন্ম, মৃত্যু, বার্ধক্য, ব্যাধি ও কর্মবন্ধনে পীড়িত সাধক মহাদেবের শরণাপন্ন হন। ভক্তি, সাহস, আধ্যাত্মিক সাধনা ও কল্যাণ কামনায় এই মন্ত্র জপ করা হয়।",
+        "as": "মৃত্যুঞ্জয় মহাদেৱ মন্ত্ৰ ভগৱান শিৱৰ মৃত্যুঞ্জয় স্বৰূপৰ ওচৰত সুৰক্ষা আৰু শৰণ প্ৰাৰ্থনা কৰা ভক্তিমূলক মন্ত্ৰ। ইয়াত জন্ম, মৃত্যু, জৰা, ব্যাধি আৰু কৰ্মবন্ধনত পীড়িত সাধকে মহাদেৱৰ শৰণ লয়। ভক্তি, সাহস, আধ্যাত্মিক সাধনা আৰু কল্যাণৰ ভাৱনাৰে এই মন্ত্ৰ জপ কৰা হয়।",
+        "ta": "மிருத்யுஞ்சய மகாதேவ மந்திரம் மரணத்தை வென்ற மிருத்யுஞ்சய சிவபெருமானிடம் அடைக்கலமும் பாதுகாப்பும் கோரும் பிரார்த்தனை மந்திரமாகும். பிறப்பு, இறப்பு, மூப்பு, நோய் மற்றும் கர்ம பந்தங்களால் துயருறும் பக்தர் மகாதேவரிடம் சரணடைகிறார். பக்தி, துணிவு மற்றும் நல்வாழ்விற்காக இது ஜபிக்கப்படுகிறது.",
+        "te": "మృత్యుంజయ మహాదేవ మంత్రం మృత్యువును జయించిన శివుని రక్షణ మరియు శరణాగతిని కోరే ప్రార్థనా మంత్రం. జనన, మరణ, జరా, వ్యాధి మరియు కర్మ బంధాలతో బాధపడే సాధకుడు మహాదేవుని శరణు వేడుకుంటాడు. భక్తి, ధైర్యం మరియు శుభం కోసం దీనిని జపిస్తారు.",
+        "kn": "ಮೃತ್ಯುಂಜಯ ಮಹಾದೇವ ಮಂತ್ರವು ಮೃತ್ಯುವನ್ನು ಗೆದ್ದ ಶಿವನಲ್ಲಿ ರಕ್ಷಣೆ ಮತ್ತು ಆಶ್ರಯವನ್ನು ಬೇಡುವ ಪ್ರಾರ್ಥನಾ ಮಂತ್ರವಾಗಿದೆ. ಜನನ, ಮರಣ, ಮುಪ್ಪು, ರೋಗ ಮತ್ತು ಕರ್ಮಬಂಧನಗಳಿಂದ ಬಳಲುತ್ತಿರುವ ಸಾಧಕನು ಮಹಾದೇವನ ಶರಣು ಪಡೆಯುತ್ತಾನೆ. ಭಕ್ತಿ, ಧೈರ್ಯ ಮತ್ತು ಕಲ್ಯಾಣಕ್ಕಾಗಿ ಇದನ್ನು ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "മൃത്യുഞ്ജയ മഹാദേവ മന്ത്രം മരണത്തെ ജയിച്ച ശിവനോട് സംരക്ഷണവും അഭയവും തേടുന്ന പ്രാർത്ഥനാ മന്ത്രമാണ്. ജനനം, മരണം, വാർദ്ധക്യം, രോഗം, കർമ്മബന്ധനങ്ങൾ എന്നിവയാൽ വലയുന്ന സാധകൻ മഹാദേവന്റെ അഭയം തേടുന്നു. ഭക്തിക്കും ധൈര്യത്തിനും ക്ഷേമത്തിനുമായി ഇത് ജപിക്കുന്നു.",
+        "or": "ମୃତ୍ୟୁଞ୍ଜୟ ମହାଦେବ ମନ୍ତ୍ର ଭଗବାନ ଶିବଙ୍କ ମୃତ୍ୟୁଞ୍ଜୟ ସ୍ୱରୂପଙ୍କ ନିକଟରେ ସୁରକ୍ଷା ଓ ଶରଣ ପ୍ରାର୍ଥନା କରୁଥିବା ମନ୍ତ୍ର। ଏଥିରେ ଜନ୍ମ, ମୃତ୍ୟୁ, ଜରା, ବ୍ୟାଧି ଓ କର୍ମବନ୍ଧନରୁ ପୀଡ଼ିତ ସାଧକ ମହାଦେବଙ୍କ ଶରଣ ନିଅନ୍ତି। ଭକ୍ତି, ସାହସ ଓ କଲ୍ୟାଣ ପାଇଁ ଏହା ଜପ କରାଯାଏ।",
+        "ne": "मृत्युञ्जय महादेव मन्त्र भगवान् शिवको मृत्युञ्जय स्वरूपसँग संरक्षण र शरणको प्रार्थना गर्ने प्रार्थनात्मक मन्त्र हो। यसमा जन्म, मृत्यु, जरा, व्याधि र कर्मबन्धनबाट पीडित साधकले भगवान् महादेवको शरण ग्रहण गर्दछ। यो मन्त्र शिवभक्ति, साहस, आध्यात्मिक साधना र कल्याणको भावनाले जपिन्छ।",
+        "fr": "Le mantra de Mrityunjaya Mahadeva est une invocation fervente implorant refuge auprès du Seigneur Shiva en tant que Mrityunjaya, le vainqueur de la mort. Le pratiquant cherche refuge contre les fardeaux de la naissance, de la mort, du vieillissement, de la maladie et des liens karmiques.",
+        "de": "Das Mrityunjaya-Mahadeva-Mantra ist ein inniges Gebet, das Zuflucht bei Shiva als Mrityunjaya, dem Bezwinger des Todes, sucht. Der Übende bittet um Schutz vor den Lasten von Geburt, Tod, Alter, Krankheit und karmischer Bindung.",
+        "es": "El mantra de Mrityunjaya Mahadeva es una invocación devota que busca refugio en el Señor Shiva como Mrityunjaya, el vencedor de la muerte. El practicante busca amparo frente a las cargas del nacimiento, la muerte, la vejez, la enfermedad y las ataduras kármicas.",
+        "pt": "O mantra de Mrityunjaya Mahadeva é uma invocação devocional que busca refúgio no Senhor Shiva como Mrityunjaya, o conquistador da morte. O praticante busca amparo contra os fardos do nascimento, da morte, do envelhecimento, da doença e dos laços cármicos.",
+        "id": "Mantra Mrityunjaya Mahadeva adalah doa penuh pengharapan untuk memohon perlindungan kepada Dewa Siwa sebagai Mrityunjaya, penakluk kematian. Pelakunya memohon perlindungan dari beban kelahiran, kematian, penuaan, penyakit, dan ikatan karma.",
+        "th": "มนต์มฤตยูญชัยมหาเทพเป็นบทสวดภาวนาเพื่อขอพึ่งพระบารมีแห่งพระศิวะในพระนามมฤตยูญชัย ผู้ทรงพิชิตความตาย ผู้ปฏิบัติจะขอความคุ้มครองจากความทุกข์แห่งการเกิด ความตาย ความชรา โรคภัย และบ่วงกรรม"
       },
       "meaning": {
         "hi": "हे मृत्युंजय महादेव, मैं आपकी शरण में आया हूँ। जन्म, मृत्यु, जरा, व्याधि और कर्मबंधन से पीड़ित मेरी रक्षा करें।",
-        "en": "O Mrityunjaya Mahadeva, I have sought refuge in you. Protect me from the burdens of birth, death, aging, illness, and karmic bondage."
+        "en": "O Mrityunjaya Mahadeva, I have sought refuge in you. Protect me from the burdens of birth, death, aging, illness, and karmic bondage.",
+        "sa": "हे मृत्युञ्जय महादेव, अहं तव शरणं गतः अस्मि। जन्म-मृत्यु-जरा-व्याधि-कर्मबन्धनपीडितं मां रक्ष।",
+        "pa": "ਹੇ ਮ੍ਰਿਤਯੁੰਜਯ ਮਹਾਦੇਵ, ਮੈਂ ਤੁਹਾਡੀ ਸ਼ਰਨ ਵਿੱਚ ਆਇਆ ਹਾਂ। ਜਨਮ, ਮੌਤ, ਬੁਢਾਪੇ, ਰੋਗ ਅਤੇ ਕਰਮ-ਬੰਧਨਾਂ ਤੋਂ ਪੀੜਤ ਮੇਰੀ ਰੱਖਿਆ ਕਰੋ।",
+        "gu": "હે મૃત્યુંજય મહાદેવ, હું આપના શરણે આવ્યો છું. જન્મ, મૃત્યુ, જરા, વ્યાધિ અને કર્મબંધનથી પીડિત મારી રક્ષા કરો.",
+        "mr": "हे मृत्युंजय महादेव, मी तुमच्या शरणास आलो आहे. जन्म, मृत्यू, वार्धक्य, व्याधी आणि कर्मबंधनाने पीडित असलेल्या माझे रक्षण करा.",
+        "bn": "হে মৃত্যুঞ্জয় মহাদেব, আমি আপনার শরণাগত। জন্ম, মৃত্যু, জরা, ব্যাধি ও কর্মবন্ধনের দুঃখ থেকে আমাকে রক্ষা করুন।",
+        "as": "হে মৃত্যুঞ্জয় মহাদেৱ, মই আপোনাৰ শৰণাপন্ন হৈছোঁ। জন্ম, মৃত্যু, জৰা, ব্যাধি আৰু কৰ্মবন্ধনৰ পৰা পীড়িত মোক ৰক্ষা কৰক।",
+        "ta": "மிருத்யுஞ்சய மகாதேவா, உம்மிடம் சரணடைகிறேன். பிறப்பு, இறப்பு, மூப்பு, நோய் மற்றும் கர்ம பந்தங்களின் துயரங்களிலிருந்து என்னைக் காத்தருளும்.",
+        "te": "ఓ మృత్యుంజయ మహాదేవా, నేను నీ శరణు వేడుకున్నాను. జనన, మరణ, జరా, వ్యాధి మరియు కర్మ బంధాల బాధల నుండి నన్ను రక్షించు.",
+        "kn": "ಓ ಮೃತ್ಯುಂಜಯ ಮಹಾದೇವನೇ, ನಾನು ನಿನ್ನ ಶರಣು ಬಂದಿದ್ದೇನೆ. ಜನನ, ಮರಣ, ಮುಪ್ಪು, ರೋಗ ಮತ್ತು ಕರ್ಮಬಂಧನಗಳ ಭಾರದಿಂದ ನನ್ನನ್ನು ರಕ್ಷಿಸು.",
+        "ml": "അല്ലയോ മൃത്യുഞ്ജയ മഹാദേവാ, ഞാൻ അങ്ങയിൽ അഭയം തേടുന്നു. ജനനം, മരണം, വാർദ്ധക്യം, രോഗം, കർമ്മബന്ധനങ്ങൾ എന്നിവയിൽ നിന്ന് എന്നെ രക്ഷിക്കേണമേ.",
+        "or": "ହେ ମୃତ୍ୟୁଞ୍ଜୟ ମହାଦେବ, ମୁଁ ଆପଣଙ୍କ ଶରଣରେ ଆସିଛି। ଜନ୍ମ, ମୃତ୍ୟୁ, ଜରା, ବ୍ୟାଧି ଓ କର୍ମବନ୍ଧନରୁ ପୀଡ଼ିତ ମୋତେ ରକ୍ଷା କରନ୍ତୁ।",
+        "ne": "हे मृत्युञ्जय महादेव, म हजुरको शरणमा आएको छु। जन्म, मृत्यु, जरा, व्याधि र कर्मबन्धनबाट पीडित मेरो रक्षा गर्नुहोस्।",
+        "fr": "Ô Mrityunjaya Mahadeva, j'ai cherché refuge auprès de toi. Protège-moi des fardeaux de la naissance, de la mort, du vieillissement, de la maladie et des liens karmiques.",
+        "de": "O Mrityunjaya Mahadeva, ich habe Zuflucht bei dir gesucht. Beschütze mich vor den Lasten von Geburt, Tod, Alter, Krankheit und karmischer Bindung.",
+        "es": "Oh Mrityunjaya Mahadeva, he buscado refugio en ti. Protégeme de las cargas del nacimiento, la muerte, la vejez, la enfermedad y las ataduras kármicas.",
+        "pt": "Ó Mrityunjaya Mahadeva, busquei refúgio em ti. Protege-me dos fardos do nascimento, da morte, do envelhecimento, da doença e dos laços cármicos.",
+        "id": "Wahai Mrityunjaya Mahadewa, aku berlindung kepada-Mu. Lindungilah aku dari beban kelahiran, kematian, penuaan, penyakit, dan ikatan karma.",
+        "th": "ข้าแต่พระมฤตยูญชัยมหาเทพ ข้าพเจ้าขอพึ่งพระบารมีแห่งพระองค์ โปรดทรงคุ้มครองข้าพเจ้าจากภาระแห่งการเกิด ความตาย ความชรา โรคภัย และบ่วงกรรมด้วยเทอญ"
       },
       "keywords": {
         "hi": [
@@ -75,6 +165,149 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "मृत्युञ्जयमहादेवः",
+          "मृत्युञ्जयमन्त्रः",
+          "शिवमन्त्रः",
+          "महादेवः",
+          "शिवजपः",
+          "शरणमन्त्रः"
+        ],
+        "pa": [
+          "ਮ੍ਰਿਤਯੁੰਜਯ ਮਹਾਦੇਵ",
+          "ਮ੍ਰਿਤਯੁੰਜਯ ਮੰਤਰ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ",
+          "ਸ਼ਿਵ ਜਾਪ",
+          "ਸ਼ਰਨ ਮੰਤਰ"
+        ],
+        "gu": [
+          "મૃત્યુંજય મહાદેવ",
+          "મૃત્યુંજય મંત્ર",
+          "શિવ મંત્ર",
+          "મહાદેવ",
+          "શિવ જાપ",
+          "શરણ મંત્ર"
+        ],
+        "mr": [
+          "मृत्युंजय महादेव",
+          "मृत्युंजय मंत्र",
+          "शिव मंत्र",
+          "महादेव",
+          "शिव जप",
+          "शरण मंत्र"
+        ],
+        "bn": [
+          "মৃত্যুঞ্জয় মহাদেব",
+          "মৃত্যুঞ্জয় মন্ত্র",
+          "শিব মন্ত্র",
+          "মহাদেব",
+          "শিব জপ",
+          "শরণ মন্ত্র"
+        ],
+        "as": [
+          "মৃত্যুঞ্জয় মহাদেৱ",
+          "মৃত্যুঞ্জয় মন্ত্ৰ",
+          "শিৱ মন্ত্ৰ",
+          "মহাদেৱ",
+          "শিৱ জপ",
+          "শৰণ মন্ত্ৰ"
+        ],
+        "ta": [
+          "மிருத்யுஞ்சய மகாதேவன்",
+          "மிருத்யுஞ்சய மந்திரம்",
+          "சிவ மந்திரம்",
+          "மகாதேவன்",
+          "சிவ ஜபம்",
+          "சரணாகதி"
+        ],
+        "te": [
+          "మృత్యుంజయ మహాదేవ",
+          "మృత్యుంజయ మంత్రం",
+          "శివ మంత్రం",
+          "మహాదేవ",
+          "శివ జపం",
+          "శరణాగతి"
+        ],
+        "kn": [
+          "ಮೃತ್ಯುಂಜಯ ಮಹಾದೇವ",
+          "ಮೃತ್ಯುಂಜಯ ಮಂತ್ರ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಮಹಾದೇವ",
+          "ಶಿವ ಜಪ",
+          "ಶರಣಾಗತಿ"
+        ],
+        "ml": [
+          "മൃത്യുഞ്ജയ മഹാദേവൻ",
+          "മൃത്യുഞ്ജയ മന്ത്രം",
+          "ശിവ മന്ത്രം",
+          "മഹാദേവൻ",
+          "ശിവ ജപം",
+          "ശരണാഗതി"
+        ],
+        "or": [
+          "ମୃତ୍ୟୁଞ୍ଜୟ ମହାଦେବ",
+          "ମୃତ୍ୟୁଞ୍ଜୟ ମନ୍ତ୍ର",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ମହାଦେବ",
+          "ଶିବ ଜପ",
+          "ଶରଣ ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "मृत्युञ्जय महादेव",
+          "मृत्युञ्जय मन्त्र",
+          "शिव मन्त्र",
+          "महादेव",
+          "शिव जप",
+          "शरण मन्त्र"
+        ],
+        "fr": [
+          "mrityunjaya mahadeva",
+          "mantra mrityunjaya",
+          "mantra shiva",
+          "mahadev",
+          "japa shiva",
+          "prière refuge"
+        ],
+        "de": [
+          "mrityunjaya mahadeva",
+          "mrityunjaya mantra",
+          "shiva mantra",
+          "mahadev",
+          "shiva japa",
+          "zufluchtsgebet"
+        ],
+        "es": [
+          "mrityunjaya mahadeva",
+          "mantra mrityunjaya",
+          "mantra shiva",
+          "mahadev",
+          "japa shiva",
+          "oración refugio"
+        ],
+        "pt": [
+          "mrityunjaya mahadeva",
+          "mantra mrityunjaya",
+          "mantra shiva",
+          "mahadev",
+          "japa shiva",
+          "oração refúgio"
+        ],
+        "id": [
+          "mrityunjaya mahadeva",
+          "mantra mrityunjaya",
+          "mantra siwa",
+          "mahadewa",
+          "japa siwa",
+          "doa perlindungan"
+        ],
+        "th": [
+          "มฤตยูญชัยมหาเทพ",
+          "มนต์มฤตยูญชัย",
+          "มนต์พระศิวะ",
+          "มหาเทพ",
+          "บทสวดขอพึ่งพระบารมี"
         ]
       },
       "audio": "mrityunjaya_mahadeva_mantra.mp3"

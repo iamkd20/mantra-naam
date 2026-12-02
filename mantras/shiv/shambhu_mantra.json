@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "शम्भु मंत्र",
-    "en": "Shambhu Mantra"
+    "en": "Shambhu Mantra",
+    "sa": "शम्भुमन्त्रः",
+    "pa": "ਸ਼ੰਭੂ ਮੰਤਰ",
+    "gu": "શંભુ મંત્ર",
+    "mr": "शंभू मंत्र",
+    "bn": "শম্ভু মন্ত্র",
+    "as": "শম্ভু মন্ত্ৰ",
+    "ta": "சம்பு மந்திரம்",
+    "te": "శంభు మంత్రం",
+    "kn": "ಶಂಭು ಮಂತ್ರ",
+    "ml": "ശംഭു മന്ത്രം",
+    "or": "ଶମ୍ଭୁ ମନ୍ତ୍ର",
+    "ne": "शम्भु मन्त्र",
+    "fr": "Mantra de Shambhu",
+    "de": "Shambhu-Mantra",
+    "es": "Mantra de Shambhu",
+    "pt": "Mantra de Shambhu",
+    "id": "Mantra Shambhu",
+    "th": "มนต์พระศัมภุ"
   },
   "mantras": [
     {
       "id": "shambhu_mantra",
       "title": {
         "hi": "शम्भु मंत्र",
-        "en": "Shambhu Mantra"
+        "en": "Shambhu Mantra",
+        "sa": "शम्भुमन्त्रः",
+        "pa": "ਸ਼ੰਭੂ ਮੰਤਰ",
+        "gu": "શંભુ મંત્ર",
+        "mr": "शंभू मंत्र",
+        "bn": "শম্ভু মন্ত্র",
+        "as": "শম্ভু মন্ত্ৰ",
+        "ta": "சம்பு மந்திரம்",
+        "te": "శంభు మంత్రం",
+        "kn": "ಶಂಭು ಮಂತ್ರ",
+        "ml": "ശംഭു മന്ത്രം",
+        "or": "ଶମ୍ଭୁ ମନ୍ତ୍ର",
+        "ne": "शम्भु मन्त्र",
+        "fr": "Mantra de Shambhu",
+        "de": "Shambhu-Mantra",
+        "es": "Mantra de Shambhu",
+        "pt": "Mantra de Shambhu",
+        "id": "Mantra Shambhu",
+        "th": "มนต์พระศัมภุ"
       },
       "mantra": {
         "hi": "ॐ शम्भवे नमः ॥",
-        "en": "Om Shambhave Namah."
+        "en": "Om Shambhave Namah.",
+        "sa": "ॐ शम्भवे नमः ॥",
+        "pa": "ॐ ਸ਼ਮ੍ਭਵੇ ਨਮਹ ॥",
+        "gu": "ૐ શમ્ભવે નમઃ ॥",
+        "mr": "ॐ शम्भवे नमः ॥",
+        "bn": "ॐ শম্ভবে নমঃ ॥",
+        "as": "ॐ শম্ভৱে নমঃ ॥",
+        "ta": "ஓம் ஶம்பவே நமஃ ..",
+        "te": "ఓం శమ్భవే నమః ॥",
+        "kn": "ಓಂ ಶಮ್ಭವೇ ನಮಃ ॥",
+        "ml": "ഓം ശമ്ഭവേ നമഃ ॥",
+        "or": "ଓଁ ଶମ୍ଭବେ ନମଃ ॥",
+        "ne": "ॐ शम्भवे नमः ॥",
+        "fr": "Om Shambhave Namah.",
+        "de": "Om Shambhave Namah.",
+        "es": "Om Shambhave Namah.",
+        "pt": "Om Shambhave Namah.",
+        "id": "Om Shambhave Namah.",
+        "th": "Om Shambhave Namah."
       },
       "description": {
         "hi": "ॐ शम्भवे नमः भगवान शिव के शम्भु स्वरूप को समर्पित पवित्र नाम-जप मंत्र है। 'शम्भु' शिव के मंगलकारी, कल्याणकारी और सुखदायक स्वरूप का प्रसिद्ध नाम है। इस मंत्र का जप शिव भक्ति, मानसिक शांति, एकाग्रता और नाम-स्मरण के लिए किया जाता है।",
-        "en": "Om Shambhave Namah is a sacred devotional name-mantra dedicated to Lord Shiva as Shambhu. Shambhu is a well-known name of Shiva associated with his auspicious, benevolent, and beneficent nature. The mantra is chanted for devotion, mental peace, concentration, and devotional remembrance."
+        "en": "Om Shambhave Namah is a sacred devotional name-mantra dedicated to Lord Shiva as Shambhu. Shambhu is a well-known name of Shiva associated with his auspicious, benevolent, and beneficent nature. The mantra is chanted for devotion, mental peace, concentration, and devotional remembrance.",
+        "sa": "ॐ शम्भवे नमः इति भगवतः शिवस्य शम्भुस्वरूपाय समर्पितः पवित्रः नामजपमन्त्रः अस्ति। 'शम्भुः' शिवस्य मङ्गलकारिणः कल्याणकारिणः सुखदायकस्य च स्वरूपस्य प्रसिद्धं नाम अस्ति। अस्य जपः शिवभक्तये मानसिकशान्तये एकाग्रतायै नामस्मरणाय च क्रियते।",
+        "pa": "ॐ ਸ਼ੰਭਵੇ ਨਮਃ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਸ਼ੰਭੂ ਸਰੂਪ ਨੂੰ ਸਮਰਪਿਤ ਪਵਿੱਤਰ ਨਾਮ-ਜਾਪ ਮੰਤਰ ਹੈ। 'ਸ਼ੰਭੂ' ਸ਼ਿਵ ਦੇ ਮੰਗਲਕਾਰੀ, ਕਲਿਆਣਕਾਰੀ ਅਤੇ ਸੁੱਖ ਦੇਣ ਵਾਲੇ ਸਰੂਪ ਦਾ ਪ੍ਰਸਿੱਧ ਨਾਮ ਹੈ। ਇਸ ਦਾ ਜਾਪ ਸ਼ਿਵ ਭਗਤੀ, ਮਾਨਸਿਕ ਸ਼ਾਂਤੀ, ਇਕਾਗਰਤਾ ਅਤੇ ਨਾਮ-ਸਿਮਰਨ ਲਈ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ૐ શંભવે નમઃ ભગવાન શિવના શંભુ સ્વરૂપને સમર્પિત પવિત્ર નામ-જાપ મંત્ર છે. 'શંભુ' શિવના મંગળકારી, કલ્યાણકારી અને સુખદાયક સ્વરૂપનું પ્રસિદ્ધ નામ છે. તેનો જાપ શિવભક્તિ, માનસિક શાંતિ, એકાગ્રતા અને નામ-સ્મરણ માટે કરવામાં આવે છે.",
+        "mr": "ॐ शम्भवे नमः हा भगवान शिवाच्या शंभू स्वरूपाला समर्पित पवित्र नामजप मंत्र आहे. 'शंभू' हे शिवाच्या मंगलकारी, कल्याणकारी आणि सुखदायक स्वरूपाचे प्रसिद्ध नाव आहे. याचा जप शिवभक्ती, मानसिक शांती, एकाग्रता आणि नामस्मरणासाठी केला जातो.",
+        "bn": "ওম্ শম্ভবে নমঃ ভগবান শিবের শম্ভু রূপে উৎসর্গীকৃত পবিত্র নাম-জপ মন্ত্র। 'শম্ভু' শিবের মঙ্গলময়, কল্যাণকর ও সুখপ্রদ স্বরূপের সুপরিচিত নাম। ভক্তি, মানসিক শান্তি, একাগ্রতা ও নাম-স্মরণের জন্য এই মন্ত্র জপ করা হয়।",
+        "as": "ওঁ শম্ভৱে নমঃ ভগৱান শিৱৰ শম্ভু স্বৰূপত উৎসৰ্গিত পৱিত্ৰ নাম-জপ মন্ত্ৰ। 'শম্ভু' শিৱৰ মঙ্গলময়, কল্যাণকাৰী আৰু সুখদায়ক স্বৰূপৰ প্ৰসিদ্ধ নাম। ভক্তি, মানসিক শান্তি, একাগ্ৰতা আৰু নাম-স্মৰণৰ বাবে এই মন্ত্ৰ জপ কৰা হয়।",
+        "ta": "ஓம் சம்பவே நமஹ என்பது சம்பு வடிவமான சிவபெருமானுக்கு அர்ப்பணிக்கப்பட்ட புனித நாம மந்திரமாகும். மங்களமும் நன்மையும் அருளும் சிவனின் திருநாமமே 'சம்பு' ஆகும். பக்தி, மன அமைதி, ஒருமுகத்தன்மை மற்றும் இறைநினைவிற்காக இது ஜபிக்கப்படுகிறது.",
+        "te": "ఓం శంభవే నమః అనేది శంభు రూపంలోని శివునికి అంకితమైన పవిత్ర నామ మంత్రం. 'శంభు' అనేది మంగళకరమైన, శుభప్రదమైన శివుని ప్రసిద్ధ నామం. భక్తి, మనశ్శాంతి, ఏకాగ్రత మరియు నామస్మరణ కోసం దీనిని జపిస్తారు.",
+        "kn": "ಓಂ ಶಂಭವೇ ನಮಃ ಎಂಬುದು ಶಂಭು ರೂಪದ ಶಿವನಿಗೆ ಸಮರ್ಪಿತವಾದ ಪವಿತ್ರ ನಾಮಮಂತ್ರವಾಗಿದೆ. 'ಶಂಭು' ಎಂದರೆ ಮಂಗಳಕರ ಹಾಗೂ ಕಲ್ಯಾಣಕಾರಿಯಾದ ಶಿವನ ಪ್ರಸಿದ್ಧ ಹೆಸರು. ಭಕ್ತಿ, ಮನಃಶಾಂತಿ, ಏಕಾಗ್ರತೆ ಮತ್ತು ಸ್ಮರಣೆಗಾಗಿ ಇದನ್ನು ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ഓം ശംഭവേ നമഃ എന്നത് ശംഭു രൂപത്തിലുള്ള ശിവന് സമർപ്പിച്ചിട്ടുള്ള പുണ്യ നാമമന്ത്രമാണ്. മംഗളകരവും കരുണാമയവുമായ ശിവന്റെ പ്രസിദ്ധമായ നാമമാണ് 'ശംഭു'. ഭക്തി, മനഃശാന്തി, ഏകാഗ്രത, ഭക്തിസ്മരണ എന്നിവയ്ക്കായി ഇത് ജപിക്കുന്നു.",
+        "or": "ଓଁ ଶମ୍ଭବେ ନମଃ ଭଗବାନ ଶିବଙ୍କ ଶମ୍ଭୁ ସ୍ୱରୂପଙ୍କୁ ସମର୍ପିତ ପବିତ୍ର ନାମ-ଜପ ମନ୍ତ୍ର। 'ଶମ୍ଭୁ' ଶିବଙ୍କ ମଙ୍ଗଳକାରୀ ଓ କଲ୍ୟାଣକାରୀ ସ୍ୱରୂପର ପ୍ରସିଦ୍ଧ ନାମ। ଭକ୍ତି, ମାନସିକ ଶାନ୍ତି, ଏକାଗ୍ରତା ଓ ନାମ-ସ୍ମରଣ ପାଇଁ ଏହା ଜପ କରାଯାଏ।",
+        "ne": "ॐ शम्भवे नमः भगवान् शिवको शम्भु स्वरूपमा समर्पित पवित्र नाम-जप मन्त्र हो। 'शम्भु' शिवको मङ्गलकारी, कल्याणकारी र सुखदायक स्वरूपको प्रसिद्ध नाम हो। यस मन्त्रको जप शिवभक्ति, मानसिक शान्ति, एकाग्रता र नाम-स्मरणका लागि गरिन्छ।",
+        "fr": "Om Shambhave Namah est un mantra sacré dédié au Seigneur Shiva sous sa forme de Shambhu. Shambhu est un nom bien connu de Shiva associé à sa nature auspicieuse et bienveillante. Il est récité pour la dévotion, la paix mentale et la concentration.",
+        "de": "Om Shambhave Namah ist ein heiliges Namensmantra für Shiva als Shambhu. Shambhu ist ein bekannter Name Shivas, der für seine segensreiche und gütige Natur steht. Es wird für Hingabe, inneren Frieden, Konzentration und andächtiges Gedenken gechantet.",
+        "es": "Om Shambhave Namah es un mantra devocional sagrado dedicado al Señor Shiva como Shambhu. Shambhu es un nombre reconocido de Shiva asociado con su naturaleza auspiciosa y benévola. Se recita para la devoción, la paz mental y la concentración.",
+        "pt": "Om Shambhave Namah é um mantra devocional sagrado dedicado ao Senhor Shiva como Shambhu. Shambhu é um nome conhecido de Shiva associado à sua natureza auspiciosa e benevolente. É entoado para devoção, paz mental e concentração.",
+        "id": "Om Shambhave Namah adalah mantra nama suci yang dipersembahkan kepada Dewa Siwa sebagai Shambhu. Shambhu adalah nama terkenal Siwa yang berkaitan dengan sifat-Nya yang penuh berkah dan kebaikan. Mantra ini dilantunkan untuk bakti, ketenangan pikiran, dan konsentrasi.",
+        "th": "โอม ศัมภเว นะมะห์ เป็นมนต์อันศักดิ์สิทธิ์ที่อุทิศแด่พระศิวะในพระนามศัมภุ ซึ่งเป็นพระนามอันเป็นที่รู้จักถึงความเปี่ยมด้วยสิริมงคลและความเมตตากรุณาของพระศิวะ นิยมสวดเพื่อความภักดี ความสงบใจ สมาธิ และการระลึกถึงพระองค์"
       },
       "meaning": {
         "hi": "मंगलकारी और कल्याणकारी भगवान शम्भु को नमन।",
-        "en": "Salutations to the auspicious and benevolent Lord Shambhu."
+        "en": "Salutations to the auspicious and benevolent Lord Shambhu.",
+        "sa": "मङ्गलकारिणे कल्याणकारिणे भगवते शम्भवे नमः।",
+        "pa": "ਮੰਗਲਕਾਰੀ ਅਤੇ ਕਲਿਆਣਕਾਰੀ ਭਗਵਾਨ ਸ਼ੰਭੂ ਨੂੰ ਨਮਨ।",
+        "gu": "મંગળકારી અને કલ્યાણકારી ભગવાન શંભુને નમન.",
+        "mr": "मंगलकारी आणि कल्याणकारी भगवान शंभूंना वंदन.",
+        "bn": "মঙ্গলময় ও কল্যাণকর ভগবান শম্ভুকে প্রণাম।",
+        "as": "মঙ্গলকাৰী আৰু কল্যাণকাৰী ভগৱান শম্ভুক প্ৰণাম।",
+        "ta": "மங்களகரமானவரும் நன்மை அருள்பவருமான பகவான் சம்புவிற்கு வணக்கம்.",
+        "te": "మంగళకరుడు మరియు శుభప్రదుడైన భగవాన్ శంభునికి నమస్కారాలు.",
+        "kn": "ಮಂಗಳಕರ ಮತ್ತು ಕಲ್ಯಾಣಕಾರಿಯಾದ ಭಗವಾನ್ ಶಂಭುವಿಗೆ ನಮನಗಳು.",
+        "ml": "മംഗളകാരിയും കാരുണ്യമൂർത്തിയുമായ ഭഗവാൻ ശംഭുവിന് നമസ്കാരം.",
+        "or": "ମଙ୍ଗଳକାରୀ ଓ କଲ୍ୟାଣକାରୀ ଭଗବାନ ଶମ୍ଭୁଙ୍କୁ ନମସ୍କାର।",
+        "ne": "मङ्गलकारी र कल्याणकारी भगवान् शम्भुलाई नमन।",
+        "fr": "Salutations au Seigneur Shambhu, auspicieux et bienveillant.",
+        "de": "Ehrerbietung an den segensreichen und gütigen Herrn Shambhu.",
+        "es": "Saludos al auspicioso y benevolente Señor Shambhu.",
+        "pt": "Saudações ao auspicioso e benevolente Senhor Shambhu.",
+        "id": "Sembah sujud kepada Dewa Shambhu yang penuh berkah dan kebaikan.",
+        "th": "ขอนอบน้อมแด่พระศัมภุ พระผู้เปี่ยมด้วยสิริมงคลและความเมตตากรุณา"
       },
       "keywords": {
         "hi": [
@@ -77,6 +167,151 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "शम्भुमन्त्रः",
+          "ॐ शम्भवे नमः",
+          "शम्भो",
+          "शिवमन्त्रः",
+          "महादेवः",
+          "शम्भुः",
+          "कल्याणकारी शिवः"
+        ],
+        "pa": [
+          "ਸ਼ੰਭੂ ਮੰਤਰ",
+          "ॐ ਸ਼ੰਭਵੇ ਨਮਃ",
+          "ਸ਼ੰਭੋ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ",
+          "ਸ਼ੰਭੂ"
+        ],
+        "gu": [
+          "શંભુ મંત્ર",
+          "ૐ શંભવે નમઃ",
+          "શંભો",
+          "શિવ મંત્ર",
+          "મહાદેવ",
+          "શંભુ"
+        ],
+        "mr": [
+          "शंभू मंत्र",
+          "ॐ शम्भवे नमः",
+          "शंभो",
+          "शिव मंत्र",
+          "महादेव",
+          "शंभू"
+        ],
+        "bn": [
+          "শম্ভু মন্ত্র",
+          "ওম্ শম্ভবে নমঃ",
+          "শম্ভো",
+          "শিব মন্ত্র",
+          "মহাদেব",
+          "শম্ভু"
+        ],
+        "as": [
+          "শম্ভু মন্ত্ৰ",
+          "ওঁ শম্ভৱে নমঃ",
+          "শম্ভো",
+          "শিৱ মন্ত্ৰ",
+          "মহাদেৱ",
+          "শম্ভু"
+        ],
+        "ta": [
+          "சம்பு மந்திரம்",
+          "ஓம் சம்பவே நமஹ",
+          "சம்போ",
+          "சிவ மந்திரம்",
+          "மகாதேவன்",
+          "சம்பு"
+        ],
+        "te": [
+          "శంభు మంత్రం",
+          "ఓం శంభవే నమః",
+          "శంభో",
+          "శివ మంత్రం",
+          "మహాదేవ",
+          "శంభు"
+        ],
+        "kn": [
+          "ಶಂಭು ಮಂತ್ರ",
+          "ಓಂ ಶಂಭವೇ ನಮಃ",
+          "ಶಂಭೋ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಮಹಾದೇವ",
+          "ಶಂಭು"
+        ],
+        "ml": [
+          "ശംഭു മന്ത്രം",
+          "ഓം ശംഭവേ നമഃ",
+          "ശംഭോ",
+          "ശിവ മന്ത്രം",
+          "മഹാദേവൻ",
+          "ശംഭു"
+        ],
+        "or": [
+          "ଶମ୍ଭୁ ମନ୍ତ୍ର",
+          "ଓଁ ଶମ୍ଭବେ ନମଃ",
+          "ଶମ୍ଭୋ",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ମହାଦେବ",
+          "ଶମ୍ଭୁ"
+        ],
+        "ne": [
+          "शम्भु मन्त्र",
+          "ॐ शम्भवे नमः",
+          "शम्भो",
+          "शिव मन्त्र",
+          "महादेव",
+          "शम्भु"
+        ],
+        "fr": [
+          "mantra shambhu",
+          "om shambhave namah",
+          "shambho",
+          "mantra shiva",
+          "mahadev",
+          "shambhu"
+        ],
+        "de": [
+          "shambhu mantra",
+          "om shambhave namah",
+          "shambho",
+          "shiva mantra",
+          "mahadev",
+          "shambhu"
+        ],
+        "es": [
+          "mantra shambhu",
+          "om shambhave namah",
+          "shambho",
+          "mantra shiva",
+          "mahadev",
+          "shambhu"
+        ],
+        "pt": [
+          "mantra shambhu",
+          "om shambhave namah",
+          "shambho",
+          "mantra shiva",
+          "mahadev",
+          "shambhu"
+        ],
+        "id": [
+          "mantra shambhu",
+          "om shambhave namah",
+          "shambho",
+          "mantra siwa",
+          "mahadewa",
+          "shambhu"
+        ],
+        "th": [
+          "มนต์พระศัมภุ",
+          "โอม ศัมภเว นะมะห์",
+          "ศัมโภ",
+          "มนต์พระศิวะ",
+          "มหาเทพ",
+          "ศัมภุ"
         ]
       },
       "audio": "shambhu_mantra.mp3"

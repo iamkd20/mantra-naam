@@ -4,26 +4,116 @@
   "category": "sita_ram",
   "title": {
     "hi": "ॐ सीतारामाभ्यां नमः॥",
-    "en": "Om Sita Ramabhyam Namah"
+    "en": "Om Sita Ramabhyam Namah",
+    "sa": "ॐ सीतारामाभ्यां नमः॥",
+    "pa": "ਓਮ ਸੀਤਾਰਾਮਾਭਯਾਂ ਨਮਹ॥",
+    "gu": "ૐ સીતારામાભ્યાં નમઃ॥",
+    "mr": "ॐ सीतारामाभ्यां नमः॥",
+    "bn": "ওঁ সীতারামাভ্যাং নমঃ॥",
+    "as": "ওঁ সীতাৰামাভ্যাং নমঃ॥",
+    "ta": "ஓம் சீதாராமாப்யாம் நமஹ॥",
+    "te": "ఓం సీతారామాభ్యాం నమః॥",
+    "kn": "ಓಂ ಸೀತಾರಾಮಾಭ್ಯಾಂ ನಮಃ॥",
+    "ml": "ഓം സീതാരാമാഭ്യാം നമഃ॥",
+    "or": "ଓଁ ସୀତାରାମାଭ୍ୟାଂ ନମଃ॥",
+    "ne": "ॐ सीतारामाभ्यां नमः॥",
+    "fr": "Om Sita Ramabhyam Namah",
+    "de": "Om Sita Ramabhyam Namah",
+    "es": "Om Sita Ramabhyam Namah",
+    "pt": "Om Sita Ramabhyam Namah",
+    "id": "Om Sita Ramabhyam Namah",
+    "th": "โอม สีดารามาภยัม นะมะห์"
   },
   "mantras": [
     {
       "id": "sita_ram_mantra",
       "title": {
         "hi": "ॐ सीतारामाभ्यां नमः॥",
-        "en": "Om Sita Ramabhyam Namah"
+        "en": "Om Sita Ramabhyam Namah",
+        "sa": "ॐ सीतारामाभ्यां नमः॥",
+        "pa": "ਓਮ ਸੀਤਾਰਾਮਾਭਯਾਂ ਨਮਹ॥",
+        "gu": "ૐ સીતારામાભ્યાં નમઃ॥",
+        "mr": "ॐ सीतारामाभ्यां नमः॥",
+        "bn": "ওঁ সীতারামাভ্যাং নমঃ॥",
+        "as": "ওঁ সীতাৰামাভ্যাং নমঃ॥",
+        "ta": "ஓம் சீதாராமாப்யாம் நமஹ॥",
+        "te": "ఓం సీతారామాభ్యాం నమః॥",
+        "kn": "ಓಂ ಸೀತಾರಾಮಾಭ್ಯಾಂ ನಮಃ॥",
+        "ml": "ഓം സീതാരാമാഭ്യാം നമഃ॥",
+        "or": "ଓଁ ସୀତାରାମାଭ୍ୟାଂ ନମଃ॥",
+        "ne": "ॐ सीतारामाभ्यां नमः॥",
+        "fr": "Om Sita Ramabhyam Namah",
+        "de": "Om Sita Ramabhyam Namah",
+        "es": "Om Sita Ramabhyam Namah",
+        "pt": "Om Sita Ramabhyam Namah",
+        "id": "Om Sita Ramabhyam Namah",
+        "th": "โอม สีดารามาภยัม นะมะห์"
       },
       "mantra": {
         "hi": "ॐ सीतारामाभ्यां नमः॥",
-        "en": "Om Sītārāmābhyām Namah"
+        "en": "Om Sītārāmābhyām Namah",
+        "sa": "ॐ सीतारामाभ्यां नमः॥",
+        "pa": "ॐ ਸੀਤਾਰਾਮਾਭ੍ਯਾਂ ਨਮਹ॥",
+        "gu": "ૐ સીતારામાભ્યાં નમઃ॥",
+        "mr": "ॐ सीतारामाभ्यां नमः॥",
+        "bn": "ॐ সীতারামাভ্যাং নমঃ॥",
+        "as": "ॐ সীতাৰামাভ্যাং নমঃ॥",
+        "ta": "ஓம் ஸீதாராமாப்யாம் நமஃ..",
+        "te": "ఓం సీతారామాభ్యాం నమః॥",
+        "kn": "ಓಂ ಸೀತಾರಾಮಾಭ್ಯಾಂ ನಮಃ॥",
+        "ml": "ഓം സീതാരാമാഭ്യാം നമഃ॥",
+        "or": "ଓଁ ସୀତାରାମାଭ୍ଯାଂ ନମଃ॥",
+        "ne": "ॐ सीतारामाभ्यां नमः॥",
+        "fr": "Om Sītārāmābhyām Namah",
+        "de": "Om Sītārāmābhyām Namah",
+        "es": "Om Sītārāmābhyām Namah",
+        "pt": "Om Sītārāmābhyām Namah",
+        "id": "Om Sītārāmābhyām Namah",
+        "th": "Om Sītārāmābhyām Namah"
       },
       "description": {
         "hi": "सीता और राम के संयुक्त स्मरण का मंत्र।",
-        "en": "A devotional invocation of Sita and Rama together."
+        "en": "A devotional invocation of Sita and Rama together.",
+        "sa": "सीतायाः रामस्य च संयुक्तस्मरणाय भक्तिमन्त्रः।",
+        "pa": "ਮਾਤਾ ਸੀਤਾ ਅਤੇ ਭਗਵਾਨ ਰਾਮ ਦੇ ਸਾਂਝੇ ਸਿਮਰਨ ਦਾ ਭਗਤੀ ਮੰਤਰ।",
+        "gu": "સીતા અને રામના સંયુક્ત સ્મરણનો ભક્તિ મંત્ર.",
+        "mr": "सीता आणि रामाच्या संयुक्त स्मरणाचा भक्तिमंत्र.",
+        "bn": "সীতা ও রামের যুগল স্মরণের ভক্তিমূলক মন্ত্র।",
+        "as": "সীতা আৰু ৰামৰ যুগল স্মৰণৰ ভক্তিমূলক মন্ত্ৰ।",
+        "ta": "சீதை மற்றும் ராமரை ஒன்றாக நினைவுகூரும் பக்தி மந்திரம்.",
+        "te": "సీతారాములను కలిపి స్మరించే భక్తి మంత్రం.",
+        "kn": "ಸೀತಾ ಮತ್ತು ರಾಮರನ್ನು ಒಟ್ಟಾಗಿ ಸ್ಮರಿಸುವ ಭಕ್ತಿ ಮಂತ್ರ.",
+        "ml": "സീതയെയും രാമനെയും ഒരുമിച്ച് സ്മരിക്കുന്ന ഭക്തിമന്ത്രം.",
+        "or": "ସୀତା ଓ ରାମଙ୍କ ଯୁଗଳ ସ୍ମରଣର ଭକ୍ତିମନ୍ତ୍ର।",
+        "ne": "सीता र रामको संयुक्त स्मरणको भक्ति मन्त्र।",
+        "fr": "Une invocation dévotionnelle dédiée à Sita et Rama réunis.",
+        "de": "Eine hingebungsvolle Anrufung von Sita und Rama gemeinsam.",
+        "es": "Una invocación devocional conjunta a Sita y Rama.",
+        "pt": "Uma invocação devocional dedicada a Sita e Rama juntos.",
+        "id": "Seruan bakti untuk mengenang Sita dan Rama bersama-sama.",
+        "th": "บทสวดภักดีเพื่อระลึกถึงพระแม่สีดาและพระรามร่วมกัน"
       },
       "meaning": {
         "hi": "यह मंत्र श्रद्धापूर्वक संबंधित देवता के स्मरण और उपासना के लिए जपा जाता है।",
-        "en": "This mantra is traditionally chanted with devotion in remembrance and worship of the associated deity."
+        "en": "This mantra is traditionally chanted with devotion in remembrance and worship of the associated deity.",
+        "sa": "अयं मन्त्रः श्रद्धया भक्त्या च सम्बद्धदेवतायाः स्मरणार्थम् उपासनाय च जप्यते।",
+        "pa": "ਇਹ ਮੰਤਰ ਸ਼ਰਧਾ ਅਤੇ ਭਗਤੀ ਨਾਲ ਸਬੰਧਤ ਦੇਵਤਾ ਦੇ ਸਿਮਰਨ ਅਤੇ ਉਪਾਸਨਾ ਲਈ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "આ મંત્ર શ્રદ્ધાપૂર્વક સંબંધિત દેવતાના સ્મરણ અને ઉપાસના માટે જપવામાં આવે છે.",
+        "mr": "हा मंत्र श्रद्धापूर्वक संबंधित देवतेच्या स्मरण आणि उपासनेसाठी जपला जातो.",
+        "bn": "এই মন্ত্রটি শ্রদ্ধা ও ভক্তির সাথে সংশ্লিষ্ট দেবতার স্মরণ ও উপাসনার জন্য জপ করা হয়।",
+        "as": "এই মন্ত্ৰটি শ্ৰদ্ধা আৰু ভক্তিৰে সংশ্লিষ্ট দেৱতাৰ স্মৰণ আৰু উপাসনাৰ বাবে জপ কৰা হয়।",
+        "ta": "இந்த மந்திரம் பாரம்பரியமாக தொடர்புடைய தெய்வத்தை நினைவுகூர்ந்து வழிபடுவதற்காக பக்தியுடன் ஜபிக்கப்படுகிறது.",
+        "te": "ఈ మంత్రం సంబంధిత దేవతను భక్తితో స్మరించుకుంటూ ఆరాధించడానికి సంప్రదాయబద్ధంగా జపించబడుతుంది.",
+        "kn": "ಈ ಮಂತ್ರವನ್ನು ಸಂಬಂಧಿತ ದೇವತೆಯ ಸ್ಮರಣೆ ಮತ್ತು ಉಪಾಸನೆಗಾಗಿ ಭಕ್ತಿಯಿಂದ ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ബന്ധപ്പെട്ട ദേവതയെ ഭക്തിയോടെ സ്മരിക്കാനും ആരാധിക്കാനും ഈ മന്ത്രം പരമ്പരാഗതമായി ജപിക്കപ്പെടുന്നു.",
+        "or": "ଏହି ମନ୍ତ୍ର ଶ୍ରଦ୍ଧା ଓ ଭକ୍ତିର ସହିତ ସମ୍ବନ୍ଧିତ ଦେବତାଙ୍କ ସ୍ମରଣ ଏବଂ ଉପାସନା ପାଇଁ ଜପ କରାଯାଏ।",
+        "ne": "यो मन्त्र श्रद्धापूर्वक सम्बन्धित देवताको स्मरण र उपासनाका लागि जपिन्छ।",
+        "fr": "Ce mantra est traditionnellement récité avec dévotion pour se souvenir de la divinité associée et l’adorer.",
+        "de": "Dieses Mantra wird traditionell voller Hingabe zum Gedenken und zur Verehrung der jeweiligen Gottheit rezitiert.",
+        "es": "Este mantra se recita tradicionalmente con devoción para recordar y adorar a la deidad asociada.",
+        "pt": "Este mantra é tradicionalmente recitado com devoção em lembrança e adoração à divindade associada.",
+        "id": "Mantra ini secara tradisional dilantunkan dengan penuh bakti untuk mengenang dan memuja dewa atau dewi yang terkait.",
+        "th": "มนต์นี้สวดภาวนาด้วยความศรัทธาและภักดีเพื่อระลึกถึงและบูชาเทพเจ้าที่เกี่ยวข้อง"
       },
       "keywords": {
         "hi": [
@@ -43,6 +133,119 @@
           "siya",
           "shri ram jai ram",
           "mangala bhavana"
+        ],
+        "sa": [
+          "ॐ सीतारामाभ्यां नमः",
+          "सीताराम",
+          "सीता",
+          "रामः"
+        ],
+        "pa": [
+          "ਓਮ ਸੀਤਾਰਾਮਾਭਯਾਂ ਨਮਹ",
+          "ਸੀਤਾ ਰਾਮ",
+          "ਸੀਆ",
+          "ਰਾਮ"
+        ],
+        "gu": [
+          "ૐ સીતારામાભ્યાં નમઃ",
+          "સીતારામ",
+          "સિયા",
+          "રામ"
+        ],
+        "mr": [
+          "ॐ सीतारामाभ्यां नमः",
+          "सीताराम",
+          "सिया",
+          "राम"
+        ],
+        "bn": [
+          "ওঁ সীতারামাভ্যাং নমঃ",
+          "সীতারাম",
+          "সিয়া",
+          "রাম"
+        ],
+        "as": [
+          "ওঁ সীতাৰামাভ্যাং নমঃ",
+          "সীতাৰাম",
+          "চিয়া",
+          "ৰাম"
+        ],
+        "ta": [
+          "ஓம் சீதாராமாப்யாம் நமஹ",
+          "சீதாராம்",
+          "சீதை",
+          "ராமர்"
+        ],
+        "te": [
+          "ఓం సీతారామాభ్యాం నమః",
+          "సీతారామ",
+          "సియా",
+          "రాముడు"
+        ],
+        "kn": [
+          "ಓಂ ಸೀತಾರಾಮಾಭ್ಯಾಂ ನಮಃ",
+          "ಸೀತಾರಾಮ",
+          "ಸಿಯಾ",
+          "ರಾಮ"
+        ],
+        "ml": [
+          "ഓം സീതാരാമാഭ്യാം നമഃ",
+          "സീതാരാമൻ",
+          "സിയാ",
+          "രാമൻ"
+        ],
+        "or": [
+          "ଓଁ ସୀତାରାମାଭ୍ୟାଂ ନମଃ",
+          "ସୀତାରାମ",
+          "ସିୟା",
+          "ରାମ"
+        ],
+        "ne": [
+          "ॐ सीतारामाभ्यां नमः",
+          "सीताराम",
+          "सिया",
+          "राम"
+        ],
+        "fr": [
+          "om sita ramabhyam namah",
+          "sita",
+          "siya",
+          "rama",
+          "mantra"
+        ],
+        "de": [
+          "om sita ramabhyam namah",
+          "sita",
+          "siya",
+          "rama",
+          "mantra"
+        ],
+        "es": [
+          "om sita ramabhyam namah",
+          "sita",
+          "siya",
+          "rama",
+          "mantra"
+        ],
+        "pt": [
+          "om sita ramabhyam namah",
+          "sita",
+          "siya",
+          "rama",
+          "mantra"
+        ],
+        "id": [
+          "om sita ramabhyam namah",
+          "sita",
+          "siya",
+          "rama",
+          "mantra"
+        ],
+        "th": [
+          "โอม สีดารามาภยัม นะมะห์",
+          "พระแม่สีดา",
+          "พระราม",
+          "มนต์"
         ]
       },
       "audio": ""

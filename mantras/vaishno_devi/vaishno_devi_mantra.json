@@ -4,26 +4,116 @@
   "category": "vaishno_devi",
   "title": {
     "hi": "ॐ श्री वैष्णो देव्यै नमः॥",
-    "en": "Om Shri Vaishno Devyai Namah"
+    "en": "Om Shri Vaishno Devyai Namah",
+    "sa": "ॐ श्रीवैष्णोदेव्यै नमः",
+    "pa": "ਓਮ ਸ਼੍ਰੀ ਵੈਸ਼ਨੋ ਦੇਵਯੈ ਨਮਹ",
+    "gu": "ૐ શ્રી વૈષ્ણો દેવ્યૈ નમઃ",
+    "mr": "ॐ श्री वैष्णो देव्यै नमः",
+    "bn": "ওঁ শ্রী বৈষ্ণো দেব্যৈ নমঃ",
+    "as": "ওঁ শ্ৰী বৈষ্ণো দেৱ্যৈ নমঃ",
+    "ta": "ஓம் ஸ்ரீ வைஷ்ணோ தேவ்யை நமஃ",
+    "te": "ఓం శ్రీ వైష్ణో దేవ్యై నమః",
+    "kn": "ಓಂ ಶ್ರೀ ವೈಷ್ಣೋ ದೇವ್ಯೈ ನಮಃ",
+    "ml": "ഓം ശ്രീ വൈഷ്ണോ ദേവ്യൈ നമഃ",
+    "or": "ଓଁ ଶ୍ରୀ ବୈଷ୍ଣୋ ଦେବ୍ୟୈ ନମଃ",
+    "ne": "ॐ श्री वैष्णो देव्यै नमः",
+    "fr": "Om Shri Vaishno Devyai Namah",
+    "de": "Om Shri Vaishno Devyai Namah",
+    "es": "Om Shri Vaishno Devyai Namah",
+    "pt": "Om Shri Vaishno Devyai Namah",
+    "id": "Om Shri Vaishno Devyai Namah",
+    "th": "โอม ศรี ไวษโณ เทวยัย นะมะห์"
   },
   "mantras": [
     {
       "id": "vaishno_devi_mantra",
       "title": {
         "hi": "ॐ श्री वैष्णो देव्यै नमः॥",
-        "en": "Om Shri Vaishno Devyai Namah"
+        "en": "Om Shri Vaishno Devyai Namah",
+        "sa": "ॐ श्रीवैष्णोदेव्यै नमः",
+        "pa": "ਓਮ ਸ਼੍ਰੀ ਵੈਸ਼ਨੋ ਦੇਵਯੈ ਨਮਹ",
+        "gu": "ૐ શ્રી વૈષ્ણો દેવ્યૈ નમઃ",
+        "mr": "ॐ श्री वैष्णो देव्यै नमः",
+        "bn": "ওঁ শ্রী বৈষ্ণো দেব্যৈ নমঃ",
+        "as": "ওঁ শ্ৰী বৈষ্ণো দেৱ্যৈ নমঃ",
+        "ta": "ஓம் ஸ்ரீ வைஷ்ணோ தேவ்யை நமஃ",
+        "te": "ఓం శ్రీ వైష్ణో దేవ్యై నమః",
+        "kn": "ಓಂ ಶ್ರೀ ವೈಷ್ಣೋ ದೇವ್ಯೈ ನಮಃ",
+        "ml": "ഓം ശ്രീ വൈഷ്ണോ ദേവ്യൈ നമഃ",
+        "or": "ଓଁ ଶ୍ରୀ ବୈଷ୍ଣୋ ଦେବ୍ୟୈ ନମଃ",
+        "ne": "ॐ श्री वैष्णो देव्यै नमः",
+        "fr": "Om Shri Vaishno Devyai Namah",
+        "de": "Om Shri Vaishno Devyai Namah",
+        "es": "Om Shri Vaishno Devyai Namah",
+        "pt": "Om Shri Vaishno Devyai Namah",
+        "id": "Om Shri Vaishno Devyai Namah",
+        "th": "โอม ศรี ไวษโณ เทวยัย นะมะห์"
       },
       "mantra": {
         "hi": "ॐ श्री वैष्णो देव्यै नमः॥",
-        "en": "Om Shri Vaishno Devyai Namah"
+        "en": "Om Shri Vaishno Devyai Namah",
+        "sa": "ॐ श्री वैष्णो देव्यै नमः॥",
+        "pa": "ॐ ਸ਼੍ਰੀ ਵੈਸ਼੍ਣੋ ਦੇਵ੍ਯੈ ਨਮਹ॥",
+        "gu": "ૐ શ્રી વૈષ્ણો દેવ્યૈ નમઃ॥",
+        "mr": "ॐ श्री वैष्णो देव्यै नमः॥",
+        "bn": "ॐ শ্রী বৈষ্ণো দেব্যৈ নমঃ॥",
+        "as": "ॐ শ্ৰী ৱৈষ্ণো দেৱ্যৈ নমঃ॥",
+        "ta": "ஓம் ஶ்ரீ வைஷ்ணோ தேவ்யை நமஃ..",
+        "te": "ఓం శ్రీ వైష్ణో దేవ్యై నమః॥",
+        "kn": "ಓಂ ಶ್ರೀ ವೈಷ್ಣೋ ದೇವ್ಯೈ ನಮಃ॥",
+        "ml": "ഓം ശ്രീ വൈഷ്ണോ ദേവ്യൈ നമഃ॥",
+        "or": "ଓଁ ଶ୍ରୀ ବୈଷ୍ଣୋ ଦେବ୍ଯୈ ନମଃ॥",
+        "ne": "ॐ श्री वैष्णो देव्यै नमः॥",
+        "fr": "Om Shri Vaishno Devyai Namah",
+        "de": "Om Shri Vaishno Devyai Namah",
+        "es": "Om Shri Vaishno Devyai Namah",
+        "pt": "Om Shri Vaishno Devyai Namah",
+        "id": "Om Shri Vaishno Devyai Namah",
+        "th": "Om Shri Vaishno Devyai Namah"
       },
       "description": {
         "hi": "माँ वैष्णो देवी के स्मरण का सरल मंत्र।",
-        "en": "A simple devotional invocation of Vaishno Devi."
+        "en": "A simple devotional invocation of Vaishno Devi.",
+        "sa": "मातुः वैष्णोदेव्याः स्मरणस्य सरलः मन्त्रः।",
+        "pa": "ਮਾਂ ਵੈਸ਼ਨੋ ਦੇਵੀ ਦੇ ਸਿਮਰਨ ਦਾ ਸਰਲ ਮੰਤਰ।",
+        "gu": "માતા વૈષ્ણો દેવીના સ્મરણનો સરળ મંત્ર.",
+        "mr": "आई वैष्णोदेवीच्या स्मरणाचा सोपा मंत्र.",
+        "bn": "মা বৈষ্ণো দেবীর স্মরণের সরল মন্ত্র।",
+        "as": "মা বৈষ্ণো দেৱীৰ স্মৰণৰ সৰল মন্ত্ৰ।",
+        "ta": "அன்னை வைஷ்ணோ தேவியை நினைவுகூரும் எளிய மந்திரம்.",
+        "te": "మాతా వైష్ణో దేవిని స్మరించే సరళమైన మంత్రం.",
+        "kn": "ಮಾತೆ ವೈಷ್ಣೋದೇವಿಯ ಸ್ಮರಣೆಯ ಸರಳ ಮಂತ್ರ.",
+        "ml": "വൈഷ്ണോദേവി മാതാവിനെ സ്മരിക്കാനുള്ള ലളിതമായ മന്ത്രം.",
+        "or": "ମାଆ ବୈଷ୍ଣୋ ଦେବୀଙ୍କ ସ୍ମରଣର ସରଳ ମନ୍ତ୍ର।",
+        "ne": "माता वैष्णो देवीको स्मरणको सरल मन्त्र।",
+        "fr": "Une invocation dévotionnelle simple de Maa Vaishno Devi.",
+        "de": "Eine einfache, hingebungsvolle Anrufung von Vaishno Devi.",
+        "es": "Una sencilla invocación devocional a Vaishno Devi.",
+        "pt": "Uma invocação devocional simples a Vaishno Devi.",
+        "id": "Seruan doa sederhana untuk mengingat Maa Vaishno Devi.",
+        "th": "บทสวดอันเรียบง่ายเพื่อระลึกถึงพระแม่ไวษโณเทวี"
       },
       "meaning": {
         "hi": "यह मंत्र श्रद्धापूर्वक संबंधित देवता के स्मरण और उपासना के लिए जपा जाता है।",
-        "en": "This mantra is traditionally chanted with devotion in remembrance and worship of the associated deity."
+        "en": "This mantra is traditionally chanted with devotion in remembrance and worship of the associated deity.",
+        "sa": "अयं मन्त्रः श्रद्धया आराध्यदेवस्य स्मरणाय उपासनायै च जप्यते।",
+        "pa": "ਇਹ ਮੰਤਰ ਸ਼ਰਧਾ ਨਾਲ ਸਬੰਧਿਤ ਦੇਵਤੇ ਦੇ ਸਿਮਰਨ ਅਤੇ ਉਪਾਸਨਾ ਲਈ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "આ મંત્ર શ્રદ્ધાપૂર્વક આરાધ્ય દેવના સ્મરણ અને ઉપાસના માટે જપવામાં આવે છે.",
+        "mr": "हा मंत्र श्रद्धेने आराध्य देवतेचे स्मरण आणि उपासनेसाठी जपला जातो.",
+        "bn": "এই মন্ত্র শ্রদ্ধাভরে আরাধ্য দেবতার স্মরণ ও উপাসনার জন্য জপ করা হয়।",
+        "as": "এই মন্ত্ৰ শ্ৰদ্ধাসহকাৰে আৰাধ্য দেৱতাৰ স্মৰণ আৰু উপাসনাৰ বাবে জপ কৰা হয়।",
+        "ta": "இந்த மந்திரம் இறைவனை பக்தியுடன் நினைவுகூர்ந்து வழிபடுவதற்காக ஜபிக்கப்படுகிறது.",
+        "te": "ఈ మంత్రం ఆరాధ్య దైవాన్ని భక్తితో స్మరించి ఆరాధించడానికి జపించబడుతుంది.",
+        "kn": "ಈ ಮಂತ್ರವನ್ನು ಆರಾಧ್ಯ ದೈವದ ಸ್ಮರಣೆ ಮತ್ತು ಉಪಾಸನೆಗಾಗಿ ಭಕ್ತಿಯಿಂದ ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ആരാധ്യദേവനെ ഭക്തിയോടെ സ്മരിക്കാനും ഉപാസിക്കാനുമായി ഈ മന്ത്രം ജപിക്കപ്പെടുന്നു.",
+        "or": "ଏହି ମନ୍ତ୍ର ଶ୍ରଦ୍ଧାର ସହିତ ଆରାଧ୍ୟ ଦେବତାଙ୍କ ସ୍ମରଣ ଏବଂ ଉପାସନା ପାଇଁ ଜପ କରାଯାଏ।",
+        "ne": "यो मन्त्र श्रद्धापूर्वक आराध्य देवको स्मरण र उपासनाका लागि जपिन्छ।",
+        "fr": "Ce mantra est traditionnellement récité avec dévotion pour se souvenir de la divinité et l'adorer.",
+        "de": "Dieses Mantra wird traditionell voller Hingabe zum Gedenken und zur Verehrung der Gottheit rezitiert.",
+        "es": "Este mantra se recita tradicionalmente con devoción para recordar y adorar a la deidad asociada.",
+        "pt": "Este mantra é recitado tradicionalmente com devoção para lembrar e adorar a divindade associada.",
+        "id": "Mantra ini secara tradisional dilafalkan dengan penuh bakti untuk mengingat dan memuja Dewi yang dipuja.",
+        "th": "มนตรานี้สวดด้วยความศรัทธาเพื่อการระลึกถึงและบูชาเทพเจ้าผู้เป็นที่เคารพ"
       },
       "keywords": {
         "hi": [
@@ -37,6 +127,96 @@
           "Om Shri Vaishno Devyai Namah",
           "jai mata di",
           "ya devi sarva bhuteshu"
+        ],
+        "sa": [
+          "ॐ श्रीवैष्णोदेव्यै नमः",
+          "वैष्णोदेवी",
+          "जय माता दी"
+        ],
+        "pa": [
+          "ਓਮ ਸ਼੍ਰੀ ਵੈਸ਼ਨੋ ਦੇਵਯੈ ਨਮਹ",
+          "ਵੈਸ਼ਨੋ ਦੇਵੀ",
+          "ਜੈ ਮਾਤਾ ਦੀ"
+        ],
+        "gu": [
+          "ૐ શ્રી વૈષ્ણો દેવ્યૈ નમઃ",
+          "વૈષ્ણો દેવી",
+          "જય માતા દી"
+        ],
+        "mr": [
+          "ॐ श्री वैष्णो देव्यै नमः",
+          "वैष्णोदेवी",
+          "जय माता दी"
+        ],
+        "bn": [
+          "ওঁ শ্রী বৈষ্ণো দেব্যৈ নমঃ",
+          "বৈষ্ণো দেবী",
+          "জয় মাতা দি"
+        ],
+        "as": [
+          "ওঁ শ্ৰী বৈষ্ণো দেৱ্যৈ নমঃ",
+          "বৈষ্ণো দেৱী",
+          "জয় মাতা দি"
+        ],
+        "ta": [
+          "ஓம் ஸ்ரீ வைஷ்ணோ தேவ்யை நமஃ",
+          "வைஷ்ணோ தேவி",
+          "ஜெய் மாதா தி"
+        ],
+        "te": [
+          "ఓం శ్రీ వైష్ణో దేవ్యై నమః",
+          "వైష్ణో దేవి",
+          "జై మాతా ది"
+        ],
+        "kn": [
+          "ಓಂ ಶ್ರೀ ವೈಷ್ಣೋ ದೇವ್ಯೈ ನಮಃ",
+          "ವೈಷ್ಣೋದೇವಿ",
+          "ಜೈ ಮಾತಾ ದಿ"
+        ],
+        "ml": [
+          "ഓം ശ്രീ വൈഷ്ണോ ദേവ്യൈ നമഃ",
+          "വൈഷ്ണോദേവി",
+          "ജയ് മാതാ ദി"
+        ],
+        "or": [
+          "ଓଁ ଶ୍ରୀ ବୈଷ୍ଣୋ ଦେବ୍ୟୈ ନମଃ",
+          "ବୈଷ୍ଣୋ ଦେବୀ",
+          "ଜୟ ମାତା ଦି"
+        ],
+        "ne": [
+          "ॐ श्री वैष्णो देव्यै नमः",
+          "वैष्णो देवी",
+          "जय माता दी"
+        ],
+        "fr": [
+          "om shri vaishno devyai namah",
+          "vaishno devi",
+          "jai mata di"
+        ],
+        "de": [
+          "om shri vaishno devyai namah",
+          "vaishno devi",
+          "jai mata di"
+        ],
+        "es": [
+          "om shri vaishno devyai namah",
+          "vaishno devi",
+          "jai mata di"
+        ],
+        "pt": [
+          "om shri vaishno devyai namah",
+          "vaishno devi",
+          "jai mata di"
+        ],
+        "id": [
+          "om shri vaishno devyai namah",
+          "vaishno devi",
+          "jai mata di"
+        ],
+        "th": [
+          "โอม ศรี ไวษโณ เทวยัย นะมะห์",
+          "พระแม่ไวษโณเทวี",
+          "ชัย มาตา ทิ"
         ]
       },
       "audio": ""

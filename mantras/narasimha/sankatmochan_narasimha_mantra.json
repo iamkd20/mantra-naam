@@ -4,26 +4,116 @@
   "category": "narasimha",
   "title": {
     "hi": "संकटमोचन नरसिंह मंत्र",
-    "en": "Sankatmochan Narasimha Mantra"
+    "en": "Sankatmochan Narasimha Mantra",
+    "sa": "सङ्कटमोचननृसिंहमन्त्रः",
+    "pa": "ਸੰਕਟਮੋਚਨ ਨਰਸਿੰਘ ਮੰਤਰ",
+    "gu": "સંકટમોચન નરસિંહ મંત્ર",
+    "mr": "संकटमोचन नरसिंह मंत्र",
+    "bn": "সঙ্কটমোচন নৃসিংহ মন্ত্র",
+    "as": "সংকটমোচন নৃসিংহ মন্ত্ৰ",
+    "ta": "சங்கடமோசன நரசிம்ம மந்திரம்",
+    "te": "సంకటమోచన నరసింహ మంత్రం",
+    "kn": "ಸಂಕಟಮೋಚನ ನರಸಿಂಹ ಮಂತ್ರ",
+    "ml": "സങ്കടമോചന നരസിംഹ മന്ത്രം",
+    "or": "ସଙ୍କଟମୋଚନ ନୃସିଂହ ମନ୍ତ୍ର",
+    "ne": "सङ्कटमोचन नरसिंह मन्त्र",
+    "fr": "Mantra Sankatmochan Narasimha",
+    "de": "Sankatmochan-Narasimha-Mantra",
+    "es": "Mantra Sankatmochan Narasimha",
+    "pt": "Mantra Sankatmochan Narasimha",
+    "id": "Mantra Sankatmochan Narasimha",
+    "th": "มนต์สังกัฏโมจันพระนรสิงห์"
   },
   "mantras": [
     {
       "id": "sankatmochan_narasimha_mantra",
       "title": {
         "hi": "संकटमोचन नरसिंह मंत्र",
-        "en": "Sankatmochan Narasimha Mantra"
+        "en": "Sankatmochan Narasimha Mantra",
+        "sa": "सङ्कटमोचननृसिंहमन्त्रः",
+        "pa": "ਸੰਕਟਮੋਚਨ ਨਰਸਿੰਘ ਮੰਤਰ",
+        "gu": "સંકટમોચન નરસિંહ મંત્ર",
+        "mr": "संकटमोचन नरसिंह मंत्र",
+        "bn": "সঙ্কটমোচন নৃসিংহ মন্ত্র",
+        "as": "সংকটমোচন নৃসিংহ মন্ত্ৰ",
+        "ta": "சங்கடமோசன நரசிம்ம மந்திரம்",
+        "te": "సంకటమోచన నరసింహ మంత్రం",
+        "kn": "ಸಂಕಟಮೋಚನ ನರಸಿಂಹ ಮಂತ್ರ",
+        "ml": "സങ്കടമോചന നരസിംഹ മന്ത്രം",
+        "or": "ସଙ୍କଟମୋଚନ ନୃସିଂହ ମନ୍ତ୍ର",
+        "ne": "सङ्कटमोचन नरसिंह मन्त्र",
+        "fr": "Mantra Sankatmochan Narasimha",
+        "de": "Sankatmochan-Narasimha-Mantra",
+        "es": "Mantra Sankatmochan Narasimha",
+        "pt": "Mantra Sankatmochan Narasimha",
+        "id": "Mantra Sankatmochan Narasimha",
+        "th": "มนต์สังกัฏโมจันพระนรสิงห์"
       },
       "mantra": {
         "hi": "ॐ श्री लक्ष्मीनृसिंहाय नमः॥",
-        "en": "Om Śrī Lakṣmī Nṛsiṁhāya Namaḥ"
+        "en": "Om Śrī Lakṣmī Nṛsiṁhāya Namaḥ",
+        "sa": "ॐ श्री लक्ष्मीनृसिंहाय नमः॥",
+        "pa": "ॐ ਸ਼੍ਰੀ ਲਕ੍ਸ਼੍ਮੀਨ੍ਰਿਸਿਂਹਾਯ ਨਮਹ॥",
+        "gu": "ૐ શ્રી લક્ષ્મીનૃસિંહાય નમઃ॥",
+        "mr": "ॐ श्री लक्ष्मीनृसिंहाय नमः॥",
+        "bn": "ॐ শ্রী লক্ষ্মীনৃসিংহায নমঃ॥",
+        "as": "ॐ শ্ৰী লক্ষ্মীনৃসিংহায নমঃ॥",
+        "ta": "ஓம் ஶ்ரீ லக்ஷ்மீந்ரிஸிம்ஹாய நமஃ..",
+        "te": "ఓం శ్రీ లక్ష్మీనృసింహాయ నమః॥",
+        "kn": "ಓಂ ಶ್ರೀ ಲಕ್ಷ್ಮೀನೃಸಿಂಹಾಯ ನಮಃ॥",
+        "ml": "ഓം ശ്രീ ലക്ഷ്മീനൃസിംഹായ നമഃ॥",
+        "or": "ଓଁ ଶ୍ରୀ ଲକ୍ଷ୍ମୀନୃସିଂହାଯ ନମଃ॥",
+        "ne": "ॐ श्री लक्ष्मीनृसिंहाय नमः॥",
+        "fr": "Om Śrī Lakṣmī Nṛsiṁhāya Namaḥ",
+        "de": "Om Śrī Lakṣmī Nṛsiṁhāya Namaḥ",
+        "es": "Om Śrī Lakṣmī Nṛsiṁhāya Namaḥ",
+        "pt": "Om Śrī Lakṣmī Nṛsiṁhāya Namaḥ",
+        "id": "Om Śrī Lakṣmī Nṛsiṁhāya Namaḥ",
+        "th": "Om Śrī Lakṣmī Nṛsiṁhāya Namaḥ"
       },
       "description": {
         "hi": "भगवान लक्ष्मीनृसिंह का मंगलकारी नाम मंत्र, जो संकटों से रक्षा एवं भय निवारण हेतु जपा जाता है।",
-        "en": "A sacred mantra of Lakshmi Narasimha for protection during difficulties and removal of fear."
+        "en": "A sacred mantra of Lakshmi Narasimha for protection during difficulties and removal of fear.",
+        "sa": "भगवतः लक्ष्मीनृसिंहस्य मङ्गलकारी नाममन्त्रः, यः सङ्कटेभ्यः रक्षायै भयनिवारणाय च जप्यते।",
+        "pa": "ਭਗਵਾਨ ਲਕਸ਼ਮੀ ਨਰਸਿੰਘ ਦਾ ਮੰਗਲਕਾਰੀ ਨਾਮ ਮੰਤਰ, ਜੋ ਮੁਸ਼ਕਲਾਂ ਤੋਂ ਰੱਖਿਆ ਅਤੇ ਡਰ ਦੂਰ ਕਰਨ ਲਈ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ભગવાન લક્ષ્મીનૃસિંહનો મંગળકારી નામ મંત્ર, જે સંકટોથી રક્ષણ અને ભય નિવારણ માટે જપવામાં આવે છે.",
+        "mr": "भगवान लक्ष्मीनृसिंहांचा मंगलकारी नाम मंत्र, जो संकटांपासून रक्षण आणि भय निवारणासाठी जपला जातो.",
+        "bn": "ভগবান লক্ষ্মীনৃসিংহের মঙ্গলকারী নাম মন্ত্র, যা সংকট থেকে রক্ষা ও ভয় নিবারণের জন্য জপ করা হয়।",
+        "as": "ভগৱান লক্ষ্মীনৃসিংহৰ মংগলকাৰী নাম মন্ত্ৰ, যাক সংকটৰ পৰা সুৰক্ষা আৰু ভয় নিবাৰণৰ বাবে জপ কৰা হয়।",
+        "ta": "துன்பங்களிலிருந்து பாதுகாப்பிற்கும் பயத்தைப் போக்கவும் ஓதப்படும் லட்சுமி நரசிம்மரின் புனித மந்திரம்.",
+        "te": "కష్టాల నుండి రక్షణ మరియు భయ నివారణ కోసం జపించే లక్ష్మీ నరసింహుని పవిత్ర మంత్రం.",
+        "kn": "ಕಷ್ಟಗಳಿಂದ ರಕ್ಷಣೆ ಮತ್ತು ಭಯ ನಿವಾರಣೆಗಾಗಿ ಪಠಿಸುವ ಲಕ್ಷ್ಮೀ ನರಸಿಂಹನ ಪವಿತ್ರ ಮಂತ್ರ.",
+        "ml": "കഷ്ടപ്പാടുകളിൽ നിന്നുള്ള സംരക്ഷണത്തിനും ഭയനിവാരണത്തിനുമായി ജപിക്കുന്ന ലക്ഷ്മി നരസിംഹത്തിന്റെ പവിത്ര മന്ത്രം.",
+        "or": "ଭଗବାନ ଲକ୍ଷ୍ମୀନୃସିଂହଙ୍କ ମଙ୍ଗଳକାରୀ ନାମ ମନ୍ତ୍ର, ଯାହା ସଙ୍କଟରୁ ରକ୍ଷା ଓ ଭୟ ନିବାରଣ ପାଇଁ ଜପ କରାଯାଏ।",
+        "ne": "भगवान् लक्ष्मीनृसिंहको मङ्गलकारी नाम मन्त्र, जुन सङ्कटबाट रक्षा र भय निवारणका लागि जपिन्छ।",
+        "fr": "Un mantra sacré de Lakshmi Narasimha pour la protection dans les difficultés et l'élimination de la peur.",
+        "de": "Ein heiliges Mantra von Lakshmi Narasimha zum Schutz in schwierigen Zeiten und zur Beseitigung von Furcht.",
+        "es": "Un mantra sagrado de Lakshmi Narasimha para protección en las dificultades y eliminación del miedo.",
+        "pt": "Um mantra sagrado de Lakshmi Narasimha para proteção nas dificuldades e remoção do medo.",
+        "id": "Mantra suci Lakshmi Narasimha untuk perlindungan saat menghadapi kesulitan dan penghilang rasa takut.",
+        "th": "มนต์อันศักดิ์สิทธิ์แห่งพระลักษมีนรสิงห์ เพื่อความคุ้มครองในยามคับขันและขจัดความหวาดกลัว"
       },
       "meaning": {
         "hi": "मैं भगवान लक्ष्मीनृसिंह को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Lakshmi Narasimha."
+        "en": "I bow to Lord Lakshmi Narasimha.",
+        "sa": "अहं भगवन्तं लक्ष्मीनृसिंहं प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਲਕਸ਼ਮੀ ਨਰਸਿੰਘ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન લક્ષ્મીનૃસિંહને પ્રણામ કરું છું.",
+        "mr": "मी भगवान लक्ष्मीनृसिंहांना प्रणाम करतो.",
+        "bn": "আমি ভগবান লক্ষ্মীনৃসিংহকে প্রণাম জানাই।",
+        "as": "মই ভগৱান লক্ষ্মীনৃসিংহক প্ৰণাম জনাইছোঁ।",
+        "ta": "நான் பகவான் லட்சுமி நரசிம்மரை வணங்குகிறேன்.",
+        "te": "నేను భగవాన్ లక్ష్మీ నరసింహునికి నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಭಗವಾನ್ ಲಕ್ಷ್ಮೀ ನರಸಿಂಹನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഭഗവാൻ ലക്ഷ്മി നരസിംഹത്തെ നമസ്കരിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ଲକ୍ଷ୍ମୀନୃସିଂହଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् लक्ष्मीनृसिंहलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Lakshmi Narasimha.",
+        "de": "Ich verneige mich vor dem Herrn Lakshmi Narasimha.",
+        "es": "Me inclino ante el Señor Lakshmi Narasimha.",
+        "pt": "Eu me curvo diante do Senhor Lakshmi Narasimha.",
+        "id": "Saya bersujud kepada Dewa Lakshmi Narasimha.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระลักษมีนรสิงห์"
       },
       "keywords": {
         "hi": [
@@ -42,6 +132,114 @@
           "narashimha",
           "prahlada",
           "ugra"
+        ],
+        "sa": [
+          "लक्ष्मीनृसिंहः",
+          "सङ्कटमोचनः",
+          "नृसिंहः",
+          "प्रह्लादः"
+        ],
+        "pa": [
+          "ਲਕਸ਼ਮੀ ਨਰਸਿੰਘ",
+          "ਸੰਕਟਮੋਚਨ",
+          "ਨਰਸਿੰਘ",
+          "ਪ੍ਰਹਿਲਾਦ"
+        ],
+        "gu": [
+          "લક્ષ્મીનૃસિંહ",
+          "સંકટમોચન",
+          "નૃસિંહ",
+          "પ્રહલાદ"
+        ],
+        "mr": [
+          "लक्ष्मीनृसिंह",
+          "संकटमोचन",
+          "नृसिंह",
+          "प्रल्हाद"
+        ],
+        "bn": [
+          "লক্ষ্মীনৃসিংহ",
+          "সঙ্কটমোচন",
+          "নৃসিংহ",
+          "প্রহ্লাদ"
+        ],
+        "as": [
+          "লক্ষ্মীনৃসিংহ",
+          "সংকটমোচন",
+          "নৃসিংহ",
+          "প্ৰহ্লাদ"
+        ],
+        "ta": [
+          "லட்சுமி நரசிம்மர்",
+          "சங்கடமோசன",
+          "நரசிம்மர்",
+          "பிரகலாதன்"
+        ],
+        "te": [
+          "లక్ష్మీ నరసింహ",
+          "సంకటమోచన",
+          "నరసింహ",
+          "ప్రహ్లాద"
+        ],
+        "kn": [
+          "ಲಕ್ಷ್ಮೀ ನರಸಿಂಹ",
+          "ಸಂಕಟಮೋಚನ",
+          "ನರಸಿಂಹ",
+          "ಪ್ರಹ್ಲಾದ"
+        ],
+        "ml": [
+          "ലക്ഷ്മി നരസിംഹം",
+          "സങ്കടമോചന",
+          "നരസിംഹം",
+          "പ്രഹ്ലാദൻ"
+        ],
+        "or": [
+          "ଲକ୍ଷ୍ମୀନୃସିଂହ",
+          "ସଙ୍କଟମୋଚନ",
+          "ନୃସିଂହ",
+          "ପ୍ରହ୍ଲାଦ"
+        ],
+        "ne": [
+          "लक्ष्मीनृसिंह",
+          "सङ्कटमोचन",
+          "नृसिंह",
+          "प्रह्लाद"
+        ],
+        "fr": [
+          "lakshmi narasimha",
+          "protection",
+          "narasimha",
+          "prahlada"
+        ],
+        "de": [
+          "lakshmi narasimha",
+          "schutz",
+          "narasimha",
+          "prahlada"
+        ],
+        "es": [
+          "lakshmi narasimha",
+          "protección",
+          "narasimha",
+          "prahlada"
+        ],
+        "pt": [
+          "lakshmi narasimha",
+          "proteção",
+          "narasimha",
+          "prahlada"
+        ],
+        "id": [
+          "lakshmi narasimha",
+          "perlindungan",
+          "narasimha",
+          "prahlada"
+        ],
+        "th": [
+          "ลักษมีนรสิงห์",
+          "ความคุ้มครอง",
+          "พระนรสิงห์",
+          "ประหลาท"
         ]
       },
       "audio": ""

@@ -4,26 +4,116 @@
   "category": "durga",
   "title": {
     "hi": "कूष्माण्डा मंत्र",
-    "en": "Kushmanda Mantra"
+    "en": "Kushmanda Mantra",
+    "sa": "कूष्माण्डामन्त्रः",
+    "pa": "ਕੂਸ਼ਮਾਂਡਾ ਮੰਤਰ",
+    "gu": "કૂષ્માંડા મંત્ર",
+    "mr": "कूष्मांडा मंत्र",
+    "bn": "কুষ্মাণ্ডা মন্ত্র",
+    "as": "কুষ্মাণ্ডা মন্ত্ৰ",
+    "ta": "கூஷ்மாண்டா மந்திரம்",
+    "te": "కూష్మాండా మంత్రం",
+    "kn": "ಕೂಷ್ಮಾಂಡಾ ಮಂತ್ರ",
+    "ml": "കൂഷ്മാണ്ഡാ മന്ത്രം",
+    "or": "କୂଷ୍ମାଣ୍ଡା ମନ୍ତ୍ର",
+    "ne": "कूष्माण्डा मन्त्र",
+    "fr": "Mantra de Kushmanda",
+    "de": "Kushmanda-Mantra",
+    "es": "Mantra de Kushmanda",
+    "pt": "Mantra de Kushmanda",
+    "id": "Mantra Kushmanda",
+    "th": "มนต์พระแม่กูษมาณฑา"
   },
   "mantras": [
     {
       "id": "kushmanda_mantra",
       "title": {
         "hi": "कूष्माण्डा मंत्र",
-        "en": "Kushmanda Mantra"
+        "en": "Kushmanda Mantra",
+        "sa": "कूष्माण्डामन्त्रः",
+        "pa": "ਕੂਸ਼ਮਾਂਡਾ ਮੰਤਰ",
+        "gu": "કૂષ્માંડા મંત્ર",
+        "mr": "कूष्मांडा मंत्र",
+        "bn": "কুষ্মাণ্ডা মন্ত্র",
+        "as": "কুষ্মাণ্ডা মন্ত্ৰ",
+        "ta": "கூஷ்மாண்டா மந்திரம்",
+        "te": "కూష్మాండా మంత్రం",
+        "kn": "ಕೂಷ್ಮಾಂಡಾ ಮಂತ್ರ",
+        "ml": "കൂഷ്മാണ്ഡാ മന്ത്രം",
+        "or": "କୂଷ୍ମାଣ୍ଡା ମନ୍ତ୍ର",
+        "ne": "कूष्माण्डा मन्त्र",
+        "fr": "Mantra de Kushmanda",
+        "de": "Kushmanda-Mantra",
+        "es": "Mantra de Kushmanda",
+        "pt": "Mantra de Kushmanda",
+        "id": "Mantra Kushmanda",
+        "th": "มนต์พระแม่กูษมาณฑา"
       },
       "mantra": {
         "hi": "ॐ देवी कूष्माण्डायै नमः॥",
-        "en": "Om Devī Kūṣmāṇḍāyai Namaḥ"
+        "en": "Om Devī Kūṣmāṇḍāyai Namaḥ",
+        "sa": "ॐ देवी कूष्माण्डायै नमः॥",
+        "pa": "ॐ ਦੇਵੀ ਕੂਸ਼੍ਮਾਣ੍ਡਾਯੈ ਨਮਹ॥",
+        "gu": "ૐ દેવી કૂષ્માણ્ડાયૈ નમઃ॥",
+        "mr": "ॐ देवी कूष्माण्डायै नमः॥",
+        "bn": "ॐ দেবী কূষ্মাণ্ডাযৈ নমঃ॥",
+        "as": "ॐ দেৱী কূষ্মাণ্ডাযৈ নমঃ॥",
+        "ta": "ஓம் தேவீ கூஷ்மாண்டாயை நமஃ..",
+        "te": "ఓం దేవీ కూష్మాణ్డాయై నమః॥",
+        "kn": "ಓಂ ದೇವೀ ಕೂಷ್ಮಾಣ್ಡಾಯೈ ನಮಃ॥",
+        "ml": "ഓം ദേവീ കൂഷ്മാണ്ഡായൈ നമഃ॥",
+        "or": "ଓଁ ଦେବୀ କୂଷ୍ମାଣ୍ଡାଯୈ ନମଃ॥",
+        "ne": "ॐ देवी कूष्माण्डायै नमः॥",
+        "fr": "Om Devī Kūṣmāṇḍāyai Namaḥ",
+        "de": "Om Devī Kūṣmāṇḍāyai Namaḥ",
+        "es": "Om Devī Kūṣmāṇḍāyai Namaḥ",
+        "pt": "Om Devī Kūṣmāṇḍāyai Namaḥ",
+        "id": "Om Devī Kūṣmāṇḍāyai Namaḥ",
+        "th": "Om Devī Kūṣmāṇḍāyai Namaḥ"
       },
       "description": {
         "hi": "माँ कूष्माण्डा नवदुर्गा का चतुर्थ स्वरूप हैं। वे सृष्टि की आदिशक्ति एवं तेज, स्वास्थ्य और समृद्धि की अधिष्ठात्री हैं।",
-        "en": "Goddess Kushmanda is the fourth form of Navadurga and is revered as the cosmic creator, bestowing health, vitality, and prosperity."
+        "en": "Goddess Kushmanda is the fourth form of Navadurga and is revered as the cosmic creator, bestowing health, vitality, and prosperity.",
+        "sa": "माता कूष्माण्डा नवदुर्गायाः चतुर्थं स्वरूपम् अस्ति। सा सृष्टेः आदिशक्तिः तेज-स्वास्थ्य-समृद्धीनाम् अधिष्ठात्री च।",
+        "pa": "ਮਾਂ ਕੂਸ਼ਮਾਂਡਾ ਨਵਦੁਰਗਾ ਦਾ ਚੌਥਾ ਸਰੂਪ ਹਨ। ਉਹ ਸ੍ਰਿਸ਼ਟੀ ਦੀ ਆਦਿਸ਼ਕਤੀ ਅਤੇ ਤੇਜ, ਸਿਹਤ ਅਤੇ ਖੁਸ਼ਹਾਲੀ ਦੀ ਅਧਿਸ਼ਠਾਤਰੀ ਹਨ।",
+        "gu": "માતા કૂષ્માંડા નવદુર્ગાનું ચતુર્થ સ્વરૂપ છે. તેઓ સૃષ્ટિની આદિશક્તિ તથા તેજ, સ્વાસ્થ્ય અને સમૃદ્ધિનાં અધિષ્ઠાત્રી છે.",
+        "mr": "माँ कूष्मांडा नवदुर्गाचे चतुर्थ रूप आहे. त्या सृष्टीची आदिशक्ती असून तेज, आरोग्य आणि समृद्धीच्या अधिष्ठात्री आहेत.",
+        "bn": "মা কুষ্মাণ্ডা নবদুর্গার চতুর্থ স্বরূপ। তিনি সৃষ্টির আদিশক্তি এবং তেজ, স্বাস্থ্য ও সমৃদ্ধির অধিষ্ঠাত্রী।",
+        "as": "মা কুষ্মাণ্ডা নৱদুৰ্গাৰ চতুৰ্থ স্বৰূপ। তেওঁ সৃষ্টিৰ আদিশক্তি তথা তেজ, স্বাস্থ্য আৰু সমৃদ্ধিৰ অধিষ্ঠাত্ৰী।",
+        "ta": "அன்னை கூஷ்மாண்டா நவதுர்கையின் நான்காவது வடிவம் ஆவார். பிரபஞ்சத்தைப் படைத்த ஆதிசக்தியான இவர் ஆரோக்கியம், தேஜஸ் மற்றும் வளத்தை அருள்கிறார்.",
+        "te": "కూష్మాండా మాత నవదుర్గలలో నాలుగవ స్వరూపం. ఆమె సృష్టి ఆదిశక్తి మరియు తేజస్సు, ఆరోగ్యం, సమృద్ధిని ప్రసాదించే తల్లి.",
+        "kn": "ಮಾತೆ ಕೂಷ್ಮಾಂಡಾ ನವದುರ್ಗೆಯ ನಾಲ್ಕನೆಯ ಸ್ವರೂಪ. ಆಕೆ ಸೃಷ್ಟಿಯ ಆದಿಶಕ್ತಿಯಾಗಿದ್ದು, ತೇಜಸ್ಸು, ಆರೋಗ್ಯ ಮತ್ತು ಸಮೃದ್ಧಿಯನ್ನು ಕರುಣಿಸುತ್ತಾಳೆ.",
+        "ml": "മാതാ കൂഷ്മാണ്ഡ നവദുർഗ്ഗയുടെ നാലാമത്തെ സ്വരൂപമാണ്. പ്രപഞ്ചത്തിന്റെ ആദിശക്തിയായ അവിടുന്ന് ആരോഗ്യവും തേജസ്സും സമൃദ്ധിയും നൽകുന്നു.",
+        "or": "ମାଆ କୂଷ୍ମାଣ୍ଡା ନବଦୁର୍ଗାଙ୍କର ଚତୁର୍ଥ ସ୍ୱରୂପ। ସେ ସୃଷ୍ଟିର ଆଦିଶକ୍ତି ଏବଂ ତେଜ, ସ୍ୱାସ୍ଥ୍ୟ ଓ ସମୃଦ୍ଧିର ଅଧିଷ୍ଠାତ୍ରୀ।",
+        "ne": "माँ कूष्माण्डा नवदुर्गाको चतुर्थ स्वरूप हुन्। उनी सृष्टिकी आदिशक्ति तथा तेज, स्वास्थ्य र समृद्धिकी अधिष्ठात्री हुन्।",
+        "fr": "La Déesse Kushmanda est la quatrième forme de Navadurga et est vénérée comme la créatrice cosmique qui accorde santé, vitalité et prospérité.",
+        "de": "Göttin Kushmanda ist die vierte Form der Navadurga und wird als kosmische Schöpferin verehrt, die Gesundheit, Lebenskraft und Wohlstand schenkt.",
+        "es": "La Diosa Kushmanda es la cuarta forma de Navadurga y es venerada como la creadora cósmica que otorga salud, vitalidad y prosperidad.",
+        "pt": "A Deusa Kushmanda é a quarta forma de Navadurga e é venerada como a criadora cósmica que concede saúde, vitalidade e prosperidade.",
+        "id": "Dewi Kushmanda adalah wujud keempat Navadurga yang dipuja sebagai pencipta kosmos pemberi kesehatan, daya hidup, dan kemakmuran.",
+        "th": "พระแม่กูษมาณฑาทรงเป็นปางที่สี่ของนวทุรคา ทรงได้รับการบูชาในฐานะพลังสร้างสรรค์แห่งจักรวาล ผู้ประทานสุขภาพ ความมีชีวิตชีวา และความเจริญรุ่งเรือง"
       },
       "meaning": {
         "hi": "मैं सृष्टि की आदिशक्ति माँ कूष्माण्डा को प्रणाम करता हूँ।",
-        "en": "I bow to Goddess Kushmanda, the primordial creative force of the universe."
+        "en": "I bow to Goddess Kushmanda, the primordial creative force of the universe.",
+        "sa": "अहं सृष्टेः आदिशक्तिं मातरं कूष्माण्डां प्रणमामि।",
+        "pa": "ਮੈਂ ਸ੍ਰਿਸ਼ਟੀ ਦੀ ਆਦਿਸ਼ਕਤੀ ਮਾਂ ਕੂਸ਼ਮਾਂਡਾ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું સૃષ્ટિની આદિશક્તિ માતા કૂષ્માંડાને પ્રણામ કરું છું.",
+        "mr": "मी सृष्टीची आदिशक्ती माँ कूष्मांडाला वंदन करतो.",
+        "bn": "আমি সৃষ্টির আদিশক্তি মা কুষ্মাণ্ডাকে প্রণাম করি।",
+        "as": "মই সৃষ্টিৰ আদিশক্তি মা কুষ্মাণ্ডাক প্ৰণাম জনাইছোঁ।",
+        "ta": "பிரபஞ்சத்தின் ஆதிசக்தியான அன்னை கூஷ்மாண்டாவை நான் வணங்குகிறேன்.",
+        "te": "సృష్టి ఆదిశక్తి అయిన కూష్మాండా మాతకు నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಸೃಷ್ಟಿಯ ಆದಿಶಕ್ತಿಯಾದ ಮಾತೆ ಕೂಷ್ಮಾಂಡಾಳಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "പ്രപഞ്ചത്തിന്റെ ആദിശക്തിയായ മാതാ കൂഷ്മാണ്ഡയെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ସୃଷ୍ଟିର ଆଦିଶକ୍ତି ମାଆ କୂଷ୍ମାଣ୍ଡାଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म सृष्टिकी आदिशक्ति माँ कूष्माण्डालाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant la Déesse Kushmanda, la force créatrice primordiale de l’univers.",
+        "de": "Ich verneige mich vor Göttin Kushmanda, der uranfänglichen Schöpfungskraft des Universums.",
+        "es": "Me inclino ante la Diosa Kushmanda, la fuerza creadora primordial del universo.",
+        "pt": "Eu me inclino diante da Deusa Kushmanda, a força criadora primordial do universo.",
+        "id": "Aku bersujud kepada Dewi Kushmanda, daya pencipta purba alam semesta.",
+        "th": "ข้าพเจ้าขอน้อมสักการะพระแม่กูษมาณฑา พลังแห่งการสร้างสรรค์ดั้งเดิมของจักรวาล"
       },
       "keywords": {
         "hi": [
@@ -45,6 +135,132 @@
           "ya devi sarva bhuteshu",
           "sarva mangal mangalye",
           "om aing hring kling"
+        ],
+        "sa": [
+          "कूष्माण्डा",
+          "चतुर्थनवरात्रः",
+          "देवीकूष्माण्डा",
+          "मन्त्रः",
+          "दुर्गा"
+        ],
+        "pa": [
+          "ਕੂਸ਼ਮਾਂਡਾ",
+          "ਚੌਥਾ ਨਵਰਾਤਰਾ",
+          "ਦੇਵੀ ਕੂਸ਼ਮਾਂਡਾ",
+          "ਮੰਤਰ",
+          "ਦੁਰਗਾ"
+        ],
+        "gu": [
+          "કૂષ્માંડા",
+          "ચતુર્થ નવરાત્ર",
+          "દેવી કૂષ્માંડા",
+          "મંત્ર",
+          "દુર્ગા"
+        ],
+        "mr": [
+          "कूष्मांडा",
+          "चतुर्थ नवरात्र",
+          "देवी कूष्मांडा",
+          "मंत्र",
+          "दुर्गा"
+        ],
+        "bn": [
+          "কুষ্মাণ্ডা",
+          "চতুর্থ নবরাত্র",
+          "দেবী কুষ্মাণ্ডা",
+          "মন্ত্র",
+          "দুর্গা"
+        ],
+        "as": [
+          "কুষ্মাণ্ডা",
+          "চতুৰ্থ নৱৰাত্ৰ",
+          "দেৱী কুষ্মাণ্ডা",
+          "মন্ত্ৰ",
+          "দুৰ্গা"
+        ],
+        "ta": [
+          "கூஷ்மாண்டா",
+          "நான்காம் நவராத்திரி",
+          "தேவி கூஷ்மாண்டா",
+          "மந்திரம்",
+          "துர்கா"
+        ],
+        "te": [
+          "కూష్మాండ",
+          "నాల్గవ నవదుర్గ",
+          "దేవి కూష్మాండ",
+          "మంత్రం",
+          "దుర్గా"
+        ],
+        "kn": [
+          "ಕೂಷ್ಮಾಂಡಾ",
+          "ನಾಲ್ಕನೇ ನವರಾತ್ರಿ",
+          "ದೇವಿ ಕೂಷ್ಮಾಂಡಾ",
+          "ಮಂತ್ರ",
+          "ದುರ್ಗಾ"
+        ],
+        "ml": [
+          "കൂഷ്മാണ്ഡ",
+          "നാലാം നവദുർഗ്ഗ",
+          "ദേവി കൂഷ്മാണ്ഡ",
+          "മന്ത്രം",
+          "ദുർഗ്ഗ"
+        ],
+        "or": [
+          "କୂଷ୍ମାଣ୍ଡା",
+          "ଚତୁର୍ଥ ନବରାତ୍ର",
+          "ଦେବୀ କୂଷ୍ମାଣ୍ଡା",
+          "ମନ୍ତ୍ର",
+          "ଦୁର୍ଗା"
+        ],
+        "ne": [
+          "कूष्माण्डा",
+          "चतुर्थ नवरात्र",
+          "देवी कूष्माण्डा",
+          "मन्त्र",
+          "दुर्गा"
+        ],
+        "fr": [
+          "kushmanda",
+          "quatrième navadurga",
+          "déesse kushmanda",
+          "durga",
+          "mantra"
+        ],
+        "de": [
+          "kushmanda",
+          "vierte navadurga",
+          "göttin kushmanda",
+          "durga",
+          "mantra"
+        ],
+        "es": [
+          "kushmanda",
+          "cuarta navadurga",
+          "diosa kushmanda",
+          "durga",
+          "mantra"
+        ],
+        "pt": [
+          "kushmanda",
+          "quarta navadurga",
+          "deusa kushmanda",
+          "durga",
+          "mantra"
+        ],
+        "id": [
+          "kushmanda",
+          "navadurga keempat",
+          "dewi kushmanda",
+          "durga",
+          "mantra"
+        ],
+        "th": [
+          "กูษมาณฑา",
+          "นวทุรคา",
+          "นวราตรี",
+          "พระแม่ทุรคา",
+          "มนต์"
         ]
       },
       "audio": "",

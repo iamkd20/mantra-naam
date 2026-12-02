@@ -4,26 +4,116 @@
   "category": "saraswati",
   "title": {
     "hi": "ॐ महासरस्वत्यै नमः",
-    "en": "Om Mahasaraswatyai Namah"
+    "en": "Om Mahasaraswatyai Namah",
+    "sa": "ॐ महासरस्वत्यै नमः",
+    "pa": "ਓਮ ਮਹਾਸਰਸਵਤਯੈ ਨਮਹ",
+    "gu": "ૐ મહાસરસ્વત્યૈ નમઃ",
+    "mr": "ॐ महासरस्वत्यै नमः",
+    "bn": "ওঁ মহাসরস্বত্যৈ নমঃ",
+    "as": "ওঁ মহাসৰস্বত্যৈ নমঃ",
+    "ta": "ஓம் மஹாசரஸ்வத்யை நமஹ",
+    "te": "ఓం మహాసరస్వత్యై నమః",
+    "kn": "ಓಂ ಮಹಾಸರಸ್ವತ್ಯೈ ನಮಃ",
+    "ml": "ഓം മഹാസരസ്വത്യൈ നമഃ",
+    "or": "ଓଁ ମହାସରସ୍ୱତ୍ୟୈ ନମଃ",
+    "ne": "ॐ महासरस्वत्यै नमः",
+    "fr": "Om Mahasaraswatyai Namah",
+    "de": "Om Mahasaraswatyai Namah",
+    "es": "Om Mahasaraswatyai Namah",
+    "pt": "Om Mahasaraswatyai Namah",
+    "id": "Om Mahasaraswatyai Namah",
+    "th": "โอม มหาสรัสวัตไย นะมะห์"
   },
   "mantras": [
     {
       "id": "om_mahasaraswatyai_namah",
       "title": {
         "hi": "ॐ महासरस्वत्यै नमः",
-        "en": "Om Mahasaraswatyai Namah"
+        "en": "Om Mahasaraswatyai Namah",
+        "sa": "ॐ महासरस्वत्यै नमः",
+        "pa": "ਓਮ ਮਹਾਸਰਸਵਤਯੈ ਨਮਹ",
+        "gu": "ૐ મહાસરસ્વત્યૈ નમઃ",
+        "mr": "ॐ महासरस्वत्यै नमः",
+        "bn": "ওঁ মহাসরস্বত্যৈ নমঃ",
+        "as": "ওঁ মহাসৰস্বত্যৈ নমঃ",
+        "ta": "ஓம் மஹாசரஸ்வத்யை நமஹ",
+        "te": "ఓం మహాసరస్వత్యై నమః",
+        "kn": "ಓಂ ಮಹಾಸರಸ್ವತ್ಯೈ ನಮಃ",
+        "ml": "ഓം മഹാസരസ്വത്യൈ നമഃ",
+        "or": "ଓଁ ମହାସରସ୍ୱତ୍ୟୈ ନମଃ",
+        "ne": "ॐ महासरस्वत्यै नमः",
+        "fr": "Om Mahasaraswatyai Namah",
+        "de": "Om Mahasaraswatyai Namah",
+        "es": "Om Mahasaraswatyai Namah",
+        "pt": "Om Mahasaraswatyai Namah",
+        "id": "Om Mahasaraswatyai Namah",
+        "th": "โอม มหาสรัสวัตไย นะมะห์"
       },
       "mantra": {
         "hi": "ॐ महासरस्वत्यै नमः॥",
-        "en": "Om Mahāsarasvatyai Namaḥ"
+        "en": "Om Mahāsarasvatyai Namaḥ",
+        "sa": "ॐ महासरस्वत्यै नमः॥",
+        "pa": "ॐ ਮਹਾਸਰਸ੍ਵਤ੍ਯੈ ਨਮਹ॥",
+        "gu": "ૐ મહાસરસ્વત્યૈ નમઃ॥",
+        "mr": "ॐ महासरस्वत्यै नमः॥",
+        "bn": "ॐ মহাসরস্বত্যৈ নমঃ॥",
+        "as": "ॐ মহাসৰস্ৱত্যৈ নমঃ॥",
+        "ta": "ஓம் மஹாஸரஸ்வத்யை நமஃ..",
+        "te": "ఓం మహాసరస్వత్యై నమః॥",
+        "kn": "ಓಂ ಮಹಾಸರಸ್ವತ್ಯೈ ನಮಃ॥",
+        "ml": "ഓം മഹാസരസ്വത്യൈ നമഃ॥",
+        "or": "ଓଁ ମହାସରସ୍ବତ୍ଯୈ ନମଃ॥",
+        "ne": "ॐ महासरस्वत्यै नमः॥",
+        "fr": "Om Mahāsarasvatyai Namaḥ",
+        "de": "Om Mahāsarasvatyai Namaḥ",
+        "es": "Om Mahāsarasvatyai Namaḥ",
+        "pt": "Om Mahāsarasvatyai Namaḥ",
+        "id": "Om Mahāsarasvatyai Namaḥ",
+        "th": "Om Mahāsarasvatyai Namaḥ"
       },
       "description": {
         "hi": "देवी महासरस्वती का सरल एवं प्रभावशाली नाम मंत्र।",
-        "en": "A simple and powerful nama mantra dedicated to Goddess Mahasaraswati."
+        "en": "A simple and powerful nama mantra dedicated to Goddess Mahasaraswati.",
+        "sa": "देव्याः महासरस्वत्याः सरलः प्रभावशाली च नाममन्त्रः।",
+        "pa": "ਦੇਵੀ ਮਹਾਸਰਸਵਤੀ ਦਾ ਸਰਲ ਅਤੇ ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਨਾਮ ਮੰਤਰ।",
+        "gu": "દેવી મહાસરસ્વતીનો સરળ અને પ્રભાવશાળી નામ મંત્ર.",
+        "mr": "देवी महासरस्वतीचा सोपा आणि प्रभावी नाम मंत्र.",
+        "bn": "দেবী মহাসরস্বতীর সহজ ও প্রভাবশালী নাম মন্ত্র।",
+        "as": "দেৱী মহাসৰস্বতীৰ সৰল আৰু প্ৰভাৱশালী নাম মন্ত্ৰ।",
+        "ta": "மஹாசரஸ்வதி தேவிக்கு அர்ப்பணிக்கப்பட்ட எளிய மற்றும் சக்திவாய்ந்த நாம மந்திரம்.",
+        "te": "మహాసరస్వతీ దేవికి అంకితమైన సరళమైన మరియు శక్తివంతమైన నామ మంత్రం.",
+        "kn": "ಮಹಾಸರಸ್ವತಿ ದೇವಿಗೆ ಸಮರ್ಪಿತವಾದ ಸರಳ ಮತ್ತು ಪ್ರಭಾವಶಾಲಿ ನಾಮ ಮಂತ್ರ.",
+        "ml": "മഹാസരസ്വതീ ദേവിക്ക് സമർപ്പിച്ചിട്ടുള്ള ലളിതവും ശക്തവുമായ നാമമന്ത്രം.",
+        "or": "ଦେବୀ ମହାସରସ୍ୱତୀଙ୍କର ସରଳ ଏବଂ ପ୍ରଭାବଶାଳୀ ନାମ ମନ୍ତ୍ର।",
+        "ne": "देवी महासरस्वतीको सरल र प्रभावशाली नाम मन्त्र।",
+        "fr": "Un mantra nominal simple et puissant dédié à la Déesse Mahasaraswati.",
+        "de": "Ein einfaches und kraftvolles Nama-Mantra für die Göttin Mahasaraswati.",
+        "es": "Un mantra nominal sencillo y poderoso dedicado a la Diosa Mahasaraswati.",
+        "pt": "Um mantra nominal simples e poderoso dedicado à Deusa Mahasaraswati.",
+        "id": "Mantra nama yang sederhana dan penuh daya untuk Dewi Mahasaraswati.",
+        "th": "นามมนต์อันเรียบง่ายและทรงพลังที่อุทิศแด่พระแม่มหาสุรัสวดี"
       },
       "meaning": {
         "hi": "मैं देवी महासरस्वती को प्रणाम करता हूँ।",
-        "en": "I bow to Goddess Mahasaraswati."
+        "en": "I bow to Goddess Mahasaraswati.",
+        "sa": "अहं देव्यै महासरस्वत्यै प्रणमामि।",
+        "pa": "ਮੈਂ ਦੇਵੀ ਮਹਾਸਰਸਵਤੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું દેવી મહાસરસ્વતીને પ્રણામ કરું છું.",
+        "mr": "मी देवी महासरस्वतीला वंदन करतो.",
+        "bn": "আমি দেবী মহাসরস্বতীকে প্রণাম করি।",
+        "as": "মই দেৱী মহাসৰস্বতীক প্ৰণাম জনাওঁ।",
+        "ta": "மஹாசரஸ்வதி தேவியை நான் வணங்குகிறேன்.",
+        "te": "నేను మహాసరస్వతీ దేవికి నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಮಹಾಸರಸ್ವತಿ ದೇವಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ മഹാസരസ്വതീ ദേവിയെ വന്ദിക്കുന്നു.",
+        "or": "ମୁଁ ଦେବୀ ମହାସରସ୍ୱତୀଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म देवी महासरस्वतीलाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant la Déesse Mahasaraswati.",
+        "de": "Ich verneige mich vor der Göttin Mahasaraswati.",
+        "es": "Me inclino ante la Diosa Mahasaraswati.",
+        "pt": "Eu me curvo diante da Deusa Mahasaraswati.",
+        "id": "Saya bersujud kepada Dewi Mahasaraswati.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระแม่มหาสุรัสวดี"
       },
       "keywords": {
         "hi": [
@@ -41,6 +131,96 @@
           "sharaswati",
           "ya kundendu tushar",
           "om aim saraswatyai"
+        ],
+        "sa": [
+          "महासरस्वती",
+          "सरस्वती",
+          "मन्त्रः"
+        ],
+        "pa": [
+          "ਮਹਾਸਰਸਵਤੀ",
+          "ਸਰਸਵਤੀ",
+          "ਮੰਤਰ"
+        ],
+        "gu": [
+          "મહાસરસ્વતી",
+          "સરસ્વતી",
+          "મંત્ર"
+        ],
+        "mr": [
+          "महासरस्वती",
+          "सरस्वती",
+          "मंत्र"
+        ],
+        "bn": [
+          "মহাসরস্বতী",
+          "সরস্বতী",
+          "মন্ত্র"
+        ],
+        "as": [
+          "মহাসৰস্বতী",
+          "সৰস্বতী",
+          "মন্ত্ৰ"
+        ],
+        "ta": [
+          "மஹாசரஸ்வதி",
+          "சரஸ்வதி",
+          "மந்திரம்"
+        ],
+        "te": [
+          "మహాసరస్వతి",
+          "సరస్వతి",
+          "మంత్రం"
+        ],
+        "kn": [
+          "ಮಹಾಸರಸ್ವತಿ",
+          "ಸರಸ್ವತಿ",
+          "ಮಂತ್ರ"
+        ],
+        "ml": [
+          "മഹാസരസ്വതി",
+          "സരസ്വതി",
+          "മന്ത്രം"
+        ],
+        "or": [
+          "ମହାସରସ୍ୱତୀ",
+          "ସରସ୍ୱତୀ",
+          "ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "महासरस्वती",
+          "सरस्वती",
+          "मन्त्र"
+        ],
+        "fr": [
+          "mahasaraswati",
+          "saraswati",
+          "mantra"
+        ],
+        "de": [
+          "mahasaraswati",
+          "saraswati",
+          "mantra"
+        ],
+        "es": [
+          "mahasaraswati",
+          "saraswati",
+          "mantra"
+        ],
+        "pt": [
+          "mahasaraswati",
+          "saraswati",
+          "mantra"
+        ],
+        "id": [
+          "mahasaraswati",
+          "saraswati",
+          "mantra"
+        ],
+        "th": [
+          "พระแม่มหาสุรัสวดี",
+          "พระแม่สุรัสวดี",
+          "มนต์"
         ]
       },
       "audio": ""

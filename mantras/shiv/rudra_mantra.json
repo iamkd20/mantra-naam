@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "रुद्र मंत्र",
-    "en": "Rudra Mantra"
+    "en": "Rudra Mantra",
+    "sa": "रुद्रमन्त्रः",
+    "pa": "ਰੁਦਰ ਮੰਤਰ",
+    "gu": "રુદ્ર મંત્ર",
+    "mr": "रुद्र मंत्र",
+    "bn": "রুদ্র মন্ত্র",
+    "as": "ৰুদ্ৰ মন্ত্ৰ",
+    "ta": "ருத்ர மந்திரம்",
+    "te": "రుద్ర మంత్రం",
+    "kn": "ರುದ್ರ ಮಂತ್ರ",
+    "ml": "രുദ്ര മന്ത്രം",
+    "or": "ରୁଦ୍ର ମନ୍ତ୍ର",
+    "ne": "रुद्र मन्त्र",
+    "fr": "Mantra de Rudra",
+    "de": "Rudra-Mantra",
+    "es": "Mantra de Rudra",
+    "pt": "Mantra de Rudra",
+    "id": "Mantra Rudra",
+    "th": "มนต์พระรุทระ"
   },
   "mantras": [
     {
       "id": "rudra_mantra",
       "title": {
         "hi": "रुद्र मंत्र",
-        "en": "Rudra Mantra"
+        "en": "Rudra Mantra",
+        "sa": "रुद्रमन्त्रः",
+        "pa": "ਰੁਦਰ ਮੰਤਰ",
+        "gu": "રુદ્ર મંત્ર",
+        "mr": "रुद्र मंत्र",
+        "bn": "রুদ্র মন্ত্র",
+        "as": "ৰুদ্ৰ মন্ত্ৰ",
+        "ta": "ருத்ர மந்திரம்",
+        "te": "రుద్ర మంత్రం",
+        "kn": "ರುದ್ರ ಮಂತ್ರ",
+        "ml": "രുദ്ര മന്ത്രം",
+        "or": "ରୁଦ୍ର ମନ୍ତ୍ର",
+        "ne": "रुद्र मन्त्र",
+        "fr": "Mantra de Rudra",
+        "de": "Rudra-Mantra",
+        "es": "Mantra de Rudra",
+        "pt": "Mantra de Rudra",
+        "id": "Mantra Rudra",
+        "th": "มนต์พระรุทระ"
       },
       "mantra": {
         "hi": "ॐ नमो भगवते रुद्राय ॥",
-        "en": "Om Namo Bhagavate Rudraya."
+        "en": "Om Namo Bhagavate Rudraya.",
+        "sa": "ॐ नमो भगवते रुद्राय ॥",
+        "pa": "ॐ ਨਮੋ ਭਗਵਤੇ ਰੁਦ੍ਰਾਯ ॥",
+        "gu": "ૐ નમો ભગવતે રુદ્રાય ॥",
+        "mr": "ॐ नमो भगवते रुद्राय ॥",
+        "bn": "ॐ নমো ভগবতে রুদ্রায ॥",
+        "as": "ॐ নমো ভগৱতে ৰুদ্ৰায ॥",
+        "ta": "ஓம் நமோ பகவதே ருத்ராய ..",
+        "te": "ఓం నమో భగవతే రుద్రాయ ॥",
+        "kn": "ಓಂ ನಮೋ ಭಗವತೇ ರುದ್ರಾಯ ॥",
+        "ml": "ഓം നമോ ഭഗവതേ രുദ്രായ ॥",
+        "or": "ଓଁ ନମୋ ଭଗବତେ ରୁଦ୍ରାଯ ॥",
+        "ne": "ॐ नमो भगवते रुद्राय ॥",
+        "fr": "Om Namo Bhagavate Rudraya.",
+        "de": "Om Namo Bhagavate Rudraya.",
+        "es": "Om Namo Bhagavate Rudraya.",
+        "pt": "Om Namo Bhagavate Rudraya.",
+        "id": "Om Namo Bhagavate Rudraya.",
+        "th": "Om Namo Bhagavate Rudraya."
       },
       "description": {
         "hi": "ॐ नमो भगवते रुद्राय भगवान रुद्र को समर्पित प्रसिद्ध शिव मंत्र है। 'रुद्र' शिव के प्राचीन और शक्तिशाली वैदिक स्वरूपों में से एक है। इस मंत्र में भगवान रुद्र के प्रति नमस्कार, श्रद्धा और शरणागति की भावना व्यक्त होती है। इसका जप रुद्र उपासना, शिव ध्यान और दैनिक आध्यात्मिक साधना में किया जाता है।",
-        "en": "Om Namo Bhagavate Rudraya is a well-known mantra dedicated to Lord Rudra. Rudra is one of the ancient and powerful Vedic forms of Shiva. The mantra expresses salutation, reverence, and surrender to Rudra and is used in Rudra worship, Shiva meditation, and daily spiritual practice."
+        "en": "Om Namo Bhagavate Rudraya is a well-known mantra dedicated to Lord Rudra. Rudra is one of the ancient and powerful Vedic forms of Shiva. The mantra expresses salutation, reverence, and surrender to Rudra and is used in Rudra worship, Shiva meditation, and daily spiritual practice.",
+        "sa": "ॐ नमो भगवते रुद्राय इति भगवते रुद्राय समर्पितः प्रसिद्धः शिवमन्त्रः अस्ति। 'रुद्रः' शिवस्य प्राचीनं शक्तिशाली च वैदिकरूपम् अस्ति। अस्मिन् मन्त्रे भगवन्तं रुद्रं प्रति नमस्कारः श्रद्धा शरणागतिभावना च व्यज्यन्ते। अस्य जपः रुद्रोपासनायां शिवध्याने नित्यसाधनायां च क्रियते।",
+        "pa": "ॐ ਨਮੋ ਭਗਵਤੇ ਰੁਦ੍ਰਾਯ ਭਗਵਾਨ ਰੁਦਰ ਨੂੰ ਸਮਰਪਿਤ ਪ੍ਰਸਿੱਧ ਸ਼ਿਵ ਮੰਤਰ ਹੈ। 'ਰੁਦਰ' ਸ਼ਿਵ ਦੇ ਪ੍ਰਾਚੀਨ ਅਤੇ ਸ਼ਕਤੀਸ਼ਾਲੀ ਵੈਦਿਕ ਸਰੂਪਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ। ਇਸ ਮੰਤਰ ਵਿੱਚ ਭਗਵਾਨ ਰੁਦਰ ਪ੍ਰਤੀ ਨਮਸਕਾਰ, ਸ਼ਰਧਾ ਅਤੇ ਸ਼ਰਨਾਗਤੀ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਹੁੰਦੀ ਹੈ। ਇਸ ਦਾ ਜਾਪ ਰੁਦਰ ਉਪਾਸਨਾ, ਸ਼ਿਵ ਧਿਆਨ ਅਤੇ ਰੋਜ਼ਾਨਾ ਸਾਧਨਾ ਵਿੱਚ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ૐ નમો ભગવતે રુદ્રાય ભગવાન રુદ્રને સમર્પિત પ્રસિદ્ધ શિવ મંત્ર છે. 'રુદ્ર' એ શિવના પ્રાચીન અને શક્તિશાળી વૈદિક સ્વરૂપોમાંનું એક છે. આ મંત્રમાં ભગવાન રુદ્ર પ્રત્યે નમસ્કાર, શ્રદ્ધા અને શરણાગતિની ભાવના વ્યક્ત થાય છે. તેનો જાપ રુદ્ર ઉપાસના, શિવ ધ્યાન અને દૈનિક આધ્યાત્મિક સાધનામાં કરવામાં આવે છે.",
+        "mr": "ॐ नमो भगवते रुद्राय हा भगवान रुद्राला समर्पित प्रसिद्ध शिव मंत्र आहे. 'रुद्र' हे शिवाचे प्राचीन आणि शक्तिशाली वैदिक रूप आहे. या मंत्रात भगवान रुद्राप्रती नमस्कार, श्रद्धा आणि शरणागतीची भावना व्यक्त होते. याचा जप रुद्र उपासना, शिव ध्यान आणि दैनंदिन साधनेत केला जातो.",
+        "bn": "ওম্ নমো ভগবতে রুদ্রায় ভগবান রুদ্রের উদ্দেশ্যে নিবেদিত প্রসিদ্ধ শিব মন্ত্র। 'রুদ্র' হলেন শিবের অন্যতম প্রাচীন ও শক্তিশালী বৈদিক রূপ। এই মন্ত্রে ভগবান রুদ্রের প্রতি প্রণাম, শ্রদ্ধা ও শরণাগতির ভাব প্রকাশ পায়। রুদ্র উপাসনা, শিব ধ্যান ও নিত্য সাধনায় এটি জপ করা হয়।",
+        "as": "ওঁ নমো ভগৱতে ৰুদ্ৰায় ভগৱান ৰুদ্ৰত উৎসৰ্গিত প্ৰসিদ্ধ শিৱ মন্ত্ৰ। 'ৰুদ্ৰ' হৈছে শিৱৰ অন্যতম প্ৰাচীন আৰু শক্তিশালী বৈদিক স্বৰূপ। এই মন্ত্ৰত ভগৱান ৰুদ্ৰৰ প্ৰতি নমস্কাৰ, শ্ৰদ্ধা আৰু শৰণাগতিৰ ভাৱ প্ৰকাশ পায়। ৰুদ্ৰ উপাসনা, শিৱ ধ্যান আৰু দৈনন্দিন সাধনাত ইয়াক জপ কৰা হয়।",
+        "ta": "ஓம் நமோ பகவதே ருத்ராய என்பது பகவான் ருத்ரருக்கு அர்ப்பணிக்கப்பட்ட புகழ்பெற்ற சிவ மந்திரமாகும். ருத்ரர் சிவனின் பழமையான மற்றும் சக்திவாய்ந்த வேத வடிவங்களில் ஒன்றாகும். இம்மந்திரம் வணக்கம், பக்தி மற்றும் சரணாகதியை வெளிப்படுத்துகிறது; இது ருத்ர வழிபாடு மற்றும் தியானத்தில் ஜபிக்கப்படுகிறது.",
+        "te": "ఓం నమో భగవతే రుద్రాయ అనేది భగవాన్ రుద్రునికి అంకితమైన ప్రసిద్ధ శివ మంత్రం. 'రుద్ర' అనేది శివుని ప్రాచీన మరియు శక్తివంతమైన వైదిక రూపం. ఇది రుద్రుని పట్ల నమస్కారం, భక్తి మరియు శరణాగతిని వ్యక్తపరుస్తుంది. రుద్ర పూజ మరియు నిత్య సాధనలో దీనిని జపిస్తారు.",
+        "kn": "ಓಂ ನಮೋ ಭಗವತೇ ರುದ್ರಾಯ ಎಂಬುದು ಭಗವಾನ್ ರುದ್ರರಿಗೆ ಸಮರ್ಪಿತವಾದ ಪ್ರಸಿದ್ಧ ಶಿವ ಮಂತ್ರವಾಗಿದೆ. 'ರುದ್ರ' ಶಿವನ ಪ್ರಾಚೀನ ಹಾಗೂ ಶಕ್ತಿಶಾಲಿ ವೈದಿಕ ರೂಪಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ. ಇದು ರುದ್ರರಿಗೆ ನಮನ, ಭಕ್ತಿ ಮತ್ತು ಶರಣಾಗತಿಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഓം നമോ ഭഗവതേ രുദ്രായ എന്നത് ഭഗവാൻ രുദ്രന് സമർപ്പിച്ചിട്ടുള്ള പ്രസിദ്ധമായ ശിവമന്ത്രമാണ്. 'രുദ്രൻ' ശിവന്റെ പുരാതനവും ശക്തവുമായ വൈദിക രൂപങ്ങളിലൊന്നാണ്. രുദ്രാരാധനയിലും ശിവധ്യാനത്തിലും നിത്യസാധനയിലും ഈ മന്ത്രം ജപിക്കുന്നു.",
+        "or": "ଓଁ ନମୋ ଭଗବତେ ରୁଦ୍ରାୟ ଭଗବାନ ରୁଦ୍ରଙ୍କୁ ସମର୍ପିତ ପ୍ରସିଦ୍ଧ ଶିବ ମନ୍ତ୍ର। 'ରୁଦ୍ର' ଶିବଙ୍କର ପ୍ରାଚୀନ ଓ ଶକ୍ତିଶାଳୀ ବୈଦିକ ସ୍ୱରୂପ। ଏହି ମନ୍ତ୍ର ରୁଦ୍ରଙ୍କ ପ୍ରତି ନମସ୍କାର, ଶ୍ରଦ୍ଧା ଓ ଶରଣାଗତିର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "ॐ नमो भगवते रुद्राय भगवान् रुद्रमा समर्पित प्रसिद्ध शिव मन्त्र हो। 'रुद्र' शिवको प्राचीन र शक्तिशाली वैदिक स्वरूपमध्ये एक हो। यस मन्त्रमा भगवान् रुद्रप्रति नमस्कार, श्रद्धा र शरणागतिको भावना व्यक्त हुन्छ। यसको जप रुद्र उपासना, शिव ध्यान र दैनिक आध्यात्मिक साधनामा गरिन्छ।",
+        "fr": "Om Namo Bhagavate Rudraya est un mantra bien connu dédié au Seigneur Rudra. Rudra est l'une des formes védiques anciennes et puissantes de Shiva. Le mantra exprime salutation, révérence et abandon à Rudra, et s'emploie dans le culte de Rudra et la méditation quotidienne.",
+        "de": "Om Namo Bhagavate Rudraya ist ein bekanntes Mantra für Herrn Rudra. Rudra gehört zu den alten, kraftvollen vedischen Erscheinungsformen Shivas. Das Mantra drückt Verehrung, Ehrfurcht und Hingabe an Rudra aus und wird in Rudra-Ritualen sowie täglicher Meditation genutzt.",
+        "es": "Om Namo Bhagavate Rudraya es un conocido mantra dedicado al Señor Rudra. Rudra es una de las formas védicas antiguas y poderosas de Shiva. El mantra expresa saludo, reverencia y entrega a Rudra, y se emplea en la adoración y práctica espiritual diaria.",
+        "pt": "Om Namo Bhagavate Rudraya é um conhecido mantra dedicado ao Senhor Rudra. Rudra é uma das formas védicas antigas e poderosas de Shiva. O mantra expressa saudação, reverência e entrega a Rudra, sendo usado na meditação e prática espiritual diária.",
+        "id": "Om Namo Bhagavate Rudraya adalah mantra terkenal yang dipersembahkan kepada Dewa Rudra. Rudra adalah salah satu wujud Weda kuno yang kuat dari Siwa. Mantra ini mengungkapkan sembah hormat, bakti, dan penyerahan diri kepada Rudra dalam pemujaan dan meditasi harian.",
+        "th": "โอม นะโม ภควเต รุทรายะ เป็นมนต์อันเป็นที่รู้จักดีที่อุทิศแด่พระรุทระ ซึ่งเป็นปางพระเวทอันเก่าแก่และทรงพลังของพระศิวะ มนต์นี้แสดงถึงการนอบน้อม ความเคารพ และความศรัทธาต่อพระรุทระ ใช้ในการบูชาพระรุทระและสมาธิประจำวัน"
       },
       "meaning": {
         "hi": "भगवान रुद्र को नमन। यह मंत्र रुद्र के प्रति श्रद्धा, भक्ति, समर्पण और उनकी शरण ग्रहण करने की भावना व्यक्त करता है।",
-        "en": "Salutations to Lord Rudra. This mantra expresses reverence, devotion, surrender, and the feeling of seeking refuge in Rudra."
+        "en": "Salutations to Lord Rudra. This mantra expresses reverence, devotion, surrender, and the feeling of seeking refuge in Rudra.",
+        "sa": "भगवते रुद्राय नमः। अयं मन्त्रः रुद्रं प्रति श्रद्धां भक्तिं समर्पणं शरणग्रहणभावनां च व्यनक्ति।",
+        "pa": "ਭਗਵਾਨ ਰੁਦਰ ਨੂੰ ਨਮਨ। ਇਹ ਮੰਤਰ ਰੁਦਰ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਭਗਤੀ, ਸਮਰਪਣ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਸ਼ਰਨ ਲੈਣ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "ભગવાન રુદ્રને નમન. આ મંત્ર રુદ્ર પ્રત્યે શ્રદ્ધા, ભક્તિ, સમર્પણ અને તેમનું શરણ ગ્રહણ કરવાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "भगवान रुद्राला वंदन. हा मंत्र रुद्राप्रती श्रद्धा, भक्ती, समर्पण आणि त्यांची शरण घेण्याची भावना व्यक्त करतो.",
+        "bn": "ভগবান রুদ্রকে প্রণাম। এই মন্ত্র রুদ্রের প্রতি শ্রদ্ধা, ভক্তি, সমর্পণ এবং তাঁর শরণ নেওয়ার অনুভূতি প্রকাশ করে।",
+        "as": "ভগৱান ৰুদ্ৰক প্ৰণাম। এই মন্ত্ৰই ৰুদ্ৰৰ প্ৰতি শ্ৰদ্ধা, ভক্তি, সমৰ্পণ আৰু তেওঁৰ শৰণ লোৱাৰ ভাৱনা প্ৰকাশ কৰে।",
+        "ta": "பகவான் ருத்ரருக்கு வணக்கம். இம்மந்திரம் ருத்ரர் மீதான மரியாதை, பக்தி, சரணாகதி மற்றும் அடைக்கலம் தேடும் உணர்வை வெளிப்படுத்துகிறது.",
+        "te": "భగవాన్ రుద్రునికి నమస్కారాలు. ఈ మంత్రం రుద్రుని పట్ల గౌరవం, భక్తి, శరణాగతి భావాన్ని వ్యక్తపరుస్తుంది.",
+        "kn": "ಭಗವಾನ್ ರುದ್ರರಿಗೆ ನಮನಗಳು. ಈ ಮಂತ್ರವು ರುದ್ರರ ಮೇಲಿನ ಗೌರವ, ಭಕ್ತಿ, ಸಮರ್ಪಣೆ ಮತ್ತು ಶರಣಾಗತಿಯ ಭಾವವನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഭഗവാൻ രുദ്രന് നമസ്കാരം. ഈ മന്ത്രം രുദ്രനോടുള്ള ആദരവും ഭക്തിയും സമർപ്പണവും അഭയം തേടുന്ന വികാരവും പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଭଗବାନ ରୁଦ୍ରଙ୍କୁ ନମସ୍କାର। ଏହି ମନ୍ତ୍ର ରୁଦ୍ରଙ୍କ ପ୍ରତି ଶ୍ରଦ୍ଧା, ଭକ୍ତି, ସମର୍ପଣ ଓ ଶରଣାଗତିର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "भगवान् रुद्रलाई नमन। यो मन्त्रले रुद्रप्रति श्रद्धा, भक्ति, समर्पण र उहाँको शरण ग्रहण गर्ने भावना व्यक्त गर्दछ।",
+        "fr": "Salutations au Seigneur Rudra. Ce mantra exprime la révérence, la dévotion, l'abandon et le sentiment de chercher refuge en Rudra.",
+        "de": "Ehrerbietung an Herrn Rudra. Dieses Mantra drückt Verehrung, Hingabe, Demut und das Suchen nach Zuflucht bei Rudra aus.",
+        "es": "Saludos al Señor Rudra. Este mantra expresa reverencia, devoción, entrega y el sentimiento de buscar refugio en Rudra.",
+        "pt": "Saudações ao Senhor Rudra. Este mantra expressa reverência, devoção, entrega e o sentimento de buscar refúgio em Rudra.",
+        "id": "Sembah sujud kepada Dewa Rudra. Mantra ini mengungkapkan rasa hormat, bakti, penyerahan diri, dan kerinduan mencari perlindungan kepada Rudra.",
+        "th": "ขอนอบน้อมแด่พระรุทระ มนต์นี้แสดงถึงความเคารพ ความภักดี การน้อมถวายตน และความรู้สึกในการขอพึ่งพิงพระบารมีแห่งพระรุทระ"
       },
       "keywords": {
         "hi": [
@@ -75,6 +165,162 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "रुद्रमन्त्रः",
+          "ॐ नमो भगवते रुद्राय",
+          "शिवमन्त्रः",
+          "रुद्रः",
+          "महादेवः",
+          "रुद्रजपः",
+          "शरणागतिः"
+        ],
+        "pa": [
+          "ਰੁਦਰ ਮੰਤਰ",
+          "ॐ ਨਮੋ ਭਗਵਤੇ ਰੁਦ੍ਰਾਯ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਰੁਦਰ",
+          "ਮਹਾਦੇਵ",
+          "ਰੁਦਰ ਜਾਪ",
+          "ਰੁਦਰ ਉਪਾਸਨਾ"
+        ],
+        "gu": [
+          "રુદ્ર મંત્ર",
+          "ૐ નમો ભગવતે રુદ્રાય",
+          "શિવ મંત્ર",
+          "રુદ્ર",
+          "મહાદેવ",
+          "રુદ્ર જાપ",
+          "રુદ્ર ઉપાસના"
+        ],
+        "mr": [
+          "रुद्र मंत्र",
+          "ॐ नमो भगवते रुद्राय",
+          "शिव मंत्र",
+          "रुद्र",
+          "महादेव",
+          "रुद्र जप",
+          "रुद्र उपासना"
+        ],
+        "bn": [
+          "রুদ্র মন্ত্র",
+          "ওম্ নমো ভগবতে রুদ্রায়",
+          "শিব মন্ত্র",
+          "রুদ্র",
+          "মহাদেব",
+          "রুদ্র জপ",
+          "রুদ্র উপাসনা"
+        ],
+        "as": [
+          "ৰুদ্ৰ মন্ত্ৰ",
+          "ওঁ নমো ভগৱতে ৰুদ্ৰায়",
+          "শিৱ মন্ত্ৰ",
+          "ৰুদ্ৰ",
+          "মহাদেৱ",
+          "ৰুদ্ৰ জপ",
+          "ৰুদ্ৰ উপাসনা"
+        ],
+        "ta": [
+          "ருத்ர மந்திரம்",
+          "ஓம் நமோ பகவதே ருத்ராய",
+          "சிவ மந்திரம்",
+          "ருத்ரர்",
+          "மகாதேவன்",
+          "ருத்ர ஜபம்",
+          "ருத்ர வழிபாடு"
+        ],
+        "te": [
+          "రుద్ర మంత్రం",
+          "ఓం నమో భగవతే రుద్రాయ",
+          "శివ మంత్రం",
+          "రుద్రుడు",
+          "మహాదేవ",
+          "రుద్ర జపం",
+          "రుద్ర ఆరాధన"
+        ],
+        "kn": [
+          "ರುದ್ರ ಮಂತ್ರ",
+          "ಓಂ ನಮೋ ಭಗವತೇ ರುದ್ರಾಯ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ರುದ್ರ",
+          "ಮಹಾದೇವ",
+          "ರುದ್ರ ಜಪ",
+          "ರುದ್ರ ಆರಾಧನೆ"
+        ],
+        "ml": [
+          "രുദ്ര മന്ത്രം",
+          "ഓം നമോ ഭഗവതേ രുദ്രായ",
+          "ശിവ മന്ത്രം",
+          "രുദ്രൻ",
+          "മഹാദേവൻ",
+          "രുദ്ര ജപം",
+          "രുദ്രാരാധന"
+        ],
+        "or": [
+          "ରୁଦ୍ର ମନ୍ତ୍ର",
+          "ଓଁ ନମୋ ଭଗବତେ ରୁଦ୍ରାୟ",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ରୁଦ୍ର",
+          "ମହାଦେବ",
+          "ରୁଦ୍ର ଜପ",
+          "ରୁଦ୍ର ଉପାସନା"
+        ],
+        "ne": [
+          "रुद्र मन्त्र",
+          "ॐ नमो भगवते रुद्राय",
+          "शिव मन्त्र",
+          "रुद्र",
+          "महादेव",
+          "रुद्र जप",
+          "रुद्र उपासना"
+        ],
+        "fr": [
+          "mantra rudra",
+          "om namo bhagavate rudraya",
+          "mantra shiva",
+          "rudra",
+          "mahadev",
+          "japa rudra"
+        ],
+        "de": [
+          "rudra mantra",
+          "om namo bhagavate rudraya",
+          "shiva mantra",
+          "rudra",
+          "mahadev",
+          "rudra japa"
+        ],
+        "es": [
+          "mantra rudra",
+          "om namo bhagavate rudraya",
+          "mantra shiva",
+          "rudra",
+          "mahadev",
+          "japa rudra"
+        ],
+        "pt": [
+          "mantra rudra",
+          "om namo bhagavate rudraya",
+          "mantra shiva",
+          "rudra",
+          "mahadev",
+          "japa rudra"
+        ],
+        "id": [
+          "mantra rudra",
+          "om namo bhagavate rudraya",
+          "mantra siwa",
+          "rudra",
+          "mahadewa",
+          "japa rudra"
+        ],
+        "th": [
+          "มนต์พระรุทระ",
+          "โอม นะโม ภควเต รุทรายะ",
+          "มนต์พระศิวะ",
+          "พระรุทระ",
+          "มหาเทพ",
+          "บูชาพระรุทระ"
         ]
       },
       "audio": "rudra_mantra.mp3"

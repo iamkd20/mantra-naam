@@ -3,77 +3,275 @@
   "category": "vaishno_devi",
   "title": {
     "hi": "माँ वैष्णो देवी",
-    "en": "Maa Vaishno Devi"
+    "en": "Maa Vaishno Devi",
+    "sa": "माता वैष्णो देवी",
+    "pa": "ਮਾਂ ਵੈਸ਼ਨੋ ਦੇਵੀ",
+    "gu": "મા વૈષ્ણો દેવી",
+    "mr": "वैष्णो देवी माता",
+    "bn": "মা বৈষ্ণো দেবী",
+    "as": "মা বৈষ্ণো দেৱী",
+    "ta": "வைஷ்ணோ தேவி",
+    "te": "వైష్ణో దేవి మాత",
+    "kn": "ವೈಷ್ಣೋ ದೇವಿ ಮಾತೆ",
+    "ml": "വൈഷ്ണോ ദേവി",
+    "or": "ମାଆ ବୈଷ୍ଣୋ ଦେବୀ",
+    "ne": "माता वैष्णो देवी",
+    "fr": "Mère Vaishno Devi",
+    "de": "Mutter Vaishno Devi",
+    "es": "Madre Vaishno Devi",
+    "pt": "Mãe Vaishno Devi",
+    "id": "Bunda Vaishno Devi",
+    "th": "พระแม่ไวษโณเทวี"
   },
   "names": [
     {
       "id": "vaishno_devi_vaishno_devi",
       "name": {
         "hi": "वैष्णो देवी",
-        "en": "Vaishno Devi"
+        "en": "Vaishno Devi",
+        "sa": "वैष्णो देवी",
+        "pa": "ਵੈਸ਼੍ਣੋ ਦੇਵੀ",
+        "gu": "વૈષ્ણો દેવી",
+        "mr": "वैष्णो देवी",
+        "bn": "বৈষ্ণো দেবী",
+        "as": "ৱৈষ্ণো দেৱী",
+        "ta": "வைஷ்ணோ தேவீ",
+        "te": "వైష్ణో దేవీ",
+        "kn": "ವೈಷ್ಣೋ ದೇವೀ",
+        "ml": "വൈഷ്ണോ ദേവീ",
+        "or": "ବୈଷ୍ଣୋ ଦେବୀ",
+        "ne": "वैष्णो देवी",
+        "fr": "Vaishno Devi",
+        "de": "Vaishno Devi",
+        "es": "Vaishno Devi",
+        "pt": "Vaishno Devi",
+        "id": "Vaishno Devi",
+        "th": "Vaishno Devi"
       }
     },
     {
       "id": "vaishno_devi_maa_vaishno",
       "name": {
         "hi": "माँ वैष्णो",
-        "en": "Maa Vaishno"
+        "en": "Maa Vaishno",
+        "sa": "माँ वैष्णो",
+        "pa": "ਮਾਁ ਵੈਸ਼੍ਣੋ",
+        "gu": "માઁ વૈષ્ણો",
+        "mr": "माँ वैष्णो",
+        "bn": "মাঁ বৈষ্ণো",
+        "as": "মাঁ ৱৈষ্ণো",
+        "ta": "மாம் வைஷ்ணோ",
+        "te": "మాఀ వైష్ణో",
+        "kn": "ಮಾಁ ವೈಷ್ಣೋ",
+        "ml": "മാഁ വൈഷ്ണോ",
+        "or": "ମାଁ ବୈଷ୍ଣୋ",
+        "ne": "माँ वैष्णो",
+        "fr": "Maa Vaishno",
+        "de": "Maa Vaishno",
+        "es": "Maa Vaishno",
+        "pt": "Maa Vaishno",
+        "id": "Maa Vaishno",
+        "th": "Maa Vaishno"
       }
     },
     {
       "id": "vaishno_devi_vaishnavi",
       "name": {
         "hi": "वैष्णवी",
-        "en": "Vaishnavi"
+        "en": "Vaishnavi",
+        "sa": "वैष्णवी",
+        "pa": "ਵੈਸ਼੍ਣਵੀ",
+        "gu": "વૈષ્ણવી",
+        "mr": "वैष्णवी",
+        "bn": "বৈষ্ণবী",
+        "as": "ৱৈষ্ণৱী",
+        "ta": "வைஷ்ணவீ",
+        "te": "వైష్ణవీ",
+        "kn": "ವೈಷ್ಣವೀ",
+        "ml": "വൈഷ്ണവീ",
+        "or": "ବୈଷ୍ଣବୀ",
+        "ne": "वैष्णवी",
+        "fr": "Vaishnavi",
+        "de": "Vaishnavi",
+        "es": "Vaishnavi",
+        "pt": "Vaishnavi",
+        "id": "Vaishnavi",
+        "th": "Vaishnavi"
       }
     },
     {
       "id": "vaishno_devi_trikuta_vasini",
       "name": {
         "hi": "त्रिकूटवासिनी",
-        "en": "Trikuta Vasini"
+        "en": "Trikuta Vasini",
+        "sa": "त्रिकूटवासिनी",
+        "pa": "ਤ੍ਰਿਕੂਟਵਾਸਿਨੀ",
+        "gu": "ત્રિકૂટવાસિની",
+        "mr": "त्रिकूटवासिनी",
+        "bn": "ত্রিকূটবাসিনী",
+        "as": "ত্ৰিকূটৱাসিনী",
+        "ta": "த்ரிகூடவாஸிநீ",
+        "te": "త్రికూటవాసినీ",
+        "kn": "ತ್ರಿಕೂಟವಾಸಿನೀ",
+        "ml": "ത്രികൂടവാസിനീ",
+        "or": "ତ୍ରିକୂଟବାସିନୀ",
+        "ne": "त्रिकूटवासिनी",
+        "fr": "Trikuta Vasini",
+        "de": "Trikuta Vasini",
+        "es": "Trikuta Vasini",
+        "pt": "Trikuta Vasini",
+        "id": "Trikuta Vasini",
+        "th": "Trikuta Vasini"
       }
     },
     {
       "id": "vaishno_devi_vaishno_mata",
       "name": {
         "hi": "वैष्णो माता",
-        "en": "Vaishno Mata"
+        "en": "Vaishno Mata",
+        "sa": "वैष्णो माता",
+        "pa": "ਵੈਸ਼੍ਣੋ ਮਾਤਾ",
+        "gu": "વૈષ્ણો માતા",
+        "mr": "वैष्णो माता",
+        "bn": "বৈষ্ণো মাতা",
+        "as": "ৱৈষ্ণো মাতা",
+        "ta": "வைஷ்ணோ மாதா",
+        "te": "వైష్ణో మాతా",
+        "kn": "ವೈಷ್ಣೋ ಮಾತಾ",
+        "ml": "വൈഷ്ണോ മാതാ",
+        "or": "ବୈଷ୍ଣୋ ମାତା",
+        "ne": "वैष्णो माता",
+        "fr": "Vaishno Mata",
+        "de": "Vaishno Mata",
+        "es": "Vaishno Mata",
+        "pt": "Vaishno Mata",
+        "id": "Vaishno Mata",
+        "th": "Vaishno Mata"
       }
     },
     {
       "id": "vaishno_devi_maa_sherawali",
       "name": {
         "hi": "माँ शेरावाली",
-        "en": "Maa Sherawali"
+        "en": "Maa Sherawali",
+        "sa": "माँ शेरावाली",
+        "pa": "ਮਾਁ ਸ਼ੇਰਾਵਾਲੀ",
+        "gu": "માઁ શેરાવાલી",
+        "mr": "माँ शेरावाली",
+        "bn": "মাঁ শেরাবালী",
+        "as": "মাঁ শেৰাৱালী",
+        "ta": "மாம் ஶேராவாலீ",
+        "te": "మాఀ శేరావాలీ",
+        "kn": "ಮಾಁ ಶೇರಾವಾಲೀ",
+        "ml": "മാഁ ശേരാവാലീ",
+        "or": "ମାଁ ଶେରାବାଲୀ",
+        "ne": "माँ शेरावाली",
+        "fr": "Maa Sherawali",
+        "de": "Maa Sherawali",
+        "es": "Maa Sherawali",
+        "pt": "Maa Sherawali",
+        "id": "Maa Sherawali",
+        "th": "Maa Sherawali"
       }
     },
     {
       "id": "vaishno_devi_trikuta",
       "name": {
         "hi": "त्रिकुटा",
-        "en": "Trikuta"
+        "en": "Trikuta",
+        "sa": "त्रिकुटा",
+        "pa": "ਤ੍ਰਿਕੁਟਾ",
+        "gu": "ત્રિકુટા",
+        "mr": "त्रिकुटा",
+        "bn": "ত্রিকুটা",
+        "as": "ত্ৰিকুটা",
+        "ta": "த்ரிகுடா",
+        "te": "త్రికుటా",
+        "kn": "ತ್ರಿಕುಟಾ",
+        "ml": "ത്രികുടാ",
+        "or": "ତ୍ରିକୁଟା",
+        "ne": "त्रिकुटा",
+        "fr": "Trikuta",
+        "de": "Trikuta",
+        "es": "Trikuta",
+        "pt": "Trikuta",
+        "id": "Trikuta",
+        "th": "Trikuta"
       }
     },
     {
       "id": "vaishno_devi_sherawali",
       "name": {
         "hi": "शेरावाली",
-        "en": "Sherawali"
+        "en": "Sherawali",
+        "sa": "शेरावाली",
+        "pa": "ਸ਼ੇਰਾਵਾਲੀ",
+        "gu": "શેરાવાલી",
+        "mr": "शेरावाली",
+        "bn": "শেরাবালী",
+        "as": "শেৰাৱালী",
+        "ta": "ஶேராவாலீ",
+        "te": "శేరావాలీ",
+        "kn": "ಶೇರಾವಾಲೀ",
+        "ml": "ശേരാവാലീ",
+        "or": "ଶେରାବାଲୀ",
+        "ne": "शेरावाली",
+        "fr": "Sherawali",
+        "de": "Sherawali",
+        "es": "Sherawali",
+        "pt": "Sherawali",
+        "id": "Sherawali",
+        "th": "Sherawali"
       }
     },
     {
       "id": "vaishno_devi_pahadawali",
       "name": {
         "hi": "पहाड़ावाली",
-        "en": "Pahadawali"
+        "en": "Pahadawali",
+        "sa": "पहाड़ावाली",
+        "pa": "ਪਹਾਡ਼ਾਵਾਲੀ",
+        "gu": "પહાડ઼ાવાલી",
+        "mr": "पहाड़ावाली",
+        "bn": "পহাড়াবালী",
+        "as": "পহাড়াৱালী",
+        "ta": "பஹாட஼ாவாலீ",
+        "te": "పహాడ఼ావాలీ",
+        "kn": "ಪಹಾಡ಼ಾವಾಲೀ",
+        "ml": "പഹാഡ഼ാവാലീ",
+        "or": "ପହାଡ଼ାବାଲୀ",
+        "ne": "पहाड़ावाली",
+        "fr": "Pahadawali",
+        "de": "Pahadawali",
+        "es": "Pahadawali",
+        "pt": "Pahadawali",
+        "id": "Pahadawali",
+        "th": "Pahadawali"
       }
     },
     {
       "id": "vaishno_devi_jyotawali",
       "name": {
         "hi": "ज्योतावाली",
-        "en": "Jyotawali"
+        "en": "Jyotawali",
+        "sa": "ज्योतावाली",
+        "pa": "ਜ੍ਯੋਤਾਵਾਲੀ",
+        "gu": "જ્યોતાવાલી",
+        "mr": "ज्योतावाली",
+        "bn": "জ্যোতাবালী",
+        "as": "জ্যোতাৱালী",
+        "ta": "ஜ்யோதாவாலீ",
+        "te": "జ్యోతావాలీ",
+        "kn": "ಜ್ಯೋತಾವಾಲೀ",
+        "ml": "ജ്യോതാവാലീ",
+        "or": "ଜ୍ଯୋତାବାଲୀ",
+        "ne": "ज्योतावाली",
+        "fr": "Jyotawali",
+        "de": "Jyotawali",
+        "es": "Jyotawali",
+        "pt": "Jyotawali",
+        "id": "Jyotawali",
+        "th": "Jyotawali"
       }
     }
   ]

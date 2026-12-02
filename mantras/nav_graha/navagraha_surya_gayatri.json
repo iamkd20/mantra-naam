@@ -4,26 +4,116 @@
   "category": "nav_graha",
   "title": {
     "hi": "सूर्य गायत्री मंत्र",
-    "en": "Surya Gayatri Mantra"
+    "en": "Surya Gayatri Mantra",
+    "sa": "सूर्य गायत्री मन्त्रः",
+    "pa": "ਸੂਰਜ ਗਾਇਤਰੀ ਮੰਤਰ",
+    "gu": "સૂર્ય ગાયત્રી મંત્ર",
+    "mr": "सूर्य गायत्री मंत्र",
+    "bn": "সূর্য গায়ত্রী মন্ত্র",
+    "as": "সূৰ্য গায়ত্ৰী মন্ত্ৰ",
+    "ta": "சூரிய காயத்ரி மந்திரம்",
+    "te": "సూర్య గాయత్రీ మంత్రం",
+    "kn": "ಸೂರ್ಯ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+    "ml": "സൂര്യ ഗായത്രി മന്ത്രം",
+    "or": "ସୂର୍ଯ୍ୟ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+    "ne": "सूर्य गायत्री मन्त्र",
+    "fr": "Mantra Surya Gayatri",
+    "de": "Surya Gayatri Mantra",
+    "es": "Mantra Surya Gayatri",
+    "pt": "Mantra Surya Gayatri",
+    "id": "Mantra Surya Gayatri",
+    "th": "มนต์พระอาทิตย์ คายตรี"
   },
   "mantras": [
     {
       "id": "navagraha_surya_gayatri",
       "title": {
         "hi": "सूर्य गायत्री मंत्र",
-        "en": "Surya Gayatri Mantra"
+        "en": "Surya Gayatri Mantra",
+        "sa": "सूर्य गायत्री मन्त्रः",
+        "pa": "ਸੂਰਜ ਗਾਇਤਰੀ ਮੰਤਰ",
+        "gu": "સૂર્ય ગાયત્રી મંત્ર",
+        "mr": "सूर्य गायत्री मंत्र",
+        "bn": "সূর্য গায়ত্রী মন্ত্র",
+        "as": "সূৰ্য গায়ত্ৰী মন্ত্ৰ",
+        "ta": "சூரிய காயத்ரி மந்திரம்",
+        "te": "సూర్య గాయత్రీ మంత్రం",
+        "kn": "ಸೂರ್ಯ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+        "ml": "സൂര്യ ഗായത്രി മന്ത്രം",
+        "or": "ସୂର୍ଯ୍ୟ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+        "ne": "सूर्य गायत्री मन्त्र",
+        "fr": "Mantra Surya Gayatri",
+        "de": "Surya Gayatri Mantra",
+        "es": "Mantra Surya Gayatri",
+        "pt": "Mantra Surya Gayatri",
+        "id": "Mantra Surya Gayatri",
+        "th": "มนต์พระอาทิตย์ คายตรี"
       },
       "mantra": {
         "hi": "ॐ भास्कराय विद्महे महातेजाय धीमहि । तन्नः सूर्यः प्रचोदयात् ॥",
-        "en": "Om Bhaskaraya Vidmahe Mahatejaya Dhimahi. Tannah Suryah Prachodayat."
+        "en": "Om Bhaskaraya Vidmahe Mahatejaya Dhimahi. Tannah Suryah Prachodayat.",
+        "sa": "ॐ भास्कराय विद्महे महातेजाय धीमहि । तन्नः सूर्यः प्रचोदयात् ॥",
+        "pa": "ॐ ਭਾਸ੍ਕਰਾਯ ਵਿਦ੍ਮਹੇ ਮਹਾਤੇਜਾਯ ਧੀਮਹਿ । ਤਨ੍ਨਹ ਸੂਰ੍ਯਹ ਪ੍ਰਚੋਦਯਾਤ੍ ॥",
+        "gu": "ૐ ભાસ્કરાય વિદ્મહે મહાતેજાય ધીમહિ । તન્નઃ સૂર્યઃ પ્રચોદયાત્ ॥",
+        "mr": "ॐ भास्कराय विद्महे महातेजाय धीमहि । तन्नः सूर्यः प्रचोदयात् ॥",
+        "bn": "ॐ ভাস্করায বিদ্মহে মহাতেজায ধীমহি । তন্নঃ সূর্যঃ প্রচোদযাত্ ॥",
+        "as": "ॐ ভাস্কৰায ৱিদ্মহে মহাতেজায ধীমহি । তন্নঃ সূৰ্যঃ প্ৰচোদযাত্ ॥",
+        "ta": "ஓம் பாஸ்கராய வித்மஹே மஹாதேஜாய தீமஹி . தந்நஃ ஸூர்யஃ ப்ரசோதயாத் ..",
+        "te": "ఓం భాస్కరాయ విద్మహే మహాతేజాయ ధీమహి । తన్నః సూర్యః ప్రచోదయాత్ ॥",
+        "kn": "ಓಂ ಭಾಸ್ಕರಾಯ ವಿದ್ಮಹೇ ಮಹಾತೇಜಾಯ ಧೀಮಹಿ । ತನ್ನಃ ಸೂರ್ಯಃ ಪ್ರಚೋದಯಾತ್ ॥",
+        "ml": "ഓം ഭാസ്കരായ വിദ്മഹേ മഹാതേജായ ധീമഹി । തന്നഃ സൂര്യഃ പ്രചോദയാത് ॥",
+        "or": "ଓଁ ଭାସ୍କରାଯ ବିଦ୍ମହେ ମହାତେଜାଯ ଧୀମହି । ତନ୍ନଃ ସୂର୍ଯଃ ପ୍ରଚୋଦଯାତ୍ ॥",
+        "ne": "ॐ भास्कराय विद्महे महातेजाय धीमहि । तन्नः सूर्यः प्रचोदयात् ॥",
+        "fr": "Om Bhaskaraya Vidmahe Mahatejaya Dhimahi. Tannah Suryah Prachodayat.",
+        "de": "Om Bhaskaraya Vidmahe Mahatejaya Dhimahi. Tannah Suryah Prachodayat.",
+        "es": "Om Bhaskaraya Vidmahe Mahatejaya Dhimahi. Tannah Suryah Prachodayat.",
+        "pt": "Om Bhaskaraya Vidmahe Mahatejaya Dhimahi. Tannah Suryah Prachodayat.",
+        "id": "Om Bhaskaraya Vidmahe Mahatejaya Dhimahi. Tannah Suryah Prachodayat.",
+        "th": "Om Bhaskaraya Vidmahe Mahatejaya Dhimahi. Tannah Suryah Prachodayat."
       },
       "description": {
         "hi": "नवग्रह में सूर्य देव के ध्यान के लिए प्रचलित गायत्री मंत्र।",
-        "en": "A devotional chant associated with Surya Gayatri Mantra, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "en": "A devotional chant associated with Surya Gayatri Mantra, traditionally used for remembrance, reflection, and focused spiritual practice.",
+        "sa": "नवग्रहेषु सूर्यदेवस्य ध्यानार्थं प्रचलितः गायत्रीमन्त्रः।",
+        "pa": "ਨਵਗ੍ਰਹਿਆਂ ਵਿੱਚ ਸੂਰਜ ਦੇਵ ਦੇ ਧਿਆਨ ਲਈ ਪ੍ਰਚਲਿਤ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "નવગ્રહમાં સૂર્યદેવના ધ્યાન માટે પ્રચલિત ગાયત્રી મંત્ર.",
+        "mr": "नवग्रहामध्ये सूर्यदेवाच्या ध्यानासाठी प्रचलित गायत्री मंत्र.",
+        "bn": "নবগ্রহে সূর্যদেবের ধ্যানের জন্য প্রচলিত গায়ত্রী মন্ত্র।",
+        "as": "নৱগ্ৰহত সূৰ্যদেৱৰ ধ্যানৰ বাবে প্ৰচলিত গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "நவக்கிரகங்களில் சூரிய தேவனைத் தியானிப்பதற்கான புகழ்பெற்ற காயத்ரி மந்திரம்.",
+        "te": "నవగ్రహాలలో సూర్యదేవుని ధ్యానం కోసం ప్రసిద్ధమైన గాయత్రీ మంత్రం.",
+        "kn": "ನವಗ್ರಹಗಳಲ್ಲಿ ಸೂರ್ಯದೇವನನ್ನು ಧ್ಯಾನಿಸಲು ಪ್ರಚಲಿತವಿರುವ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "നവഗ്രഹങ്ങളിൽ സൂര്യദേവനെ ധ്യാനിക്കുന്നതിനായി പ്രചാരത്തിലുള്ള ഗായത്രി മന്ത്രം.",
+        "or": "ନବଗ୍ରହରେ ସୂର୍ଯ୍ୟଦେବଙ୍କ ଧ୍ୟାନ ପାଇଁ ପ୍ରଚଳିତ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "नवग्रहमा सूर्यदेवको ध्यानका लागि प्रचलित गायत्री मन्त्र।",
+        "fr": "Un chant dévotionnel associé au mantra Surya Gayatri, traditionnellement utilisé pour le recueillement, la réflexion et la pratique spirituelle concentrée.",
+        "de": "Ein Andachtsgesang zum Surya-Gayatri-Mantra, der traditionell für Besinnung, Reflexion und konzentrierte spirituelle Praxis verwendet wird.",
+        "es": "Un canto devocional asociado con el mantra Surya Gayatri, utilizado tradicionalmente para el recuerdo, la reflexión y la práctica espiritual enfocada.",
+        "pt": "Um canto devocional associado ao mantra Surya Gayatri, tradicionalmente usado para lembrança, reflexão e prática espiritual focada.",
+        "id": "Nyanyian devosional yang terkait dengan Mantra Surya Gayatri, yang secara tradisional digunakan untuk perenungan, refleksi, dan praktik spiritual yang terfokus.",
+        "th": "บทสวดภักดีที่เกี่ยวข้องกับมนต์พระอาทิตย์คายตรี ซึ่งนิยมใช้ในการรำลึก ไตร่ตรอง และปฏิบัติธรรมอย่างมีสมาธิ"
       },
       "meaning": {
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
+        "sa": "एषः जपः संबद्धम् आराध्यं आध्यात्मिकपरम्परां वा प्रति श्रद्धां स्मरणं आध्यात्मिकप्रेरणां च व्यनक्ति।",
+        "pa": "ਇਹ ਜਾਪ ਸੰਬੰਧਿਤ ਇਸ਼ਟ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਨਾ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જપ સંબંધિત આરાધ્ય કે આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप संबंधित आराध्य किंवा आध्यात्मिक परंपरेप्रती श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ সংশ্লিষ্ট আরাধ্য বা আধ্যাত্মিক ঐতিহ্যের প্রতি শ্রদ্ধা, স্মরণ এবং আধ্যাত্মিক প্রেরণার অনুভূতি প্রকাশ করে।",
+        "as": "এই জপে সংশ্লিষ্ট আৰাধ্য বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱ প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம் தொடர்புடைய தெய்வம் அல்லது ஆன்மீக மரபின் மீது உள்ள பக்தி, நினைவுகூரல் மற்றும் ஆன்மீக உத்வேகத்தை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం సంబంధిత ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణ భావాన్ని వ్యక్తపరుస్తుంది.",
+        "kn": "ಈ ಜಪವು ಸಂಬಂಧಿತ ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಬಗ್ಗೆ ಭಕ್ತಿ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ബന്ധപ്പെട്ട ആരാധ്യദേവതയോടോ ആത്മീയ പാരമ്പര്യത്തോടോ ഉള്ള ഭക്തിയും സ്മരണയും ആത്മീയ പ്രചോദനവും പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ସମ୍ବନ୍ଧିତ ଆରାଧ୍ୟ କିମ୍ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଓ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप सम्बन्धित आराध्य वा आध्यात्मिक परम्पराप्रतिको श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime le respect, le souvenir et l'intention dévotionnelle de chercher l'inspiration auprès de la tradition spirituelle ou de la divinité associée.",
+        "de": "Dieser Gesang drückt Ehrfurcht, Erinnerung und die hingebungsvolle Absicht aus, Inspiration durch die jeweilige spirituelle Tradition oder Gottheit zu suchen.",
+        "es": "Este canto expresa reverencia, recuerdo y la intención devocional de buscar inspiración a través de la tradición espiritual o deidad asociada.",
+        "pt": "Este canto expressa reverência, lembrança e a intenção devocional de buscar inspiração através da tradição espiritual ou divindade associada.",
+        "id": "Nyanyian ini mengungkapkan rasa hormat, pengingatan, dan niat penuh bakti untuk mencari inspirasi melalui tradisi spiritual atau dewa yang terkait.",
+        "th": "บทสวดนี้แสดงถึงความเคารพ การรำลึก และความตั้งใจอันเปี่ยมด้วยศรัทธาเพื่อแสวงหาแรงบันดาลใจผ่านสายธรรมหรือเทพเจ้าที่เกี่ยวข้อง"
       },
       "keywords": {
         "hi": [
@@ -51,6 +141,150 @@
           "mantr",
           "surya gayatri matra",
           "matra"
+        ],
+        "sa": [
+          "सूर्य गायत्री मन्त्रः",
+          "नवग्रह",
+          "मन्त्रः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः"
+        ],
+        "pa": [
+          "ਸੂਰਜ ਗਾਇਤਰੀ ਮੰਤਰ",
+          "ਨਵਗ੍ਰਹਿ",
+          "ਮੰਤਰ",
+          "ਜਾਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ"
+        ],
+        "gu": [
+          "સૂર્ય ગાયત્રી મંત્ર",
+          "નવગ્રહ",
+          "મંત્ર",
+          "જપ",
+          "ધ્યાન",
+          "ભક્તિ"
+        ],
+        "mr": [
+          "सूर्य गायत्री मंत्र",
+          "नवग्रह",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ती"
+        ],
+        "bn": [
+          "সূর্য গায়ত্রী মন্ত্র",
+          "নবগ্রহ",
+          "মন্ত্র",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "as": [
+          "সূৰ্য গায়ত্ৰী মন্ত্ৰ",
+          "নৱগ্ৰহ",
+          "মন্ত্ৰ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "ta": [
+          "சூரிய காயத்ரி மந்திரம்",
+          "நவக்கிரகம்",
+          "மந்திரம்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி"
+        ],
+        "te": [
+          "సూర్య గాయత్రీ మంత్రం",
+          "నవగ్రహాలు",
+          "మంత్రం",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి"
+        ],
+        "kn": [
+          "ಸೂರ್ಯ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+          "ನವಗ್ರಹ",
+          "ಮಂತ್ರ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ"
+        ],
+        "ml": [
+          "സൂര്യ ഗായത്രി മന്ത്രം",
+          "നവഗ്രഹം",
+          "മന്ത്രം",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി"
+        ],
+        "or": [
+          "ସୂର୍ଯ୍ୟ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+          "ନବଗ୍ରହ",
+          "ମନ୍ତ୍ର",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି"
+        ],
+        "ne": [
+          "सूर्य गायत्री मन्त्र",
+          "नवग्रह",
+          "मन्त्र",
+          "जप",
+          "ध्यान",
+          "भक्ति"
+        ],
+        "fr": [
+          "surya gayatri mantra",
+          "navagraha",
+          "mantra",
+          "japa",
+          "méditation",
+          "dévotion"
+        ],
+        "de": [
+          "surya gayatri mantra",
+          "navagraha",
+          "mantra",
+          "japa",
+          "meditation",
+          "hingabe"
+        ],
+        "es": [
+          "surya gayatri mantra",
+          "navagraha",
+          "mantra",
+          "japa",
+          "meditación",
+          "devoción"
+        ],
+        "pt": [
+          "surya gayatri mantra",
+          "navagraha",
+          "mantra",
+          "japa",
+          "meditação",
+          "devoção"
+        ],
+        "id": [
+          "surya gayatri mantra",
+          "nawagraha",
+          "mantra",
+          "japa",
+          "meditasi",
+          "bakti"
+        ],
+        "th": [
+          "มนต์พระอาทิตย์คายตรี",
+          "นวเคราะห์",
+          "มนต์",
+          "สวดมนต์",
+          "สมาธิ",
+          "ภักดี"
         ]
       },
       "audio": "navagraha_surya_gayatri.mp3"

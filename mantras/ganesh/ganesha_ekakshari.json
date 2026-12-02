@@ -4,26 +4,116 @@
   "category": "ganesh",
   "title": {
     "hi": "गणेश एकाक्षरी मंत्र",
-    "en": "Ganesha Ekakshari Mantra"
+    "en": "Ganesha Ekakshari Mantra",
+    "sa": "गणेशैकाक्षरीमन्त्रः",
+    "pa": "ਗਣੇਸ਼ ਏਕਾਕਸ਼ਰੀ ਮੰਤਰ",
+    "gu": "ગણેશ એકાક્ષરી મંત્ર",
+    "mr": "गणेश एकाक्षरी मंत्र",
+    "bn": "গণেশ একাক্ষরী মন্ত্র",
+    "as": "গণেশ একাক্ষৰী মন্ত্ৰ",
+    "ta": "கணேச ஏகாக்ஷரி மந்திரம்",
+    "te": "గణేశ ఏకాక్షరీ మంత్రం",
+    "kn": "ಗಣೇಶ ಏಕಾಕ್ಷರಿ ಮಂತ್ರ",
+    "ml": "ഗണേശ ഏകാക്ഷരി മന്ത്രം",
+    "or": "ଗଣେଶ ଏକାକ୍ଷରୀ ମନ୍ତ୍ର",
+    "ne": "गणेश एकाक्षरी मन्त्र",
+    "fr": "Mantra Ekakshari de Ganesh",
+    "de": "Ganesha-Ekakshari-Mantra",
+    "es": "Mantra Ekakshari de Ganesha",
+    "pt": "Mantra Ekakshari de Ganesha",
+    "id": "Mantra Ekakshari Ganesha",
+    "th": "มนต์เอกักษรีพระพิฆเนศ"
   },
   "mantras": [
     {
       "id": "ganesha_ekakshari",
       "title": {
         "hi": "गणेश एकाक्षरी मंत्र",
-        "en": "Ganesha Ekakshari Mantra"
+        "en": "Ganesha Ekakshari Mantra",
+        "sa": "गणेशैकाक्षरीमन्त्रः",
+        "pa": "ਗਣੇਸ਼ ਏਕਾਕਸ਼ਰੀ ਮੰਤਰ",
+        "gu": "ગણેશ એકાક્ષરી મંત્ર",
+        "mr": "गणेश एकाक्षरी मंत्र",
+        "bn": "গণেশ একাক্ষরী মন্ত্র",
+        "as": "গণেশ একাক্ষৰী মন্ত্ৰ",
+        "ta": "கணேச ஏகாக்ஷரி மந்திரம்",
+        "te": "గణేశ ఏకాక్షరీ మంత్రం",
+        "kn": "ಗಣೇಶ ಏಕಾಕ್ಷರಿ ಮಂತ್ರ",
+        "ml": "ഗണേശ ഏകാക്ഷരി മന്ത്രം",
+        "or": "ଗଣେଶ ଏକାକ୍ଷରୀ ମନ୍ତ୍ର",
+        "ne": "गणेश एकाक्षरी मन्त्र",
+        "fr": "Mantra Ekakshari de Ganesh",
+        "de": "Ganesha-Ekakshari-Mantra",
+        "es": "Mantra Ekakshari de Ganesha",
+        "pt": "Mantra Ekakshari de Ganesha",
+        "id": "Mantra Ekakshari Ganesha",
+        "th": "มนต์เอกักษรีพระพิฆเนศ"
       },
       "mantra": {
         "hi": "गं॥",
-        "en": "Gam."
+        "en": "Gam.",
+        "sa": "गं॥",
+        "pa": "ਗਂ॥",
+        "gu": "ગં॥",
+        "mr": "गं॥",
+        "bn": "গং॥",
+        "as": "গং॥",
+        "ta": "கம்..",
+        "te": "గం॥",
+        "kn": "ಗಂ॥",
+        "ml": "ഗം॥",
+        "or": "ଗଂ॥",
+        "ne": "गं॥",
+        "fr": "Gam.",
+        "de": "Gam.",
+        "es": "Gam.",
+        "pt": "Gam.",
+        "id": "Gam.",
+        "th": "Gam."
       },
       "description": {
         "hi": "भगवान गणेश का संक्षिप्त एकाक्षरी बीज मंत्र।",
-        "en": "A concise one-syllable bija mantra of Lord Ganesha."
+        "en": "A concise one-syllable bija mantra of Lord Ganesha.",
+        "sa": "भगवतः गणेशस्य संक्षिप्तः एकाक्षरीबीजमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਗਣੇਸ਼ ਦਾ ਸੰਖੇਪ ਏਕਾਕਸ਼ਰੀ ਬੀਜ ਮੰਤਰ।",
+        "gu": "ભગવાન ગણેશનો સંક્ષિપ્ત એકાક્ષરી બીજ મંત્ર.",
+        "mr": "भगवान गणेशाचा संक्षिप्त एकाक्षरी बीज मंत्र.",
+        "bn": "ভগবান গণেশের সংক্ষিপ্ত একাক্ষরী বীজ মন্ত্র।",
+        "as": "ভগৱান গণেশৰ সংক্ষিপ্ত একাক্ষৰী বীজ মন্ত্ৰ।",
+        "ta": "விநாயகப் பெருமானின் சுருக்கமான ஓரெழுத்து பீஜ மந்திரம்.",
+        "te": "గణేశుని సంక్షిప్త ఏకాక్షర బీజ మంత్రం.",
+        "kn": "ಭಗವಾನ್ ಗಣೇಶನ ಸಂಕ್ಷಿಪ್ತ ಏಕಾಕ್ಷರಿ ಬೀಜ ಮಂತ್ರ.",
+        "ml": "ഗണപതി ഭഗവാന്റെ ഹ്രസ്വമായ ഏകാക്ഷരി ബീജമന്ത്രം.",
+        "or": "ଭଗବାନ ଗଣେଶଙ୍କ ସଂକ୍ଷିପ୍ତ ଏକାକ୍ଷରୀ ବୀଜ ମନ୍ତ୍ର।",
+        "ne": "भगवान् गणेशको संक्षिप्त एकाक्षरी बीज मन्त्र।",
+        "fr": "Un mantra Bija concis d’une seule syllabe dédié au Seigneur Ganesh.",
+        "de": "Ein kurzes einsilbiges Bija-Mantra des Herrn Ganesha.",
+        "es": "Un conciso mantra Bija de una sola sílaba del Señor Ganesha.",
+        "pt": "Um conciso mantra Bija de uma única sílaba do Senhor Ganesha.",
+        "id": "Mantra Bija satu suku kata yang ringkas untuk Dewa Ganesha.",
+        "th": "พีชมนต์พยางค์เดียวฉบับย่อของพระพิฆเนศ"
       },
       "meaning": {
         "hi": "गं गणेश के बीजाक्षर का संक्षिप्त जप है।",
-        "en": "Gam is the seed syllable used in concise invocation of Ganesha."
+        "en": "Gam is the seed syllable used in concise invocation of Ganesha.",
+        "sa": "'गं' गणेशस्य बीजाक्षरस्य संक्षिप्तः जपः अस्ति।",
+        "pa": "'ਗੰ' ਗਣੇਸ਼ ਜੀ ਦੇ ਬੀਜਾਖਰ ਦਾ ਸੰਖੇਪ ਜਪ ਹੈ।",
+        "gu": "'ગં' ગણેશજીના બીજાક્ષરનો સંક્ષિપ્ત જપ છે.",
+        "mr": "'गं' हा गणेशाच्या बीजाक्षराचा संक्षिप्त जप आहे.",
+        "bn": "'গং' গণেশের বীজাক্ষরের সংক্ষিপ্ত জপ।",
+        "as": "'গং' গণেশৰ বীজাক্ষৰৰ সংক্ষিপ্ত জপ।",
+        "ta": "'கம்' என்பது விநாயகரை சுருக்கமாக வழிபடப் பயன்படும் பீஜ எழுத்தாகும்.",
+        "te": "'గం' అనేది గణేశుడిని సంక్షిప్తంగా ఆవాహన చేసే బీజాక్షరం.",
+        "kn": "'ಗಂ' ಎಂಬುದು ಗಣೇಶನನ್ನು ಸಂಕ್ಷಿಪ್ತವಾಗಿ ಆವಾಹಿಸುವ ಬೀಜಾಕ್ಷರವಾಗಿದೆ.",
+        "ml": "'ഗം' എന്നത് ഗണപതിയെ ഹ്രസ്വമായി ആവാഹിക്കാൻ ഉപയോഗിക്കുന്ന ബീജാക്ഷരമാണ്.",
+        "or": "'ଗଂ' ହେଉଛି ଗଣେଶଙ୍କ ବୀଜାକ୍ଷରର ସଂକ୍ଷିପ୍ତ ଜପ।",
+        "ne": "'गं' गणेशको बीजाक्षरको संक्षिप्त जप हो।",
+        "fr": "Gam est la syllabe germe utilisée pour invoquer brièvement le Seigneur Ganesh.",
+        "de": "Gam ist die Keimsilbe zur kurzen Anrufung von Ganesha.",
+        "es": "Gam es la sílaba semilla utilizada en la invocación concisa de Ganesha.",
+        "pt": "Gam é a sílaba semente usada na invocação concisa de Ganesha.",
+        "id": "Gam adalah suku kata benih yang digunakan dalam seruan singkat kepada Ganesha.",
+        "th": "“คัม” คือพีชอักษรที่ใช้ในการระลึกถึงพระพิฆเนศอย่างย่อ"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,96 @@
           "gam",
           "ganesha bija",
           "ganesha japa"
+        ],
+        "sa": [
+          "गं",
+          "गणेशबीजम्",
+          "गणेशजपः"
+        ],
+        "pa": [
+          "ਗੰ",
+          "ਗਣੇਸ਼ ਬੀਜ",
+          "ਗਣੇਸ਼ ਜਪ"
+        ],
+        "gu": [
+          "ગં",
+          "ગણેશ બીજ",
+          "ગણેશ જપ"
+        ],
+        "mr": [
+          "गं",
+          "गणेश बीज",
+          "गणेश जप"
+        ],
+        "bn": [
+          "গং",
+          "গণেশ বীজ",
+          "গণেশ জপ"
+        ],
+        "as": [
+          "গং",
+          "গণেশ বীজ",
+          "গণেশ জপ"
+        ],
+        "ta": [
+          "கம்",
+          "கணேச பீஜம்",
+          "கணேச ஜபம்"
+        ],
+        "te": [
+          "గం",
+          "గణేశ బీజం",
+          "గణేశ జపం"
+        ],
+        "kn": [
+          "ಗಂ",
+          "ಗಣೇಶ ಬೀಜ",
+          "ಗಣೇಶ ಜಪ"
+        ],
+        "ml": [
+          "ഗം",
+          "ഗണേശ ബീജം",
+          "ഗണേശ ജപം"
+        ],
+        "or": [
+          "ଗଂ",
+          "ଗଣେଶ ବୀଜ",
+          "ଗଣେଶ ଜପ"
+        ],
+        "ne": [
+          "गं",
+          "गणेश बीज",
+          "गणेश जप"
+        ],
+        "fr": [
+          "gam",
+          "ganesh bija",
+          "ganesh japa"
+        ],
+        "de": [
+          "gam",
+          "ganesha bija",
+          "ganesha japa"
+        ],
+        "es": [
+          "gam",
+          "ganesha bija",
+          "ganesha japa"
+        ],
+        "pt": [
+          "gam",
+          "ganesha bija",
+          "ganesha japa"
+        ],
+        "id": [
+          "gam",
+          "ganesha bija",
+          "ganesha japa"
+        ],
+        "th": [
+          "คัม",
+          "พีชพระพิฆเนศ",
+          "สวดพระพิฆเนศ"
         ]
       },
       "audio": ""

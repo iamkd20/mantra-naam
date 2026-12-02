@@ -4,26 +4,116 @@
   "category": "guru",
   "title": {
     "hi": "ॐ सप्तऋषिभ्यो नमः।",
-    "en": "Saptarishi Mantra"
+    "en": "Saptarishi Mantra",
+    "sa": "सप्तर्षिमन्त्रः",
+    "pa": "ਸਪਤਰਿਸ਼ੀ ਮੰਤਰ",
+    "gu": "સપ્તર્ષિ મંત્ર",
+    "mr": "सप्तर्षी मंत्र",
+    "bn": "সপ্তর্ষি মন্ত্র",
+    "as": "সপ্তৰ্ষি মন্ত্ৰ",
+    "ta": "சப்தரிஷி மந்திரம்",
+    "te": "సప్తర్షి మంత్రం",
+    "kn": "ಸಪ್ತರ್ಷಿ ಮಂತ್ರ",
+    "ml": "സപ്തർഷി മന്ത്രം",
+    "or": "ସପ୍ତର୍ଷି ମନ୍ତ୍ର",
+    "ne": "सप्तर्षि मन्त्र",
+    "fr": "Mantra des Saptarishis",
+    "de": "Saptarishi-Mantra",
+    "es": "Mantra de los Saptarishis",
+    "pt": "Mantra dos Saptarishis",
+    "id": "Mantra Saptarishi",
+    "th": "มนต์สัปตฤๅษี (Saptarishi Mantra)"
   },
   "mantras": [
     {
       "id": "saptarishi_mantra",
       "title": {
         "hi": "ॐ सप्तऋषिभ्यो नमः।",
-        "en": "Saptarishi Mantra"
+        "en": "Saptarishi Mantra",
+        "sa": "सप्तर्षिमन्त्रः",
+        "pa": "ਸਪਤਰਿਸ਼ੀ ਮੰਤਰ",
+        "gu": "સપ્તર્ષિ મંત્ર",
+        "mr": "सप्तर्षी मंत्र",
+        "bn": "সপ্তর্ষি মন্ত্র",
+        "as": "সপ্তৰ্ষি মন্ত্ৰ",
+        "ta": "சப்தரிஷி மந்திரம்",
+        "te": "సప్తర్షి మంత్రం",
+        "kn": "ಸಪ್ತರ್ಷಿ ಮಂತ್ರ",
+        "ml": "സപ്തർഷി മന്ത്രം",
+        "or": "ସପ୍ତର୍ଷି ମନ୍ତ୍ର",
+        "ne": "सप्तर्षि मन्त्र",
+        "fr": "Mantra des Saptarishis",
+        "de": "Saptarishi-Mantra",
+        "es": "Mantra de los Saptarishis",
+        "pt": "Mantra dos Saptarishis",
+        "id": "Mantra Saptarishi",
+        "th": "มนต์สัปตฤๅษี (Saptarishi Mantra)"
       },
       "mantra": {
         "hi": "ॐ सप्तऋषिभ्यो नमः।",
-        "en": "Om Saptarishibhyo Namah"
+        "en": "Om Saptarishibhyo Namah",
+        "sa": "ॐ सप्तऋषिभ्यो नमः।",
+        "pa": "ॐ ਸਪ੍ਤਰਿਸ਼ਿਭ੍ਯੋ ਨਮਹ।",
+        "gu": "ૐ સપ્તઋષિભ્યો નમઃ।",
+        "mr": "ॐ सप्तऋषिभ्यो नमः।",
+        "bn": "ॐ সপ্তঋষিভ্যো নমঃ।",
+        "as": "ॐ সপ্তঋষিভ্যো নমঃ।",
+        "ta": "ஓம் ஸப்தரிஷிப்யோ நமஃ.",
+        "te": "ఓం సప్తఋషిభ్యో నమః।",
+        "kn": "ಓಂ ಸಪ್ತಋಷಿಭ್ಯೋ ನಮಃ।",
+        "ml": "ഓം സപ്തഋഷിഭ്യോ നമഃ।",
+        "or": "ଓଁ ସପ୍ତଋଷିଭ୍ଯୋ ନମଃ।",
+        "ne": "ॐ सप्तऋषिभ्यो नमः।",
+        "fr": "Om Saptarishibhyo Namah",
+        "de": "Om Saptarishibhyo Namah",
+        "es": "Om Saptarishibhyo Namah",
+        "pt": "Om Saptarishibhyo Namah",
+        "id": "Om Saptarishibhyo Namah",
+        "th": "Om Saptarishibhyo Namah"
       },
       "description": {
         "hi": "सप्तऋषियों को नमन करने का मंत्र।",
-        "en": "Mantra for paying obeisance to the Saptarishis (Seven Sages)."
+        "en": "Mantra for paying obeisance to the Saptarishis (Seven Sages).",
+        "sa": "सप्तर्षिभ्यः नमस्कारार्थं मन्त्रः।",
+        "pa": "ਸਪਤਰਿਸ਼ੀਆਂ (ਸੱਤ ਮਹਾਨ ਰਿਸ਼ੀਆਂ) ਨੂੰ ਨਮਸਕਾਰ ਕਰਨ ਦਾ ਮੰਤਰ।",
+        "gu": "સપ્તર્ષિઓને નમન કરવા માટેનો મંત્ર.",
+        "mr": "सप्तर्षींना वंदन करण्याचा मंत्र.",
+        "bn": "সপ্তর্ষিদের (সাত মহান ঋষিকে) প্রণাম জানানোর মন্ত্র।",
+        "as": "সপ্তৰ্ষিসকলক প্ৰণাম জনোৱাৰ মন্ত্ৰ।",
+        "ta": "சப்தரிஷிகளை (ஏழு மாமுனிவர்களை) வணங்கும் மந்திரம்.",
+        "te": "సప్తర్షులకు (ఏడుగురు మహాఋషులకు) నమస్కరించే మంత్రం.",
+        "kn": "ಸಪ್ತರ್ಷಿಗಳಿಗೆ (ಏಳು ಮಹರ್ಷಿಗಳಿಗೆ) ನಮಸ್ಕರಿಸುವ ಮಂತ್ರ.",
+        "ml": "സപ്തർഷികളെ (ഏഴ് മഹർഷിമാരെ) വന്ദിക്കുന്നതിനുള്ള മന്ത്രം.",
+        "or": "ସପ୍ତର୍ଷିମାନଙ୍କୁ ପ୍ରଣାମ କରିବାର ମନ୍ତ୍ର।",
+        "ne": "सप्तर्षिहरूलाई नमन गर्ने मन्त्र।",
+        "fr": "Mantra pour rendre hommage aux Saptarishis (les Sept Grands Sages).",
+        "de": "Mantra zur Verehrung der Saptarishis (der Sieben Großen Weisen).",
+        "es": "Mantra para rendir homenaje a los Saptarishis (los Siete Grandes Sabios).",
+        "pt": "Mantra para prestar reverência aos Saptarishis (os Sete Grandes Sábios).",
+        "id": "Mantra untuk memberikan penghormatan kepada para Saptarishi (Tujuh Resi Agung).",
+        "th": "มนต์เพื่อแสดงความนอบน้อมต่อพระสัปตฤๅษี (มหาฤๅษีทั้งเจ็ด)"
       },
       "meaning": {
         "hi": "मैं सप्तऋषियों को प्रणाम करता हूँ।",
-        "en": "I bow to the seven great sages (Saptarishis)."
+        "en": "I bow to the seven great sages (Saptarishis).",
+        "sa": "अहं सप्तर्षीन् प्रणमामि।",
+        "pa": "ਮੈਂ ਸੱਤ ਮਹਾਨ ਰਿਸ਼ੀਆਂ (ਸਪਤਰਿਸ਼ੀਆਂ) ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું સાત મહાન ઋષિઓ (સપ્તર્ષિઓ) ને પ્રણામ કરું છું.",
+        "mr": "मी सप्तर्षींना प्रणाम करतो.",
+        "bn": "আমি সপ্তর্ষিদের (সাত মহান ঋষিকে) প্রণাম করি।",
+        "as": "মই সপ্তৰ্ষিসকলক প্ৰণাম জনাওঁ।",
+        "ta": "நான் ஏழு மாமுனிவர்களான சப்தரிஷிகளை வணங்குகிறேன்.",
+        "te": "నేను సప్తర్షులకు (ఏడుగురు మహాఋషులకు) నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಸಪ್ತರ್ಷಿಗಳಿಗೆ (ಏಳು ಮಹರ್ಷಿಗಳಿಗೆ) ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഏഴ് മഹർഷിമാരായ സപ്തർഷികളെ നമസ്കരിക്കുന്നു.",
+        "or": "ମୁଁ ସପ୍ତର୍ଷିମାନଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म सप्तर्षिहरूलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant les sept grands sages (Saptarishis).",
+        "de": "Ich verneige mich vor den sieben großen Weisen (Saptarishis).",
+        "es": "Me inclino ante los siete grandes sabios (Saptarishis).",
+        "pt": "Eu me inclino diante dos sete grandes sábios (Saptarishis).",
+        "id": "Saya bersujud kepada tujuh resi agung (Saptarishi).",
+        "th": "ข้าพเจ้าขอนอบน้อมต่อมหาฤๅษีทั้งเจ็ด (สัปตฤๅษี)"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,100 @@
           "saptarishi",
           "guru",
           "rishi"
+        ],
+        "sa": [
+          "सप्तर्षिः",
+          "गुरुः",
+          "ऋषिः"
+        ],
+        "pa": [
+          "ਸਪਤਰਿਸ਼ੀ",
+          "ਗੁਰੂ",
+          "ਰਿਸ਼ੀ"
+        ],
+        "gu": [
+          "સપ્તર્ષિ",
+          "ગુરુ",
+          "ઋષિ"
+        ],
+        "mr": [
+          "सप्तर्षी",
+          "गुरु",
+          "ऋषी"
+        ],
+        "bn": [
+          "সপ্তর্ষি",
+          "গুরু",
+          "ঋষি"
+        ],
+        "as": [
+          "সপ্তৰ্ষি",
+          "গুৰু",
+          "ঋষি"
+        ],
+        "ta": [
+          "சப்தரிஷி",
+          "குரு",
+          "ரிஷி"
+        ],
+        "te": [
+          "సప్తర్షి",
+          "గురువు",
+          "ఋషి"
+        ],
+        "kn": [
+          "ಸಪ್ತರ್ಷಿ",
+          "ಗುರು",
+          "ಋಷಿ"
+        ],
+        "ml": [
+          "സപ്തർഷി",
+          "ഗുരു",
+          "ഋഷി"
+        ],
+        "or": [
+          "ସପ୍ତର୍ଷି",
+          "ଗୁରୁ",
+          "ଋଷି"
+        ],
+        "ne": [
+          "सप्तर्षि",
+          "गुरु",
+          "ऋषि"
+        ],
+        "fr": [
+          "saptarishi",
+          "gourou",
+          "rishi",
+          "sages"
+        ],
+        "de": [
+          "saptarishi",
+          "guru",
+          "rishi",
+          "weise"
+        ],
+        "es": [
+          "saptarishi",
+          "gurú",
+          "rishi",
+          "sabios"
+        ],
+        "pt": [
+          "saptarishi",
+          "guru",
+          "rishi",
+          "sábios"
+        ],
+        "id": [
+          "saptarishi",
+          "guru",
+          "resi"
+        ],
+        "th": [
+          "สัปตฤๅษี",
+          "คุรุ",
+          "ฤๅษี"
         ]
       },
       "audio": ""

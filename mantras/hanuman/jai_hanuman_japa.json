@@ -4,26 +4,116 @@
   "category": "hanuman",
   "title": {
     "hi": "जय हनुमान जप",
-    "en": "Jai Hanuman Japa"
+    "en": "Jai Hanuman Japa",
+    "sa": "जय हनुमान् जपः",
+    "pa": "ਜੈ ਹਨੂੰਮਾਨ ਜਪ",
+    "gu": "જય હનુમાન જપ",
+    "mr": "जय हनुमान जप",
+    "bn": "জয় হনুমান জপ",
+    "as": "জয় হনুমান জপ",
+    "ta": "ஜெய் ஹனுமான் ஜபம்",
+    "te": "జై హనుమాన్ జపం",
+    "kn": "ಜೈ ಹನುಮಾನ್ ಜಪ",
+    "ml": "ജയ് ഹനുമാൻ ജപം",
+    "or": "ଜୟ ହନୁମାନ ଜପ",
+    "ne": "जय हनुमान् जप",
+    "fr": "Japa Jai Hanuman",
+    "de": "Jai-Hanuman-Japa",
+    "es": "Japa Jai Hanuman",
+    "pt": "Japa Jai Hanuman",
+    "id": "Japa Jai Hanuman",
+    "th": "ชยันตีภาวนาชัยหนุมาน (Jai Hanuman Japa)"
   },
   "mantras": [
     {
       "id": "jai_hanuman_japa",
       "title": {
         "hi": "जय हनुमान जप",
-        "en": "Jai Hanuman Japa"
+        "en": "Jai Hanuman Japa",
+        "sa": "जय हनुमान् जपः",
+        "pa": "ਜੈ ਹਨੂੰਮਾਨ ਜਪ",
+        "gu": "જય હનુમાન જપ",
+        "mr": "जय हनुमान जप",
+        "bn": "জয় হনুমান জপ",
+        "as": "জয় হনুমান জপ",
+        "ta": "ஜெய் ஹனுமான் ஜபம்",
+        "te": "జై హనుమాన్ జపం",
+        "kn": "ಜೈ ಹನುಮಾನ್ ಜಪ",
+        "ml": "ജയ് ഹനുമാൻ ജപം",
+        "or": "ଜୟ ହନୁମାନ ଜପ",
+        "ne": "जय हनुमान् जप",
+        "fr": "Japa Jai Hanuman",
+        "de": "Jai-Hanuman-Japa",
+        "es": "Japa Jai Hanuman",
+        "pt": "Japa Jai Hanuman",
+        "id": "Japa Jai Hanuman",
+        "th": "ชยันตีภาวนาชัยหนุมาน (Jai Hanuman Japa)"
       },
       "mantra": {
         "hi": "जय हनुमान। जय हनुमान॥",
-        "en": "Jaya Hanumān, Jaya Hanumān"
+        "en": "Jaya Hanumān, Jaya Hanumān",
+        "sa": "जय हनुमान। जय हनुमान॥",
+        "pa": "ਜਯ ਹਨੁਮਾਨ। ਜਯ ਹਨੁਮਾਨ॥",
+        "gu": "જય હનુમાન। જય હનુમાન॥",
+        "mr": "जय हनुमान। जय हनुमान॥",
+        "bn": "জয হনুমান। জয হনুমান॥",
+        "as": "জয হনুমান। জয হনুমান॥",
+        "ta": "ஜய ஹநுமாந. ஜய ஹநுமாந..",
+        "te": "జయ హనుమాన। జయ హనుమాన॥",
+        "kn": "ಜಯ ಹನುಮಾನ। ಜಯ ಹನುಮಾನ॥",
+        "ml": "ജയ ഹനുമാന। ജയ ഹനുമാന॥",
+        "or": "ଜଯ ହନୁମାନ। ଜଯ ହନୁମାନ॥",
+        "ne": "जय हनुमान। जय हनुमान॥",
+        "fr": "Jaya Hanumān, Jaya Hanumān",
+        "de": "Jaya Hanumān, Jaya Hanumān",
+        "es": "Jaya Hanumān, Jaya Hanumān",
+        "pt": "Jaya Hanumān, Jaya Hanumān",
+        "id": "Jaya Hanumān, Jaya Hanumān",
+        "th": "Jaya Hanumān, Jaya Hanumān"
       },
       "description": {
         "hi": "भगवान हनुमान के नाम का सरल एवं प्रभावशाली जप। यह साहस, भक्ति, आत्मविश्वास एवं श्रीराम स्मरण को दृढ़ करता है।",
-        "en": "A simple and powerful chant of Lord Hanuman's name for courage, devotion, confidence, and remembrance of Lord Rama."
+        "en": "A simple and powerful chant of Lord Hanuman's name for courage, devotion, confidence, and remembrance of Lord Rama.",
+        "sa": "साहस-भक्ति-आत्मविश्वास-श्रीरामस्मरणानि दृढयितुं भगवतः हनुमतः नाम्नः सरलः प्रभावशाली च जपः।",
+        "pa": "ਭਗਵਾਨ ਹਨੂੰਮਾਨ ਦੇ ਨਾਮ ਦਾ ਸਰਲ ਅਤੇ ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਜਪ, ਜੋ ਸਾਹਸ, ਭਗਤੀ, ਆਤਮਵਿਸ਼ਵਾਸ ਅਤੇ ਸ੍ਰੀ ਰਾਮ ਸਿਮਰਨ ਨੂੰ ਦ੍ਰਿੜ੍ਹ ਕਰਦਾ ਹੈ।",
+        "gu": "ભગવાન હનુમાનના નામનો સરળ અને પ્રભાવશાળી જપ, જે સાહસ, ભક્તિ, આત્મવિશ્વાસ અને શ્રીરામ સ્મરણને દૃઢ બનાવે છે.",
+        "mr": "धैर्य, भक्ती, आत्मविश्वास आणि श्रीराम स्मरण दृढ करणारा भगवान हनुमानांच्या नावाचा सोपा आणि प्रभावी जप.",
+        "bn": "সাহস, ভক্তি, আত্মবিশ্বাস ও শ্রীরাম স্মরণকে দৃঢ় করার জন্য ভগবান হনুমানের নামের সরল ও প্রভাবশালী জপ।",
+        "as": "সাহস, ভক্তি, আত্মবিশ্বাস আৰু শ্ৰীৰাম স্মৰণক দৃঢ় কৰা ভগৱান হনুমানৰ নামৰ সৰল আৰু প্ৰভাৱশালী জপ।",
+        "ta": "தைரியம், பக்தி, தன்னம்பிக்கை மற்றும் ஸ்ரீ ராம நாம நினைவை வளர்க்கும் பகவான் ஹனுமானின் எளிய, சக்திவாய்ந்த நாம ஜபம்.",
+        "te": "ధైర్యం, భక్తి, ఆత్మవిశ్వాసం మరియు శ్రీరామ స్మరణను పెంపొందించే భగవాన్ హనుమంతుని నామ జపం.",
+        "kn": "ಧೈರ್ಯ, ಭಕ್ತಿ, ಆತ್ಮವಿಶ್ವಾಸ ಮತ್ತು ಶ್ರೀರಾಮ ಸ್ಮರಣೆಯನ್ನು ಬಲಪಡಿಸುವ ಭಗವಾನ್ ಹನುಮಂತನ ನಾಮದ ಸರಳ ಮತ್ತು ಶಕ್ತಿಶಾಲಿ ಜಪ.",
+        "ml": "ധൈര്യം, ഭക്തി, ആത്മവിശ്വാസം, ശ്രീരാമ സ്മരണ എന്നിവ വർദ്ധിപ്പിക്കുന്നതിനുള്ള ഭഗവാൻ ഹനുമാന്റെ ലളിതവും ശക്തവുമായ നാമജപം.",
+        "or": "ସାହସ, ଭକ୍ତି, ଆତ୍ମବିଶ୍ୱାସ ଏବଂ ଶ୍ରୀରାମ ସ୍ମରଣକୁ ଦୃଢ଼ କରୁଥିବା ଭଗବାନ ହନୁମାନଙ୍କ ନାମର ସରଳ ଓ ପ୍ରଭାବଶାଳୀ ଜପ।",
+        "ne": "साहस, भक्ति, आत्मविश्वास र श्रीराम स्मरणलाई दृढ बनाउने भगवान् हनुमान्‌को नामको सरल र प्रभावशाली जप।",
+        "fr": "Un chant simple et puissant du nom du Seigneur Hanuman pour le courage, la dévotion, la confiance et le souvenir du Seigneur Rama.",
+        "de": "Ein einfaches und kraftvolles Chanten des Namens von Herrn Hanuman für Mut, Hingabe, Zuversicht und die Erinnerung an Herrn Rama.",
+        "es": "Un canto sencillo y poderoso del nombre del Señor Hanuman para el coraje, la devoción, la confianza y el recuerdo del Señor Rama.",
+        "pt": "Um canto simples e poderoso do nome do Senhor Hanuman para coragem, devoção, confiança e lembrança do Senhor Rama.",
+        "id": "Pelafalan nama Dewa Hanuman yang sederhana dan penuh kekuatan untuk menumbuhkan keberanian, bakti, rasa percaya diri, dan ingatan kepada Sri Rama.",
+        "th": "การภาวนาพระนามแห่งพระหนุมานอันเรียบง่ายและทรงพลัง เพื่อเสริมความกล้าหาญ ความศรัทธา ความมั่นใจ และการระลึกถึงองค์พระราม"
       },
       "meaning": {
         "hi": "हे प्रभु हनुमान! आपकी जय हो। मैं आपको बार-बार प्रणाम करता हूँ।",
-        "en": "Victory to Lord Hanuman. I repeatedly bow to You."
+        "en": "Victory to Lord Hanuman. I repeatedly bow to You.",
+        "sa": "हे प्रभो हनुमन्! तव जयः भवतु। अहं त्वां पुनः पुनः प्रणमामि।",
+        "pa": "ਹੇ ਪ੍ਰਭੂ ਹਨੂੰਮਾਨ! ਤੁਹਾਡੀ ਜੈ ਹੋਵੇ। ਮੈਂ ਤੁਹਾਨੂੰ ਵਾਰ-ਵਾਰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હે પ્રભુ હનુમાન! તમારો જય હો. હું તમને વારંવાર પ્રણામ કરું છું.",
+        "mr": "हे प्रभू हनुमान! तुमचा जय असो. मी तुम्हाला वारंवार प्रणाम करतो.",
+        "bn": "হে প্রভু হনুমান! আপনার জয় হোক। আমি আপনাকে বারবার প্রণাম করি।",
+        "as": "হে প্ৰভু হনুমান! আপোনাৰ জয় হওক। মই আপোনাক বাৰে বাৰে প্ৰণাম জনাওঁ।",
+        "ta": "பகவான் ஹனுமானுக்கு வெற்றி உண்டாகட்டும். நான் உம்மை மீண்டும் மீண்டும் வணங்குகிறேன்.",
+        "te": "భగవాన్ హనుమంతునికి జయము కలుగుగాక. నేను మీకు మాటిమాటికీ నమస్కరిస్తున్నాను.",
+        "kn": "ಭಗವಾನ್ ಹನುಮಂತನಿಗೆ ಜಯವಾಗಲಿ. ನಾನು ನಿಮಗೆ ಮತ್ತೆ ಮತ್ತೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഭഗവാൻ ഹനുമാന് വിജയം. ഞാൻ അങ്ങയെ വീണ്ടും വീണ്ടും നമസ്കരിക്കുന്നു.",
+        "or": "ହେ ପ୍ରଭୁ ହନୁମାନ! ଆପଣଙ୍କର ଜୟ ହେଉ। ମୁଁ ଆପଣଙ୍କୁ ବାରମ୍ବାର ପ୍ରଣାମ କରୁଛି।",
+        "ne": "हे प्रभु हनुमान्! हजुरको जय होस्। म हजुरलाई बारम्बार प्रणाम गर्दछु।",
+        "fr": "Victoire au Seigneur Hanuman. Je m'incline devant Vous à maintes reprises.",
+        "de": "Sieg dem Herrn Hanuman. Ich verneige mich immer wieder vor Dir.",
+        "es": "Victoria al Señor Hanuman. Me inclino ante Ti repetidamente.",
+        "pt": "Vitória ao Senhor Hanuman. Eu me inclino diante de Ti repetidamente.",
+        "id": "Kejayaan bagi Dewa Hanuman. Saya berulang kali bersujud kepada-Mu.",
+        "th": "ชัยชนะจงมีแด่พระหนุมาน ข้าพเจ้าขอนอบน้อมต่อพระองค์ซ้ำแล้วซ้ำเล่า"
       },
       "keywords": {
         "hi": [
@@ -44,6 +134,112 @@
           "hanumant",
           "bajarangbali",
           "bajrang bali"
+        ],
+        "sa": [
+          "जय हनुमान्",
+          "हनुमज्जपः",
+          "बजरंगबली"
+        ],
+        "pa": [
+          "ਜੈ ਹਨੂੰਮਾਨ",
+          "ਹਨੂੰਮਾਨ ਜਪ",
+          "ਬਜਰੰਗਬਲੀ",
+          "ਹਨੂੰਮਾਨ ਜੀ"
+        ],
+        "gu": [
+          "જય હનુમાન",
+          "હનુમાન જપ",
+          "બજરંગબલી",
+          "હનુમાન જી"
+        ],
+        "mr": [
+          "जय हनुमान",
+          "हनुमान जप",
+          "बजरंगबली",
+          "हनुमान"
+        ],
+        "bn": [
+          "জয় হনুমান",
+          "হনুমান জপ",
+          "বজরংবলী",
+          "হনুমানজি"
+        ],
+        "as": [
+          "জয় হনুমান",
+          "হনুমান জপ",
+          "বজৰংবলী",
+          "হনুমান"
+        ],
+        "ta": [
+          "ஜெய் ஹனுமான்",
+          "ஹனுமான் ஜபம்",
+          "பஜ்ரங்பலி",
+          "ஹனுமான்"
+        ],
+        "te": [
+          "జై హనుమాన్",
+          "హనుమాన్ జపం",
+          "భజరంగ్‌బలి",
+          "హనుమంతుడు"
+        ],
+        "kn": [
+          "ಜೈ ಹನುಮಾನ್",
+          "ಹನುಮಾನ್ ಜಪ",
+          "ಬಜರಂಗಬಲಿ",
+          "ಹನುಮಾನ್"
+        ],
+        "ml": [
+          "ജയ് ഹനുമാൻ",
+          "ഹനുമാൻ ജപം",
+          "ബജ്റംഗബലി",
+          "ഹനുമാൻ"
+        ],
+        "or": [
+          "ଜୟ ହନୁମାନ",
+          "ହନୁମାନ ଜପ",
+          "ବଜରଙ୍ଗବଲୀ",
+          "ହନୁମାନ"
+        ],
+        "ne": [
+          "जय हनुमान्",
+          "हनुमान् जप",
+          "बजरङ्गबली",
+          "हनुमान्"
+        ],
+        "fr": [
+          "jai hanuman",
+          "hanuman japa",
+          "bajrangbali",
+          "hanuman"
+        ],
+        "de": [
+          "jai hanuman",
+          "hanuman japa",
+          "bajrangbali",
+          "hanuman"
+        ],
+        "es": [
+          "jai hanuman",
+          "hanuman japa",
+          "bajrangbali",
+          "hanuman"
+        ],
+        "pt": [
+          "jai hanuman",
+          "hanuman japa",
+          "bajrangbali",
+          "hanuman"
+        ],
+        "id": [
+          "jai hanuman",
+          "hanuman japa",
+          "bajrangbali",
+          "hanuman"
+        ],
+        "th": [
+          "ชัยหนุมาน",
+          "ภาวนาหนุมาน",
+          "หนุมาน"
         ]
       },
       "audio": ""

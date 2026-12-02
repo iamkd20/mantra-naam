@@ -4,26 +4,116 @@
   "category": "hanuman",
   "title": {
     "hi": "हनुमान गायत्री",
-    "en": "Hanuman Gayatri"
+    "en": "Hanuman Gayatri",
+    "sa": "हनुमद्गायत्री",
+    "pa": "ਹਨੂੰਮਾਨ ਗਾਇਤਰੀ",
+    "gu": "હનુમાન ગાયત્રી",
+    "mr": "हनुमान गायत्री",
+    "bn": "হনুমান গায়ত্রী",
+    "as": "হনুমান গায়ত্ৰী",
+    "ta": "ஹனுமான் காயத்ரி",
+    "te": "హనుమాన్ గాయత్రి",
+    "kn": "ಹನುಮಾನ್ ಗಾಯತ್ರಿ",
+    "ml": "ഹനുമാൻ ഗായത്രി",
+    "or": "ହନୁମାନ ଗାୟତ୍ରୀ",
+    "ne": "हनुमान् गायत्री",
+    "fr": "Gayatri d'Hanuman",
+    "de": "Hanuman-Gayatri",
+    "es": "Gayatri de Hanuman",
+    "pt": "Gayatri de Hanuman",
+    "id": "Gayatri Hanuman",
+    "th": "คายตรีหนุมาน (Hanuman Gayatri)"
   },
   "mantras": [
     {
       "id": "hanuman_gayatri",
       "title": {
         "hi": "हनुमान गायत्री",
-        "en": "Hanuman Gayatri"
+        "en": "Hanuman Gayatri",
+        "sa": "हनुमद्गायत्री",
+        "pa": "ਹਨੂੰਮਾਨ ਗਾਇਤਰੀ",
+        "gu": "હનુમાન ગાયત્રી",
+        "mr": "हनुमान गायत्री",
+        "bn": "হনুমান গায়ত্রী",
+        "as": "হনুমান গায়ত্ৰী",
+        "ta": "ஹனுமான் காயத்ரி",
+        "te": "హనుమాన్ గాయత్రి",
+        "kn": "ಹನುಮಾನ್ ಗಾಯತ್ರಿ",
+        "ml": "ഹനുമാൻ ഗായത്രി",
+        "or": "ହନୁମାନ ଗାୟତ୍ରୀ",
+        "ne": "हनुमान् गायत्री",
+        "fr": "Gayatri d'Hanuman",
+        "de": "Hanuman-Gayatri",
+        "es": "Gayatri de Hanuman",
+        "pt": "Gayatri de Hanuman",
+        "id": "Gayatri Hanuman",
+        "th": "คายตรีหนุมาน (Hanuman Gayatri)"
       },
       "mantra": {
         "hi": "ॐ आञ्जनेयाय विद्महे वायुपुत्राय धीमहि। तन्नो हनुमत् प्रचोदयात्॥",
-        "en": "Om Anjaneyaya Vidmahe Vayuputraya Dhimahi. Tanno Hanumat Prachodayat."
+        "en": "Om Anjaneyaya Vidmahe Vayuputraya Dhimahi. Tanno Hanumat Prachodayat.",
+        "sa": "ॐ आञ्जनेयाय विद्महे वायुपुत्राय धीमहि। तन्नो हनुमत् प्रचोदयात्॥",
+        "pa": "ॐ ਆਞ੍ਜਨੇਯਾਯ ਵਿਦ੍ਮਹੇ ਵਾਯੁਪੁਤ੍ਰਾਯ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਹਨੁਮਤ੍ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ આઞ્જનેયાય વિદ્મહે વાયુપુત્રાય ધીમહિ। તન્નો હનુમત્ પ્રચોદયાત્॥",
+        "mr": "ॐ आञ्जनेयाय विद्महे वायुपुत्राय धीमहि। तन्नो हनुमत् प्रचोदयात्॥",
+        "bn": "ॐ আঞ্জনেযায বিদ্মহে বাযুপুত্রায ধীমহি। তন্নো হনুমত্ প্রচোদযাত্॥",
+        "as": "ॐ আঞ্জনেযায ৱিদ্মহে ৱাযুপুত্ৰায ধীমহি। তন্নো হনুমত্ প্ৰচোদযাত্॥",
+        "ta": "ஓம் ஆஞ்ஜநேயாய வித்மஹே வாயுபுத்ராய தீமஹி. தந்நோ ஹநுமத் ப்ரசோதயாத்..",
+        "te": "ఓం ఆఞ్జనేయాయ విద్మహే వాయుపుత్రాయ ధీమహి। తన్నో హనుమత్ ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಆಞ್ಜನೇಯಾಯ ವಿದ್ಮಹೇ ವಾಯುಪುತ್ರಾಯ ಧೀಮಹಿ। ತನ್ನೋ ಹನುಮತ್ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം ആഞ്ജനേയായ വിദ്മഹേ വായുപുത്രായ ധീമഹി। തന്നോ ഹനുമത് പ്രചോദയാത്॥",
+        "or": "ଓଁ ଆଞ୍ଜନେଯାଯ ବିଦ୍ମହେ ବାଯୁପୁତ୍ରାଯ ଧୀମହି। ତନ୍ନୋ ହନୁମତ୍ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ आञ्जनेयाय विद्महे वायुपुत्राय धीमहि। तन्नो हनुमत् प्रचोदयात्॥",
+        "fr": "Om Anjaneyaya Vidmahe Vayuputraya Dhimahi. Tanno Hanumat Prachodayat.",
+        "de": "Om Anjaneyaya Vidmahe Vayuputraya Dhimahi. Tanno Hanumat Prachodayat.",
+        "es": "Om Anjaneyaya Vidmahe Vayuputraya Dhimahi. Tanno Hanumat Prachodayat.",
+        "pt": "Om Anjaneyaya Vidmahe Vayuputraya Dhimahi. Tanno Hanumat Prachodayat.",
+        "id": "Om Anjaneyaya Vidmahe Vayuputraya Dhimahi. Tanno Hanumat Prachodayat.",
+        "th": "Om Anjaneyaya Vidmahe Vayuputraya Dhimahi. Tanno Hanumat Prachodayat."
       },
       "description": {
         "hi": "भगवान हनुमान की कृपा, बुद्धि, साहस एवं आध्यात्मिक शक्ति प्राप्त करने हेतु प्रसिद्ध गायत्री मंत्र।",
-        "en": "A revered Gayatri mantra invoking Lord Hanuman for wisdom, courage, strength, and divine grace."
+        "en": "A revered Gayatri mantra invoking Lord Hanuman for wisdom, courage, strength, and divine grace.",
+        "sa": "भगवतः हनुमतः कृपा-बुद्धि-साहस-आध्यात्मिकशक्तिप्राप्तये प्रसिद्धः गायत्रीमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਹਨੂੰਮਾਨ ਦੀ ਕਿਰਪਾ, ਬੁੱਧੀ, ਸਾਹਸ ਅਤੇ ਅਧਿਆਤਮਿਕ ਸ਼ਕਤੀ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਪ੍ਰਸਿੱਧ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "ભગવાન હનુમાનની કૃપા, બુદ્ધિ, સાહસ અને આધ્યાત્મિક શક્તિ પ્રાપ્ત કરવા માટે પ્રસિદ્ધ ગાયત્રી મંત્ર.",
+        "mr": "भगवान हनुमानांची कृपा, बुद्धी, धैर्य आणि आध्यात्मिक शक्ती प्राप्त करण्यासाठी प्रसिद्ध गायत्री मंत्र.",
+        "bn": "ভগবান হনুমানের কৃপা, বুদ্ধি, সাহস ও আধ্যাত্মিক শক্তি লাভের জন্য প্রসিদ্ধ গায়ত্রী মন্ত্র।",
+        "as": "ভগৱান হনুমানৰ কৃপা, বুদ্ধি, সাহস আৰু আধ্যাত্মিক শক্তি লাভৰ বাবে প্ৰসিদ্ধ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "பகவான் ஹனுமானின் அருள், அறிவு, தைரியம் மற்றும் தெய்வீக வலிமையை வேண்டிப் போற்றப்படும் காயத்ரி மந்திரம்.",
+        "te": "భగవాన్ హనుమంతుని కృప, జ్ఞానం, ధైర్యం మరియు శక్తి కోసం పఠించే ప్రసిద్ధ గాయత్రీ మంత్రం.",
+        "kn": "ಭಗವಾನ್ ಹನುಮಂತನ ಕೃಪೆ, ಬುದ್ಧಿ, ಧೈರ್ಯ ಮತ್ತು ದಿವ್ಯ ಶಕ್ತಿಗಾಗಿ ಪಠಿಸುವ ಪ್ರಸಿದ್ಧ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "ഭഗവാൻ ഹനുമാന്റെ കൃപ, ബുദ്ധി, ധൈര്യം, ആത്മീയ ശക്തി എന്നിവയ്ക്കായി ചൊല്ലുന്ന പ്രശസ്തമായ ഗായത്രി മന്ത്രം.",
+        "or": "ଭଗବାନ ହନୁମାନଙ୍କ କୃପା, ବୁଦ୍ଧି, ସାହସ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ଶକ୍ତି ପ୍ରାପ୍ତି ପାଇଁ ପ୍ରସିଦ୍ଧ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "भगवान् हनुमान्‌को कृपा, बुद्धि, साहस र आध्यात्मिक शक्ति प्राप्त गर्न प्रसिद्ध गायत्री मन्त्र।",
+        "fr": "Un mantra Gayatri vénéré invoquant le Seigneur Hanuman pour la sagesse, le courage, la force et la grâce divine.",
+        "de": "Ein verehrtes Gayatri-Mantra, das Herrn Hanuman um Weisheit, Mut, Stärke und göttliche Gnade anruft.",
+        "es": "Un venerado mantra Gayatri que invoca al Señor Hanuman para obtener sabiduría, valor, fuerza y gracia divina.",
+        "pt": "Um reverenciado mantra Gayatri invocando o Senhor Hanuman para sabedoria, coragem, força e graça divina.",
+        "id": "Mantra Gayatri mulia yang memanggil Dewa Hanuman untuk memohon kebijaksanaan, keberanian, kekuatan, dan rahmat ilahi.",
+        "th": "มนต์คายตรีอันศักดิ์สิทธิ์เพื่ออัญเชิญพระหนุมานประทานปัญญา ความกล้าหาญ พละกำลัง และพระเมตตา"
       },
       "meaning": {
         "hi": "हम आञ्जनेय, वायुपुत्र हनुमान का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon Lord Anjaneya, the son of Vayu. May Hanuman illuminate our intellect."
+        "en": "We meditate upon Lord Anjaneya, the son of Vayu. May Hanuman illuminate our intellect.",
+        "sa": "वयम् आञ्जनेयं वायुपुत्रं हनुमन्तं ध्यायामहे। स नो बुद्धिं प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਆਂਜਨੇਯ, ਵਾਯੂਪੁੱਤਰ ਹਨੂੰਮਾਨ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰਕਾਸ਼ਮਾਨ ਕਰਨ।",
+        "gu": "અમે આંજનેય, વાયુપુત્ર હનુમાનનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "आम्ही आंजनेय, वायुपुत्र हनुमानांचे ध्यान करतो. ते आमच्या बुद्धीला प्रेरित करोत.",
+        "bn": "আমরা আঞ্জনেয়, বায়ুপুত্র হনুমানের ধ্যান করি। তিনি আমাদের বুদ্ধিকে আলোকিত করুন।",
+        "as": "আমি আঞ্জনেয়, বায়ুপুত্ৰ হনুমানৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক প্ৰেৰিত কৰক।",
+        "ta": "நாம் வாயு புத்திரனான ஆஞ்சநேய ஹனுமானை தியானிக்கிறோம். அவர் நம் அறிவை ஒளிரச் செய்வாராக.",
+        "te": "మేము వాయుపుత్రుడైన ఆంజనేయ హనుమంతుని ధ్యానిస్తున్నాము. ఆయన మా బుద్ధిని ప్రకాశింపజేయుగాక.",
+        "kn": "ನಾವು ವಾಯುಪುತ್ರ ಆಂಜನೇಯ ಹನುಮಂತನನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಅವರು ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಬೆಳಗಿಸಲಿ.",
+        "ml": "ഞങ്ങൾ വായുപുത്രനായ ആഞ്ജനേയ ഹനുമാനെ ധ്യാനിക്കുന്നു. അവിടുന്ന് ഞങ്ങളുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ଆଞ୍ଜନେୟ, ବାୟୁପୁତ୍ର ହନୁମାନଙ୍କୁ ଧ୍ୟାନ କରୁଛୁ। ସେ ଆମର ବୁଦ୍ଧିକୁ ପ୍ରେରିତ କରନ୍ତୁ।",
+        "ne": "हामी आञ्जनेय, वायुपुत्र हनुमान्‌को ध्यान गर्दछौं। उहाँले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous méditons sur le Seigneur Anjaneya, le fils de Vayu. Puisse Hanuman illuminer notre intellect.",
+        "de": "Wir meditieren über Herrn Anjaneya, den Sohn des Vayu. Möge Hanuman unseren Intellekt erleuchten.",
+        "es": "Meditamos en el Señor Anjaneya, el hijo de Vayu. Que Hanuman ilumine nuestro intelecto.",
+        "pt": "Meditamos no Senhor Anjaneya, o filho de Vayu. Que Hanuman ilumine nosso intelecto.",
+        "id": "Kami bermeditasi kepada Dewa Anjaneya, putra Vayu. Semoga Hanuman menerangi akal budi kami.",
+        "th": "เราทั้งหลายน้อมจิตทำสมาธิต่อพระอัญชเนยะ บุตรแห่งพระพาย ขอพระหนุมานทรงประทานแสงสว่างแห่งปัญญาแก่เรา"
       },
       "keywords": {
         "hi": [
@@ -41,6 +131,114 @@
           "hanumana",
           "hanmant",
           "hanumant"
+        ],
+        "sa": [
+          "हनुमद्गायत्री",
+          "आञ्जनेयः",
+          "वायुपुत्रः",
+          "हनुमान्"
+        ],
+        "pa": [
+          "ਹਨੂੰਮਾਨ ਗਾਇਤਰੀ",
+          "ਆਂਜਨੇਯ",
+          "ਵਾਯੂਪੁੱਤਰ",
+          "ਹਨੂੰਮਾਨ ਜੀ"
+        ],
+        "gu": [
+          "હનુમાન ગાયત્રી",
+          "આંજનેય",
+          "વાયુપુત્ર",
+          "હનુમાન જી"
+        ],
+        "mr": [
+          "हनुमान गायत्री",
+          "आंजनेय",
+          "वायुपुत्र",
+          "हनुमान"
+        ],
+        "bn": [
+          "হনুমান গায়ত্রী",
+          "আঞ্জনেয়",
+          "বায়ুপুত্র",
+          "হনুমানজি"
+        ],
+        "as": [
+          "হনুমান গায়ত্ৰী",
+          "আঞ্জনেয়",
+          "বায়ুপুত্ৰ",
+          "হনুমান"
+        ],
+        "ta": [
+          "ஹனுமான் காயத்ரி",
+          "ஆஞ்சநேயர்",
+          "வாயுபுத்திரன்",
+          "ஹனுமான்"
+        ],
+        "te": [
+          "హనుమాన్ గాయత్రి",
+          "ఆంజనేయుడు",
+          "వాయుపుత్రుడు",
+          "హనుమంతుడు"
+        ],
+        "kn": [
+          "ಹನುಮಾನ್ ಗಾಯತ್ರಿ",
+          "ಆಂಜನೇಯ",
+          "ವಾಯುಪುತ್ರ",
+          "ಹನುಮಾನ್"
+        ],
+        "ml": [
+          "ഹനുമാൻ ഗായത്രി",
+          "ആഞ്ജനേയൻ",
+          "വായുപുത്രൻ",
+          "ഹനുമാൻ"
+        ],
+        "or": [
+          "ହନୁମାନ ଗାୟତ୍ରୀ",
+          "ଆଞ୍ଜନେୟ",
+          "ବାୟୁପୁତ୍ର",
+          "ହନୁମାନ"
+        ],
+        "ne": [
+          "हनुमान् गायत्री",
+          "आञ्जनेय",
+          "वायुपुत्र",
+          "हनुमान्"
+        ],
+        "fr": [
+          "hanuman gayatri",
+          "anjaneya",
+          "vayuputra",
+          "hanuman"
+        ],
+        "de": [
+          "hanuman gayatri",
+          "anjaneya",
+          "vayuputra",
+          "hanuman"
+        ],
+        "es": [
+          "hanuman gayatri",
+          "anjaneya",
+          "vayuputra",
+          "hanuman"
+        ],
+        "pt": [
+          "hanuman gayatri",
+          "anjaneya",
+          "vayuputra",
+          "hanuman"
+        ],
+        "id": [
+          "hanuman gayatri",
+          "anjaneya",
+          "vayuputra",
+          "hanuman"
+        ],
+        "th": [
+          "หนุมานคายตรี",
+          "อัญชเนยะ",
+          "วายุบุตร",
+          "หนุมาน"
         ]
       },
       "audio": ""

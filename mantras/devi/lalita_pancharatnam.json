@@ -4,26 +4,116 @@
   "category": "devi",
   "title": {
     "hi": "ललिता त्रिपुरसुंदरी मंत्र",
-    "en": "Lalita Tripurasundari Mantra"
+    "en": "Lalita Tripurasundari Mantra",
+    "sa": "ललितात्रिपुरसुन्दरीमन्त्रः",
+    "pa": "ਲਲਿਤਾ ਤ੍ਰਿਪੁਰਸੁੰਦਰੀ ਮੰਤਰ",
+    "gu": "લલિતા ત્રિપુરસુંદરી મંત્ર",
+    "mr": "ललिता त्रिपुरसुंदरी मंत्र",
+    "bn": "ললিতা ত্রিপুরসুন্দরী মন্ত্র",
+    "as": "ললিতা ত্ৰিপুৰসুন্দৰী মন্ত্ৰ",
+    "ta": "லலிதா திரிபுரசுந்தரி மந்திரம்",
+    "te": "లలితా త్రిపురసుందరీ మంత్రం",
+    "kn": "ಲಲಿತಾ ತ್ರಿಪುರಸುಂದರಿ ಮಂತ್ರ",
+    "ml": "ലളിതാ ത്രിപുരസുന്ദരി മന്ത്രം",
+    "or": "ଲଳିତା ତ୍ରିପୁରସୁନ୍ଦରୀ ମନ୍ତ୍ର",
+    "ne": "ललिता त्रिपुरसुन्दरी मन्त्र",
+    "fr": "Mantra de Lalita Tripurasundari",
+    "de": "Lalita-Tripurasundari-Mantra",
+    "es": "Mantra de Lalita Tripurasundari",
+    "pt": "Mantra de Lalita Tripurasundari",
+    "id": "Mantra Lalita Tripurasundari",
+    "th": "มนต์พระแม่ลลิตา ตริปุรสุนทรี"
   },
   "mantras": [
     {
       "id": "lalita_pancharatnam",
       "title": {
         "hi": "ललिता त्रिपुरसुंदरी मंत्र",
-        "en": "Lalita Tripurasundari Mantra"
+        "en": "Lalita Tripurasundari Mantra",
+        "sa": "ललितात्रिपुरसुन्दरीमन्त्रः",
+        "pa": "ਲਲਿਤਾ ਤ੍ਰਿਪੁਰਸੁੰਦਰੀ ਮੰਤਰ",
+        "gu": "લલિતા ત્રિપુરસુંદરી મંત્ર",
+        "mr": "ललिता त्रिपुरसुंदरी मंत्र",
+        "bn": "ললিতা ত্রিপুরসুন্দরী মন্ত্র",
+        "as": "ললিতা ত্ৰিপুৰসুন্দৰী মন্ত্ৰ",
+        "ta": "லலிதா திரிபுரசுந்தரி மந்திரம்",
+        "te": "లలితా త్రిపురసుందరీ మంత్రం",
+        "kn": "ಲಲಿತಾ ತ್ರಿಪುರಸುಂದರಿ ಮಂತ್ರ",
+        "ml": "ലളിതാ ത്രിപുരസുന്ദരി മന്ത്രം",
+        "or": "ଲଳିତା ତ୍ରିପୁରସୁନ୍ଦରୀ ମନ୍ତ୍ର",
+        "ne": "ललिता त्रिपुरसुन्दरी मन्त्र",
+        "fr": "Mantra de Lalita Tripurasundari",
+        "de": "Lalita-Tripurasundari-Mantra",
+        "es": "Mantra de Lalita Tripurasundari",
+        "pt": "Mantra de Lalita Tripurasundari",
+        "id": "Mantra Lalita Tripurasundari",
+        "th": "มนต์พระแม่ลลิตา ตริปุรสุนทรี"
       },
       "mantra": {
         "hi": "ॐ श्री ललिता महात्रिपुरसुन्दर्यै नमः॥",
-        "en": "Om Sri Lalita Maha Tripurasundaryai Namah"
+        "en": "Om Sri Lalita Maha Tripurasundaryai Namah",
+        "sa": "ॐ श्री ललिता महात्रिपुरसुन्दर्यै नमः॥",
+        "pa": "ॐ ਸ਼੍ਰੀ ਲਲਿਤਾ ਮਹਾਤ੍ਰਿਪੁਰਸੁਨ੍ਦਰ੍ਯੈ ਨਮਹ॥",
+        "gu": "ૐ શ્રી લલિતા મહાત્રિપુરસુન્દર્યૈ નમઃ॥",
+        "mr": "ॐ श्री ललिता महात्रिपुरसुन्दर्यै नमः॥",
+        "bn": "ॐ শ্রী ললিতা মহাত্রিপুরসুন্দর্যৈ নমঃ॥",
+        "as": "ॐ শ্ৰী ললিতা মহাত্ৰিপুৰসুন্দৰ্যৈ নমঃ॥",
+        "ta": "ஓம் ஶ்ரீ லலிதா மஹாத்ரிபுரஸுந்தர்யை நமஃ..",
+        "te": "ఓం శ్రీ లలితా మహాత్రిపురసున్దర్యై నమః॥",
+        "kn": "ಓಂ ಶ್ರೀ ಲಲಿತಾ ಮಹಾತ್ರಿಪುರಸುನ್ದರ್ಯೈ ನಮಃ॥",
+        "ml": "ഓം ശ്രീ ലലിതാ മഹാത്രിപുരസുന്ദര്യൈ നമഃ॥",
+        "or": "ଓଁ ଶ୍ରୀ ଲଲିତା ମହାତ୍ରିପୁରସୁନ୍ଦର୍ଯୈ ନମଃ॥",
+        "ne": "ॐ श्री ललिता महात्रिपुरसुन्दर्यै नमः॥",
+        "fr": "Om Sri Lalita Maha Tripurasundaryai Namah",
+        "de": "Om Sri Lalita Maha Tripurasundaryai Namah",
+        "es": "Om Sri Lalita Maha Tripurasundaryai Namah",
+        "pt": "Om Sri Lalita Maha Tripurasundaryai Namah",
+        "id": "Om Sri Lalita Maha Tripurasundaryai Namah",
+        "th": "Om Sri Lalita Maha Tripurasundaryai Namah"
       },
       "description": {
         "hi": "माता ललिता त्रिपुरसुंदरी को समर्पित सरल नमस्कार मंत्र।",
-        "en": "A simple devotional salutation mantra dedicated to Lalita Tripurasundari."
+        "en": "A simple devotional salutation mantra dedicated to Lalita Tripurasundari.",
+        "sa": "मातुः ललितात्रिपुरसुन्दर्याः कृते समर्पितः सरलः नमस्कारमन्त्रः।",
+        "pa": "ਮਾਤਾ ਲਲਿਤਾ ਤ੍ਰਿਪੁਰਸੁੰਦਰੀ ਨੂੰ ਸਮਰਪਿਤ ਸਰਲ ਨਮਸਕਾਰ ਮੰਤਰ।",
+        "gu": "માતા લલિતા ત્રિપુરસુંદરીને સમર્પિત સરળ નમસ્કાર મંત્ર.",
+        "mr": "माता ललिता त्रिपुरसुंदरीला समर्पित सोपा नमस्कार मंत्र.",
+        "bn": "মাতা ললিতা ত্রিপুরসুন্দরীকে নিবেদিত সরল নমস্কার মন্ত্র।",
+        "as": "মাতা ললিতা ত্ৰিপুৰসুন্দৰীলৈ সমৰ্পিত সৰল নমস্কাৰ মন্ত্ৰ।",
+        "ta": "அன்னை லலிதா திரிபுரசுந்தரிக்கு அர்ப்பணிக்கப்பட்ட எளிய வணக்க மந்திரம்.",
+        "te": "లలితా త్రిపురసుందరీ మాతకు అంకితం చేయబడిన సరళమైన నమస్కార మంత్రం.",
+        "kn": "ಮಾತೆ ಲಲಿತಾ ತ್ರಿಪುರಸುಂದರಿಗೆ ಸಮರ್ಪಿಸಿದ ಸರಳ ನಮಸ್ಕಾರ ಮಂತ್ರ.",
+        "ml": "ലളിതാ ത്രിപുരസുന്ദരി മാതാവിന് സമർപ്പിച്ച ലളിതമായ നമസ്കാര മന്ത്രം.",
+        "or": "ମାତା ଲଳିତା ତ୍ରିପୁରସୁନ୍ଦରୀଙ୍କୁ ସମର୍ପିତ ସରଳ ନମସ୍କାର ମନ୍ତ୍ର।",
+        "ne": "माता ललिता त्रिपुरसुन्दरीलाई समर्पित सरल नमस्कार मन्त्र।",
+        "fr": "Un mantra de salutation simple et dévotionnel dédié à Lalita Tripurasundari.",
+        "de": "Ein einfaches, hingebungsvolles Grußmantra für Lalita Tripurasundari.",
+        "es": "Un sencillo mantra devocional de salutación dedicado a Lalita Tripurasundari.",
+        "pt": "Um mantra simples e devocional de saudação dedicado a Lalita Tripurasundari.",
+        "id": "Mantra penghormatan sederhana yang dipersembahkan kepada Lalita Tripurasundari.",
+        "th": "มนต์น้อมวันทนาอันเรียบง่ายแด่พระแม่ลลิตา ตริปุรสุนทรี"
       },
       "meaning": {
         "hi": "माता ललिता महात्रिपुरसुंदरी को नमस्कार।",
-        "en": "Salutations to Mother Lalita Mahatripurasundari."
+        "en": "Salutations to Mother Lalita Mahatripurasundari.",
+        "sa": "मातुः ललितामहात्रिपुरसुन्दर्यै नमः।",
+        "pa": "ਮਾਤਾ ਲਲਿਤਾ ਮਹਾਤ੍ਰਿਪੁਰਸੁੰਦਰੀ ਨੂੰ ਨਮਸਕਾਰ।",
+        "gu": "માતા લલિતા મહાત્રિપુરસુંદરીને નમસ્કાર.",
+        "mr": "माता ललिता महात्रिपुरसुंदरीला नमस्कार.",
+        "bn": "মাতা ললিতা মহাত্রিপুরসুন্দরীকে নমস্কার।",
+        "as": "মাতা ললিতা মহাত্ৰিপুৰসুন্দৰীক নমস্কাৰ।",
+        "ta": "அன்னை லலிதா மகா திரிபுரசுந்தரிக்கு வணக்கம்.",
+        "te": "లలితా మహాత్రిపురసుందరీ మాతకు నమస్కారములు.",
+        "kn": "ಮಾತೆ ಲಲಿತಾ ಮಹಾತ್ರಿಪುರಸುಂದರಿಗೆ ನಮಸ್ಕಾರಗಳು.",
+        "ml": "മാതാ ലളിതാ മഹാത്രിപുരസുന്ദരിക്ക് നമസ്കാരം.",
+        "or": "ମାତା ଲଳିତା ମହାତ୍ରିପୁରସୁନ୍ଦରୀଙ୍କୁ ନମସ୍କାର।",
+        "ne": "माता ललिता महात्रिपुरसुन्दरीलाई नमस्कार।",
+        "fr": "Salutations à la Mère Lalita Mahatripurasundari.",
+        "de": "Ehrerbietung an Mutter Lalita Mahatripurasundari.",
+        "es": "Saludos a la Madre Lalita Mahatripurasundari.",
+        "pt": "Saudações à Mãe Lalita Mahatripurasundari.",
+        "id": "Sembah sujud kepada Ibu Lalita Mahatripurasundari.",
+        "th": "ขอนอบน้อมแด่พระแม่ลลิตา มหาตริปุรสุนทรี"
       },
       "keywords": {
         "hi": [
@@ -33,6 +123,96 @@
         "en": [
           "lalita",
           "tripura sundari"
+        ],
+        "sa": [
+          "ललिता",
+          "त्रिपुरसुन्दरी",
+          "ललितामन्त्रः"
+        ],
+        "pa": [
+          "ਲਲਿਤਾ",
+          "ਤ੍ਰਿਪੁਰ ਸੁੰਦਰੀ",
+          "ਲਲਿਤਾ ਮੰਤਰ"
+        ],
+        "gu": [
+          "લલિતા",
+          "ત્રિપુર સુંદરી",
+          "લલિતા મંત્ર"
+        ],
+        "mr": [
+          "ललिता",
+          "त्रिपुर सुंदरी",
+          "ललिता मंत्र"
+        ],
+        "bn": [
+          "ললিতা",
+          "ত্রিপুর সুন্দরী",
+          "ললিতা মন্ত্র"
+        ],
+        "as": [
+          "ললিতা",
+          "ত্ৰিপুৰ সুন্দৰী",
+          "ললিতা মন্ত্ৰ"
+        ],
+        "ta": [
+          "லலிதா",
+          "திரிபுரசுந்தரி",
+          "லலிதா மந்திரம்"
+        ],
+        "te": [
+          "లలిత",
+          "త్రిపురసుందరి",
+          "లలితా మంత్రం"
+        ],
+        "kn": [
+          "ಲಲಿತಾ",
+          "ತ್ರಿಪುರ ಸುಂದರಿ",
+          "ಲಲಿತಾ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ലളിത",
+          "ത്രിപുര സുന്ദരി",
+          "ലളിതാ മന്ത്രം"
+        ],
+        "or": [
+          "ଲଳିତା",
+          "ତ୍ରିପୁର ସୁନ୍ଦରୀ",
+          "ଲଳିତା ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "ललिता",
+          "त्रिपुर सुन्दरी",
+          "ललिता मन्त्र"
+        ],
+        "fr": [
+          "lalita",
+          "tripura sundari",
+          "lalita tripurasundari"
+        ],
+        "de": [
+          "lalita",
+          "tripura sundari",
+          "lalita tripurasundari"
+        ],
+        "es": [
+          "lalita",
+          "tripura sundari",
+          "lalita tripurasundari"
+        ],
+        "pt": [
+          "lalita",
+          "tripura sundari",
+          "lalita tripurasundari"
+        ],
+        "id": [
+          "lalita",
+          "tripura sundari",
+          "lalita tripurasundari"
+        ],
+        "th": [
+          "ลลิตา",
+          "ตริปุรสุนทรี",
+          "มนต์ลลิตา"
         ]
       },
       "audio": ""

@@ -4,26 +4,116 @@
   "category": "durga",
   "title": {
     "hi": "महागौरी मंत्र",
-    "en": "Mahagauri Mantra"
+    "en": "Mahagauri Mantra",
+    "sa": "महागौरीमन्त्रः",
+    "pa": "ਮਹਾਗੌਰੀ ਮੰਤਰ",
+    "gu": "મહાગૌરી મંત્ર",
+    "mr": "महागौरी मंत्र",
+    "bn": "মহাগৌরী মন্ত্র",
+    "as": "মহাগৌৰী মন্ত্ৰ",
+    "ta": "மகாகௌரி மந்திரம்",
+    "te": "మహాగౌరీ మంత్రం",
+    "kn": "ಮಹಾಗೌರಿ ಮಂತ್ರ",
+    "ml": "മഹാഗൗരി മന്ത്രം",
+    "or": "ମହାଗୌରୀ ମନ୍ତ୍ର",
+    "ne": "महागौरी मन्त्र",
+    "fr": "Mantra de Mahagauri",
+    "de": "Mahagauri-Mantra",
+    "es": "Mantra de Mahagauri",
+    "pt": "Mantra de Mahagauri",
+    "id": "Mantra Mahagauri",
+    "th": "มนต์พระแม่มหาเคารี"
   },
   "mantras": [
     {
       "id": "mahagauri_mantra",
       "title": {
         "hi": "महागौरी मंत्र",
-        "en": "Mahagauri Mantra"
+        "en": "Mahagauri Mantra",
+        "sa": "महागौरीमन्त्रः",
+        "pa": "ਮਹਾਗੌਰੀ ਮੰਤਰ",
+        "gu": "મહાગૌરી મંત્ર",
+        "mr": "महागौरी मंत्र",
+        "bn": "মহাগৌরী মন্ত্র",
+        "as": "মহাগৌৰী মন্ত্ৰ",
+        "ta": "மகாகௌரி மந்திரம்",
+        "te": "మహాగౌరీ మంత్రం",
+        "kn": "ಮಹಾಗೌರಿ ಮಂತ್ರ",
+        "ml": "മഹാഗൗരി മന്ത്രം",
+        "or": "ମହାଗୌରୀ ମନ୍ତ୍ର",
+        "ne": "महागौरी मन्त्र",
+        "fr": "Mantra de Mahagauri",
+        "de": "Mahagauri-Mantra",
+        "es": "Mantra de Mahagauri",
+        "pt": "Mantra de Mahagauri",
+        "id": "Mantra Mahagauri",
+        "th": "มนต์พระแม่มหาเคารี"
       },
       "mantra": {
         "hi": "ॐ देवी महागौर्यै नमः॥",
-        "en": "Om Devī Mahāgauryai Namaḥ"
+        "en": "Om Devī Mahāgauryai Namaḥ",
+        "sa": "ॐ देवी महागौर्यै नमः॥",
+        "pa": "ॐ ਦੇਵੀ ਮਹਾਗੌਰ੍ਯੈ ਨਮਹ॥",
+        "gu": "ૐ દેવી મહાગૌર્યૈ નમઃ॥",
+        "mr": "ॐ देवी महागौर्यै नमः॥",
+        "bn": "ॐ দেবী মহাগৌর্যৈ নমঃ॥",
+        "as": "ॐ দেৱী মহাগৌৰ্যৈ নমঃ॥",
+        "ta": "ஓம் தேவீ மஹாகௌர்யை நமஃ..",
+        "te": "ఓం దేవీ మహాగౌర్యై నమః॥",
+        "kn": "ಓಂ ದೇವೀ ಮಹಾಗೌರ್ಯೈ ನಮಃ॥",
+        "ml": "ഓം ദേവീ മഹാഗൌര്യൈ നമഃ॥",
+        "or": "ଓଁ ଦେବୀ ମହାଗୌର୍ଯୈ ନମଃ॥",
+        "ne": "ॐ देवी महागौर्यै नमः॥",
+        "fr": "Om Devī Mahāgauryai Namaḥ",
+        "de": "Om Devī Mahāgauryai Namaḥ",
+        "es": "Om Devī Mahāgauryai Namaḥ",
+        "pt": "Om Devī Mahāgauryai Namaḥ",
+        "id": "Om Devī Mahāgauryai Namaḥ",
+        "th": "Om Devī Mahāgauryai Namaḥ"
       },
       "description": {
         "hi": "माँ महागौरी नवदुर्गा का अष्टम स्वरूप हैं। वे पवित्रता, करुणा, शांति एवं जीवन की शुद्धि की अधिष्ठात्री हैं।",
-        "en": "Goddess Mahagauri is the eighth form of Navadurga and represents purity, compassion, peace, and inner cleansing."
+        "en": "Goddess Mahagauri is the eighth form of Navadurga and represents purity, compassion, peace, and inner cleansing.",
+        "sa": "माता महागौरी नवदुर्गायाः अष्टमं स्वरूपम् अस्ति। सा पवित्रता-करुणा-शान्ति-जीवनशुद्धीनाम् अधिष्ठात्री।",
+        "pa": "ਮਾਂ ਮਹਾਗੌਰੀ ਨਵਦੁਰਗਾ ਦਾ ਅੱਠਵਾਂ ਸਰੂਪ ਹਨ। ਉਹ ਪਵਿੱਤਰਤਾ, ਕਰੁਣਾ, ਸ਼ਾਂਤੀ ਅਤੇ ਜੀਵਨ ਦੀ ਸ਼ੁੱਧੀ ਦੀ ਅਧਿਸ਼ਠਾਤਰੀ ਹਨ।",
+        "gu": "માતા મહાગૌરી નવદુર્ગાનું અષ્ટમ સ્વરૂપ છે. તેઓ પવિત્રતા, કરુણા, શાંતિ અને જીવનની શુદ્ધિનાં અધિષ્ઠાત્રી છે.",
+        "mr": "माँ महागौरी नवदुर्गाचे अष्टम रूप आहे. त्या पवित्रता, करुणा, शांती आणि जीवनाच्या शुद्धीच्या अधिष्ठात्री आहेत.",
+        "bn": "মা মহাগৌরী নবদুর্গার অষ্টম স্বরূপ। তিনি পবিত্রতা, করুণা, শান্তি ও জীবনের শুদ্ধির অধিষ্ঠাত্রী।",
+        "as": "মা মহাগৌৰী নৱদুৰ্গাৰ অষ্টম স্বৰূপ। তেওঁ পৱিত্ৰতা, কৰুণা, শান্তি আৰু জীৱন শুদ্ধিৰ অধিষ্ঠাত্ৰী।",
+        "ta": "அன்னை மகாகௌரி நவதுர்கையின் எட்டாவது வடிவம் ஆவார். அவர் தூய்மை, கருணை, அமைதி மற்றும் மனத் தூய்மையைக் குறிக்கிறார்.",
+        "te": "మహాగౌరీ మాత నవదుర్గలలో ఎనిమిదవ స్వరూపం. ఆమె పవిత్రత, కరుణ, శాంతి మరియు అంతఃకరణ శుద్ధికి అధిష్ఠాత్రి.",
+        "kn": "ಮಾತೆ ಮಹಾಗೌರಿ ನವದುರ್ಗೆಯ ಎಂಟನೆಯ ಸ್ವರೂಪ. ಆಕೆ ಪವಿತ್ರತೆ, ಕರುಣೆ, ಶಾಂತಿ ಮತ್ತು ಅಂತಃಕರಣ ಶುದ್ಧಿಯ ಅಧಿಷ್ಠಾತ್ರಿ.",
+        "ml": "മാതാ മഹാഗൗരി നവദുർഗ്ഗയുടെ എട്ടാമത്തെ സ്വരൂപമാണ്. വിശുദ്ധി, കരുണ, ശാന്തി, ആത്മശുദ്ധീകരണം എന്നിവയുടെ അധിഷ്ഠാത്രിയാണ് അവിടുന്ന്.",
+        "or": "ମାଆ ମହାଗୌରୀ ନବଦୁର୍ଗାଙ୍କର ଅଷ୍ଟମ ସ୍ୱରୂପ। ସେ ପବିତ୍ରତା, କରୁଣା, ଶାନ୍ତି ଏବଂ ଜୀବନ ଶୁଦ୍ଧିର ଅଧିଷ୍ଠାତ୍ରୀ।",
+        "ne": "माँ महागौरी नवदुर्गाको अष्टम स्वरूप हुन्। उनी पवित्रता, करुणा, शान्ति र जीवन शुद्धिकी अधिष्ठात्री हुन्।",
+        "fr": "La Déesse Mahagauri est la huitième forme de Navadurga et incarne la pureté, la compassion, la paix et la purification intérieure.",
+        "de": "Göttin Mahagauri ist die achte Form der Navadurga und steht für Reinheit, Mitgefühl, Frieden und innere Läuterung.",
+        "es": "La Diosa Mahagauri es la octava forma de Navadurga y representa la pureza, la compasión, la paz y la purificación interior.",
+        "pt": "A Deusa Mahagauri é a oitava forma de Navadurga e representa a pureza, a compaixão, a paz e a purificação interior.",
+        "id": "Dewi Mahagauri adalah wujud kedelapan Navadurga yang melambangkan kesucian, kasih sayang, kedamaian, dan penyucian batin.",
+        "th": "พระแม่มหาเคารีทรงเป็นปางที่แปดของนวทุรคา และทรงเป็นสัญลักษณ์แห่งความบริสุทธิ์ ความเมตตา ความสงบสุข และการชำระจิตใจให้ผ่องแผ้ว"
       },
       "meaning": {
         "hi": "मैं माँ महागौरी को प्रणाम करता हूँ जो जीवन को पवित्र एवं मंगलमय बनाती हैं।",
-        "en": "I bow to Goddess Mahagauri, who blesses devotees with purity and auspiciousness."
+        "en": "I bow to Goddess Mahagauri, who blesses devotees with purity and auspiciousness.",
+        "sa": "अहं मातरं महागौरीं प्रणमामि या जीवनं पवित्रं मङ्गलमयं च करोति।",
+        "pa": "ਮੈਂ ਮਾਂ ਮਹਾਗੌਰੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ ਜੋ ਜੀਵਨ ਨੂੰ ਪਵਿੱਤਰ ਅਤੇ ਮੰਗਲਮਈ ਬਣਾਉਂਦੇ ਹਨ।",
+        "gu": "હું માતા મહાગૌરીને પ્રણામ કરું છું જે જીવનને પવિત્ર અને મંગળમય બનાવે છે.",
+        "mr": "मी माँ महागौरीला वंदन करतो जी जीवन पवित्र आणि मंगलमय बनवते.",
+        "bn": "আমি মা মহাগৌরীকে প্রণাম করি যিনি জীবনকে পবিত্র ও মঙ্গলময় করেন।",
+        "as": "মই মা মহাগৌৰীক প্ৰণাম জনাইছোঁ যিয়ে জীৱনক পৱিত্ৰ আৰু মংগলময় কৰে।",
+        "ta": "வாழ்க்கையைத் தூய்மையாகவும் மங்களகரமாகவும் ஆக்கும் அன்னை மகாகௌரியை நான் வணங்குகிறேன்.",
+        "te": "భక్తుల జీవితాలను పవిత్రంగా మరియు మంగళకరంగా మార్చే మహాగౌరీ మాతకు నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಭಕ್ತರ ಜೀವನವನ್ನು ಪವಿತ್ರ ಮತ್ತು ಮಂಗಳಕರವಾಗಿಸುವ ಮಾತೆ ಮಹಾಗೌರಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഭക്തരെ വിശുദ്ധിയും മംഗളവും നൽകി അനുഗ്രഹിക്കുന്ന മാതാ മഹാഗൗരിയെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ମାଆ ମହାଗୌରୀଙ୍କୁ ପ୍ରଣାମ କରୁଛି ଯିଏ ଜୀବନକୁ ପବିତ୍ର ଏବଂ ମଙ୍ଗଳମୟ କରନ୍ତି।",
+        "ne": "म माँ महागौरीलाई प्रणाम गर्दछु जसले जीवनलाई पवित्र र मङ्गलमय बनाउँछिन्।",
+        "fr": "Je m’incline devant la Déesse Mahagauri, qui bénit ses dévots de pureté et de félicité.",
+        "de": "Ich verneige mich vor Göttin Mahagauri, die ihre Verehrer mit Reinheit und Segen erfüllt.",
+        "es": "Me inclino ante la Diosa Mahagauri, quien bendice a sus devotos con pureza y buenos auspicios.",
+        "pt": "Eu me inclino diante da Deusa Mahagauri, que abençoa seus devotos com pureza e bons auspícios.",
+        "id": "Aku bersujud kepada Dewi Mahagauri, yang memberkahi para bhakta dengan kesucian dan keberkahan.",
+        "th": "ข้าพเจ้าขอน้อมสักการะพระแม่มหาเคารี ผู้ทรงประทานความบริสุทธิ์และความเป็นสิริมงคลแก่เหล่าสาวก"
       },
       "keywords": {
         "hi": [
@@ -45,6 +135,132 @@
           "ya devi sarva bhuteshu",
           "sarva mangal mangalye",
           "om aing hring kling"
+        ],
+        "sa": [
+          "महागौरी",
+          "अष्टमनवरात्रः",
+          "देवीमहागौरी",
+          "मन्त्रः",
+          "दुर्गा"
+        ],
+        "pa": [
+          "ਮਹਾਗੌਰੀ",
+          "ਅੱਠਵਾਂ ਨਵਰਾਤਰਾ",
+          "ਦੇਵੀ ਮਹਾਗੌਰੀ",
+          "ਮੰਤਰ",
+          "ਦੁਰਗਾ"
+        ],
+        "gu": [
+          "મહાગૌરી",
+          "અષ્ટમ નવરાત્ર",
+          "દેવી મહાગૌરી",
+          "મંત્ર",
+          "દુર્ગા"
+        ],
+        "mr": [
+          "महागौरी",
+          "अष्टम नवरात्र",
+          "देवी महागौरी",
+          "मंत्र",
+          "दुर्गा"
+        ],
+        "bn": [
+          "মহাগৌরী",
+          "অষ্টম নবরাত্র",
+          "দেবী মহাগৌরী",
+          "মন্ত্র",
+          "দুর্গা"
+        ],
+        "as": [
+          "মহাগৌৰী",
+          "অষ্টম নৱৰাত্ৰ",
+          "দেৱী মহাগৌৰী",
+          "মন্ত্ৰ",
+          "দুৰ্গা"
+        ],
+        "ta": [
+          "மகாகௌரி",
+          "எட்டாம் நவராத்திரி",
+          "தேவி மகாகௌரி",
+          "மந்திரம்",
+          "துர்கா"
+        ],
+        "te": [
+          "మహాగౌరి",
+          "ఎనిమిదవ నవదుర్గ",
+          "దేవి మహాగౌరి",
+          "మంత్రం",
+          "దుర్గా"
+        ],
+        "kn": [
+          "ಮಹಾಗೌರಿ",
+          "ಎಂಟನೇ ನವರಾತ್ರಿ",
+          "ದೇವಿ ಮಹಾಗೌರಿ",
+          "ಮಂತ್ರ",
+          "ದುರ್ಗಾ"
+        ],
+        "ml": [
+          "മഹാഗൗരി",
+          "എട്ടാം നവദുർഗ്ഗ",
+          "ദേവി മഹാഗൗരി",
+          "മന്ത്രം",
+          "ദുർഗ്ഗ"
+        ],
+        "or": [
+          "ମହାଗୌରୀ",
+          "ଅଷ୍ଟମ ନବରାତ୍ର",
+          "ଦେବୀ ମହାଗୌରୀ",
+          "ମନ୍ତ୍ର",
+          "ଦୁର୍ଗା"
+        ],
+        "ne": [
+          "महागौरी",
+          "अष्टम नवरात्र",
+          "देवी महागौरी",
+          "मन्त्र",
+          "दुर्गा"
+        ],
+        "fr": [
+          "mahagauri",
+          "huitième navadurga",
+          "déesse mahagauri",
+          "durga",
+          "mantra"
+        ],
+        "de": [
+          "mahagauri",
+          "achte navadurga",
+          "göttin mahagauri",
+          "durga",
+          "mantra"
+        ],
+        "es": [
+          "mahagauri",
+          "octava navadurga",
+          "diosa mahagauri",
+          "durga",
+          "mantra"
+        ],
+        "pt": [
+          "mahagauri",
+          "oitava navadurga",
+          "deusa mahagauri",
+          "durga",
+          "mantra"
+        ],
+        "id": [
+          "mahagauri",
+          "navadurga kedelapan",
+          "dewi mahagauri",
+          "durga",
+          "mantra"
+        ],
+        "th": [
+          "มหาเคารี",
+          "นวทุรคา",
+          "นวราตรี",
+          "พระแม่ทุรคา",
+          "มนต์"
         ]
       },
       "audio": "",

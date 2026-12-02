@@ -4,26 +4,116 @@
   "category": "shiva_parvati",
   "title": {
     "hi": "उमा महेश्वर गायत्री मंत्र",
-    "en": "Uma Maheshwara Gayatri Mantra"
+    "en": "Uma Maheshwara Gayatri Mantra",
+    "sa": "उमामहेश्वरगायत्रीमन्त्रः",
+    "pa": "ਉਮਾ ਮਹੇਸ਼ਵਰ ਗਾਇਤਰੀ ਮੰਤਰ",
+    "gu": "ઉમા મહેશ્વર ગાયત્રી મંત્ર",
+    "mr": "उमा महेश्वर गायत्री मंत्र",
+    "bn": "উমা মহেশ্বর গায়ত্রী মন্ত্র",
+    "as": "উমা মহেশ্বৰ গায়ত্ৰী মন্ত্ৰ",
+    "ta": "உமா மஹேஸ்வர காயத்ரி மந்திரம்",
+    "te": "ఉమా మహేశ్వర గాయత్రీ మంత్రం",
+    "kn": "ಉಮಾ ಮಹೇಶ್ವರ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+    "ml": "ഉമാ മഹേശ്വര ഗായത്രി മന്ത്രം",
+    "or": "ଉମା ମହେଶ୍ୱର ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+    "ne": "उमा महेश्वर गायत्री मन्त्र",
+    "fr": "Mantra Gayatri d'Uma Maheshwara",
+    "de": "Uma Maheshwara Gayatri Mantra",
+    "es": "Mantra Gayatri de Uma Maheshwara",
+    "pt": "Mantra Gayatri de Uma Maheshwara",
+    "id": "Mantra Gayatri Uma Maheshwara",
+    "th": "อุมา มเหศวร คายัตรี มันตรา"
   },
   "mantras": [
     {
       "id": "uma_maheshwara_gayatri",
       "title": {
         "hi": "उमा महेश्वर गायत्री मंत्र",
-        "en": "Uma Maheshwara Gayatri Mantra"
+        "en": "Uma Maheshwara Gayatri Mantra",
+        "sa": "उमामहेश्वरगायत्रीमन्त्रः",
+        "pa": "ਉਮਾ ਮਹੇਸ਼ਵਰ ਗਾਇਤਰੀ ਮੰਤਰ",
+        "gu": "ઉમા મહેશ્વર ગાયત્રી મંત્ર",
+        "mr": "उमा महेश्वर गायत्री मंत्र",
+        "bn": "উমা মহেশ্বর গায়ত্রী মন্ত্র",
+        "as": "উমা মহেশ্বৰ গায়ত্ৰী মন্ত্ৰ",
+        "ta": "உமா மஹேஸ்வர காயத்ரி மந்திரம்",
+        "te": "ఉమా మహేశ్వర గాయత్రీ మంత్రం",
+        "kn": "ಉಮಾ ಮಹೇಶ್ವರ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+        "ml": "ഉമാ മഹേശ്വര ഗായത്രി മന്ത്രം",
+        "or": "ଉମା ମହେଶ୍ୱର ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+        "ne": "उमा महेश्वर गायत्री मन्त्र",
+        "fr": "Mantra Gayatri d'Uma Maheshwara",
+        "de": "Uma Maheshwara Gayatri Mantra",
+        "es": "Mantra Gayatri de Uma Maheshwara",
+        "pt": "Mantra Gayatri de Uma Maheshwara",
+        "id": "Mantra Gayatri Uma Maheshwara",
+        "th": "อุมา มเหศวร คายัตรี มันตรา"
       },
       "mantra": {
         "hi": "ॐ उमामहेश्वराय विद्महे पार्वतीपतये धीमहि । तन्नो रुद्रः प्रचोदयात् ॥",
-        "en": "Om Uma Maheshwaraya Vidmahe Parvati Pataye Dhimahi. Tanno Rudrah Prachodayat."
+        "en": "Om Uma Maheshwaraya Vidmahe Parvati Pataye Dhimahi. Tanno Rudrah Prachodayat.",
+        "sa": "ॐ उमामहेश्वराय विद्महे पार्वतीपतये धीमहि । तन्नो रुद्रः प्रचोदयात् ॥",
+        "pa": "ॐ ਉਮਾਮਹੇਸ਼੍ਵਰਾਯ ਵਿਦ੍ਮਹੇ ਪਾਰ੍ਵਤੀਪਤਯੇ ਧੀਮਹਿ । ਤਨ੍ਨੋ ਰੁਦ੍ਰਹ ਪ੍ਰਚੋਦਯਾਤ੍ ॥",
+        "gu": "ૐ ઉમામહેશ્વરાય વિદ્મહે પાર્વતીપતયે ધીમહિ । તન્નો રુદ્રઃ પ્રચોદયાત્ ॥",
+        "mr": "ॐ उमामहेश्वराय विद्महे पार्वतीपतये धीमहि । तन्नो रुद्रः प्रचोदयात् ॥",
+        "bn": "ॐ উমামহেশ্বরায বিদ্মহে পার্বতীপতযে ধীমহি । তন্নো রুদ্রঃ প্রচোদযাত্ ॥",
+        "as": "ॐ উমামহেশ্ৱৰায ৱিদ্মহে পাৰ্ৱতীপতযে ধীমহি । তন্নো ৰুদ্ৰঃ প্ৰচোদযাত্ ॥",
+        "ta": "ஓம் உமாமஹேஶ்வராய வித்மஹே பார்வதீபதயே தீமஹி . தந்நோ ருத்ரஃ ப்ரசோதயாத் ..",
+        "te": "ఓం ఉమామహేశ్వరాయ విద్మహే పార్వతీపతయే ధీమహి । తన్నో రుద్రః ప్రచోదయాత్ ॥",
+        "kn": "ಓಂ ಉಮಾಮಹೇಶ್ವರಾಯ ವಿದ್ಮಹೇ ಪಾರ್ವತೀಪತಯೇ ಧೀಮಹಿ । ತನ್ನೋ ರುದ್ರಃ ಪ್ರಚೋದಯಾತ್ ॥",
+        "ml": "ഓം ഉമാമഹേശ്വരായ വിദ്മഹേ പാര്വതീപതയേ ധീമഹി । തന്നോ രുദ്രഃ പ്രചോദയാത് ॥",
+        "or": "ଓଁ ଉମାମହେଶ୍ବରାଯ ବିଦ୍ମହେ ପାର୍ବତୀପତଯେ ଧୀମହି । ତନ୍ନୋ ରୁଦ୍ରଃ ପ୍ରଚୋଦଯାତ୍ ॥",
+        "ne": "ॐ उमामहेश्वराय विद्महे पार्वतीपतये धीमहि । तन्नो रुद्रः प्रचोदयात् ॥",
+        "fr": "Om Uma Maheshwaraya Vidmahe Parvati Pataye Dhimahi. Tanno Rudrah Prachodayat.",
+        "de": "Om Uma Maheshwaraya Vidmahe Parvati Pataye Dhimahi. Tanno Rudrah Prachodayat.",
+        "es": "Om Uma Maheshwaraya Vidmahe Parvati Pataye Dhimahi. Tanno Rudrah Prachodayat.",
+        "pt": "Om Uma Maheshwaraya Vidmahe Parvati Pataye Dhimahi. Tanno Rudrah Prachodayat.",
+        "id": "Om Uma Maheshwaraya Vidmahe Parvati Pataye Dhimahi. Tanno Rudrah Prachodayat.",
+        "th": "Om Uma Maheshwaraya Vidmahe Parvati Pataye Dhimahi. Tanno Rudrah Prachodayat."
       },
       "description": {
         "hi": "यह गायत्री मंत्र भगवान शिव को पार्वतीपति और उमा-महेश्वर के संयुक्त दिव्य भाव में स्मरण करता है।",
-        "en": "This Gayatri mantra remembers Lord Shiva as the consort of Parvati and in the divine aspect of Uma-Maheshwara."
+        "en": "This Gayatri mantra remembers Lord Shiva as the consort of Parvati and in the divine aspect of Uma-Maheshwara.",
+        "sa": "अयं गायत्रीमन्त्रः भगवन्तं शिवं पार्वतीपतिं उमामहेश्वरस्य च संयुक्तदिव्यभावे स्मरति।",
+        "pa": "ਇਹ ਗਾਇਤਰੀ ਮੰਤਰ ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਪਾਰਵਤੀਪਤੀ ਅਤੇ ਉਮਾ-ਮਹੇਸ਼ਵਰ ਦੇ ਸੰਯੁਕਤ ਦਿਵਿਆ ਭਾਵ ਵਿੱਚ ਯਾਦ ਕਰਦਾ ਹੈ।",
+        "gu": "આ ગાયત્રી મંત્ર ભગવાન શિવને પાર્વતીપતિ અને ઉમા-મહેશ્વરના સંયુક્ત દિવ્ય ભાવમાં સ્મરણ કરે છે.",
+        "mr": "हा गायत्री मंत्र भगवान शिवाला पार्वतीपती आणि उमा-महेश्वराच्या संयुक्त दिव्य भावात स्मरण करतो.",
+        "bn": "এই গায়ত্রী মন্ত্র ভগবান শিবকে পার্বতীপতি ও উমা-মহেশ্বরের যুগল দিব্য ভাবে স্মরণ করে।",
+        "as": "এই গায়ত্ৰী মন্ত্ৰই ভগৱান শিৱক পাৰ্বতীপতি আৰু উমা-মহেশ্বৰৰ যুটীয়া দিব্য ভাৱত স্মৰণ কৰে।",
+        "ta": "பார்வதியின் மணாளனாகவும் உமா-மஹேஸ்வரனின் தெய்வீக அம்சமாகவும் சிவபெருமானை நினைவுகூரும் காயத்ரி மந்திரம்.",
+        "te": "పార్వతీపతిగా మరియు ఉమామహేశ్వర దివ్య స్వరూపంలో పరమశివుడిని స్మరించే గాయత్రీ మంత్రం.",
+        "kn": "ಪಾರ್ವತಿಪತಿಯಾಗಿ ಮತ್ತು ಉಮಾ-ಮಹೇಶ್ವರ ದಿವ್ಯ ಸ್ವರೂಪದಲ್ಲಿ ಭಗವಾನ್ ಶಿವನನ್ನು ಸ್ಮರಿಸುವ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "പാർവ്വതീപതിയായും ഉമാമഹേശ്വരന്റെ ദിവ്യഭാവത്തിലും പരമശിവനെ സ്മരിക്കുന്ന ഗായത്രി മന്ത്രം.",
+        "or": "ଏହି ଗାୟତ୍ରୀ ମନ୍ତ୍ର ଭଗବାନ ଶିବଙ୍କୁ ପାର୍ବତୀପତି ଏବଂ ଉମା-ମହେଶ୍ୱରଙ୍କ ଯୁଗଳ ଦିବ୍ୟ ଭାବରେ ସ୍ମରଣ କରେ।",
+        "ne": "यो गायत्री मन्त्र भगवान् शिवलाई पार्वतीपति र उमा-महेश्वरको संयुक्त दिव्य भावमा स्मरण गर्दछ।",
+        "fr": "Ce mantra Gayatri évoque le Seigneur Shiva en tant qu'époux de Parvati et sous l'aspect divin d'Uma-Maheshwara.",
+        "de": "Dieses Gayatri-Mantra gedenkt Gott Shiva als Gemahl der Parvati und im göttlichen Aspekt von Uma-Maheshwara.",
+        "es": "Este mantra Gayatri recuerda al Señor Shiva como consorte de Parvati y en el aspecto divino de Uma-Maheshwara.",
+        "pt": "Este mantra Gayatri recorda o Senhor Shiva como consorte de Parvati e no aspecto divino de Uma-Maheshwara.",
+        "id": "Mantra Gayatri ini mengenang Dewa Siwa sebagai suami Parvati dan dalam aspek ilahi Uma-Maheshwara.",
+        "th": "มนตราคายัตรีนี้ระลึกถึงพระศิวะในฐานะพระสวามีแห่งพระแม่ปารวตีและในภาคอันศักดิ์สิทธิ์แห่งพระอุมา-มเหศวร"
       },
       "meaning": {
         "hi": "हम उमा-महेश्वर के दिव्य स्वरूप को जानने का प्रयास करें, पार्वतीपति शिव का ध्यान करें; वे रुद्र हमें प्रेरित और मार्गदर्शन दें।",
-        "en": "May we seek to know the divine form of Uma-Maheshwara and meditate on Shiva, the consort of Parvati; may Rudra inspire and guide us."
+        "en": "May we seek to know the divine form of Uma-Maheshwara and meditate on Shiva, the consort of Parvati; may Rudra inspire and guide us.",
+        "sa": "वयं उमामहेश्वरस्य दिव्यस्वरूपं ज्ञातुं यतामहे, पार्वतीपतिं शिवं धीमहि; सः रुद्रः अस्मान् प्रेरयतु मार्गदर्शयतु च।",
+        "pa": "ਅਸੀਂ ਉਮਾ-ਮਹੇਸ਼ਵਰ ਦੇ ਦਿਵਿਆ ਸਰੂਪ ਨੂੰ ਜਾਣਨ ਦਾ ਯਤਨ ਕਰੀਏ, ਪਾਰਵਤੀਪਤੀ ਸ਼ਿਵ ਦਾ ਧਿਆਨ ਕਰੀਏ; ਉਹ ਰੁਦਰ ਸਾਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ ਅਤੇ ਮਾਰਗਦਰਸ਼ਨ ਦੇਣ।",
+        "gu": "અમે ઉમા-મહેશ્વરના દિવ્ય સ્વરૂપને જાણવાનો પ્રયાસ કરીએ, પાર્વતીપતિ શિવનું ધ્યાન ધરીએ; તે રુદ્ર અમને પ્રેરણા અને માર્ગદર્શન આપે.",
+        "mr": "आपण उमा-महेश्वराचे दिव्य स्वरूप जाणण्याचा प्रयत्न करूया, पार्वतीपती शिवाचे ध्यान करूया; ते रुद्र आपल्याला प्रेरणा आणि मार्गदर्शन देवोत.",
+        "bn": "আমরা যেন উমা-মহেশ্বরের দিব্য স্বরূপ জানতে পারি, পার্বতীপতি শিবের ধ্যান করি; সেই রুদ্র আমাদের অনুপ্রাণিত ও পরিচালিত করুন।",
+        "as": "আমি যেন উমা-মহেশ্বৰৰ দিব্য স্বৰূপ জানিবলৈ চেষ্টা কৰোঁ, পাৰ্বতীপতি শিৱৰ ধ্যান কৰোঁ; সেই ৰুদ্ৰই আমাক অনুপ্ৰাণিত কৰক আৰু পথ দেখুৱাওক।",
+        "ta": "உமா-மஹேஸ்வரனின் தெய்வீக வடிவத்தை அறிய முனைவோமாக, பார்வதிபதியான சிவபெருமானைத் தியானிப்போமாக; அந்த ருத்ரர் நம்மை ஊக்குவித்து வழிநடத்தட்டும்.",
+        "te": "ఉమామహేశ్వరుని దివ్య స్వరూపాన్ని తెలుసుకోవడానికి ప్రయత్నిద్దాము, పార్వతీపతి అయిన శివుని ధ్యానిద్దాము; ఆ రుద్రుడు మనకు ప్రేరణ మరియు మార్గదర్శనం ప్రసాదించుగాక.",
+        "kn": "ಉಮಾ-ಮಹೇಶ್ವರನ ದಿವ್ಯ ಸ್ವರೂಪವನ್ನು ಅರಿಯಲು ಪ್ರಯತ್ನಿಸೋಣ, ಪಾರ್ವತಿಪತಿ ಶಿವನನ್ನು ಧ್ಯಾನಿಸೋಣ; ಆ ರುದ್ರನು ನಮಗೆ ಪ್ರೇರಣೆ ಮತ್ತು ಮಾರ್ಗದರ್ಶನ ನೀಡಲಿ.",
+        "ml": "ഉമാമഹേശ്വരന്റെ ദിവ്യരൂപത്തെ അറിയാൻ നമുക്ക് ശ്രമിക്കാം, പാർവ്വതീപതിയായ ശിവനെ ധ്യാനിക്കാം; ആ രുദ്രൻ നമ്മെ പ്രചോദിപ്പിക്കുകയും നയിക്കുകയും ചെയ്യട്ടെ.",
+        "or": "ଆମେ ଉମା-ମହେଶ୍ୱରଙ୍କ ଦିବ୍ୟ ସ୍ୱରୂପ ଜାଣିବାକୁ ଚେଷ୍ଟା କରୁ, ପାର୍ବତୀପତି ଶିବଙ୍କୁ ଧ୍ୟାନ କରୁ; ସେହି ରୁଦ୍ର ଆମକୁ ପ୍ରେରଣା ଓ ମାର୍ଗଦର୍ଶନ ଦିଅନ୍ତୁ।",
+        "ne": "हामी उमा-महेश्वरको दिव्य स्वरूप जान्ने प्रयास गरौं, पार्वतीपति शिवको ध्यान गरौं; ती रुद्रले हामीलाई प्रेरित गरून् र मार्गदर्शन दिऊन्।",
+        "fr": "Cherchons à connaître la forme divine d'Uma-Maheshwara et méditons sur Shiva, l'époux de Parvati ; puisse Rudra nous inspirer et nous guider.",
+        "de": "Mögen wir danach streben, die göttliche Gestalt von Uma-Maheshwara zu erkennen und über Shiva, den Gemahl Parvatis, zu meditieren; möge Rudra uns inspirieren und leiten.",
+        "es": "Busquemos conocer la forma divina de Uma-Maheshwara y meditemos en Shiva, el consorte de Parvati; que Rudra nos inspire y nos guíe.",
+        "pt": "Busquemos conhecer a forma divina de Uma-Maheshwara e meditemos em Shiva, o consorte de Parvati; que Rudra nos inspire e nos guie.",
+        "id": "Semoga kita berusaha mengenal wujud ilahi Uma-Maheshwara dan bermeditasi pada Siwa, suami Parvati; semoga Rudra mengilhami dan membimbing kita.",
+        "th": "ขอให้เราทั้งหลายได้เข้าถึงพระรูปอันศักดิ์สิทธิ์แห่งพระอุมา-มเหศวร และเจริญสมาธิระลึกถึงพระศิวะ พระสวามีแห่งพระแม่ปารวตี ขอพระรุทรทรงดลใจและนำทางเรา"
       },
       "keywords": {
         "hi": [
@@ -55,6 +145,114 @@
           "consort of parbati",
           "om namah shivay",
           "har har mahadev"
+        ],
+        "sa": [
+          "उमामहेश्वरगायत्री",
+          "शिवपार्वतीगायत्री",
+          "पार्वतीपतिः",
+          "उमामहेश्वरः"
+        ],
+        "pa": [
+          "ਉਮਾ ਮਹੇਸ਼ਵਰ ਗਾਇਤਰੀ",
+          "ਸ਼ਿਵ ਪਾਰਵਤੀ ਗਾਇਤਰੀ",
+          "ਪਾਰਵਤੀਪਤੀ",
+          "ਉਮਾ ਮਹੇਸ਼ਵਰ"
+        ],
+        "gu": [
+          "ઉમા મહેશ્વર ગાયત્રી",
+          "શિવ પાર્વતી ગાયત્રી",
+          "પાર્વતીપતિ",
+          "ઉમા મહેશ્વર"
+        ],
+        "mr": [
+          "उमा महेश्वर गायत्री",
+          "शिव पार्वती गायत्री",
+          "पार्वतीपती",
+          "उमा महेश्वर"
+        ],
+        "bn": [
+          "উমা মহেশ্বর গায়ত্রী",
+          "শিব পার্বতী গায়ত্রী",
+          "পার্বতীপতি",
+          "উমা মহেশ্বর"
+        ],
+        "as": [
+          "উমা মহেশ্বৰ গায়ত্ৰী",
+          "শিৱ পাৰ্বতী গায়ত্ৰী",
+          "পাৰ্বতীপতি",
+          "উমা মহেশ্বৰ"
+        ],
+        "ta": [
+          "உமா மஹேஸ்வர காயத்ரி",
+          "சிவன் பார்வதி காயத்ரி",
+          "பார்வதிபதி",
+          "உமா மஹேஸ்வரர்"
+        ],
+        "te": [
+          "ఉమా మహేశ్వర గాయత్రి",
+          "శివ పార్వతి గాయత్రి",
+          "పార్వతీపతి",
+          "ఉమా మహేశ్వర"
+        ],
+        "kn": [
+          "ಉಮಾ ಮಹೇಶ್ವರ ಗಾಯತ್ರಿ",
+          "ಶಿವ ಪಾರ್ವತಿ ಗಾಯತ್ರಿ",
+          "ಪಾರ್ವತಿಪತಿ",
+          "ಉಮಾ ಮಹೇಶ್ವರ"
+        ],
+        "ml": [
+          "ഉമാ മഹേശ്വര ഗായത്രി",
+          "ശിവ പാർവ്വതി ഗായത്രി",
+          "പാർവ്വതീപതി",
+          "ഉമാ മഹേശ്വരൻ"
+        ],
+        "or": [
+          "ଉମା ମହେଶ୍ୱର ଗାୟତ୍ରୀ",
+          "ଶିବ ପାର୍ବତୀ ଗାୟତ୍ରୀ",
+          "ପାର୍ବତୀପତି",
+          "ଉମା ମହେଶ୍ୱର"
+        ],
+        "ne": [
+          "उमा महेश्वर गायत्री",
+          "शिव पार्वती गायत्री",
+          "पार्वतीपति",
+          "उमा महेश्वर"
+        ],
+        "fr": [
+          "uma maheshwara gayatri",
+          "shiva parvati gayatri",
+          "époux de parvati",
+          "uma maheshwara"
+        ],
+        "de": [
+          "uma maheshwara gayatri",
+          "shiva parvati gayatri",
+          "gemahl parvatis",
+          "uma maheshwara"
+        ],
+        "es": [
+          "uma maheshwara gayatri",
+          "shiva parvati gayatri",
+          "consorte de parvati",
+          "uma maheshwara"
+        ],
+        "pt": [
+          "uma maheshwara gayatri",
+          "shiva parvati gayatri",
+          "consorte de parvati",
+          "uma maheshwara"
+        ],
+        "id": [
+          "uma maheshwara gayatri",
+          "siwa parvati gayatri",
+          "suami parvati",
+          "uma maheshwara"
+        ],
+        "th": [
+          "อุมา มเหศวร คายัตรี",
+          "พระศิวะ พระแม่ปารวตี คายัตรี",
+          "ปารวตีปติ",
+          "อุมา มเหศวร"
         ]
       },
       "audio": "uma_maheshwara_gayatri.mp3"

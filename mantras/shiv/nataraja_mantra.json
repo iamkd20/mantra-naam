@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "नटराज मंत्र",
-    "en": "Nataraja Mantra"
+    "en": "Nataraja Mantra",
+    "sa": "नटराजमन्त्रः",
+    "pa": "ਨਟਰਾਜ ਮੰਤਰ",
+    "gu": "નટરાજ મંત્ર",
+    "mr": "नटराज मंत्र",
+    "bn": "নটরাজ মন্ত্র",
+    "as": "নটৰাজ মন্ত্ৰ",
+    "ta": "நடராஜர் மந்திரம்",
+    "te": "నటరాజ మంత్రం",
+    "kn": "ನಟರಾಜ ಮಂತ್ರ",
+    "ml": "നടരാജ മന്ത്രം",
+    "or": "ନଟରାଜ ମନ୍ତ୍ର",
+    "ne": "नटराज मन्त्र",
+    "fr": "Mantra de Nataraja",
+    "de": "Nataraja-Mantra",
+    "es": "Mantra de Nataraja",
+    "pt": "Mantra de Nataraja",
+    "id": "Mantra Nataraja",
+    "th": "มนต์พระศิวะนาฏราช"
   },
   "mantras": [
     {
       "id": "nataraja_mantra",
       "title": {
         "hi": "नटराज मंत्र",
-        "en": "Nataraja Mantra"
+        "en": "Nataraja Mantra",
+        "sa": "नटराजमन्त्रः",
+        "pa": "ਨਟਰਾਜ ਮੰਤਰ",
+        "gu": "નટરાજ મંત્ર",
+        "mr": "नटराज मंत्र",
+        "bn": "নটরাজ মন্ত্র",
+        "as": "নটৰাজ মন্ত্ৰ",
+        "ta": "நடராஜர் மந்திரம்",
+        "te": "నటరాజ మంత్రం",
+        "kn": "ನಟರಾಜ ಮಂತ್ರ",
+        "ml": "നടരാജ മന്ത്രം",
+        "or": "ନଟରାଜ ମନ୍ତ୍ର",
+        "ne": "नटराज मन्त्र",
+        "fr": "Mantra de Nataraja",
+        "de": "Nataraja-Mantra",
+        "es": "Mantra de Nataraja",
+        "pt": "Mantra de Nataraja",
+        "id": "Mantra Nataraja",
+        "th": "มนต์พระศิวะนาฏราช"
       },
       "mantra": {
         "hi": "ॐ नटराजाय नमः ॥",
-        "en": "Om Natarajaya Namah."
+        "en": "Om Natarajaya Namah.",
+        "sa": "ॐ नटराजाय नमः ॥",
+        "pa": "ॐ ਨਟਰਾਜਾਯ ਨਮਹ ॥",
+        "gu": "ૐ નટરાજાય નમઃ ॥",
+        "mr": "ॐ नटराजाय नमः ॥",
+        "bn": "ॐ নটরাজায নমঃ ॥",
+        "as": "ॐ নটৰাজায নমঃ ॥",
+        "ta": "ஓம் நடராஜாய நமஃ ..",
+        "te": "ఓం నటరాజాయ నమః ॥",
+        "kn": "ಓಂ ನಟರಾಜಾಯ ನಮಃ ॥",
+        "ml": "ഓം നടരാജായ നമഃ ॥",
+        "or": "ଓଁ ନଟରାଜାଯ ନମଃ ॥",
+        "ne": "ॐ नटराजाय नमः ॥",
+        "fr": "Om Natarajaya Namah.",
+        "de": "Om Natarajaya Namah.",
+        "es": "Om Natarajaya Namah.",
+        "pt": "Om Natarajaya Namah.",
+        "id": "Om Natarajaya Namah.",
+        "th": "Om Natarajaya Namah."
       },
       "description": {
         "hi": "ॐ नटराजाय नमः भगवान शिव के नटराज (ब्रह्मांडीय नर्तक) स्वरूप को समर्पित है। उनका आनंद तांडव सृष्टि, स्थिति, और संहार का प्रतीक है। नटराज के चरणों के नीचे अपस्मार पुरुष (अज्ञान का प्रतीक) है। इस मंत्र का जप जीवन में संतुलन, आनंद, और अज्ञानता को दूर करने के लिए किया जाता है।",
-        "en": "Om Natarajaya Namah is dedicated to Lord Shiva as Nataraja, the cosmic dancer. His Ananda Tandava symbolizes the cosmic cycles of creation, preservation, and dissolution. Chanting this mantra helps overcome ignorance (symbolized by the demon Apasmara beneath His feet) and aligns one with the cosmic rhythm and harmony."
+        "en": "Om Natarajaya Namah is dedicated to Lord Shiva as Nataraja, the cosmic dancer. His Ananda Tandava symbolizes the cosmic cycles of creation, preservation, and dissolution. Chanting this mantra helps overcome ignorance (symbolized by the demon Apasmara beneath His feet) and aligns one with the cosmic rhythm and harmony.",
+        "sa": "ॐ नटराजाय नमः इति भगवतः शिवस्य नटराजस्वरूपाय (ब्रह्माण्डनर्तकाय) समर्पितः अस्ति। तस्य आनन्दताण्डवं सृष्टि-स्थिति-संहाराणां प्रतीकम् अस्ति। नटराजस्य चरणयोः अधः अपस्मारपुरुषः (अज्ञानस्य प्रतीकः) अस्ति। अस्य मन्त्रस्य जपः जीवने सन्तुलनाय आनन्दाय अज्ञानतानिराकरणाय च क्रियते।",
+        "pa": "ॐ ਨਟਰਾਜਾਯ ਨਮਃ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਨਟਰਾਜ (ਬ੍ਰਹਿਮੰਡੀ ਨਰਤਕ) ਸਰੂਪ ਨੂੰ ਸਮਰਪਿਤ ਹੈ। ਉਨ੍ਹਾਂ ਦਾ ਆਨੰਦ ਤਾਂਡਵ ਸ੍ਰਿਸ਼ਟੀ, ਸਥਿਤੀ ਅਤੇ ਸੰਹਾਰ ਦਾ ਪ੍ਰਤੀਕ ਹੈ। ਇਸ ਮੰਤਰ ਦਾ ਜਾਪ ਅਗਿਆਨਤਾ (ਅਪਸਮਾਰ) ਨੂੰ ਦੂਰ ਕਰਨ ਅਤੇ ਜੀਵਨ ਵਿੱਚ ਸੰਤੁਲਨ ਤੇ ਆਨੰਦ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ૐ નટરાજાય નમઃ ભગવાન શિવના નટરાજ (બ્રહ્માંડીય નર્તક) સ્વરૂપને સમર્પિત છે. તેમનું આનંદ તાંડવ સૃષ્ટિ, સ્થિતિ અને સંહારના ચક્રનું પ્રતીક છે. આ મંત્રનો જાપ અજ્ઞાનતા (અપસ્માર) ને દૂર કરવામાં અને જીવનમાં સંતુલન તથા આનંદ લાવવામાં મદદ કરે છે.",
+        "mr": "ॐ नटराजाय नमः हा मंत्र भगवान शिवाच्या नटराज (विश्वनर्तक) स्वरूपाला समर्पित आहे. त्यांचे आनंद तांडव सृष्टी, स्थिती आणि संहाराच्या चक्राचे प्रतीक आहे. या मंत्राचा जप अज्ञान दूर करण्यास आणि जीवनात संतुलन व आनंद मिळवण्यास मदत करतो.",
+        "bn": "ওম্ নটরাজায় নমঃ ভগবান শিবের নটরাজ (মহাজাগতিক নৃত্যশিল্পী) রূপে নিবেদিত। তাঁর আনন্দ তাণ্ডব সৃষ্টি, স্থিতি ও প্রলয়ের মহাজাগতিক ছন্দের প্রতীক। এই মন্ত্র জপ অজ্ঞতা (অপস্মার) দূর করতে এবং জীবনের সামঞ্জস্য ও আনন্দের সঙ্গে যুক্ত হতে সহায়তা করে।",
+        "as": "ওঁ নটৰাজায় নমঃ ভগৱান শিৱৰ নটৰাজ (ব্ৰহ্মাণ্ড নৰ্তক) স্বৰূপত উৎসৰ্গিত। তেওঁৰ আনন্দ তাণ্ডৱ সৃষ্টি, স্থিতি আৰু সংহাৰৰ প্ৰতীক। এই মন্ত্ৰ জপ কৰিলে অজ্ঞানতা দূৰ হয় আৰু জীৱনত ভাৰসাম্য তথা আনন্দ লাভ হয়।",
+        "ta": "ஓம் நடராஜாய நமஹ என்பது பிரபஞ்ச நடனமாடும் நடராஜர் வடிவமான சிவபெருமானுக்கு அர்ப்பணிக்கப்பட்டது. அவருடைய ஆனந்தத் தாண்டவம் படைத்தல், காத்தல், அழித்தல் ஆகியவற்றைக் குறிக்கிறது. அறியாமையை (அபஸ்மாரன்) நீக்கி பிரபஞ்ச நல்லிணக்கத்துடன் இணைய இந்த மந்திரம் உதவுகிறது.",
+        "te": "ఓం నటరాజాయ నమః అనేది విశ్వ నర్తకుడైన నటరాజ శివునికి అంకితం చేయబడింది. ఆయన ఆనంద తాండవం సృష్టి, స్థితి మరియు లయ చక్రాలకు ప్రతీక. ఈ మంత్ర జపం అజ్ఞానాన్ని (అపస్మార) తొలగించి, జీవితంలో సమతుల్యతను మరియు ఆనందాన్ని అందిస్తుంది.",
+        "kn": "ಓಂ ನಟರಾಜಾಯ ನಮಃ ಎಂಬುದು ವಿಶ್ವ ನರ್ತಕನಾದ ನಟರಾಜ ಶಿವನಿಗೆ ಸಮರ್ಪಿತವಾಗಿದೆ. ಅವರ ಆನಂದ ತಾಂಡವವು ಸೃಷ್ಟಿ, ಸ್ಥಿತಿ ಮತ್ತು ಲಯದ ಚಕ್ರಗಳನ್ನು ಸಂಕೇತಿಸುತ್ತದೆ. ಈ ಮಂತ್ರದ ಜಪವು ಅಜ್ಞಾನವನ್ನು ನಿವಾರಿಸಿ, ಜೀವನದಲ್ಲಿ ಸಮತೋಲನ ಮತ್ತು ಸಾಮರಸ್ಯವನ್ನು ತರುತ್ತದೆ.",
+        "ml": "ഓം നടരാജായ നമഃ എന്നത് പ്രപഞ്ച നർത്തകനായ നടരാജ രൂപത്തിലുള്ള ശിവന് സമർപ്പിച്ചിട്ടുള്ളതാണ്. അദ്ദേഹത്തിന്റെ ആനന്ദതാണ്ഡവം സൃഷ്ടി, സ്ഥിതി, സംഹാര ചക്രങ്ങളെ പ്രതിനിധീകരിക്കുന്നു. അജ്ഞതയെ മറികടക്കാനും പ്രപഞ്ചതാളവുമായി പൊരുത്തപ്പെടാനും ഈ മന്ത്രം സഹായിക്കുന്നു.",
+        "or": "ଓଁ ନଟରାଜାୟ ନମଃ ଭଗବାନ ଶିବଙ୍କ ନଟରାଜ (ବିଶ୍ୱ ନର୍ତ୍ତକ) ସ୍ୱରୂପଙ୍କୁ ସମର୍ପିତ। ତାଙ୍କର ଆନନ୍ଦ ତାଣ୍ଡବ ସୃଷ୍ଟି, ସ୍ଥିତି ଓ ସଂହାରର ପ୍ରତୀକ। ଏହି ମନ୍ତ୍ର ଜପ ଅଜ୍ଞାନତା ଦୂର କରିବା ଏବଂ ଜୀବନରେ ସନ୍ତୁଳନ ଓ ଆନନ୍ଦ ଆଣିବାରେ ସାହାଯ୍ୟ କରେ।",
+        "ne": "ॐ नटराजाय नमः भगवान् शिवको नटराज (ब्रह्माण्डीय नर्तक) स्वरूपमा समर्पित छ। उहाँको आनन्द ताण्डव सृष्टि, स्थिति र संहारको प्रतीक हो। यस मन्त्रको जप जीवनमा सन्तुलन, आनन्द र अज्ञानता हटाउनका लागि गरिन्छ।",
+        "fr": "Om Natarajaya Namah est dédié au Seigneur Shiva sous sa forme de Nataraja, le danseur cosmique. Son Ananda Tandava symbolise les cycles de création, de préservation et de dissolution. Réciter ce mantra aide à surmonter l'ignorance (Apasmara) et à s'aligner sur le rythme et l'harmonie cosmiques.",
+        "de": "Om Natarajaya Namah ist Shiva als Nataraja, dem kosmischen Tänzer, gewidmet. Sein Ananda Tandava symbolisiert die Zyklen von Schöpfung, Erhaltung und Auflösung. Das Chanten dieses Mantras hilft, Unwissenheit (Apasmara) zu überwinden und sich mit der kosmischen Harmonie zu verbinden.",
+        "es": "Om Natarajaya Namah está dedicado al Señor Shiva como Nataraja, el bailarín cósmico. Su Ananda Tandava simboliza los ciclos cósmicos de creación, preservación y disolución. Recitar este mantra ayuda a superar la ignorancia (Apasmara) y a sintonizar con la armonía cósmica.",
+        "pt": "Om Natarajaya Namah é dedicado ao Senhor Shiva como Nataraja, o dançarino cósmico. Seu Ananda Tandava simboliza os ciclos cósmicos de criação, preservação e dissolução. Entoar este mantra ajuda a superar a ignorância (Apasmara) e a sintonizar com a harmonia cósmica.",
+        "id": "Om Natarajaya Namah dipersembahkan kepada Dewa Siwa sebagai Nataraja, penari kosmis. Tarian Ananda Tandava-Nya melambangkan siklus penciptaan, pemeliharaan, dan peleburan semesta. Melantunkan mantra ini membantu mengatasi ketidaktahuan (Apasmara) dan selaras dengan harmoni kosmis.",
+        "th": "โอม นาฏราชายะ นะมะห์ อุทิศแด่พระศิวะในปางนาฏราช เทพผู้ร่ายรำแห่งจักรวาล อานันทตาณฑวะของพระองค์เป็นสัญลักษณ์แห่งวัฏจักรการสร้าง การดำรงอยู่ และการทำลาย การสวดมนต์นี้ช่วยขจัดอวิชชาและปรับสมดุลให้สอดคล้องกับจังหวะแห่งจักรวาล"
       },
       "meaning": {
         "hi": "दिव्य नृत्य के स्वामी भगवान नटराज शिव को नमन।",
-        "en": "Salutations to Lord Nataraja, the Lord of the divine and cosmic dance."
+        "en": "Salutations to Lord Nataraja, the Lord of the divine and cosmic dance.",
+        "sa": "दिव्यनृत्यस्वामिने भगवते नटराजाय शिवाय नमः।",
+        "pa": "ਦਿਵਯ ਨਾਚ ਦੇ ਸੁਆਮੀ ਭਗਵਾਨ ਨਟਰਾਜ ਸ਼ਿਵ ਨੂੰ ਨਮਨ।",
+        "gu": "દિવ્ય નૃત્યના સ્વામી ભગવાન નટરાજ શિવને નમન.",
+        "mr": "दिव्य नृत्याचे स्वामी भगवान नटराज शिवाला वंदन.",
+        "bn": "দিব্য নৃত্যের অধিপতি ভগবান নটরাজ শিবকে প্রণাম।",
+        "as": "দিব্য নৃত্যৰ স্বামী ভগৱান নটৰাজ শিৱক প্ৰণাম।",
+        "ta": "தெய்வீக நடனத்தின் நாயகனான நடராஜ பெருமானுக்கு வணக்கம்.",
+        "te": "దివ్య నృత్యానికి అధిపతి అయిన నటరాజ స్వామికి నమస్కారాలు.",
+        "kn": "ದಿವ್ಯ ನೃತ್ಯದ ಅಧಿಪತಿಯಾದ ಭಗವಾನ್ ನಟರಾಜನಿಗೆ ನಮನಗಳು.",
+        "ml": "ദിവ്യനൃത്തത്തിന്റെ നാഥനായ ഭഗവാൻ നടരാജന് നമസ്കാരം.",
+        "or": "ଦିବ୍ୟ ନୃତ୍ୟର ସ୍ୱାମୀ ଭଗବାନ ନଟରାଜ ଶିବଙ୍କୁ ନମସ୍କାର।",
+        "ne": "दिव्य नृत्यका स्वामी भगवान् नटराज शिवलाई नमन।",
+        "fr": "Salutations au Seigneur Nataraja, le Maître de la danse divine et cosmique.",
+        "de": "Ehrerbietung an Nataraja, den Herrn des göttlichen und kosmischen Tanzes.",
+        "es": "Saludos al Señor Nataraja, el Señor de la danza divina y cósmica.",
+        "pt": "Saudações ao Senhor Nataraja, o Senhor da dança divina e cósmica.",
+        "id": "Sembah sujud kepada Dewa Nataraja, Penguasa tarian ilahi dan kosmis.",
+        "th": "ขอนอบน้อมแด่พระศิวะนาฏราช เจ้าแห่งการร่ายรำอันศักดิ์สิทธิ์และจักรวาล"
       },
       "keywords": {
         "hi": [
@@ -72,6 +162,150 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "नटराजमन्त्रः",
+          "नटराजः",
+          "शिवमन्त्रः",
+          "महादेवः",
+          "ताण्डवम्",
+          "दिव्यनृत्यम्"
+        ],
+        "pa": [
+          "ਨਟਰਾਜ ਮੰਤਰ",
+          "ਨਟਰਾਜ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ",
+          "ਤਾਂਡਵ",
+          "ਦਿਵਯ ਨਾਚ"
+        ],
+        "gu": [
+          "નટરાજ મંત્ર",
+          "નટરાજ",
+          "શિવ મંત્ર",
+          "મહાદેવ",
+          "તાંડવ",
+          "દિવ્ય નૃત્ય"
+        ],
+        "mr": [
+          "नटराज मंत्र",
+          "नटराज",
+          "शिव मंत्र",
+          "महादेव",
+          "तांडव",
+          "दिव्य नृत्य"
+        ],
+        "bn": [
+          "নটরাজ মন্ত্র",
+          "নটরাজ",
+          "শিব মন্ত্র",
+          "মহাদেব",
+          "তাণ্ডব",
+          "দিব্য নৃত্য"
+        ],
+        "as": [
+          "নটৰাজ মন্ত্ৰ",
+          "নটৰাজ",
+          "শিৱ মন্ত্ৰ",
+          "মহাদেৱ",
+          "তাণ্ডৱ",
+          "দিব্য নৃত্য"
+        ],
+        "ta": [
+          "நடராஜர் மந்திரம்",
+          "நடராஜர்",
+          "சிவ மந்திரம்",
+          "மகாதேவன்",
+          "தாண்டவம்",
+          "தெய்வீக நடனம்"
+        ],
+        "te": [
+          "నటరాజ మంత్రం",
+          "నటరాజ",
+          "శివ మంత్రం",
+          "మహాదేవ",
+          "తాండవం",
+          "దివ్య నృత్యం"
+        ],
+        "kn": [
+          "ನಟರಾಜ ಮಂತ್ರ",
+          "ನಟರಾಜ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಮಹಾದೇವ",
+          "ತಾಂಡವ",
+          "ದಿವ್ಯ ನೃತ್ಯ"
+        ],
+        "ml": [
+          "നടരാജ മന്ത്രം",
+          "നടരാജൻ",
+          "ശിവ മന്ത്രം",
+          "മഹാദേവൻ",
+          "താണ്ഡവം",
+          "ദിവ്യനൃത്തം"
+        ],
+        "or": [
+          "ନଟରାଜ ମନ୍ତ୍ର",
+          "ନଟରାଜ",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ମହାଦେବ",
+          "ତାଣ୍ଡବ",
+          "ଦିବ୍ୟ ନୃତ୍ୟ"
+        ],
+        "ne": [
+          "नटराज मन्त्र",
+          "नटराज",
+          "शिव मन्त्र",
+          "महादेव",
+          "ताण्डव",
+          "दिव्य नृत्य"
+        ],
+        "fr": [
+          "mantra nataraja",
+          "nataraja",
+          "mantra shiva",
+          "mahadev",
+          "tandava",
+          "danse divine"
+        ],
+        "de": [
+          "nataraja mantra",
+          "nataraja",
+          "shiva mantra",
+          "mahadev",
+          "tandava",
+          "göttlicher tanz"
+        ],
+        "es": [
+          "mantra nataraja",
+          "nataraja",
+          "mantra shiva",
+          "mahadev",
+          "tandava",
+          "danza divina"
+        ],
+        "pt": [
+          "mantra nataraja",
+          "nataraja",
+          "mantra shiva",
+          "mahadev",
+          "tandava",
+          "dança divina"
+        ],
+        "id": [
+          "mantra nataraja",
+          "nataraja",
+          "mantra siwa",
+          "mahadewa",
+          "tandava",
+          "tarian ilahi"
+        ],
+        "th": [
+          "มนต์พระศิวะนาฏราช",
+          "นาฏราช",
+          "มนต์พระศิวะ",
+          "มหาเทพ",
+          "ตาณฑวะ",
+          "นาฏศิลป์ศักดิ์สิทธิ์"
         ]
       },
       "audio": "nataraja_mantra.mp3"

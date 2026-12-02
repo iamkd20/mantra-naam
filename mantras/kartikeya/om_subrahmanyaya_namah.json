@@ -4,26 +4,116 @@
   "category": "kartikeya",
   "title": {
     "hi": "ॐ सुब्रह्मण्याय नमः",
-    "en": "Om Subrahmanyaya Namah"
+    "en": "Om Subrahmanyaya Namah",
+    "sa": "ॐ सुब्रह्मण्याय नमः",
+    "pa": "ॐ ਸੁਬ੍ਰਹਮਣ੍ਯਾਯ ਨਮਹ",
+    "gu": "ૐ સુબ્રહ્મણ્યાય નમઃ",
+    "mr": "ॐ सुब्रह्मण्याय नमः",
+    "bn": "ॐ সুব্রহ্মণ্যায নমঃ",
+    "as": "ॐ সুব্ৰহ্মণ্যায নমঃ",
+    "ta": "ஓம் ஸுப்ரஹ்மண்யாய நமஃ",
+    "te": "ఓం సుబ్రహ్మణ్యాయ నమః",
+    "kn": "ಓಂ ಸುಬ್ರಹ್ಮಣ್ಯಾಯ ನಮಃ",
+    "ml": "ഓം സുബ്രഹ്മണ്യായ നമഃ",
+    "or": "ଓଁ ସୁବ୍ରହ୍ମଣ୍ୟାୟ ନମଃ",
+    "ne": "ॐ सुब्रह्मण्याय नमः",
+    "fr": "Om Subrahmanyaya Namah",
+    "de": "Om Subrahmanyaya Namah",
+    "es": "Om Subrahmanyaya Namah",
+    "pt": "Om Subrahmanyaya Namah",
+    "id": "Om Subrahmanyaya Namah",
+    "th": "โอม สุพรัหมัณยายะ นะมะห์"
   },
   "mantras": [
     {
       "id": "om_subrahmanyaya_namah",
       "title": {
         "hi": "ॐ सुब्रह्मण्याय नमः",
-        "en": "Om Subrahmanyaya Namah"
+        "en": "Om Subrahmanyaya Namah",
+        "sa": "ॐ सुब्रह्मण्याय नमः",
+        "pa": "ॐ ਸੁਬ੍ਰਹਮਣ੍ਯਾਯ ਨਮਹ",
+        "gu": "ૐ સુબ્રહ્મણ્યાય નમઃ",
+        "mr": "ॐ सुब्रह्मण्याय नमः",
+        "bn": "ॐ সুব্রহ্মণ্যায নমঃ",
+        "as": "ॐ সুব্ৰহ্মণ্যায নমঃ",
+        "ta": "ஓம் ஸுப்ரஹ்மண்யாய நமஃ",
+        "te": "ఓం సుబ్రహ్మణ్యాయ నమః",
+        "kn": "ಓಂ ಸುಬ್ರಹ್ಮಣ್ಯಾಯ ನಮಃ",
+        "ml": "ഓം സുബ്രഹ്മണ്യായ നമഃ",
+        "or": "ଓଁ ସୁବ୍ରହ୍ମଣ୍ୟାୟ ନମଃ",
+        "ne": "ॐ सुब्रह्मण्याय नमः",
+        "fr": "Om Subrahmanyaya Namah",
+        "de": "Om Subrahmanyaya Namah",
+        "es": "Om Subrahmanyaya Namah",
+        "pt": "Om Subrahmanyaya Namah",
+        "id": "Om Subrahmanyaya Namah",
+        "th": "โอม สุพรัหมัณยายะ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ सुब्रह्मण्याय नमः॥",
-        "en": "Om Subrahmaṇyaya Namaḥ."
+        "en": "Om Subrahmaṇyaya Namaḥ.",
+        "sa": "ॐ सुब्रह्मण्याय नमः॥",
+        "pa": "ॐ ਸੁਬ੍ਰਹ੍ਮਣ੍ਯਾਯ ਨਮਹ॥",
+        "gu": "ૐ સુબ્રહ્મણ્યાય નમઃ॥",
+        "mr": "ॐ सुब्रह्मण्याय नमः॥",
+        "bn": "ॐ সুব্রহ্মণ্যায নমঃ॥",
+        "as": "ॐ সুব্ৰহ্মণ্যায নমঃ॥",
+        "ta": "ஓம் ஸுப்ரஹ்மண்யாய நமஃ..",
+        "te": "ఓం సుబ్రహ్మణ్యాయ నమః॥",
+        "kn": "ಓಂ ಸುಬ್ರಹ್ಮಣ್ಯಾಯ ನಮಃ॥",
+        "ml": "ഓം സുബ്രഹ്മണ്യായ നമഃ॥",
+        "or": "ଓଁ ସୁବ୍ରହ୍ମଣ୍ଯାଯ ନମଃ॥",
+        "ne": "ॐ सुब्रह्मण्याय नमः॥",
+        "fr": "Om Subrahmaṇyaya Namaḥ.",
+        "de": "Om Subrahmaṇyaya Namaḥ.",
+        "es": "Om Subrahmaṇyaya Namaḥ.",
+        "pt": "Om Subrahmaṇyaya Namaḥ.",
+        "id": "Om Subrahmaṇyaya Namaḥ.",
+        "th": "Om Subrahmaṇyaya Namaḥ."
       },
       "description": {
         "hi": "भगवान सुब्रह्मण्य/कार्तिकेय का सरल नाम मंत्र।",
-        "en": "A simple name mantra of Lord Subrahmanya/Kartikeya."
+        "en": "A simple name mantra of Lord Subrahmanya/Kartikeya.",
+        "sa": "भगवतः सुब्रह्मण्यस्य कार्तिकेयस्य सरलः नाममन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਸੁਬ੍ਰਹਮਣ੍ਯ/ਕਾਰਤਿਕੇਯ ਦਾ ਸਰਲ ਨਾਮ ਮੰਤਰ।",
+        "gu": "ભગવાન સુબ્રહ્મણ્ય/કાર્તિકેયનો સરળ નામ મંત્ર.",
+        "mr": "भगवान सुब्रह्मण्य/कार्तिकेय यांचा सोपा नाम मंत्र.",
+        "bn": "ভগবান সুব্রহ্মণ্য/কার্তিকেয়র সরল নাম মন্ত্র।",
+        "as": "ভগৱান সুব্ৰহ্মণ্য/কাৰ্তিকেয়ৰ সৰল নাম মন্ত্ৰ।",
+        "ta": "பகவான் சுப்பிரமணியர்/கார்த்திகேயரின் எளிய நாம மந்திரம்.",
+        "te": "భగవాన్ సుబ్రహ్మణ్యుడు/కార్తికేయుని సరళమైన నామ మంత్రం.",
+        "kn": "ಭಗವಾನ್ ಸುಬ್ರಹ್ಮಣ್ಯ/ಕಾರ್ತಿಕೇಯನ ಸರಳ ನಾಮ ಮಂತ್ರ.",
+        "ml": "ഭഗവാൻ സുബ്രഹ്മണ്യൻ/കാർത്തികേയന്റെ ലളിതമായ നാമ മന്ത്രം.",
+        "or": "ଭଗବାନ ସୁବ୍ରହ୍ମଣ୍ୟ/କାର୍ତ୍ତିକେୟଙ୍କ ସରଳ ନାମ ମନ୍ତ୍ର।",
+        "ne": "भगवान् सुब्रह्मण्य/कार्तिकेयको सरल नाम मन्त्र।",
+        "fr": "Un simple mantra de nom du Seigneur Subrahmanya/Kartikeya.",
+        "de": "Ein einfaches Namensmantra des Herrn Subrahmanya/Kartikeya.",
+        "es": "Un sencillo mantra de nombre del Señor Subrahmanya/Kartikeya.",
+        "pt": "Um simples mantra de nome do Senhor Subrahmanya/Kartikeya.",
+        "id": "Mantra nama sederhana dari Dewa Subrahmanya/Kartikeya.",
+        "th": "มนต์พระนามอันเรียบง่ายของพระสุพรัหมัณยะ/พระขันทกุมาร"
       },
       "meaning": {
         "hi": "भगवान सुब्रह्मण्य को नमस्कार।",
-        "en": "Salutations to Lord Subrahmanya."
+        "en": "Salutations to Lord Subrahmanya.",
+        "sa": "भगवते सुब्रह्मण्याय नमस्कारः।",
+        "pa": "ਭਗਵਾਨ ਸੁਬ੍ਰਹਮਣ੍ਯ ਨੂੰ ਨਮਸਕਾਰ।",
+        "gu": "ભગવાન સુબ્રહ્મણ્યને નમસ્કાર.",
+        "mr": "भगवान सुब्रह्मण्य यांना नमस्कार.",
+        "bn": "ভগবান সুব্রহ্মণ্যকে নমস্কার।",
+        "as": "ভগৱান সুব্ৰহ্মণ্যক নমস্কাৰ।",
+        "ta": "பகவான் சுப்பிரமணியருக்கு வணக்கங்கள்.",
+        "te": "భగవాన్ సుబ్రహ్మణ్యునికి నమస్కారం.",
+        "kn": "ಭಗವಾನ್ ಸುಬ್ರಹ್ಮಣ್ಯನಿಗೆ ನಮಸ್ಕಾರಗಳು.",
+        "ml": "ഭഗവാൻ സുബ്രഹ്മണ്യന് നമസ്കാരം.",
+        "or": "ଭଗବାନ ସୁବ୍ରହ୍ମଣ୍ୟଙ୍କୁ ନମସ୍କାର।",
+        "ne": "भगवान् सुब्रह्मण्यलाई नमस्कार।",
+        "fr": "Salutations au Seigneur Subrahmanya.",
+        "de": "Ehrerbietung an den Herrn Subrahmanya.",
+        "es": "Saludos al Señor Subrahmanya.",
+        "pt": "Saudações ao Senhor Subrahmanya.",
+        "id": "Sembah sujud kepada Dewa Subrahmanya.",
+        "th": "ขอนอบน้อมแด่พระสุพรัหมัณยะ"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,96 @@
           "subrahmanya mantra",
           "kartikeya mantra",
           "om subrahmanyaya namah"
+        ],
+        "sa": [
+          "सुब्रह्मण्यमन्त्रः",
+          "कार्तिकेयमन्त्रः",
+          "सुब्रह्मण्याय नमः"
+        ],
+        "pa": [
+          "ਸੁਬ੍ਰਹਮਣ੍ਯ ਮੰਤਰ",
+          "ਕਾਰਤਿਕੇਯ ਮੰਤਰ",
+          "ਸੁਬ੍ਰਹਮਣ੍ਯਾਯ ਨਮਹ"
+        ],
+        "gu": [
+          "સુબ્રહ્મણ્ય મંત્ર",
+          "કાર્તિકેય મંત્ર",
+          "સુબ્રહ્મણ્યાય નમઃ"
+        ],
+        "mr": [
+          "सुब्रह्मण्य मंत्र",
+          "कार्तिकेय मंत्र",
+          "सुब्रह्मण्याय नमः"
+        ],
+        "bn": [
+          "সুব্রহ্মণ্য মন্ত্র",
+          "কার্তিকেয় মন্ত্র",
+          "সুব্রহ্মণ্যায নমঃ"
+        ],
+        "as": [
+          "সুব্ৰহ্মণ্য মন্ত্ৰ",
+          "কাৰ্তিকেয় মন্ত্ৰ",
+          "সুব্ৰহ্মণ্যায নমঃ"
+        ],
+        "ta": [
+          "சுப்பிரமணிய மந்திரம்",
+          "கார்த்திகேய மந்திரம்",
+          "ஸுப்ரஹ்மண்யாய நமஃ"
+        ],
+        "te": [
+          "సుబ్రహ్మణ్య మంత్రం",
+          "కార్తికేయ మంత్రం",
+          "సుబ్రహ్మణ్యాయ నమః"
+        ],
+        "kn": [
+          "ಸುಬ್ರಹ್ಮಣ್ಯ ಮಂತ್ರ",
+          "ಕಾರ್ತಿಕೇಯ ಮಂತ್ರ",
+          "ಸುಬ್ರಹ್ಮಣ್ಯಾಯ ನಮಃ"
+        ],
+        "ml": [
+          "സുബ്രഹ്മണ്യ മന്ത്രം",
+          "കാർത്തികേയ മന്ത്രം",
+          "സുബ്രഹ്മണ്യായ നമഃ"
+        ],
+        "or": [
+          "ସୁବ୍ରହ୍ମଣ୍ୟ ମନ୍ତ୍ର",
+          "କାର୍ତ୍ତିକେୟ ମନ୍ତ୍ର",
+          "ସୁବ୍ରହ୍ମଣ୍ୟାୟ ନମଃ"
+        ],
+        "ne": [
+          "सुब्रह्मण्य मन्त्र",
+          "कार्तिकेय मन्त्र",
+          "सुब्रह्मण्याय नमः"
+        ],
+        "fr": [
+          "mantra subrahmanya",
+          "mantra kartikeya",
+          "om subrahmanyaya namah"
+        ],
+        "de": [
+          "subrahmanya mantra",
+          "kartikeya mantra",
+          "om subrahmanyaya namah"
+        ],
+        "es": [
+          "mantra subrahmanya",
+          "mantra kartikeya",
+          "om subrahmanyaya namah"
+        ],
+        "pt": [
+          "mantra subrahmanya",
+          "mantra kartikeya",
+          "om subrahmanyaya namah"
+        ],
+        "id": [
+          "mantra subrahmanya",
+          "mantra kartikeya",
+          "om subrahmanyaya namah"
+        ],
+        "th": [
+          "มนต์พระสุพรัหมัณยะ",
+          "มนต์พระขันทกุมาร",
+          "โอม สุพรัหมัณยายะ นะมะห์"
         ]
       },
       "audio": ""

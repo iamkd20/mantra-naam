@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "भैरव मंत्र",
-    "en": "Bhairava Mantra"
+    "en": "Bhairava Mantra",
+    "sa": "भैरवमन्त्रः",
+    "pa": "ਭੈਰਵ ਮੰਤਰ",
+    "gu": "ભૈરવ મંત્ર",
+    "mr": "भैरव मंत्र",
+    "bn": "ভৈরব মন্ত্র",
+    "as": "ভৈৰৱ মন্ত্ৰ",
+    "ta": "பைரவர் மந்திரம்",
+    "te": "భైరవ మంత్రం",
+    "kn": "ಭೈರವ ಮಂತ್ರ",
+    "ml": "ഭൈരവ മന്ത്രം",
+    "or": "ଭୈରବ ମନ୍ତ୍ର",
+    "ne": "भैरव मन्त्र",
+    "fr": "Mantra de Bhairava",
+    "de": "Bhairava-Mantra",
+    "es": "Mantra de Bhairava",
+    "pt": "Mantra de Bhairava",
+    "id": "Mantra Bhairava",
+    "th": "มนต์พระไภรวะ"
   },
   "mantras": [
     {
       "id": "bhairava_mantra",
       "title": {
         "hi": "भैरव मंत्र",
-        "en": "Bhairava Mantra"
+        "en": "Bhairava Mantra",
+        "sa": "भैरवमन्त्रः",
+        "pa": "ਭੈਰਵ ਮੰਤਰ",
+        "gu": "ભૈરવ મંત્ર",
+        "mr": "भैरव मंत्र",
+        "bn": "ভৈরব মন্ত্র",
+        "as": "ভৈৰৱ মন্ত্ৰ",
+        "ta": "பைரவர் மந்திரம்",
+        "te": "భైరవ మంత్రం",
+        "kn": "ಭೈರವ ಮಂತ್ರ",
+        "ml": "ഭൈരവ മന്ത്രം",
+        "or": "ଭୈରବ ମନ୍ତ୍ର",
+        "ne": "भैरव मन्त्र",
+        "fr": "Mantra de Bhairava",
+        "de": "Bhairava-Mantra",
+        "es": "Mantra de Bhairava",
+        "pt": "Mantra de Bhairava",
+        "id": "Mantra Bhairava",
+        "th": "มนต์พระไภรวะ"
       },
       "mantra": {
         "hi": "ॐ भैरवाय नमः ॥",
-        "en": "Om Bhairavaya Namah."
+        "en": "Om Bhairavaya Namah.",
+        "sa": "ॐ भैरवाय नमः ॥",
+        "pa": "ॐ ਭੈਰਵਾਯ ਨਮਹ ॥",
+        "gu": "ૐ ભૈરવાય નમઃ ॥",
+        "mr": "ॐ भैरवाय नमः ॥",
+        "bn": "ॐ ভৈরবায নমঃ ॥",
+        "as": "ॐ ভৈৰৱায নমঃ ॥",
+        "ta": "ஓம் பைரவாய நமஃ ..",
+        "te": "ఓం భైరవాయ నమః ॥",
+        "kn": "ಓಂ ಭೈರವಾಯ ನಮಃ ॥",
+        "ml": "ഓം ഭൈരവായ നമഃ ॥",
+        "or": "ଓଁ ଭୈରବାଯ ନମଃ ॥",
+        "ne": "ॐ भैरवाय नमः ॥",
+        "fr": "Om Bhairavaya Namah.",
+        "de": "Om Bhairavaya Namah.",
+        "es": "Om Bhairavaya Namah.",
+        "pt": "Om Bhairavaya Namah.",
+        "id": "Om Bhairavaya Namah.",
+        "th": "Om Bhairavaya Namah."
       },
       "description": {
         "hi": "भगवान शिव के उग्र स्वरूप भैरव को समर्पित।",
-        "en": "Dedicated to Bhairava, the fierce form of Lord Shiva."
+        "en": "Dedicated to Bhairava, the fierce form of Lord Shiva.",
+        "sa": "भगवतः शिवस्य उग्रस्वरूपाय भैरवाय समर्पितः मन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਉਗਰ ਸਰੂਪ ਭੈਰਵ ਨੂੰ ਸਮਰਪਿਤ ਮੰਤਰ।",
+        "gu": "ભગવાન શિવના ઉગ્ર સ્વરૂપ ભૈરવને સમર્પિત મંત્ર.",
+        "mr": "भगवान शिवाच्या उग्र रूप भैरवाला समर्पित मंत्र.",
+        "bn": "ভগবান শিবের উগ্র রূপ ভৈরবকে উৎসর্গীকৃত মন্ত্র।",
+        "as": "ভগৱান শিৱৰ উগ্ৰ স্বৰূপ ভৈৰৱক উৎসৰ্গিত মন্ত্ৰ।",
+        "ta": "சிவபெருமானின் உக்கிர வடிவமான பைரவருக்கு அர்ப்பணிக்கப்பட்ட மந்திரம்.",
+        "te": "శివుని ఉగ్ర రూపమైన భైరవునికి అంకితమైన మంత్రం.",
+        "kn": "ಶಿವನ ಉಗ್ರ ರೂಪವಾದ ಭೈರವನಿಗೆ ಸಮರ್ಪಿತವಾದ ಮಂತ್ರ.",
+        "ml": "ശിവന്റെ ഉഗ്രരൂപമായ ഭൈരവന് സമർപ്പിച്ചിട്ടുള്ള മന്ത്രം.",
+        "or": "ଭଗବାନ ଶିବଙ୍କ ଉଗ୍ର ସ୍ୱରୂପ ଭୈରବଙ୍କୁ ସମର୍ପିତ ମନ୍ତ୍ର।",
+        "ne": "भगवान् शिवको उग्र स्वरूप भैरवमा समर्पित मन्त्र।",
+        "fr": "Dédié à Bhairava, la forme farouche du Seigneur Shiva.",
+        "de": "Gewidmet Bhairava, der grimmigen Gestalt des Gottes Shiva.",
+        "es": "Dedicado a Bhairava, la forma feroz del Señor Shiva.",
+        "pt": "Dedicado a Bhairava, a forma feroz do Senhor Shiva.",
+        "id": "Dipersembahkan kepada Bhairava, wujud garang Dewa Siwa.",
+        "th": "อุทิศแด่พระไภรวะ ปางดุร้ายของพระศิวะ"
       },
       "meaning": {
         "hi": "भैरव को नमन।",
-        "en": "Salutations to Bhairava."
+        "en": "Salutations to Bhairava.",
+        "sa": "भैरवाय नमः।",
+        "pa": "ਭੈਰਵ ਨੂੰ ਨਮਨ।",
+        "gu": "ભૈરવને નમન.",
+        "mr": "भैरवाला वंदन.",
+        "bn": "ভৈরবকে প্রণাম।",
+        "as": "ভৈৰৱক প্ৰণাম।",
+        "ta": "பைரவருக்கு வணக்கம்.",
+        "te": "భైరవునికి నమస్కారాలు.",
+        "kn": "ಭೈರವನಿಗೆ ನಮನಗಳು.",
+        "ml": "ഭൈരവന് നമസ്കാരം.",
+        "or": "ଭୈରବଙ୍କୁ ନମସ୍କାର।",
+        "ne": "भैरवलाई नमन।",
+        "fr": "Salutations à Bhairava.",
+        "de": "Ehrerbietung an Bhairava.",
+        "es": "Saludos a Bhairava.",
+        "pt": "Saudações a Bhairava.",
+        "id": "Sembah sujud kepada Bhairava.",
+        "th": "ขอนอบน้อมแด่พระไภรวะ"
       },
       "keywords": {
         "hi": [
@@ -45,6 +135,150 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "भैरवमन्त्रः",
+          "भैरवः",
+          "कालभैरवः",
+          "भैरवनाथः",
+          "शिवमन्त्रः",
+          "महादेवः"
+        ],
+        "pa": [
+          "ਭੈਰਵ ਮੰਤਰ",
+          "ਭੈਰਵ",
+          "ਕਾਲ ਭੈਰਵ",
+          "ਭੈਰਵਨਾਥ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ"
+        ],
+        "gu": [
+          "ભૈરવ મંત્ર",
+          "ભૈરવ",
+          "કાળ ભૈરવ",
+          "ભૈરવનાથ",
+          "શિવ મંત્ર",
+          "મહાદેવ"
+        ],
+        "mr": [
+          "भैरव मंत्र",
+          "भैरव",
+          "काल भैरव",
+          "भैरवनाथ",
+          "शिव मंत्र",
+          "महादेव"
+        ],
+        "bn": [
+          "ভৈরব মন্ত্র",
+          "ভৈরব",
+          "কাল ভৈরব",
+          "ভৈরবনাথ",
+          "শিব মন্ত্র",
+          "মহাদেব"
+        ],
+        "as": [
+          "ভৈৰৱ মন্ত্ৰ",
+          "ভৈৰৱ",
+          "কাল ভৈৰৱ",
+          "ভৈৰৱনাথ",
+          "শিৱ মন্ত্ৰ",
+          "মহাদেৱ"
+        ],
+        "ta": [
+          "பைரவர் மந்திரம்",
+          "பைரவர்",
+          "கால பைரவர்",
+          "பைரவநாதர்",
+          "சிவ மந்திரம்",
+          "மகாதேவன்"
+        ],
+        "te": [
+          "భైరవ మంత్రం",
+          "భైరవ",
+          "కాల భైరవ",
+          "భైరవనాథ్",
+          "శివ మంత్రం",
+          "మహాదేవ"
+        ],
+        "kn": [
+          "ಭೈರವ ಮಂತ್ರ",
+          "ಭೈರವ",
+          "ಕಾಲ ಭೈರವ",
+          "ಭೈರವನಾಥ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಮಹಾದೇವ"
+        ],
+        "ml": [
+          "ഭൈരവ മന്ത്രം",
+          "ഭൈരവൻ",
+          "കാല ഭൈരവൻ",
+          "ഭൈരവനാഥൻ",
+          "ശിവ മന്ത്രം",
+          "മഹാദേവൻ"
+        ],
+        "or": [
+          "ଭୈରବ ମନ୍ତ୍ର",
+          "ଭୈରବ",
+          "କାଳ ଭୈରବ",
+          "ଭୈରବନାଥ",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ମହାଦେବ"
+        ],
+        "ne": [
+          "भैरव मन्त्र",
+          "भैरव",
+          "काल भैरव",
+          "भैरवनाथ",
+          "शिव मन्त्र",
+          "महादेव"
+        ],
+        "fr": [
+          "mantra bhairava",
+          "bhairava",
+          "kala bhairava",
+          "bhairavanath",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "de": [
+          "bhairava mantra",
+          "bhairava",
+          "kala bhairava",
+          "bhairavanath",
+          "shiva mantra",
+          "mahadev"
+        ],
+        "es": [
+          "mantra bhairava",
+          "bhairava",
+          "kala bhairava",
+          "bhairavanath",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "pt": [
+          "mantra bhairava",
+          "bhairava",
+          "kala bhairava",
+          "bhairavanath",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "id": [
+          "mantra bhairava",
+          "bhairava",
+          "kala bhairava",
+          "bhairavanath",
+          "mantra siwa",
+          "mahadewa"
+        ],
+        "th": [
+          "มนต์พระไภรวะ",
+          "พระไภรวะ",
+          "กาลไภรวะ",
+          "ไภรวนาถ",
+          "มนต์พระศิวะ",
+          "มหาเทพ"
         ]
       },
       "audio": "bhairava_mantra.mp3"

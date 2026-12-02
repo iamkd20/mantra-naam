@@ -3,84 +3,300 @@
   "category": "surya_deva",
   "title": {
     "hi": "सूर्य देव",
-    "en": "Surya Dev"
+    "en": "Surya Dev",
+    "sa": "सूर्य देव",
+    "pa": "ਸੂਰਿਆ ਦੇਵ",
+    "gu": "સૂર્ય દેવ",
+    "mr": "सूर्य देव",
+    "bn": "সূর্য দেব",
+    "as": "সূৰ্য দেৱ",
+    "ta": "சூரிய தேவன்",
+    "te": "సూర్య దేవుడు",
+    "kn": "ಸೂರ್ಯ ದೇವ",
+    "ml": "സൂര്യ ദേവൻ",
+    "or": "ସୂର୍ଯ୍ୟ ଦେବ",
+    "ne": "सूर्य देव",
+    "fr": "Dieu Surya",
+    "de": "Gott Surya",
+    "es": "Dios Surya",
+    "pt": "Deus Surya",
+    "id": "Dewa Surya",
+    "th": "พระสุริยเทพ"
   },
   "names": [
     {
       "id": "surya_deva_surya",
       "name": {
         "hi": "सूर्य",
-        "en": "Surya"
+        "en": "Surya",
+        "sa": "सूर्य",
+        "pa": "ਸੂਰ੍ਯ",
+        "gu": "સૂર્ય",
+        "mr": "सूर्य",
+        "bn": "সূর্য",
+        "as": "সূৰ্য",
+        "ta": "ஸூர்ய",
+        "te": "సూర్య",
+        "kn": "ಸೂರ್ಯ",
+        "ml": "സൂര്യ",
+        "or": "ସୂର୍ଯ",
+        "ne": "सूर्य",
+        "fr": "Surya",
+        "de": "Surya",
+        "es": "Surya",
+        "pt": "Surya",
+        "id": "Surya",
+        "th": "Surya"
       }
     },
     {
       "id": "surya_deva_surya_dev",
       "name": {
         "hi": "सूर्य देव",
-        "en": "Surya Dev"
+        "en": "Surya Dev",
+        "sa": "सूर्य देव",
+        "pa": "ਸੂਰ੍ਯ ਦੇਵ",
+        "gu": "સૂર્ય દેવ",
+        "mr": "सूर्य देव",
+        "bn": "সূর্য দেব",
+        "as": "সূৰ্য দেৱ",
+        "ta": "ஸூர்ய தேவ",
+        "te": "సూర్య దేవ",
+        "kn": "ಸೂರ್ಯ ದೇವ",
+        "ml": "സൂര്യ ദേവ",
+        "or": "ସୂର୍ଯ ଦେବ",
+        "ne": "सूर्य देव",
+        "fr": "Surya Dev",
+        "de": "Surya Dev",
+        "es": "Surya Dev",
+        "pt": "Surya Dev",
+        "id": "Surya Dev",
+        "th": "Surya Dev"
       }
     },
     {
       "id": "surya_deva_bhaskar",
       "name": {
         "hi": "भास्कर",
-        "en": "Bhaskar"
+        "en": "Bhaskar",
+        "sa": "भास्कर",
+        "pa": "ਭਾਸ੍ਕਰ",
+        "gu": "ભાસ્કર",
+        "mr": "भास्कर",
+        "bn": "ভাস্কর",
+        "as": "ভাস্কৰ",
+        "ta": "பாஸ்கர",
+        "te": "భాస్కర",
+        "kn": "ಭಾಸ್ಕರ",
+        "ml": "ഭാസ്കര",
+        "or": "ଭାସ୍କର",
+        "ne": "भास्कर",
+        "fr": "Bhaskar",
+        "de": "Bhaskar",
+        "es": "Bhaskar",
+        "pt": "Bhaskar",
+        "id": "Bhaskar",
+        "th": "Bhaskar"
       }
     },
     {
       "id": "surya_deva_aditya",
       "name": {
         "hi": "आदित्य",
-        "en": "Aditya"
+        "en": "Aditya",
+        "sa": "आदित्य",
+        "pa": "ਆਦਿਤ੍ਯ",
+        "gu": "આદિત્ય",
+        "mr": "आदित्य",
+        "bn": "আদিত্য",
+        "as": "আদিত্য",
+        "ta": "ஆதித்ய",
+        "te": "ఆదిత్య",
+        "kn": "ಆದಿತ್ಯ",
+        "ml": "ആദിത്യ",
+        "or": "ଆଦିତ୍ଯ",
+        "ne": "आदित्य",
+        "fr": "Aditya",
+        "de": "Aditya",
+        "es": "Aditya",
+        "pt": "Aditya",
+        "id": "Aditya",
+        "th": "Aditya"
       }
     },
     {
       "id": "surya_deva_dinakar",
       "name": {
         "hi": "दिनकर",
-        "en": "Dinakar"
+        "en": "Dinakar",
+        "sa": "दिनकर",
+        "pa": "ਦਿਨਕਰ",
+        "gu": "દિનકર",
+        "mr": "दिनकर",
+        "bn": "দিনকর",
+        "as": "দিনকৰ",
+        "ta": "திநகர",
+        "te": "దినకర",
+        "kn": "ದಿನಕರ",
+        "ml": "ദിനകര",
+        "or": "ଦିନକର",
+        "ne": "दिनकर",
+        "fr": "Dinakar",
+        "de": "Dinakar",
+        "es": "Dinakar",
+        "pt": "Dinakar",
+        "id": "Dinakar",
+        "th": "Dinakar"
       }
     },
     {
       "id": "surya_deva_divakar",
       "name": {
         "hi": "दिवाकर",
-        "en": "Divakar"
+        "en": "Divakar",
+        "sa": "दिवाकर",
+        "pa": "ਦਿਵਾਕਰ",
+        "gu": "દિવાકર",
+        "mr": "दिवाकर",
+        "bn": "দিবাকর",
+        "as": "দিৱাকৰ",
+        "ta": "திவாகர",
+        "te": "దివాకర",
+        "kn": "ದಿವಾಕರ",
+        "ml": "ദിവാകര",
+        "or": "ଦିବାକର",
+        "ne": "दिवाकर",
+        "fr": "Divakar",
+        "de": "Divakar",
+        "es": "Divakar",
+        "pt": "Divakar",
+        "id": "Divakar",
+        "th": "Divakar"
       }
     },
     {
       "id": "surya_deva_ravi",
       "name": {
         "hi": "रवि",
-        "en": "Ravi"
+        "en": "Ravi",
+        "sa": "रवि",
+        "pa": "ਰਵਿ",
+        "gu": "રવિ",
+        "mr": "रवि",
+        "bn": "রবি",
+        "as": "ৰৱি",
+        "ta": "ரவி",
+        "te": "రవి",
+        "kn": "ರವಿ",
+        "ml": "രവി",
+        "or": "ରବି",
+        "ne": "रवि",
+        "fr": "Ravi",
+        "de": "Ravi",
+        "es": "Ravi",
+        "pt": "Ravi",
+        "id": "Ravi",
+        "th": "Ravi"
       }
     },
     {
       "id": "surya_deva_prabhakar",
       "name": {
         "hi": "प्रभाकर",
-        "en": "Prabhakar"
+        "en": "Prabhakar",
+        "sa": "प्रभाकर",
+        "pa": "ਪ੍ਰਭਾਕਰ",
+        "gu": "પ્રભાકર",
+        "mr": "प्रभाकर",
+        "bn": "প্রভাকর",
+        "as": "প্ৰভাকৰ",
+        "ta": "ப்ரபாகர",
+        "te": "ప్రభాకర",
+        "kn": "ಪ್ರಭಾಕರ",
+        "ml": "പ്രഭാകര",
+        "or": "ପ୍ରଭାକର",
+        "ne": "प्रभाकर",
+        "fr": "Prabhakar",
+        "de": "Prabhakar",
+        "es": "Prabhakar",
+        "pt": "Prabhakar",
+        "id": "Prabhakar",
+        "th": "Prabhakar"
       }
     },
     {
       "id": "surya_deva_martanda",
       "name": {
         "hi": "मार्तण्ड",
-        "en": "Martanda"
+        "en": "Martanda",
+        "sa": "मार्तण्ड",
+        "pa": "ਮਾਰ੍ਤਣ੍ਡ",
+        "gu": "માર્તણ્ડ",
+        "mr": "मार्तण्ड",
+        "bn": "মার্তণ্ড",
+        "as": "মাৰ্তণ্ড",
+        "ta": "மார்தண்ட",
+        "te": "మార్తణ్డ",
+        "kn": "ಮಾರ್ತಣ್ಡ",
+        "ml": "മാര്തണ്ഡ",
+        "or": "ମାର୍ତଣ୍ଡ",
+        "ne": "मार्तण्ड",
+        "fr": "Martanda",
+        "de": "Martanda",
+        "es": "Martanda",
+        "pt": "Martanda",
+        "id": "Martanda",
+        "th": "Martanda"
       }
     },
     {
       "id": "surya_deva_bhanu",
       "name": {
         "hi": "भानु",
-        "en": "Bhanu"
+        "en": "Bhanu",
+        "sa": "भानु",
+        "pa": "ਭਾਨੁ",
+        "gu": "ભાનુ",
+        "mr": "भानु",
+        "bn": "ভানু",
+        "as": "ভানু",
+        "ta": "பாநு",
+        "te": "భాను",
+        "kn": "ಭಾನು",
+        "ml": "ഭാനു",
+        "or": "ଭାନୁ",
+        "ne": "भानु",
+        "fr": "Bhanu",
+        "de": "Bhanu",
+        "es": "Bhanu",
+        "pt": "Bhanu",
+        "id": "Bhanu",
+        "th": "Bhanu"
       }
     },
     {
       "id": "surya_deva_jai_surya_dev",
       "name": {
         "hi": "जय सूर्य देव",
-        "en": "Jai Surya Dev"
+        "en": "Jai Surya Dev",
+        "sa": "जय सूर्य देव",
+        "pa": "ਜਯ ਸੂਰ੍ਯ ਦੇਵ",
+        "gu": "જય સૂર્ય દેવ",
+        "mr": "जय सूर्य देव",
+        "bn": "জয সূর্য দেব",
+        "as": "জয সূৰ্য দেৱ",
+        "ta": "ஜய ஸூர்ய தேவ",
+        "te": "జయ సూర్య దేవ",
+        "kn": "ಜಯ ಸೂರ್ಯ ದೇವ",
+        "ml": "ജയ സൂര്യ ദേവ",
+        "or": "ଜଯ ସୂର୍ଯ ଦେବ",
+        "ne": "जय सूर्य देव",
+        "fr": "Jai Surya Dev",
+        "de": "Jai Surya Dev",
+        "es": "Jai Surya Dev",
+        "pt": "Jai Surya Dev",
+        "id": "Jai Surya Dev",
+        "th": "Jai Surya Dev"
       }
     }
   ]

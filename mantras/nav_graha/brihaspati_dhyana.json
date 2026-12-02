@@ -4,26 +4,116 @@
   "category": "nav_graha",
   "title": {
     "hi": "बृहस्पति ध्यान",
-    "en": "Brihaspati Dhyana"
+    "en": "Brihaspati Dhyana",
+    "sa": "बृहस्पति ध्यानम्",
+    "pa": "ਬ੍ਰਿਹਸਪਤੀ ਧਿਆਨ",
+    "gu": "બૃહસ્પતિ ધ્યાન",
+    "mr": "बृहस्पती ध्यान",
+    "bn": "বৃহস্পতি ধ্যান",
+    "as": "বৃহস্পতি ধ্যান",
+    "ta": "பிருஹஸ்பதி தியானம்",
+    "te": "బృహస్పతి ధ్యానం",
+    "kn": "ಬೃಹಸ್ಪತಿ ಧ್ಯಾನ",
+    "ml": "ബൃഹസ്പതി ധ്യാനം",
+    "or": "ବୃହସ୍ପତି ଧ୍ୟାନ",
+    "ne": "बृहस्पति ध्यान",
+    "fr": "Brihaspati Dhyana",
+    "de": "Brihaspati Dhyana",
+    "es": "Brihaspati Dhyana",
+    "pt": "Brihaspati Dhyana",
+    "id": "Brihaspati Dhyana",
+    "th": "พฤหัสบดี ธยานะ"
   },
   "mantras": [
     {
       "id": "brihaspati_dhyana",
       "title": {
         "hi": "बृहस्पति ध्यान",
-        "en": "Brihaspati Dhyana"
+        "en": "Brihaspati Dhyana",
+        "sa": "बृहस्पति ध्यानम्",
+        "pa": "ਬ੍ਰਿਹਸਪਤੀ ਧਿਆਨ",
+        "gu": "બૃહસ્પતિ ધ્યાન",
+        "mr": "बृहस्पती ध्यान",
+        "bn": "বৃহস্পতি ধ্যান",
+        "as": "বৃহস্পতি ধ্যান",
+        "ta": "பிருஹஸ்பதி தியானம்",
+        "te": "బృహస్పతి ధ్యానం",
+        "kn": "ಬೃಹಸ್ಪತಿ ಧ್ಯಾನ",
+        "ml": "ബൃഹസ്പതി ധ്യാനം",
+        "or": "ବୃହସ୍ପତି ଧ୍ୟାନ",
+        "ne": "बृहस्पति ध्यान",
+        "fr": "Brihaspati Dhyana",
+        "de": "Brihaspati Dhyana",
+        "es": "Brihaspati Dhyana",
+        "pt": "Brihaspati Dhyana",
+        "id": "Brihaspati Dhyana",
+        "th": "พฤหัสบดี ธยานะ"
       },
       "mantra": {
         "hi": "देवानां च ऋषीणां च गुरुं काञ्चनसन्निभम्। बुद्धिभूतं त्रिलोकेशं तं नमामि बृहस्पतिम्॥",
-        "en": "Devānāṁ Ca Ṛṣīṇāṁ Ca Guruṁ Kāñcanasannibham Buddhibhūtaṁ Trilokeśaṁ Taṁ Namāmi Bṛhaspatim"
+        "en": "Devānāṁ Ca Ṛṣīṇāṁ Ca Guruṁ Kāñcanasannibham Buddhibhūtaṁ Trilokeśaṁ Taṁ Namāmi Bṛhaspatim",
+        "sa": "देवानां च ऋषीणां च गुरुं काञ्चनसन्निभम्। बुद्धिभूतं त्रिलोकेशं तं नमामि बृहस्पतिम्॥",
+        "pa": "ਦੇਵਾਨਾਂ ਚ ਰਿਸ਼ੀਣਾਂ ਚ ਗੁਰੁਂ ਕਾਞ੍ਚਨਸਨ੍ਨਿਭਮ੍। ਬੁਦ੍ਧਿਭੂਤਂ ਤ੍ਰਿਲੋਕੇਸ਼ਂ ਤਂ ਨਮਾਮਿ ਬ੍ਰਿਹਸ੍ਪਤਿਮ੍॥",
+        "gu": "દેવાનાં ચ ઋષીણાં ચ ગુરું કાઞ્ચનસન્નિભમ્। બુદ્ધિભૂતં ત્રિલોકેશં તં નમામિ બૃહસ્પતિમ્॥",
+        "mr": "देवानां च ऋषीणां च गुरुं काञ्चनसन्निभम्। बुद्धिभूतं त्रिलोकेशं तं नमामि बृहस्पतिम्॥",
+        "bn": "দেবানাং চ ঋষীণাং চ গুরুং কাঞ্চনসন্নিভম্। বুদ্ধিভূতং ত্রিলোকেশং তং নমামি বৃহস্পতিম্॥",
+        "as": "দেৱানাং চ ঋষীণাং চ গুৰুং কাঞ্চনসন্নিভম্। বুদ্ধিভূতং ত্ৰিলোকেশং তং নমামি বৃহস্পতিম্॥",
+        "ta": "தேவாநாம் ச ரிஷீணாம் ச குரும் காஞ்சநஸந்நிபம். புத்திபூதம் த்ரிலோகேஶம் தம் நமாமி ப்ரிஹஸ்பதிம்..",
+        "te": "దేవానాం చ ఋషీణాం చ గురుం కాఞ్చనసన్నిభమ్। బుద్ధిభూతం త్రిలోకేశం తం నమామి బృహస్పతిమ్॥",
+        "kn": "ದೇವಾನಾಂ ಚ ಋಷೀಣಾಂ ಚ ಗುರುಂ ಕಾಞ್ಚನಸನ್ನಿಭಮ್। ಬುದ್ಧಿಭೂತಂ ತ್ರಿಲೋಕೇಶಂ ತಂ ನಮಾಮಿ ಬೃಹಸ್ಪತಿಮ್॥",
+        "ml": "ദേവാനാം ച ഋഷീണാം ച ഗുരും കാഞ്ചനസന്നിഭമ്। ബുദ്ധിഭൂതം ത്രിലോകേശം തം നമാമി ബൃഹസ്പതിമ്॥",
+        "or": "ଦେବାନାଂ ଚ ଋଷୀଣାଂ ଚ ଗୁରୁଂ କାଞ୍ଚନସନ୍ନିଭମ୍। ବୁଦ୍ଧିଭୂତଂ ତ୍ରିଲୋକେଶଂ ତଂ ନମାମି ବୃହସ୍ପତିମ୍॥",
+        "ne": "देवानां च ऋषीणां च गुरुं काञ्चनसन्निभम्। बुद्धिभूतं त्रिलोकेशं तं नमामि बृहस्पतिम्॥",
+        "fr": "Devānāṁ Ca Ṛṣīṇāṁ Ca Guruṁ Kāñcanasannibham Buddhibhūtaṁ Trilokeśaṁ Taṁ Namāmi Bṛhaspatim",
+        "de": "Devānāṁ Ca Ṛṣīṇāṁ Ca Guruṁ Kāñcanasannibham Buddhibhūtaṁ Trilokeśaṁ Taṁ Namāmi Bṛhaspatim",
+        "es": "Devānāṁ Ca Ṛṣīṇāṁ Ca Guruṁ Kāñcanasannibham Buddhibhūtaṁ Trilokeśaṁ Taṁ Namāmi Bṛhaspatim",
+        "pt": "Devānāṁ Ca Ṛṣīṇāṁ Ca Guruṁ Kāñcanasannibham Buddhibhūtaṁ Trilokeśaṁ Taṁ Namāmi Bṛhaspatim",
+        "id": "Devānāṁ Ca Ṛṣīṇāṁ Ca Guruṁ Kāñcanasannibham Buddhibhūtaṁ Trilokeśaṁ Taṁ Namāmi Bṛhaspatim",
+        "th": "Devānāṁ Ca Ṛṣīṇāṁ Ca Guruṁ Kāñcanasannibham Buddhibhūtaṁ Trilokeśaṁ Taṁ Namāmi Bṛhaspatim"
       },
       "description": {
         "hi": "देवगुरु बृहस्पति के तेजस्वी स्वरूप का ध्यान करने हेतु प्रचलित ध्यान श्लोक।",
-        "en": "A meditation verse contemplating the radiant form of Brihaspati, the Guru of the Devas."
+        "en": "A meditation verse contemplating the radiant form of Brihaspati, the Guru of the Devas.",
+        "sa": "देवगुरोः बृहस्पतेः तेजस्विनः स्वरूपस्य ध्यानार्थं प्रचलितः ध्यानश्लोकः।",
+        "pa": "ਦੇਵਗੁਰੂ ਬ੍ਰਿਹਸਪਤੀ ਦੇ ਤੇਜੱਸਵੀ ਸਰੂਪ ਦਾ ਧਿਆਨ ਕਰਨ ਲਈ ਪ੍ਰਚਲਿਤ ਧਿਆਨ ਸ਼ਲੋਕ।",
+        "gu": "દેવગુરુ બૃહસ્પતિના તેજસ્વી સ્વરૂપનું ધ્યાન કરવા માટે પ્રચલિત ધ્યાન શ્લોક.",
+        "mr": "देवगुरू बृहस्पतींच्या तेजस्वी रूपाचे ध्यान करण्यासाठी प्रचलित ध्यान श्लोक.",
+        "bn": "দেবগুরু বৃহস্পতির তেজস্বী রূপের ধ্যান করার জন্য প্রচলিত ধ্যানশ্লোক।",
+        "as": "দেৱগুৰু বৃহস্পতিৰ তেজস্বী স্বৰূপৰ ধ্যান কৰিবলৈ প্ৰচলিত ধ্যান শ্লোক।",
+        "ta": "தேவகுரு பிருஹஸ்பதியின் ஒளிமயமான திருவுருவைத் தியானிப்பதற்கான புகழ்பெற்ற தியான ஸ்லோகம்.",
+        "te": "దేవగురు బృహస్పతి యొక్క తేజోవంతమైన రూపాన్ని ధ్యానించడానికి ప్రసిద్ధమైన ధ్యాన శ్లోకం.",
+        "kn": "ದೇವಗುರು ಬೃಹಸ್ಪತಿಯ ತೇಜಸ್ವಿ ರೂಪವನ್ನು ಧ್ಯಾನಿಸಲು ಪ್ರಚಲಿತವಿರುವ ಧ್ಯಾನ ಶ್ಲೋಕ.",
+        "ml": "ദേവഗുരുവായ ബൃഹസ്പതിയുടെ തേജസ്സുറ്റ രൂപത്തെ ധ്യാനിക്കുന്നതിനുള്ള പ്രശസ്തമായ ധ്യാനശ്ലോകം.",
+        "or": "ଦେବଗୁରୁ ବୃହସ୍ପତିଙ୍କ ତେଜସ୍ୱୀ ସ୍ୱରୂପର ଧ୍ୟାନ କରିବା ପାଇଁ ପ୍ରଚଳିତ ଧ୍ୟାନ ଶ୍ଲୋକ।",
+        "ne": "देवगुरु बृहस्पतिको तेजस्वी स्वरूपको ध्यान गर्नका लागि प्रचलित ध्यान श्लोक।",
+        "fr": "Un verset de méditation contemplant la forme radieuse de Brihaspati, le Guru des Devas.",
+        "de": "Ein Meditationsvers zur Betrachtung der strahlenden Gestalt von Brihaspati, dem Guru der Devas.",
+        "es": "Un verso de meditación que contempla la forma radiante de Brihaspati, el Gurú de los Devas.",
+        "pt": "Um verso de meditação que contempla a forma radiante de Brihaspati, o Guru dos Devas.",
+        "id": "Bait meditasi yang merenungkan wujud bercahaya Brihaspati, Guru para Dewa.",
+        "th": "บทสวดภาวนาเพื่อรำลึกถึงพระพฤหัสบดีผู้เปี่ยมด้วยรัศมี คุรุแห่งทวยเทพ"
       },
       "meaning": {
         "hi": "मैं देवताओं एवं ऋषियों के गुरु, बुद्धि के स्वरूप भगवान बृहस्पति का ध्यान करता हूँ।",
-        "en": "I meditate upon Brihaspati, the Guru of the Devas and embodiment of wisdom."
+        "en": "I meditate upon Brihaspati, the Guru of the Devas and embodiment of wisdom.",
+        "sa": "देवानां ऋषीणां च गुरुं बुद्धिस्वरूपं त्रिलोकेशं भगवान् बृहस्पतिं अहं ध्यायामि।",
+        "pa": "ਮੈਂ ਦੇਵਤਿਆਂ ਅਤੇ ਰਿਸ਼ੀਆਂ ਦੇ ਗੁਰੂ, ਬੁੱਧੀ ਦੇ ਸਰੂਪ ਭਗਵਾਨ ਬ੍ਰਿਹਸਪਤੀ ਦਾ ਧਿਆਨ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું દેવો અને ઋષિઓના ગુરુ, બુદ્ધિના સ્વરૂપ ભગવાન બૃહસ્પતિનું ધ્યાન કરું છું.",
+        "mr": "मी देवता आणि ऋषींचे गुरू, बुद्धीचे स्वरूप भगवान बृहस्पतींचे ध्यान करतो.",
+        "bn": "আমি দেবতা ও ঋষিদের গুরু, বুদ্ধির স্বরূপ ভগবান বৃহস্পতির ধ্যান করি।",
+        "as": "মই দেৱতা আৰু ঋষিসকলৰ গুৰু, বুদ্ধিৰ স্বৰূপ ভগৱান বৃহস্পতিৰ ধ্যান কৰোঁ।",
+        "ta": "தேவர்களுக்கும் ரிஷிகளுக்கும் குருவும் ஞானத்தின் வடிவமுமான பகவான் பிருஹஸ்பதியைத் தியானிக்கிறேன்.",
+        "te": "దేవతలకు మరియు ఋషులకు గురువు, బుద్ధికి ప్రతీక అయిన భగవాన్ బృహస్పతిని నేను ధ్యానిస్తున్నాను.",
+        "kn": "ದೇವತೆಗಳು ಹಾಗೂ ಋಷಿಗಳ ಗುರು, ಬುದ್ಧಿಯ ಸ್ವರೂಪರಾದ ಭಗವಾನ್ ಬೃಹಸ್ಪತಿಯನ್ನು ನಾನು ಧ್ಯಾನಿಸುತ್ತೇನೆ.",
+        "ml": "ദേവന്മാരുടെയും ഋഷിമാരുടെയും ഗുരുവും ജ്ഞാനസ്വരൂപനുമായ ഭഗവാൻ ബൃഹസ്പതിയെ ഞാൻ ധ്യാനിക്കുന്നു.",
+        "or": "ମୁଁ ଦେବତା ଓ ଋଷିମାନଙ୍କ ଗୁରୁ, ବୁଦ୍ଧିର ସ୍ୱରୂପ ଭଗବାନ ବୃହସ୍ପତିଙ୍କୁ ଧ୍ୟାନ କରୁଛି।",
+        "ne": "म देवताहरू र ऋषिहरूका गुरु, बुद्धिका स्वरूप भगवान् बृहस्पतिको ध्यान गर्दछु।",
+        "fr": "Je médite sur Brihaspati, le Guru des Devas et l'incarnation de la sagesse.",
+        "de": "Ich meditiere über Brihaspati, den Guru der Devas und die Verkörperung der Weisheit.",
+        "es": "Medito en Brihaspati, el Gurú de los Devas y la encarnación de la sabiduría.",
+        "pt": "Eu medito em Brihaspati, o Guru dos Devas e a personificação da sabedoria.",
+        "id": "Aku bermeditasi kepada Brihaspati, Guru para Dewa dan perwujudan kebijaksanaan.",
+        "th": "ข้าพเจ้าขอน้อมจิตภาวนาถึงพระพฤหัสบดี คุรุแห่งทวยเทพและองค์แห่งปัญญา"
       },
       "keywords": {
         "hi": [
@@ -37,6 +127,119 @@
           "guru graha",
           "nav",
           "graha"
+        ],
+        "sa": [
+          "बृहस्पतिः",
+          "ध्यानम्",
+          "देवगुरुः",
+          "नवग्रह"
+        ],
+        "pa": [
+          "ਬ੍ਰਿਹਸਪਤੀ",
+          "ਧਿਆਨ",
+          "ਦੇਵਗੁਰੂ",
+          "ਨਵਗ੍ਰਹਿ"
+        ],
+        "gu": [
+          "બૃહસ્પતિ",
+          "ધ્યાન",
+          "દેવગુરુ",
+          "નવગ્રહ"
+        ],
+        "mr": [
+          "बृहस्पती",
+          "ध्यान",
+          "देवगुरू",
+          "नवग्रह"
+        ],
+        "bn": [
+          "বৃহস্পতি",
+          "ধ্যান",
+          "দেবগুরু",
+          "নবগ্রহ"
+        ],
+        "as": [
+          "বৃহস্পতি",
+          "ধ্যান",
+          "দেৱগুৰু",
+          "নৱগ্ৰহ"
+        ],
+        "ta": [
+          "பிருஹஸ்பதி",
+          "தியானம்",
+          "குரு பகவான்",
+          "நவக்கிரகம்"
+        ],
+        "te": [
+          "బృహస్పతి",
+          "ధ్యానం",
+          "దేవగురువు",
+          "నవగ్రహాలు"
+        ],
+        "kn": [
+          "ಬೃಹಸ್ಪತಿ",
+          "ಧ್ಯಾನ",
+          "ದೇವಗುರು",
+          "ನವಗ್ರಹ"
+        ],
+        "ml": [
+          "ബൃഹസ്പതി",
+          "ധ്യാനം",
+          "ദേവഗുരു",
+          "നവഗ്രഹം"
+        ],
+        "or": [
+          "ବୃହସ୍ପତି",
+          "ଧ୍ୟାନ",
+          "ଦେବଗୁରୁ",
+          "ନବଗ୍ରହ"
+        ],
+        "ne": [
+          "बृहस्पति",
+          "ध्यान",
+          "देवगुरु",
+          "नवग्रह"
+        ],
+        "fr": [
+          "brihaspati",
+          "dhyana",
+          "gourou des devas",
+          "méditation",
+          "navagraha"
+        ],
+        "de": [
+          "brihaspati",
+          "dhyana",
+          "guru der devas",
+          "meditation",
+          "navagraha"
+        ],
+        "es": [
+          "brihaspati",
+          "dhyana",
+          "gurú de los devas",
+          "meditación",
+          "navagraha"
+        ],
+        "pt": [
+          "brihaspati",
+          "dhyana",
+          "guru dos devas",
+          "meditação",
+          "navagraha"
+        ],
+        "id": [
+          "brihaspati",
+          "dhyana",
+          "guru dewa",
+          "meditasi",
+          "nawagraha"
+        ],
+        "th": [
+          "พฤหัสบดี",
+          "ธยานะ",
+          "ดาวพฤหัส",
+          "นวเคราะห์"
         ]
       },
       "audio": ""

@@ -3,29 +3,129 @@
   "id": "sangham_saranam_gacchami",
   "category": "buddha",
   "title": {
+    "en": "Sangham Saranam Gachchhami",
     "hi": "संघं शरणं गच्छामि",
-    "en": "Sangham Saranam Gachchhami"
+    "sa": "संघं शरणं गच्छामि",
+    "pa": "ਸੰਘੰ ਸ਼ਰਣੰ ਗੱਛਾਮਿ",
+    "gu": "સંઘં શરણં ગચ્છામિ",
+    "mr": "संघं शरणं गच्छामि",
+    "bn": "সংঘং শরণং গচ্ছামি",
+    "as": "সংঘং শৰণং গচ্ছামি",
+    "ta": "சங்கம் சரணம் கச்சாமி",
+    "te": "సంఘం శరణం గచ్ఛామి",
+    "kn": "ಸಂಘಂ ಶರಣಂ ಗಚ್ಛಾಮಿ",
+    "ml": "സംഘം ശരണം ഗച്ഛാമി",
+    "or": "ସଂଘଂ ଶରଣଂ ଗଚ୍ଛାମି",
+    "ne": "संघं शरणं गच्छामि",
+    "fr": "Sangham Saranam Gachchhami",
+    "de": "Sangham Saranam Gachchhami",
+    "es": "Sangham Saranam Gachchhami",
+    "pt": "Sangham Saranam Gachchhami",
+    "id": "Sangham Saranam Gachchhami",
+    "th": "สังฆัง สะระณัง คัจฉามิ"
   },
   "mantras": [
     {
       "id": "sangham_saranam_gacchami",
       "title": {
+        "en": "Sangham Saranam Gachchhami",
         "hi": "संघं शरणं गच्छामि",
-        "en": "Sangham Saranam Gachchhami"
+        "sa": "संघं शरणं गच्छामि",
+        "pa": "ਸੰਘੰ ਸ਼ਰਣੰ ਗੱਛਾਮਿ",
+        "gu": "સંઘં શરણં ગચ્છામિ",
+        "mr": "संघं शरणं गच्छामि",
+        "bn": "সংঘং শরণং গচ্ছামি",
+        "as": "সংঘং শৰণং গচ্ছামি",
+        "ta": "சங்கம் சரணம் கச்சாமி",
+        "te": "సంఘం శరణం గచ్ఛామి",
+        "kn": "ಸಂಘಂ ಶರಣಂ ಗಚ್ಛಾಮಿ",
+        "ml": "സംഘം ശരണം ഗച്ഛാമി",
+        "or": "ସଂଘଂ ଶରଣଂ ଗଚ୍ଛାମି",
+        "ne": "संघं शरणं गच्छामि",
+        "fr": "Sangham Saranam Gachchhami",
+        "de": "Sangham Saranam Gachchhami",
+        "es": "Sangham Saranam Gachchhami",
+        "pt": "Sangham Saranam Gachchhami",
+        "id": "Sangham Saranam Gachchhami",
+        "th": "สังฆัง สะระณัง คัจฉามิ"
       },
       "mantra": {
         "hi": "संघं शरणं गच्छामि॥",
-        "en": "Sangham Saranam Gachchhami."
+        "en": "Sangham Saranam Gachchhami.",
+        "sa": "संघं शरणं गच्छामि॥",
+        "pa": "ਸਂਘਂ ਸ਼ਰਣਂ ਗਚ੍ਛਾਮਿ॥",
+        "gu": "સંઘં શરણં ગચ્છામિ॥",
+        "mr": "संघं शरणं गच्छामि॥",
+        "bn": "সংঘং শরণং গচ্ছামি॥",
+        "as": "সংঘং শৰণং গচ্ছামি॥",
+        "ta": "ஸம்கம் ஶரணம் கச்சாமி..",
+        "te": "సంఘం శరణం గచ్ఛామి॥",
+        "kn": "ಸಂಘಂ ಶರಣಂ ಗಚ್ಛಾಮಿ॥",
+        "ml": "സംഘം ശരണം ഗച്ഛാമി॥",
+        "or": "ସଂଘଂ ଶରଣଂ ଗଚ୍ଛାମି॥",
+        "ne": "संघं शरणं गच्छामि॥",
+        "fr": "Sangham Saranam Gachchhami.",
+        "de": "Sangham Saranam Gachchhami.",
+        "es": "Sangham Saranam Gachchhami.",
+        "pt": "Sangham Saranam Gachchhami.",
+        "id": "Sangham Saranam Gachchhami.",
+        "th": "Sangham Saranam Gachchhami."
       },
       "description": {
+        "en": "The third of the Three Refuges, expressing the commitment to take refuge in the Sangha, the spiritual community of Buddhist practitioners.",
         "hi": "त्रिशरण का तृतीय सूत्र, जिसमें बुद्ध के अनुयायियों के आध्यात्मिक संघ की शरण ग्रहण करने की भावना व्यक्त की जाती है।",
-        "en": "The third of the Three Refuges, expressing the commitment to take refuge in the Sangha, the spiritual community of Buddhist practitioners."
+        "sa": "त्रिशरणस्य तृतीयं सूत्रम्, यस्मिन् बुद्धानुयायिनाम् आध्यात्मिकसंघस्य शरणं ग्रहणस्य भावना प्रकाश्यते।",
+        "pa": "ਤ੍ਰਿਸ਼ਰਣ ਦਾ ਤੀਜਾ ਸੂਤਰ, ਜਿਸ ਵਿੱਚ ਬੁੱਧ ਦੇ ਅਨੁਯਾਈਆਂ ਦੇ ਅਧਿਆਤਮਿਕ ਸੰਘ ਦੀ ਸ਼ਰਣ ਲੈਣ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।",
+        "gu": "ત્રિશરણનું તૃતીય સૂત્ર, જેમાં બુદ્ધના અનુયાયીઓના આધ્યાત્મિક સંઘનું શરણ ગ્રહણ કરવાની ભાવના વ્યક્ત થાય છે.",
+        "mr": "त्रिशरणाचे तिसरे सूत्र, ज्यामध्ये बुद्धांच्या अनुयायांच्या आध्यात्मिक संघाचा शरण स्वीकारण्याची भावना व्यक्त केली जाते.",
+        "bn": "ত্রিশরণের তৃতীয় সূত্র, যেখানে বুদ্ধের অনুসারীদের আধ্যাত্মিক সংঘের শরণ গ্রহণের ভাবনা প্রকাশ করা হয়।",
+        "as": "ত্ৰিশৰণৰ তৃতীয় সূত্ৰ, য’ত বুদ্ধৰ অনুগামীসকলৰ আধ্যাত্মিক সংঘৰ শৰণ লোৱাৰ ভাৱনা প্ৰকাশ কৰা হয়।",
+        "ta": "மும்மணிகளில் சரணடைவதன் மூன்றாவது வாசகம்; பௌத்த துறவற மற்றும் ஆன்மீகச் சமூகமான சங்கத்தில் சரணடையும் உறுதியை வெளிப்படுத்துகிறது.",
+        "te": "త్రిశరణంలోని మూడవ సూత్రం, ఇందులో బౌద్ధ సాధకుల ఆధ్యాత్మిక సంఘాన్ని శరణు వేడే భావం వ్యక్తమవుతుంది.",
+        "kn": "ತ್ರಿಶರಣದ ಮೂರನೆಯ ಸೂತ್ರ, ಇದರಲ್ಲಿ ಬೌದ್ಧ ಅನುಯಾಯಿಗಳ ಆಧ್ಯಾತ್ಮಿಕ ಸಂಘದ ಶರಣು ಪಡೆಯುವ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ത്രിശരണത്തിലെ മൂന്നാമത്തെ സൂത്രം; ബുദ്ധാനുയായികളുടെ ആത്മീയ സമൂഹമായ സംഘത്തിൽ ശരണം പ്രാപിക്കാനുള്ള ഭാവം ഇതിൽ പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ତ୍ରିଶରଣର ତୃତୀୟ ସୂତ୍ର, ଯେଉଁଥିରେ ବୁଦ୍ଧଙ୍କ ଅନୁଗାମୀମାନଙ୍କ ଆଧ୍ୟାତ୍ମିକ ସଂଘର ଶରଣ ଗ୍ରହଣ କରିବାର ଭାବନା ପ୍ରକାଶ କରାଯାଏ।",
+        "ne": "त्रिशरणको तृतीय सूत्र, जसमा बुद्धका अनुयायीहरूको आध्यात्मिक संघको शरण ग्रहण गर्ने भावना व्यक्त गरिन्छ।",
+        "fr": "Le troisième des Trois Refuges, exprimant l’engagement de prendre refuge dans le Sangha, la communauté spirituelle des pratiquants bouddhistes.",
+        "de": "Die dritte der Drei Zufluchten, die die Hingabe ausdrückt, Zuflucht zur Sangha, der spirituellen Gemeinschaft der buddhistischen Praktizierenden, zu nehmen.",
+        "es": "El tercero de los Tres Refugios, que expresa el compromiso de refugiarse en la Sangha, la comunidad espiritual de los practicantes budistas.",
+        "pt": "O terceiro dos Três Refúgios, expressando o compromisso de buscar refúgio na Sangha, a comunidade espiritual dos praticantes budistas.",
+        "id": "Yang ketiga dari Tiga Perlindungan, yang mengungkapkan tekad untuk berlindung kepada Sangha, komunitas spiritual para praktisi Buddhis.",
+        "th": "บทที่สามแห่งไตรสรณคมน์ แสดงถึงความตั้งมั่นในการขอถึงพระสงฆ์ ชุมชนผู้ปฏิบัติธรรมตามรอยพระพุทธองค์ เป็นที่พึ่ง"
       },
       "meaning": {
+        "en": "I take refuge in the Sangha.",
         "hi": "मैं संघ की शरण में जाता हूँ।",
-        "en": "I take refuge in the Sangha."
+        "sa": "अहं संघस्य शरणं गच्छामि।",
+        "pa": "ਮੈਂ ਸੰਘ ਦੀ ਸ਼ਰਣ ਵਿੱਚ ਜਾਂਦਾ ਹਾਂ।",
+        "gu": "હું સંઘના શરણમાં જાઉં છું.",
+        "mr": "मी संघाच्या शरण जातो.",
+        "bn": "আমি সংঘের শরণ গ্রহণ করি।",
+        "as": "মই সংঘৰ শৰণ লওঁ।",
+        "ta": "நான் சங்கத்தைச் சரணடைகிறேன்.",
+        "te": "నేను సంఘాన్ని శరణు వేడుతున్నాను.",
+        "kn": "ನಾನು ಸಂಘದ ಶರಣು ಹೋಗುತ್ತೇನೆ.",
+        "ml": "ഞാൻ സംഘത്തെ ശരണം പ്രാപിക്കുന്നു.",
+        "or": "ମୁଁ ସଂଘର ଶରଣରେ ଯାଉଛି।",
+        "ne": "म संघको शरणमा जान्छु।",
+        "fr": "Je prends refuge dans le Sangha.",
+        "de": "Ich nehme Zuflucht zur Sangha.",
+        "es": "Tomo refugio en la Sangha.",
+        "pt": "Eu busco refúgio na Sangha.",
+        "id": "Aku berlindung kepada Sangha.",
+        "th": "ข้าพเจ้าขอถึงซึ่งพระสงฆ์เป็นที่พึ่ง"
       },
       "keywords": {
+        "en": [
+          "sangham saranam gachchhami",
+          "refuge in sangha",
+          "buddhist sangha",
+          "noble sangha",
+          "sangha mantra",
+          "three refuges",
+          "buddhist mantra",
+          "buddhism"
+        ],
         "hi": [
           "संघं शरणं गच्छामि",
           "संघ की शरण",
@@ -36,15 +136,131 @@
           "बौद्ध मंत्र",
           "बौद्ध धर्म"
         ],
-        "en": [
+        "sa": [
+          "संघं शरणं गच्छामि",
+          "संघशरणम्",
+          "बौद्धसंघः",
+          "त्रिशरणम्",
+          "बौद्धमन्त्रः"
+        ],
+        "pa": [
+          "ਸੰਘੰ ਸ਼ਰਣੰ ਗੱਛਾਮਿ",
+          "ਸੰਘ ਦੀ ਸ਼ਰਣ",
+          "ਬੁੱਧ ਸੰਘ",
+          "ਤ੍ਰਿਸ਼ਰਣ",
+          "ਬੁੱਧ ਧਰਮ"
+        ],
+        "gu": [
+          "સંઘં શરણં ગચ્છામિ",
+          "સંઘનું શરણ",
+          "બૌદ્ધ સંઘ",
+          "ત્રિશરણ",
+          "બૌદ્ધ ધર્મ"
+        ],
+        "mr": [
+          "संघं शरणं गच्छामि",
+          "संघ शरण",
+          "बौद्ध संघ",
+          "त्रिशरण",
+          "बौद्ध धर्म"
+        ],
+        "bn": [
+          "সংঘং শরণং গচ্ছামি",
+          "সংঘের শরণ",
+          "বৌদ্ধ সংঘ",
+          "ত্রিশরণ",
+          "বৌদ্ধ ধর্ম"
+        ],
+        "as": [
+          "সংঘং শৰণং গচ্ছামি",
+          "সংঘৰ শৰণ",
+          "বৌদ্ধ সংঘ",
+          "ত্ৰিশৰণ",
+          "বৌদ্ধ ধৰ্ম"
+        ],
+        "ta": [
+          "சங்கம் சரணம் கச்சாமி",
+          "சங்க சரணம்",
+          "பௌத்த சங்கம்",
+          "மும்மணிகள்",
+          "பௌத்தம்"
+        ],
+        "te": [
+          "సంఘం శరణం గచ్ఛామి",
+          "సంఘ శరణు",
+          "బౌద్ధ సంఘం",
+          "త్రిశరణం",
+          "బౌద్ధ మతం"
+        ],
+        "kn": [
+          "ಸಂಘಂ ಶರಣಂ ಗಚ್ಛಾಮಿ",
+          "ಸಂಘದ ಶರಣು",
+          "ಬೌದ್ಧ ಸಂಘ",
+          "ತ್ರಿಶರಣ",
+          "ಬೌದ್ಧ ಧರ್ಮ"
+        ],
+        "ml": [
+          "സംഘം ശരണം ഗച്ഛാമി",
+          "സംഘ ശരണം",
+          "ബുദ്ധ സംഘം",
+          "ത്രിശരണം",
+          "ബുദ്ധമതം"
+        ],
+        "or": [
+          "ସଂଘଂ ଶରଣଂ ଗଚ୍ଛାମି",
+          "ସଂଘର ଶରଣ",
+          "ବୌଦ୍ଧ ସଂଘ",
+          "ତ୍ରିଶରଣ",
+          "ବୌଦ୍ଧ ଧର୍ମ"
+        ],
+        "ne": [
+          "संघं शरणं गच्छामि",
+          "संघको शरण",
+          "बौद्ध संघ",
+          "त्रिशरण",
+          "बौद्ध धर्म"
+        ],
+        "fr": [
           "sangham saranam gachchhami",
-          "refuge in sangha",
-          "buddhist sangha",
-          "noble sangha",
-          "sangha mantra",
-          "three refuges",
-          "buddhist mantra",
-          "buddhism"
+          "refuge dans le sangha",
+          "sangha bouddhiste",
+          "trois refuges",
+          "bouddhisme"
+        ],
+        "de": [
+          "sangham saranam gachchhami",
+          "zuflucht zur sangha",
+          "buddhistische sangha",
+          "drei zufluchten",
+          "buddhismus"
+        ],
+        "es": [
+          "sangham saranam gachchhami",
+          "refugio en la sangha",
+          "sangha budista",
+          "tres refugios",
+          "budismo"
+        ],
+        "pt": [
+          "sangham saranam gachchhami",
+          "refúgio na sangha",
+          "sangha budista",
+          "três refúgios",
+          "budismo"
+        ],
+        "id": [
+          "sangham saranam gachchhami",
+          "berlindung pada sangha",
+          "sangha buddhis",
+          "tiga perlindungan",
+          "buddhisme"
+        ],
+        "th": [
+          "สังฆัง สะระณัง คัจฉามิ",
+          "ไตรสรณคมน์",
+          "พระสงฆ์",
+          "บทสวดพุทธ",
+          "พระพุทธศาสนา"
         ]
       },
       "audio": ""

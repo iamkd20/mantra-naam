@@ -4,26 +4,116 @@
   "category": "shiva_parvati",
   "title": {
     "hi": "गिरिजा शंकर मंत्र",
-    "en": "Girija Shankar Mantra"
+    "en": "Girija Shankar Mantra",
+    "sa": "गिरिजाशङ्करमन्त्रः",
+    "pa": "ਗਿਰਿਜਾ ਸ਼ੰਕਰ ਮੰਤਰ",
+    "gu": "ગિરિજા શંકર મંત્ર",
+    "mr": "गिरिजा शंकर मंत्र",
+    "bn": "গিরিজা শঙ্কর মন্ত্র",
+    "as": "গিৰিজা শংকৰ মন্ত্ৰ",
+    "ta": "கிரிஜா சங்கர மந்திரம்",
+    "te": "గిరిజా శంకర మంత్రం",
+    "kn": "ಗಿರಿಜಾ ಶಂಕರ ಮಂತ್ರ",
+    "ml": "ഗിരിജാ ശങ്കര മന്ത്രം",
+    "or": "ଗିରିଜା ଶଙ୍କର ମନ୍ତ୍ର",
+    "ne": "गिरिजा शङ्कर मन्त्र",
+    "fr": "Mantra Girija Shankar",
+    "de": "Girija Shankar Mantra",
+    "es": "Mantra Girija Shankar",
+    "pt": "Mantra Girija Shankar",
+    "id": "Mantra Girija Shankar",
+    "th": "คิริชา ศังกร มันตรา"
   },
   "mantras": [
     {
       "id": "giri_nandini_shiva_parvati",
       "title": {
         "hi": "गिरिजा शंकर मंत्र",
-        "en": "Girija Shankar Mantra"
+        "en": "Girija Shankar Mantra",
+        "sa": "गिरिजाशङ्करमन्त्रः",
+        "pa": "ਗਿਰਿਜਾ ਸ਼ੰਕਰ ਮੰਤਰ",
+        "gu": "ગિરિજા શંકર મંત્ર",
+        "mr": "गिरिजा शंकर मंत्र",
+        "bn": "গিরিজা শঙ্কর মন্ত্র",
+        "as": "গিৰিজা শংকৰ মন্ত্ৰ",
+        "ta": "கிரிஜா சங்கர மந்திரம்",
+        "te": "గిరిజా శంకర మంత్రం",
+        "kn": "ಗಿರಿಜಾ ಶಂಕರ ಮಂತ್ರ",
+        "ml": "ഗിരിജാ ശങ്കര മന്ത്രം",
+        "or": "ଗିରିଜା ଶଙ୍କର ମନ୍ତ୍ର",
+        "ne": "गिरिजा शङ्कर मन्त्र",
+        "fr": "Mantra Girija Shankar",
+        "de": "Girija Shankar Mantra",
+        "es": "Mantra Girija Shankar",
+        "pt": "Mantra Girija Shankar",
+        "id": "Mantra Girija Shankar",
+        "th": "คิริชา ศังกร มันตรา"
       },
       "mantra": {
         "hi": "ॐ गिरिजापतये नमः ॥",
-        "en": "Om Girijapataye Namah."
+        "en": "Om Girijapataye Namah.",
+        "sa": "ॐ गिरिजापतये नमः ॥",
+        "pa": "ॐ ਗਿਰਿਜਾਪਤਯੇ ਨਮਹ ॥",
+        "gu": "ૐ ગિરિજાપતયે નમઃ ॥",
+        "mr": "ॐ गिरिजापतये नमः ॥",
+        "bn": "ॐ গিরিজাপতযে নমঃ ॥",
+        "as": "ॐ গিৰিজাপতযে নমঃ ॥",
+        "ta": "ஓம் கிரிஜாபதயே நமஃ ..",
+        "te": "ఓం గిరిజాపతయే నమః ॥",
+        "kn": "ಓಂ ಗಿರಿಜಾಪತಯೇ ನಮಃ ॥",
+        "ml": "ഓം ഗിരിജാപതയേ നമഃ ॥",
+        "or": "ଓଁ ଗିରିଜାପତଯେ ନମଃ ॥",
+        "ne": "ॐ गिरिजापतये नमः ॥",
+        "fr": "Om Girijapataye Namah.",
+        "de": "Om Girijapataye Namah.",
+        "es": "Om Girijapataye Namah.",
+        "pt": "Om Girijapataye Namah.",
+        "id": "Om Girijapataye Namah.",
+        "th": "Om Girijapataye Namah."
       },
       "description": {
         "hi": "यह मंत्र भगवान शिव को गिरिजा, अर्थात् देवी पार्वती, के पति और दिव्य सहचर के रूप में स्मरण करता है।",
-        "en": "This mantra remembers Lord Shiva as Girijapati, the divine consort of Girija, another name of Goddess Parvati."
+        "en": "This mantra remembers Lord Shiva as Girijapati, the divine consort of Girija, another name of Goddess Parvati.",
+        "sa": "अयं मन्त्रः भगवन्तं शिवं गिरिजायाः अर्थात् देव्याः पार्वत्याः पतिं दिव्यसहचरं च रूपेण स्मरति।",
+        "pa": "ਇਹ ਮੰਤਰ ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਗਿਰਿਜਾ, ਅਰਥਾਤ ਦੇਵੀ ਪਾਰਵਤੀ ਦੇ ਪਤੀ ਅਤੇ ਦਿਵਿਆ ਸਾਥੀ ਦੇ ਰੂਪ ਵਿੱਚ ਯਾਦ ਕਰਦਾ ਹੈ।",
+        "gu": "આ મંત્ર ભગવાન શિવને ગિરિજા, એટલે કે દેવી પાર્વતીના પતિ અને દિવ્ય સહચર તરીકે સ્મરણ કરે છે.",
+        "mr": "हा मंत्र भगवान शिवाला गिरिजा, म्हणजेच देवी पार्वतीचे पती आणि दिव्य सहचर म्हणून स्मरण करतो.",
+        "bn": "এই মন্ত্র ভগবান শিবকে গিরিজা অর্থাৎ দেবী পার্বতীর পতি ও দিব্য সহচর রূপে স্মরণ করে।",
+        "as": "এই মন্ত্ৰই ভগৱান শিৱক গিৰিজা অৰ্থাৎ দেৱী পাৰ্বতীৰ পতি আৰু দিব্য সহচৰ ৰূপে স্মৰণ কৰে।",
+        "ta": "அன்னை பார்வதியின் மற்றொரு பெயரான கிரிஜாவின் தெய்வீக மணாளனாக (கிரிஜாபதி) சிவபெருமானை நினைவுகூரும் மந்திரம்.",
+        "te": "పార్వతీ దేవికి మరొక పేరైన గిరిజ యొక్క దివ్య పతి (గిరిజాపతి)గా పరమశివుడిని స్మరించే మంత్రం.",
+        "kn": "ದೇವಿ ಪಾರ್ವತಿಯ ಮತ್ತೊಂದು ಹೆಸರಾದ ಗಿರಿಜೆಯ ದಿವ್ಯ ಪತಿ (ಗಿರಿಜಾಪತಿ)ಯಾಗಿ ಭಗವಾನ್ ಶಿವನನ್ನು ಸ್ಮರಿಸುವ ಮಂತ್ರ.",
+        "ml": "പാർവ്വതീദേവിയുടെ മറ്റൊരു നാമമായ ഗിരിജയുടെ ദിവ്യപതിയായി (ഗിരിജാപതി) പരമശിവനെ സ്മരിക്കുന്ന മന്ത്രം.",
+        "or": "ଏହି ମନ୍ତ୍ର ଭଗବାନ ଶିବଙ୍କୁ ଗିରିଜା ଅର୍ଥାତ୍ ଦେବୀ ପାର୍ବତୀଙ୍କ ପତି ଏବଂ ଦିବ୍ୟ ସହଚର ଭାବେ ସ୍ମରଣ କରେ।",
+        "ne": "यो मन्त्र भगवान् शिवलाई गिरिजा अर्थात् देवी पार्वतीको पति र दिव्य सहचरका रूपमा स्मरण गर्दछ।",
+        "fr": "Ce mantra évoque le Seigneur Shiva en tant que Girijapati, le divin époux de Girija, un autre nom de la Déesse Parvati.",
+        "de": "Dieses Mantra gedenkt Gott Shiva als Girijapati, dem göttlichen Gemahl von Girija, einem weiteren Namen der Göttin Parvati.",
+        "es": "Este mantra recuerda al Señor Shiva como Girijapati, el divino consorte de Girija, otro nombre de la Diosa Parvati.",
+        "pt": "Este mantra recorda o Senhor Shiva como Girijapati, o divino consorte de Girija, outro nome da Deusa Parvati.",
+        "id": "Mantra ini mengenang Dewa Siwa sebagai Girijapati, pendamping ilahi Dewi Girija, nama lain dari Dewi Parvati.",
+        "th": "มนตรานี้ระลึกถึงพระศิวะในพระนามคิริชาปติ พระสวามีอันศักดิ์สิทธิ์แห่งพระแม่คิริชา (อีกพระนามหนึ่งของพระแม่ปารวตี)"
       },
       "meaning": {
         "hi": "मैं भगवान शिव को प्रणाम करता हूँ, जो देवी गिरिजा के पति हैं।",
-        "en": "I bow to Lord Shiva, who is the consort of Goddess Girija."
+        "en": "I bow to Lord Shiva, who is the consort of Goddess Girija.",
+        "sa": "देव्याः गिरिजायाः पतिं भगवन्तं शिवं प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ, ਜੋ ਦੇਵੀ ਗਿਰਿਜਾ ਦੇ ਪਤੀ ਹਨ।",
+        "gu": "હું ભગવાન શિવને પ્રણામ કરું છું, જે દેવી ગિરિજાના પતિ છે.",
+        "mr": "देवी गिरिजेचे पती असलेल्या भगवान शिवाला मी प्रणाम करतो.",
+        "bn": "দেবী গিরিজার পতি ভগবান শিবকে আমি প্রণাম করি।",
+        "as": "দেৱী গিৰিজাৰ পতি ভগৱান শিৱক মই প্ৰণাম জনাওঁ।",
+        "ta": "அன்னை கிரிஜாவின் மணாளனான சிவபெருமானை வணங்குகிறேன்.",
+        "te": "గిరిజా దేవి పతి అయిన పరమశివునికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ದೇವಿ ಗಿರಿಜೆಯ ಪತಿಯಾದ ಭಗವಾನ್ ಶಿವನಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഗിരിജാദേവിയുടെ പതിയായ പരമശിവനെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ଦେବୀ ଗିରିଜାଙ୍କ ପତି ଭଗବାନ ଶିବଙ୍କୁ ମୁଁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म देवी गिरिजाका पति भगवान् शिवलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Shiva, l'époux de la Déesse Girija.",
+        "de": "Ich verneige mich vor Gott Shiva, dem Gemahl der Göttin Girija.",
+        "es": "Me inclino ante el Señor Shiva, el consorte de la Diosa Girija.",
+        "pt": "Eu me inclino diante do Senhor Shiva, o consorte da Deusa Girija.",
+        "id": "Aku bersujud kepada Dewa Siwa, suami Dewi Girija.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระศิวะ พระสวามีแห่งพระแม่คิริชา"
       },
       "keywords": {
         "hi": [
@@ -65,6 +155,126 @@
           "shiva parbati",
           "om namah shivay",
           "har har mahadev"
+        ],
+        "sa": [
+          "गिरिजाशङ्करमन्त्रः",
+          "ॐ गिरिजापतये नमः",
+          "गिरिजापतिः",
+          "पार्वतीपतिः",
+          "शिवपार्वती"
+        ],
+        "pa": [
+          "ਗਿਰਿਜਾ ਸ਼ੰਕਰ ਮੰਤਰ",
+          "ਓਮ ਗਿਰਿਜਾਪਤਯੇ ਨਮਹ",
+          "ਗਿਰਿਜਾਪਤੀ",
+          "ਪਾਰਵਤੀਪਤੀ",
+          "ਸ਼ਿਵ ਪਾਰਵਤੀ"
+        ],
+        "gu": [
+          "ગિરિજા શંકર મંત્ર",
+          "ૐ ગિરિજાપતયે નમઃ",
+          "ગિરિજાપતિ",
+          "પાર્વતીપતિ",
+          "શિવ પાર્વતી"
+        ],
+        "mr": [
+          "गिरिजा शंकर मंत्र",
+          "ॐ गिरिजापतये नमः",
+          "गिरिजापती",
+          "पार्वतीपती",
+          "शिव पार्वती"
+        ],
+        "bn": [
+          "গিরিজা শঙ্কর মন্ত্র",
+          "ওঁ গিরিজাপতয়ে নমঃ",
+          "গিরিজাপতি",
+          "পার্বতীপতি",
+          "শিব পার্বতী"
+        ],
+        "as": [
+          "গিৰিজা শংকৰ মন্ত্ৰ",
+          "ওঁ গিৰিজাপতয়ে নমঃ",
+          "গিৰিজাপতি",
+          "পাৰ্বতীপতি",
+          "শিৱ পাৰ্বতী"
+        ],
+        "ta": [
+          "கிரிஜா சங்கர மந்திரம்",
+          "கிரிஜாபதி",
+          "பார்வதிபதி",
+          "சிவன் பார்வதி"
+        ],
+        "te": [
+          "గిరిజా శంకర మంత్రం",
+          "గిరిజాపతి",
+          "పార్వతీపతి",
+          "శివ పార్వతి"
+        ],
+        "kn": [
+          "ಗಿರಿಜಾ ಶಂಕರ ಮಂತ್ರ",
+          "ಗಿರಿಜಾಪತಿ",
+          "ಪಾರ್ವತೀಪತಿ",
+          "ಶಿವ ಪಾರ್ವತಿ"
+        ],
+        "ml": [
+          "ഗിരിജാ ശങ്കര മന്ത്രം",
+          "ഗിരിജാപതി",
+          "പാർവ്വതീപതി",
+          "ശിവ പാർവ്വതി"
+        ],
+        "or": [
+          "ଗିରିଜା ଶଙ୍କର ମନ୍ତ୍ର",
+          "ଗିରିଜାପତି",
+          "ପାର୍ବତୀପତି",
+          "ଶିବ ପାର୍ବତୀ"
+        ],
+        "ne": [
+          "गिरिजा शङ्कर मन्त्र",
+          "ॐ गिरिजापतये नमः",
+          "गिरिजापति",
+          "पार्वतीपति",
+          "शिव पार्वती"
+        ],
+        "fr": [
+          "girija shankar mantra",
+          "om girijapataye namah",
+          "girijapati",
+          "époux de parvati",
+          "shiva parvati"
+        ],
+        "de": [
+          "girija shankar mantra",
+          "om girijapataye namah",
+          "girijapati",
+          "parvati pati",
+          "shiva parvati"
+        ],
+        "es": [
+          "girija shankar mantra",
+          "om girijapataye namah",
+          "girijapati",
+          "parvati pati",
+          "shiva parvati"
+        ],
+        "pt": [
+          "girija shankar mantra",
+          "om girijapataye namah",
+          "girijapati",
+          "parvati pati",
+          "shiva parvati"
+        ],
+        "id": [
+          "girija shankar mantra",
+          "om girijapataye namah",
+          "girijapati",
+          "parvati pati",
+          "siwa parvati"
+        ],
+        "th": [
+          "คิริชา ศังกร มันตรา",
+          "โอม คิริชาปะตะเย นะมะห์",
+          "คิริชาปติ",
+          "พระศิวะ พระแม่ปารวตี"
         ]
       },
       "audio": "giri_nandini_shiva_parvati.mp3"

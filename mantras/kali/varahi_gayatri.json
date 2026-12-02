@@ -4,26 +4,116 @@
   "category": "kali",
   "title": {
     "hi": "वाराही गायत्री",
-    "en": "Varahi Gayatri"
+    "en": "Varahi Gayatri",
+    "sa": "वाराही गायत्री",
+    "pa": "ਵਾਰਾਹੀ ਗਾਇਤਰੀ",
+    "gu": "વારાહી ગાયત્રી",
+    "mr": "वाराही गायत्री",
+    "bn": "বারাহী গায়ত্রী",
+    "as": "বাৰাহী গায়ত্ৰী",
+    "ta": "வாராஹி காயத்ரி",
+    "te": "వారాహీ గాయత్రి",
+    "kn": "ವಾರಾಹೀ ಗಾಯತ್ರಿ",
+    "ml": "വാരാഹീ ഗായത്രി",
+    "or": "ବାରାହୀ ଗାୟତ୍ରୀ",
+    "ne": "वाराही गायत्री",
+    "fr": "Gayatri de Varahi",
+    "de": "Varahi-Gayatri",
+    "es": "Gayatri de Varahi",
+    "pt": "Gayatri de Varahi",
+    "id": "Gayatri Varahi",
+    "th": "คายตรีพระแม่วาราหี (Varahi Gayatri)"
   },
   "mantras": [
     {
       "id": "varahi_gayatri",
       "title": {
         "hi": "वाराही गायत्री",
-        "en": "Varahi Gayatri"
+        "en": "Varahi Gayatri",
+        "sa": "वाराही गायत्री",
+        "pa": "ਵਾਰਾਹੀ ਗਾਇਤਰੀ",
+        "gu": "વારાહી ગાયત્રી",
+        "mr": "वाराही गायत्री",
+        "bn": "বারাহী গায়ত্রী",
+        "as": "বাৰাহী গায়ত্ৰী",
+        "ta": "வாராஹி காயத்ரி",
+        "te": "వారాహీ గాయత్రి",
+        "kn": "ವಾರಾಹೀ ಗಾಯತ್ರಿ",
+        "ml": "വാരാഹീ ഗായത്രി",
+        "or": "ବାରାହୀ ଗାୟତ୍ରୀ",
+        "ne": "वाराही गायत्री",
+        "fr": "Gayatri de Varahi",
+        "de": "Varahi-Gayatri",
+        "es": "Gayatri de Varahi",
+        "pt": "Gayatri de Varahi",
+        "id": "Gayatri Varahi",
+        "th": "คายตรีพระแม่วาราหี (Varahi Gayatri)"
       },
       "mantra": {
         "hi": "ॐ वाराहमुख्यै विद्महे दण्डनायिकायै धीमहि। तन्नो वाराही प्रचोदयात्॥",
-        "en": "Om Vārāhamukhyai Vidmahe Daṇḍanāyikāyai Dhīmahi Tanno Vārāhī Pracodayāt"
+        "en": "Om Vārāhamukhyai Vidmahe Daṇḍanāyikāyai Dhīmahi Tanno Vārāhī Pracodayāt",
+        "sa": "ॐ वाराहमुख्यै विद्महे दण्डनायिकायै धीमहि। तन्नो वाराही प्रचोदयात्॥",
+        "pa": "ॐ ਵਾਰਾਹਮੁਖ੍ਯੈ ਵਿਦ੍ਮਹੇ ਦਣ੍ਡਨਾਯਿਕਾਯੈ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਵਾਰਾਹੀ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ વારાહમુખ્યૈ વિદ્મહે દણ્ડનાયિકાયૈ ધીમહિ। તન્નો વારાહી પ્રચોદયાત્॥",
+        "mr": "ॐ वाराहमुख्यै विद्महे दण्डनायिकायै धीमहि। तन्नो वाराही प्रचोदयात्॥",
+        "bn": "ॐ বারাহমুখ্যৈ বিদ্মহে দণ্ডনাযিকাযৈ ধীমহি। তন্নো বারাহী প্রচোদযাত্॥",
+        "as": "ॐ ৱাৰাহমুখ্যৈ ৱিদ্মহে দণ্ডনাযিকাযৈ ধীমহি। তন্নো ৱাৰাহী প্ৰচোদযাত্॥",
+        "ta": "ஓம் வாராஹமுக்யை வித்மஹே தண்டநாயிகாயை தீமஹி. தந்நோ வாராஹீ ப்ரசோதயாத்..",
+        "te": "ఓం వారాహముఖ్యై విద్మహే దణ్డనాయికాయై ధీమహి। తన్నో వారాహీ ప్రచోదయాత్॥",
+        "kn": "ಓಂ ವಾರಾಹಮುಖ್ಯೈ ವಿದ್ಮಹೇ ದಣ್ಡನಾಯಿಕಾಯೈ ಧೀಮಹಿ। ತನ್ನೋ ವಾರಾಹೀ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം വാരാഹമുഖ്യൈ വിദ്മഹേ ദണ്ഡനായികായൈ ധീമഹി। തന്നോ വാരാഹീ പ്രചോദയാത്॥",
+        "or": "ଓଁ ବାରାହମୁଖ୍ଯୈ ବିଦ୍ମହେ ଦଣ୍ଡନାଯିକାଯୈ ଧୀମହି। ତନ୍ନୋ ବାରାହୀ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ वाराहमुख्यै विद्महे दण्डनायिकायै धीमहि। तन्नो वाराही प्रचोदयात्॥",
+        "fr": "Om Vārāhamukhyai Vidmahe Daṇḍanāyikāyai Dhīmahi Tanno Vārāhī Pracodayāt",
+        "de": "Om Vārāhamukhyai Vidmahe Daṇḍanāyikāyai Dhīmahi Tanno Vārāhī Pracodayāt",
+        "es": "Om Vārāhamukhyai Vidmahe Daṇḍanāyikāyai Dhīmahi Tanno Vārāhī Pracodayāt",
+        "pt": "Om Vārāhamukhyai Vidmahe Daṇḍanāyikāyai Dhīmahi Tanno Vārāhī Pracodayāt",
+        "id": "Om Vārāhamukhyai Vidmahe Daṇḍanāyikāyai Dhīmahi Tanno Vārāhī Pracodayāt",
+        "th": "Om Vārāhamukhyai Vidmahe Daṇḍanāyikāyai Dhīmahi Tanno Vārāhī Pracodayāt"
       },
       "description": {
         "hi": "देवी वाराही का गायत्री मंत्र।",
-        "en": "The Gayatri mantra of Goddess Varahi."
+        "en": "The Gayatri mantra of Goddess Varahi.",
+        "sa": "देव्याः वाराह्याः गायत्रीमन्त्रः।",
+        "pa": "ਦੇਵੀ ਵਾਰਾਹੀ ਦਾ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "દેવી વારાહીનો ગાયત્રી મંત્ર.",
+        "mr": "देवी वाराहीचा गायत्री मंत्र.",
+        "bn": "দেবী বারাহীর গায়ত্রী মন্ত্র।",
+        "as": "দেৱী বাৰাহীৰ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "வாராஹி தேவியின் காயத்ரி மந்திரம்.",
+        "te": "వారాహీ దేవి యొక్క గాయత్రీ మంత్రం.",
+        "kn": "ವಾರಾಹೀ ದೇವಿಯ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "വാരാഹീ ദേവിയുടെ ഗായത്രി മന്ത്രം.",
+        "or": "ଦେବୀ ବାରାହୀଙ୍କ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "देवी वाराहीको गायत्री मन्त्र।",
+        "fr": "Le mantra Gayatri de la Déesse Varahi.",
+        "de": "Das Gayatri-Mantra der Göttin Varahi.",
+        "es": "El mantra Gayatri de la Diosa Varahi.",
+        "pt": "O mantra Gayatri da Deusa Varahi.",
+        "id": "Mantra Gayatri Dewi Varahi.",
+        "th": "มนต์คายตรีแห่งพระแม่วาราหี"
       },
       "meaning": {
         "hi": "हम देवी वाराही का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon Goddess Varahi. May She enlighten our intellect."
+        "en": "We meditate upon Goddess Varahi. May She enlighten our intellect.",
+        "sa": "वयं देवीं वाराहीं ध्यायामहे। सा नो बुद्धिं प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਦੇਵੀ ਵਾਰਾਹੀ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰਕਾਸ਼ਮਾਨ ਕਰਨ।",
+        "gu": "અમે દેવી વારાહીનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "आम्ही देवी वाराहीचे ध्यान करतो. त्या आमच्या बुद्धीला प्रकाशित करोत.",
+        "bn": "আমরা দেবী বারাহীর ধ্যান করি। তিনি আমাদের বুদ্ধিকে আলোকিত করুন।",
+        "as": "আমি দেৱী বাৰাহীৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক আলোকিত কৰক।",
+        "ta": "நாம் வாராஹி தேவியை தியானிக்கிறோம். அவர் நம் அறிவை ஒளிரச் செய்வாராக.",
+        "te": "మేము వారాహీ దేవిని ధ్యానిస్తున్నాము. ఆమె మా బుద్ధిని ప్రకాశింపజేయుగాక.",
+        "kn": "ನಾವು ವಾರಾಹೀ ದೇವಿಯನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಆಕೆ ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಬೆಳಗಿಸಲಿ.",
+        "ml": "ഞങ്ങൾ വാരാഹീ ദേവിയെ ധ്യാനിക്കുന്നു. അവിടുന്ന് ഞങ്ങളുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ଦେବୀ ବାରାହୀଙ୍କୁ ଧ୍ୟାନ କରୁଛୁ। ସେ ଆମର ବୁଦ୍ଧିକୁ ଆଲୋକିତ କରନ୍ତୁ।",
+        "ne": "हामी देवी वाराहीको ध्यान गर्दछौं। उहाँले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous méditons sur la Déesse Varahi. Puisse-t-Elle illuminer notre intellect.",
+        "de": "Wir meditieren über die Göttin Varahi. Möge Sie unseren Intellekt erleuchten.",
+        "es": "Meditamos en la Diosa Varahi. Que Ella ilumine nuestro intelecto.",
+        "pt": "Meditamos na Deusa Varahi. Que Ela ilumine nosso intelecto.",
+        "id": "Kami bermeditasi kepada Dewi Varahi. Semoga Beliau menerangi akal budi kami.",
+        "th": "เราทั้งหลายน้อมจิตทำสมาธิต่อพระแม่วาราหี ขอพระองค์ทรงประทานแสงสว่างแห่งปัญญาแก่เรา"
       },
       "keywords": {
         "hi": [
@@ -37,6 +127,96 @@
           "varahi gayatri",
           "om krim kalyai",
           "om kreem kali"
+        ],
+        "sa": [
+          "वाराही गायत्री",
+          "मन्त्रः",
+          "काली"
+        ],
+        "pa": [
+          "ਵਾਰਾਹੀ ਗਾਇਤਰੀ",
+          "ਮੰਤਰ",
+          "ਕਾਲੀ"
+        ],
+        "gu": [
+          "વારાહી ગાયત્રી",
+          "મંત્ર",
+          "કાલી"
+        ],
+        "mr": [
+          "वाराही गायत्री",
+          "मंत्र",
+          "काली"
+        ],
+        "bn": [
+          "বারাহী গায়ত্রী",
+          "মন্ত্র",
+          "কালী"
+        ],
+        "as": [
+          "বাৰাহী গায়ত্ৰী",
+          "মন্ত্ৰ",
+          "কালী"
+        ],
+        "ta": [
+          "வாராஹி காயத்ரி",
+          "மந்திரம்",
+          "காளி"
+        ],
+        "te": [
+          "వారాహీ గాయత్రి",
+          "మంత్రం",
+          "కాళి"
+        ],
+        "kn": [
+          "ವಾರಾಹೀ ಗಾಯತ್ರಿ",
+          "ಮಂತ್ರ",
+          "ಕಾಳಿ"
+        ],
+        "ml": [
+          "വാരാഹീ ഗായത്രി",
+          "മന്ത്രം",
+          "കാളി"
+        ],
+        "or": [
+          "ବାରାହୀ ଗାୟତ୍ରୀ",
+          "ମନ୍ତ୍ର",
+          "କାଳୀ"
+        ],
+        "ne": [
+          "वाराही गायत्री",
+          "मन्त्र",
+          "काली"
+        ],
+        "fr": [
+          "varahi gayatri",
+          "varahi",
+          "kali"
+        ],
+        "de": [
+          "varahi gayatri",
+          "varahi",
+          "kali"
+        ],
+        "es": [
+          "varahi gayatri",
+          "varahi",
+          "kali"
+        ],
+        "pt": [
+          "varahi gayatri",
+          "varahi",
+          "kali"
+        ],
+        "id": [
+          "varahi gayatri",
+          "varahi",
+          "kali"
+        ],
+        "th": [
+          "วาราหีคายตรี",
+          "พระแม่วาราหี",
+          "กาลี"
         ]
       },
       "audio": ""

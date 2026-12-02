@@ -4,26 +4,116 @@
   "category": "kali",
   "title": {
     "hi": "काली गायत्री",
-    "en": "Kali Gayatri"
+    "en": "Kali Gayatri",
+    "sa": "काली गायत्री",
+    "pa": "ਕਾਲੀ ਗਾਇਤਰੀ",
+    "gu": "કાલી ગાયત્રી",
+    "mr": "काली गायत्री",
+    "bn": "কালী গায়ত্রী",
+    "as": "কালী গায়ত্ৰী",
+    "ta": "காளி காயத்ரி",
+    "te": "కాళీ గాయత్రి",
+    "kn": "ಕಾಳೀ ಗಾಯತ್ರಿ",
+    "ml": "കാളീ ഗായത്രി",
+    "or": "କାଳୀ ଗାୟତ୍ରୀ",
+    "ne": "काली गायत्री",
+    "fr": "Gayatri de Kali",
+    "de": "Kali-Gayatri",
+    "es": "Gayatri de Kali",
+    "pt": "Gayatri de Kali",
+    "id": "Gayatri Kali",
+    "th": "คายตรีพระแม่กาลี (Kali Gayatri)"
   },
   "mantras": [
     {
       "id": "kali_gayatri",
       "title": {
         "hi": "काली गायत्री",
-        "en": "Kali Gayatri"
+        "en": "Kali Gayatri",
+        "sa": "काली गायत्री",
+        "pa": "ਕਾਲੀ ਗਾਇਤਰੀ",
+        "gu": "કાલી ગાયત્રી",
+        "mr": "काली गायत्री",
+        "bn": "কালী গায়ত্রী",
+        "as": "কালী গায়ত্ৰী",
+        "ta": "காளி காயத்ரி",
+        "te": "కాళీ గాయత్రి",
+        "kn": "ಕಾಳೀ ಗಾಯತ್ರಿ",
+        "ml": "കാളീ ഗായത്രി",
+        "or": "କାଳୀ ଗାୟତ୍ରୀ",
+        "ne": "काली गायत्री",
+        "fr": "Gayatri de Kali",
+        "de": "Kali-Gayatri",
+        "es": "Gayatri de Kali",
+        "pt": "Gayatri de Kali",
+        "id": "Gayatri Kali",
+        "th": "คายตรีพระแม่กาลี (Kali Gayatri)"
       },
       "mantra": {
         "hi": "ॐ कालिकायै विद्महे श्मशानवासिन्यै धीमहि। तन्नो घोरा प्रचोदयात्॥",
-        "en": "Om Kālikāyai Vidmahe Śmaśānavāsinyai Dhīmahi Tanno Ghorā Pracodayāt"
+        "en": "Om Kālikāyai Vidmahe Śmaśānavāsinyai Dhīmahi Tanno Ghorā Pracodayāt",
+        "sa": "ॐ कालिकायै विद्महे श्मशानवासिन्यै धीमहि। तन्नो घोरा प्रचोदयात्॥",
+        "pa": "ॐ ਕਾਲਿਕਾਯੈ ਵਿਦ੍ਮਹੇ ਸ਼੍ਮਸ਼ਾਨਵਾਸਿਨ੍ਯੈ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਘੋਰਾ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ કાલિકાયૈ વિદ્મહે શ્મશાનવાસિન્યૈ ધીમહિ। તન્નો ઘોરા પ્રચોદયાત્॥",
+        "mr": "ॐ कालिकायै विद्महे श्मशानवासिन्यै धीमहि। तन्नो घोरा प्रचोदयात्॥",
+        "bn": "ॐ কালিকাযৈ বিদ্মহে শ্মশানবাসিন্যৈ ধীমহি। তন্নো ঘোরা প্রচোদযাত্॥",
+        "as": "ॐ কালিকাযৈ ৱিদ্মহে শ্মশানৱাসিন্যৈ ধীমহি। তন্নো ঘোৰা প্ৰচোদযাত্॥",
+        "ta": "ஓம் காலிகாயை வித்மஹே ஶ்மஶாநவாஸிந்யை தீமஹி. தந்நோ கோரா ப்ரசோதயாத்..",
+        "te": "ఓం కాలికాయై విద్మహే శ్మశానవాసిన్యై ధీమహి। తన్నో ఘోరా ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಕಾಲಿಕಾಯೈ ವಿದ್ಮಹೇ ಶ್ಮಶಾನವಾಸಿನ್ಯೈ ಧೀಮಹಿ। ತನ್ನೋ ಘೋರಾ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം കാലികായൈ വിദ്മഹേ ശ്മശാനവാസിന്യൈ ധീമഹി। തന്നോ ഘോരാ പ്രചോദയാത്॥",
+        "or": "ଓଁ କାଲିକାଯୈ ବିଦ୍ମହେ ଶ୍ମଶାନବାସିନ୍ଯୈ ଧୀମହି। ତନ୍ନୋ ଘୋରା ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ कालिकायै विद्महे श्मशानवासिन्यै धीमहि। तन्नो घोरा प्रचोदयात्॥",
+        "fr": "Om Kālikāyai Vidmahe Śmaśānavāsinyai Dhīmahi Tanno Ghorā Pracodayāt",
+        "de": "Om Kālikāyai Vidmahe Śmaśānavāsinyai Dhīmahi Tanno Ghorā Pracodayāt",
+        "es": "Om Kālikāyai Vidmahe Śmaśānavāsinyai Dhīmahi Tanno Ghorā Pracodayāt",
+        "pt": "Om Kālikāyai Vidmahe Śmaśānavāsinyai Dhīmahi Tanno Ghorā Pracodayāt",
+        "id": "Om Kālikāyai Vidmahe Śmaśānavāsinyai Dhīmahi Tanno Ghorā Pracodayāt",
+        "th": "Om Kālikāyai Vidmahe Śmaśānavāsinyai Dhīmahi Tanno Ghorā Pracodayāt"
       },
       "description": {
         "hi": "माता काली की कृपा एवं निर्भयता हेतु गायत्री मंत्र।",
-        "en": "Gayatri mantra invoking Goddess Kali for fearlessness and divine grace."
+        "en": "Gayatri mantra invoking Goddess Kali for fearlessness and divine grace.",
+        "sa": "मातुः काल्याः कृपा-निर्भयतार्थं गायत्रीमन्त्रः।",
+        "pa": "ਮਾਤਾ ਕਾਲੀ ਦੀ ਕਿਰਪਾ ਅਤੇ ਨਿਰਭੈਤਾ ਲਈ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "માતા કાલીની કૃપા અને નિર્ભયતા માટે ગાયત્રી મંત્ર.",
+        "mr": "माता कालींची कृपा आणि निर्भयतेसाठी गायत्री मंत्र.",
+        "bn": "মা কালীর কৃপা ও নির্ভীকতার জন্য গায়ত্রী মন্ত্র।",
+        "as": "মা কালীৰ কৃপা আৰু নিৰ্ভীকতাৰ বাবে গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "அன்னை காளியின் அருளையும் அஞ்சாமையையும் வேண்டிப் பாடப்படும் காயத்ரி மந்திரம்.",
+        "te": "కాళీ మాత కృప మరియు నిర్భయత్వం కోసం గాయత్రీ మంత్రం.",
+        "kn": "ಕಾಳಿ ಮಾತೆಯ ಕೃಪೆ ಮತ್ತು ನಿರ್ಭಯತೆಗಾಗಿ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "കാളീ ദേവിയുടെ കൃപയ്ക്കും നിർഭയത്വത്തിനുമുള്ള ഗായത്രി മന്ത്രം.",
+        "or": "ମାଆ କାଳୀଙ୍କ କୃପା ଓ ନିର୍ଭୟତା ପାଇଁ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "माता कालीको कृपा र निर्भयताका लागि गायत्री मन्त्र।",
+        "fr": "Mantra Gayatri invoquant la Déesse Kali pour l'intrépidité et la grâce divine.",
+        "de": "Gayatri-Mantra zur Anrufung der Göttin Kali für Furchtlosigkeit und göttliche Gnade.",
+        "es": "Mantra Gayatri que invoca a la Diosa Kali para obtener intrepidez y gracia divina.",
+        "pt": "Mantra Gayatri invocando a Deusa Kali para destemor e graça divina.",
+        "id": "Mantra Gayatri yang memohon keberanian tanpa rasa takut dan rahmat ilahi dari Dewi Kali.",
+        "th": "มนต์คายตรีเพื่ออัญเชิญพระแม่กาลีประทานความไร้ซึ่งความกลัวและพระเมตตา"
       },
       "meaning": {
         "hi": "हम देवी काली का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon Goddess Kali. May She enlighten our intellect."
+        "en": "We meditate upon Goddess Kali. May She enlighten our intellect.",
+        "sa": "वयं देवीं कालीं ध्यायामहे। सा नो बुद्धिं प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਦੇਵੀ ਕਾਲੀ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰਕਾਸ਼ਮਾਨ ਕਰਨ।",
+        "gu": "અમે દેવી કાલીનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "आम्ही देवी कालींचे ध्यान करतो. त्या आमच्या बुद्धीला प्रकाशित करोत.",
+        "bn": "আমরা দেবী কালীর ধ্যান করি। তিনি আমাদের বুদ্ধিকে আলোকিত করুন।",
+        "as": "আমি দেৱী কালীৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক আলোকিত কৰক।",
+        "ta": "நாம் காளி தேவியை தியானிக்கிறோம். அவர் நம் அறிவை ஒளிரச் செய்வாராக.",
+        "te": "మేము కాళీ దేవిని ధ్యానిస్తున్నాము. ఆమె మా బుద్ధిని ప్రకాశింపజేయుగాక.",
+        "kn": "ನಾವು ಕಾಳಿ ದೇವಿಯನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಆಕೆ ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಬೆಳಗಿಸಲಿ.",
+        "ml": "ഞങ്ങൾ കാളി ദേവിയെ ധ്യാനിക്കുന്നു. അവിടുന്ന് ഞങ്ങളുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ଦେବୀ କାଳୀଙ୍କୁ ଧ୍ୟାନ କରୁଛୁ। ସେ ଆମର ବୁଦ୍ଧିକୁ ଆଲୋକିତ କରନ୍ତୁ।",
+        "ne": "हामी देवी कालीको ध्यान गर्दछौं। उहाँले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous méditons sur la Déesse Kali. Puisse-t-Elle illuminer notre intellect.",
+        "de": "Wir meditieren über die Göttin Kali. Möge Sie unseren Intellekt erleuchten.",
+        "es": "Meditamos en la Diosa Kali. Que Ella ilumine nuestro intelecto.",
+        "pt": "Meditamos na Deusa Kali. Que Ela ilumine nosso intelecto.",
+        "id": "Kami bermeditasi kepada Dewi Kali. Semoga Beliau menerangi akal budi kami.",
+        "th": "เราทั้งหลายน้อมจิตทำสมาธิต่อพระแม่กาลี ขอพระองค์ทรงประทานแสงสว่างแห่งปัญญาแก่เรา"
       },
       "keywords": {
         "hi": [
@@ -41,6 +131,96 @@
           "kalli",
           "om krim kalyai",
           "om kreem kali"
+        ],
+        "sa": [
+          "काली गायत्री",
+          "मन्त्रः",
+          "काली"
+        ],
+        "pa": [
+          "ਕਾਲੀ ਗਾਇਤਰੀ",
+          "ਮੰਤਰ",
+          "ਕਾਲੀ"
+        ],
+        "gu": [
+          "કાલી ગાયત્રી",
+          "મંત્ર",
+          "કાલી"
+        ],
+        "mr": [
+          "काली गायत्री",
+          "मंत्र",
+          "काली"
+        ],
+        "bn": [
+          "কালী গায়ত্রী",
+          "মন্ত্র",
+          "কালী"
+        ],
+        "as": [
+          "কালী গায়ত্ৰী",
+          "মন্ত্ৰ",
+          "কালী"
+        ],
+        "ta": [
+          "காளி காயத்ரி",
+          "மந்திரம்",
+          "காளி"
+        ],
+        "te": [
+          "కాళీ గాయత్రి",
+          "మంత్రం",
+          "కాళి"
+        ],
+        "kn": [
+          "ಕಾಳೀ ಗಾಯತ್ರಿ",
+          "ಮಂತ್ರ",
+          "ಕಾಳಿ"
+        ],
+        "ml": [
+          "കാളീ ഗായത്രി",
+          "മന്ത്രം",
+          "കാളി"
+        ],
+        "or": [
+          "କାଳୀ ଗାୟତ୍ରୀ",
+          "ମନ୍ତ୍ର",
+          "କାଳୀ"
+        ],
+        "ne": [
+          "काली गायत्री",
+          "मन्त्र",
+          "काली"
+        ],
+        "fr": [
+          "kali gayatri",
+          "kali",
+          "déesse"
+        ],
+        "de": [
+          "kali gayatri",
+          "kali",
+          "göttin"
+        ],
+        "es": [
+          "kali gayatri",
+          "kali",
+          "diosa"
+        ],
+        "pt": [
+          "kali gayatri",
+          "kali",
+          "deusa"
+        ],
+        "id": [
+          "kali gayatri",
+          "kali",
+          "dewi"
+        ],
+        "th": [
+          "กาลีคายตรี",
+          "พระแม่กาลี",
+          "คายตรี"
         ]
       },
       "audio": ""

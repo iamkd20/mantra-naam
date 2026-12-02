@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "श्री शिवाय नमस्तुभ्यम्",
-    "en": "Shri Shivaya Namastubhyam"
+    "en": "Shri Shivaya Namastubhyam",
+    "sa": "श्रीशिवाय नमस्तुभ्यम्",
+    "pa": "ਸ੍ਰੀ ਸ਼ਿਵਾਯ ਨਮਸਤੁਭਿਅਮ੍",
+    "gu": "શ્રી શિવાય નમસ્તુભ્યમ્",
+    "mr": "श्री शिवाय नमस्तुभ्यम्",
+    "bn": "শ্রী শিবায় নমস্তুভ্যম্",
+    "as": "শ্ৰী শিৱায় নমস্তুভ্যম্",
+    "ta": "ஸ்ரீ சிவாய நமஸ்துப்யம்",
+    "te": "శ్రీ శివాయ నమస్తుభ్యమ్",
+    "kn": "ಶ್ರೀ ಶಿವಾಯ ನಮಸ್ತುಭ್ಯಮ್",
+    "ml": "ശ്രീ ശിവായ നമസ്തുഭ്യം",
+    "or": "ଶ୍ରୀ ଶିବାୟ ନମସ୍ତୁଭ୍ୟମ୍",
+    "ne": "श्री शिवाय नमस्तुभ्यम्",
+    "fr": "Shri Shivaya Namastubhyam",
+    "de": "Shri Shivaya Namastubhyam",
+    "es": "Shri Shivaya Namastubhyam",
+    "pt": "Shri Shivaya Namastubhyam",
+    "id": "Shri Shivaya Namastubhyam",
+    "th": "ศรี ศิวายะ นะมัสตุภยัม"
   },
   "mantras": [
     {
       "id": "shri_shivaya_namastubhyam",
       "title": {
         "hi": "श्री शिवाय नमस्तुभ्यम्",
-        "en": "Shri Shivaya Namastubhyam"
+        "en": "Shri Shivaya Namastubhyam",
+        "sa": "श्रीशिवाय नमस्तुभ्यम्",
+        "pa": "ਸ੍ਰੀ ਸ਼ਿਵਾਯ ਨਮਸਤੁਭਿਅਮ੍",
+        "gu": "શ્રી શિવાય નમસ્તુભ્યમ્",
+        "mr": "श्री शिवाय नमस्तुभ्यम्",
+        "bn": "শ্রী শিবায় নমস্তুভ্যম্",
+        "as": "শ্ৰী শিৱায় নমস্তুভ্যম্",
+        "ta": "ஸ்ரீ சிவாய நமஸ்துப்யம்",
+        "te": "శ్రీ శివాయ నమస్తుభ్యమ్",
+        "kn": "ಶ್ರೀ ಶಿವಾಯ ನಮಸ್ತುಭ್ಯಮ್",
+        "ml": "ശ്രീ ശിവായ നമസ്തുഭ്യം",
+        "or": "ଶ୍ରୀ ଶିବାୟ ନମସ୍ତୁଭ୍ୟମ୍",
+        "ne": "श्री शिवाय नमस्तुभ्यम्",
+        "fr": "Shri Shivaya Namastubhyam",
+        "de": "Shri Shivaya Namastubhyam",
+        "es": "Shri Shivaya Namastubhyam",
+        "pt": "Shri Shivaya Namastubhyam",
+        "id": "Shri Shivaya Namastubhyam",
+        "th": "ศรี ศิวายะ นะมัสตุภยัม"
       },
       "mantra": {
         "hi": "श्री शिवाय नमस्तुभ्यम् ॥",
-        "en": "Shri Shivaya Namastubhyam."
+        "en": "Shri Shivaya Namastubhyam.",
+        "sa": "श्री शिवाय नमस्तुभ्यम् ॥",
+        "pa": "ਸ਼੍ਰੀ ਸ਼ਿਵਾਯ ਨਮਸ੍ਤੁਭ੍ਯਮ੍ ॥",
+        "gu": "શ્રી શિવાય નમસ્તુભ્યમ્ ॥",
+        "mr": "श्री शिवाय नमस्तुभ्यम् ॥",
+        "bn": "শ্রী শিবায নমস্তুভ্যম্ ॥",
+        "as": "শ্ৰী শিৱায নমস্তুভ্যম্ ॥",
+        "ta": "ஶ்ரீ ஶிவாய நமஸ்துப்யம் ..",
+        "te": "శ్రీ శివాయ నమస్తుభ్యమ్ ॥",
+        "kn": "ಶ್ರೀ ಶಿವಾಯ ನಮಸ್ತುಭ್ಯಮ್ ॥",
+        "ml": "ശ്രീ ശിവായ നമസ്തുഭ്യമ് ॥",
+        "or": "ଶ୍ରୀ ଶିବାଯ ନମସ୍ତୁଭ୍ଯମ୍ ॥",
+        "ne": "श्री शिवाय नमस्तुभ्यम् ॥",
+        "fr": "Shri Shivaya Namastubhyam.",
+        "de": "Shri Shivaya Namastubhyam.",
+        "es": "Shri Shivaya Namastubhyam.",
+        "pt": "Shri Shivaya Namastubhyam.",
+        "id": "Shri Shivaya Namastubhyam.",
+        "th": "Shri Shivaya Namastubhyam."
       },
       "description": {
         "hi": "शिव महापुराण का अत्यंत सिद्ध और लोकप्रिय मंत्र।",
-        "en": "A highly revered and popular mantra from Shiva Mahapurana."
+        "en": "A highly revered and popular mantra from Shiva Mahapurana.",
+        "sa": "शिवमहापुराणस्य अत्यन्तं सिद्धः लोकप्रियश्च मन्त्रः।",
+        "pa": "ਸ਼ਿਵ ਮਹਾਪੁਰਾਣ ਦਾ ਬਹੁਤ ਹੀ ਸਿੱਧ ਅਤੇ ਲੋਕਪ੍ਰਿਯ ਮੰਤਰ।",
+        "gu": "શિવ મહાપુરાણનો અત્યંત સિદ્ધ અને લોકપ્રિય મંત્ર.",
+        "mr": "शिव महापुराणातील अत्यंत सिद्ध आणि लोकप्रिय मंत्र.",
+        "bn": "শিব মহাপুরাণের অত্যন্ত সিদ্ধ ও জনপ্রিয় মন্ত্র।",
+        "as": "শিৱ মহাপুৰাণৰ অত্যন্ত সিদ্ধ আৰু জনপ্ৰিয় মন্ত্ৰ।",
+        "ta": "சிவ மகாபுராணத்தில் உள்ள மிகவும் போற்றப்படும் புகழ்பெற்ற மந்திரம்.",
+        "te": "శివ మహాపురాణంలోని అత్యంత విశిష్టమైన మరియు ప్రజాదరణ పొందిన మంత్రం.",
+        "kn": "ಶಿವ ಮಹಾಪುರಾಣದ ಅತ್ಯಂತ ಶ್ರೇಷ್ಠ ಮತ್ತು ಜನಪ್ರಿಯ ಮಂತ್ರ.",
+        "ml": "ശിവ മഹാപുരാണത്തിലെ അതീവ ശ്രേഷ്ഠവും ജനപ്രിയവുമായ മന്ത്രം.",
+        "or": "ଶିବ ମହାପୁରାଣର ଅତ୍ୟନ୍ତ ସିଦ୍ଧ ଓ ଲୋକପ୍ରିୟ ମନ୍ତ୍ର।",
+        "ne": "शिव महापुराणको अत्यन्त सिद्ध र लोकप्रिय मन्त्र।",
+        "fr": "Un mantra très vénéré et populaire tiré du Shiva Mahapurana.",
+        "de": "Ein hochverehrtes und beliebtes Mantra aus dem Shiva Mahapurana.",
+        "es": "Un mantra muy venerado y popular del Shiva Mahapurana.",
+        "pt": "Um mantra altamente reverenciado e popular do Shiva Mahapurana.",
+        "id": "Mantra yang sangat dimuliakan dan populer dari Siwa Mahapurana.",
+        "th": "มนต์อันเป็นที่เคารพยิ่งและแพร่หลายจากคัมภีร์ศิวะมหาปุราณะ"
       },
       "meaning": {
         "hi": "भगवान शिव को मेरा नमस्कार है।",
-        "en": "My salutations to Lord Shiva."
+        "en": "My salutations to Lord Shiva.",
+        "sa": "भगवते शिवाय मम नमस्कारः।",
+        "pa": "ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਮੇਰਾ ਨਮਸਕਾਰ ਹੈ।",
+        "gu": "ભગવાન શિવને મારા નમસ્કાર છે.",
+        "mr": "भगवान शिवाला माझा नमस्कार आहे.",
+        "bn": "ভগবান শিবের প্রতি আমার প্রণাম।",
+        "as": "ভগৱান শিৱলৈ মোৰ নমস্কাৰ।",
+        "ta": "சிவபெருமானுக்கு என் வணக்கங்கள்.",
+        "te": "భగవాన్ శివునికి నా నమస్కారాలు.",
+        "kn": "ಭಗವಾನ್ ಶಿವನಿಗೆ ನನ್ನ ನಮನಗಳು.",
+        "ml": "ഭഗവാൻ ശിവന് എന്റെ നമസ്കാരം.",
+        "or": "ଭଗବାନ ଶିବଙ୍କୁ ମୋର ନମସ୍କାର।",
+        "ne": "भगवान् शिवलाई मेरो नमस्कार छ।",
+        "fr": "Mes salutations au Seigneur Shiva.",
+        "de": "Meine Ehrerbietung an den Herrn Shiva.",
+        "es": "Mis saludos al Señor Shiva.",
+        "pt": "Minhas saudações ao Senhor Shiva.",
+        "id": "Sembah sujudku kepada Dewa Siwa.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระศิวะ"
       },
       "keywords": {
         "hi": [
@@ -43,6 +133,132 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "श्रीशिवाय नमस्तुभ्यम्",
+          "शिवः",
+          "शिवमहापुराणम्",
+          "शिवमन्त्रः",
+          "महादेवः"
+        ],
+        "pa": [
+          "ਸ੍ਰੀ ਸ਼ਿਵਾਯ ਨਮਸਤੁਭਿਅਮ੍",
+          "ਸ਼ਿਵ",
+          "ਸ਼ਿਵ ਮਹਾਪੁਰਾਣ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ"
+        ],
+        "gu": [
+          "શ્રી શિવાય નમસ્તુભ્યમ્",
+          "શિવ",
+          "શિવ મહાપુરાણ",
+          "શિવ મંત્ર",
+          "મહાદેવ"
+        ],
+        "mr": [
+          "श्री शिवाय नमस्तुभ्यम्",
+          "शिव",
+          "शिव महापुराण",
+          "शिव मंत्र",
+          "महादेव"
+        ],
+        "bn": [
+          "শ্রী শিবায় নমস্তুভ্যম্",
+          "শিব",
+          "শিব মহাপুরাণ",
+          "শিব মন্ত্র",
+          "মহাদেব"
+        ],
+        "as": [
+          "শ্ৰী শিৱায় নমস্তুভ্যম্",
+          "শিৱ",
+          "শিৱ মহাপুৰাণ",
+          "শিৱ মন্ত্ৰ",
+          "মহাদেৱ"
+        ],
+        "ta": [
+          "ஸ்ரீ சிவாய நமஸ்துப்யம்",
+          "சிவன்",
+          "சிவ மகாபுராணம்",
+          "சிவ மந்திரம்",
+          "மகாதேவன்"
+        ],
+        "te": [
+          "శ్రీ శివాయ నమస్తుభ్యమ్",
+          "శివుడు",
+          "శివ మహాపురాణం",
+          "శివ మంత్రం",
+          "మహాదేవ"
+        ],
+        "kn": [
+          "ಶ್ರೀ ಶಿವಾಯ ನಮಸ್ತುಭ್ಯಮ್",
+          "ಶಿವ",
+          "ಶಿವ ಮಹಾಪುರಾಣ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಮಹಾದೇವ"
+        ],
+        "ml": [
+          "ശ്രീ ശിവായ നമസ്തുഭ്യം",
+          "ശിവൻ",
+          "ശിവ മഹാപുരാണം",
+          "ശിവ മന്ത്രം",
+          "മഹാദേവൻ"
+        ],
+        "or": [
+          "ଶ୍ରୀ ଶିବାୟ ନମସ୍ତୁଭ୍ୟମ୍",
+          "ଶିବ",
+          "ଶିବ ମହାପୁରାଣ",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ମହାଦେବ"
+        ],
+        "ne": [
+          "श्री शिवाय नमस्तुभ्यम्",
+          "शिव",
+          "शिव महापुराण",
+          "शिव मन्त्र",
+          "महादेव"
+        ],
+        "fr": [
+          "shri shivaya namastubhyam",
+          "shiva",
+          "shiva mahapurana",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "de": [
+          "shri shivaya namastubhyam",
+          "shiva",
+          "shiva mahapurana",
+          "shiva mantra",
+          "mahadev"
+        ],
+        "es": [
+          "shri shivaya namastubhyam",
+          "shiva",
+          "shiva mahapurana",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "pt": [
+          "shri shivaya namastubhyam",
+          "shiva",
+          "shiva mahapurana",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "id": [
+          "shri shivaya namastubhyam",
+          "siwa",
+          "siwa mahapurana",
+          "mantra siwa",
+          "mahadewa"
+        ],
+        "th": [
+          "ศรี ศิวายะ นะมัสตุภยัม",
+          "พระศิวะ",
+          "ศิวะมหาปุราณะ",
+          "มนต์พระศิวะ",
+          "มหาเทพ"
         ]
       },
       "audio": "shri_shivaya_namastubhyam.mp3"

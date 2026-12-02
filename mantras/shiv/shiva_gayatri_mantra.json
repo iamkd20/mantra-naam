@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "शिव गायत्री मंत्र",
-    "en": "Shiva Gayatri Mantra"
+    "en": "Shiva Gayatri Mantra",
+    "sa": "शिवगायत्रीमन्त्रः",
+    "pa": "ਸ਼ਿਵ ਗਾਇਤਰੀ ਮੰਤਰ",
+    "gu": "શિવ ગાયત્રી મંત્ર",
+    "mr": "शिव गायत्री मंत्र",
+    "bn": "শিব গায়ত্রী মন্ত্র",
+    "as": "শিৱ গায়ত্ৰী মন্ত্ৰ",
+    "ta": "சிவ காயத்ரி மந்திரம்",
+    "te": "శివ గాయత్రీ మంత్రం",
+    "kn": "ಶಿವ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+    "ml": "ശിവ ഗായത്രി മന്ത്രം",
+    "or": "ଶିବ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+    "ne": "शिव गायत्री मन्त्र",
+    "fr": "Mantra Shiva Gayatri",
+    "de": "Shiva-Gayatri-Mantra",
+    "es": "Mantra Shiva Gayatri",
+    "pt": "Mantra Shiva Gayatri",
+    "id": "Mantra Siwa Gayatri",
+    "th": "มนต์ศิวะ คายตรี"
   },
   "mantras": [
     {
       "id": "shiva_gayatri_mantra",
       "title": {
         "hi": "शिव गायत्री मंत्र",
-        "en": "Shiva Gayatri Mantra"
+        "en": "Shiva Gayatri Mantra",
+        "sa": "शिवगायत्रीमन्त्रः",
+        "pa": "ਸ਼ਿਵ ਗਾਇਤਰੀ ਮੰਤਰ",
+        "gu": "શિવ ગાયત્રી મંત્ર",
+        "mr": "शिव गायत्री मंत्र",
+        "bn": "শিব গায়ত্রী মন্ত্র",
+        "as": "শিৱ গায়ত্ৰী মন্ত্ৰ",
+        "ta": "சிவ காயத்ரி மந்திரம்",
+        "te": "శివ గాయత్రీ మంత్రం",
+        "kn": "ಶಿವ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+        "ml": "ശിവ ഗായത്രി മന്ത്രം",
+        "or": "ଶିବ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+        "ne": "शिव गायत्री मन्त्र",
+        "fr": "Mantra Shiva Gayatri",
+        "de": "Shiva-Gayatri-Mantra",
+        "es": "Mantra Shiva Gayatri",
+        "pt": "Mantra Shiva Gayatri",
+        "id": "Mantra Siwa Gayatri",
+        "th": "มนต์ศิวะ คายตรี"
       },
       "mantra": {
         "hi": "ॐ महादेवाय विद्महे रुद्रमूर्तये धीमहि । तन्नः शिवः प्रचोदयात् ॥",
-        "en": "Om Mahadevaya Vidmahe Rudramurtaye Dhimahi, Tannah Shivah Prachodayat."
+        "en": "Om Mahadevaya Vidmahe Rudramurtaye Dhimahi, Tannah Shivah Prachodayat.",
+        "sa": "ॐ महादेवाय विद्महे रुद्रमूर्तये धीमहि । तन्नः शिवः प्रचोदयात् ॥",
+        "pa": "ॐ ਮਹਾਦੇਵਾਯ ਵਿਦ੍ਮਹੇ ਰੁਦ੍ਰਮੂਰ੍ਤਯੇ ਧੀਮਹਿ । ਤਨ੍ਨਹ ਸ਼ਿਵਹ ਪ੍ਰਚੋਦਯਾਤ੍ ॥",
+        "gu": "ૐ મહાદેવાય વિદ્મહે રુદ્રમૂર્તયે ધીમહિ । તન્નઃ શિવઃ પ્રચોદયાત્ ॥",
+        "mr": "ॐ महादेवाय विद्महे रुद्रमूर्तये धीमहि । तन्नः शिवः प्रचोदयात् ॥",
+        "bn": "ॐ মহাদেবায বিদ্মহে রুদ্রমূর্তযে ধীমহি । তন্নঃ শিবঃ প্রচোদযাত্ ॥",
+        "as": "ॐ মহাদেৱায ৱিদ্মহে ৰুদ্ৰমূৰ্তযে ধীমহি । তন্নঃ শিৱঃ প্ৰচোদযাত্ ॥",
+        "ta": "ஓம் மஹாதேவாய வித்மஹே ருத்ரமூர்தயே தீமஹி . தந்நஃ ஶிவஃ ப்ரசோதயாத் ..",
+        "te": "ఓం మహాదేవాయ విద్మహే రుద్రమూర్తయే ధీమహి । తన్నః శివః ప్రచోదయాత్ ॥",
+        "kn": "ಓಂ ಮಹಾದೇವಾಯ ವಿದ್ಮಹೇ ರುದ್ರಮೂರ್ತಯೇ ಧೀಮಹಿ । ತನ್ನಃ ಶಿವಃ ಪ್ರಚೋದಯಾತ್ ॥",
+        "ml": "ഓം മഹാദേവായ വിദ്മഹേ രുദ്രമൂര്തയേ ധീമഹി । തന്നഃ ശിവഃ പ്രചോദയാത് ॥",
+        "or": "ଓଁ ମହାଦେବାଯ ବିଦ୍ମହେ ରୁଦ୍ରମୂର୍ତଯେ ଧୀମହି । ତନ୍ନଃ ଶିବଃ ପ୍ରଚୋଦଯାତ୍ ॥",
+        "ne": "ॐ महादेवाय विद्महे रुद्रमूर्तये धीमहि । तन्नः शिवः प्रचोदयात् ॥",
+        "fr": "Om Mahadevaya Vidmahe Rudramurtaye Dhimahi, Tannah Shivah Prachodayat.",
+        "de": "Om Mahadevaya Vidmahe Rudramurtaye Dhimahi, Tannah Shivah Prachodayat.",
+        "es": "Om Mahadevaya Vidmahe Rudramurtaye Dhimahi, Tannah Shivah Prachodayat.",
+        "pt": "Om Mahadevaya Vidmahe Rudramurtaye Dhimahi, Tannah Shivah Prachodayat.",
+        "id": "Om Mahadevaya Vidmahe Rudramurtaye Dhimahi, Tannah Shivah Prachodayat.",
+        "th": "Om Mahadevaya Vidmahe Rudramurtaye Dhimahi, Tannah Shivah Prachodayat."
       },
       "description": {
         "hi": "शिव गायत्री मंत्र भगवान शिव के महादेव और रुद्रस्वरूप का ध्यान करने वाला प्रचलित गायत्री-शैली का मंत्र है। इसमें साधक महादेव का ध्यान करते हुए शिव से अंतःप्रेरणा, विवेक और आध्यात्मिक प्रकाश के लिए प्रार्थना करता है। यह मंत्र ध्यान, शिव पूजा और नियमित आध्यात्मिक साधना में विशेष रूप से उपयोगी माना जाता है।",
-        "en": "The Shiva Gayatri Mantra is a traditional Gayatri-style prayer contemplating Lord Shiva as Mahadeva and Rudra. The practitioner meditates upon Shiva and seeks inner inspiration, discernment, and spiritual illumination. It is commonly used in meditation, Shiva worship, and regular spiritual practice."
+        "en": "The Shiva Gayatri Mantra is a traditional Gayatri-style prayer contemplating Lord Shiva as Mahadeva and Rudra. The practitioner meditates upon Shiva and seeks inner inspiration, discernment, and spiritual illumination. It is commonly used in meditation, Shiva worship, and regular spiritual practice.",
+        "sa": "शिवगायत्रीमन्त्रः भगवतः शिवस्य महादेव-रुद्रस्वरूपयोः ध्यानकारकः प्रचलितः गायत्रीच्छन्दोबद्धः मन्त्रः अस्ति। अस्मिन् साधकः महादेवं ध्यायन् शिवात् अन्तःप्रेरणां विवेकम् आध्यात्मिकप्रकाशं च प्रार्थयति। अयं मन्त्रः ध्यानाय शिवपूजायै नियमितसाधनायै च विशेषतः उपयोगी मन्यते।",
+        "pa": "ਸ਼ਿਵ ਗਾਇਤਰੀ ਮੰਤਰ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਮਹਾਦੇਵ ਅਤੇ ਰੁਦਰ ਸਰੂਪ ਦਾ ਧਿਆਨ ਕਰਨ ਵਾਲਾ ਪ੍ਰਚਲਿਤ ਗਾਇਤਰੀ ਸ਼ੈਲੀ ਦਾ ਮੰਤਰ ਹੈ। ਇਸ ਵਿੱਚ ਸਾਧਕ ਮਹਾਦੇਵ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹੋਏ ਸ਼ਿਵ ਤੋਂ ਅੰਤਰ-ਪ੍ਰੇਰਨਾ, ਵਿਵੇਕ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰਕਾਸ਼ ਦੀ ਪ੍ਰਾਰਥਨਾ ਕਰਦਾ ਹੈ। ਇਹ ਮੰਤਰ ਧਿਆਨ, ਸ਼ਿਵ ਪੂਜਾ ਅਤੇ ਨਿਯਮਿਤ ਸਾਧਨਾ ਵਿੱਚ ਵਿਸ਼ੇਸ਼ ਤੌਰ 'ਤੇ ਲਾਭਦਾਇਕ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "શિવ ગાયત્રી મંત્ર ભગવાન શિવના મહાદેવ અને રુદ્ર સ્વરૂપનું ધ્યાન કરતો પ્રચલિત ગાયત્રી-શૈલીનો મંત્ર છે. તેમાં સાધક મહાદેવનું ધ્યાન ધરતાં શિવ પાસે અંતઃપ્રેરણા, વિવેક અને આધ્યાત્મિક પ્રકાશ માટે પ્રાર્થના કરે છે. આ મંત્ર ધ્યાન, શિવપૂજા અને નિયમિત આધ્યાત્મિક સાધનામાં અત્યંત ઉપયોગી મનાય છે.",
+        "mr": "शिव गायत्री मंत्र हा भगवान शिवाच्या महादेव आणि रुद्र स्वरूपाचे ध्यान करणारा प्रचलित गायत्री-शैलीचा मंत्र आहे. यामध्ये साधक महादेवाचे ध्यान करून शिवाकडे अंतःप्रेरणा, विवेक आणि आध्यात्मिक प्रकाशाची प्रार्थना करतो. हा मंत्र ध्यान, शिवपूजा आणि नियमित साधनेत विशेष उपयोगी मानला जातो.",
+        "bn": "শিব গায়ত্রী মন্ত্র ভগবান শিবের মহাদেব ও রুদ্র রূপের ধ্যান করার প্রচলিত গায়ত্রী-ছন্দের মন্ত্র। এতে সাধক শিবের ধ্যান করে অন্তরের প্রেরণা, বিবেক ও আধ্যাত্মিক আলোক প্রার্থনা করেন। ধ্যান, শিবপূজা ও নিয়মিত সাধনায় এটি বিশেষভাবে ব্যবহৃত হয়।",
+        "as": "শিৱ গায়ত্ৰী মন্ত্ৰ ভগৱান শিৱৰ মহাদেৱ আৰু ৰুদ্ৰ স্বৰূপৰ ধ্যান কৰা প্ৰচলিত গায়ত্ৰী-শৈলীৰ মন্ত্ৰ। ইয়াত সাধকে মহাদেৱৰ ধ্যান কৰি অন্তৰ্প্ৰেৰণা, বিবেক আৰু আধ্যাত্মিক পোহৰ প্ৰাৰ্থনা কৰে। ধ্যান, শিৱ পূজা আৰু নিয়মীয়া সাধনাত ই অতি উপযোগী।",
+        "ta": "சிவ காயத்ரி மந்திரம் மகாதேவராகவும் ருத்ரராகவும் உள்ள சிவபெருமானைத் தியானிக்கும் பாரம்பரிய காயத்ரி வடிவ பிரார்த்தனையாகும். தியானம், சிவ வழிபாடு மற்றும் அன்றாட ஆன்மீகப் பயிற்சியில் அக உத்வேகம், பகுத்தறிவு மற்றும் ஆன்மீக ஒளியை வேண்டி இது ஜபிக்கப்படுகிறது.",
+        "te": "శివ గాయత్రీ మంత్రం మహాదేవుడు మరియు రుద్రునిగా ఉన్న శివుని ధ్యానించే సంప్రదాయ గాయత్రీ శైలి ప్రార్థన. అంతరంగిక ప్రేరణ, వివేకం మరియు ఆధ్యాత్మిక జ్ఞానోదయాన్ని కోరుతూ ధ్యానం, శివ పూజ మరియు నిత్య సాధనలో దీనిని జపిస్తారు.",
+        "kn": "ಶಿವ ಗಾಯತ್ರಿ ಮಂತ್ರವು ಮಹಾದೇವ ಮತ್ತು ರುದ್ರ ರೂಪದ ಶಿವನನ್ನು ಧ್ಯಾನಿಸುವ ಸಾಂಪ್ರದಾಯಿಕ ಗಾಯತ್ರಿ ಶೈಲಿಯ ಪ್ರಾರ್ಥನೆಯಾಗಿದೆ. ಆಂತರಿಕ ಪ್ರೇರಣೆ, ವಿವೇಕ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಬೆಳಕಿಗಾಗಿ ಧ್ಯಾನ, ಶಿವಪೂಜೆ ಮತ್ತು ನಿಯಮಿತ ಸಾಧನೆಯಲ್ಲಿ ಇದನ್ನು ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ശിവ ഗായത്രി മന്ത്രം മഹാദേവനും രുദ്രനുമായ ശിവനെ ധ്യാനിക്കുന്ന പരമ്പരാഗത ഗായത്രി ശൈലിയിലുള്ള പ്രാർത്ഥനയാണ്. ആന്തരിക പ്രചോദനവും വിവേകവും ആത്മീയ പ്രകാശവും തേടി ധ്യാനത്തിലും ശിവപൂജയിലും നിത്യസാധനയിലും ഇത് ഉപയോഗിക്കുന്നു.",
+        "or": "ଶିବ ଗାୟତ୍ରୀ ମନ୍ତ୍ର ଭଗବାନ ଶିବଙ୍କ ମହାଦେବ ଓ ରୁଦ୍ର ସ୍ୱରୂପଙ୍କ ଧ୍ୟାନ କରୁଥିବା ପ୍ରଚଳିତ ଗାୟତ୍ରୀ-ଶୈଳୀର ମନ୍ତ୍ର। ଅନ୍ତଃପ୍ରେରଣା, ବିବେକ ଓ ଆଧ୍ୟାତ୍ମିକ ଆଲୋକ ପାଇଁ ଧ୍ୟାନ, ଶିବପୂଜା ଓ ନିୟମିତ ସାଧନାରେ ଏହା ଜପ କରାଯାଏ।",
+        "ne": "शिव गायत्री मन्त्र भगवान् शिवको महादेव र रुद्रस्वरूपको ध्यान गर्ने प्रचलित गायत्री-शैलीको मन्त्र हो। यसमा साधकले महादेवको ध्यान गर्दै शिवसँग अन्तःप्रेरणा, विवेक र आध्यात्मिक प्रकाशका लागि प्रार्थना गर्दछन्। यो मन्त्र ध्यान, शिव पूजा र नियमित आध्यात्मिक साधनामा विशेष उपयोगी मानिन्छ।",
+        "fr": "Le mantra Shiva Gayatri est une prière traditionnelle de style Gayatri contemplant le Seigneur Shiva en tant que Mahadeva et Rudra. Le pratiquant médite sur Shiva et demande l'inspiration intérieure, le discernement et l'illumination spirituelle.",
+        "de": "Das Shiva-Gayatri-Mantra ist ein traditionelles Gebet im Gayatri-Stil, das Shiva als Mahadeva und Rudra betrachtet. Der Übende meditiert über Shiva und bittet um innere Inspiration, Urteilskraft und spirituelle Erleuchtung.",
+        "es": "El mantra Shiva Gayatri es una oración tradicional al estilo Gayatri que contempla al Señor Shiva como Mahadeva y Rudra. El practicante medita en Shiva y busca inspiración interior, discernimiento e iluminación espiritual.",
+        "pt": "O mantra Shiva Gayatri é uma prece tradicional no estilo Gayatri que contempla o Senhor Shiva como Mahadeva e Rudra. O praticante medita em Shiva e busca inspiração interior, discernimento e iluminação espiritual.",
+        "id": "Mantra Siwa Gayatri adalah doa tradisional bergaya Gayatri yang merenungkan Dewa Siwa sebagai Mahadewa dan Rudra. Pelakunya bermeditasi kepada Siwa untuk memohon inspirasi batin, kebijaksanaan, dan pencerahan spiritual.",
+        "th": "มนต์ศิวะ คายตรี เป็นบทสวดแบบคายตรีดั้งเดิมที่น้อมระลึกถึงพระศิวะในฐานะพระมหาเทพและพระรุทระ ผู้ปฏิบัติจะทำสมาธิเพ่งถึงพระศิวะเพื่อขอแรงบันดาลใจภายใน วิจารณญาณ และแสงสว่างทางจิตวิญญาณ"
       },
       "meaning": {
         "hi": "हम महादेव और रुद्रमूर्ति का ध्यान करते हैं; वे शिव हमारे अंतःकरण को प्रेरित और प्रकाशित करें।",
-        "en": "We contemplate Mahadeva and the Rudra form; may Shiva inspire, guide, and illuminate our inner understanding."
+        "en": "We contemplate Mahadeva and the Rudra form; may Shiva inspire, guide, and illuminate our inner understanding.",
+        "sa": "महादेवं रुद्रमूर्तिं च धीमहि; सः शिवः अस्माकम् अन्तःकरणं प्रेरयतु प्रकाशयतु च।",
+        "pa": "ਅਸੀਂ ਮਹਾਦੇਵ ਅਤੇ ਰੁਦਰਮੂਰਤੀ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ; ਉਹ ਸ਼ਿਵ ਸਾਡੇ ਅੰਤਹਕਰਨ ਨੂੰ ਪ੍ਰੇਰਿਤ ਅਤੇ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਨ।",
+        "gu": "અમે મહાદેવ અને રુદ્રમૂર્તિનું ધ્યાન ધરીએ છીએ; તે શિવ અમારા અંતઃકરણને પ્રેરિત અને પ્રકાશિત કરે.",
+        "mr": "आम्ही महादेव आणि रुद्रमूर्तीचे ध्यान करतो; ते शिव आमच्या अंतःकरणाला प्रेरित आणि प्रकाशित करोत.",
+        "bn": "আমরা মহাদেব ও রুদ্রমূর্তির ধ্যান করি; শিব যেন আমাদের অন্তরের বোধকে অনুপ্রাণিত, পরিচালিত ও আলোকিত করেন।",
+        "as": "আমি মহাদেৱ আৰু ৰুদ্ৰমূৰ্তিৰ ধ্যান কৰোঁ; শিৱই যেন আমাৰ অন্তঃকৰণক অনুপ্ৰাণিত আৰু আলোকিত কৰে।",
+        "ta": "மகாதேவரையும் ருத்ர வடிவத்தையும் சிந்திக்கிறோம்; சிவபெருமான் நம் அக உணர்வைத் தூண்டி, வழிநடத்தி ஒளிரச் செய்வாராக.",
+        "te": "మహాదేవుని మరియు రుద్రమూర్తిని మేము ధ్యానిస్తున్నాము; ఆ శివుడు మా అంతరంగాన్ని ప్రేరేపించి, మార్గనిర్దేశం చేసి ప్రకాశింపజేయుగాక.",
+        "kn": "ಮಹಾದೇವ ಮತ್ತು ರುದ್ರಮೂರ್ತಿಯನ್ನು ನಾವು ಧ್ಯಾನಿಸುತ್ತೇವೆ; ಶಿವನು ನಮ್ಮ ಅಂತರಂಗವನ್ನು ಪ್ರೇರೇಪಿಸಿ, ಮಾರ್ಗದರ್ಶನ ನೀಡಿ ಬೆಳಗಲಿ.",
+        "ml": "മഹാദേവനെയും രുദ്രമൂർത്തിയെയും നാം ധ്യാനിക്കുന്നു; ശിവൻ നമ്മുടെ അന്തഃകരണത്തെ പ്രചോദിപ്പിക്കുകയും നയിക്കുകയും പ്രകാശിപ്പിക്കുകയും ചെയ്യട്ടെ.",
+        "or": "ଆମେ ମହାଦେବ ଓ ରୁଦ୍ରମୂର୍ତ୍ତିଙ୍କ ଧ୍ୟାନ କରୁଛୁ; ଶିବ ଆମ ଅନ୍ତଃକରଣକୁ ପ୍ରେରିତ ଓ ଆଲୋକିତ କରନ୍ତୁ।",
+        "ne": "हामी महादेव र रुद्रमूर्तिको ध्यान गर्दछौँ; ती शिवले हाम्रो अन्तःकरणलाई प्रेरित र प्रकाशित गरून्।",
+        "fr": "Nous contemplons Mahadeva et la forme de Rudra ; puisse Shiva inspirer, guider et illuminer notre compréhension intérieure.",
+        "de": "Wir betrachten Mahadeva und die Gestalt Rudras; möge Shiva unsere innere Erkenntnis inspirieren, leiten und erleuchten.",
+        "es": "Contemplamos a Mahadeva y la forma de Rudra; que Shiva inspire, guíe e ilumine nuestra comprensión interior.",
+        "pt": "Contemplamos Mahadeva e a forma de Rudra; que Shiva inspire, guie e ilumine nossa compreensão interior.",
+        "id": "Kami merenungkan Mahadewa dan wujud Rudra; semoga Siwa mengilhami, membimbing, dan menerangi pemahaman batin kami.",
+        "th": "เราขอเพ่งพินิจถึงพระมหาเทพและพระรูปแห่งรุทระ ขอพระศิวะทรงดลใจ นำทาง และส่องสว่างแก่ความเข้าใจภายในของเราด้วยเทอญ"
       },
       "keywords": {
         "hi": [
@@ -91,6 +181,157 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "शिवगायत्रीमन्त्रः",
+          "महादेवः",
+          "रुद्रः",
+          "शिवमन्त्रः",
+          "गायत्रीमन्त्रः",
+          "शिवजपः",
+          "शिवध्यानम्"
+        ],
+        "pa": [
+          "ਸ਼ਿਵ ਗਾਇਤਰੀ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ",
+          "ਰੁਦਰ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਗਾਇਤਰੀ ਮੰਤਰ",
+          "ਸ਼ਿਵ ਜਾਪ",
+          "ਸ਼ਿਵ ਧਿਆਨ"
+        ],
+        "gu": [
+          "શિવ ગાયત્રી મંત્ર",
+          "મહાદેવ",
+          "રુદ્ર",
+          "શિવ મંત્ર",
+          "ગાયત્રી મંત્ર",
+          "શિવ જાપ",
+          "શિવ ધ્યાન"
+        ],
+        "mr": [
+          "शिव गायत्री मंत्र",
+          "महादेव",
+          "रुद्र",
+          "शिव मंत्र",
+          "गायत्री मंत्र",
+          "शिव जप",
+          "शिव ध्यान"
+        ],
+        "bn": [
+          "শিব গায়ত্রী মন্ত্র",
+          "মহাদেব",
+          "রুদ্র",
+          "শিব মন্ত্র",
+          "গায়ত্রী মন্ত্র",
+          "শিব জপ",
+          "শিব ধ্যান"
+        ],
+        "as": [
+          "শিৱ গায়ত্ৰী মন্ত্ৰ",
+          "মহাদেৱ",
+          "ৰুদ্ৰ",
+          "শিৱ মন্ত্ৰ",
+          "গায়ত্ৰী মন্ত্ৰ",
+          "শিৱ জপ",
+          "শিৱ ধ্যান"
+        ],
+        "ta": [
+          "சிவ காயத்ரி மந்திரம்",
+          "மகாதேவன்",
+          "ருத்ரர்",
+          "சிவ மந்திரம்",
+          "காயத்ரி மந்திரம்",
+          "சிவ தியானம்"
+        ],
+        "te": [
+          "శివ గాయత్రీ మంత్రం",
+          "మహాదేవ",
+          "రుద్రుడు",
+          "శివ మంత్రం",
+          "గాయత్రీ మంత్రం",
+          "శివ ధ్యానం"
+        ],
+        "kn": [
+          "ಶಿವ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+          "ಮಹಾದೇವ",
+          "ರುದ್ರ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಗಾಯತ್ರಿ ಮಂತ್ರ",
+          "ಶಿವ ಧ್ಯಾನ"
+        ],
+        "ml": [
+          "ശിവ ഗായത്രി മന്ത്രം",
+          "മഹാദേവൻ",
+          "രുദ്രൻ",
+          "ശിവ മന്ത്രം",
+          "ഗായത്രി മന്ത്രം",
+          "ശിവ ധ്യാനം"
+        ],
+        "or": [
+          "ଶିବ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+          "ମହାଦେବ",
+          "ରୁଦ୍ର",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+          "ଶିବ ଧ୍ୟାନ"
+        ],
+        "ne": [
+          "शिव गायत्री मन्त्र",
+          "महादेव",
+          "रुद्र",
+          "शिव मन्त्र",
+          "गायत्री मन्त्र",
+          "शिव जप",
+          "शिव ध्यान"
+        ],
+        "fr": [
+          "shiva gayatri mantra",
+          "mahadev",
+          "rudra",
+          "mantra shiva",
+          "mantra gayatri",
+          "méditation shiva"
+        ],
+        "de": [
+          "shiva gayatri mantra",
+          "mahadev",
+          "rudra",
+          "shiva mantra",
+          "gayatri mantra",
+          "shiva meditation"
+        ],
+        "es": [
+          "shiva gayatri mantra",
+          "mahadev",
+          "rudra",
+          "mantra shiva",
+          "mantra gayatri",
+          "meditación shiva"
+        ],
+        "pt": [
+          "shiva gayatri mantra",
+          "mahadev",
+          "rudra",
+          "mantra shiva",
+          "mantra gayatri",
+          "meditação shiva"
+        ],
+        "id": [
+          "siwa gayatri mantra",
+          "mahadewa",
+          "rudra",
+          "mantra siwa",
+          "mantra gayatri",
+          "meditasi siwa"
+        ],
+        "th": [
+          "มนต์ศิวะ คายตรี",
+          "มหาเทพ",
+          "พระรุทระ",
+          "มนต์พระศิวะ",
+          "คายตรี",
+          "สมาธิ"
         ]
       },
       "audio": "shiva_gayatri_mantra.mp3"

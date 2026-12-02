@@ -3,42 +3,119 @@
   "id": "om_swayambhuve_namah",
   "category": "brahma",
   "title": {
+    "en": "Om Swayambhuve Namah",
     "hi": "ॐ स्वयम्भुवे नमः",
-    "en": "Om Swayambhuve Namah"
+    "sa": "ॐ स्वयम्भुवे नमः",
+    "pa": "ਓਮ ਸਵਯੰਭੁਵੇ ਨਮਹ",
+    "gu": "ઓમ સ્વયંભુવે નમઃ",
+    "mr": "ॐ स्वयम्भुवे नमः",
+    "bn": "ওঁ স্বয়ম্ভুবে নমঃ",
+    "as": "ওঁ স্বয়ম্ভুৱে নমঃ",
+    "ta": "ஓம் ஸ்வயம்புவெ நமஹ",
+    "te": "ఓం స్వయంభువే నమః",
+    "kn": "ಓಂ ಸ್ವಯಂಭುವೇ ನಮಃ",
+    "ml": "ഓം സ്വയംഭുവേ നമഃ",
+    "or": "ଓଁ ସ୍ୱୟମ୍ଭୁବେ ନମଃ",
+    "ne": "ॐ स्वयम्भुवे नमः",
+    "fr": "Om Swayambhuve Namah",
+    "de": "Om Swayambhuve Namah",
+    "es": "Om Swayambhuve Namah",
+    "pt": "Om Swayambhuve Namah",
+    "id": "Om Swayambhuve Namah",
+    "th": "โอม สวยัมภุเว นะมะห์"
   },
   "mantras": [
     {
       "id": "om_swayambhuve_namah",
       "title": {
+        "en": "Om Swayambhuve Namah",
         "hi": "ॐ स्वयम्भुवे नमः",
-        "en": "Om Swayambhuve Namah"
+        "sa": "ॐ स्वयम्भुवे नमः",
+        "pa": "ਓਮ ਸਵਯੰਭੁਵੇ ਨਮਹ",
+        "gu": "ઓમ સ્વયંભુવે નમઃ",
+        "mr": "ॐ स्वयम्भुवे नमः",
+        "bn": "ওঁ স্বয়ম্ভুবে নমঃ",
+        "as": "ওঁ স্বয়ম্ভুৱে নমঃ",
+        "ta": "ஓம் ஸ்வயம்புவெ நமஹ",
+        "te": "ఓం స్వయంభువే నమః",
+        "kn": "ಓಂ ಸ್ವಯಂಭುವೇ ನಮಃ",
+        "ml": "ഓം സ്വയംഭുവേ നമഃ",
+        "or": "ଓଁ ସ୍ୱୟମ୍ଭୁବେ ନମଃ",
+        "ne": "ॐ स्वयम्भुवे नमः",
+        "fr": "Om Swayambhuve Namah",
+        "de": "Om Swayambhuve Namah",
+        "es": "Om Swayambhuve Namah",
+        "pt": "Om Swayambhuve Namah",
+        "id": "Om Swayambhuve Namah",
+        "th": "โอม สวยัมภุเว นะมะห์"
       },
       "mantra": {
         "hi": "ॐ स्वयम्भुवे नमः ॥",
-        "en": "Om Swayambhuve Namah."
+        "en": "Om Swayambhuve Namah.",
+        "sa": "ॐ स्वयम्भुवे नमः ॥",
+        "pa": "ॐ ਸ੍ਵਯਮ੍ਭੁਵੇ ਨਮਹ ॥",
+        "gu": "ૐ સ્વયમ્ભુવે નમઃ ॥",
+        "mr": "ॐ स्वयम्भुवे नमः ॥",
+        "bn": "ॐ স্বযম্ভুবে নমঃ ॥",
+        "as": "ॐ স্ৱযম্ভুৱে নমঃ ॥",
+        "ta": "ஓம் ஸ்வயம்புவே நமஃ ..",
+        "te": "ఓం స్వయమ్భువే నమః ॥",
+        "kn": "ಓಂ ಸ್ವಯಮ್ಭುವೇ ನಮಃ ॥",
+        "ml": "ഓം സ്വയമ്ഭുവേ നമഃ ॥",
+        "or": "ଓଁ ସ୍ବଯମ୍ଭୁବେ ନମଃ ॥",
+        "ne": "ॐ स्वयम्भुवे नमः ॥",
+        "fr": "Om Swayambhuve Namah.",
+        "de": "Om Swayambhuve Namah.",
+        "es": "Om Swayambhuve Namah.",
+        "pt": "Om Swayambhuve Namah.",
+        "id": "Om Swayambhuve Namah.",
+        "th": "Om Swayambhuve Namah."
       },
       "description": {
+        "en": "A devotional chant associated with Om Swayambhuve Namah, traditionally used for remembrance and spiritual practice.",
         "hi": "भगवान ब्रह्मा (ॐ स्वयम्भुवे नमः) को प्रणाम का मंत्र।",
-        "en": "A devotional chant associated with Om Swayambhuve Namah, traditionally used for remembrance and spiritual practice."
+        "sa": "भगवते ब्रह्मणे (ॐ स्वयम्भुवे नमः) प्रणाममन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਬ੍ਰਹਮਾ (ਓਮ ਸਵਯੰਭੁਵੇ ਨਮਹ) ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਨ ਵਾਲਾ ਭਗਤੀ ਮੰਤਰ।",
+        "gu": "ભગવાન બ્રહ્મા (ઓમ સ્વયંભુવે નમઃ) ને પ્રણામ કરવાનો ભક્તિ મંત્ર.",
+        "mr": "भगवान ब्रह्मा (ॐ स्वयम्भुवे नमः) यांना प्रणाम करण्याचा भक्तिपूर्ण मंत्र.",
+        "bn": "ভগবান ব্রহ্মাকে (ওঁ স্বয়ম্ভুবে নমঃ) প্রণাম জানানোর ভক্তিমূলক মন্ত্র।",
+        "as": "ভগৱান ব্ৰহ্মাক (ওঁ স্বয়ম্ভুৱে নমঃ) প্ৰণাম জনোৱাৰ ভক্তি মন্ত্ৰ।",
+        "ta": "பகவான் பிரம்மனை (ஓம் ஸ்வயம்புவெ நமஹ) போற்றித் துதிக்கும் பக்தி மந்திரம்.",
+        "te": "బ్రహ్మ దేవునికి (ఓం స్వయంభువే నమః) నమస్కరించే భక్తి మంత్రం.",
+        "kn": "ಭಗವಾನ್ ಬ್ರಹ್ಮನಿಗೆ (ಓಂ ಸ್ವಯಂಭುವೇ ನಮಃ) ನಮಸ್ಕರಿಸುವ ಭಕ್ತಿ ಮಂತ್ರ.",
+        "ml": "ഭഗവാൻ ബ്രഹ്മാവിനെ (ഓം സ്വയംഭുവേ നമഃ) വന്ദിക്കുന്ന ഭക്തിമന്ത്രം.",
+        "or": "ଭଗବାନ ବ୍ରହ୍ମାଙ୍କୁ (ଓଁ ସ୍ୱୟମ୍ଭୁବେ ନମଃ) ପ୍ରଣାମ କରିବାର ଭକ୍ତି ମନ୍ତ୍ର।",
+        "ne": "भगवान् ब्रह्मा (ॐ स्वयम्भुवे नमः) लाई प्रणाम गर्ने भक्ति मन्त्र।",
+        "fr": "Un chant dévotionnel associé à Om Swayambhuve Namah, utilisé traditionnellement pour le recueillement et la pratique spirituelle.",
+        "de": "Ein Andachtsgesang zu Om Swayambhuve Namah, der traditionell zur Erinnerung und spirituellen Praxis verwendet wird.",
+        "es": "Un canto devocional asociado con Om Swayambhuve Namah, utilizado tradicionalmente para el recuerdo y la práctica espiritual.",
+        "pt": "Um cântico devocional associado a Om Swayambhuve Namah, usado tradicionalmente para lembrança e prática espiritual.",
+        "id": "Nyanyian devosi yang terkait dengan Om Swayambhuve Namah, digunakan secara tradisional untuk pengingatan dan praktik spiritual.",
+        "th": "บทสวดบูชาอันเกี่ยวเนื่องกับ โอม สวยัมภุเว นะมะห์ ใช้เพื่อการรำลึกและการปฏิบัติธรรม"
       },
       "meaning": {
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through Lord Brahma.",
         "hi": "यह जप भगवान ब्रह्मा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through Lord Brahma."
+        "sa": "अयं जपः भगवन्तं ब्रह्माणं प्रति श्रद्धां स्मरणम् आध्यात्मिकप्रेरणां च अभिव्यनक्ति।",
+        "pa": "ਇਹ ਜਾਪ ਭਗਵਾਨ ਬ੍ਰਹਮਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਣਾ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જાપ ભગવાન બ્રહ્મા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप भगवान ब्रह्मा यांच्याप्रती श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ ভগবান ব্রহ্মার প্রতি শ্রদ্ধা, স্মরণ এবং আধ্যাত্মিক প্রেরণার ভাব প্রকাশ করে।",
+        "as": "এই জপে ভগৱান ব্ৰহ্মাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱ প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம், பகவான் பிரம்ம தேவர் மீதான பக்தி, நினைவு மற்றும் ஆன்மீக உத்வேகத்தை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం బ్రహ్మ దేవుని పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణను వ్యక్తం చేస్తుంది.",
+        "kn": "ಈ ಜಪವು ಭಗವಾನ್ ಬ್ರಹ್ಮನ ಬಗ್ಗೆ ಭಕ್ತಿ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ഭഗവാൻ ബ്രഹ്മാവിനോടുള്ള ഭക്തിയും സ്മരണയും ആത്മീയ പ്രചോദനവും പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ଭଗବାନ ବ୍ରହ୍ମାଙ୍କ ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप भगवान् ब्रह्माप्रति श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime la révérence, le recueillement et une intention dévotionnelle de chercher l’inspiration auprès du Seigneur Brahma.",
+        "de": "Dieser Gesang drückt Ehrfurcht, Erinnerung und die hingebungsvolle Absicht aus, Inspiration durch Lord Brahma zu suchen.",
+        "es": "Este canto expresa reverencia, recuerdo y una intención devocional de buscar inspiración a través del Señor Brahma.",
+        "pt": "Este cântico expressa reverência, lembrança e uma intenção devocional de buscar inspiração por meio do Senhor Brahma.",
+        "id": "Nyanyian ini mengungkapkan rasa hormat, pengingatan, dan niat devosi untuk mencari inspirasi melalui Dewa Brahma.",
+        "th": "บทสวดนี้แสดงถึงความเคารพ การรำลึก และความตั้งใจอันเปี่ยมด้วยศรัทธาเพื่อแสวงหาแรงบันดาลใจจากพระพรหม"
       },
       "keywords": {
-        "hi": [
-          "ॐ स्वयम्भुवे नमः",
-          "om swayambhuve namah",
-          "brahma",
-          "मंत्र",
-          "जप",
-          "ध्यान",
-          "भक्ति",
-          "मंतर",
-          "मन्त्र",
-          "बरम्हा",
-          "ब्रम्हा"
-        ],
         "en": [
           "om swayambhuve namah",
           "brahma",
@@ -55,6 +132,144 @@
           "matra",
           "om vedatmane vidmahe",
           "gurur brahma"
+        ],
+        "hi": [
+          "ॐ स्वयम्भुवे नमः",
+          "om swayambhuve namah",
+          "brahma",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ति",
+          "मंतर",
+          "मन्त्र",
+          "बरम्हा",
+          "ब्रम्हा"
+        ],
+        "sa": [
+          "ॐ स्वयम्भुवे नमः",
+          "स्वयम्भूः",
+          "ब्रह्मा",
+          "मन्त्रः",
+          "जपः"
+        ],
+        "pa": [
+          "ਓਮ ਸਵਯੰਭੁਵੇ ਨਮਹ",
+          "ਸਵਯੰਭੂ",
+          "ਬ੍ਰਹਮਾ",
+          "ਮੰਤਰ",
+          "ਜਾਪ"
+        ],
+        "gu": [
+          "ઓમ સ્વયંભુવે નમઃ",
+          "સ્વયંભૂ",
+          "બ્રહ્મા",
+          "મંત્ર",
+          "જાપ"
+        ],
+        "mr": [
+          "ॐ स्वयम्भुवे नमः",
+          "स्वयंभू",
+          "ब्रह्मा",
+          "मंत्र",
+          "जप"
+        ],
+        "bn": [
+          "ওঁ স্বয়ম্ভুবে নমঃ",
+          "স্বয়ম্ভু",
+          "ব্রহ্মা",
+          "মন্ত্র",
+          "জপ"
+        ],
+        "as": [
+          "ওঁ স্বয়ম্ভুৱে নমঃ",
+          "স্বয়ম্ভু",
+          "ব্ৰহ্মা",
+          "মন্ত্ৰ",
+          "জপ"
+        ],
+        "ta": [
+          "ஓம் ஸ்வயம்புவெ நமஹ",
+          "ஸ்வயம்பு",
+          "பிரம்மா",
+          "மந்திரம்",
+          "ஜபம்"
+        ],
+        "te": [
+          "ఓం స్వయంభువే నమః",
+          "స్వయంభు",
+          "బ్రహ్మ",
+          "మంత్రం",
+          "జపం"
+        ],
+        "kn": [
+          "ಓಂ ಸ್ವಯಂಭುವೇ ನಮಃ",
+          "ಸ್ವಯಂಭು",
+          "ಬ್ರಹ್ಮ",
+          "ಮಂತ್ರ",
+          "ಜಪ"
+        ],
+        "ml": [
+          "ഓം സ്വയംഭുവേ നമഃ",
+          "സ്വയംഭൂ",
+          "ബ്രഹ്മാവ്",
+          "മന്ത്രം",
+          "ജപം"
+        ],
+        "or": [
+          "ଓଁ ସ୍ୱୟମ୍ଭୁବେ ନମଃ",
+          "ସ୍ୱୟମ୍ଭୁ",
+          "ବ୍ରହ୍ମା",
+          "ମନ୍ତ୍ର",
+          "ଜପ"
+        ],
+        "ne": [
+          "ॐ स्वयम्भुवे नमः",
+          "स्वयम्भू",
+          "ब्रह्मा",
+          "मन्त्र",
+          "जप"
+        ],
+        "fr": [
+          "om swayambhuve namah",
+          "swayambhu",
+          "brahma",
+          "mantra",
+          "japa"
+        ],
+        "de": [
+          "om swayambhuve namah",
+          "swayambhu",
+          "brahma",
+          "mantra",
+          "japa"
+        ],
+        "es": [
+          "om swayambhuve namah",
+          "swayambhu",
+          "brahma",
+          "mantra",
+          "japa"
+        ],
+        "pt": [
+          "om swayambhuve namah",
+          "swayambhu",
+          "brahma",
+          "mantra",
+          "japa"
+        ],
+        "id": [
+          "om swayambhuve namah",
+          "swayambhu",
+          "brahma",
+          "mantra",
+          "japa"
+        ],
+        "th": [
+          "โอม สวยัมภุเว นะมะห์",
+          "สวยัมภู",
+          "พระพรหม",
+          "มนตรา"
         ]
       },
       "audio": "om_swayambhuve_namah.mp3"

@@ -4,26 +4,116 @@
   "category": "vishnu_narayana",
   "title": {
     "hi": "ॐ नमो भगवते वासुदेवाय",
-    "en": "Om Namo Bhagavate Vasudevaya"
+    "en": "Om Namo Bhagavate Vasudevaya",
+    "sa": "ॐ नमो भगवते वासुदेवाय",
+    "pa": "ਓਮ ਨਮੋ ਭਗਵਤੇ ਵਾਸੁਦੇਵਾਯ",
+    "gu": "ૐ નમો ભગવતે વાસુદેવાય",
+    "mr": "ॐ नमो भगवते वासुदेवाय",
+    "bn": "ওঁ নমো ভগবতে বাসুদেবায়",
+    "as": "ওঁ নমো ভগৱতে বাসুদেৱায়",
+    "ta": "ஓம் நமோ பகவதே வாசுதேவாய",
+    "te": "ఓం నమో భగవతే వాసుదేవాయ",
+    "kn": "ಓಂ ನಮೋ ಭಗವತೇ ವಾಸುದೇವಾಯ",
+    "ml": "ഓം നമോ ഭഗവതേ വാസുദേവായ",
+    "or": "ଓଁ ନମୋ ଭଗବତେ ବାସୁଦେବାୟ",
+    "ne": "ॐ नमो भगवते वासुदेवाय",
+    "fr": "Om Namo Bhagavate Vasudevaya",
+    "de": "Om Namo Bhagavate Vasudevaya",
+    "es": "Om Namo Bhagavate Vasudevaya",
+    "pt": "Om Namo Bhagavate Vasudevaya",
+    "id": "Om Namo Bhagavate Vasudevaya",
+    "th": "โอม นะโม ภะคะวะเต วาสุเทวายะ"
   },
   "mantras": [
     {
       "id": "om_namo_bhagavate_vasudevaya",
       "title": {
         "hi": "ॐ नमो भगवते वासुदेवाय",
-        "en": "Om Namo Bhagavate Vasudevaya"
+        "en": "Om Namo Bhagavate Vasudevaya",
+        "sa": "ॐ नमो भगवते वासुदेवाय",
+        "pa": "ਓਮ ਨਮੋ ਭਗਵਤੇ ਵਾਸੁਦੇਵਾਯ",
+        "gu": "ૐ નમો ભગવતે વાસુદેવાય",
+        "mr": "ॐ नमो भगवते वासुदेवाय",
+        "bn": "ওঁ নমো ভগবতে বাসুদেবায়",
+        "as": "ওঁ নমো ভগৱতে বাসুদেৱায়",
+        "ta": "ஓம் நமோ பகவதே வாசுதேவாய",
+        "te": "ఓం నమో భగవతే వాసుదేవాయ",
+        "kn": "ಓಂ ನಮೋ ಭಗವತೇ ವಾಸುದೇವಾಯ",
+        "ml": "ഓം നമോ ഭഗവതേ വാസുദേവായ",
+        "or": "ଓଁ ନମୋ ଭଗବତେ ବାସୁଦେବାୟ",
+        "ne": "ॐ नमो भगवते वासुदेवाय",
+        "fr": "Om Namo Bhagavate Vasudevaya",
+        "de": "Om Namo Bhagavate Vasudevaya",
+        "es": "Om Namo Bhagavate Vasudevaya",
+        "pt": "Om Namo Bhagavate Vasudevaya",
+        "id": "Om Namo Bhagavate Vasudevaya",
+        "th": "โอม นะโม ภะคะวะเต วาสุเทวายะ"
       },
       "mantra": {
         "hi": "ॐ नमो भगवते वासुदेवाय॥",
-        "en": "Om Namo Bhagavate Vāsudevāya"
+        "en": "Om Namo Bhagavate Vāsudevāya",
+        "sa": "ॐ नमो भगवते वासुदेवाय॥",
+        "pa": "ॐ ਨਮੋ ਭਗਵਤੇ ਵਾਸੁਦੇਵਾਯ॥",
+        "gu": "ૐ નમો ભગવતે વાસુદેવાય॥",
+        "mr": "ॐ नमो भगवते वासुदेवाय॥",
+        "bn": "ॐ নমো ভগবতে বাসুদেবায॥",
+        "as": "ॐ নমো ভগৱতে ৱাসুদেৱায॥",
+        "ta": "ஓம் நமோ பகவதே வாஸுதேவாய..",
+        "te": "ఓం నమో భగవతే వాసుదేవాయ॥",
+        "kn": "ಓಂ ನಮೋ ಭಗವತೇ ವಾಸುದೇವಾಯ॥",
+        "ml": "ഓം നമോ ഭഗവതേ വാസുദേവായ॥",
+        "or": "ଓଁ ନମୋ ଭଗବତେ ବାସୁଦେବାଯ॥",
+        "ne": "ॐ नमो भगवते वासुदेवाय॥",
+        "fr": "Om Namo Bhagavate Vāsudevāya",
+        "de": "Om Namo Bhagavate Vāsudevāya",
+        "es": "Om Namo Bhagavate Vāsudevāya",
+        "pt": "Om Namo Bhagavate Vāsudevāya",
+        "id": "Om Namo Bhagavate Vāsudevāya",
+        "th": "Om Namo Bhagavate Vāsudevāya"
       },
       "description": {
         "hi": "भगवान विष्णु एवं श्रीकृष्ण के वासुदेव स्वरूप का यह द्वादशाक्षरी महामंत्र अत्यंत पवित्र एवं व्यापक रूप से पूजनीय है। यह भक्ति, आत्मसमर्पण, आंतरिक शांति एवं मोक्ष की भावना को जागृत करता है।",
-        "en": "The sacred twelve-syllable Mahamantra dedicated to Lord Vishnu in His Vasudeva form. It is revered for devotion, surrender, inner peace, and spiritual liberation."
+        "en": "The sacred twelve-syllable Mahamantra dedicated to Lord Vishnu in His Vasudeva form. It is revered for devotion, surrender, inner peace, and spiritual liberation.",
+        "sa": "भगवतः विष्णोः श्रीकृष्णस्य वासुदेवस्वरूपस्य अयं द्वादशाक्षरीमहामन्त्रः परमपवित्रः सर्वपूज्यश्च वर्तते। अयं भक्तिं शरणागतिम् आन्तरिकशान्तिं मोक्षभावं च जागृयति।",
+        "pa": "ਭਗਵਾਨ ਵਿਸ਼ਨੂੰ ਅਤੇ ਸ਼੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਦੇ ਵਾਸੁਦੇਵ ਸਰੂਪ ਦਾ ਇਹ ਬਾਰਾਂ ਅੱਖਰਾਂ ਵਾਲਾ ਮਹਾਂਮੰਤਰ ਬਹੁਤ ਪਵਿੱਤਰ ਅਤੇ ਸਤਿਕਾਰਯੋਗ ਹੈ। ਇਹ ਭਗਤੀ, ਸਮਰਪਣ, ਅੰਦਰੂਨੀ ਸ਼ਾਂਤੀ ਅਤੇ ਮੁਕਤੀ ਦੀ ਭਾਵਨਾ ਨੂੰ ਜਗਾਉਂਦਾ ਹੈ।",
+        "gu": "ભગવાન વિષ્ણુ અને શ્રીકૃષ્ણના વાસુદેવ સ્વરૂપનો આ દ્વાદશાક્ષરી મહામંત્ર અત્યંત પવિત્ર અને પૂજનીય છે. તે ભક્તિ, આત્મસમર્પણ, આંતરિક શાંતિ અને મોક્ષની ભાવના જાગૃત કરે છે.",
+        "mr": "भगवान विष्णू आणि श्रीकृष्णाच्या वासुदेव स्वरूपाचा हा द्वादशाक्षरी महामंत्र अत्यंत पवित्र आणि सर्वमान्य आहे. तो भक्ती, आत्मसमर्पण, आंतरिक शांती आणि मोक्षाची भावना जागृत करतो.",
+        "bn": "ভগবান বিষ্ণু ও শ্রীকৃষ্ণের বাসুদেব রূপের এই দ্বাদশাক্ষরী মহামন্ত্র অত্যন্ত পবিত্র ও সর্বজনপূজ্য। এটি ভক্তি, আত্মসমর্পণ, অন্তরের শান্তি ও মোক্ষের ভাব জাগ্রত করে।",
+        "as": "ভগৱান বিষ্ণু আৰু শ্ৰীকৃষ্ণৰ বাসুদেৱ স্বৰূপৰ এই দ্বাদশাক্ষৰী মহামন্ত্ৰ অতি পৱিত্ৰ আৰু পূজনীয়। ই ভক্তি, আত্মসমৰ্পণ, আভ্যন্তৰীণ শান্তি আৰু মোক্ষৰ ভাৱ জাগ্ৰত কৰে।",
+        "ta": "பகவான் விஷ்ணுவின் வாசுதேவ திருவடிவத்திற்கு அர்ப்பணிக்கப்பட்ட புனிதமான பன்னிரண்டெழுத்து மஹாமந்திரம். பக்தி, சரணாகதி, மன அமைதி மற்றும் முக்திக்காகப் போற்றப்படுகிறது.",
+        "te": "శ్రీ మహావిష్ణువు యొక్క వాసుదేవ స్వరూపానికి అంకితమైన పవిత్ర ద్వాదశాక్షరీ మహామంత్రం. భక్తి, శరణాగతి, అంతర్గత శాంతి మరియు మోక్షం కోసం దీనిని ఆరాధిస్తారు.",
+        "kn": "ಭಗವಾನ್ ವಿಷ್ಣುವಿನ ವಾಸುದೇವ ಸ್ವರೂಪಕ್ಕೆ ಸಮರ್ಪಿತವಾದ ಪವಿತ್ರ ದ್ವಾದಶಾಕ್ಷರಿ ಮಹಾಮಂತ್ರ. ಭಕ್ತಿ, ಶರಣಾಗತಿ, ಆಂತರಿಕ ಶಾಂತಿ ಮತ್ತು ಮೋಕ್ಷಕ್ಕಾಗಿ ಇದನ್ನು ಪೂಜಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ഭഗവാൻ വിഷ്ണുവിന്റെ വാസുദേവ ഭാവത്തിന് സമർപ്പിച്ച പുണ്യമായ ദ്വാദശാക്ഷരി മഹാമന്ത്രം. ഭക്തിക്കും സമർപ്പണത്തിനും ആന്തരിക ശാന്തിക്കും മോക്ഷത്തിനുമായി ഇത് ജപിക്കപ്പെടുന്നു.",
+        "or": "ଭଗବାନ ବିଷ୍ଣୁ ଏବଂ ଶ୍ରୀକୃଷ୍ଣଙ୍କ ବାସୁଦେବ ସ୍ୱରୂପର ଏହି ଦ୍ୱାଦଶାକ୍ଷରୀ ମହାମନ୍ତ୍ର ଅତ୍ୟନ୍ତ ପବିତ୍ର ଓ ପୂଜନୀୟ। ଏହା ଭକ୍ତି, ଆତ୍ମସମର୍ପଣ, ଆନ୍ତରିକ ଶାନ୍ତି ଏବଂ ମୋକ୍ଷର ଭାବନା ଜାଗ୍ରତ କରେ।",
+        "ne": "भगवान् विष्णु र श्रीकृष्णको वासुदेव स्वरूपको यो द्वादशाक्षरी महामन्त्र अत्यन्त पवित्र र पूजनीय छ। यसले भक्ति, आत्मसमर्पण, आन्तरिक शान्ति र मोक्षको भावना जागृत गर्दछ।",
+        "fr": "Le Mahamantra sacré à douze syllabes dédié au Seigneur Vishnou sous sa forme de Vasudeva. Il est vénéré pour la dévotion, l'abandon spirituel, la paix intérieure et la libération.",
+        "de": "Das heilige zwölfsilbige Mahamantra für Gott Vishnu in Seiner Vasudeva-Gestalt. Es wird für Hingabe, innere Einkehr, Frieden und spirituelle Befreiung verehrt.",
+        "es": "El sagrado Mahamantra de doce sílabas dedicado al Señor Vishnu en Su forma de Vasudeva. Es venerado por fomentar la devoción, la entrega, la paz interior y la liberación espiritual.",
+        "pt": "O sagrado Mahamantra de doze sílabas dedicado ao Senhor Vishnu em Sua forma de Vasudeva. É reverenciado pela devoção, entrega, paz interior e liberação espiritual.",
+        "id": "Mahamantra suci dua belas suku kata yang dipersembahkan kepada Dewa Wisnu dalam wujud Vasudeva, dimuliakan untuk bakti, ketulusan, kedamaian batin, dan pembebasan spiritual.",
+        "th": "มหามนตราสิบสองพยางค์อันศักดิ์สิทธิ์แด่พระวิษณุในปางพระวาสุเทพ เป็นที่เคารพยิ่งเพื่อความศรัทธา การน้อมจิต ความสงบภายใน และความหลุดพ้น"
       },
       "meaning": {
         "hi": "मैं भगवान वासुदेव को नमस्कार करता हूँ, जो समस्त सृष्टि के पालनकर्ता एवं परमात्मा हैं।",
-        "en": "I bow to Lord Vasudeva, the Supreme Lord and sustainer of the universe."
+        "en": "I bow to Lord Vasudeva, the Supreme Lord and sustainer of the universe.",
+        "sa": "समस्तसृष्टेः पालनकर्त्रे परमात्मने भगवते वासुदेवाय नमस्करोमि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਵਾਸੁਦੇਵ ਨੂੰ ਨਮਸਕਾਰ ਕਰਦਾ ਹਾਂ, ਜੋ ਸਮੁੱਚੀ ਸ੍ਰਿਸ਼ਟੀ ਦੇ ਪਾਲਣਹਾਰ ਅਤੇ ਪਰਮਾਤਮਾ ਹਨ।",
+        "gu": "હું ભગવાન વાસુદેવને નમસ્કાર કરું છું, જે સમસ્ત સૃષ્ટિના પાલનહાર અને પરમાત્મા છે.",
+        "mr": "मी समस्त सृष्टीचे पालनकर्ते आणि परमात्मा भगवान वासुदेव यांना नमस्कार करतो.",
+        "bn": "আমি সমগ্র সৃষ্টির পালনকর্তা ও পরমাত্মা ভগবান বাসুদেবকে নমস্কার করি।",
+        "as": "মই সমগ্ৰ সৃষ্টিৰ পালনকৰ্তা আৰু পৰমাত্মা ভগৱান বাসুদেৱক নমস্কাৰ কৰোঁ।",
+        "ta": "அகில உலகையும் காக்கும் பரமாத்மாவான பகவான் வாசுதேவனை வணங்குகிறேன்.",
+        "te": "సకల సృష్టికి పోషకుడు మరియు పరమాత్ముడైన భగవాన్ వాసుదేవునికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಸಕಲ ಸೃಷ್ಟಿಯ ಪಾಲಕನೂ ಪರಮಾತ್ಮನೂ ಆದ ಭಗವಾನ್ ವಾಸುದೇವನಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "സകല പ്രപഞ്ചത്തെയും പരിപാലിക്കുന്ന പരമാത്മാവായ ഭഗവാൻ വാസുദേവനെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ସମସ୍ତ ସୃଷ୍ଟିର ପାଳନକର୍ତ୍ତା ଏବଂ ପରମାତ୍ମା ଭଗବାନ ବାସୁଦେବଙ୍କୁ ନମସ୍କାର କରୁଛି।",
+        "ne": "म सम्पूर्ण सृष्टिका पालनकर्ता एवं परमात्मा भगवान् वासुदेवलाई नमस्कार गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Vasudeva, le Seigneur Suprême et soutien de l'univers.",
+        "de": "Ich verneige mich vor Gott Vasudeva, dem Höchsten Herrn und Erhalter des Universums.",
+        "es": "Me inclino ante el Señor Vasudeva, el Señor Supremo y sostenedor del universo.",
+        "pt": "Eu me inclino diante do Senhor Vasudeva, o Senhor Supremo e sustentador do universo.",
+        "id": "Aku bersujud kepada Dewa Vasudeva, Tuhan Yang Maha Tinggi dan pemelihara alam semesta.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระวาสุเทพ พระผู้เป็นเจ้าสูงสุดและผู้ทรงค้ำจุนจักรวาล"
       },
       "keywords": {
         "hi": [
@@ -38,6 +128,131 @@
           "dvadashakshari mantra",
           "narayana",
           "vishnu"
+        ],
+        "sa": [
+          "वासुदेवः",
+          "ॐ नमो भगवते वासुदेवाय",
+          "द्वादशाक्षरीमन्त्रः",
+          "नारायणः",
+          "विष्णुः"
+        ],
+        "pa": [
+          "ਵਾਸੁਦੇਵ",
+          "ਓਮ ਨਮੋ ਭਗਵਤੇ ਵਾਸੁਦੇਵਾਯ",
+          "ਦਵਾਦਸ਼ਾਕਸ਼ਰੀ ਮੰਤਰ",
+          "ਨਾਰਾਇਣ",
+          "ਵਿਸ਼ਨੂੰ"
+        ],
+        "gu": [
+          "વાસુદેવ",
+          "ૐ નમો ભગવતે વાસુદેવાય",
+          "દ્વાદશાક્ષરી મંત્ર",
+          "નારાયણ",
+          "વિષ્ણુ"
+        ],
+        "mr": [
+          "वासुदेव",
+          "ॐ नमो भगवते वासुदेवाय",
+          "द्वादशाक्षरी मंत्र",
+          "नारायण",
+          "विष्णू"
+        ],
+        "bn": [
+          "বাসুদেব",
+          "ওঁ নমো ভগবতে বাসুদেবায়",
+          "দ্বাদশাক্ষরী মন্ত্র",
+          "নারায়ণ",
+          "বিষ্ণু"
+        ],
+        "as": [
+          "বাসুদেৱ",
+          "ওঁ নমো ভগৱতে বাসুদেৱায়",
+          "দ্বাদশাক্ষৰী মন্ত্ৰ",
+          "নাৰায়ণ",
+          "বিষ্ণু"
+        ],
+        "ta": [
+          "வாசுதேவன்",
+          "ஓம் நமோ பகவதே வாசுதேவாய",
+          "துவாதசாட்சரி மந்திரம்",
+          "நாராயணன்",
+          "விஷ்ணு"
+        ],
+        "te": [
+          "వాసుదేవుడు",
+          "ఓం నమో భగవతే వాసుదేవాయ",
+          "ద్వాదశాక్షరీ మంత్రం",
+          "నారాయణుడు",
+          "విష్ణువు"
+        ],
+        "kn": [
+          "ವಾಸುದೇವ",
+          "ಓಂ ನಮೋ ಭಗವತೇ ವಾಸುದೇವಾಯ",
+          "ದ್ವಾದಶಾಕ್ಷರಿ ಮಂತ್ರ",
+          "ನಾರಾಯಣ",
+          "ವಿಷ್ಣು"
+        ],
+        "ml": [
+          "വാസുദേവൻ",
+          "ഓം നമോ ഭഗവതേ വാസുദേവായ",
+          "ദ്വാദശാക്ഷരി മന്ത്രം",
+          "നാരായണൻ",
+          "വിഷ്ണു"
+        ],
+        "or": [
+          "ବାସୁଦେବ",
+          "ଓଁ ନମୋ ଭଗବତେ ବାସୁଦେବାୟ",
+          "ଦ୍ୱାଦଶାକ୍ଷରୀ ମନ୍ତ୍ର",
+          "ନାରାୟଣ",
+          "ବିଷ୍ଣୁ"
+        ],
+        "ne": [
+          "वासुदेव",
+          "ॐ नमो भगवते वासुदेवाय",
+          "द्वादशाक्षरी मन्त्र",
+          "नारायण",
+          "विष्णु"
+        ],
+        "fr": [
+          "om namo bhagavate vasudevaya",
+          "vasudeva",
+          "mantra dvadashakshari",
+          "narayana",
+          "vishnou"
+        ],
+        "de": [
+          "om namo bhagavate vasudevaya",
+          "vasudeva",
+          "dvadashakshari mantra",
+          "narayana",
+          "vishnu"
+        ],
+        "es": [
+          "om namo bhagavate vasudevaya",
+          "vasudeva",
+          "mantra dvadashakshari",
+          "narayana",
+          "vishnu"
+        ],
+        "pt": [
+          "om namo bhagavate vasudevaya",
+          "vasudeva",
+          "mantra dvadashakshari",
+          "narayana",
+          "vishnu"
+        ],
+        "id": [
+          "om namo bhagavate vasudevaya",
+          "vasudeva",
+          "mantra dvadashakshari",
+          "narayana",
+          "wisnu"
+        ],
+        "th": [
+          "โอม นะโม ภะคะวะเต วาสุเทวายะ",
+          "พระวาสุเทพ",
+          "พระนารายณ์",
+          "พระวิษณุ"
         ]
       },
       "audio": ""

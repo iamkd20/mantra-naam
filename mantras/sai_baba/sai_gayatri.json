@@ -4,26 +4,116 @@
   "category": "sai_baba",
   "title": {
     "hi": "साईं गायत्री",
-    "en": "Sai Gayatri"
+    "en": "Sai Gayatri",
+    "sa": "साईं-गायत्री",
+    "pa": "ਸਾਈਂ ਗਾਇਤਰੀ",
+    "gu": "સાંઈ ગાયત્રી",
+    "mr": "साईं गायत्री",
+    "bn": "সাঁই গায়ত্রী",
+    "as": "ছাঁই গায়ত্ৰী",
+    "ta": "சாய் காயத்ரி",
+    "te": "సాయి గాయత్రి",
+    "kn": "ಸಾಯಿ ಗಾಯತ್ರಿ",
+    "ml": "സായി ഗായത്രി",
+    "or": "ସାଇଁ ଗାୟତ୍ରୀ",
+    "ne": "साईं गायत्री",
+    "fr": "Sai Gayatri",
+    "de": "Sai Gayatri",
+    "es": "Sai Gayatri",
+    "pt": "Sai Gayatri",
+    "id": "Sai Gayatri",
+    "th": "สาย คายตรี"
   },
   "mantras": [
     {
       "id": "sai_gayatri",
       "title": {
         "hi": "साईं गायत्री",
-        "en": "Sai Gayatri"
+        "en": "Sai Gayatri",
+        "sa": "साईं-गायत्री",
+        "pa": "ਸਾਈਂ ਗਾਇਤਰੀ",
+        "gu": "સાંઈ ગાયત્રી",
+        "mr": "साईं गायत्री",
+        "bn": "সাঁই গায়ত্রী",
+        "as": "ছাঁই গায়ত্ৰী",
+        "ta": "சாய் காயத்ரி",
+        "te": "సాయి గాయత్రి",
+        "kn": "ಸಾಯಿ ಗಾಯತ್ರಿ",
+        "ml": "സായി ഗായത്രി",
+        "or": "ସାଇଁ ଗାୟତ୍ରୀ",
+        "ne": "साईं गायत्री",
+        "fr": "Sai Gayatri",
+        "de": "Sai Gayatri",
+        "es": "Sai Gayatri",
+        "pt": "Sai Gayatri",
+        "id": "Sai Gayatri",
+        "th": "สาย คายตรี"
       },
       "mantra": {
         "hi": "ॐ शिरडीवासाय विद्महे सच्चिदानन्दाय धीमहि। तन्नः साई प्रचोदयात्॥",
-        "en": "Om Śirḍīvāsāya Vidmahe Saccidānandāya Dhīmahi Tanno Sāī Pracodayāt"
+        "en": "Om Śirḍīvāsāya Vidmahe Saccidānandāya Dhīmahi Tanno Sāī Pracodayāt",
+        "sa": "ॐ शिरडीवासाय विद्महे सच्चिदानन्दाय धीमहि। तन्नः साई प्रचोदयात्॥",
+        "pa": "ॐ ਸ਼ਿਰਡੀਵਾਸਾਯ ਵਿਦ੍ਮਹੇ ਸਚ੍ਚਿਦਾਨਨ੍ਦਾਯ ਧੀਮਹਿ। ਤਨ੍ਨਹ ਸਾਈ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ શિરડીવાસાય વિદ્મહે સચ્ચિદાનન્દાય ધીમહિ। તન્નઃ સાઈ પ્રચોદયાત્॥",
+        "mr": "ॐ शिरडीवासाय विद्महे सच्चिदानन्दाय धीमहि। तन्नः साई प्रचोदयात्॥",
+        "bn": "ॐ শিরডীবাসায বিদ্মহে সচ্চিদানন্দায ধীমহি। তন্নঃ সাঈ প্রচোদযাত্॥",
+        "as": "ॐ শিৰডীৱাসায ৱিদ্মহে সচ্চিদানন্দায ধীমহি। তন্নঃ সাঈ প্ৰচোদযাত্॥",
+        "ta": "ஓம் ஶிரடீவாஸாய வித்மஹே ஸச்சிதாநந்தாய தீமஹி. தந்நஃ ஸாஈ ப்ரசோதயாத்..",
+        "te": "ఓం శిరడీవాసాయ విద్మహే సచ్చిదానన్దాయ ధీమహి। తన్నః సాఈ ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಶಿರಡೀವಾಸಾಯ ವಿದ್ಮಹೇ ಸಚ್ಚಿದಾನನ್ದಾಯ ಧೀಮಹಿ। ತನ್ನಃ ಸಾಈ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം ശിരഡീവാസായ വിദ്മഹേ സച്ചിദാനന്ദായ ധീമഹി। തന്നഃ സാഈ പ്രചോദയാത്॥",
+        "or": "ଓଁ ଶିରଡୀବାସାଯ ବିଦ୍ମହେ ସଚ୍ଚିଦାନନ୍ଦାଯ ଧୀମହି। ତନ୍ନଃ ସାଈ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ शिरडीवासाय विद्महे सच्चिदानन्दाय धीमहि। तन्नः साई प्रचोदयात्॥",
+        "fr": "Om Śirḍīvāsāya Vidmahe Saccidānandāya Dhīmahi Tanno Sāī Pracodayāt",
+        "de": "Om Śirḍīvāsāya Vidmahe Saccidānandāya Dhīmahi Tanno Sāī Pracodayāt",
+        "es": "Om Śirḍīvāsāya Vidmahe Saccidānandāya Dhīmahi Tanno Sāī Pracodayāt",
+        "pt": "Om Śirḍīvāsāya Vidmahe Saccidānandāya Dhīmahi Tanno Sāī Pracodayāt",
+        "id": "Om Śirḍīvāsāya Vidmahe Saccidānandāya Dhīmahi Tanno Sāī Pracodayāt",
+        "th": "Om Śirḍīvāsāya Vidmahe Saccidānandāya Dhīmahi Tanno Sāī Pracodayāt"
       },
       "description": {
         "hi": "शिरडी साईं बाबा की कृपा, ज्ञान एवं सद्बुद्धि प्राप्त करने का प्रसिद्ध गायत्री मंत्र।",
-        "en": "A Gayatri mantra invoking Shirdi Sai Baba for wisdom, divine grace, and spiritual guidance."
+        "en": "A Gayatri mantra invoking Shirdi Sai Baba for wisdom, divine grace, and spiritual guidance.",
+        "sa": "शिरडी-साईंबाबा-महोदयस्य कृपां ज्ञानं सद्बुद्धिं च प्राप्तुं प्रसिद्धः गायत्रीमन्त्रः।",
+        "pa": "ਸ਼ਿਰਡੀ ਸਾਈਂ ਬਾਬਾ ਦੀ ਕਿਰਪਾ, ਗਿਆਨ ਅਤੇ ਸਦਬੁੱਧੀ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਪ੍ਰਸਿੱਧ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "શિરડી સાંઈ બાબાની કૃપા, જ્ઞાન અને સદ્બુદ્ધિ પ્રાપ્ત કરવા માટેનો પ્રસિદ્ધ ગાયત્રી મંત્ર.",
+        "mr": "शिर्डी साई बाबांची कृपा, ज्ञान आणि सद्बुद्धी प्राप्त करण्यासाठी प्रसिद्ध गायत्री मंत्र.",
+        "bn": "শিরডি সাঁই বাবার কৃপা, জ্ঞান ও সদ্‌বুদ্ধি লাভের জন্য প্রসিদ্ধ গায়ত্রী মন্ত্র।",
+        "as": "শিৰডি ছাঁই বাবাৰ কৃপা, জ্ঞান আৰু সদ্‌বুদ্ধি লাভৰ বাবে প্ৰসিদ্ধ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "ஷீரடி சாயி பாபாவின் அருள், ஞானம் மற்றும் நல்வழிகாட்டுதலைப் பெற உச்சரிக்கப்படும் புகழ்பெற்ற காயத்ரி மந்திரம்.",
+        "te": "షిర్డీ సాయిబాబా కృప, జ్ఞానం మరియు సద్బుద్ధిని పొందడానికి పఠించే ప్రసిద్ధ గాయత్రీ మంత్రం.",
+        "kn": "ಶಿರಡಿ ಸಾಯಿ ಬಾಬಾ ಅವರ ಕೃಪೆ, ಜ್ಞಾನ ಮತ್ತು ಸದ್ಬುದ್ಧಿಯನ್ನು ಪಡೆಯಲು ಪಠಿಸುವ ಪ್ರಸಿದ್ಧ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "ഷിർദ്ദി സായിബാബയുടെ കൃപയും ജ്ഞാനവും സദ്ബുദ്ധിയും ലഭിക്കുന്നതിനുള്ള പ്രശസ്തമായ ഗായത്രി മന്ത്രം.",
+        "or": "ଶିରିଡ଼ି ସାଇଁ ବାବାଙ୍କ କୃପା, ଜ୍ଞାନ ଏବଂ ସଦ୍‌ବୁଦ୍ଧି ପ୍ରାପ୍ତି ପାଇଁ ପ୍ରସିଦ୍ଧ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "शिर्डी साईं बाबाको कृपा, ज्ञान र सद्बुद्धि प्राप्त गर्नका लागि प्रसिद्ध गायत्री मन्त्र।",
+        "fr": "Un mantra Gayatri invoquant Shirdi Sai Baba pour obtenir sagesse, grâce divine et guidance spirituelle.",
+        "de": "Ein Gayatri-Mantra, das Shirdi Sai Baba um Weisheit, göttliche Gnade und spirituelle Führung anruft.",
+        "es": "Un mantra Gayatri que invoca a Shirdi Sai Baba para obtener sabiduría, gracia divina y guía espiritual.",
+        "pt": "Um mantra Gayatri que invoca Shirdi Sai Baba para obter sabedoria, graça divina e orientação espiritual.",
+        "id": "Mantra Gayatri yang memohon kepada Shirdi Sai Baba untuk kebijaksanaan, rahmat ilahi, dan bimbingan spiritual.",
+        "th": "มนต์คายตรีที่อัญเชิญพระสายบาบาแห่งเชอร์ดี เพื่อขอปัญญา พระเมตตา และการชี้นำทางจิตวิญญาณ"
       },
       "meaning": {
         "hi": "हम शिरडी में विराजमान सच्चिदानन्द स्वरूप साईं बाबा का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon Sai Baba, the embodiment of Truth, Consciousness, and Bliss. May He enlighten our intellect."
+        "en": "We meditate upon Sai Baba, the embodiment of Truth, Consciousness, and Bliss. May He enlighten our intellect.",
+        "sa": "शिरड्यां विराजमानं सच्चिदानन्दस्वरूपं साईंबाबां वयं ध्यामहे। सः अस्माकं बुद्धिं प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਸ਼ਿਰਡੀ ਵਿੱਚ ਬਿਰਾਜਮਾਨ ਸੱਚਿਦਾਨੰਦ ਸਰੂਪ ਸਾਈਂ ਬਾਬਾ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "અમે શિરડીમાં બિરાજમાન સચ્ચિદાનંદ સ્વરૂપ સાંઈ બાબાનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "शिर्डीत विराजमान सच्चिदानंद स्वरूप साई बाबांचे आम्ही ध्यान करतो. ते आमच्या बुद्धीला प्रेरित करोत.",
+        "bn": "আমরা শিরডিতে বিরাজমান সচ্চিদানন্দ স্বরূপ সাঁই বাবার ধ্যান করি। তিনি আমাদের বুদ্ধিকে আলোকিত করুন।",
+        "as": "আমি শিৰডিত বিৰাজমান সচ্চিদানন্দ স্বৰূপ ছাঁই বাবাৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক আলোকিত কৰক।",
+        "ta": "ஷீரடியில் எழுந்தருளியுள்ள சச்சிதானந்த வடிவான சாயி பாபாவை நாம் தியானிக்கிறோம். அவர் நமது அறிவை ஒளிரச் செய்வாராக.",
+        "te": "షిర్డీలో కొలువై ఉన్న సచ్చిదానంద స్వరూపుడైన సాయిబాబాను మేము ధ్యానిస్తున్నాము. ఆయన మా బుద్ధిని ప్రకాశింపజేయుగాక.",
+        "kn": "ಶಿರಡಿಯಲ್ಲಿ ನೆಲೆಸಿರುವ ಸಚ್ಚಿದಾನಂದ ಸ್ವರೂಪಿಯಾದ ಸಾಯಿ ಬಾಬಾರನ್ನು ನಾವು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಅವರು ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಪ್ರೇರೇಪಿಸಲಿ.",
+        "ml": "ഷിർദ്ദിയിൽ വാഴുന്ന സച്ചിദാനന്ദ സ്വരൂപനായ സായിബാബയെ നാം ധ്യാനിക്കുന്നു. അവിടുന്ന് നമ്മുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ଶିରିଡ଼ିରେ ବିରାଜମାନ ସଚ୍ଚିଦାନନ୍ଦ ସ୍ୱରୂପ ସାଇଁ ବାବାଙ୍କର ଧ୍ଯାନ କରୁଛୁ। ସେ ଆମର ବୁଦ୍ଧିକୁ ପ୍ରେରିତ କରନ୍ତୁ।",
+        "ne": "हामी शिर्डीमा विराजमान सच्चिदानन्द स्वरूप साईं बाबाको ध्यान गर्दछौँ। उहाँले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous méditons sur Sai Baba, incarnation de la Vérité, de la Conscience et de la Béatitude. Puisse-t-il éclairer notre intelligence.",
+        "de": "Wir meditieren über Sai Baba, die Verkörperung von Wahrheit, Bewusstsein und Glückseligkeit. Möge er unseren Geist erleuchten.",
+        "es": "Meditamos en Sai Baba, la encarnación de la Verdad, la Conciencia y la Bienaventuranza. Que Él ilumine nuestro intelecto.",
+        "pt": "Meditamos em Sai Baba, a personificação da Verdade, Consciência e Bem-aventurança. Que Ele ilumine nosso intelecto.",
+        "id": "Kami bermeditasi pada Sai Baba, perwujudan Kebenaran, Kesadaran, dan Kebahagiaan Sejati. Semoga Beliau menerangi akal budi kami.",
+        "th": "เราขอน้อมจิตทำสมาธิระลึกถึงพระสายบาบา ผู้ทรงเป็นสัจจะ จิตสำนึก และบรมสุข ขอพระองค์ทรงประทานแสงสว่างแก่ปัญญาของเรา"
       },
       "keywords": {
         "hi": [
@@ -37,6 +127,114 @@
           "satchidananda",
           "sai",
           "baba"
+        ],
+        "sa": [
+          "साईं गायत्री",
+          "शिरडी",
+          "सच्चिदानन्दः",
+          "साईंबाबा"
+        ],
+        "pa": [
+          "ਸਾਈਂ ਗਾਇਤਰੀ",
+          "ਸ਼ਿਰਡੀ",
+          "ਸੱਚਿਦਾਨੰਦ",
+          "ਸਾਈਂ ਬਾਬਾ"
+        ],
+        "gu": [
+          "સાંઈ ગાયત્રી",
+          "શિરડી",
+          "સચ્ચિદાનંદ",
+          "સાંઈ બાબા"
+        ],
+        "mr": [
+          "साईं गायत्री",
+          "शिर्डी",
+          "सच्चिदानंद",
+          "साई बाबा"
+        ],
+        "bn": [
+          "সাঁই গায়ত্রী",
+          "শিরডি",
+          "সচ্চিদানন্দ",
+          "সাঁই বাবা"
+        ],
+        "as": [
+          "ছাঁই গায়ত্ৰী",
+          "শিৰডি",
+          "সচ্চিদানন্দ",
+          "ছাঁই বাবা"
+        ],
+        "ta": [
+          "சாய் காயத்ரி",
+          "ஷீரடி",
+          "சச்சிதானந்தம்",
+          "சாயி பாபா"
+        ],
+        "te": [
+          "సాయి గాయత్రి",
+          "షిర్డీ",
+          "సచ్చిదానంద",
+          "సాయిబాబా"
+        ],
+        "kn": [
+          "ಸಾಯಿ ಗಾಯತ್ರಿ",
+          "ಶಿರಡಿ",
+          "ಸಚ್ಚಿದಾನಂದ",
+          "ಸಾಯಿ ಬಾಬಾ"
+        ],
+        "ml": [
+          "സായി ഗായത്രി",
+          "ഷിർദ്ദി",
+          "സച്ചിദാനന്ദ",
+          "സായിബാബ"
+        ],
+        "or": [
+          "ସାଇଁ ଗାୟତ୍ରୀ",
+          "ଶିରିଡ଼ି",
+          "ସଚ୍ଚିଦାନନ୍ଦ",
+          "ସାଇଁ ବାବା"
+        ],
+        "ne": [
+          "साईं गायत्री",
+          "शिर्डी",
+          "सच्चिदानन्द",
+          "साईं बाबा"
+        ],
+        "fr": [
+          "sai gayatri",
+          "shirdi",
+          "satchidananda",
+          "sai baba"
+        ],
+        "de": [
+          "sai gayatri",
+          "shirdi",
+          "satchidananda",
+          "sai baba"
+        ],
+        "es": [
+          "sai gayatri",
+          "shirdi",
+          "satchidananda",
+          "sai baba"
+        ],
+        "pt": [
+          "sai gayatri",
+          "shirdi",
+          "satchidananda",
+          "sai baba"
+        ],
+        "id": [
+          "sai gayatri",
+          "shirdi",
+          "satchidananda",
+          "sai baba"
+        ],
+        "th": [
+          "สาย คายตรี",
+          "เชอร์ดี",
+          "สัจจิทานันทะ",
+          "พระสายบาบา"
         ]
       },
       "audio": ""

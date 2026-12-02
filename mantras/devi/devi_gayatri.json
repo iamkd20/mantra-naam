@@ -4,26 +4,116 @@
   "category": "devi",
   "title": {
     "hi": "देवी गायत्री मंत्र",
-    "en": "Devi Gayatri Mantra"
+    "en": "Devi Gayatri Mantra",
+    "sa": "देवीगायत्रीमन्त्रः",
+    "pa": "ਦੇਵੀ ਗਾਇਤਰੀ ਮੰਤਰ",
+    "gu": "દેવી ગાયત્રી મંત્ર",
+    "mr": "देवी गायत्री मंत्र",
+    "bn": "দেবী গায়ত্রী মন্ত্র",
+    "as": "দেৱী গায়ত্ৰী মন্ত্ৰ",
+    "ta": "தேவி காயத்ரி மந்திரம்",
+    "te": "దేవీ గాయత్రీ మంత్రం",
+    "kn": "ದೇವಿ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+    "ml": "ദേവീ ഗായത്രി മന്ത്രം",
+    "or": "ଦେବୀ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+    "ne": "देवी गायत्री मन्त्र",
+    "fr": "Mantra Devi Gayatri",
+    "de": "Devi-Gayatri-Mantra",
+    "es": "Mantra Devi Gayatri",
+    "pt": "Mantra Devi Gayatri",
+    "id": "Mantra Devi Gayatri",
+    "th": "มนต์เทวีคายตรี"
   },
   "mantras": [
     {
       "id": "devi_gayatri",
       "title": {
         "hi": "देवी गायत्री मंत्र",
-        "en": "Devi Gayatri Mantra"
+        "en": "Devi Gayatri Mantra",
+        "sa": "देवीगायत्रीमन्त्रः",
+        "pa": "ਦੇਵੀ ਗਾਇਤਰੀ ਮੰਤਰ",
+        "gu": "દેવી ગાયત્રી મંત્ર",
+        "mr": "देवी गायत्री मंत्र",
+        "bn": "দেবী গায়ত্রী মন্ত্র",
+        "as": "দেৱী গায়ত্ৰী মন্ত্ৰ",
+        "ta": "தேவி காயத்ரி மந்திரம்",
+        "te": "దేవీ గాయత్రీ మంత్రం",
+        "kn": "ದೇವಿ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+        "ml": "ദേവീ ഗായത്രി മന്ത്രം",
+        "or": "ଦେବୀ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+        "ne": "देवी गायत्री मन्त्र",
+        "fr": "Mantra Devi Gayatri",
+        "de": "Devi-Gayatri-Mantra",
+        "es": "Mantra Devi Gayatri",
+        "pt": "Mantra Devi Gayatri",
+        "id": "Mantra Devi Gayatri",
+        "th": "มนต์เทวีคายตรี"
       },
       "mantra": {
         "hi": "ॐ महादेव्यै च विद्महे दुर्गायै च धीमहि । तन्नो देवी प्रचोदयात् ॥",
-        "en": "Om Mahadevyai Cha Vidmahe Durgayai Cha Dhimahi. Tanno Devi Prachodayat."
+        "en": "Om Mahadevyai Cha Vidmahe Durgayai Cha Dhimahi. Tanno Devi Prachodayat.",
+        "sa": "ॐ महादेव्यै च विद्महे दुर्गायै च धीमहि । तन्नो देवी प्रचोदयात् ॥",
+        "pa": "ॐ ਮਹਾਦੇਵ੍ਯੈ ਚ ਵਿਦ੍ਮਹੇ ਦੁਰ੍ਗਾਯੈ ਚ ਧੀਮਹਿ । ਤਨ੍ਨੋ ਦੇਵੀ ਪ੍ਰਚੋਦਯਾਤ੍ ॥",
+        "gu": "ૐ મહાદેવ્યૈ ચ વિદ્મહે દુર્ગાયૈ ચ ધીમહિ । તન્નો દેવી પ્રચોદયાત્ ॥",
+        "mr": "ॐ महादेव्यै च विद्महे दुर्गायै च धीमहि । तन्नो देवी प्रचोदयात् ॥",
+        "bn": "ॐ মহাদেব্যৈ চ বিদ্মহে দুর্গাযৈ চ ধীমহি । তন্নো দেবী প্রচোদযাত্ ॥",
+        "as": "ॐ মহাদেৱ্যৈ চ ৱিদ্মহে দুৰ্গাযৈ চ ধীমহি । তন্নো দেৱী প্ৰচোদযাত্ ॥",
+        "ta": "ஓம் மஹாதேவ்யை ச வித்மஹே துர்காயை ச தீமஹி . தந்நோ தேவீ ப்ரசோதயாத் ..",
+        "te": "ఓం మహాదేవ్యై చ విద్మహే దుర్గాయై చ ధీమహి । తన్నో దేవీ ప్రచోదయాత్ ॥",
+        "kn": "ಓಂ ಮಹಾದೇವ್ಯೈ ಚ ವಿದ್ಮಹೇ ದುರ್ಗಾಯೈ ಚ ಧೀಮಹಿ । ತನ್ನೋ ದೇವೀ ಪ್ರಚೋದಯಾತ್ ॥",
+        "ml": "ഓം മഹാദേവ്യൈ ച വിദ്മഹേ ദുര്ഗായൈ ച ധീമഹി । തന്നോ ദേവീ പ്രചോദയാത് ॥",
+        "or": "ଓଁ ମହାଦେବ୍ଯୈ ଚ ବିଦ୍ମହେ ଦୁର୍ଗାଯୈ ଚ ଧୀମହି । ତନ୍ନୋ ଦେବୀ ପ୍ରଚୋଦଯାତ୍ ॥",
+        "ne": "ॐ महादेव्यै च विद्महे दुर्गायै च धीमहि । तन्नो देवी प्रचोदयात् ॥",
+        "fr": "Om Mahadevyai Cha Vidmahe Durgayai Cha Dhimahi. Tanno Devi Prachodayat.",
+        "de": "Om Mahadevyai Cha Vidmahe Durgayai Cha Dhimahi. Tanno Devi Prachodayat.",
+        "es": "Om Mahadevyai Cha Vidmahe Durgayai Cha Dhimahi. Tanno Devi Prachodayat.",
+        "pt": "Om Mahadevyai Cha Vidmahe Durgayai Cha Dhimahi. Tanno Devi Prachodayat.",
+        "id": "Om Mahadevyai Cha Vidmahe Durgayai Cha Dhimahi. Tanno Devi Prachodayat.",
+        "th": "Om Mahadevyai Cha Vidmahe Durgayai Cha Dhimahi. Tanno Devi Prachodayat."
       },
       "description": {
         "hi": "देवी के दिव्य शक्ति-स्वरूप के ध्यान और भक्ति के लिए प्रचलित गायत्री शैली का मंत्र।",
-        "en": "A devotional chant associated with Devi Gayatri Mantra, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "en": "A devotional chant associated with Devi Gayatri Mantra, traditionally used for remembrance, reflection, and focused spiritual practice.",
+        "sa": "देव्याः दिव्यशक्तिस्वरूपस्य ध्यानार्थं भक्तेश्च निमित्तं प्रचलितः गायत्रीशैल्याः मन्त्रः।",
+        "pa": "ਦੇਵੀ ਦੇ ਦਿਵਯ ਸ਼ਕਤੀ-ਸਰੂਪ ਦੇ ਧਿਆਨ ਅਤੇ ਭਗਤੀ ਲਈ ਪ੍ਰਚਲਿਤ ਗਾਇਤਰੀ ਸ਼ੈਲੀ ਦਾ ਮੰਤਰ।",
+        "gu": "દેવીના દિવ્ય શક્તિ-સ્વરૂપના ધ્યાન અને ભક્તિ માટે પ્રચલિત ગાયત્રી શૈલીનો મંત્ર.",
+        "mr": "देवीच्या दिव्य शक्तिरूपाच्या ध्यानासाठी आणि भक्तीसाठी प्रचलित गायत्री शैलीचा मंत्र.",
+        "bn": "দেবীর দিব্য শক্তি-স্বরূপের ধ্যান ও ভক্তির জন্য প্রচলিত গায়ত্রী শৈলীর মন্ত্র।",
+        "as": "দেৱীৰ দিব্য শক্তি-স্বৰূপৰ ধ্যান আৰু ভক্তিৰ বাবে প্ৰচলিত গায়ত্ৰী শৈলীৰ মন্ত্ৰ।",
+        "ta": "தேவியின் தெய்வீக சக்தி வடிவத்தைத் தியானிக்கவும் பக்தி செலுத்தவும் பாராயணம் செய்யப்படும் காயத்ரி மந்திரம்.",
+        "te": "దేవి దివ్య శక్తి స్వరూపాన్ని ధ్యానించడానికి మరియు భక్తిని ప్రకటించడానికి పఠించే గాయత్రీ శైలి మంత్రం.",
+        "kn": "ದೇವಿಯ ದಿವ್ಯ ಶಕ್ತಿ ಸ್ವರೂಪದ ಧ್ಯಾನ ಮತ್ತು ಭಕ್ತಿಗಾಗಿ ಪಠಿಸುವ ಗಾಯತ್ರಿ ಶೈಲಿಯ ಮಂತ್ರ.",
+        "ml": "ദേവിയുടെ ദിവ്യ ശക്തിസ്വരൂപത്തെ ധ്യാനിക്കാനും ഭക്തി അർപ്പിക്കാനും ജപിക്കുന്ന ഗായത്രി ശൈലിയിലുള്ള മന്ത്രം.",
+        "or": "ଦେବୀଙ୍କ ଦିବ୍ୟ ଶକ୍ତି-ସ୍ୱରୂପର ଧ୍ୟାନ ଓ ଭକ୍ତି ପାଇଁ ପ୍ରଚଳିତ ଗାୟତ୍ରୀ ଶୈଳୀର ମନ୍ତ୍ର।",
+        "ne": "देवीको दिव्य शक्ति-स्वरूपको ध्यान र भक्तिका लागि प्रचलित गायत्री शैलीको मन्त्र।",
+        "fr": "Un chant dévotionnel de style Gayatri dédié à la méditation et à la dévotion envers la forme divine de la Déesse Shakti.",
+        "de": "Ein hingebungsvoller Gesang im Gayatri-Stil zur Meditation und Verehrung der göttlichen Kraft der Göttin Devi.",
+        "es": "Un canto devocional de estilo Gayatri utilizado tradicionalmente para la meditación y devoción a la forma divina de Devi.",
+        "pt": "Um cântico devocional no estilo Gayatri usado para meditação, contemplação e devoção à forma divina de Devi.",
+        "id": "Kidung devosional bergaya Gayatri untuk meditasi, perenungan, dan bhakti kepada wujud suci Devi Shakti.",
+        "th": "บทสวดคายตรีเพื่อการทำสมาธิและน้อมสักการะพระแม่เทวีผู้ทรงพลานุภาพอันศักดิ์สิทธิ์"
       },
       "meaning": {
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
+        "sa": "एषः जपः संबद्धाराध्यदेवं आध्यात्मिकपरम्परां च प्रति श्रद्धां, स्मरणं, आध्यात्मिकप्रेरणाभावं च प्रकटयति।",
+        "pa": "ਇਹ ਜਪ ਸਬੰਧਤ ਅਰਾਧਯ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਣਾ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જપ સંબંધિત આરાધ્ય અથવા આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप संबंधित आराध्य देवतेप्रती किंवा आध्यात्मिक परंपरेप्रती श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ সংশ্লিষ্ট আরাধ্য বা আধ্যাত্মিক পরম্পরার প্রতি শ্রদ্ধা, স্মরণ ও আধ্যাত্মিক অনুপ্রেরণার ভাব প্রকাশ করে।",
+        "as": "এই জপে আৰাধ্য দেৱী বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱ প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம் வழிபடும் தெய்வம் அல்லது ஆன்மீக மரபின் மீதான பக்தி, நினைவுகூரல் மற்றும் ஆன்மீக உத்வேகத்தை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణ భావాన్ని వ్యక్తపరుస్తుంది.",
+        "kn": "ಈ ಜಪವು ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಬಗೆಗಿನ ಶ್ರದ್ಧೆ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ആരാധ്യദേവതയോടോ ആത്മീയ പാരമ്പര്യത്തോടോ ഉള്ള ഭക്തിയും സ്മരണയും ആത്മീയ പ്രചോദനവും പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ସମ୍ବନ୍ଧିତ ଆରାଧ୍ୟ କିମ୍ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप सम्बन्धित आराध्य वा आध्यात्मिक परम्पराप्रतिको श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime le respect, le souvenir sacré et l’élan dévotionnel pour recevoir l’inspiration divine à travers la tradition spirituelle.",
+        "de": "Dieses Mantra drückt Verehrung, innere Besinnung und den Wunsch nach spiritueller Inspiration durch die göttliche Tradition aus.",
+        "es": "Este canto expresa reverencia, recuerdo sagrado y la intención devocional de buscar inspiración espiritual a través de la deidad.",
+        "pt": "Este cântico expressa reverência, lembrança sagrada e o propósito devocional de buscar inspiração espiritual pela tradição divina.",
+        "id": "Japa ini mengungkapkan rasa hormat, ingatan suci, dan ketulusan bhakti untuk memohon inspirasi spiritual dari tradisi suci.",
+        "th": "บทสวดนี้แสดงถึงความเคารพศรัทธา การระลึกถึง และความปรารถนาในการรับแรงบันดาลใจทางจิตวิญญาณจากพระแม่เทวี"
       },
       "keywords": {
         "hi": [
@@ -58,6 +148,173 @@
           "ya devi sarva bhuteshu",
           "sarva mangal mangalye",
           "om aing hring kling"
+        ],
+        "sa": [
+          "देवीगायत्रीमन्त्रः",
+          "देवी",
+          "मन्त्रः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः",
+          "दुर्गा"
+        ],
+        "pa": [
+          "ਦੇਵੀ ਗਾਇਤਰੀ ਮੰਤਰ",
+          "ਦੇਵੀ",
+          "ਮੰਤਰ",
+          "ਜਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ",
+          "ਦੁਰਗਾ"
+        ],
+        "gu": [
+          "દેવી ગાયત્રી મંત્ર",
+          "દેવી",
+          "મંત્ર",
+          "જપ",
+          "ધ્યાન",
+          "ભક્તિ",
+          "દુર્ગા"
+        ],
+        "mr": [
+          "देवी गायत्री मंत्र",
+          "देवी",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ती",
+          "दुर्गा"
+        ],
+        "bn": [
+          "দেবী গায়ত্রী মন্ত্র",
+          "দেবী",
+          "মন্ত্র",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি",
+          "দুর্গা"
+        ],
+        "as": [
+          "দেৱী গায়ত্ৰী মন্ত্ৰ",
+          "দেৱী",
+          "মন্ত্ৰ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি",
+          "দুৰ্গা"
+        ],
+        "ta": [
+          "தேவி காயத்ரி மந்திரம்",
+          "தேவி",
+          "மந்திரம்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி",
+          "துர்கா"
+        ],
+        "te": [
+          "దేవీ గాయత్రీ మంత్రం",
+          "దేవి",
+          "మంత్రం",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి",
+          "దుర్గా"
+        ],
+        "kn": [
+          "ದೇವಿ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+          "ದೇವಿ",
+          "ಮಂತ್ರ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ",
+          "ದುರ್ಗಾ"
+        ],
+        "ml": [
+          "ദേവീ ഗായത്രി മന്ത്രം",
+          "ദേവി",
+          "മന്ത്രം",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി",
+          "ദുർഗ്ഗ"
+        ],
+        "or": [
+          "ଦେବୀ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+          "ଦେବୀ",
+          "ମନ୍ତ୍ର",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି",
+          "ଦୁର୍ଗା"
+        ],
+        "ne": [
+          "देवी गायत्री मन्त्र",
+          "देवी",
+          "मन्त्र",
+          "जप",
+          "ध्यान",
+          "भक्ति",
+          "दुर्गा"
+        ],
+        "fr": [
+          "mantra devi gayatri",
+          "devi gayatri",
+          "devi",
+          "mantra",
+          "japa",
+          "méditation",
+          "dévotion",
+          "durga"
+        ],
+        "de": [
+          "devi gayatri mantra",
+          "devi gayatri",
+          "devi",
+          "mantra",
+          "japa",
+          "meditation",
+          "hingabe",
+          "durga"
+        ],
+        "es": [
+          "mantra devi gayatri",
+          "devi gayatri",
+          "devi",
+          "mantra",
+          "japa",
+          "meditación",
+          "devoción",
+          "durga"
+        ],
+        "pt": [
+          "mantra devi gayatri",
+          "devi gayatri",
+          "devi",
+          "mantra",
+          "japa",
+          "meditação",
+          "devoção",
+          "durga"
+        ],
+        "id": [
+          "mantra devi gayatri",
+          "devi gayatri",
+          "devi",
+          "mantra",
+          "japa",
+          "meditasi",
+          "bhakti",
+          "durga"
+        ],
+        "th": [
+          "มนต์เทวีคายตรี",
+          "เทวีคายตรี",
+          "เทวี",
+          "มนต์",
+          "ภาวนา",
+          "สมาธิ",
+          "พระแม่ทุรคา"
         ]
       },
       "audio": "devi_gayatri.mp3"

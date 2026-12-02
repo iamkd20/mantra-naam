@@ -4,26 +4,116 @@
   "category": "shiva_parvati",
   "title": {
     "hi": "गौरीपति मंत्र",
-    "en": "Gauripati Mantra"
+    "en": "Gauripati Mantra",
+    "sa": "गौरीपतिमन्त्रः",
+    "pa": "ਗੌਰੀਪਤੀ ਮੰਤਰ",
+    "gu": "ગૌરીપતિ મંત્ર",
+    "mr": "गौरीपती मंत्र",
+    "bn": "গৌরীপতি মন্ত্র",
+    "as": "গৌৰীপতি মন্ত্ৰ",
+    "ta": "கௌரிபதி மந்திரம்",
+    "te": "గౌరీపతి మంత్రం",
+    "kn": "ಗೌರಿಪತಿ ಮಂತ್ರ",
+    "ml": "ഗൗരിപതി മന്ത്രം",
+    "or": "ଗୌରୀପତି ମନ୍ତ୍ର",
+    "ne": "गौरीपति मन्त्र",
+    "fr": "Mantra Gauripati",
+    "de": "Gauripati Mantra",
+    "es": "Mantra Gauripati",
+    "pt": "Mantra Gauripati",
+    "id": "Mantra Gauripati",
+    "th": "เคารีปติ มันตรา"
   },
   "mantras": [
     {
       "id": "girishwara_gauri_mantra",
       "title": {
         "hi": "गौरीपति मंत्र",
-        "en": "Gauripati Mantra"
+        "en": "Gauripati Mantra",
+        "sa": "गौरीपतिमन्त्रः",
+        "pa": "ਗੌਰੀਪਤੀ ਮੰਤਰ",
+        "gu": "ગૌરીપતિ મંત્ર",
+        "mr": "गौरीपती मंत्र",
+        "bn": "গৌরীপতি মন্ত্র",
+        "as": "গৌৰীপতি মন্ত্ৰ",
+        "ta": "கௌரிபதி மந்திரம்",
+        "te": "గౌరీపతి మంత్రం",
+        "kn": "ಗೌರಿಪತಿ ಮಂತ್ರ",
+        "ml": "ഗൗരിപതി മന്ത്രം",
+        "or": "ଗୌରୀପତି ମନ୍ତ୍ର",
+        "ne": "गौरीपति मन्त्र",
+        "fr": "Mantra Gauripati",
+        "de": "Gauripati Mantra",
+        "es": "Mantra Gauripati",
+        "pt": "Mantra Gauripati",
+        "id": "Mantra Gauripati",
+        "th": "เคารีปติ มันตรา"
       },
       "mantra": {
         "hi": "ॐ गौरीपतये नमः ॥",
-        "en": "Om Gauripataye Namah."
+        "en": "Om Gauripataye Namah.",
+        "sa": "ॐ गौरीपतये नमः ॥",
+        "pa": "ॐ ਗੌਰੀਪਤਯੇ ਨਮਹ ॥",
+        "gu": "ૐ ગૌરીપતયે નમઃ ॥",
+        "mr": "ॐ गौरीपतये नमः ॥",
+        "bn": "ॐ গৌরীপতযে নমঃ ॥",
+        "as": "ॐ গৌৰীপতযে নমঃ ॥",
+        "ta": "ஓம் கௌரீபதயே நமஃ ..",
+        "te": "ఓం గౌరీపతయే నమః ॥",
+        "kn": "ಓಂ ಗೌರೀಪತಯೇ ನಮಃ ॥",
+        "ml": "ഓം ഗൌരീപതയേ നമഃ ॥",
+        "or": "ଓଁ ଗୌରୀପତଯେ ନମଃ ॥",
+        "ne": "ॐ गौरीपतये नमः ॥",
+        "fr": "Om Gauripataye Namah.",
+        "de": "Om Gauripataye Namah.",
+        "es": "Om Gauripataye Namah.",
+        "pt": "Om Gauripataye Namah.",
+        "id": "Om Gauripataye Namah.",
+        "th": "Om Gauripataye Namah."
       },
       "description": {
         "hi": "यह भगवान शिव को देवी गौरी के पति और दिव्य सहचर के रूप में स्मरण करने वाला नाम-जप मंत्र है।",
-        "en": "This is a name-japa mantra that remembers Lord Shiva as the divine consort of Goddess Gauri."
+        "en": "This is a name-japa mantra that remembers Lord Shiva as the divine consort of Goddess Gauri.",
+        "sa": "भगवन्तं शिवं देव्याः गौर्याः पतिं दिव्यसहचरं च रूपेण स्मरन् नामजपमन्त्रः।",
+        "pa": "ਇਹ ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਦੇਵੀ ਗੌਰੀ ਦੇ ਪਤੀ ਅਤੇ ਦਿਵਿਆ ਸਾਥੀ ਦੇ ਰੂਪ ਵਿੱਚ ਯਾਦ ਕਰਨ ਵਾਲਾ ਨਾਮ-ਜਾਪ ਮੰਤਰ ਹੈ।",
+        "gu": "આ ભગવાન શિવને દેવી ગૌરીના પતિ અને દિવ્ય સહચર તરીકે સ્મરણ કરતો નામ-જપ મંત્ર છે.",
+        "mr": "हा भगवान शिवाला देवी गौरीचे पती आणि दिव्य सहचर म्हणून स्मरण करणारा नामजप मंत्र आहे.",
+        "bn": "এটি ভগবান শিবকে দেবী গৌরীর পতি ও দিব্য সহচর রূপে স্মরণ করার নাম-জপ মন্ত্র।",
+        "as": "এইটো ভগৱান শিৱক দেৱী গৌৰীৰ পতি আৰু দিব্য সহচৰ ৰূপে স্মৰণ কৰা নাম-জপ মন্ত্ৰ।",
+        "ta": "சிவபெருமானை அன்னை கௌரியின் தெய்வீக மணாளனாக நினைவுகூரும் நாம ஜப மந்திரம்.",
+        "te": "పరమశివుడిని గౌరీ దేవి దివ్య పతిగా స్మరించే నామ జప మంత్రం.",
+        "kn": "ಭಗವಾನ್ ಶಿವನನ್ನು ದೇವಿ ಗೌರಿಯ ದಿವ್ಯ ಪತಿಯಾಗಿ ಸ್ಮರಿಸುವ ನಾಮಜಪ ಮಂತ್ರ.",
+        "ml": "ഗൗരീദേവിയുടെ ദിവ്യനായ പതിയായി പരമശിവനെ സ്മരിക്കുന്ന നാമജപ മന്ത്രം.",
+        "or": "ଏହା ଭଗବାନ ଶିବଙ୍କୁ ଦେବୀ ଗୌରୀଙ୍କ ପତି ଏବଂ ଦିବ୍ୟ ସହଚର ଭାବେ ସ୍ମରଣ କରୁଥିବା ନାମଜପ ମନ୍ତ୍ର।",
+        "ne": "यो भगवान् शिवलाई देवी गौरीको पति र दिव्य सहचरका रूपमा स्मरण गर्ने नाम-जप मन्त्र हो।",
+        "fr": "Un mantra de répétition du nom qui évoque le Seigneur Shiva en tant que divin époux de la Déesse Gauri.",
+        "de": "Ein Namen-Japa-Mantra, das Gott Shiva als den göttlichen Gemahl der Göttin Gauri verehrt.",
+        "es": "Un mantra de repetición del nombre que recuerda al Señor Shiva como el divino consorte de la Diosa Gauri.",
+        "pt": "Um mantra de repetição do nome que recorda o Senhor Shiva como o divino consorte da Deusa Gauri.",
+        "id": "Mantra japa nama yang mengenang Dewa Siwa sebagai pendamping ilahi Dewi Gauri.",
+        "th": "มนตราจปะเพื่อระลึกถึงพระศิวะในฐานะพระสวามีอันศักดิ์สิทธิ์แห่งพระแม่เคารี"
       },
       "meaning": {
         "hi": "मैं भगवान शिव को प्रणाम करता हूँ, जो देवी गौरी के पति हैं।",
-        "en": "I bow to Lord Shiva, who is the consort of Goddess Gauri."
+        "en": "I bow to Lord Shiva, who is the consort of Goddess Gauri.",
+        "sa": "देव्याः गौर्याः पतिं भगवन्तं शिवं प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ, ਜੋ ਦੇਵੀ ਗੌਰੀ ਦੇ ਪਤੀ ਹਨ।",
+        "gu": "હું ભગવાન શિવને પ્રણામ કરું છું, જે દેવી ગૌરીના પતિ છે.",
+        "mr": "देवी गौरीचे पती असलेल्या भगवान शिवाला मी प्रणाम करतो.",
+        "bn": "দেবী গৌরীর পতি ভগবান শিবকে আমি প্রণাম করি।",
+        "as": "দেৱী গৌৰীৰ পতি ভগৱান শিৱক মই প্ৰণাম জনাওঁ।",
+        "ta": "அன்னை கௌரியின் மணாளனான சிவபெருமானை வணங்குகிறேன்.",
+        "te": "గౌరీ దేవి పతి అయిన పరమశివునికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ದೇವಿ ಗೌರಿಯ ಪತಿಯಾದ ಭಗವಾನ್ ಶಿವನಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഗൗരീദേവിയുടെ പതിയായ പരമശിവനെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ଦେବୀ ଗୌରୀଙ୍କ ପତି ଭଗବାନ ଶିବଙ୍କୁ ମୁଁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म देवी गौरीका पति भगवान् शिवलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Shiva, l'époux de la Déesse Gauri.",
+        "de": "Ich verneige mich vor Gott Shiva, dem Gemahl der Göttin Gauri.",
+        "es": "Me inclino ante el Señor Shiva, el consorte de la Diosa Gauri.",
+        "pt": "Eu me inclino diante do Senhor Shiva, o consorte da Deusa Gauri.",
+        "id": "Aku bersujud kepada Dewa Siwa, suami Dewi Gauri.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระศิวะ พระสวามีแห่งพระแม่เคารี"
       },
       "keywords": {
         "hi": [
@@ -64,6 +154,126 @@
           "parbati",
           "om namah shivay",
           "har har mahadev"
+        ],
+        "sa": [
+          "गौरीपतिमन्त्रः",
+          "ॐ गौरीपतये नमः",
+          "गौरीपतिः",
+          "गौरीशङ्करः",
+          "शिवपार्वती"
+        ],
+        "pa": [
+          "ਗੌਰੀਪਤੀ ਮੰਤਰ",
+          "ਓਮ ਗੌਰੀਪਤਯੇ ਨਮਹ",
+          "ਗੌਰੀਪਤੀ",
+          "ਗੌਰੀ ਸ਼ੰਕਰ",
+          "ਸ਼ਿਵ ਪਾਰਵਤੀ"
+        ],
+        "gu": [
+          "ગૌરીપતિ મંત્ર",
+          "ૐ ગૌરીપતયે નમઃ",
+          "ગૌરીપતિ",
+          "ગૌરી શંકર",
+          "શિવ પાર્વતી"
+        ],
+        "mr": [
+          "गौरीपती मंत्र",
+          "ॐ गौरीपतये नमः",
+          "गौरीपती",
+          "गौरी शंकर",
+          "शिव पार्वती"
+        ],
+        "bn": [
+          "গৌরীপতি মন্ত্র",
+          "ওঁ গৌরীপতয়ে নমঃ",
+          "গৌরীপতি",
+          "গৌরী শঙ্কর",
+          "শিব পার্বতী"
+        ],
+        "as": [
+          "গৌৰীপতি মন্ত্ৰ",
+          "ওঁ গৌৰীপতয়ে নমঃ",
+          "গৌৰীপতি",
+          "গৌৰী শংকৰ",
+          "শিৱ পাৰ্বতী"
+        ],
+        "ta": [
+          "கௌரிபதி மந்திரம்",
+          "கௌரிபதி",
+          "கௌரி சங்கரர்",
+          "சிவன் பார்வதி"
+        ],
+        "te": [
+          "గౌరీపతి మంత్రం",
+          "గౌరీపతి",
+          "గౌరీ శంకర",
+          "శివ పార్వతి"
+        ],
+        "kn": [
+          "ಗೌರಿಪತಿ ಮಂತ್ರ",
+          "ಗೌರಿಪತಿ",
+          "ಗೌರಿ ಶಂಕರ",
+          "ಶಿವ ಪಾರ್ವತಿ"
+        ],
+        "ml": [
+          "ഗൗരിപതി മന്ത്രം",
+          "ഗൗരിപതി",
+          "ഗൗരി ശങ്കരൻ",
+          "ശിവ പാർവ്വതി"
+        ],
+        "or": [
+          "ଗୌରୀପତି ମନ୍ତ୍ର",
+          "ଗୌରୀପତି",
+          "ଗୌରୀ ଶଙ୍କର",
+          "ଶିବ ପାର୍ବତୀ"
+        ],
+        "ne": [
+          "गौरीपति मन्त्र",
+          "ॐ गौरीपतये नमः",
+          "गौरीपति",
+          "गौरी शङ्कर",
+          "शिव पार्वती"
+        ],
+        "fr": [
+          "gauripati mantra",
+          "om gauripataye namah",
+          "gauripati",
+          "gauri shankar",
+          "shiva parvati"
+        ],
+        "de": [
+          "gauripati mantra",
+          "om gauripataye namah",
+          "gauripati",
+          "gauri shankar",
+          "shiva parvati"
+        ],
+        "es": [
+          "gauripati mantra",
+          "om gauripataye namah",
+          "gauripati",
+          "gauri shankar",
+          "shiva parvati"
+        ],
+        "pt": [
+          "gauripati mantra",
+          "om gauripataye namah",
+          "gauripati",
+          "gauri shankar",
+          "shiva parvati"
+        ],
+        "id": [
+          "gauripati mantra",
+          "om gauripataye namah",
+          "gauripati",
+          "gauri shankar",
+          "siwa parvati"
+        ],
+        "th": [
+          "เคารีปติ มันตรา",
+          "โอม เคารีปะตะเย นะมะห์",
+          "เคารี ศังกร",
+          "พระศิวะ พระแม่ปารวตี"
         ]
       },
       "audio": "girishwara_gauri_mantra.mp3"

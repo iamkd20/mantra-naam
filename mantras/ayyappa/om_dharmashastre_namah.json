@@ -3,29 +3,125 @@
   "id": "om_dharmashastre_namah",
   "category": "ayyappa",
   "title": {
+    "en": "Om Dharmashastre Namah",
     "hi": "ॐ धर्मशास्त्रे नमः",
-    "en": "Om Dharmashastre Namah"
+    "sa": "ॐ धर्मशास्त्रे नमः",
+    "pa": "ਓਮ ਧਰਮਸ਼ਾਸਤ੍ਰੇ ਨਮਹ",
+    "gu": "ઓમ ધર્મશાસ્ત્રે નમઃ",
+    "mr": "ॐ धर्मशास्त्रे नमः",
+    "bn": "ওঁ ধর্মশাস্ত্রে নমঃ",
+    "as": "ওঁ ধৰ্মশাস্ত্ৰে নমঃ",
+    "ta": "ஓம் தர்மசாஸ்த்ரே நமஹ",
+    "te": "ఓం ధర్మశాస్త్రే నమః",
+    "kn": "ಓಂ ಧರ್ಮಶಾಸ್ತ್ರೇ ನಮಃ",
+    "ml": "ഓം ധർമ്മശാസ്ത്രേ നമഃ",
+    "or": "ଓଁ ଧର୍ମଶାସ୍ତ୍ରେ ନମଃ",
+    "ne": "ॐ धर्मशास्त्रे नमः",
+    "fr": "Om Dharmashastre Namah",
+    "de": "Om Dharmashastre Namah",
+    "es": "Om Dharmashastre Namah",
+    "pt": "Om Dharmashastre Namah",
+    "id": "Om Dharmashastre Namah",
+    "th": "โอม ธรรมศาสเตร นะมะห์"
   },
   "mantras": [
     {
       "id": "om_dharmashastre_namah",
       "title": {
+        "en": "Om Dharmashastre Namah",
         "hi": "ॐ धर्मशास्त्रे नमः",
-        "en": "Om Dharmashastre Namah"
+        "sa": "ॐ धर्मशास्त्रे नमः",
+        "pa": "ਓਮ ਧਰਮਸ਼ਾਸਤ੍ਰੇ ਨਮਹ",
+        "gu": "ઓમ ધર્મશાસ્ત્રે નમઃ",
+        "mr": "ॐ धर्मशास्त्रे नमः",
+        "bn": "ওঁ ধর্মশাস্ত্রে নমঃ",
+        "as": "ওঁ ধৰ্মশাস্ত্ৰে নমঃ",
+        "ta": "ஓம் தர்மசாஸ்த்ரே நமஹ",
+        "te": "ఓం ధర్మశాస్త్రే నమః",
+        "kn": "ಓಂ ಧರ್ಮಶಾಸ್ತ್ರೇ ನಮಃ",
+        "ml": "ഓം ധർമ്മശാസ്ത്രേ നമഃ",
+        "or": "ଓଁ ଧର୍ମଶାସ୍ତ୍ରେ ନମଃ",
+        "ne": "ॐ धर्मशास्त्रे नमः",
+        "fr": "Om Dharmashastre Namah",
+        "de": "Om Dharmashastre Namah",
+        "es": "Om Dharmashastre Namah",
+        "pt": "Om Dharmashastre Namah",
+        "id": "Om Dharmashastre Namah",
+        "th": "โอม ธรรมศาสเตร นะมะห์"
       },
       "mantra": {
         "hi": "ॐ धर्मशास्त्रे नमः ॥",
-        "en": "Om Dharmashastre Namah."
+        "en": "Om Dharmashastre Namah.",
+        "sa": "ॐ धर्मशास्त्रे नमः ॥",
+        "pa": "ॐ ਧਰ੍ਮਸ਼ਾਸ੍ਤ੍ਰੇ ਨਮਹ ॥",
+        "gu": "ૐ ધર્મશાસ્ત્રે નમઃ ॥",
+        "mr": "ॐ धर्मशास्त्रे नमः ॥",
+        "bn": "ॐ ধর্মশাস্ত্রে নমঃ ॥",
+        "as": "ॐ ধৰ্মশাস্ত্ৰে নমঃ ॥",
+        "ta": "ஓம் தர்மஶாஸ்த்ரே நமஃ ..",
+        "te": "ఓం ధర్మశాస్త్రే నమః ॥",
+        "kn": "ಓಂ ಧರ್ಮಶಾಸ್ತ್ರೇ ನಮಃ ॥",
+        "ml": "ഓം ധര്മശാസ്ത്രേ നമഃ ॥",
+        "or": "ଓଁ ଧର୍ମଶାସ୍ତ୍ରେ ନମଃ ॥",
+        "ne": "ॐ धर्मशास्त्रे नमः ॥",
+        "fr": "Om Dharmashastre Namah.",
+        "de": "Om Dharmashastre Namah.",
+        "es": "Om Dharmashastre Namah.",
+        "pt": "Om Dharmashastre Namah.",
+        "id": "Om Dharmashastre Namah.",
+        "th": "Om Dharmashastre Namah."
       },
       "description": {
+        "en": "This mantra invokes Lord Ayyappa as the supreme protector and enforcer of Dharma (righteousness).",
         "hi": "यह मंत्र भगवान अय्यप्पा को धर्म के रक्षक और प्रवर्तक के रूप में स्मरण करता है।",
-        "en": "This mantra invokes Lord Ayyappa as the supreme protector and enforcer of Dharma (righteousness)."
+        "sa": "अयं मन्त्रः भगवन्तम् अय्यप्पां धर्मस्य रक्षकं प्रवर्तकं च रूपेण स्मरति।",
+        "pa": "ਇਹ ਮੰਤਰ ਭਗਵਾਨ ਅਯੱਪਾ ਨੂੰ ਧਰਮ ਦੇ ਰੱਖਿਅਕ ਅਤੇ ਪ੍ਰਵਰਤਕ ਵਜੋਂ ਯਾਦ ਕਰਦਾ ਹੈ।",
+        "gu": "આ મંત્ર ભગવાન અય્યપ્પાને ધર્મના રક્ષક અને પ્રવર્તક તરીકે સ્મરણ કરે છે.",
+        "mr": "हा मंत्र भगवान अय्यप्पा यांना धर्माचे रक्षक आणि प्रवर्तक म्हणून स्मरण करतो.",
+        "bn": "এই মন্ত্রটি ভগবান অয়্যপ্পাকে ধর্মের রক্ষক এবং প্রবর্তক রূপে স্মরণ করে।",
+        "as": "এই মন্ত্ৰই ভগৱান অয়্যপ্পাক ধৰ্মৰ ৰক্ষক আৰু প্ৰৱৰ্তক ৰূপে স্মৰণ কৰে।",
+        "ta": "இந்த மந்திரம் பகவான் ஐயப்பனை தர்மத்தின் காவலராகவும் நெறியாளராகவும் போற்றித் துதிக்கிறது.",
+        "te": "ఈ మంత్రం శ్రీ అయ్యప్ప స్వామిని ధర్మ రక్షకుడిగా మరియు ధర్మ స్థాపకుడిగా స్మరిస్తుంది.",
+        "kn": "ಈ ಮಂತ್ರವು ಭಗವಾನ್ ಅಯ್ಯಪ್ಪನನ್ನು ಧರ್ಮದ ರಕ್ಷಕ ಮತ್ತು ಪ್ರವರ್ತಕನಾಗಿ ಸ್ಮರಿಸುತ್ತದೆ.",
+        "ml": "ഭഗവാൻ അയ്യപ്പനെ ധർമ്മത്തിന്റെ സംരക്ഷകനും പരിപാലകനുമായി സ്മരിക്കുന്ന മന്ത്രമാണിത്.",
+        "or": "ଏହି ମନ୍ତ୍ର ଭଗବାନ ଅୟ୍ୟପ୍ପାଙ୍କୁ ଧର୍ମର ରକ୍ଷକ ଏବଂ ପ୍ରବର୍ତ୍ତକ ଭାବରେ ସ୍ମରଣ କରେ।",
+        "ne": "यो मन्त्रले भगवान् अय्यप्पालाई धर्मको रक्षक र प्रवर्तकका रूपमा स्मरण गर्दछ।",
+        "fr": "Ce mantra invoque le Seigneur Ayyappa en tant que protecteur suprême et garant du Dharma (la droiture).",
+        "de": "Dieses Mantra ruft Lord Ayyappa als höchsten Beschützer und Hüter des Dharma (der Rechtschaffenheit) an.",
+        "es": "Este mantra invoca al Señor Ayyappa como el supremo protector y guardián del Dharma (la rectitud).",
+        "pt": "Este mantra invoca o Senhor Ayyappa como o supremo protetor e guardião do Dharma (retidão).",
+        "id": "Mantra ini memanggil Dewa Ayyappa sebagai pelindung tertinggi dan penegak Dharma (kebenaran).",
+        "th": "มนตรานี้อัญเชิญพระอัยยัปปาในฐานะผู้พิทักษ์และผู้ธำรงไว้ซึ่งธรรมะอันสูงสุด"
       },
       "meaning": {
+        "en": "Salutations to Lord Ayyappa, the protector of Dharma.",
         "hi": "धर्म के रक्षक और स्वामी भगवान अय्यप्पा को प्रणाम।",
-        "en": "Salutations to Lord Ayyappa, the protector of Dharma."
+        "sa": "धर्मस्य रक्षकाय स्वामिने भगवते अय्यप्पाय नमः।",
+        "pa": "ਧਰਮ ਦੇ ਰੱਖਿਅਕ ਭਗਵਾਨ ਅਯੱਪਾ ਨੂੰ ਪ੍ਰਣਾਮ।",
+        "gu": "ધર્મના રક્ષક ભગવાન અય્યપ્પાને પ્રણામ.",
+        "mr": "धर्माचे रक्षक भगवान अय्यप्पा यांना प्रणाम.",
+        "bn": "ধর্মের রক্ষক ভগবান অয়্যপ্পাকে প্রণাম।",
+        "as": "ধৰ্মৰ ৰক্ষক ভগৱান অয়্যপ্পাক প্ৰণাম।",
+        "ta": "தர்மத்தின் காவலரான பகவான் ஐயப்பனுக்கு நமஸ்காரம்.",
+        "te": "ధర్మ రక్షకుడైన శ్రీ అయ్యప్ప స్వామికి నమస్కారం.",
+        "kn": "ಧರ್ಮದ ರಕ್ಷಕನಾದ ಭಗವಾನ್ ಅಯ್ಯಪ್ಪನಿಗೆ ನಮಸ್ಕಾರ.",
+        "ml": "ധർമ്മത്തിന്റെ സംരക്ഷകനായ അയ്യപ്പ ഭഗവാന് നമസ്കാരം.",
+        "or": "ଧର୍ମର ରକ୍ଷକ ଭଗବାନ ଅୟ୍ୟପ୍ପାଙ୍କୁ ପ୍ରଣାମ।",
+        "ne": "धर्मका रक्षक भगवान् अय्यप्पालाई प्रणाम।",
+        "fr": "Salutations au Seigneur Ayyappa, le protecteur du Dharma.",
+        "de": "Grüße an Lord Ayyappa, den Beschützer des Dharma.",
+        "es": "Saludos al Señor Ayyappa, el protector del Dharma.",
+        "pt": "Saudações ao Senhor Ayyappa, o protetor do Dharma.",
+        "id": "Salam hormat kepada Dewa Ayyappa, pelindung Dharma.",
+        "th": "ขอนอบน้อมแด่พระอัยยัปปา ผู้พิทักษ์แห่งธรรม"
       },
       "keywords": {
+        "en": [
+          "om dharmashastre namah",
+          "dharmashasta",
+          "swamiye sharanam ayyappa",
+          "om swamiye"
+        ],
         "hi": [
           "ॐ धर्मशास्त्रे नमः",
           "धर्मशास्ता",
@@ -34,11 +130,112 @@
           "अय्यपा",
           "अयप्पा"
         ],
-        "en": [
+        "sa": [
+          "ॐ धर्मशास्त्रे नमः",
+          "धर्मशास्ता",
+          "अय्यप्पा",
+          "मन्त्रः"
+        ],
+        "pa": [
+          "ਓਮ ਧਰਮਸ਼ਾਸਤ੍ਰੇ ਨਮਹ",
+          "ਧਰਮਸ਼ਾਸਤਾ",
+          "ਅਯੱਪਾ",
+          "ਮੰਤਰ"
+        ],
+        "gu": [
+          "ઓમ ધર્મશાસ્ત્રે નમઃ",
+          "ધર્મશાસ્તા",
+          "અય્યપ્પા",
+          "મંત્ર"
+        ],
+        "mr": [
+          "ॐ धर्मशास्त्रे नमः",
+          "धर्मशास्ता",
+          "अय्यप्पा",
+          "मंत्र"
+        ],
+        "bn": [
+          "ওঁ ধর্মশাস্ত্রে নমঃ",
+          "ধর্মশাস্তা",
+          "অয়্যপ্পা",
+          "মন্ত্র"
+        ],
+        "as": [
+          "ওঁ ধৰ্মশাস্ত্ৰে নমঃ",
+          "ধৰ্মশাস্তা",
+          "অয়্যপ্পা",
+          "মন্ত্ৰ"
+        ],
+        "ta": [
+          "ஓம் தர்மசாஸ்த்ரே நமஹ",
+          "தர்மசாஸ்தா",
+          "ஐயப்பன்",
+          "மந்திரம்"
+        ],
+        "te": [
+          "ఓం ధర్మశాస్త్రే నమః",
+          "ధర్మశాస్తా",
+          "అయ్యప్ప",
+          "మంత్రం"
+        ],
+        "kn": [
+          "ಓಂ ಧರ್ಮಶಾಸ್ತ್ರೇ ನಮಃ",
+          "ಧರ್ಮಶಾಸ್ತಾ",
+          "ಅಯ್ಯಪ್ಪ",
+          "ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ഓം ധർമ്മശാസ്ത്രേ നമഃ",
+          "ധർമ്മശാസ്താവ്",
+          "അയ്യപ്പൻ",
+          "മന്ത്രം"
+        ],
+        "or": [
+          "ଓଁ ଧର୍ମଶାସ୍ତ୍ରେ ନମଃ",
+          "ଧର୍ମଶାସ୍ତା",
+          "ଅୟ୍ୟପ୍ପା",
+          "ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "ॐ धर्मशास्त्रे नमः",
+          "धर्मशास्ता",
+          "अय्यप्पा",
+          "मन्त्र"
+        ],
+        "fr": [
           "om dharmashastre namah",
           "dharmashasta",
-          "swamiye sharanam ayyappa",
-          "om swamiye"
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "de": [
+          "om dharmashastre namah",
+          "dharmashasta",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "es": [
+          "om dharmashastre namah",
+          "dharmashasta",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "pt": [
+          "om dharmashastre namah",
+          "dharmashasta",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "id": [
+          "om dharmashastre namah",
+          "dharmashasta",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "th": [
+          "โอม ธรรมศาสเตร นะมะห์",
+          "ธรรมศาสตา",
+          "พระอัยยัปปา"
         ]
       },
       "audio": "om_dharmashastre_namah.mp3"

@@ -4,26 +4,116 @@
   "category": "nav_graha",
   "title": {
     "hi": "शुक्र गायत्री",
-    "en": "Shukra Gayatri"
+    "en": "Shukra Gayatri",
+    "sa": "शुक्र गायत्री",
+    "pa": "ਸ਼ੁਕਰ ਗਾਇਤਰੀ",
+    "gu": "શુક્ર ગાયત્રી",
+    "mr": "शुक्र गायत्री",
+    "bn": "শুক্র গায়ত্রী",
+    "as": "শুক্ৰ গায়ত্ৰী",
+    "ta": "சுக்கிர காயத்ரி",
+    "te": "శుక్ర గాయత్రి",
+    "kn": "ಶುಕ್ರ ಗಾಯತ್ರಿ",
+    "ml": "ശുക്ര ഗായത്രി",
+    "or": "ଶୁକ୍ର ଗାୟତ୍ରୀ",
+    "ne": "शुक्र गायत्री",
+    "fr": "Shukra Gayatri",
+    "de": "Shukra Gayatri",
+    "es": "Shukra Gayatri",
+    "pt": "Shukra Gayatri",
+    "id": "Shukra Gayatri",
+    "th": "พระศุกร์ คายตรี"
   },
   "mantras": [
     {
       "id": "shukra_gayatri",
       "title": {
         "hi": "शुक्र गायत्री",
-        "en": "Shukra Gayatri"
+        "en": "Shukra Gayatri",
+        "sa": "शुक्र गायत्री",
+        "pa": "ਸ਼ੁਕਰ ਗਾਇਤਰੀ",
+        "gu": "શુક્ર ગાયત્રી",
+        "mr": "शुक्र गायत्री",
+        "bn": "শুক্র গায়ত্রী",
+        "as": "শুক্ৰ গায়ত্ৰী",
+        "ta": "சுக்கிர காயத்ரி",
+        "te": "శుక్ర గాయత్రి",
+        "kn": "ಶುಕ್ರ ಗಾಯತ್ರಿ",
+        "ml": "ശുക്ര ഗായത്രി",
+        "or": "ଶୁକ୍ର ଗାୟତ୍ରୀ",
+        "ne": "शुक्र गायत्री",
+        "fr": "Shukra Gayatri",
+        "de": "Shukra Gayatri",
+        "es": "Shukra Gayatri",
+        "pt": "Shukra Gayatri",
+        "id": "Shukra Gayatri",
+        "th": "พระศุกร์ คายตรี"
       },
       "mantra": {
         "hi": "ॐ भार्गवाय विद्महे दैत्यगुरवे धीमहि। तन्नः शुक्रः प्रचोदयात्॥",
-        "en": "Om Bhārgavāya Vidmahe Daityagurave Dhīmahi Tanno Śukraḥ Pracodayāt"
+        "en": "Om Bhārgavāya Vidmahe Daityagurave Dhīmahi Tanno Śukraḥ Pracodayāt",
+        "sa": "ॐ भार्गवाय विद्महे दैत्यगुरवे धीमहि। तन्नः शुक्रः प्रचोदयात्॥",
+        "pa": "ॐ ਭਾਰ੍ਗਵਾਯ ਵਿਦ੍ਮਹੇ ਦੈਤ੍ਯਗੁਰਵੇ ਧੀਮਹਿ। ਤਨ੍ਨਹ ਸ਼ੁਕ੍ਰਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ ભાર્ગવાય વિદ્મહે દૈત્યગુરવે ધીમહિ। તન્નઃ શુક્રઃ પ્રચોદયાત્॥",
+        "mr": "ॐ भार्गवाय विद्महे दैत्यगुरवे धीमहि। तन्नः शुक्रः प्रचोदयात्॥",
+        "bn": "ॐ ভার্গবায বিদ্মহে দৈত্যগুরবে ধীমহি। তন্নঃ শুক্রঃ প্রচোদযাত্॥",
+        "as": "ॐ ভাৰ্গৱায ৱিদ্মহে দৈত্যগুৰৱে ধীমহি। তন্নঃ শুক্ৰঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் பார்கவாய வித்மஹே தைத்யகுரவே தீமஹி. தந்நஃ ஶுக்ரஃ ப்ரசோதயாத்..",
+        "te": "ఓం భార్గవాయ విద్మహే దైత్యగురవే ధీమహి। తన్నః శుక్రః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಭಾರ್ಗವಾಯ ವಿದ್ಮಹೇ ದೈತ್ಯಗುರವೇ ಧೀಮಹಿ। ತನ್ನಃ ಶುಕ್ರಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം ഭാര്ഗവായ വിദ്മഹേ ദൈത്യഗുരവേ ധീമഹി। തന്നഃ ശുക്രഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ ଭାର୍ଗବାଯ ବିଦ୍ମହେ ଦୈତ୍ଯଗୁରବେ ଧୀମହି। ତନ୍ନଃ ଶୁକ୍ରଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ भार्गवाय विद्महे दैत्यगुरवे धीमहि। तन्नः शुक्रः प्रचोदयात्॥",
+        "fr": "Om Bhārgavāya Vidmahe Daityagurave Dhīmahi Tanno Śukraḥ Pracodayāt",
+        "de": "Om Bhārgavāya Vidmahe Daityagurave Dhīmahi Tanno Śukraḥ Pracodayāt",
+        "es": "Om Bhārgavāya Vidmahe Daityagurave Dhīmahi Tanno Śukraḥ Pracodayāt",
+        "pt": "Om Bhārgavāya Vidmahe Daityagurave Dhīmahi Tanno Śukraḥ Pracodayāt",
+        "id": "Om Bhārgavāya Vidmahe Daityagurave Dhīmahi Tanno Śukraḥ Pracodayāt",
+        "th": "Om Bhārgavāya Vidmahe Daityagurave Dhīmahi Tanno Śukraḥ Pracodayāt"
       },
       "description": {
         "hi": "भगवान शुक्र की कृपा, समृद्धि, सौंदर्य एवं सद्बुद्धि के लिए प्रसिद्ध गायत्री मंत्र।",
-        "en": "A Gayatri mantra invoking Lord Shukra for prosperity, beauty, wisdom, and divine grace."
+        "en": "A Gayatri mantra invoking Lord Shukra for prosperity, beauty, wisdom, and divine grace.",
+        "sa": "भगवतः शुक्रस्य कृपां समृद्धिं सौन्दर्यं सद्बुद्धिं च प्राप्तुं प्रसिद्धः गायत्रीमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਸ਼ੁਕਰ ਦੀ ਕਿਰਪਾ, ਖੁਸ਼ਹਾਲੀ, ਸੁੰਦਰਤਾ, ਗਿਆਨ ਅਤੇ ਦੈਵੀ ਅਨੁਗ੍ਰਹਿ ਲਈ ਪ੍ਰਸਿੱਧ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "ભગવાન શુક્રની કૃપા, સમૃદ્ધિ, સૌંદર્ય અને સદ્બુદ્ધિ માટે પ્રસિદ્ધ ગાયત્રી મંત્ર.",
+        "mr": "भगवान शुक्रांची कृपा, समृद्धी, सौंदर्य आणि सद्बुद्धीसाठी प्रसिद्ध गायत्री मंत्र.",
+        "bn": "ভগবান শুক্রের কৃপা, সমৃদ্ধি, সৌন্দর্য ও সদ্‌বুদ্ধির জন্য প্রসিদ্ধ গায়ত্রী মন্ত্র।",
+        "as": "ভগৱান শুক্ৰৰ কৃপা, সমৃদ্ধি, সৌন্দৰ্য আৰু সদ্‌বুদ্ধিৰ বাবে প্ৰসিদ্ধ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "செல்வம், அழகு, ஞானம் மற்றும் தெய்வீக அருளுக்காக சுக்கிர பகவானை வழிபடும் காயத்ரி மந்திரம்.",
+        "te": "ఐశ్వర్యం, సౌందర్యం, జ్ఞానం మరియు దైవ అనుగ్రహం కోసం శుక్ర భగవానుడిని ఆరాధించే గాయత్రీ మంత్రం.",
+        "kn": "ಸಮೃದ್ಧಿ, ಸೌಂದರ್ಯ, ಜ್ಞಾನ ಮತ್ತು ದೈವಿಕ ಕೃಪೆಗಾಗಿ ಶುಕ್ರ ಭಗವಂತನನ್ನು ಪ್ರಾರ್ಥಿಸುವ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "സമൃദ്ധിക്കും സൗന്ദര്യത്തിനും ജ്ഞാനത്തിനും ദൈവാനുഗ്രഹത്തിനുമായി ശുക്രഭഗവാനെ ആരാധിക്കുന്ന ഗായത്രി മന്ത്രം.",
+        "or": "ଭଗବାନ ଶୁକ୍ରଙ୍କ କୃପା, ସମୃଦ୍ଧି, ସୌନ୍ଦର୍ଯ୍ୟ ଓ ସଦ୍‌ବୁଦ୍ଧି ପାଇଁ ପ୍ରସିଦ୍ଧ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "भगवान् शुक्रको कृपा, समृद्धि, सौन्दर्य र सद्बुद्धिका लागि प्रसिद्ध गायत्री मन्त्र।",
+        "fr": "Un mantra Gayatri invoquant le Seigneur Shukra pour la prospérité, la beauté, la sagesse et la grâce divine.",
+        "de": "Ein Gayatri-Mantra zur Anrufung von Gott Shukra für Wohlstand, Schönheit, Weisheit und göttliche Gnade.",
+        "es": "Un mantra Gayatri que invoca al Señor Shukra para obtener prosperidad, belleza, sabiduría y gracia divina.",
+        "pt": "Um mantra Gayatri invocando o Senhor Shukra para prosperidade, beleza, sabedoria e graça divina.",
+        "id": "Mantra Gayatri yang memohon kepada Dewa Shukra untuk kemakmuran, keindahan, kebijaksanaan, dan rahmat ilahi.",
+        "th": "มนต์คายตรีบูชาพระศุกร์เพื่อความมั่งคั่ง ความงดงาม ปัญญา และพระเมตตาอันศักดิ์สิทธิ์"
       },
       "meaning": {
         "hi": "हम महर्षि भृगु के पुत्र एवं दैत्यगुरु भगवान शुक्र का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon Lord Shukra, son of Sage Bhrigu and the preceptor of the Asuras. May He enlighten our intellect."
+        "en": "We meditate upon Lord Shukra, son of Sage Bhrigu and the preceptor of the Asuras. May He enlighten our intellect.",
+        "sa": "वयं महर्षेः भृगोः पुत्रं दैत्यगुरुं भगवन्तं शुक्रं ध्यायामः। सः अस्माकं बुद्धिं प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਮਹਾਰਿਸ਼ੀ ਭ੍ਰਿਗੂ ਦੇ ਪੁੱਤਰ ਅਤੇ ਦੈਂਤਾਂ ਦੇ ਗੁਰੂ ਭਗਵਾਨ ਸ਼ੁਕਰ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "અમે મહર્ષિ ભૃગુના પુત્ર અને દૈત્યગુરુ ભગવાન શુક્રનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "आम्ही महर्षी भृगूंचे पुत्र आणि दैत्यगुरू भगवान शुक्रांचे ध्यान करतो. ते आमच्या बुद्धीला प्रेरित करोत.",
+        "bn": "আমরা মহর্ষি ভৃগুর পুত্র ও দৈত্যগুরু ভগবান শুক্রের ধ্যান করি। তিনি আমাদের বুদ্ধিকে প্রেরণা দান করুন।",
+        "as": "আমি মহৰ্ষি ভৃগুৰ পুত্ৰ আৰু দৈত্যগুৰু ভগৱান শুক্ৰৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক প্ৰেৰিত কৰক।",
+        "ta": "பிருகு முனிவரின் புதல்வரும் அசுரர்களின் குருவுமான சுக்கிர பகவானை நாம் தியானிக்கிறோம். அவர் நமது அறிவை ஒளிரச் செய்வாராக.",
+        "te": "భృగు మహర్షి పుత్రుడు మరియు అసురుల గురువైన శుక్ర భగవానుడిని మేము ధ్యానిస్తున్నాము. ఆయన మా బుద్ధిని ప్రకాశింపజేయుగాక.",
+        "kn": "ಭೃಗು ಮಹರ್ಷಿಗಳ ಪುತ್ರರೂ ಅಸುರರ ಗುರುಗಳೂ ಆದ ಭಗವಾನ್ ಶುಕ್ರನನ್ನು ನಾವು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಅವರು ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಪ್ರೇರೇಪಿಸಲಿ.",
+        "ml": "ഭൃഗുമഹർഷിയുടെ പുത്രനും അസുരഗുരുവുമായ ഭഗവാൻ ശുക്രനെ ഞങ്ങൾ ധ്യാനിക്കുന്നു. അവിടുന്ന് ഞങ്ങളുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ମହର୍ଷି ଭୃଗୁଙ୍କ ପୁତ୍ର ଓ ଦୈତ୍ୟଗୁରୁ ଭଗବାନ ଶୁକ୍ରଙ୍କୁ ଧ୍ୟାନ କରୁଛୁ। ସେ ଆମର ବୁଦ୍ଧିକୁ ପ୍ରେରିତ କରନ୍ତୁ।",
+        "ne": "हामी महर्षि भृगुका पुत्र एवं दैत्यगुरु भगवान् शुक्रको ध्यान गर्दछौँ। उहाँले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous méditons sur le Seigneur Shukra, fils du sage Bhrigu et précepteur des Asuras. Puisse-t-il illuminer notre intellect.",
+        "de": "Wir meditieren über Gott Shukra, den Sohn des Weisen Bhrigu und Lehrer der Asuras. Möge er unseren Intellekt erleuchten.",
+        "es": "Meditamos en el Señor Shukra, hijo del sabio Bhrigu y preceptor de los Asuras. Que Él ilumine nuestro intelecto.",
+        "pt": "Meditamos no Senhor Shukra, filho do sábio Bhrigu e preceptor dos Asuras. Que Ele ilumine nosso intelecto.",
+        "id": "Kami bermeditasi kepada Dewa Shukra, putra Resi Bhrigu dan guru para Asura. Semoga Dia menerangi akal budi kami.",
+        "th": "ข้าพเจ้าทั้งหลายขอภาวนาถึงพระศุกร์ โอรสแห่งฤๅษีภฤคุและพระอาจารย์แห่งอสูร ขอพระองค์ทรงประทานแสงสว่างแห่งปัญญา"
       },
       "keywords": {
         "hi": [
@@ -37,6 +127,114 @@
           "venus",
           "nav",
           "graha"
+        ],
+        "sa": [
+          "शुक्र गायत्री",
+          "भार्गवः",
+          "दैत्यगुरुः",
+          "नवग्रह"
+        ],
+        "pa": [
+          "ਸ਼ੁਕਰ ਗਾਇਤਰੀ",
+          "ਭਾਰਗਵ",
+          "ਸ਼ੁਕਰ",
+          "ਨਵਗ੍ਰਹਿ"
+        ],
+        "gu": [
+          "શુક્ર ગાયત્રી",
+          "ભાર્ગવ",
+          "દૈત્યગુરુ",
+          "નવગ્રહ"
+        ],
+        "mr": [
+          "शुक्र गायत्री",
+          "भार्गव",
+          "दैत्यगुरू",
+          "नवग्रह"
+        ],
+        "bn": [
+          "শুক্র গায়ত্রী",
+          "ভার্গব",
+          "দৈত্যগুরু",
+          "নবগ্রহ"
+        ],
+        "as": [
+          "শুক্ৰ গায়ত্ৰী",
+          "ভাৰ্গৱ",
+          "দৈত্যগুৰু",
+          "নৱগ্ৰহ"
+        ],
+        "ta": [
+          "சுக்கிர காயத்ரி",
+          "பார்கவன்",
+          "சுக்கிரன்",
+          "நவக்கிரகம்"
+        ],
+        "te": [
+          "శుక్ర గాయత్రి",
+          "భార్గవుడు",
+          "శుక్రుడు",
+          "నవగ్రహాలు"
+        ],
+        "kn": [
+          "ಶುಕ್ರ ಗಾಯತ್ರಿ",
+          "ಭಾರ್ಗವ",
+          "ಶುಕ್ರ",
+          "ನವಗ್ರಹ"
+        ],
+        "ml": [
+          "ശുക്ര ഗായത്രി",
+          "ഭാർഗ്ഗവൻ",
+          "ശുക്രൻ",
+          "നവഗ്രഹം"
+        ],
+        "or": [
+          "ଶୁକ୍ର ଗାୟତ୍ରୀ",
+          "ଭାର୍ଗବ",
+          "ଦୈତ୍ୟଗୁରୁ",
+          "ନବଗ୍ରହ"
+        ],
+        "ne": [
+          "शुक्र गायत्री",
+          "भार्गव",
+          "दैत्यगुरु",
+          "नवग्रह"
+        ],
+        "fr": [
+          "shukra gayatri",
+          "bhargava",
+          "vénus",
+          "navagraha"
+        ],
+        "de": [
+          "shukra gayatri",
+          "bhargava",
+          "venus",
+          "navagraha"
+        ],
+        "es": [
+          "shukra gayatri",
+          "bhargava",
+          "venus",
+          "navagraha"
+        ],
+        "pt": [
+          "shukra gayatri",
+          "bhargava",
+          "vênus",
+          "navagraha"
+        ],
+        "id": [
+          "shukra gayatri",
+          "bhargava",
+          "venus",
+          "nawagraha"
+        ],
+        "th": [
+          "พระศุกร์ คายตรี",
+          "ภารควะ",
+          "ดาวศุกร์",
+          "นวเคราะห์"
         ]
       },
       "audio": ""

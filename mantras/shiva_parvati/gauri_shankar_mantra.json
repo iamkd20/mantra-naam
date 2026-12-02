@@ -4,26 +4,116 @@
   "category": "shiva_parvati",
   "title": {
     "hi": "गौरी शंकर मंत्र",
-    "en": "Gauri Shankar Mantra"
+    "en": "Gauri Shankar Mantra",
+    "sa": "गौरीशङ्करमन्त्रः",
+    "pa": "ਗੌਰੀ ਸ਼ੰਕਰ ਮੰਤਰ",
+    "gu": "ગૌરી શંકર મંત્ર",
+    "mr": "गौरी शंकर मंत्र",
+    "bn": "গৌরী শঙ্কর মন্ত্র",
+    "as": "গৌৰী শংকৰ মন্ত্ৰ",
+    "ta": "கௌரி சங்கர மந்திரம்",
+    "te": "గౌరీ శంకర మంత్రం",
+    "kn": "ಗೌರಿ ಶಂಕರ ಮಂತ್ರ",
+    "ml": "ഗൗരി ശങ്കര മന്ത്രം",
+    "or": "ଗୌରୀ ଶଙ୍କର ମନ୍ତ୍ର",
+    "ne": "गौरी शङ्कर मन्त्र",
+    "fr": "Mantra Gauri Shankar",
+    "de": "Gauri Shankar Mantra",
+    "es": "Mantra Gauri Shankar",
+    "pt": "Mantra Gauri Shankar",
+    "id": "Mantra Gauri Shankar",
+    "th": "เคารี ศังกร มันตรา"
   },
   "mantras": [
     {
       "id": "gauri_shankar_mantra",
       "title": {
         "hi": "गौरी शंकर मंत्र",
-        "en": "Gauri Shankar Mantra"
+        "en": "Gauri Shankar Mantra",
+        "sa": "गौरीशङ्करमन्त्रः",
+        "pa": "ਗੌਰੀ ਸ਼ੰਕਰ ਮੰਤਰ",
+        "gu": "ગૌરી શંકર મંત્ર",
+        "mr": "गौरी शंकर मंत्र",
+        "bn": "গৌরী শঙ্কর মন্ত্র",
+        "as": "গৌৰী শংকৰ মন্ত্ৰ",
+        "ta": "கௌரி சங்கர மந்திரம்",
+        "te": "గౌరీ శంకర మంత్రం",
+        "kn": "ಗೌರಿ ಶಂಕರ ಮಂತ್ರ",
+        "ml": "ഗൗരി ശങ്കര മന്ത്രം",
+        "or": "ଗୌରୀ ଶଙ୍କର ମନ୍ତ୍ର",
+        "ne": "गौरी शङ्कर मन्त्र",
+        "fr": "Mantra Gauri Shankar",
+        "de": "Gauri Shankar Mantra",
+        "es": "Mantra Gauri Shankar",
+        "pt": "Mantra Gauri Shankar",
+        "id": "Mantra Gauri Shankar",
+        "th": "เคารี ศังกร มันตรา"
       },
       "mantra": {
         "hi": "ॐ गौरीशंकराय नमः ॥",
-        "en": "Om Gauri Shankaraya Namah."
+        "en": "Om Gauri Shankaraya Namah.",
+        "sa": "ॐ गौरीशंकराय नमः ॥",
+        "pa": "ॐ ਗੌਰੀਸ਼ਂਕਰਾਯ ਨਮਹ ॥",
+        "gu": "ૐ ગૌરીશંકરાય નમઃ ॥",
+        "mr": "ॐ गौरीशंकराय नमः ॥",
+        "bn": "ॐ গৌরীশংকরায নমঃ ॥",
+        "as": "ॐ গৌৰীশংকৰায নমঃ ॥",
+        "ta": "ஓம் கௌரீஶம்கராய நமஃ ..",
+        "te": "ఓం గౌరీశంకరాయ నమః ॥",
+        "kn": "ಓಂ ಗೌರೀಶಂಕರಾಯ ನಮಃ ॥",
+        "ml": "ഓം ഗൌരീശംകരായ നമഃ ॥",
+        "or": "ଓଁ ଗୌରୀଶଂକରାଯ ନମଃ ॥",
+        "ne": "ॐ गौरीशंकराय नमः ॥",
+        "fr": "Om Gauri Shankaraya Namah.",
+        "de": "Om Gauri Shankaraya Namah.",
+        "es": "Om Gauri Shankaraya Namah.",
+        "pt": "Om Gauri Shankaraya Namah.",
+        "id": "Om Gauri Shankaraya Namah.",
+        "th": "Om Gauri Shankaraya Namah."
       },
       "description": {
         "hi": "यह मंत्र भगवान शिव को देवी गौरी के साथ उनके दिव्य संयुक्त स्वरूप में स्मरण करने वाला एक लोकप्रिय नाम-जप मंत्र है।",
-        "en": "This is a popular name-japa mantra that remembers Lord Shiva in His divine association with Goddess Gauri."
+        "en": "This is a popular name-japa mantra that remembers Lord Shiva in His divine association with Goddess Gauri.",
+        "sa": "देव्यै गौर्यै सह स्वकीये दिव्ये संयुक्तस्वरूपे भगवन्तं शिवं स्मरन् लोकप्रियः नामजपमन्त्रः।",
+        "pa": "ਇਹ ਮੰਤਰ ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਦੇਵੀ ਗੌਰੀ ਦੇ ਨਾਲ ਉਨ੍ਹਾਂ ਦੇ ਦਿਵਿਆ ਸੰਯੁਕਤ ਸਰੂਪ ਵਿੱਚ ਯਾਦ ਕਰਨ ਵਾਲਾ ਇੱਕ ਪ੍ਰਸਿੱਧ ਨਾਮ-ਜਾਪ ਮੰਤਰ ਹੈ।",
+        "gu": "આ મંત્ર ભગવાન શિવને દેવી ગૌરી સાથે તેમના દિવ્ય સંયુક્ત સ્વરૂપમાં સ્મરણ કરતો એક લોકપ્રિય નામ-જપ મંત્ર છે.",
+        "mr": "हा भगवान शिवाला देवी गौरीसह त्यांच्या दिव्य संयुक्त स्वरूपात स्मरण करणारा एक लोकप्रिय नामजप मंत्र आहे.",
+        "bn": "এই মন্ত্রটি দেবী গৌরীর সঙ্গে ভগবান শিবের দিব্য যুগল রূপ স্মরণ করার একটি জনপ্রিয় নাম-জপ মন্ত্র।",
+        "as": "এই মন্ত্ৰ দেৱী গৌৰীৰ সৈতে ভগৱান শিৱৰ দিব্য যুটীয়া স্বৰূপ স্মৰণ কৰা এটা জনপ্ৰিয় নাম-জপ মন্ত্ৰ।",
+        "ta": "அன்னை கௌரியுடன் இணைந்த தெய்வீக வடிவில் சிவபெருமானை நினைவுகூரும் புகழ்பெற்ற நாம ஜப மந்திரம்.",
+        "te": "గౌరీ దేవితో కూడిన పరమశివుని దివ్య సంయుక్త స్వరూపాన్ని స్మరించే ప్రసిద్ధ నామ జప మంత్రం.",
+        "kn": "ದೇವಿ ಗೌರಿಯೊಂದಿಗೆ ಭಗವಾನ್ ಶಿವನ ದಿವ್ಯ ಸಂಯುಕ್ತ ಸ್ವರೂಪವನ್ನು ಸ್ಮರಿಸುವ ಜನಪ್ರಿಯ ನಾಮಜಪ ಮಂತ್ರ.",
+        "ml": "ഗൗരീദേവിയോടൊത്തുള്ള പരമശിവന്റെ ദിവ്യമായ സംയുക്തരൂപത്തെ സ്മരിക്കുന്ന പ്രശസ്തമായ നാമജപ മന്ത്രം.",
+        "or": "ଏହି ମନ୍ତ୍ର ଦେବୀ ଗୌରୀଙ୍କ ସହିତ ଭଗବାନ ଶିବଙ୍କ ଦିବ୍ୟ ଯୁଗଳ ସ୍ୱରୂପକୁ ସ୍ମରଣ କରୁଥିବା ଏକ ଲୋକପ୍ରିୟ ନାମଜପ ମନ୍ତ୍ର।",
+        "ne": "यो मन्त्र भगवान् शिवलाई देवी गौरीका साथमा उहाँको दिव्य संयुक्त स्वरूपमा स्मरण गर्ने एक लोकप्रिय नाम-जप मन्त्र हो।",
+        "fr": "Un mantra populaire de répétition du nom qui évoque le Seigneur Shiva dans Son union divine avec la Déesse Gauri.",
+        "de": "Ein beliebtes Namen-Japa-Mantra, das Gott Shiva in Seiner göttlichen Verbundenheit mit Göttin Gauri gedenkt.",
+        "es": "Un popular mantra de repetición del nombre que recuerda al Señor Shiva en Su divina unión con la Diosa Gauri.",
+        "pt": "Um popular mantra de repetição do nome que recorda o Senhor Shiva em Sua divina união com a Deusa Gauri.",
+        "id": "Mantra japa nama populer yang mengenang Dewa Siwa dalam kesatuan ilahi-Nya bersama Dewi Gauri.",
+        "th": "มนตราจปะอันเป็นที่นิยมเพื่อระลึกถึงพระศิวะในรูปทรงร่วมอันศักดิ์สิทธิ์กับพระแม่เคารี"
       },
       "meaning": {
         "hi": "मैं गौरीशंकर को प्रणाम करता हूँ, जो देवी गौरी और भगवान शंकर की दिव्य एकता का प्रतीक हैं।",
-        "en": "I bow to Gauri Shankar, the divine unity of Goddess Gauri and Lord Shankar."
+        "en": "I bow to Gauri Shankar, the divine unity of Goddess Gauri and Lord Shankar.",
+        "sa": "देव्याः गौर्याः भगवतः शङ्करस्य च दिव्यैक्यप्रतीकं गौरीशङ्करं प्रणमामि।",
+        "pa": "ਮੈਂ ਗੌਰੀਸ਼ੰਕਰ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ, ਜੋ ਦੇਵੀ ਗੌਰੀ ਅਤੇ ਭਗਵਾਨ ਸ਼ੰਕਰ ਦੀ ਦਿਵਿਆ ਏਕਤਾ ਦਾ ਪ੍ਰਤੀਕ ਹਨ।",
+        "gu": "હું ગૌરીશંકરને પ્રણામ કરું છું, જે દેવી ગૌરી અને ભગવાન શંકરની દિવ્ય એકતાનું પ્રતીક છે.",
+        "mr": "मी देवी गौरी आणि भगवान शंकर यांच्या दिव्य एकतेचे प्रतीक असलेल्या गौरीशंकराला प्रणाम करतो.",
+        "bn": "আমি দেবী গৌরী ও ভগবান শঙ্করের দিব্য ঐক্যের প্রতীক গৌরীশঙ্করকে প্রণাম করি।",
+        "as": "মই দেৱী গৌৰী আৰু ভগৱান শংকৰৰ দিব্য ঐক্যৰ প্ৰতীক গৌৰীশংকৰক প্ৰণাম জনাওঁ।",
+        "ta": "அன்னை கௌரி மற்றும் பகவான் சங்கரரின் தெய்வீக ஒற்றுமையான கௌரி சங்கரரை வணங்குகிறேன்.",
+        "te": "గౌరీ దేవి మరియు శంకరుని దివ్య ఐక్యతకు ప్రతీక అయిన గౌరీశంకరులకు నేను నమస్కరిస్తున్నాను.",
+        "kn": "ದೇವಿ ಗೌರಿ ಮತ್ತು ಭಗವಾನ್ ಶಂಕರರ ದಿವ್ಯ ಏಕತೆಯ ಪ್ರತೀಕವಾದ ಗೌರಿಶಂಕರರಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഗൗരീദേവിയുടെയും ശങ്കരഭഗവാന്റെയും ദിവ്യമായ ഐക്യത്തെ പ്രതിനിധീകരിക്കുന്ന ഗൗരീശങ്കരനെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ଦେବୀ ଗୌରୀ ଏବଂ ଭଗବାନ ଶଙ୍କରଙ୍କ ଦିବ୍ୟ ଏକତାର ପ୍ରତୀକ ଗୌରୀଶଙ୍କରଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म देवी गौरी र भगवान् शङ्करको दिव्य एकताको प्रतीक गौरीशङ्करलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant Gauri Shankar, l'union divine de la Déesse Gauri et du Seigneur Shankar.",
+        "de": "Ich verneige mich vor Gauri Shankar, der göttlichen Einheit von Göttin Gauri und Gott Shankar.",
+        "es": "Me inclino ante Gauri Shankar, la divina unidad de la Diosa Gauri y el Señor Shankar.",
+        "pt": "Eu me inclino diante de Gauri Shankar, a divina unidade da Deusa Gauri e do Senhor Shankar.",
+        "id": "Aku bersujud kepada Gauri Shankar, kesatuan ilahi Dewi Gauri dan Dewa Shankar.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระเคารีศังกร อันเป็นสัญลักษณ์แห่งความเป็นหนึ่งเดียวอันศักดิ์สิทธิ์ของพระแม่เคารีและพระศังกร"
       },
       "keywords": {
         "hi": [
@@ -64,6 +154,126 @@
           "parbati",
           "om namah shivay",
           "har har mahadev"
+        ],
+        "sa": [
+          "गौरीशङ्करमन्त्रः",
+          "ॐ गौरीशङ्कराय नमः",
+          "शिवपार्वती",
+          "गौरी",
+          "शङ्करः"
+        ],
+        "pa": [
+          "ਗੌਰੀ ਸ਼ੰਕਰ ਮੰਤਰ",
+          "ਓਮ ਗੌਰੀਸ਼ੰਕਰਾਯ ਨਮਹ",
+          "ਸ਼ਿਵ ਪਾਰਵਤੀ",
+          "ਗੌਰੀ",
+          "ਸ਼ੰਕਰ"
+        ],
+        "gu": [
+          "ગૌરી શંકર મંત્ર",
+          "ૐ ગૌરીશંકરાય નમઃ",
+          "શિવ પાર્વતી",
+          "ગૌરી",
+          "શંકર"
+        ],
+        "mr": [
+          "गौरी शंकर मंत्र",
+          "ॐ गौरीशंकराय नमः",
+          "शिव पार्वती",
+          "गौरी",
+          "शंकर"
+        ],
+        "bn": [
+          "গৌরী শঙ্কর মন্ত্র",
+          "ওঁ গৌরীশঙ্করায় নমঃ",
+          "শিব পার্বতী",
+          "গৌরী",
+          "শঙ্কর"
+        ],
+        "as": [
+          "গৌৰী শংকৰ মন্ত্ৰ",
+          "ওঁ গৌৰীশংকৰায় নমঃ",
+          "শিৱ পাৰ্বতী",
+          "গৌৰী",
+          "শংকৰ"
+        ],
+        "ta": [
+          "கௌரி சங்கர மந்திரம்",
+          "சிவன் பார்வதி",
+          "கௌரி",
+          "சங்கரர்"
+        ],
+        "te": [
+          "గౌరీ శంకర మంత్రం",
+          "శివ పార్వతి",
+          "గౌరి",
+          "శంకరుడు"
+        ],
+        "kn": [
+          "ಗೌರಿ ಶಂಕರ ಮಂತ್ರ",
+          "ಶಿವ ಪಾರ್ವತಿ",
+          "ಗೌರಿ",
+          "ಶಂಕರ"
+        ],
+        "ml": [
+          "ഗൗരി ശങ്കര മന്ത്രം",
+          "ശിവ പാർവ്വതി",
+          "ഗൗരി",
+          "ശങ്കരൻ"
+        ],
+        "or": [
+          "ଗୌରୀ ଶଙ୍କର ମନ୍ତ୍ର",
+          "ଶିବ ପାର୍ବତୀ",
+          "ଗୌରୀ",
+          "ଶଙ୍କର"
+        ],
+        "ne": [
+          "गौरी शङ्कर मन्त्र",
+          "ॐ गौरीशङ्कराय नमः",
+          "शिव पार्वती",
+          "गौरी",
+          "शङ्कर"
+        ],
+        "fr": [
+          "gauri shankar mantra",
+          "om gauri shankaraya namah",
+          "shiva parvati",
+          "gauri",
+          "shankar"
+        ],
+        "de": [
+          "gauri shankar mantra",
+          "om gauri shankaraya namah",
+          "shiva parvati",
+          "gauri",
+          "shankar"
+        ],
+        "es": [
+          "gauri shankar mantra",
+          "om gauri shankaraya namah",
+          "shiva parvati",
+          "gauri",
+          "shankar"
+        ],
+        "pt": [
+          "gauri shankar mantra",
+          "om gauri shankaraya namah",
+          "shiva parvati",
+          "gauri",
+          "shankar"
+        ],
+        "id": [
+          "gauri shankar mantra",
+          "om gauri shankaraya namah",
+          "siwa parvati",
+          "gauri",
+          "shankar"
+        ],
+        "th": [
+          "เคารี ศังกร มันตรา",
+          "พระศิวะ พระแม่ปารวตี",
+          "พระแม่เคารี",
+          "พระศังกร"
         ]
       },
       "audio": "gauri_shankar_mantra.mp3"

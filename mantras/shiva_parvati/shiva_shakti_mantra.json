@@ -4,26 +4,116 @@
   "category": "shiva_parvati",
   "title": {
     "hi": "शिव शक्ति मंत्र",
-    "en": "Shiva Shakti Mantra"
+    "en": "Shiva Shakti Mantra",
+    "sa": "शिवशक्तिमन्त्रः",
+    "pa": "ਸ਼ਿਵ ਸ਼ਕਤੀ ਮੰਤਰ",
+    "gu": "શિવ શક્તિ મંત્ર",
+    "mr": "शिव शक्ती मंत्र",
+    "bn": "শিব শক্তি মন্ত্র",
+    "as": "শিৱ শক্তি মন্ত্ৰ",
+    "ta": "சிவ சக்தி மந்திரம்",
+    "te": "శివ శక్తి మంత్రం",
+    "kn": "ಶಿವ ಶಕ್ತಿ ಮಂತ್ರ",
+    "ml": "ശിവ ശക്തി മന്ത്രം",
+    "or": "ଶିବ ଶକ୍ତି ମନ୍ତ୍ର",
+    "ne": "शिव शक्ति मन्त्र",
+    "fr": "Mantra Shiva Shakti",
+    "de": "Shiva Shakti Mantra",
+    "es": "Mantra Shiva Shakti",
+    "pt": "Mantra Shiva Shakti",
+    "id": "Mantra Siwa Sakti",
+    "th": "ศิวะ ศักติ มันตรา"
   },
   "mantras": [
     {
       "id": "shiva_shakti_mantra",
       "title": {
         "hi": "शिव शक्ति मंत्र",
-        "en": "Shiva Shakti Mantra"
+        "en": "Shiva Shakti Mantra",
+        "sa": "शिवशक्तिमन्त्रः",
+        "pa": "ਸ਼ਿਵ ਸ਼ਕਤੀ ਮੰਤਰ",
+        "gu": "શિવ શક્તિ મંત્ર",
+        "mr": "शिव शक्ती मंत्र",
+        "bn": "শিব শক্তি মন্ত্র",
+        "as": "শিৱ শক্তি মন্ত্ৰ",
+        "ta": "சிவ சக்தி மந்திரம்",
+        "te": "శివ శక్తి మంత్రం",
+        "kn": "ಶಿವ ಶಕ್ತಿ ಮಂತ್ರ",
+        "ml": "ശിവ ശക്തി മന്ത്രം",
+        "or": "ଶିବ ଶକ୍ତି ମନ୍ତ୍ର",
+        "ne": "शिव शक्ति मन्त्र",
+        "fr": "Mantra Shiva Shakti",
+        "de": "Shiva Shakti Mantra",
+        "es": "Mantra Shiva Shakti",
+        "pt": "Mantra Shiva Shakti",
+        "id": "Mantra Siwa Sakti",
+        "th": "ศิวะ ศักติ มันตรา"
       },
       "mantra": {
         "hi": "ॐ शिवशक्त्यै नमः ॥",
-        "en": "Om Shiva Shaktyai Namah."
+        "en": "Om Shiva Shaktyai Namah.",
+        "sa": "ॐ शिवशक्त्यै नमः ॥",
+        "pa": "ॐ ਸ਼ਿਵਸ਼ਕ੍ਤ੍ਯੈ ਨਮਹ ॥",
+        "gu": "ૐ શિવશક્ત્યૈ નમઃ ॥",
+        "mr": "ॐ शिवशक्त्यै नमः ॥",
+        "bn": "ॐ শিবশক্ত্যৈ নমঃ ॥",
+        "as": "ॐ শিৱশক্ত্যৈ নমঃ ॥",
+        "ta": "ஓம் ஶிவஶக்த்யை நமஃ ..",
+        "te": "ఓం శివశక్త్యై నమః ॥",
+        "kn": "ಓಂ ಶಿವಶಕ್ತ್ಯೈ ನಮಃ ॥",
+        "ml": "ഓം ശിവശക്ത്യൈ നമഃ ॥",
+        "or": "ଓଁ ଶିବଶକ୍ତ୍ଯୈ ନମଃ ॥",
+        "ne": "ॐ शिवशक्त्यै नमः ॥",
+        "fr": "Om Shiva Shaktyai Namah.",
+        "de": "Om Shiva Shaktyai Namah.",
+        "es": "Om Shiva Shaktyai Namah.",
+        "pt": "Om Shiva Shaktyai Namah.",
+        "id": "Om Shiva Shaktyai Namah.",
+        "th": "Om Shiva Shaktyai Namah."
       },
       "description": {
         "hi": "यह मंत्र शिव और शक्ति के अविभाज्य आध्यात्मिक सिद्धांत को स्मरण करने वाला एक संक्षिप्त नमस्कार मंत्र है।",
-        "en": "This concise salutation mantra remembers the inseparable spiritual principle of Shiva and Shakti."
+        "en": "This concise salutation mantra remembers the inseparable spiritual principle of Shiva and Shakti.",
+        "sa": "अयं मन्त्रः शिवशक्त्योः अविभाज्यम् आध्यात्मिकसिद्धान्तं स्मरन् संक्षिप्तः नमस्कारमन्त्रः अस्ति।",
+        "pa": "ਇਹ ਮੰਤਰ ਸ਼ਿਵ ਅਤੇ ਸ਼ਕਤੀ ਦੇ ਅਟੁੱਟ ਅਧਿਆਤਮਿਕ ਸਿਧਾਂਤ ਨੂੰ ਯਾਦ ਕਰਨ ਵਾਲਾ ਇੱਕ ਸੰਖੇਪ ਨਮਸਕਾਰ ਮੰਤਰ ਹੈ।",
+        "gu": "આ મંત્ર શિવ અને શક્તિના અવિભાજ્ય આધ્યાત્મિક સિદ્ધાંતનું સ્મરણ કરતો એક સંક્ષિપ્ત નમસ્કાર મંત્ર છે.",
+        "mr": "हा मंत्र शिव आणि शक्तीच्या अविभाज्य आध्यात्मिक तत्त्वाचे स्मरण करणारा एक संक्षिप्त नमस्कार मंत्र आहे.",
+        "bn": "এই মন্ত্রটি শিব ও শক্তির অবিচ্ছেদ্য আধ্যাত্মিক তত্ত্বকে স্মরণ করার একটি সংক্ষিপ্ত নমস্কার মন্ত্র।",
+        "as": "এই মন্ত্ৰ শিৱ আৰু শক্তিৰ অবিচ্ছেদ্য আধ্যাত্মিক তত্ত্বক স্মৰণ কৰা এটা সংক্ষিপ্ত নমস্কাৰ মন্ত্ৰ।",
+        "ta": "சிவன் மற்றும் சக்தியின் பிரிக்க முடியாத ஆன்மீகத் தத்துவத்தை நினைவுகூரும் சுருக்கமான வணக்க மந்திரம்.",
+        "te": "శివ మరియు శక్తి యొక్క అవిభాజ్య ఆధ్యాత్మిక తత్వాన్ని స్మరించే సంక్షిప్త నమస్కార మంత్రం.",
+        "kn": "ಶಿವ ಮತ್ತು ಶಕ್ತಿಯ ಅವಿಭಾಜ್ಯ ಆಧ್ಯಾತ್ಮಿಕ ತತ್ವವನ್ನು ಸ್ಮರಿಸುವ ಸಂಕ್ಷಿಪ್ತ ನಮಸ್ಕಾರ ಮಂತ್ರ.",
+        "ml": "ശിവന്റെയും ശക്തിയുടെയും അവിഭാജ്യമായ ആത്മീയ തത്വത്തെ സ്മരിക്കുന്ന ഹ്രസ്വമായ നമസ്കാര മന്ത്രം.",
+        "or": "ଏହି ମନ୍ତ୍ର ଶିବ ଏବଂ ଶକ୍ତିଙ୍କ ଅବିଭାଜ୍ୟ ଆଧ୍ୟାତ୍ମିକ ତତ୍ତ୍ୱକୁ ସ୍ମରଣ କରୁଥିବା ଏକ ସଂକ୍ଷିପ୍ତ ନମସ୍କାର ମନ୍ତ୍ର।",
+        "ne": "यो मन्त्र शिव र शक्तिको अविभाज्य आध्यात्मिक सिद्धान्तलाई स्मरण गर्ने एक संक्षिप्त नमस्कार मन्त्र हो।",
+        "fr": "Ce mantra concis de salutation évoque le principe spirituel indissociable de Shiva et Shakti.",
+        "de": "Dieses prägnante Grußmantra gedenkt des untrennbaren spirituellen Prinzips von Shiva und Shakti.",
+        "es": "Este conciso mantra de salutación recuerda el principio espiritual inseparable de Shiva y Shakti.",
+        "pt": "Este conciso mantra de saudação recorda o princípio espiritual inseparável de Shiva e Shakti.",
+        "id": "Mantra penghormatan singkat ini mengenang prinsip spiritual yang tak terpisahkan antara Siwa dan Sakti.",
+        "th": "มนตรานอบน้อมอันกระชับนี้ระลึกถึงหลักธรรมอันไม่อาจแยกจากกันแห่งพระศิวะและพระแม่ศักติ"
       },
       "meaning": {
         "hi": "मैं शिव और शक्ति की अविभाज्य दिव्य एकता को प्रणाम करता हूँ।",
-        "en": "I bow to the inseparable divine unity of Shiva and Shakti."
+        "en": "I bow to the inseparable divine unity of Shiva and Shakti.",
+        "sa": "शिवशक्त्योः अविभाज्यां दिव्याम् एकतां प्रणमामि।",
+        "pa": "ਮੈਂ ਸ਼ਿਵ ਅਤੇ ਸ਼ਕਤੀ ਦੀ ਅਟੁੱਟ ਦਿਵਿਆ ਏਕਤਾ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું શિવ અને શક્તિની અવિભાજ્ય દિવ્ય એકતાને પ્રણામ કરું છું.",
+        "mr": "मी शिव आणि शक्तीच्या अविभाज्य दिव्य एकतेला प्रणाम करतो.",
+        "bn": "আমি শিব ও শক্তির অবিচ্ছেদ্য দিব্য ঐক্যকে প্রণাম করি।",
+        "as": "মই শিৱ আৰু শক্তিৰ অবিচ্ছেদ্য দিব্য ঐক্যক প্ৰণাম জনাওঁ।",
+        "ta": "சிவன் மற்றும் சக்தியின் பிரிக்க முடியாத தெய்வீக ஒற்றுமையை வணங்குகிறேன்.",
+        "te": "శివ మరియు శక్తి యొక్క అవిభాజ్య దివ్య ఐక్యతకు నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಶಿವ ಮತ್ತು ಶಕ್ತಿಯ ಅವಿಭಾಜ್ಯ ದಿವ್ಯ ಏಕತೆಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ശിവന്റെയും ശക്തിയുടെയും അവിഭാജ്യമായ ദിവ്യൈക്യത്തെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ଶିବ ଏବଂ ଶକ୍ତିଙ୍କ ଅବିଭାଜ୍ୟ ଦିବ୍ୟ ଏକତାକୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म शिव र शक्तिको अविभाज्य दिव्य एकतालाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant l'unité divine indissociable de Shiva et Shakti.",
+        "de": "Ich verneige mich vor der untrennbaren göttlichen Einheit von Shiva und Shakti.",
+        "es": "Me inclino ante la inseparable unidad divina de Shiva y Shakti.",
+        "pt": "Eu me inclino diante da inseparável unidade divina de Shiva e Shakti.",
+        "id": "Aku bersujud kepada kesatuan ilahi yang tak terpisahkan dari Siwa dan Sakti.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่ความเป็นหนึ่งเดียวอันศักดิ์สิทธิ์และไม่อาจแบ่งแยกได้แห่งพระศิวะและพระแม่ศักติ"
       },
       "keywords": {
         "hi": [
@@ -74,6 +164,109 @@
           "parbati",
           "om namah shivay",
           "har har mahadev"
+        ],
+        "sa": [
+          "शिवशक्तिमन्त्रः",
+          "ॐ शिवशक्त्यै नमः",
+          "शिवशक्तिः",
+          "शिवपार्वती"
+        ],
+        "pa": [
+          "ਸ਼ਿਵ ਸ਼ਕਤੀ ਮੰਤਰ",
+          "ਓਮ ਸ਼ਿਵਸ਼ਕਤਯੈ ਨਮਹ",
+          "ਸ਼ਿਵ ਸ਼ਕਤੀ",
+          "ਸ਼ਿਵ ਪਾਰਵਤੀ"
+        ],
+        "gu": [
+          "શિવ શક્તિ મંત્ર",
+          "ૐ શિવશક્ત્યૈ નમઃ",
+          "શિવ શક્તિ",
+          "શિવ પાર્વતી"
+        ],
+        "mr": [
+          "शिव शक्ती मंत्र",
+          "ॐ शिवशक्त्यै नमः",
+          "शिव शक्ती",
+          "शिव पार्वती"
+        ],
+        "bn": [
+          "শিব শক্তি মন্ত্র",
+          "ওঁ শিবশক্ত্যৈ নমঃ",
+          "শিব শক্তি",
+          "শিব পার্বতী"
+        ],
+        "as": [
+          "শিৱ শক্তি মন্ত্ৰ",
+          "ওঁ শিৱশক্ত্যৈ নমঃ",
+          "শিৱ শক্তি",
+          "শিৱ পাৰ্বতী"
+        ],
+        "ta": [
+          "சிவ சக்தி மந்திரம்",
+          "சிவ சக்தி",
+          "சிவன் பார்வதி"
+        ],
+        "te": [
+          "శివ శక్తి మంత్రం",
+          "శివ శక్తి",
+          "శివ పార్వతి"
+        ],
+        "kn": [
+          "ಶಿವ ಶಕ್ತಿ ಮಂತ್ರ",
+          "ಶಿವ ಶಕ್ತಿ",
+          "ಶಿವ ಪಾರ್ವತಿ"
+        ],
+        "ml": [
+          "ശിവ ശക്തി മന്ത്രം",
+          "ശിവ ശക്തി",
+          "ശിവ പാർവ്വതി"
+        ],
+        "or": [
+          "ଶିବ ଶକ୍ତି ମନ୍ତ୍ର",
+          "ଶିବ ଶକ୍ତି",
+          "ଶିବ ପାର୍ବତୀ"
+        ],
+        "ne": [
+          "शिव शक्ति मन्त्र",
+          "ॐ शिवशक्त्यै नमः",
+          "शिव शक्ति",
+          "शिव पार्वती"
+        ],
+        "fr": [
+          "shiva shakti mantra",
+          "om shiva shaktyai namah",
+          "shiva shakti",
+          "shiva parvati"
+        ],
+        "de": [
+          "shiva shakti mantra",
+          "om shiva shaktyai namah",
+          "shiva shakti",
+          "shiva parvati"
+        ],
+        "es": [
+          "shiva shakti mantra",
+          "om shiva shaktyai namah",
+          "shiva shakti",
+          "shiva parvati"
+        ],
+        "pt": [
+          "shiva shakti mantra",
+          "om shiva shaktyai namah",
+          "shiva shakti",
+          "shiva parvati"
+        ],
+        "id": [
+          "shiva shakti mantra",
+          "om shiva shaktyai namah",
+          "siwa sakti",
+          "siwa parvati"
+        ],
+        "th": [
+          "ศิวะ ศักติ มันตรา",
+          "โอม ศิวะศักตไย นะมะห์",
+          "พระศิวะ พระแม่ศักติ",
+          "พระศิวะ พระแม่ปารวตี"
         ]
       },
       "audio": "shiva_shakti_mantra.mp3"

@@ -3,38 +3,119 @@
   "id": "rig_veda_brahma_mantra",
   "category": "brahma",
   "title": {
+    "en": "Rig Veda Brahma Mantra",
     "hi": "ऋग्वेद ब्रह्म मंत्र",
-    "en": "Rig Veda Brahma Mantra"
+    "sa": "ऋग्वेदब्रह्ममन्त्रः",
+    "pa": "ਰਿਗਵੇਦ ਬ੍ਰਹਮ ਮੰਤਰ",
+    "gu": "ઋગ્વેદ બ્રહ્મ મંત્ર",
+    "mr": "ऋग्वेद ब्रह्म मंत्र",
+    "bn": "ঋগ্বেদ ব্রহ্ম মন্ত্র",
+    "as": "ঋগ্বেদ ব্ৰহ্ম মন্ত্ৰ",
+    "ta": "ரிக் வேத பிரம்ம மந்திரம்",
+    "te": "ఋగ్వేద బ్రహ్మ మంత్రం",
+    "kn": "ಋಗ್ವೇದ ಬ್ರಹ್ಮ ಮಂತ್ರ",
+    "ml": "ഋഗ്വേദ ബ്രഹ്മ മന്ത്രം",
+    "or": "ଋଗ୍‌ବେଦ ବ୍ରହ୍ମ ମନ୍ତ୍ର",
+    "ne": "ऋग्वेद ब्रह्म मन्त्र",
+    "fr": "Mantra de Brahma du Rig Véda",
+    "de": "Rigveda-Brahma-Mantra",
+    "es": "Mantra de Brahma del Rig Veda",
+    "pt": "Mantra de Brahma do Rig Veda",
+    "id": "Mantra Brahma Rig Veda",
+    "th": "มนตราพระพรหมแห่งฤคเวท"
   },
   "mantras": [
     {
       "id": "rig_veda_brahma_mantra",
       "title": {
+        "en": "Rig Veda Brahma Mantra",
         "hi": "ऋग्वेद ब्रह्म मंत्र",
-        "en": "Rig Veda Brahma Mantra"
+        "sa": "ऋग्वेदब्रह्ममन्त्रः",
+        "pa": "ਰਿਗਵੇਦ ਬ੍ਰਹਮ ਮੰਤਰ",
+        "gu": "ઋગ્વેદ બ્રહ્મ મંત્ર",
+        "mr": "ऋग्वेद ब्रह्म मंत्र",
+        "bn": "ঋগ্বেদ ব্রহ্ম মন্ত্র",
+        "as": "ঋগ্বেদ ব্ৰহ্ম মন্ত্ৰ",
+        "ta": "ரிக் வேத பிரம்ம மந்திரம்",
+        "te": "ఋగ్వేద బ్రహ్మ మంత్రం",
+        "kn": "ಋಗ್ವೇದ ಬ್ರಹ್ಮ ಮಂತ್ರ",
+        "ml": "ഋഗ്വേദ ബ്രഹ്മ മന്ത്രം",
+        "or": "ଋଗ୍‌ବେଦ ବ୍ରହ୍ମ ମନ୍ତ୍ର",
+        "ne": "ऋग्वेद ब्रह्म मन्त्र",
+        "fr": "Mantra de Brahma du Rig Véda",
+        "de": "Rigveda-Brahma-Mantra",
+        "es": "Mantra de Brahma del Rig Veda",
+        "pt": "Mantra de Brahma do Rig Veda",
+        "id": "Mantra Brahma Rig Veda",
+        "th": "มนตราพระพรหมแห่งฤคเวท"
       },
       "mantra": {
         "hi": "ॐ ब्रह्म जज्ञानं प्रथमं पुरस्ताद् वि सीमतः सुरुचो वेन आवः ॥",
-        "en": "Om Brahma Jajnanam Prathamam Purastad Vi Seematah Surucho Vena Aavah."
+        "en": "Om Brahma Jajnanam Prathamam Purastad Vi Seematah Surucho Vena Aavah.",
+        "sa": "ॐ ब्रह्म जज्ञानं प्रथमं पुरस्ताद् वि सीमतः सुरुचो वेन आवः ॥",
+        "pa": "ॐ ਬ੍ਰਹ੍ਮ ਜਜ੍ਞਾਨਂ ਪ੍ਰਥਮਂ ਪੁਰਸ੍ਤਾਦ੍ ਵਿ ਸੀਮਤਹ ਸੁਰੁਚੋ ਵੇਨ ਆਵਹ ॥",
+        "gu": "ૐ બ્રહ્મ જજ્ઞાનં પ્રથમં પુરસ્તાદ્ વિ સીમતઃ સુરુચો વેન આવઃ ॥",
+        "mr": "ॐ ब्रह्म जज्ञानं प्रथमं पुरस्ताद् वि सीमतः सुरुचो वेन आवः ॥",
+        "bn": "ॐ ব্রহ্ম জজ্ঞানং প্রথমং পুরস্তাদ্ বি সীমতঃ সুরুচো বেন আবঃ ॥",
+        "as": "ॐ ব্ৰহ্ম জজ্ঞানং প্ৰথমং পুৰস্তাদ্ ৱি সীমতঃ সুৰুচো ৱেন আৱঃ ॥",
+        "ta": "ஓம் ப்ரஹ்ம ஜஜ்ஞாநம் ப்ரதமம் புரஸ்தாத் வி ஸீமதஃ ஸுருசோ வேந ஆவஃ ..",
+        "te": "ఓం బ్రహ్మ జజ్ఞానం ప్రథమం పురస్తాద్ వి సీమతః సురుచో వేన ఆవః ॥",
+        "kn": "ಓಂ ಬ್ರಹ್ಮ ಜಜ್ಞಾನಂ ಪ್ರಥಮಂ ಪುರಸ್ತಾದ್ ವಿ ಸೀಮತಃ ಸುರುಚೋ ವೇನ ಆವಃ ॥",
+        "ml": "ഓം ബ്രഹ്മ ജജ്ഞാനം പ്രഥമം പുരസ്താദ് വി സീമതഃ സുരുചോ വേന ആവഃ ॥",
+        "or": "ଓଁ ବ୍ରହ୍ମ ଜଜ୍ଞାନଂ ପ୍ରଥମଂ ପୁରସ୍ତାଦ୍ ବି ସୀମତଃ ସୁରୁଚୋ ବେନ ଆବଃ ॥",
+        "ne": "ॐ ब्रह्म जज्ञानं प्रथमं पुरस्ताद् वि सीमतः सुरुचो वेन आवः ॥",
+        "fr": "Om Brahma Jajnanam Prathamam Purastad Vi Seematah Surucho Vena Aavah.",
+        "de": "Om Brahma Jajnanam Prathamam Purastad Vi Seematah Surucho Vena Aavah.",
+        "es": "Om Brahma Jajnanam Prathamam Purastad Vi Seematah Surucho Vena Aavah.",
+        "pt": "Om Brahma Jajnanam Prathamam Purastad Vi Seematah Surucho Vena Aavah.",
+        "id": "Om Brahma Jajnanam Prathamam Purastad Vi Seematah Surucho Vena Aavah.",
+        "th": "Om Brahma Jajnanam Prathamam Purastad Vi Seematah Surucho Vena Aavah."
       },
       "description": {
+        "en": "An ancient mantra from the Rig Veda describing the beginning of creation and the first manifestation of Lord Brahma.",
         "hi": "यह ऋग्वेद का एक प्राचीन मंत्र है जो सृष्टि के आरंभ और ब्रह्मा जी के प्रथम प्राकट्य का वर्णन करता है।",
-        "en": "An ancient mantra from the Rig Veda describing the beginning of creation and the first manifestation of Lord Brahma."
+        "sa": "अयम् ऋग्वेदस्य प्राचीनः मन्त्रः सृष्टेः आरम्भं ब्रह्मणः प्रथमं प्राकट्यं च वर्णयति।",
+        "pa": "ਇਹ ਰਿਗਵੇਦ ਦਾ ਇੱਕ ਪ੍ਰਾਚੀਨ ਮੰਤਰ ਹੈ ਜੋ ਸ੍ਰਿਸ਼ਟੀ ਦੀ ਸ਼ੁਰੂਆਤ ਅਤੇ ਭਗਵਾਨ ਬ੍ਰਹਮਾ ਦੇ ਪਹਿਲੇ ਪ੍ਰਗਟਾਵੇ ਦਾ ਵਰਣਨ ਕਰਦਾ ਹੈ।",
+        "gu": "આ ઋગ્વેદનો એક પ્રાચીન મંત્ર છે જે સૃષ્ટિની શરૂઆત અને બ્રહ્માજીના પ્રથમ પ્રાગટ્યનું વર્ણન કરે છે.",
+        "mr": "हा ऋग्वेदातील एक प्राचीन मंत्र आहे जो सृष्टीची सुरुवात आणि ब्रह्माजींच्या प्रथम प्राकट्याचे वर्णन करतो.",
+        "bn": "এটি ঋগ্বেদের একটি প্রাচীন মন্ত্র যা সৃষ্টির সূচনা এবং ভগবান ব্রহ্মার প্রথম আবির্ভাব বর্ণনা করে।",
+        "as": "এইটো ঋগ্বেদৰ এটা প্ৰাচীন মন্ত্ৰ যিয়ে সৃষ্টিৰ আৰম্ভণি আৰু ব্ৰহ্মাৰ প্ৰথম প্ৰকট হোৱাৰ বৰ্ণনা কৰে।",
+        "ta": "படைப்பின் தொடக்கத்தையும் பிரம்ம தேவரின் முதல் தோற்றத்தையும் விவரிக்கும் ரிக் வேதத்தின் பழமையான மந்திரம் இதுவாகும்.",
+        "te": "సృష్టి ఆరంభాన్ని మరియు బ్రహ్మ దేవుని ప్రథమ ఆవిర్భావాన్ని వివరించే ఋగ్వేదంలోని ప్రాచీన మంత్రం ఇది.",
+        "kn": "ಸೃಷ್ಟಿಯ ಆರಂಭವನ್ನು ಮತ್ತು ಭಗವಾನ್ ಬ್ರಹ್ಮನ ಮೊದಲ ಪ್ರಕಟಣೆಯನ್ನು ವಿವರಿಸುವ ಋಗ್ವೇದದ ಪ್ರಾಚೀನ ಮಂತ್ರವಿದು.",
+        "ml": "സൃഷ്ടിയുടെ ആരംഭത്തെയും ബ്രഹ്മദേവന്റെ ആദ്യ ആവിർഭാവത്തെയും വിവരിക്കുന്ന ഋഗ്വേദത്തിലെ പുരാതന മന്ത്രമാണിത്.",
+        "or": "ଏହା ଋଗ୍‌ବେଦର ଏକ ପ୍ରାଚୀନ ମନ୍ତ୍ର ଯାହା ସୃଷ୍ଟିର ଆରମ୍ଭ ଏବଂ ବ୍ରହ୍ମାଙ୍କ ପ୍ରଥମ ପ୍ରାକଟ୍ୟ ବର୍ଣ୍ଣନା କରେ।",
+        "ne": "यो ऋग्वेदको एक प्राचीन मन्त्र हो जसले सृष्टिको आरम्भ र ब्रह्माजीको प्रथम प्राकट्यको वर्णन गर्दछ।",
+        "fr": "Un mantra ancien du Rig Véda décrivant le commencement de la création et la première manifestation du Seigneur Brahma.",
+        "de": "Ein uraltes Mantra aus dem Rigveda, das den Beginn der Schöpfung und die erste Manifestation von Lord Brahma beschreibt.",
+        "es": "Un antiguo mantra del Rig Veda que describe el comienzo de la creación y la primera manifestación del Señor Brahma.",
+        "pt": "Um antigo mantra do Rig Veda que descreve o início da criação e a primeira manifestação do Senhor Brahma.",
+        "id": "Mantra kuno dari Rig Weda yang menggambarkan awal penciptaan dan perwujudan pertama Dewa Brahma.",
+        "th": "มนตราโบราณจากคัมภีร์ฤคเวทที่บรรยายถึงจุดเริ่มต้นของการสร้างโลกและการปรากฏขึ้นครั้งแรกของพระพรหม"
       },
       "meaning": {
+        "en": "Brahma, who first manifested in the east, has illuminated all directions and boundaries with His divine brilliance.",
         "hi": "ब्रह्मा (जो सर्वप्रथम पूर्व दिशा में प्रकट हुए) ने अपनी दिव्य कांति से समस्त दिशाओं और सीमाओं को प्रकाशित किया है।",
-        "en": "Brahma, who first manifested in the east, has illuminated all directions and boundaries with His divine brilliance."
+        "sa": "ब्रह्मा (यः सर्वप्रथमं पूर्वदिशि प्रकटितः) स्वकीयायाः दिव्यकान्त्या सर्वाः दिशः सीमाश्च प्रकाशितवान् अस्ति।",
+        "pa": "ਬ੍ਰਹਮਾ (ਜੋ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਪੂਰਬ ਦਿਸ਼ਾ ਵਿੱਚ ਪ੍ਰਗਟ ਹੋਏ) ਨੇ ਆਪਣੀ ਦਿਵਯ ਕਾਂਤੀ ਨਾਲ ਸਾਰੀਆਂ ਦਿਸ਼ਾਵਾਂ ਅਤੇ ਹੱਦਾਂ ਨੂੰ ਪ੍ਰਕਾਸ਼ਿਤ ਕੀਤਾ ਹੈ।",
+        "gu": "બ્રહ્મા (જે સર્વપ્રથમ પૂર્વ દિશામાં પ્રગટ થયા) એ પોતાની દિવ્ય ક્રાંતિથી સમસ્ત દિશાઓ અને સીમાઓને પ્રકાશિત કરી છે.",
+        "mr": "ब्रह्मा (जे सर्वप्रथम पूर्व दिशेला प्रकट झाले) यांनी आपल्या दिव्य तेजाने सर्व दिशा आणि सीमा प्रकाशित केल्या आहेत.",
+        "bn": "ব্রহ্মা (যিনি সর্বপ্রথম পূর্ব দিকে আবির্ভূত হয়েছিলেন) তাঁর দিব্য দ্যুতিতে সমস্ত দিক ও সীমা আলোকিত করেছেন।",
+        "as": "ব্ৰহ্মাই (যি সৰ্বপ্ৰথমে পূব দিশত প্ৰকট হৈছিল) নিজৰ দিব্য জ্যোতিৰে সকলো দিশ আৰু সীমা আলোকিত কৰিছে।",
+        "ta": "கிழக்குத் திசையில் முதன்முதலில் தோன்றிய பிரம்மன், தனது தெய்வீக ஒளியால் அனைத்துத் திசைகளையும் எல்லைகளையும் ஒளிரச் செய்துள்ளார்.",
+        "te": "మొట్టమొదట తూర్పు దిక్కున ఆవిర్భవించిన బ్రహ్మ దేవుడు, తన దివ్య తేజస్సుతో సమస్త దిక్కులను మరియు సరిహద్దులను ప్రకాశింపజేశాడు.",
+        "kn": "ಮೊಟ್ಟಮೊದಲು ಪೂರ್ವ ದಿಕ್ಕಿನಲ್ಲಿ ಪ್ರಕಟವಾದ ಬ್ರಹ್ಮನು ತನ್ನ ದಿವ್ಯ ಕಾಂತಿಯಿಂದ ಎಲ್ಲಾ ದಿಕ್ಕುಗಳನ್ನು ಮತ್ತು ಮೇರೆಗಳನ್ನು ಬೆಳಗಿಸಿದ್ದಾನೆ.",
+        "ml": "ആദ്യമായി കിഴക്കുദിക്കിൽ ആവിർഭവിച്ച ബ്രഹ്മാവ് തന്റെ ദിവ്യതേജസ്സാൽ എല്ലാ ദിക്കുകളെയും അതിരുകളെയും പ്രകാശിപ്പിച്ചിരിക്കുന്നു.",
+        "or": "ବ୍ରହ୍ମା (ଯିଏ ସର୍ବପ୍ରଥମେ ପୂର୍ବ ଦିଗରେ ପ୍ରକଟ ହୋଇଥିଲେ) ନିଜର ଦିବ୍ୟ କାନ୍ତିରେ ସମସ୍ତ ଦିଗ ଏବଂ ସୀମାକୁ ଆଲୋକିତ କରିଛନ୍ତି।",
+        "ne": "ब्रह्मा (जो सर्वप्रथम पूर्व दिशामा प्रकट हुनुभयो) ले आफ्नो दिव्य कान्तिले समस्त दिशा र सीमाहरूलाई प्रकाशित गर्नुभएको छ।",
+        "fr": "Brahma, qui s’est manifesté en premier à l’est, a illuminé toutes les directions et toutes les frontières par Sa divine radiance.",
+        "de": "Brahma, der sich zuerst im Osten manifestierte, hat alle Himmelsrichtungen und Grenzen mit Seinem göttlichen Glanz erleuchtet.",
+        "es": "Brahma, quien se manifestó primero en el este, ha iluminado todas las direcciones y límites con Su brillantez divina.",
+        "pt": "Brahma, que se manifestou primeiro no leste, iluminou todas as direções e limites com Seu brilho divino.",
+        "id": "Brahma, yang pertama kali menampakkan diri di timur, telah menerangi seluruh penjuru dan batas dengan cahaya ilahi-Nya.",
+        "th": "พระพรหมผู้ทรงปรากฏพระองค์ขึ้นเป็นปฐมทางทิศตะวันออก ได้ทรงส่องสว่างทั่วทุกทิศานุทิศและขอบเขตทั้งปวงด้วยรัศมีอันศักดิ์สิทธิ์ของพระองค์"
       },
       "keywords": {
-        "hi": [
-          "ऋग्वेद",
-          "ब्रह्म जज्ञानं",
-          "सृष्टि मंत्र",
-          "मंतर",
-          "मन्त्र",
-          "बरम्हा",
-          "ब्रम्हा"
-        ],
         "en": [
           "rig veda",
           "brahma jajnanam",
@@ -55,6 +136,123 @@
           "matra",
           "om vedatmane vidmahe",
           "gurur brahma"
+        ],
+        "hi": [
+          "ऋग्वेद",
+          "ब्रह्म जज्ञानं",
+          "सृष्टि मंत्र",
+          "मंतर",
+          "मन्त्र",
+          "बरम्हा",
+          "ब्रम्हा"
+        ],
+        "sa": [
+          "ऋग्वेदः",
+          "ब्रह्म जज्ञानम्",
+          "सृष्टिमन्त्रः",
+          "ब्रह्मा"
+        ],
+        "pa": [
+          "ਰਿਗਵੇਦ",
+          "ਬ੍ਰਹਮ ਜਗਿਆਨਮ੍",
+          "ਸ੍ਰਿਸ਼ਟੀ ਮੰਤਰ",
+          "ਬ੍ਰਹਮਾ"
+        ],
+        "gu": [
+          "ઋગ્વેદ",
+          "બ્રહ્મ જજ્ઞાનમ્",
+          "સૃષ્ટિ મંત્ર",
+          "બ્રહ્મા"
+        ],
+        "mr": [
+          "ऋग्वेद",
+          "ब्रह्म जज्ञानम्",
+          "सृष्टी मंत्र",
+          "ब्रह्मा"
+        ],
+        "bn": [
+          "ঋগ্বেদ",
+          "ব্রহ্ম জজ্ঞানম্",
+          "সৃষ্টি মন্ত্র",
+          "ব্রহ্মা"
+        ],
+        "as": [
+          "ঋগ্বেদ",
+          "ব্ৰহ্ম জজ্ঞানম্",
+          "সৃষ্টি মন্ত্ৰ",
+          "ব্ৰহ্মা"
+        ],
+        "ta": [
+          "ரிக் வேதம்",
+          "பிரம்ம ஜஜ்ஞானம்",
+          "படைப்பு மந்திரம்",
+          "பிரம்மா"
+        ],
+        "te": [
+          "ఋగ్వేదం",
+          "బ్రహ్మ జజ్ఞానం",
+          "సృష్టి మంత్రం",
+          "బ్రహ్మ"
+        ],
+        "kn": [
+          "ಋಗ್ವೇದ",
+          "ಬ್ರಹ್ಮ ಜಜ್ಞಾನಂ",
+          "ಸೃಷ್ಟಿ ಮಂತ್ರ",
+          "ಬ್ರಹ್ಮ"
+        ],
+        "ml": [
+          "ഋഗ്വേദം",
+          "ബ്രഹ്മ ജജ്ഞാനം",
+          "സൃഷ്ടി മന്ത്രം",
+          "ബ്രഹ്മാവ്"
+        ],
+        "or": [
+          "ଋଗ୍‌ବେଦ",
+          "ବ୍ରହ୍ମ ଜଜ୍ଞାନମ୍",
+          "ସୃଷ୍ଟି ମନ୍ତ୍ର",
+          "ବ୍ରହ୍ମା"
+        ],
+        "ne": [
+          "ऋग्वेद",
+          "ब्रह्म जज्ञानम्",
+          "सृष्टि मन्त्र",
+          "ब्रह्मा"
+        ],
+        "fr": [
+          "rig veda",
+          "brahma jajnanam",
+          "mantra de création",
+          "brahma"
+        ],
+        "de": [
+          "rig veda",
+          "brahma jajnanam",
+          "schöpfungsmantra",
+          "brahma"
+        ],
+        "es": [
+          "rig veda",
+          "brahma jajnanam",
+          "mantra de creación",
+          "brahma"
+        ],
+        "pt": [
+          "rig veda",
+          "brahma jajnanam",
+          "mantra de criação",
+          "brahma"
+        ],
+        "id": [
+          "rig veda",
+          "brahma jajnanam",
+          "mantra penciptaan",
+          "brahma"
+        ],
+        "th": [
+          "ฤคเวท",
+          "พรหม ชัชญานัม",
+          "มนตราแห่งการสร้างโลก",
+          "พระพรหม"
         ]
       },
       "audio": "rig_veda_brahma_mantra.mp3"

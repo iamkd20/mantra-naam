@@ -3,37 +3,119 @@
   "id": "gayatri_beej_mantra",
   "category": "gayatri",
   "title": {
+    "en": "Gayatri Vyahriti",
     "hi": "गायत्री व्याहृति",
-    "en": "Gayatri Vyahriti"
+    "sa": "गायत्रीव्याहृतिः",
+    "pa": "ਗਾਇਤ੍ਰੀ ਵਿਆਹ੍ਰਿਤੀ",
+    "gu": "ગાયત્રી વ્યાહૃતિ",
+    "mr": "गायत्री व्याहृती",
+    "bn": "গায়ত্রী ব্যাহৃতি",
+    "as": "গায়ত্ৰী ব্যাহৃতি",
+    "ta": "காயத்ரி வியாஹ்ருதி",
+    "te": "గాయత్రీ వ్యాహృతి",
+    "kn": "ಗಾಯತ್ರಿ ವ್ಯಾಹೃತಿ",
+    "ml": "ഗായത്രീ വ്യാഹൃതി",
+    "or": "ଗାୟତ୍ରୀ ବ୍ୟାହୃତି",
+    "ne": "गायत्री व्याहृति",
+    "fr": "Vyahriti de Gayatri",
+    "de": "Gayatri-Vyahriti",
+    "es": "Vyahriti de Gayatri",
+    "pt": "Vyahriti de Gayatri",
+    "id": "Vyahriti Gayatri",
+    "th": "คายตรีวยาหฤติ"
   },
   "mantras": [
     {
       "id": "gayatri_beej_mantra",
       "title": {
+        "en": "Gayatri Vyahriti",
         "hi": "गायत्री व्याहृति",
-        "en": "Gayatri Vyahriti"
+        "sa": "गायत्रीव्याहृतिः",
+        "pa": "ਗਾਇਤ੍ਰੀ ਵਿਆਹ੍ਰਿਤੀ",
+        "gu": "ગાયત્રી વ્યાહૃતિ",
+        "mr": "गायत्री व्याहृती",
+        "bn": "গায়ত্রী ব্যাহৃতি",
+        "as": "গায়ত্ৰী ব্যাহৃতি",
+        "ta": "காயத்ரி வியாஹ்ருதி",
+        "te": "గాయత్రీ వ్యాహృతి",
+        "kn": "ಗಾಯತ್ರಿ ವ್ಯಾಹೃತಿ",
+        "ml": "ഗായത്രീ വ്യാഹൃതി",
+        "or": "ଗାୟତ୍ରୀ ବ୍ୟାହୃତି",
+        "ne": "गायत्री व्याहृति",
+        "fr": "Vyahriti de Gayatri",
+        "de": "Gayatri-Vyahriti",
+        "es": "Vyahriti de Gayatri",
+        "pt": "Vyahriti de Gayatri",
+        "id": "Vyahriti Gayatri",
+        "th": "คายตรีวยาหฤติ"
       },
       "mantra": {
         "hi": "ॐ भूर्भुवः स्वः॥",
-        "en": "Om Bhur Bhuvah Svah"
+        "en": "Om Bhur Bhuvah Svah",
+        "sa": "ॐ भूर्भुवः स्वः॥",
+        "pa": "ॐ ਭੂਰ੍ਭੁਵਹ ਸ੍ਵਹ॥",
+        "gu": "ૐ ભૂર્ભુવઃ સ્વઃ॥",
+        "mr": "ॐ भूर्भुवः स्वः॥",
+        "bn": "ॐ ভূর্ভুবঃ স্বঃ॥",
+        "as": "ॐ ভূৰ্ভুৱঃ স্ৱঃ॥",
+        "ta": "ஓம் பூர்புவஃ ஸ்வஃ..",
+        "te": "ఓం భూర్భువః స్వః॥",
+        "kn": "ಓಂ ಭೂರ್ಭುವಃ ಸ್ವಃ॥",
+        "ml": "ഓം ഭൂര്ഭുവഃ സ്വഃ॥",
+        "or": "ଓଁ ଭୂର୍ଭୁବଃ ସ୍ବଃ॥",
+        "ne": "ॐ भूर्भुवः स्वः॥",
+        "fr": "Om Bhur Bhuvah Svah",
+        "de": "Om Bhur Bhuvah Svah",
+        "es": "Om Bhur Bhuvah Svah",
+        "pt": "Om Bhur Bhuvah Svah",
+        "id": "Om Bhur Bhuvah Svah",
+        "th": "Om Bhur Bhuvah Svah"
       },
       "description": {
+        "en": "The three principal vyahritis associated with the Gayatri mantra: Bhuh, Bhuvah, and Svah.",
         "hi": "गायत्री मंत्र से संबद्ध तीन प्रमुख व्याहृतियाँ — भूः, भुवः और स्वः।",
-        "en": "The three principal vyahritis associated with the Gayatri mantra: Bhuh, Bhuvah, and Svah."
+        "sa": "गायत्रीमन्त्रेण सम्बद्धाः तिस्रः प्रमुखाः व्याहृतयः — भूः, भुवः, स्वः च।",
+        "pa": "ਗਾਇਤ੍ਰੀ ਮੰਤਰ ਨਾਲ ਸਬੰਧਤ ਤਿੰਨ ਪ੍ਰਮੁੱਖ ਵਿਆਹ੍ਰਿਤੀਆਂ — ਭੂਹ, ਭੁਵਹ ਅਤੇ ਸਵਹ।",
+        "gu": "ગાયત્રી મંત્ર સાથે સંકળાયેલી ત્રણ મુખ્ય વ્યાહૃતિઓ — ભૂઃ, ભુવઃ અને સ્વઃ.",
+        "mr": "गायत्री मंत्राशी संबंधित तीन प्रमुख व्याहृती — भूः, भुवः आणि स्वः.",
+        "bn": "গায়ত্রী মন্ত্রের সাথে যুক্ত তিনটি প্রধান ব্যাহৃতি — ভূঃ, ভুবঃ এবং স্বঃ।",
+        "as": "গায়ত্ৰী মন্ত্ৰৰ সৈতে জড়িত তিনিটা মুখ্য ব্যাহৃতি — ভূঃ, ভুৱঃ আৰু স্বঃ।",
+        "ta": "காயத்ரி மந்திரத்துடன் தொடர்புடைய மூன்று முக்கிய வியாஹ்ருதிகள் — பூஹ், புவஹ் மற்றும் ஸ்வஹ்.",
+        "te": "గాయత్రీ మంత్రంతో అనుబంధించబడిన మూడు ప్రధాన వ్యాహృతులు — భూః, భువః మరియు స్వః.",
+        "kn": "ಗಾಯತ್ರಿ ಮಂತ್ರಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಮೂರು ಪ್ರಮುಖ ವ್ಯಾಹೃತಿಗಳು — ಭೂಃ, ಭುವಃ ಮತ್ತು ಸ್ವಃ.",
+        "ml": "ഗായത്രീ മന്ത്രവുമായി ബന്ധപ്പെട്ട മൂന്ന് പ്രധാന വ്യാഹൃതികൾ — ഭൂഃ, ഭുവഃ, സ്വഃ.",
+        "or": "ଗାୟତ୍ରୀ ମନ୍ତ୍ର ସହିତ ଜଡ଼ିତ ତିନୋଟି ପ୍ରମୁଖ ବ୍ୟାହୃତି — ଭୂଃ, ଭୁବଃ ଏବଂ ସ୍ୱଃ।",
+        "ne": "गायत्री मन्त्रसँग सम्बद्ध तीन प्रमुख व्याहृतिहरू — भूः, भुवः र स्वः।",
+        "fr": "Les trois vyahritis principales associées au mantra Gayatri : Bhuh, Bhuvah et Svah.",
+        "de": "Die drei wichtigsten Vyahritis, die mit dem Gayatri-Mantra verbunden sind: Bhuh, Bhuvah und Svah.",
+        "es": "Las tres vyahritis principales asociadas con el mantra Gayatri: Bhuh, Bhuvah y Svah.",
+        "pt": "As três vyahritis principais associadas ao mantra Gayatri: Bhuh, Bhuvah e Svah.",
+        "id": "Tiga vyahriti utama yang terkait dengan mantra Gayatri: Bhuh, Bhuvah, dan Svah.",
+        "th": "วยาหฤติหลักทั้งสามที่เกี่ยวเนื่องกับมนตราคายตรี ได้แก่ ภูห์ ภุวะห์ และสวะห์"
       },
       "meaning": {
+        "en": "The sacred utterance of the three vyahritis: Bhuh, Bhuvah, and Svah.",
         "hi": "भूः, भुवः और स्वः — तीन व्याहृतियों का पवित्र उच्चारण।",
-        "en": "The sacred utterance of the three vyahritis: Bhuh, Bhuvah, and Svah."
+        "sa": "भूः, भुवः, स्वः इति तिसृणां व्याहृतीनां पवित्रम् उच्चारणम्।",
+        "pa": "ਭੂਹ, ਭੁਵਹ ਅਤੇ ਸਵਹ — ਤਿੰਨ ਵਿਆਹ੍ਰਿਤੀਆਂ ਦਾ ਪਵਿੱਤਰ ਉਚਾਰਨ।",
+        "gu": "ભૂઃ, ભુવઃ અને સ્વઃ — ત્રણ વ્યાહૃતિઓનું પવિત્ર ઉચ્ચારણ.",
+        "mr": "भूः, भुवः आणि स्वः — तीन व्याहृतींचे पवित्र उच्चारण.",
+        "bn": "ভূঃ, ভুবঃ এবং স্বঃ — তিনটি ব্যাহৃতির পবিত্র উচ্চারণ।",
+        "as": "ভূঃ, ভুৱঃ আৰু স্বঃ — তিনিটা ব্যাহৃতিৰ পৱিত্ৰ উচ্চাৰণ।",
+        "ta": "பூஹ், புவஹ் மற்றும் ஸ்வஹ் ஆகிய மூன்று வியாஹ்ருதிகளின் புனித உச்சரிப்பு.",
+        "te": "భూః, భువః మరియు స్వః అనే మూడు వ్యాహృతుల పవిత్ర ఉచ్చారణ.",
+        "kn": "ಭೂಃ, ಭುವಃ ಮತ್ತು ಸ್ವಃ ಎಂಬ ಮೂರು ವ್ಯಾಹೃತಿಗಳ ಪವಿತ್ರ ಉಚ್ಚಾರಣೆ.",
+        "ml": "ഭൂഃ, ഭുവഃ, സ്വഃ എന്നീ മൂന്ന് വ്യാഹൃതികളുടെ വിശുദ്ധമായ ഉച്ചാരണം.",
+        "or": "ଭୂଃ, ଭୁବଃ ଏବଂ ସ୍ୱଃ — ତିନୋଟି ବ୍ୟାହୃତିର ପବିତ୍ର ଉଚ୍ଚାରଣ।",
+        "ne": "भूः, भुवः र स्वः — तीन व्याहृतिहरूको पवित्र उच्चारण।",
+        "fr": "L’énonciation sacrée des trois vyahritis : Bhuh, Bhuvah et Svah.",
+        "de": "Die heilige Äußerung der drei Vyahritis: Bhuh, Bhuvah und Svah.",
+        "es": "La sagrada expresión de las tres vyahritis: Bhuh, Bhuvah y Svah.",
+        "pt": "A sagrada enunciação das três vyahritis: Bhuh, Bhuvah e Svah.",
+        "id": "Pengucapan suci dari tiga vyahriti: Bhuh, Bhuvah, dan Svah.",
+        "th": "การเปล่งเสียงอันศักดิ์สิทธิ์แห่งวยาหฤติทั้งสาม ได้แก่ ภูห์ ภุวะห์ และสวะห์"
       },
       "keywords": {
-        "hi": [
-          "बीज",
-          "व्याहृति",
-          "भूर्भुवः",
-          "गायतरी",
-          "गाएत्री",
-          "भूरभुव"
-        ],
         "en": [
           "beej",
           "vyahriti",
@@ -44,6 +126,122 @@
           "gaytari",
           "om bhurbh bhubat",
           "om bhurbhuvasvah"
+        ],
+        "hi": [
+          "बीज",
+          "व्याहृति",
+          "भूर्भुवः",
+          "गायतरी",
+          "गाएत्री",
+          "भूरभुव"
+        ],
+        "sa": [
+          "बीजम्",
+          "व्याहृतिः",
+          "भूर्भुवः",
+          "गायत्री"
+        ],
+        "pa": [
+          "ਬੀਜ",
+          "ਵਿਆਹ੍ਰਿਤੀ",
+          "ਭੂਰਭੁਵਹ",
+          "ਗਾਇਤ੍ਰੀ"
+        ],
+        "gu": [
+          "બીજ",
+          "વ્યાહૃતિ",
+          "ભૂર્ભુવઃ",
+          "ગાયત્રી"
+        ],
+        "mr": [
+          "बीज",
+          "व्याहृती",
+          "भूर्भुवः",
+          "गायत्री"
+        ],
+        "bn": [
+          "বীজ",
+          "ব্যাহৃতি",
+          "ভূর্ভুবঃ",
+          "গায়ত্রী"
+        ],
+        "as": [
+          "বীজ",
+          "ব্যাহৃতি",
+          "ভূৰ্ভুৱঃ",
+          "গায়ত্ৰী"
+        ],
+        "ta": [
+          "பீஜம்",
+          "வியாஹ்ருதி",
+          "பூர்புவஸ்ஸுவஹ",
+          "காயத்ரி"
+        ],
+        "te": [
+          "బీజం",
+          "వ్యాహృతి",
+          "భూర్భువః",
+          "గాయత్రి"
+        ],
+        "kn": [
+          "ಬೀಜ",
+          "ವ್ಯಾಹೃತಿ",
+          "ಭೂರ್ಭುವಃ",
+          "ಗಾಯತ್ರಿ"
+        ],
+        "ml": [
+          "ബീജം",
+          "വ്യാഹൃതി",
+          "ഭൂർഭുവഃ",
+          "ഗായത്രി"
+        ],
+        "or": [
+          "ବୀଜ",
+          "ବ୍ୟାହୃତି",
+          "ଭୂର୍ଭୁବଃ",
+          "ଗାୟତ୍ରୀ"
+        ],
+        "ne": [
+          "बीज",
+          "व्याहृति",
+          "भूर्भुवः",
+          "गायत्री"
+        ],
+        "fr": [
+          "beej",
+          "vyahriti",
+          "bhur bhuvah svah",
+          "gayatri"
+        ],
+        "de": [
+          "beej",
+          "vyahriti",
+          "bhur bhuvah svah",
+          "gayatri"
+        ],
+        "es": [
+          "beej",
+          "vyahriti",
+          "bhur bhuvah svah",
+          "gayatri"
+        ],
+        "pt": [
+          "beej",
+          "vyahriti",
+          "bhur bhuvah svah",
+          "gayatri"
+        ],
+        "id": [
+          "beej",
+          "vyahriti",
+          "bhur bhuvah svah",
+          "gayatri"
+        ],
+        "th": [
+          "พีชะ",
+          "วยาหฤติ",
+          "ภูร์ ภุวะห์ สวะห์",
+          "คายตรี"
         ]
       },
       "audio": ""

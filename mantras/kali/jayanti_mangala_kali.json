@@ -4,26 +4,116 @@
   "category": "kali",
   "title": {
     "hi": "जयंती मंगला काली",
-    "en": "Jayanti Mangala Kali"
+    "en": "Jayanti Mangala Kali",
+    "sa": "जयन्ती मङ्गला काली",
+    "pa": "ਜਯੰਤੀ ਮੰਗਲਾ ਕਾਲੀ",
+    "gu": "જયંતી મંગલા કાલી",
+    "mr": "जयंती मंगला काली",
+    "bn": "জয়ন্তী মঙ্গলা কালী",
+    "as": "জয়ন্তী মঙ্গলা কালী",
+    "ta": "ஜெயந்தி மங்களா காளி",
+    "te": "జయంతీ మంగళా కాళీ",
+    "kn": "ಜಯಂತೀ ಮಂಗಳಾ ಕಾಳೀ",
+    "ml": "ജയന്തീ മംഗളാ കാളീ",
+    "or": "ଜୟନ୍ତୀ ମଙ୍ଗଳା କାଳୀ",
+    "ne": "जयन्ती मङ्गला काली",
+    "fr": "Jayanti Mangala Kali",
+    "de": "Jayanti Mangala Kali",
+    "es": "Jayanti Mangala Kali",
+    "pt": "Jayanti Mangala Kali",
+    "id": "Jayanti Mangala Kali",
+    "th": "ชยันตี มังคลา กาลี (Jayanti Mangala Kali)"
   },
   "mantras": [
     {
       "id": "jayanti_mangala_kali",
       "title": {
         "hi": "जयंती मंगला काली",
-        "en": "Jayanti Mangala Kali"
+        "en": "Jayanti Mangala Kali",
+        "sa": "जयन्ती मङ्गला काली",
+        "pa": "ਜਯੰਤੀ ਮੰਗਲਾ ਕਾਲੀ",
+        "gu": "જયંતી મંગલા કાલી",
+        "mr": "जयंती मंगला काली",
+        "bn": "জয়ন্তী মঙ্গলা কালী",
+        "as": "জয়ন্তী মঙ্গলা কালী",
+        "ta": "ஜெயந்தி மங்களா காளி",
+        "te": "జయంతీ మంగళా కాళీ",
+        "kn": "ಜಯಂತೀ ಮಂಗಳಾ ಕಾಳೀ",
+        "ml": "ജയന്തീ മംഗളാ കാളീ",
+        "or": "ଜୟନ୍ତୀ ମଙ୍ଗଳା କାଳୀ",
+        "ne": "जयन्ती मङ्गला काली",
+        "fr": "Jayanti Mangala Kali",
+        "de": "Jayanti Mangala Kali",
+        "es": "Jayanti Mangala Kali",
+        "pt": "Jayanti Mangala Kali",
+        "id": "Jayanti Mangala Kali",
+        "th": "ชยันตี มังคลา กาลี (Jayanti Mangala Kali)"
       },
       "mantra": {
         "hi": "जयंती मंगला काली भद्रकाली कपालिनी। दुर्गा क्षमा शिवा धात्री स्वाहा स्वधा नमोऽस्तु ते॥",
-        "en": "Jayantī Maṅgalā Kālī Bhadrakālī Kapālinī Durgā Kṣamā Śivā Dhātrī Svāhā Svadhā Namo'stu Te"
+        "en": "Jayantī Maṅgalā Kālī Bhadrakālī Kapālinī Durgā Kṣamā Śivā Dhātrī Svāhā Svadhā Namo'stu Te",
+        "sa": "जयंती मंगला काली भद्रकाली कपालिनी। दुर्गा क्षमा शिवा धात्री स्वाहा स्वधा नमोऽस्तु ते॥",
+        "pa": "ਜਯਂਤੀ ਮਂਗਲਾ ਕਾਲੀ ਭਦ੍ਰਕਾਲੀ ਕਪਾਲਿਨੀ। ਦੁਰ੍ਗਾ ਕ੍ਸ਼ਮਾ ਸ਼ਿਵਾ ਧਾਤ੍ਰੀ ਸ੍ਵਾਹਾ ਸ੍ਵਧਾ ਨਮੋਸ੍ਤੁ ਤੇ॥",
+        "gu": "જયંતી મંગલા કાલી ભદ્રકાલી કપાલિની। દુર્ગા ક્ષમા શિવા ધાત્રી સ્વાહા સ્વધા નમોઽસ્તુ તે॥",
+        "mr": "जयंती मंगला काली भद्रकाली कपालिनी। दुर्गा क्षमा शिवा धात्री स्वाहा स्वधा नमोऽस्तु ते॥",
+        "bn": "জযংতী মংগলা কালী ভদ্রকালী কপালিনী। দুর্গা ক্ষমা শিবা ধাত্রী স্বাহা স্বধা নমোস্তু তে॥",
+        "as": "জযংতী মংগলা কালী ভদ্ৰকালী কপালিনী। দুৰ্গা ক্ষমা শিৱা ধাত্ৰী স্ৱাহা স্ৱধা নমোস্তু তে॥",
+        "ta": "ஜயம்தீ மம்கலா காலீ பத்ரகாலீ கபாலிநீ. துர்கா க்ஷமா ஶிவா தாத்ரீ ஸ்வாஹா ஸ்வதா நமோஸ்து தே..",
+        "te": "జయంతీ మంగలా కాలీ భద్రకాలీ కపాలినీ। దుర్గా క్షమా శివా ధాత్రీ స్వాహా స్వధా నమోఽస్తు తే॥",
+        "kn": "ಜಯಂತೀ ಮಂಗಲಾ ಕಾಲೀ ಭದ್ರಕಾಲೀ ಕಪಾಲಿನೀ। ದುರ್ಗಾ ಕ್ಷಮಾ ಶಿವಾ ಧಾತ್ರೀ ಸ್ವಾಹಾ ಸ್ವಧಾ ನಮೋಽಸ್ತು ತೇ॥",
+        "ml": "ജയംതീ മംഗലാ കാലീ ഭദ്രകാലീ കപാലിനീ। ദുര്ഗാ ക്ഷമാ ശിവാ ധാത്രീ സ്വാഹാ സ്വധാ നമോഽസ്തു തേ॥",
+        "or": "ଜଯଂତୀ ମଂଗଲା କାଲୀ ଭଦ୍ରକାଲୀ କପାଲିନୀ। ଦୁର୍ଗା କ୍ଷମା ଶିବା ଧାତ୍ରୀ ସ୍ବାହା ସ୍ବଧା ନମୋଽସ୍ତୁ ତେ॥",
+        "ne": "जयंती मंगला काली भद्रकाली कपालिनी। दुर्गा क्षमा शिवा धात्री स्वाहा स्वधा नमोऽस्तु ते॥",
+        "fr": "Jayantī Maṅgalā Kālī Bhadrakālī Kapālinī Durgā Kṣamā Śivā Dhātrī Svāhā Svadhā Namo'stu Te",
+        "de": "Jayantī Maṅgalā Kālī Bhadrakālī Kapālinī Durgā Kṣamā Śivā Dhātrī Svāhā Svadhā Namo'stu Te",
+        "es": "Jayantī Maṅgalā Kālī Bhadrakālī Kapālinī Durgā Kṣamā Śivā Dhātrī Svāhā Svadhā Namo'stu Te",
+        "pt": "Jayantī Maṅgalā Kālī Bhadrakālī Kapālinī Durgā Kṣamā Śivā Dhātrī Svāhā Svadhā Namo'stu Te",
+        "id": "Jayantī Maṅgalā Kālī Bhadrakālī Kapālinī Durgā Kṣamā Śivā Dhātrī Svāhā Svadhā Namo'stu Te",
+        "th": "Jayantī Maṅgalā Kālī Bhadrakālī Kapālinī Durgā Kṣamā Śivā Dhātrī Svāhā Svadhā Namo'stu Te"
       },
       "description": {
         "hi": "देवी के अनेक दिव्य स्वरूपों का स्तवन।",
-        "en": "A famous hymn praising the many divine forms of the Goddess."
+        "en": "A famous hymn praising the many divine forms of the Goddess.",
+        "sa": "देव्याः अनेकदिव्यस्वरूपाणां स्तवनम्।",
+        "pa": "ਦੇਵੀ ਦੇ ਅਨੇਕ ਬ੍ਰਹਮ ਸਰੂਪਾਂ ਦੀ ਉਸਤਤ ਕਰਨ ਵਾਲੀ ਪ੍ਰਸਿੱਧ ਪ੍ਰਾਰਥਨਾ।",
+        "gu": "દેવીના અનેક દિવ્ય સ્વરૂપોનું સ્તવન કરતી પ્રસિદ્ધ સ્તુતિ.",
+        "mr": "देवीच्या अनेक दिव्य स्वरूपांचे स्तवन करणारी प्रसिद्ध प्रार्थना.",
+        "bn": "দেবীর বহু দিব্য রূপের স্তুতিমূলক প্রসিদ্ধ স্তোত্র।",
+        "as": "দেৱীৰ অনেক দিব্য স্বৰূপৰ স্তুতি।",
+        "ta": "அன்னையின் பல தெய்வீக வடிவங்களைப் போற்றும் புகழ்பெற்ற துதி.",
+        "te": "అమ్మవారి అనేక దివ్య స్వరూపాలను కీర్తించే ప్రసిద్ధ స్తోత్రం.",
+        "kn": "ದೇವಿಯ ಅನೇಕ ದಿವ್ಯ ಸ್ವರೂಪಗಳನ್ನು ಸ್ತುತಿಸುವ ಪ್ರಸಿದ್ಧ ಸ್ತೋತ್ರ.",
+        "ml": "ദേവിയുടെ അനേകം ദിവ്യരൂപങ്ങളെ സ്തുതിക്കുന്ന പ്രശസ്തമായ സ്തോത്രം.",
+        "or": "ଦେବୀଙ୍କ ଅନେକ ଦିବ୍ୟ ସ୍ୱରୂପର ସ୍ତବନ।",
+        "ne": "देवीका अनेक दिव्य स्वरूपहरूको स्तवन।",
+        "fr": "Hymne célèbre louant les nombreuses formes divines de la Déesse.",
+        "de": "Ein berühmter Hymnus, der die vielen göttlichen Formen der Göttin preist.",
+        "es": "Famoso himno que alaba las muchas formas divinas de la Diosa.",
+        "pt": "Famoso hino louvando as muitas formas divinas da Deusa.",
+        "id": "Himne terkenal yang memuji berbagai wujud suci Sang Dewi.",
+        "th": "บทสวดสรรเสริญอันเลื่องชื่อในพระนามและพระรูปอันศักดิ์สิทธิ์ทั้งหลายของพระแม่"
       },
       "meaning": {
         "hi": "हे जयंती, मंगला, काली, भद्रकाली एवं जगदम्बे! आपको प्रणाम।",
-        "en": "Salutations to the Divine Mother in Her many auspicious forms."
+        "en": "Salutations to the Divine Mother in Her many auspicious forms.",
+        "sa": "हे जयन्ती मङ्गला काली भद्रकाली जगदम्बिके! तुभ्यं नमः।",
+        "pa": "ਹੇ ਜਯੰਤੀ, ਮੰਗਲਾ, ਕਾਲੀ, ਭਦਰਕਾਲੀ ਅਤੇ ਜਗਦੰਬੇ! ਤੁਹਾਨੂੰ ਪ੍ਰਣਾਮ।",
+        "gu": "હે જયંતી, મંગલા, કાલી, ભદ્રકાલી અને જગદંબે! આપને પ્રણામ.",
+        "mr": "हे जयंती, मंगला, काली, भद्रकाली आणि जगदंबे! तुम्हाला प्रणाम.",
+        "bn": "হে জয়ন্তী, মঙ্গলা, কালী, ভদ্রকালী ও জগদম্বে! আপনাকে প্রণাম।",
+        "as": "হে জয়ন্তী, মঙ্গলা, কালী, ভদ্ৰকালী আৰু জগদম্বে! আপোনালৈ প্ৰণাম।",
+        "ta": "மங்களகரமான பல வடிவங்களில் அருள்பாலிக்கும் ஜகன்மாதாவே, உமக்கு வணக்கம்.",
+        "te": "మంగళకరమైన అనేక రూపాలలో ఉన్న జగన్మాతకు నమస్కారాలు.",
+        "kn": "ಮಂಗಳಕರವಾದ ಅನೇಕ ರೂಪಗಳಲ್ಲಿರುವ ಜಗನ್ಮಾತೆಗೆ ನಮಸ್ಕಾರಗಳು.",
+        "ml": "മംഗളകരമായ അനേകം രൂപങ്ങളിലുള്ള ജഗദംബികയ്ക്ക് പ്രണാമം.",
+        "or": "ହେ ଜୟନ୍ତୀ, ମଙ୍ଗଳା, କାଳୀ, ଭଦ୍ରକାଳୀ ଏବଂ ଜଗଦମ୍ବେ! ଆପଣଙ୍କୁ ପ୍ରଣାମ।",
+        "ne": "हे जयन्ती, मङ्गला, काली, भद्रकाली र जगदम्बे! हजुरलाई प्रणाम।",
+        "fr": "Salutations à la Mère Divine sous Ses nombreuses formes auspicieuses.",
+        "de": "Ehrerbietung an die Göttliche Mutter in Ihren vielen glückverheißenden Gestalten.",
+        "es": "Saludos a la Madre Divina en Sus muchas formas auspiciosas.",
+        "pt": "Saudações à Mãe Divina em Suas muitas formas auspiciosas.",
+        "id": "Salam hormat kepada Ibu Ilahi dalam berbagai wujud-Nya yang penuh berkah.",
+        "th": "ขอนอบน้อมแด่พระแม่ผู้ทรงพระเมตตาในพระภาคอันเป็นมงคลทั้งปวง"
       },
       "keywords": {
         "hi": [
@@ -43,6 +133,114 @@
           "kalli",
           "om krim kalyai",
           "om kreem kali"
+        ],
+        "sa": [
+          "जयन्ती",
+          "भद्रकाली",
+          "देवी",
+          "काली"
+        ],
+        "pa": [
+          "ਜਯੰਤੀ",
+          "ਭਦਰਕਾਲੀ",
+          "ਦੇਵੀ",
+          "ਕਾਲੀ"
+        ],
+        "gu": [
+          "જયંતી",
+          "ભદ્રકાલી",
+          "દેવી",
+          "કાલી"
+        ],
+        "mr": [
+          "जयंती",
+          "भद्रकाली",
+          "देवी",
+          "काली"
+        ],
+        "bn": [
+          "জয়ন্তী",
+          "ভদ্রকালী",
+          "দেবী",
+          "কালী"
+        ],
+        "as": [
+          "জয়ন্তী",
+          "ভদ্ৰকালী",
+          "দেৱী",
+          "কালী"
+        ],
+        "ta": [
+          "ஜெயந்தி",
+          "பத்ரகாளி",
+          "தேவி",
+          "காளி"
+        ],
+        "te": [
+          "జయంతి",
+          "భద్రకాళి",
+          "దేవి",
+          "కాళి"
+        ],
+        "kn": [
+          "ಜಯಂತಿ",
+          "ಭದ್ರಕಾಳಿ",
+          "ದೇವಿ",
+          "ಕಾಳಿ"
+        ],
+        "ml": [
+          "ജയന്തി",
+          "ഭദ്രകാളി",
+          "ദേവി",
+          "കാളി"
+        ],
+        "or": [
+          "ଜୟନ୍ତୀ",
+          "ଭଦ୍ରକାଳୀ",
+          "ଦେବୀ",
+          "କାଳୀ"
+        ],
+        "ne": [
+          "जयन्ती",
+          "भद्रकाली",
+          "देवी",
+          "काली"
+        ],
+        "fr": [
+          "jayanti",
+          "bhadrakali",
+          "devi",
+          "kali"
+        ],
+        "de": [
+          "jayanti",
+          "bhadrakali",
+          "devi",
+          "kali"
+        ],
+        "es": [
+          "jayanti",
+          "bhadrakali",
+          "devi",
+          "kali"
+        ],
+        "pt": [
+          "jayanti",
+          "bhadrakali",
+          "devi",
+          "kali"
+        ],
+        "id": [
+          "jayanti",
+          "bhadrakali",
+          "devi",
+          "kali"
+        ],
+        "th": [
+          "ชยันตี",
+          "ภัทรกาลี",
+          "เทวี",
+          "กาลี"
         ]
       },
       "audio": ""

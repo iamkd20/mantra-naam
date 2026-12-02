@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "गोरखनाथ मंत्र",
-    "en": "Gorakhnath Mantra"
+    "en": "Gorakhnath Mantra",
+    "sa": "गोरखनाथमन्त्रः",
+    "pa": "ਗੋਰਖਨਾਥ ਮੰਤਰ",
+    "gu": "ગોરખનાથ મંત્ર",
+    "mr": "गोरखनाथ मंत्र",
+    "bn": "গোরখনাথ মন্ত্র",
+    "as": "গোৰখনাথ মন্ত্ৰ",
+    "ta": "கோரக்நாத் மந்திரம்",
+    "te": "గోరఖ్‌నాథ్ మంత్రం",
+    "kn": "ಗೋರಖನಾಥ ಮಂತ್ರ",
+    "ml": "ഗോരഖ്‌നാഥ് മന്ത്രം",
+    "or": "ଗୋରଖନାଥ ମନ୍ତ୍ର",
+    "ne": "गोरखनाथ मन्त्र",
+    "fr": "Mantra de Gorakhnath",
+    "de": "Gorakhnath-Mantra",
+    "es": "Mantra de Gorakhnath",
+    "pt": "Mantra de Gorakhnath",
+    "id": "Mantra Gorakhnath",
+    "th": "มนต์คุรุโครัขนาถ"
   },
   "mantras": [
     {
       "id": "gorakhnath_mantra",
       "title": {
         "hi": "गोरखनाथ मंत्र",
-        "en": "Gorakhnath Mantra"
+        "en": "Gorakhnath Mantra",
+        "sa": "गोरखनाथमन्त्रः",
+        "pa": "ਗੋਰਖਨਾਥ ਮੰਤਰ",
+        "gu": "ગોરખનાથ મંત્ર",
+        "mr": "गोरखनाथ मंत्र",
+        "bn": "গোরখনাথ মন্ত্র",
+        "as": "গোৰখনাথ মন্ত্ৰ",
+        "ta": "கோரக்நாத் மந்திரம்",
+        "te": "గోరఖ్‌నాథ్ మంత్రం",
+        "kn": "ಗೋರಖನಾಥ ಮಂತ್ರ",
+        "ml": "ഗോരഖ്‌നാഥ് മന്ത്രം",
+        "or": "ଗୋରଖନାଥ ମନ୍ତ୍ର",
+        "ne": "गोरखनाथ मन्त्र",
+        "fr": "Mantra de Gorakhnath",
+        "de": "Gorakhnath-Mantra",
+        "es": "Mantra de Gorakhnath",
+        "pt": "Mantra de Gorakhnath",
+        "id": "Mantra Gorakhnath",
+        "th": "มนต์คุรุโครัขนาถ"
       },
       "mantra": {
         "hi": "ॐ गोरखनाथाय नमः ॥",
-        "en": "Om Gorakhnathaya Namah."
+        "en": "Om Gorakhnathaya Namah.",
+        "sa": "ॐ गोरखनाथाय नमः ॥",
+        "pa": "ॐ ਗੋਰਖਨਾਥਾਯ ਨਮਹ ॥",
+        "gu": "ૐ ગોરખનાથાય નમઃ ॥",
+        "mr": "ॐ गोरखनाथाय नमः ॥",
+        "bn": "ॐ গোরখনাথায নমঃ ॥",
+        "as": "ॐ গোৰখনাথায নমঃ ॥",
+        "ta": "ஓம் கோரகநாதாய நமஃ ..",
+        "te": "ఓం గోరఖనాథాయ నమః ॥",
+        "kn": "ಓಂ ಗೋರಖನಾಥಾಯ ನಮಃ ॥",
+        "ml": "ഓം ഗോരഖനാഥായ നമഃ ॥",
+        "or": "ଓଁ ଗୋରଖନାଥାଯ ନମଃ ॥",
+        "ne": "ॐ गोरखनाथाय नमः ॥",
+        "fr": "Om Gorakhnathaya Namah.",
+        "de": "Om Gorakhnathaya Namah.",
+        "es": "Om Gorakhnathaya Namah.",
+        "pt": "Om Gorakhnathaya Namah.",
+        "id": "Om Gorakhnathaya Namah.",
+        "th": "Om Gorakhnathaya Namah."
       },
       "description": {
         "hi": "शिव अवतार गुरु गोरखनाथ का मंत्र।",
-        "en": "Mantra of Guru Gorakhnath, an avatar of Shiva."
+        "en": "Mantra of Guru Gorakhnath, an avatar of Shiva.",
+        "sa": "शिवावतारस्य गुरोः गोरखनाथस्य मन्त्रः।",
+        "pa": "ਸ਼ਿਵ ਅਵਤਾਰ ਗੁਰੂ ਗੋਰਖਨਾਥ ਦਾ ਮੰਤਰ।",
+        "gu": "શિવ અવતાર ગુરુ ગોરખનાથનો મંત્ર.",
+        "mr": "शिव अवतार गुरू गोरखनाथांचा मंत्र.",
+        "bn": "শিব অবতার গুরু গোরখনাথের মন্ত্র।",
+        "as": "শিৱ অৱতাৰ গুৰু গোৰখনাথৰ মন্ত্ৰ।",
+        "ta": "சிவபெருமானின் அவதாரமான குரு கோரக்நாதரின் மந்திரம்.",
+        "te": "శివావతారమైన గురు గోరఖ్‌నాథ్ మంత్రం.",
+        "kn": "ಶಿವನ ಅವತಾರವಾದ ಗುರು ಗೋರಖನಾಥರ ಮಂತ್ರ.",
+        "ml": "ശിവന്റെ അവതാരമായ ഗുരു ഗോരഖ്‌നാഥിന്റെ മന്ത്രം.",
+        "or": "ଶିବ ଅବତାର ଗୁରୁ ଗୋରଖନାଥଙ୍କ ମନ୍ତ୍ର।",
+        "ne": "शिव अवतार गुरु गोरखनाथको मन्त्र।",
+        "fr": "Mantra de Guru Gorakhnath, un avatar de Shiva.",
+        "de": "Mantra von Guru Gorakhnath, einer Inkarnation Shivas.",
+        "es": "Mantra del Gurú Gorakhnath, una encarnación de Shiva.",
+        "pt": "Mantra de Guru Gorakhnath, um avatar de Shiva.",
+        "id": "Mantra Guru Gorakhnath, seorang awatara Dewa Siwa.",
+        "th": "มนต์ของคุรุโครัขนาถ อวตารแห่งพระศิวะ"
       },
       "meaning": {
         "hi": "गुरु गोरखनाथ को नमन।",
-        "en": "Salutations to Guru Gorakhnath."
+        "en": "Salutations to Guru Gorakhnath.",
+        "sa": "गुरवे गोरखनाथाय नमः।",
+        "pa": "ਗੁਰੂ ਗੋਰਖਨਾਥ ਨੂੰ ਨਮਨ।",
+        "gu": "ગુરુ ગોરખનાથને નમન.",
+        "mr": "गुरू गोरखनाथांना वंदन.",
+        "bn": "গুরু গোরখনাথকে প্রণাম।",
+        "as": "গুৰু গোৰখনাথক প্ৰণাম।",
+        "ta": "குரு கோரக்நாதருக்கு வணக்கம்.",
+        "te": "గురు గోరఖ్‌నాథ్‌కు నమస్కారాలు.",
+        "kn": "ಗುರು ಗೋರಖನಾಥರಿಗೆ ನಮನಗಳು.",
+        "ml": "ഗുരു ഗോരഖ്‌നാഥിന് നമസ്കാരം.",
+        "or": "ଗୁରୁ ଗୋରଖନାଥଙ୍କୁ ନମସ୍କାର।",
+        "ne": "गुरु गोरखनाथलाई नमन।",
+        "fr": "Salutations à Guru Gorakhnath.",
+        "de": "Ehrerbietung an Guru Gorakhnath.",
+        "es": "Saludos a Guru Gorakhnath.",
+        "pt": "Saudações a Guru Gorakhnath.",
+        "id": "Sembah sujud kepada Guru Gorakhnath.",
+        "th": "ขอนอบน้อมแด่คุรุโครัขนาถ"
       },
       "keywords": {
         "hi": [
@@ -43,6 +133,131 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "गोरखनाथः",
+          "गोरक्षनाथः",
+          "गोरखनाथमन्त्रः",
+          "नाथसम्प्रदायः",
+          "शिवमन्त्रः"
+        ],
+        "pa": [
+          "ਗੋਰਖਨਾਥ",
+          "ਗੋਰਕਸ਼ਨਾਥ",
+          "ਗੋਰਖਨਾਥ ਮੰਤਰ",
+          "ਨਾਥ ਸੰਪਰਦਾ",
+          "ਸ਼ਿਵ ਮੰਤਰ"
+        ],
+        "gu": [
+          "ગોરખનાથ",
+          "ગોરક્ષનાથ",
+          "ગોરખનાથ મંત્ર",
+          "નાથ સંપ્રદાય",
+          "શિવ મંત્ર"
+        ],
+        "mr": [
+          "गोरखनाथ",
+          "गोरक्षनाथ",
+          "गोरखनाथ मंत्र",
+          "नाथ संप्रदाय",
+          "शिव मंत्र"
+        ],
+        "bn": [
+          "গোরখনাথ",
+          "গোরক্ষনাথ",
+          "গোরখনাথ মন্ত্র",
+          "নাথ সম্প্রদায়",
+          "শিব মন্ত্র"
+        ],
+        "as": [
+          "গোৰখনাথ",
+          "গোৰক্ষনাথ",
+          "গোৰখনাথ মন্ত্ৰ",
+          "নাথ সম্প্ৰদায়",
+          "শিৱ মন্ত্ৰ"
+        ],
+        "ta": [
+          "கோரக்நாத்",
+          "கோரட்சநாதர்",
+          "கோரக்நாத் மந்திரம்",
+          "நாத மரபு",
+          "சிவ மந்திரம்"
+        ],
+        "te": [
+          "గోరఖ్‌నాథ్",
+          "గోరక్షనాథ్",
+          "గోరఖ్‌నాథ్ మంత్రం",
+          "నాథ సంప్రదాయం",
+          "శివ మంత్రం"
+        ],
+        "kn": [
+          "ಗೋರಖನಾಥ",
+          "ಗೋರಕ್ಷನಾಥ",
+          "ಗೋರಖನಾಥ ಮಂತ್ರ",
+          "ನಾಥ ಸಂಪ್ರದಾಯ",
+          "ಶಿವ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ഗോരഖ്‌നാഥ്",
+          "ഗോരക്ഷനാഥ്",
+          "ഗോരഖ്‌നാഥ് മന്ത്രം",
+          "നാഥ സമ്പ്രദായം",
+          "ശിവ മന്ത്രം"
+        ],
+        "or": [
+          "ଗୋରଖନାଥ",
+          "ଗୋରକ୍ଷନାଥ",
+          "ଗୋରଖନାଥ ମନ୍ତ୍ର",
+          "ନାଥ ସମ୍ପ୍ରଦାୟ",
+          "ଶିବ ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "गोरखनाथ",
+          "गोरक्षनाथ",
+          "गोरखनाथ मन्त्र",
+          "नाथ सम्प्रदाय",
+          "शिव मन्त्र"
+        ],
+        "fr": [
+          "gorakhnath",
+          "gorakshanath",
+          "mantra gorakhnath",
+          "guru gorakhnath",
+          "shiva"
+        ],
+        "de": [
+          "gorakhnath",
+          "gorakshanath",
+          "gorakhnath mantra",
+          "guru gorakhnath",
+          "shiva"
+        ],
+        "es": [
+          "gorakhnath",
+          "gorakshanath",
+          "mantra gorakhnath",
+          "guru gorakhnath",
+          "shiva"
+        ],
+        "pt": [
+          "gorakhnath",
+          "gorakshanath",
+          "mantra gorakhnath",
+          "guru gorakhnath",
+          "shiva"
+        ],
+        "id": [
+          "gorakhnath",
+          "gorakshanath",
+          "mantra gorakhnath",
+          "guru gorakhnath",
+          "siwa"
+        ],
+        "th": [
+          "คุรุโครัขนาถ",
+          "โครักษนาถ",
+          "มนต์โครัขนาถ",
+          "พระศิวะ"
         ]
       },
       "audio": "gorakhnath_mantra.mp3"

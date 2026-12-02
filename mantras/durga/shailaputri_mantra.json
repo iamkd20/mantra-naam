@@ -4,26 +4,116 @@
   "category": "durga",
   "title": {
     "hi": "शैलपुत्री मंत्र",
-    "en": "Shailaputri Mantra"
+    "en": "Shailaputri Mantra",
+    "sa": "शैलपुत्रीमन्त्रः",
+    "pa": "ਸ਼ੈਲਪੁਤਰੀ ਮੰਤਰ",
+    "gu": "શૈલપુત્રી મંત્ર",
+    "mr": "शैलपुत्री मंत्र",
+    "bn": "শৈলপুত্রী মন্ত্র",
+    "as": "শৈলপুত্ৰী মন্ত্ৰ",
+    "ta": "சைலபுத்ரி மந்திரம்",
+    "te": "శైలపుత్రీ మంత్రం",
+    "kn": "ಶೈಲಪುತ್ರಿ ಮಂತ್ರ",
+    "ml": "ശൈലപുത്രി മന്ത്രം",
+    "or": "ଶୈଳପୁତ୍ରୀ ମନ୍ତ୍ର",
+    "ne": "शैलपुत्री मन्त्र",
+    "fr": "Mantra de Shailaputri",
+    "de": "Shailaputri-Mantra",
+    "es": "Mantra de Shailaputri",
+    "pt": "Mantra de Shailaputri",
+    "id": "Mantra Shailaputri",
+    "th": "มนต์พระแม่ไศลปุตรี"
   },
   "mantras": [
     {
       "id": "shailaputri_mantra",
       "title": {
         "hi": "शैलपुत्री मंत्र",
-        "en": "Shailaputri Mantra"
+        "en": "Shailaputri Mantra",
+        "sa": "शैलपुत्रीमन्त्रः",
+        "pa": "ਸ਼ੈਲਪੁਤਰੀ ਮੰਤਰ",
+        "gu": "શૈલપુત્રી મંત્ર",
+        "mr": "शैलपुत्री मंत्र",
+        "bn": "শৈলপুত্রী মন্ত্র",
+        "as": "শৈলপুত্ৰী মন্ত্ৰ",
+        "ta": "சைலபுத்ரி மந்திரம்",
+        "te": "శైలపుత్రీ మంత్రం",
+        "kn": "ಶೈಲಪುತ್ರಿ ಮಂತ್ರ",
+        "ml": "ശൈലപുത്രി മന്ത്രം",
+        "or": "ଶୈଳପୁତ୍ରୀ ମନ୍ତ୍ର",
+        "ne": "शैलपुत्री मन्त्र",
+        "fr": "Mantra de Shailaputri",
+        "de": "Shailaputri-Mantra",
+        "es": "Mantra de Shailaputri",
+        "pt": "Mantra de Shailaputri",
+        "id": "Mantra Shailaputri",
+        "th": "มนต์พระแม่ไศลปุตรี"
       },
       "mantra": {
         "hi": "ॐ देवी शैलपुत्र्यै नमः॥",
-        "en": "Om Devī Śailaputryai Namaḥ"
+        "en": "Om Devī Śailaputryai Namaḥ",
+        "sa": "ॐ देवी शैलपुत्र्यै नमः॥",
+        "pa": "ॐ ਦੇਵੀ ਸ਼ੈਲਪੁਤ੍ਰ੍ਯੈ ਨਮਹ॥",
+        "gu": "ૐ દેવી શૈલપુત્ર્યૈ નમઃ॥",
+        "mr": "ॐ देवी शैलपुत्र्यै नमः॥",
+        "bn": "ॐ দেবী শৈলপুত্র্যৈ নমঃ॥",
+        "as": "ॐ দেৱী শৈলপুত্ৰ্যৈ নমঃ॥",
+        "ta": "ஓம் தேவீ ஶைலபுத்ர்யை நமஃ..",
+        "te": "ఓం దేవీ శైలపుత్ర్యై నమః॥",
+        "kn": "ಓಂ ದೇವೀ ಶೈಲಪುತ್ರ್ಯೈ ನಮಃ॥",
+        "ml": "ഓം ദേവീ ശൈലപുത്ര്യൈ നമഃ॥",
+        "or": "ଓଁ ଦେବୀ ଶୈଲପୁତ୍ର୍ଯୈ ନମଃ॥",
+        "ne": "ॐ देवी शैलपुत्र्यै नमः॥",
+        "fr": "Om Devī Śailaputryai Namaḥ",
+        "de": "Om Devī Śailaputryai Namaḥ",
+        "es": "Om Devī Śailaputryai Namaḥ",
+        "pt": "Om Devī Śailaputryai Namaḥ",
+        "id": "Om Devī Śailaputryai Namaḥ",
+        "th": "Om Devī Śailaputryai Namaḥ"
       },
       "description": {
         "hi": "माँ शैलपुत्री नवदुर्गा का प्रथम स्वरूप हैं। वे स्थिरता, शक्ति और आध्यात्मिक आरम्भ की अधिष्ठात्री हैं।",
-        "en": "Goddess Shailaputri is the first form of Navadurga and represents stability, strength, and spiritual beginnings."
+        "en": "Goddess Shailaputri is the first form of Navadurga and represents stability, strength, and spiritual beginnings.",
+        "sa": "माता शैलपुत्री नवदुर्गायाः प्रथमं स्वरूपम् अस्ति। सा स्थिरता-शक्ति-आध्यात्मिकारम्भानाम् अधिष्ठात्री।",
+        "pa": "ਮਾਂ ਸ਼ੈਲਪੁਤਰੀ ਨਵਦੁਰਗਾ ਦਾ ਪਹਿਲਾ ਸਰੂਪ ਹਨ। ਉਹ ਸਥਿਰਤਾ, ਸ਼ਕਤੀ ਅਤੇ ਅਧਿਆਤਮਿਕ ਸ਼ੁਰੂਆਤ ਦੀ ਅਧਿਸ਼ਠਾਤਰੀ ਹਨ।",
+        "gu": "માતા શૈલપુત્રી નવદુર્ગાનું પ્રથમ સ્વરૂપ છે. તેઓ સ્થિરતા, શક્તિ અને આધ્યાત્મિક આરંભનાં અધિષ્ઠાત્રી છે.",
+        "mr": "माँ शैलपुत्री नवदुर्गाचे प्रथम रूप आहे. त्या स्थिरता, शक्ती आणि आध्यात्मिक आरंभाच्या अधिष्ठात्री आहेत.",
+        "bn": "মা শৈলপুত্রী নবদুর্গার প্রথম স্বরূপ। তিনি স্থিরতা, শক্তি ও আধ্যাত্মিক সূচনার অধিষ্ঠাত্রী।",
+        "as": "মা শৈলপুত্ৰী নৱদুৰ্গাৰ প্ৰথম স্বৰূপ। তেওঁ স্থিৰতা, শক্তি আৰু আধ্যাত্মিক আৰম্ভণিৰ অধিষ্ঠাত্ৰী।",
+        "ta": "அன்னை சைலபுத்ரி நவதுர்கையின் முதல் வடிவம் ஆவார். அவர் உறுதி, வலிமை மற்றும் ஆன்மீகத் தொடக்கத்தைக் குறிக்கிறார்.",
+        "te": "శైలపుత్రీ మాత నవదుర్గలలో మొదటి స్వరూపం. ఆమె స్థిరత్వం, శక్తి మరియు ఆధ్యాత్మిక ఆరంభానికి అధిష్ఠాత్రి.",
+        "kn": "ಮಾತೆ ಶೈಲಪುತ್ರಿ ನವದುರ್ಗೆಯ ಮೊದಲನೆಯ ಸ್ವರೂಪ. ಆಕೆ ಸ್ಥಿರತೆ, ಶಕ್ತಿ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಆರಂಭದ ಅಧಿಷ್ಠಾತ್ರಿ.",
+        "ml": "മാതാ ശൈലപുത്രി നവദുർഗ്ഗയുടെ ഒന്നാമത്തെ സ്വരൂപമാണ്. സ്ഥിരത, ശക്തി, ആത്മീയ തുടക്കം എന്നിവയുടെ അധിഷ്ഠാത്രിയാണ് അവിടുന്ന്.",
+        "or": "ମାଆ ଶୈଳପୁତ୍ରୀ ନବଦୁର୍ଗାଙ୍କର ପ୍ରଥମ ସ୍ୱରୂପ। ସେ ସ୍ଥିରତା, ଶକ୍ତି ଏବଂ ଆଧ୍ୟାତ୍ମିକ ଆରମ୍ଭର ଅଧିଷ୍ଠାତ୍ରୀ।",
+        "ne": "माँ शैलपुत्री नवदुर्गाको प्रथम स्वरूप हुन्। उनी स्थिरता, शक्ति र आध्यात्मिक आरम्भकी अधिष्ठात्री हुन्।",
+        "fr": "La Déesse Shailaputri est la première forme de Navadurga et représente la stabilité, la force et les commencements spirituels.",
+        "de": "Göttin Shailaputri ist die erste Form der Navadurga und steht für Beständigkeit, Stärke und spirituellen Aufbruch.",
+        "es": "La Diosa Shailaputri es la primera forma de Navadurga y representa la estabilidad, la fuerza y los comienzos espirituales.",
+        "pt": "A Deusa Shailaputri é a primeira forma de Navadurga e representa a estabilidade, a força e os começos espirituais.",
+        "id": "Dewi Shailaputri adalah wujud pertama Navadurga yang melambangkan keteguhan, kekuatan, dan awal perjalanan spiritual.",
+        "th": "พระแม่ไศลปุตรีทรงเป็นปางแรกของนวทุรคา และทรงเป็นสัญลักษณ์แห่งความมั่นคง พลังอำนาจ และการเริ่มต้นทางจิตวิญญาณ"
       },
       "meaning": {
         "hi": "मैं पर्वतराज हिमालय की पुत्री माँ शैलपुत्री को प्रणाम करता हूँ।",
-        "en": "I bow to Goddess Shailaputri, the daughter of the Himalayas."
+        "en": "I bow to Goddess Shailaputri, the daughter of the Himalayas.",
+        "sa": "अहं पर्वतराजस्य हिमालयस्य पुत्रीं मातरं शैलपुत्रीं प्रणमामि।",
+        "pa": "ਮੈਂ ਪਰਬਤਰਾਜ ਹਿਮਾਲਿਆ ਦੀ ਪੁੱਤਰੀ ਮਾਂ ਸ਼ੈਲਪੁਤਰੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું પર્વતરાજ હિમાલયની પુત્રી માતા શૈલપુત્રીને પ્રણામ કરું છું.",
+        "mr": "मी पर्वतराज हिमालयाची कन्या माँ शैलपुत्रीला वंदन करतो.",
+        "bn": "আমি পর্বতরাজ হিমালয়ের কন্যা মা শৈলপুত্রীকে প্রণাম করি।",
+        "as": "মই পৰ্বতৰাজ হিমালয়ৰ কন্যা মা শৈলপুত্ৰীক প্ৰণাম জনাইছোঁ।",
+        "ta": "மலையரசன் இமயத்தின் மகளான அன்னை சைலபுத்ரியை நான் வணங்குகிறேன்.",
+        "te": "పర్వతరాజు హిమవంతుని పుత్రిక అయిన శైలపుత్రీ మాతకు నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಪರ್ವತರಾಜ ಹಿಮಾಲಯನ ಪುತ್ರಿಯಾದ ಮಾತೆ ಶೈಲಪುತ್ರಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "പർവ്വതരാജനായ ഹിമവാന്റെ പുത്രി മാതാ ശൈലപുത്രിയെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ପର୍ବତରାଜ ହିମାଳୟଙ୍କ କନ୍ୟା ମାଆ ଶୈଳପୁତ୍ରୀଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म पर्वतराज हिमालयकी पुत्री माँ शैलपुत्रीलाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant la Déesse Shailaputri, fille de l’Himalaya.",
+        "de": "Ich verneige mich vor Göttin Shailaputri, der Tochter des Himalaya.",
+        "es": "Me inclino ante la Diosa Shailaputri, hija del Himalaya.",
+        "pt": "Eu me inclino diante da Deusa Shailaputri, a filha do Himalaia.",
+        "id": "Aku bersujud kepada Dewi Shailaputri, putri Pegunungan Himalaya.",
+        "th": "ข้าพเจ้าขอน้อมสักการะพระแม่ไศลปุตรี พระธิดาแห่งขุนเขาหิมาลัย"
       },
       "keywords": {
         "hi": [
@@ -45,6 +135,132 @@
           "ya devi sarva bhuteshu",
           "sarva mangal mangalye",
           "om aing hring kling"
+        ],
+        "sa": [
+          "शैलपुत्री",
+          "प्रथमनवरात्रः",
+          "देवीशैलपुत्री",
+          "मन्त्रः",
+          "दुर्गा"
+        ],
+        "pa": [
+          "ਸ਼ੈਲਪੁਤਰੀ",
+          "ਪਹਿਲਾ ਨਵਰਾਤਰਾ",
+          "ਦੇਵੀ ਸ਼ੈਲਪੁਤਰੀ",
+          "ਮੰਤਰ",
+          "ਦੁਰਗਾ"
+        ],
+        "gu": [
+          "શૈલપુત્રી",
+          "પ્રથમ નવરાત્ર",
+          "દેવી શૈલપુત્રી",
+          "મંત્ર",
+          "દુર્ગા"
+        ],
+        "mr": [
+          "शैलपुत्री",
+          "प्रथम नवरात्र",
+          "देवी शैलपुत्री",
+          "मंत्र",
+          "दुर्गा"
+        ],
+        "bn": [
+          "শৈলপুত্রী",
+          "প্রথম নবরাত্র",
+          "দেবী শৈলপুত্রী",
+          "মন্ত্র",
+          "দুর্গা"
+        ],
+        "as": [
+          "শৈলপুত্ৰী",
+          "প্ৰথম নৱৰাত্ৰ",
+          "দেৱী শৈলপুত্ৰী",
+          "মন্ত্ৰ",
+          "দুৰ্গা"
+        ],
+        "ta": [
+          "சைலபுத்ரி",
+          "முதல் நவராத்திரி",
+          "தேவி சைலபுத்ரி",
+          "மந்திரம்",
+          "துர்கா"
+        ],
+        "te": [
+          "శైలపుత్రి",
+          "మొదటి నవదుర్గ",
+          "దేవి శైలపుత్రి",
+          "మంత్రం",
+          "దుర్గా"
+        ],
+        "kn": [
+          "ಶೈಲಪುತ್ರಿ",
+          "ಮೊದಲ ನವರಾತ್ರಿ",
+          "ದೇವಿ ಶೈಲಪುತ್ರಿ",
+          "ಮಂತ್ರ",
+          "ದುರ್ಗಾ"
+        ],
+        "ml": [
+          "ശൈലപുത്രി",
+          "ഒന്നാം നവദുർഗ്ഗ",
+          "ദേവി ശൈലപുത്രി",
+          "മന്ത്രം",
+          "ദുർഗ്ഗ"
+        ],
+        "or": [
+          "ଶୈଳପୁତ୍ରୀ",
+          "ପ୍ରଥମ ନବରାତ୍ର",
+          "ଦେବୀ ଶୈଳପୁତ୍ରୀ",
+          "ମନ୍ତ୍ର",
+          "ଦୁର୍ଗା"
+        ],
+        "ne": [
+          "शैलपुत्री",
+          "प्रथम नवरात्र",
+          "देवी शैलपुत्री",
+          "मन्त्र",
+          "दुर्गा"
+        ],
+        "fr": [
+          "shailaputri",
+          "première navadurga",
+          "déesse shailaputri",
+          "durga",
+          "mantra"
+        ],
+        "de": [
+          "shailaputri",
+          "erste navadurga",
+          "göttin shailaputri",
+          "durga",
+          "mantra"
+        ],
+        "es": [
+          "shailaputri",
+          "primera navadurga",
+          "diosa shailaputri",
+          "durga",
+          "mantra"
+        ],
+        "pt": [
+          "shailaputri",
+          "primeira navadurga",
+          "deusa shailaputri",
+          "durga",
+          "mantra"
+        ],
+        "id": [
+          "shailaputri",
+          "navadurga pertama",
+          "dewi shailaputri",
+          "durga",
+          "mantra"
+        ],
+        "th": [
+          "ไศลปุตรี",
+          "นวทุรคา",
+          "นวราตรี",
+          "พระแม่ทุรคา",
+          "มนต์"
         ]
       },
       "audio": "",

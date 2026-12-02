@@ -4,26 +4,116 @@
   "category": "ganesh",
   "title": {
     "hi": "ॐ गजाननाय नमः",
-    "en": "Om Gajananaya Namah"
+    "en": "Om Gajananaya Namah",
+    "sa": "ॐ गजाननाय नमः",
+    "pa": "ॐ ਗਜਾਨਨਾਯ ਨਮਹ",
+    "gu": "ૐ ગજાનનાય નમઃ",
+    "mr": "ॐ गजाननाय नमः",
+    "bn": "ॐ গজাননায় নমঃ",
+    "as": "ॐ গজাননায় নমঃ",
+    "ta": "ஓம் கஜானனாய நமஹ",
+    "te": "ఓం గజాననాయ నమః",
+    "kn": "ಓಂ ಗಜಾನನಾಯ ನಮಃ",
+    "ml": "ഓം ഗജാനനായ നമഃ",
+    "or": "ଓଁ ଗଜାନନାୟ ନମଃ",
+    "ne": "ॐ गजाननाय नमः",
+    "fr": "Om Gajananaya Namah",
+    "de": "Om Gajananaya Namah",
+    "es": "Om Gajananaya Namah",
+    "pt": "Om Gajananaya Namah",
+    "id": "Om Gajananaya Namah",
+    "th": "โอม คชานนายะ นะมะห์"
   },
   "mantras": [
     {
       "id": "om_gajananaya_namah",
       "title": {
         "hi": "ॐ गजाननाय नमः",
-        "en": "Om Gajananaya Namah"
+        "en": "Om Gajananaya Namah",
+        "sa": "ॐ गजाननाय नमः",
+        "pa": "ॐ ਗਜਾਨਨਾਯ ਨਮਹ",
+        "gu": "ૐ ગજાનનાય નમઃ",
+        "mr": "ॐ गजाननाय नमः",
+        "bn": "ॐ গজাননায় নমঃ",
+        "as": "ॐ গজাননায় নমঃ",
+        "ta": "ஓம் கஜானனாய நமஹ",
+        "te": "ఓం గజాననాయ నమః",
+        "kn": "ಓಂ ಗಜಾನನಾಯ ನಮಃ",
+        "ml": "ഓം ഗജാനനായ നമഃ",
+        "or": "ଓଁ ଗଜାନନାୟ ନମଃ",
+        "ne": "ॐ गजाननाय नमः",
+        "fr": "Om Gajananaya Namah",
+        "de": "Om Gajananaya Namah",
+        "es": "Om Gajananaya Namah",
+        "pt": "Om Gajananaya Namah",
+        "id": "Om Gajananaya Namah",
+        "th": "โอม คชานนายะ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ गजाननाय नमः॥",
-        "en": "Om Gajānanāya Namaḥ"
+        "en": "Om Gajānanāya Namaḥ",
+        "sa": "ॐ गजाननाय नमः॥",
+        "pa": "ॐ ਗਜਾਨਨਾਯ ਨਮਹ॥",
+        "gu": "ૐ ગજાનનાય નમઃ॥",
+        "mr": "ॐ गजाननाय नमः॥",
+        "bn": "ॐ গজাননায নমঃ॥",
+        "as": "ॐ গজাননায নমঃ॥",
+        "ta": "ஓம் கஜாநநாய நமஃ..",
+        "te": "ఓం గజాననాయ నమః॥",
+        "kn": "ಓಂ ಗಜಾನನಾಯ ನಮಃ॥",
+        "ml": "ഓം ഗജാനനായ നമഃ॥",
+        "or": "ଓଁ ଗଜାନନାଯ ନମଃ॥",
+        "ne": "ॐ गजाननाय नमः॥",
+        "fr": "Om Gajānanāya Namaḥ",
+        "de": "Om Gajānanāya Namaḥ",
+        "es": "Om Gajānanāya Namaḥ",
+        "pt": "Om Gajānanāya Namaḥ",
+        "id": "Om Gajānanāya Namaḥ",
+        "th": "Om Gajānanāya Namaḥ"
       },
       "description": {
         "hi": "भगवान गणेश के गजानन स्वरूप का संक्षिप्त एवं पवित्र नाम मंत्र।",
-        "en": "A short sacred mantra dedicated to Lord Ganesha as Gajanana."
+        "en": "A short sacred mantra dedicated to Lord Ganesha as Gajanana.",
+        "sa": "भगवतः गणेशस्य गजाननस्वरूपस्य संक्षिप्तः पवित्रः नाममन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਗਣੇਸ਼ ਦੇ ਗਜਾਨਨ ਸਰੂਪ ਦਾ ਸੰਖੇਪ ਅਤੇ ਪਵਿੱਤਰ ਨਾਮ ਮੰਤਰ।",
+        "gu": "ભગવાન ગણેશના ગજાનન સ્વરૂપનો સંક્ષિપ્ત અને પવિત્ર નામ મંત્ર.",
+        "mr": "भगवान गणेशाच्या गजानन स्वरूपाचा संक्षिप्त आणि पवित्र नाम मंत्र.",
+        "bn": "ভগবান গণেশের গজানন স্বরূপের সংক্ষিপ্ত ও পবিত্র নাম মন্ত্র।",
+        "as": "ভগৱান গণেশৰ গজানন স্বৰূপৰ সংক্ষিপ্ত আৰু পৱিত্ৰ নাম মন্ত্ৰ।",
+        "ta": "கஜானன வடிவில் உள்ள விநாயகப் பெருமானுக்கு அர்ப்பணிக்கப்பட்ட சுருக்கமான புனித மந்திரம்.",
+        "te": "గజాననుడిగా కొలువబడే గణేశునికి అంకితం చేయబడిన సంక్షిప్త పవిత్ర మంత్రం.",
+        "kn": "ಗಜಾನನ ರೂಪದ ಭಗವಾನ್ ಗಣೇಶನಿಗೆ ಸಮರ್ಪಿತವಾದ ಸಂಕ್ಷಿಪ್ತ ಪವಿತ್ರ ಮಂತ್ರ.",
+        "ml": "ഗജാനനനായ ഗണപതി ഭഗവാന് സമർപ്പിച്ച ഹ്രസ്വവും പവിത്രവുമായ മന്ത്രം.",
+        "or": "ଭଗବାନ ଗଣେଶଙ୍କ ଗଜାନନ ସ୍ୱରୂପର ସଂକ୍ଷିପ୍ତ ଏବଂ ପବିତ୍ର ନାମ ମନ୍ତ୍ର।",
+        "ne": "भगवान् गणेशको गजानन स्वरूपको संक्षिप्त एवं पवित्र नाम मन्त्र।",
+        "fr": "Un court mantra sacré dédié au Seigneur Ganesh sous la forme de Gajanana.",
+        "de": "Ein kurzes heiliges Mantra für Herrn Ganesha in seiner Gestalt als Gajanana.",
+        "es": "Un breve mantra sagrado dedicado al Señor Ganesha como Gajanana.",
+        "pt": "Um breve mantra sagrado dedicado ao Senhor Ganesha como Gajanana.",
+        "id": "Mantra suci singkat yang dipersembahkan kepada Dewa Ganesha sebagai Gajanana.",
+        "th": "มนต์ศักดิ์สิทธิ์ฉบับย่อเพื่อบูชาพระพิฆเนศในปางคชานนะ"
       },
       "meaning": {
         "hi": "मैं गजानन भगवान गणेश को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Gajanana."
+        "en": "I bow to Lord Gajanana.",
+        "sa": "अहं गजाननं भगवन्तं गणेशं प्रणमामि।",
+        "pa": "ਮੈਂ ਗਜਾਨਨ ਭਗਵਾਨ ਗਣੇਸ਼ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ગજાનન ભગવાન ગણેશને પ્રણામ કરું છું.",
+        "mr": "मी गजानन भगवान गणेशाला वंदन करतो.",
+        "bn": "আমি গজানন ভগবান গণেশকে প্রণাম করি।",
+        "as": "মই গজানন ভগৱান গণেশক প্ৰণাম জনাইছোঁ।",
+        "ta": "கஜானன பெருமானை நான் வணங்குகிறேன்.",
+        "te": "గజాననుడైన గణేశునికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಭಗವಾನ್ ಗಜಾನನನಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഗജാനന ഭഗവാനെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ଗଜାନନ ଭଗବାନ ଗଣେଶଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म गजानन भगवान् गणेशलाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant le Seigneur Gajanana.",
+        "de": "Ich verneige mich vor Herrn Gajanana.",
+        "es": "Me inclino ante el Señor Gajanana.",
+        "pt": "Eu me inclino diante do Senhor Gajanana.",
+        "id": "Aku bersujud kepada Tuhan Gajanana.",
+        "th": "ข้าพเจ้าขอน้อมสักการะแด่องค์พระคชานนะ"
       },
       "keywords": {
         "hi": [
@@ -43,6 +133,114 @@
           "ganpati",
           "ganapati",
           "ganeshji"
+        ],
+        "sa": [
+          "गजाननः",
+          "गणेशः",
+          "गजाननाय नमः",
+          "गणपतिः"
+        ],
+        "pa": [
+          "ਗਜਾਨਨ",
+          "ਗਣੇਸ਼",
+          "ਗਜਾਨਨਾਯ ਨਮਹ",
+          "ਗਣਪਤੀ"
+        ],
+        "gu": [
+          "ગજાનન",
+          "ગણેશ",
+          "ગજાનનાય નમઃ",
+          "ગણપતિ"
+        ],
+        "mr": [
+          "गजानन",
+          "गणेश",
+          "गजाननाय नमः",
+          "गणपती"
+        ],
+        "bn": [
+          "গজানন",
+          "গণেশ",
+          "গজাননায় নমঃ",
+          "গণপতি"
+        ],
+        "as": [
+          "গজানন",
+          "গণেশ",
+          "গজাননায় নমঃ",
+          "গণপতি"
+        ],
+        "ta": [
+          "கஜானனன்",
+          "விநாயகர்",
+          "கஜானனாய நமஹ",
+          "கணபதி"
+        ],
+        "te": [
+          "గజాననుడు",
+          "గణేశుడు",
+          "గజాననాయ నమః",
+          "గణపతి"
+        ],
+        "kn": [
+          "ಗಜಾನನ",
+          "ಗಣೇಶ",
+          "ಗಜಾನನಾಯ ನಮಃ",
+          "ಗಣಪತಿ"
+        ],
+        "ml": [
+          "ഗജാനനൻ",
+          "ഗണേശൻ",
+          "ഗജാനനായ നമഃ",
+          "ഗണപതി"
+        ],
+        "or": [
+          "ଗଜାନନ",
+          "ଗଣେଶ",
+          "ଗଜାନନାୟ ନମଃ",
+          "ଗଣପତି"
+        ],
+        "ne": [
+          "गजानन",
+          "गणेश",
+          "गजाननाय नमः",
+          "गणपति"
+        ],
+        "fr": [
+          "gajanana",
+          "ganesh",
+          "gajananaya namah",
+          "ganapati"
+        ],
+        "de": [
+          "gajanana",
+          "ganesha",
+          "gajananaya namah",
+          "ganapati"
+        ],
+        "es": [
+          "gajanana",
+          "ganesha",
+          "gajananaya namah",
+          "ganapati"
+        ],
+        "pt": [
+          "gajanana",
+          "ganesha",
+          "gajananaya namah",
+          "ganapati"
+        ],
+        "id": [
+          "gajanana",
+          "ganesha",
+          "gajananaya namah",
+          "ganapati"
+        ],
+        "th": [
+          "คชานนะ",
+          "พระพิฆเนศ",
+          "คชานนายะ นะมะห์",
+          "คณปติ"
         ]
       },
       "audio": ""

@@ -4,26 +4,116 @@
   "category": "nav_graha",
   "title": {
     "hi": "बृहस्पति गायत्री",
-    "en": "Brihaspati Gayatri"
+    "en": "Brihaspati Gayatri",
+    "sa": "बृहस्पति गायत्री",
+    "pa": "ਬ੍ਰਿਹਸਪਤੀ ਗਾਇਤਰੀ",
+    "gu": "બૃહસ્પતિ ગાયત્રી",
+    "mr": "बृहस्पती गायत्री",
+    "bn": "বৃহস্পতি গায়ত্রী",
+    "as": "বৃহস্পতি গায়ত্ৰী",
+    "ta": "பிருஹஸ்பதி காயத்ரி",
+    "te": "బృహస్పతి గాయత్రి",
+    "kn": "ಬೃಹಸ್ಪತಿ ಗಾಯತ್ರಿ",
+    "ml": "ബൃഹസ്പതി ഗായത്രി",
+    "or": "ବୃହସ୍ପତି ଗାୟତ୍ରୀ",
+    "ne": "बृहस्पति गायत्री",
+    "fr": "Brihaspati Gayatri",
+    "de": "Brihaspati Gayatri",
+    "es": "Brihaspati Gayatri",
+    "pt": "Brihaspati Gayatri",
+    "id": "Brihaspati Gayatri",
+    "th": "พฤหัสบดี คายตรี"
   },
   "mantras": [
     {
       "id": "brihaspati_gayatri",
       "title": {
         "hi": "बृहस्पति गायत्री",
-        "en": "Brihaspati Gayatri"
+        "en": "Brihaspati Gayatri",
+        "sa": "बृहस्पति गायत्री",
+        "pa": "ਬ੍ਰਿਹਸਪਤੀ ਗਾਇਤਰੀ",
+        "gu": "બૃહસ્પતિ ગાયત્રી",
+        "mr": "बृहस्पती गायत्री",
+        "bn": "বৃহস্পতি গায়ত্রী",
+        "as": "বৃহস্পতি গায়ত্ৰী",
+        "ta": "பிருஹஸ்பதி காயத்ரி",
+        "te": "బృహస్పతి గాయత్రి",
+        "kn": "ಬೃಹಸ್ಪತಿ ಗಾಯತ್ರಿ",
+        "ml": "ബൃഹസ്പതി ഗായത്രി",
+        "or": "ବୃହସ୍ପତି ଗାୟତ୍ରୀ",
+        "ne": "बृहस्पति गायत्री",
+        "fr": "Brihaspati Gayatri",
+        "de": "Brihaspati Gayatri",
+        "es": "Brihaspati Gayatri",
+        "pt": "Brihaspati Gayatri",
+        "id": "Brihaspati Gayatri",
+        "th": "พฤหัสบดี คายตรี"
       },
       "mantra": {
         "hi": "ॐ बृहस्पतये विद्महे दिव्यदेहाय धीमहि। तन्नो गुरुः प्रचोदयात्॥",
-        "en": "Om Bṛhaspataye Vidmahe Divyadehāya Dhīmahi Tanno Guruḥ Pracodayāt"
+        "en": "Om Bṛhaspataye Vidmahe Divyadehāya Dhīmahi Tanno Guruḥ Pracodayāt",
+        "sa": "ॐ बृहस्पतये विद्महे दिव्यदेहाय धीमहि। तन्नो गुरुः प्रचोदयात्॥",
+        "pa": "ॐ ਬ੍ਰਿਹਸ੍ਪਤਯੇ ਵਿਦ੍ਮਹੇ ਦਿਵ੍ਯਦੇਹਾਯ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਗੁਰੁਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ બૃહસ્પતયે વિદ્મહે દિવ્યદેહાય ધીમહિ। તન્નો ગુરુઃ પ્રચોદયાત્॥",
+        "mr": "ॐ बृहस्पतये विद्महे दिव्यदेहाय धीमहि। तन्नो गुरुः प्रचोदयात्॥",
+        "bn": "ॐ বৃহস্পতযে বিদ্মহে দিব্যদেহায ধীমহি। তন্নো গুরুঃ প্রচোদযাত্॥",
+        "as": "ॐ বৃহস্পতযে ৱিদ্মহে দিৱ্যদেহায ধীমহি। তন্নো গুৰুঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் ப்ரிஹஸ்பதயே வித்மஹே திவ்யதேஹாய தீமஹி. தந்நோ குருஃ ப்ரசோதயாத்..",
+        "te": "ఓం బృహస్పతయే విద్మహే దివ్యదేహాయ ధీమహి। తన్నో గురుః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಬೃಹಸ್ಪತಯೇ ವಿದ್ಮಹೇ ದಿವ್ಯದೇಹಾಯ ಧೀಮಹಿ। ತನ್ನೋ ಗುರುಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം ബൃഹസ്പതയേ വിദ്മഹേ ദിവ്യദേഹായ ധീമഹി। തന്നോ ഗുരുഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ ବୃହସ୍ପତଯେ ବିଦ୍ମହେ ଦିବ୍ଯଦେହାଯ ଧୀମହି। ତନ୍ନୋ ଗୁରୁଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ बृहस्पतये विद्महे दिव्यदेहाय धीमहि। तन्नो गुरुः प्रचोदयात्॥",
+        "fr": "Om Bṛhaspataye Vidmahe Divyadehāya Dhīmahi Tanno Guruḥ Pracodayāt",
+        "de": "Om Bṛhaspataye Vidmahe Divyadehāya Dhīmahi Tanno Guruḥ Pracodayāt",
+        "es": "Om Bṛhaspataye Vidmahe Divyadehāya Dhīmahi Tanno Guruḥ Pracodayāt",
+        "pt": "Om Bṛhaspataye Vidmahe Divyadehāya Dhīmahi Tanno Guruḥ Pracodayāt",
+        "id": "Om Bṛhaspataye Vidmahe Divyadehāya Dhīmahi Tanno Guruḥ Pracodayāt",
+        "th": "Om Bṛhaspataye Vidmahe Divyadehāya Dhīmahi Tanno Guruḥ Pracodayāt"
       },
       "description": {
         "hi": "देवगुरु बृहस्पति की कृपा एवं सद्बुद्धि प्राप्त करने हेतु प्रसिद्ध गायत्री मंत्र।",
-        "en": "A Gayatri mantra invoking Brihaspati for wisdom, virtue, and divine guidance."
+        "en": "A Gayatri mantra invoking Brihaspati for wisdom, virtue, and divine guidance.",
+        "sa": "देवगुरोः बृहस्पतेः कृपां सद्बुद्धिं च प्राप्तुं प्रसिद्धः गायत्रीमन्त्रः।",
+        "pa": "ਦੇਵਗੁਰੂ ਬ੍ਰਿਹਸਪਤੀ ਦੀ ਕਿਰਪਾ ਅਤੇ ਸਦਬੁੱਧੀ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਪ੍ਰਸਿੱਧ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "દેવગુરુ બૃહસ્પતિની કૃપા અને સદ્બુદ્ધિ પ્રાપ્ત કરવા માટે પ્રસિદ્ધ ગાયત્રી મંત્ર.",
+        "mr": "देवगुरू बृहस्पतींची कृपा आणि सद्बुद्धी प्राप्त करण्यासाठी प्रसिद्ध गायत्री मंत्र.",
+        "bn": "দেবগুরু বৃহস্পতির কৃপা ও সদ্‌বুদ্ধি লাভের জন্য প্রসিদ্ধ গায়ত্রী মন্ত্র।",
+        "as": "দেৱগুৰু বৃহস্পতিৰ কৃপা আৰু সদ্‌বুদ্ধি লাভৰ বাবে প্ৰসিদ্ধ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "ஞானம், நற்பண்பு மற்றும் தெய்வீக வழிகாட்டுதலுக்காக பிருஹஸ்பதியை வழிபடும் காயத்ரி மந்திரம்.",
+        "te": "జ్ఞానం, సద్బుద్ధి మరియు దైవ అనుగ్రహం కోసం బృహస్పతిని ఆరాధించే ప్రసిద్ధ గాయత్రీ మంత్రం.",
+        "kn": "ಜ್ಞಾನ, ಸದ್ಗುಣ ಮತ್ತು ದೈವಿಕ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಬೃಹಸ್ಪತಿಯನ್ನು ಪ್ರಾರ್ಥಿಸುವ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "ജ്ഞാനത്തിനും സദ്ബുദ്ധിക്കും ദൈവികാനുഗ്രഹത്തിനുമായി ബൃഹസ്പതിയെ ആരാധിക്കുന്ന ഗായത്രി മന്ത്രം.",
+        "or": "ଦେବଗୁରୁ ବୃହସ୍ପତିଙ୍କ କୃପା ଓ ସଦ୍‌ବୁଦ୍ଧି ପ୍ରାପ୍ତି ପାଇଁ ପ୍ରସିଦ୍ଧ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "देवगुरु बृहस्पतिको कृपा र सद्बुद्धि प्राप्त गर्नका लागि प्रसिद्ध गायत्री मन्त्र।",
+        "fr": "Un mantra Gayatri invoquant Brihaspati pour la sagesse, la vertu et la guidance divine.",
+        "de": "Ein Gayatri-Mantra zur Anrufung von Brihaspati für Weisheit, Tugend und göttliche Führung.",
+        "es": "Un mantra Gayatri que invoca a Brihaspati para obtener sabiduría, virtud y guía divina.",
+        "pt": "Um mantra Gayatri invocando Brihaspati para sabedoria, virtude e orientação divina.",
+        "id": "Mantra Gayatri yang memohon kepada Brihaspati untuk kebijaksanaan, kebajikan, dan bimbingan ilahi.",
+        "th": "มนต์คายตรีบูชาพระพฤหัสบดีเพื่อปัญญา คุณธรรม และการนำทางอันศักดิ์สิทธิ์"
       },
       "meaning": {
         "hi": "हम भगवान बृहस्पति का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon Brihaspati. May he enlighten our intellect."
+        "en": "We meditate upon Brihaspati. May he enlighten our intellect.",
+        "sa": "वयं भगवन्तं बृहस्पतिं ध्यायामः। सः अस्माकं बुद्धिं प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਭਗਵਾਨ ਬ੍ਰਿਹਸਪਤੀ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "અમે ભગવાન બૃહસ્પતિનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "आम्ही भगवान बृहस्पतींचे ध्यान करतो. ते आमच्या बुद्धीला प्रेरित करोत.",
+        "bn": "আমরা ভগবান বৃহস্পতির ধ্যান করি। তিনি আমাদের বুদ্ধিকে প্রেরণা দান করুন।",
+        "as": "আমি ভগৱান বৃহস্পতিৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক প্ৰেৰিত কৰক।",
+        "ta": "பகவான் பிருஹஸ்பதியை நாம் தியானிக்கிறோம். அவர் நமது அறிவை ஒளிரச் செய்வாராக.",
+        "te": "భగవాన్ బృహస్పతిని మేము ధ్యానిస్తున్నాము. ఆయన మా బుద్ధిని ప్రకాశింపజేయుగాక.",
+        "kn": "ನಾವು ಭಗವಾನ್ ಬೃಹಸ್ಪತಿಯನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಅವರು ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಪ್ರೇರೇಪಿಸಲಿ.",
+        "ml": "ഞങ്ങൾ ഭഗവാൻ ബൃഹസ്പതിയെ ധ്യാനിക്കുന്നു. അവിടുന്ന് ഞങ്ങളുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ଭଗବାନ ବୃହସ୍ପତିଙ୍କୁ ଧ୍ୟାନ କରୁଛୁ। ସେ ଆମର ବୁଦ୍ଧିକୁ ପ୍ରେରିତ କରନ୍ତୁ।",
+        "ne": "हामी भगवान् बृहस्पतिको ध्यान गर्दछौँ। उहाँले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous méditons sur Brihaspati. Puisse-t-il illuminer notre intellect.",
+        "de": "Wir meditieren über Brihaspati. Möge er unseren Intellekt erleuchten.",
+        "es": "Meditamos en Brihaspati. Que él ilumine nuestro intelecto.",
+        "pt": "Meditamos em Brihaspati. Que ele ilumine nosso intelecto.",
+        "id": "Kami bermeditasi kepada Brihaspati. Semoga Dia menerangi akal budi kami.",
+        "th": "ข้าพเจ้าทั้งหลายขอภาวนาถึงพระพฤหัสบดี ขอพระองค์ทรงประทานแสงสว่างแห่งปัญญา"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,101 @@
           "guru graha",
           "nav",
           "graha"
+        ],
+        "sa": [
+          "बृहस्पति गायत्री",
+          "गुरु ग्रहः",
+          "नवग्रह"
+        ],
+        "pa": [
+          "ਬ੍ਰਿਹਸਪਤੀ ਗਾਇਤਰੀ",
+          "ਗੁਰੂ ਗ੍ਰਹਿ",
+          "ਨਵਗ੍ਰਹਿ"
+        ],
+        "gu": [
+          "બૃહસ્પતિ ગાયત્રી",
+          "ગુરુ ગ્રહ",
+          "નવગ્રહ"
+        ],
+        "mr": [
+          "बृहस्पती गायत्री",
+          "गुरू ग्रह",
+          "नवग्रह"
+        ],
+        "bn": [
+          "বৃহস্পতি গায়ত্রী",
+          "গুরু গ্রহ",
+          "নবগ্রহ"
+        ],
+        "as": [
+          "বৃহস্পতি গায়ত্ৰী",
+          "গুৰু গ্ৰহ",
+          "নৱগ্ৰহ"
+        ],
+        "ta": [
+          "பிருஹஸ்பதி காயத்ரி",
+          "குரு கிரகம்",
+          "நவக்கிரகம்"
+        ],
+        "te": [
+          "బృహస్పతి గాయత్రి",
+          "గురు గ్రహం",
+          "నవగ్రహాలు"
+        ],
+        "kn": [
+          "ಬೃಹಸ್ಪತಿ ಗಾಯತ್ರಿ",
+          "ಗುರು ಗ್ರಹ",
+          "ನವಗ್ರಹ"
+        ],
+        "ml": [
+          "ബൃഹസ്പതി ഗായത്രി",
+          "ഗുരു ഗ്രഹം",
+          "നവഗ്രഹം"
+        ],
+        "or": [
+          "ବୃହସ୍ପତି ଗାୟତ୍ରୀ",
+          "ଗୁରୁ ଗ୍ରହ",
+          "ନବଗ୍ରହ"
+        ],
+        "ne": [
+          "बृहस्पति गायत्री",
+          "गुरु ग्रह",
+          "नवग्रह"
+        ],
+        "fr": [
+          "brihaspati gayatri",
+          "guru graha",
+          "navagraha",
+          "mantra"
+        ],
+        "de": [
+          "brihaspati gayatri",
+          "guru graha",
+          "navagraha",
+          "mantra"
+        ],
+        "es": [
+          "brihaspati gayatri",
+          "guru graha",
+          "navagraha",
+          "mantra"
+        ],
+        "pt": [
+          "brihaspati gayatri",
+          "guru graha",
+          "navagraha",
+          "mantra"
+        ],
+        "id": [
+          "brihaspati gayatri",
+          "guru graha",
+          "nawagraha",
+          "mantra"
+        ],
+        "th": [
+          "พฤหัสบดี คายตรี",
+          "ดาวพฤหัสบดี",
+          "นวเคราะห์"
         ]
       },
       "audio": ""

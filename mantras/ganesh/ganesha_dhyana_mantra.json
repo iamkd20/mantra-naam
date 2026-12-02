@@ -4,26 +4,116 @@
   "category": "ganesh",
   "title": {
     "hi": "गणेश ध्यान मंत्र",
-    "en": "Ganesha Dhyana Mantra"
+    "en": "Ganesha Dhyana Mantra",
+    "sa": "गणेशध्यानमन्त्रः",
+    "pa": "ਗਣੇਸ਼ ਧਿਆਨ ਮੰਤਰ",
+    "gu": "ગણેશ ધ્યાન મંત્ર",
+    "mr": "गणेश ध्यान मंत्र",
+    "bn": "গণেশ ধ্যান মন্ত্র",
+    "as": "গণেশ ধ্যান মন্ত্ৰ",
+    "ta": "கணேச தியான மந்திரம்",
+    "te": "గణేశ ధ్యాన మంత్రం",
+    "kn": "ಗಣೇಶ ಧ್ಯಾನ ಮಂತ್ರ",
+    "ml": "ഗണേശ ധ്യാന മന്ത്രം",
+    "or": "ଗଣେଶ ଧ୍ୟାନ ମନ୍ତ୍ର",
+    "ne": "गणेश ध्यान मन्त्र",
+    "fr": "Mantra de méditation sur Ganesh",
+    "de": "Ganesha-Dhyana-Mantra",
+    "es": "Mantra de meditación a Ganesha",
+    "pt": "Mantra de meditação a Ganesha",
+    "id": "Mantra Dhyana Ganesha",
+    "th": "มนต์สมาธิพระพิฆเนศ"
   },
   "mantras": [
     {
       "id": "ganesha_dhyana_mantra",
       "title": {
         "hi": "गणेश ध्यान मंत्र",
-        "en": "Ganesha Dhyana Mantra"
+        "en": "Ganesha Dhyana Mantra",
+        "sa": "गणेशध्यानमन्त्रः",
+        "pa": "ਗਣੇਸ਼ ਧਿਆਨ ਮੰਤਰ",
+        "gu": "ગણેશ ધ્યાન મંત્ર",
+        "mr": "गणेश ध्यान मंत्र",
+        "bn": "গণেশ ধ্যান মন্ত্র",
+        "as": "গণেশ ধ্যান মন্ত্ৰ",
+        "ta": "கணேச தியான மந்திரம்",
+        "te": "గణేశ ధ్యాన మంత్రం",
+        "kn": "ಗಣೇಶ ಧ್ಯಾನ ಮಂತ್ರ",
+        "ml": "ഗണേശ ധ്യാന മന്ത്രം",
+        "or": "ଗଣେଶ ଧ୍ୟାନ ମନ୍ତ୍ର",
+        "ne": "गणेश ध्यान मन्त्र",
+        "fr": "Mantra de méditation sur Ganesh",
+        "de": "Ganesha-Dhyana-Mantra",
+        "es": "Mantra de meditación a Ganesha",
+        "pt": "Mantra de meditação a Ganesha",
+        "id": "Mantra Dhyana Ganesha",
+        "th": "มนต์สมาธิพระพิฆเนศ"
       },
       "mantra": {
         "hi": "शुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम्। प्रसन्नवदनं ध्यायेत् सर्वविघ्नोपशान्तये॥",
-        "en": "Śuklāmbaradharaṁ Viṣṇuṁ Śaśivarṇaṁ Caturbhujam Prasannavadanaṁ Dhyāyet Sarvavighnopaśāntaye"
+        "en": "Śuklāmbaradharaṁ Viṣṇuṁ Śaśivarṇaṁ Caturbhujam Prasannavadanaṁ Dhyāyet Sarvavighnopaśāntaye",
+        "sa": "शुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम्। प्रसन्नवदनं ध्यायेत् सर्वविघ्नोपशान्तये॥",
+        "pa": "ਸ਼ੁਕ੍ਲਾਮ੍ਬਰਧਰਂ ਵਿਸ਼੍ਣੁਂ ਸ਼ਸ਼ਿਵਰ੍ਣਂ ਚਤੁਰ੍ਭੁਜਮ੍। ਪ੍ਰਸਨ੍ਨਵਦਨਂ ਧ੍ਯਾਯੇਤ੍ ਸਰ੍ਵਵਿਘ੍ਨੋਪਸ਼ਾਨ੍ਤਯੇ॥",
+        "gu": "શુક્લામ્બરધરં વિષ્ણું શશિવર્ણં ચતુર્ભુજમ્। પ્રસન્નવદનં ધ્યાયેત્ સર્વવિઘ્નોપશાન્તયે॥",
+        "mr": "शुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम्। प्रसन्नवदनं ध्यायेत् सर्वविघ्नोपशान्तये॥",
+        "bn": "শুক্লাম্বরধরং বিষ্ণুং শশিবর্ণং চতুর্ভুজম্। প্রসন্নবদনং ধ্যাযেত্ সর্ববিঘ্নোপশান্তযে॥",
+        "as": "শুক্লাম্বৰধৰং ৱিষ্ণুং শশিৱৰ্ণং চতুৰ্ভুজম্। প্ৰসন্নৱদনং ধ্যাযেত্ সৰ্ৱৱিঘ্নোপশান্তযে॥",
+        "ta": "ஶுக்லாம்பரதரம் விஷ்ணும் ஶஶிவர்ணம் சதுர்புஜம். ப்ரஸந்நவதநம் த்யாயேத் ஸர்வவிக்நோபஶாந்தயே..",
+        "te": "శుక్లామ్బరధరం విష్ణుం శశివర్ణం చతుర్భుజమ్। ప్రసన్నవదనం ధ్యాయేత్ సర్వవిఘ్నోపశాన్తయే॥",
+        "kn": "ಶುಕ್ಲಾಮ್ಬರಧರಂ ವಿಷ್ಣುಂ ಶಶಿವರ್ಣಂ ಚತುರ್ಭುಜಮ್। ಪ್ರಸನ್ನವದನಂ ಧ್ಯಾಯೇತ್ ಸರ್ವವಿಘ್ನೋಪಶಾನ್ತಯೇ॥",
+        "ml": "ശുക്ലാമ്ബരധരം വിഷ്ണും ശശിവര്ണം ചതുര്ഭുജമ്। പ്രസന്നവദനം ധ്യായേത് സര്വവിഘ്നോപശാന്തയേ॥",
+        "or": "ଶୁକ୍ଲାମ୍ବରଧରଂ ବିଷ୍ଣୁଂ ଶଶିବର୍ଣଂ ଚତୁର୍ଭୁଜମ୍। ପ୍ରସନ୍ନବଦନଂ ଧ୍ଯାଯେତ୍ ସର୍ବବିଘ୍ନୋପଶାନ୍ତଯେ॥",
+        "ne": "शुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम्। प्रसन्नवदनं ध्यायेत् सर्वविघ्नोपशान्तये॥",
+        "fr": "Śuklāmbaradharaṁ Viṣṇuṁ Śaśivarṇaṁ Caturbhujam Prasannavadanaṁ Dhyāyet Sarvavighnopaśāntaye",
+        "de": "Śuklāmbaradharaṁ Viṣṇuṁ Śaśivarṇaṁ Caturbhujam Prasannavadanaṁ Dhyāyet Sarvavighnopaśāntaye",
+        "es": "Śuklāmbaradharaṁ Viṣṇuṁ Śaśivarṇaṁ Caturbhujam Prasannavadanaṁ Dhyāyet Sarvavighnopaśāntaye",
+        "pt": "Śuklāmbaradharaṁ Viṣṇuṁ Śaśivarṇaṁ Caturbhujam Prasannavadanaṁ Dhyāyet Sarvavighnopaśāntaye",
+        "id": "Śuklāmbaradharaṁ Viṣṇuṁ Śaśivarṇaṁ Caturbhujam Prasannavadanaṁ Dhyāyet Sarvavighnopaśāntaye",
+        "th": "Śuklāmbaradharaṁ Viṣṇuṁ Śaśivarṇaṁ Caturbhujam Prasannavadanaṁ Dhyāyet Sarvavighnopaśāntaye"
       },
       "description": {
         "hi": "भगवान गणेश के ध्यान के रूप में व्यापक रूप से प्रयुक्त मंगल श्लोक।",
-        "en": "A widely recited invocation used while meditating on Lord Ganesha."
+        "en": "A widely recited invocation used while meditating on Lord Ganesha.",
+        "sa": "भगवतः गणेशस्य ध्यानरूपेण व्यापकतः प्रयुज्यमानः मङ्गलश्लोकः।",
+        "pa": "ਭਗਵਾਨ ਗਣੇਸ਼ ਦੇ ਧਿਆਨ ਦੇ ਰੂਪ ਵਿੱਚ ਵਿਆਪਕ ਤੌਰ ਤੇ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਮੰਗਲ ਸ਼ਲੋਕ।",
+        "gu": "ભગવાન ગણેશના ધ્યાન રૂપે વ્યાપકપણે પ્રયોજાતો મંગળ શ્લોક.",
+        "mr": "भगवान गणेशाच्या ध्यानासाठी व्यापकपणे वापरला जाणारा मंगल श्लोक.",
+        "bn": "ভগবান গণেশের ধ্যানের জন্য বহুল প্রচলিত মঙ্গল শ্লোক।",
+        "as": "ভগৱান গণেশৰ ধ্যানৰ বাবে বহুলভাৱে ব্যৱহৃত মংগল শ্লোক।",
+        "ta": "விநாயகப் பெருமானைத் தியானிக்கப் பரவலாகப் பாராயணம் செய்யப்படும் மங்கள ஸ்லோகம்.",
+        "te": "గణేశుడిని ధ్యానించేటప్పుడు విస్తృతంగా పఠించే మంగళకరమైన శ్లోకం.",
+        "kn": "ಭಗವಾನ್ ಗಣೇಶನನ್ನು ಧ್ಯಾನಿಸುವಾಗ ವ್ಯಾಪಕವಾಗಿ ಪಠಿಸುವ ಮಂಗಳ ಶ್ಲೋಕ.",
+        "ml": "ഗണപതി ഭഗവാനെ ധ്യാനിക്കുമ്പോൾ വ്യാപകമായി ജപിക്കുന്ന മംഗള ശ്ലോകം.",
+        "or": "ଭଗବାନ ଗଣେଶଙ୍କ ଧ୍ଯାନ ପାଇଁ ବ୍ୟାପକ ଭାବେ ବ୍ୟବହୃତ ମଙ୍ଗଳ ଶ୍ଲୋକ।",
+        "ne": "भगवान् गणेशको ध्यानको रूपमा व्यापक रूपमा प्रयोग हुने मङ्गल श्लोक।",
+        "fr": "Une invocation auspicieuse largement récitée lors de la méditation sur le Seigneur Ganesh.",
+        "de": "Eine weit verbreitete heilvolle Anrufung zur Meditation über den Herrn Ganesha.",
+        "es": "Una invocación auspiciosa ampliamente recitada al meditar en el Señor Ganesha.",
+        "pt": "Uma invocação auspiciosa amplamente recitada durante a meditação no Senhor Ganesha.",
+        "id": "Seruan suci penuh berkah yang lazim dilantunkan saat bermeditasi kepada Dewa Ganesha.",
+        "th": "โศลกอันเป็นมงคลที่นิยมสวดอย่างแพร่หลายเพื่อทำสมาธิระลึกถึงพระพิฆเนศ"
       },
       "meaning": {
         "hi": "हम प्रसन्नमुख भगवान का ध्यान करते हैं, जिससे सभी विघ्न शांत हो जाएँ।",
-        "en": "We meditate upon the smiling Lord so that all obstacles may be removed."
+        "en": "We meditate upon the smiling Lord so that all obstacles may be removed.",
+        "sa": "वयं प्रसन्नवदनं प्रभुं ध्यामः, येन सर्वे विघ्नाः शाम्येयुः।",
+        "pa": "ਅਸੀਂ ਪ੍ਰਸੰਨਮੁਖ ਪ੍ਰਭੂ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ, ਤਾਂ ਜੋ ਸਾਰੇ ਵਿਘਨ ਸ਼ਾਂਤ ਹੋ ਜਾਣ।",
+        "gu": "અમે પ્રસન્નમુખ પ્રભુનું ધ્યાન ધરીએ છીએ, જેથી સર્વ વિઘ્નો શાંત થઈ જાય.",
+        "mr": "आम्ही प्रसन्नमुख प्रभूचे ध्यान करतो, जेणेकरून सर्व विघ्ने शांत व्हावीत.",
+        "bn": "আমরা প্রসন্নমুখ প্রভুর ধ্যান করি, যাতে সমস্ত বিঘ্ন প্রশমিত হয়।",
+        "as": "আমি প্ৰসন্নমুখ প্ৰভুৰ ধ্যান কৰোঁ, যাতে সকলো বিঘ্ন শান্ত হয়।",
+        "ta": "எல்லாத் தடைகளும் நீங்க, புன்னகைக்கும் திருமுகத்தையுடைய பெருமானைத் தியானிக்கிறோம்.",
+        "te": "సకల విఘ్నాలు తొలగిపోయేలా ప్రసన్నవదనుడైన ఆ ప్రభువును మేము ధ్యానిస్తున్నాము.",
+        "kn": "ಸಕಲ ವಿಘ್ನಗಳು ನಿವಾರಣೆಯಾಗಲೆಂದು ಪ್ರಸನ್ನವದನನಾದ ಪ್ರಭುವನ್ನು ನಾವು ಧ್ಯಾನಿಸುತ್ತೇವೆ.",
+        "ml": "എല്ലാ തടസ്സങ്ങളും നീങ്ങുന്നതിനായി പ്രസന്നവദനനായ ഭഗവാനെ ഞങ്ങൾ ധ്യാനിക്കുന്നു.",
+        "or": "ଆମେ ପ୍ରସନ୍ନମୁଖ ପ୍ରଭୁଙ୍କ ଧ୍ୟାନ କରୁ, ଯେପରି ସମସ୍ତ ବିଘ୍ନ ଶାନ୍ତ ହୋଇଯାଏ।",
+        "ne": "हामी प्रसन्नमुख प्रभुको ध्यान गर्दछौं, जसले गर्दा सबै विघ्नहरू शान्त होऊन्।",
+        "fr": "Nous méditons sur le Seigneur au visage radieux afin que tous les obstacles soient écartés.",
+        "de": "Wir meditieren über den lächelnden Herrn, auf dass alle Hindernisse beseitigt werden.",
+        "es": "Meditamos en el Señor de rostro apacible y sonriente para que todos los obstáculos sean removidos.",
+        "pt": "Meditamos no Senhor de semblante sorridente para que todos os obstáculos sejam removidos.",
+        "id": "Kami bermeditasi pada Tuhan yang berwajah penuh senyum damai agar segala rintangan sirna.",
+        "th": "เราเพ่งสมาธิถึงองค์พระผู้มีพระพักตร์อันเปี่ยมด้วยรอยยิ้ม เพื่อให้อุปสรรคทั้งปวงจงมลายหายไป"
       },
       "keywords": {
         "hi": [
@@ -44,6 +134,131 @@
           "ganpati",
           "ganapati",
           "ganeshji"
+        ],
+        "sa": [
+          "गणेशध्यानम्",
+          "प्रसन्नवदनम्",
+          "शुक्लाम्बरधरम्",
+          "गणेशः",
+          "गणपतिः"
+        ],
+        "pa": [
+          "ਗਣੇਸ਼ ਧਿਆਨ",
+          "ਪ੍ਰਸੰਨਵਦਨ",
+          "ਸ਼ੁਕਲਾਂਬਰਧਰਮ",
+          "ਗਣੇਸ਼",
+          "ਗਣਪਤੀ"
+        ],
+        "gu": [
+          "ગણેશ ધ્યાન",
+          "પ્રસન્નવદન",
+          "શુક્લામ્બરધરમ્",
+          "ગણેશ",
+          "ગણપતિ"
+        ],
+        "mr": [
+          "गणेश ध्यान",
+          "प्रसन्नवदन",
+          "शुक्लांबरधरम्",
+          "गणेश",
+          "गणपती"
+        ],
+        "bn": [
+          "গণেশ ধ্যান",
+          "প্রসন্নবদন",
+          "শুক্লাম্বরধরম্",
+          "গণেশ",
+          "গণপতি"
+        ],
+        "as": [
+          "গণেশ ধ্যান",
+          "প্ৰসন্নবদন",
+          "শুক্লাম্বৰধৰম্",
+          "গণেশ",
+          "গণপতি"
+        ],
+        "ta": [
+          "கணேச தியானம்",
+          "பிரசன்னவதனம்",
+          "சுக்லாம்பரதரம்",
+          "விநாயகர்",
+          "கணபதி"
+        ],
+        "te": [
+          "గణేశ ధ్యానం",
+          "ప్రసన్నవదనం",
+          "శుక్లాంబరధరం",
+          "గణేశుడు",
+          "గణపతి"
+        ],
+        "kn": [
+          "ಗಣೇಶ ಧ್ಯಾನ",
+          "ಪ್ರಸನ್ನವದನ",
+          "ಶುಕ್ಲಾಂಬರಧರಂ",
+          "ಗಣೇಶ",
+          "ಗಣಪತಿ"
+        ],
+        "ml": [
+          "ഗണേശ ധ്യാനം",
+          "പ്രസന്നവദനം",
+          "ശുക്ലാംബരധരം",
+          "ഗണപതി",
+          "ഗണേശൻ"
+        ],
+        "or": [
+          "ଗଣେଶ ଧ୍ୟାନ",
+          "ପ୍ରସନ୍ନବଦନ",
+          "ଶୁକ୍ଳାମ୍ବରଧରମ୍",
+          "ଗଣେଶ",
+          "ଗଣପତି"
+        ],
+        "ne": [
+          "गणेश ध्यान",
+          "प्रसन्नवदन",
+          "शुक्लाम्बरधरम्",
+          "गणेश",
+          "गणपति"
+        ],
+        "fr": [
+          "ganesh dhyana",
+          "prasannavadana",
+          "shuklambaradharam",
+          "ganesh",
+          "ganapati"
+        ],
+        "de": [
+          "ganesha dhyana",
+          "prasannavadana",
+          "shuklambaradharam",
+          "ganesha",
+          "ganapati"
+        ],
+        "es": [
+          "ganesha dhyana",
+          "prasannavadana",
+          "shuklambaradharam",
+          "ganesha",
+          "ganapati"
+        ],
+        "pt": [
+          "ganesha dhyana",
+          "prasannavadana",
+          "shuklambaradharam",
+          "ganesha",
+          "ganapati"
+        ],
+        "id": [
+          "ganesha dhyana",
+          "prasannavadana",
+          "shuklambaradharam",
+          "ganesha",
+          "ganapati"
+        ],
+        "th": [
+          "สมาธิพระพิฆเนศ",
+          "ศุกลามพรธรม",
+          "พระพิฆเนศ",
+          "คณปติ"
         ]
       },
       "audio": ""

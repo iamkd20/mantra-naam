@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "महामृत्युंजय मंत्र",
-    "en": "Mahamrityunjaya Mantra"
+    "en": "Mahamrityunjaya Mantra",
+    "sa": "महामृत्युञ्जयमन्त्रः",
+    "pa": "ਮਹਾਮ੍ਰਿਤਯੁੰਜਯ ਮੰਤਰ",
+    "gu": "મહામૃત્યુંજય મંત્ર",
+    "mr": "महामृत्युंजय मंत्र",
+    "bn": "মহামৃত্যুঞ্জয় মন্ত্র",
+    "as": "মহামৃত্যুঞ্জয় মন্ত্ৰ",
+    "ta": "மஹாமிருத்யுஞ்சய மந்திரம்",
+    "te": "మహామృత్యుంజయ మంత్రం",
+    "kn": "ಮಹಾಮೃತ್ಯುಂಜಯ ಮಂತ್ರ",
+    "ml": "മഹാമൃത്യുഞ്ജയ മന്ത്രം",
+    "or": "ମହାମୃତ୍ୟୁଞ୍ଜୟ ମନ୍ତ୍ର",
+    "ne": "महामृत्युञ्जय मन्त्र",
+    "fr": "Mantra Mahamrityunjaya",
+    "de": "Mahamrityunjaya-Mantra",
+    "es": "Mantra Mahamrityunjaya",
+    "pt": "Mantra Mahamrityunjaya",
+    "id": "Mantra Mahamrityunjaya",
+    "th": "มนต์มหามฤตยูญชัย"
   },
   "mantras": [
     {
       "id": "mahamrityunjaya_mantra",
       "title": {
         "hi": "महामृत्युंजय मंत्र",
-        "en": "Mahamrityunjaya Mantra"
+        "en": "Mahamrityunjaya Mantra",
+        "sa": "महामृत्युञ्जयमन्त्रः",
+        "pa": "ਮਹਾਮ੍ਰਿਤਯੁੰਜਯ ਮੰਤਰ",
+        "gu": "મહામૃત્યુંજય મંત્ર",
+        "mr": "महामृत्युंजय मंत्र",
+        "bn": "মহামৃত্যুঞ্জয় মন্ত্র",
+        "as": "মহামৃত্যুঞ্জয় মন্ত্ৰ",
+        "ta": "மஹாமிருத்யுஞ்சய மந்திரம்",
+        "te": "మహామృత్యుంజయ మంత్రం",
+        "kn": "ಮಹಾಮೃತ್ಯುಂಜಯ ಮಂತ್ರ",
+        "ml": "മഹാമൃത്യുഞ്ജയ മന്ത്രം",
+        "or": "ମହାମୃତ୍ୟୁଞ୍ଜୟ ମନ୍ତ୍ର",
+        "ne": "महामृत्युञ्जय मन्त्र",
+        "fr": "Mantra Mahamrityunjaya",
+        "de": "Mahamrityunjaya-Mantra",
+        "es": "Mantra Mahamrityunjaya",
+        "pt": "Mantra Mahamrityunjaya",
+        "id": "Mantra Mahamrityunjaya",
+        "th": "มนต์มหามฤตยูญชัย"
       },
       "mantra": {
         "hi": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् । उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात् ॥",
-        "en": "Om Tryambakam Yajamahe Sugandhim Pushtivardhanam, Urvarukamiva Bandhanan Mrityor Mukshiya Maamritat."
+        "en": "Om Tryambakam Yajamahe Sugandhim Pushtivardhanam, Urvarukamiva Bandhanan Mrityor Mukshiya Maamritat.",
+        "sa": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् । उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात् ॥",
+        "pa": "ॐ ਤ੍ਰ੍ਯਮ੍ਬਕਂ ਯਜਾਮਹੇ ਸੁਗਨ੍ਧਿਂ ਪੁਸ਼੍ਟਿਵਰ੍ਧਨਮ੍ । ਉਰ੍ਵਾਰੁਕਮਿਵ ਬਨ੍ਧਨਾਨ੍ਮ੍ਰਿਤ੍ਯੋਰ੍ਮੁਕ੍ਸ਼ੀਯ ਮਾਮ੍ਰਿਤਾਤ੍ ॥",
+        "gu": "ૐ ત્ર્યમ્બકં યજામહે સુગન્ધિં પુષ્ટિવર્ધનમ્ । ઉર્વારુકમિવ બન્ધનાન્મૃત્યોર્મુક્ષીય મામૃતાત્ ॥",
+        "mr": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् । उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात् ॥",
+        "bn": "ॐ ত্র্যম্বকং যজামহে সুগন্ধিং পুষ্টিবর্ধনম্ । উর্বারুকমিব বন্ধনান্মৃত্যোর্মুক্ষীয মামৃতাত্ ॥",
+        "as": "ॐ ত্ৰ্যম্বকং যজামহে সুগন্ধিং পুষ্টিৱৰ্ধনম্ । উৰ্ৱাৰুকমিৱ বন্ধনান্মৃত্যোৰ্মুক্ষীয মামৃতাত্ ॥",
+        "ta": "ஓம் த்ர்யம்பகம் யஜாமஹே ஸுகந்திம் புஷ்டிவர்தநம் . உர்வாருகமிவ பந்தநாந்ம்ரித்யோர்முக்ஷீய மாம்ரிதாத் ..",
+        "te": "ఓం త్ర్యమ్బకం యజామహే సుగన్ధిం పుష్టివర్ధనమ్ । ఉర్వారుకమివ బన్ధనాన్మృత్యోర్ముక్షీయ మామృతాత్ ॥",
+        "kn": "ಓಂ ತ್ರ್ಯಮ್ಬಕಂ ಯಜಾಮಹೇ ಸುಗನ್ಧಿಂ ಪುಷ್ಟಿವರ್ಧನಮ್ । ಉರ್ವಾರುಕಮಿವ ಬನ್ಧನಾನ್ಮೃತ್ಯೋರ್ಮುಕ್ಷೀಯ ಮಾಮೃತಾತ್ ॥",
+        "ml": "ഓം ത്ര്യമ്ബകം യജാമഹേ സുഗന്ധിം പുഷ്ടിവര്ധനമ് । ഉര്വാരുകമിവ ബന്ധനാന്മൃത്യോര്മുക്ഷീയ മാമൃതാത് ॥",
+        "or": "ଓଁ ତ୍ର୍ଯମ୍ବକଂ ଯଜାମହେ ସୁଗନ୍ଧିଂ ପୁଷ୍ଟିବର୍ଧନମ୍ । ଉର୍ବାରୁକମିବ ବନ୍ଧନାନ୍ମୃତ୍ଯୋର୍ମୁକ୍ଷୀଯ ମାମୃତାତ୍ ॥",
+        "ne": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् । उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात् ॥",
+        "fr": "Om Tryambakam Yajamahe Sugandhim Pushtivardhanam, Urvarukamiva Bandhanan Mrityor Mukshiya Maamritat.",
+        "de": "Om Tryambakam Yajamahe Sugandhim Pushtivardhanam, Urvarukamiva Bandhanan Mrityor Mukshiya Maamritat.",
+        "es": "Om Tryambakam Yajamahe Sugandhim Pushtivardhanam, Urvarukamiva Bandhanan Mrityor Mukshiya Maamritat.",
+        "pt": "Om Tryambakam Yajamahe Sugandhim Pushtivardhanam, Urvarukamiva Bandhanan Mrityor Mukshiya Maamritat.",
+        "id": "Om Tryambakam Yajamahe Sugandhim Pushtivardhanam, Urvarukamiva Bandhanan Mrityor Mukshiya Maamritat.",
+        "th": "Om Tryambakam Yajamahe Sugandhim Pushtivardhanam, Urvarukamiva Bandhanan Mrityor Mukshiya Maamritat."
       },
       "description": {
         "hi": "महामृत्युंजय मंत्र भगवान शिव को समर्पित अत्यंत प्राचीन एवं शक्तिशाली वैदिक मंत्र है। इसे ऋग्वेद तथा यजुर्वेद में वर्णित रुद्र मंत्रों में प्रमुख स्थान प्राप्त है। यह मंत्र दीर्घायु, आरोग्य, मानसिक शांति, आध्यात्मिक उन्नति तथा कठिन परिस्थितियों में भगवान शिव की कृपा प्राप्त करने के लिए श्रद्धापूर्वक जपा जाता है।",
-        "en": "The Mahamrityunjaya Mantra (Tryambakam Mantra) is a life-giving, profoundly potent Vedic mantra found in the Rigveda and Yajurveda. It is traditionally chanted for healing, rejuvenation, protection against untimely death, and ultimate spiritual liberation (Moksha)."
+        "en": "The Mahamrityunjaya Mantra (Tryambakam Mantra) is a life-giving, profoundly potent Vedic mantra found in the Rigveda and Yajurveda. It is traditionally chanted for healing, rejuvenation, protection against untimely death, and ultimate spiritual liberation (Moksha).",
+        "sa": "महामृत्युञ्जयमन्त्रः भगवते शिवाय समर्पितः अत्यन्तं प्राचीनः शक्तिशाली च वैदिकमन्त्रः अस्ति। ऋग्वेदे यजुर्वेदे च वर्णितेषु रुद्रमन्त्रेषु अस्य प्रमुखं स्थानम् अस्ति। अयं मन्त्रः दीर्घायुषे आरोग्याय मानसिकशान्तये आध्यात्मिकोन्नतये विपत्सु च शिवकृपाप्राप्तये श्रद्धया जप्यते।",
+        "pa": "ਮਹਾਮ੍ਰਿਤਯੁੰਜਯ ਮੰਤਰ ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਸਮਰਪਿਤ ਬਹੁਤ ਪ੍ਰਾਚੀਨ ਅਤੇ ਸ਼ਕਤੀਸ਼ਾਲੀ ਵੈਦਿਕ ਮੰਤਰ ਹੈ। ਰਿਗਵੇਦ ਅਤੇ ਯਜੁਰਵੇਦ ਵਿੱਚ ਵਰਣਿਤ ਰੁਦਰ ਮੰਤਰਾਂ ਵਿੱਚ ਇਸ ਦਾ ਪ੍ਰਮੁੱਖ ਸਥਾਨ ਹੈ। ਇਹ ਮੰਤਰ ਲੰਬੀ ਉਮਰ, ਅਰੋਗਤਾ, ਮਾਨਸਿਕ ਸ਼ਾਂਤੀ, ਅਧਿਆਤਮਿਕ ਤਰੱਕੀ ਅਤੇ ਮੁਸ਼ਕਲ ਸਮੇਂ ਵਿੱਚ ਸ਼ਿਵ ਕਿਰਪਾ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਸ਼ਰਧਾ ਨਾਲ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "મહામૃત્યુંજય મંત્ર ભગવાન શિવને સમર્પિત અત્યંત પ્રાચીન અને શક્તિશાળી વૈદિક મંત્ર છે. ઋગ્વેદ અને યજુર્વેદમાં વર્ણિત રુદ્ર મંત્રોમાં તેને પ્રમુખ સ્થાન પ્રાપ્ત છે. આ મંત્ર દીર્ઘાયુ, આરોગ્ય, માનસિક શાંતિ, આધ્યાત્મિક ઉન્નતિ અને મોક્ષ માટે શ્રદ્ધાપૂર્વક જપવામાં આવે છે.",
+        "mr": "महामृत्युंजय मंत्र हा भगवान शिवाला समर्पित अत्यंत प्राचीन आणि शक्तिशाली वैदिक मंत्र आहे. ऋग्वेद आणि यजुर्वेदात वर्णिलेल्या रुद्र मंत्रांमध्ये याचे प्रमुख स्थान आहे. हा मंत्र दीर्घायुष्य, आरोग्य, मानसिक शांती, आध्यात्मिक उन्नती आणि संकटकाळात शिवाच्या कृपेसाठी श्रद्धेने जपला जातो.",
+        "bn": "মহামৃত্যুঞ্জয় মন্ত্র ভগবান শিবের উদ্দেশ্যে নিবেদিত অত্যন্ত প্রাচীন ও শক্তিশালী বৈদিক মন্ত্র। ঋগ্বেদ ও যজুর্বেদে বর্ণিত রুদ্র মন্ত্রগুলির মধ্যে এর প্রধান স্থান রয়েছে। আরোগ্য, দীর্ঘায়ু, মানসিক শান্তি, সুরক্ষা ও মোক্ষ লাভের জন্য এই মন্ত্র শ্রদ্ধার সঙ্গে জপ করা হয়।",
+        "as": "মহামৃত্যুঞ্জয় মন্ত্ৰ ভগৱান শিৱক উৎসৰ্গিত অতি প্ৰাচীন আৰু শক্তিশালী বৈদিক মন্ত্ৰ। ঋগ্বেদ আৰু যজুৰ্বেদত বৰ্ণিত ৰুদ্ৰ মন্ত্ৰসমূহৰ ভিতৰত ইয়াৰ প্ৰধান স্থান আছে। আৰোগ্য, দীৰ্ঘায়ু, মানসিক শান্তি, সুৰক্ষা আৰু মোক্ষ লাভৰ বাবে এই মন্ত্ৰ শ্ৰদ্ধাৰে জপ কৰা হয়।",
+        "ta": "மஹாமிருத்யுஞ்சய மந்திரம் (திரியம்பக மந்திரம்) ரிக்வேதம் மற்றும் யஜுர்வேதத்தில் காணப்படும் உயிர் அளிக்கும் சக்திவாய்ந்த வேத மந்திரமாகும். ஆரோக்கியம், புத்துணர்ச்சி, அகால மரணத்திலிருந்து பாதுகாப்பு மற்றும் ஆன்மீக விடுதலை (மோட்சம்) ஆகியவற்றிற்காக இது பாராயணம் செய்யப்படுகிறது.",
+        "te": "మహామృత్యుంజయ మంత్రం (త్ర్యంబక మంత్రం) ఋగ్వేదం మరియు యజుర్వేదంలో ఉన్న అత్యంత శక్తివంతమైన వైదిక మంత్రం. ఆరోగ్యం, దీర్ఘాయుష్షు, అకాల మరణం నుండి రక్షణ మరియు మోక్ష ప్రాప్తి కోసం దీనిని భక్తితో జపిస్తారు.",
+        "kn": "ಮಹಾಮೃತ್ಯುಂಜಯ ಮಂತ್ರವು (ತ್ರ್ಯಂಬಕ ಮಂತ್ರ) ಋಗ್ವೇದ ಮತ್ತು ಯಜುರ್ವೇದದಲ್ಲಿರುವ ಅತ್ಯಂತ ಶಕ್ತಿಶಾಲಿ ವೈದಿಕ ಮಂತ್ರವಾಗಿದೆ. ಆರೋಗ್ಯ, ದೀರ್ಘಾಯುಷ್ಯ, ಅಕಾಲ ಮೃತ್ಯುವಿನಿಂದ ರಕ್ಷಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಮೋಕ್ಷಕ್ಕಾಗಿ ಇದನ್ನು ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "മഹാമൃത്യുഞ്ജയ മന്ത്രം (ത്ര്യംബക മന്ത്രം) ഋഗ്വേദത്തിലും യജുർവേദത്തിലും കാണപ്പെടുന്ന അതീവ ശക്തമായ വൈദിക മന്ത്രമാണ്. രോഗശാന്തിക്കും ആയുരാരോഗ്യത്തിനും അകാലമൃത്യുവിൽ നിന്നുള്ള സംരക്ഷണത്തിനും മോക്ഷപ്രാപ്തിക്കുമായി ഇത് ജപിക്കുന്നു.",
+        "or": "ମହାମୃତ୍ୟୁଞ୍ଜୟ ମନ୍ତ୍ର ଋଗ୍‌ବେଦ ଓ ଯଜୁର୍ବେଦରେ ବର୍ଣ୍ଣିତ ଅତ୍ୟନ୍ତ ପ୍ରାଚୀନ ଓ ଶକ୍ତିଶାଳୀ ବୈଦିକ ମନ୍ତ୍ର। ଆରୋଗ୍ୟ, ଦୀର୍ଘାୟୁ, ମାନସିକ ଶାନ୍ତି, ସୁରକ୍ଷା ଏବଂ ଆଧ୍ୟାତ୍ମିକ ମୁକ୍ତି (ମୋକ୍ଷ) ପାଇଁ ଏହି ମନ୍ତ୍ର ଶ୍ରଦ୍ଧାର ସହିତ ଜପ କରାଯାଏ।",
+        "ne": "महामृत्युञ्जय मन्त्र भगवान् शिवमा समर्पित अत्यन्त प्राचीन एवं शक्तिशाली वैदिक मन्त्र हो। ऋग्वेद तथा यजुर्वेदमा वर्णित रुद्र मन्त्रहरूमा यसले प्रमुख स्थान पाएको छ। यो मन्त्र दीर्घायु, आरोग्य, मानसिक शान्ति, आध्यात्मिक उन्नति तथा कठिन परिस्थितिमा शिवको कृपा प्राप्त गर्न श्रद्धापूर्वक जपिन्छ।",
+        "fr": "Le mantra Mahamrityunjaya (mantra Tryambakam) est un mantra védique profondément puissant issu du Rigveda et du Yajurveda. Il est traditionnellement récité pour la guérison, le renouveau, la protection contre la mort prématurée et la libération spirituelle (Moksha).",
+        "de": "Das Mahamrityunjaya-Mantra (Tryambakam-Mantra) ist ein zutiefst wirkungsvolles vedisches Mantra aus dem Rigveda und Yajurveda. Es wird traditionell für Heilung, Verjüngung, Schutz vor vorzeitigem Tod und letztliche spirituelle Befreiung (Moksha) gechantet.",
+        "es": "El mantra Mahamrityunjaya (mantra Tryambakam) es un mantra védico profundamente poderoso del Rigveda y Yajurveda. Se recita tradicionalmente para la sanación, el rejuvenecimiento, la protección contra la muerte prematura y la liberación espiritual (Moksha).",
+        "pt": "O mantra Mahamrityunjaya (mantra Tryambakam) é um mantra védico profundamente poderoso encontrado no Rigveda e no Yajurveda. É tradicionalmente entoado para cura, rejuvenescimento, proteção contra a morte prematura e liberação espiritual (Moksha).",
+        "id": "Mantra Mahamrityunjaya (Mantra Tryambakam) adalah mantra Weda yang sangat kuat dan memberi kehidupan, terdapat dalam Regweda dan Yajurweda. Mantra ini dilantunkan untuk penyembuhan, pemulihan, perlindungan dari kematian dini, serta pembebasan spiritual (Moksha).",
+        "th": "มนต์มหามฤตยูญชัย (มนต์ตริยัมพกัม) เป็นมนต์พระเวทอันทรงพลังยิ่งที่ปรากฏในคัมภีร์ฤคเวทและยชุรเวท นิยมสวดเพื่อการเยียวยา การฟื้นฟูพลังชีวิต การคุ้มครองจากความตายก่อนวัยอันควร และการหลุดพ้นทางจิตวิญญาณ (โมกษะ)"
       },
       "meaning": {
         "hi": "हम तीन नेत्रों वाले भगवान शिव की उपासना करते हैं, जो सुगंध के समान सर्वत्र व्याप्त हैं और समस्त प्राणियों का पालन-पोषण करते हैं। जैसे पका हुआ फल सहज रूप से अपने बन्धन से अलग हो जाता है, वैसे ही हम मृत्यु और बन्धनों से मुक्त होकर अमृतस्वरूप परम कल्याण को प्राप्त हों।",
-        "en": "We worship the three-eyed Lord Shiva, who nourishes and sustains all beings. Just as a ripe fruit naturally separates from its stem, may we be liberated from bondage and death, and attain immortality in the spiritual sense."
+        "en": "We worship the three-eyed Lord Shiva, who nourishes and sustains all beings. Just as a ripe fruit naturally separates from its stem, may we be liberated from bondage and death, and attain immortality in the spiritual sense.",
+        "sa": "त्र्यम्बकं सुगन्धिं पुष्टिवर्धनं भगवन्तं शिवं यजामहे। यथा पक्वं फलम् उर्वारुकं बन्धनात् सहजतया मुच्यते तथा वयमपि मृत्योः बन्धनेभ्यश्च मुक्ताः भूत्वा अमृतस्वरूपं परमकल्याणं प्राप्नुयाम।",
+        "pa": "ਅਸੀਂ ਤਿੰਨ ਨੇਤਰਾਂ ਵਾਲੇ ਭਗਵਾਨ ਸ਼ਿਵ ਦੀ ਉਪਾਸਨਾ ਕਰਦੇ ਹਾਂ, ਜੋ ਸੁਗੰਧ ਵਾਂਗ ਹਰ ਥਾਂ ਵਿਆਪਕ ਹਨ ਅਤੇ ਸਾਰੇ ਜੀਵਾਂ ਦਾ ਪਾਲਣ-ਪੋਸ਼ਣ ਕਰਦੇ ਹਨ। ਜਿਵੇਂ ਪੱਕਿਆ ਹੋਇਆ ਫਲ ਸਹਿਜ ਹੀ ਆਪਣੇ ਬੰਧਨ ਤੋਂ ਵੱਖ ਹੋ ਜਾਂਦਾ ਹੈ, ਉਸੇ ਤਰ੍ਹਾਂ ਅਸੀਂ ਵੀ ਮੌਤ ਅਤੇ ਬੰਧਨਾਂ ਤੋਂ ਮੁਕਤ ਹੋ ਕੇ ਅਮਰਤਾ ਨੂੰ ਪ੍ਰਾਪਤ ਕਰੀਏ।",
+        "gu": "અમે ત્રણ નેત્રોવાળા ભગવાન શિવની ઉપાસના કરીએ છીએ, જે સુગંધની જેમ સર્વત્ર વ્યાપ્ત છે અને સમસ્ત પ્રાણીઓનું પાલન-પોષણ કરે છે. જેમ પાકેલું ફળ સહજ રીતે પોતાના બંધનમાંથી છૂટી જાય છે, તેમ અમે પણ મૃત્યુ અને બંધનોથી મુક્ત થઈને અમૃતત્વને પ્રાપ્ત કરીએ.",
+        "mr": "आम्ही तीन डोळे असलेल्या भगवान शिवाची उपासना करतो, जे सुगंधाप्रमाणे सर्वत्र व्यापलेले आहेत आणि सर्व जीवांचे पालनपोषण करतात. ज्याप्रमाणे पिकलेले फळ सहजपणे देठापासून वेगळे होते, त्याप्रमाणे आपणही मृत्यू आणि बंधनांपासून मुक्त होऊन अमृतत्व प्राप्त करावे.",
+        "bn": "আমরা ত্রিনয়ন ভগবান শিবের উপাসনা করি, যিনি সুগন্ধের ন্যায় সর্বত্র ব্যাপ্ত এবং সকল প্রাণীর পালনকর্তা। পাকা ফল যেমন সহজেই বৃন্ত থেকে বিচ্ছিন্ন হয়, তেমনি আমরাও যেন মৃত্যু ও বন্ধন থেকে মুক্ত হয়ে অমৃতত্বে উপনীত হই।",
+        "as": "আমি ত্ৰিনয়ন ভগৱান শিৱৰ উপাসনা কৰোঁ, যি সুগন্ধৰ দৰে সৰ্বত্ৰ ব্যাপ্ত আৰু সকলো প্ৰাণীক পালন-পোষণ কৰে। পকা ফল যেনেকৈ সহজেই ঠাৰিৰ পৰা বিচ্ছিন্ন হয়, তেনেকৈয়ে আমিও যেন মৃত্যু আৰু বন্ধনৰ পৰা মুক্ত হৈ অমৃতত্ব লাভ কৰোঁ।",
+        "ta": "அனைத்து உயிர்களையும் போற்றிப் பாதுகாக்கும் முக்கண்ணனான சிவபெருமானை வழிபடுகிறோம். நன்கு பழுத்த பழம் எவ்வாறு தன் காம்பிலிருந்து எளிதில் விடுபடுகிறதோ, அவ்வாறே நாமும் பந்தங்களிலிருந்தும் மரணத்திலிருந்தும் விடுபட்டு ஆன்மீக அழியாநிலையை அடைவோமாக.",
+        "te": "సకల ప్రాణులను పోషించి రక్షించే త్రినేత్రుడైన శివుని ఆరాధిస్తున్నాము. పండిన ఫలం తన తొడిమ నుండి సహజంగా వేరైనట్లు, మనమూ మృత్యువు మరియు బంధాల నుండి విముక్తులమై ఆధ్యాత్మిక అమరత్వాన్ని పొందుదాము గాక.",
+        "kn": "ಸಕಲ ಜೀವಿಗಳನ್ನು ಪೋಷಿಸಿ ರಕ್ಷಿಸುವ ತ್ರಿನೇತ್ರನಾದ ಶಿವನನ್ನು ನಾವು ಆರಾಧಿಸುತ್ತೇವೆ. ಹಣ್ಣಾದ ಫಲವು ತನ್ನ ತೊಟ್ಟಿನಿಂದ ಸಹಜವಾಗಿ ಬೇರ್ಪಡುವಂತೆ, ನಾವೂ ಮೃತ್ಯು ಮತ್ತು ಬಂಧನಗಳಿಂದ ಮುಕ್ತರಾಗಿ ಆಧ್ಯಾತ್ಮಿಕ ಅಮರತ್ವವನ್ನು ಪಡೆಯೋಣ.",
+        "ml": "സകല ജീവജാലങ്ങളെയും പരിപാലിക്കുകയും പോഷിപ്പിക്കുകയും ചെയ്യുന്ന മുക്കണ്ണനായ ശിവനെ നാം ആരാധിക്കുന്നു. പഴുത്ത ഫലം അതിന്റെ ഞെട്ടിൽ നിന്ന് സ്വാഭാവികമായി വേർപെടുന്നതുപോലെ, നാമും ബന്ധനങ്ങളിൽ നിന്നും മരണത്തിൽ നിന്നും മോചിതരായി ആത്മീയ അമരത്വം പ്രാപിക്കട്ടെ.",
+        "or": "ଆମେ ତ୍ରିନେତ୍ର ଭଗବାନ ଶିବଙ୍କର ଉପାସନା କରୁଛୁ, ଯିଏ ସର୍ବତ୍ର ବ୍ୟାପ୍ତ ଏବଂ ସମସ୍ତ ପ୍ରାଣୀଙ୍କର ପାଳନପୋଷଣ କରନ୍ତି। ଯେପରି ପାଚିଲା ଫଳ ସହଜରେ ବୃନ୍ତରୁ ଅଲଗା ହୋଇଯାଏ, ସେହିପରି ଆମେ ମଧ୍ୟ ମୃତ୍ୟୁ ଓ ବନ୍ଧନରୁ ମୁକ୍ତ ହୋଇ ଅମୃତତ୍ୱ ପ୍ରାପ୍ତ ହେଉ।",
+        "ne": "हामी तीन नेत्र भएका भगवान् शिवको उपासना गर्दछौँ, जो सुगन्धझैँ सर्वत्र व्याप्त हुनुहुन्छ र समस्त प्राणीको पालनपोषण गर्नुहुन्छ। जसरी पाकेको फल सहज रूपमा आफ्नो बन्धनबाट अलग हुन्छ, त्यसरी नै हामी पनि मृत्यु र बन्धनबाट मुक्त भई अमृतत्व प्राप्त गरौँ।",
+        "fr": "Nous vénérons le Seigneur Shiva aux trois yeux, qui nourrit et soutient tous les êtres. Tout comme un fruit mûr se détache naturellement de sa tige, puissions-nous être libérés de la servitude et de la mort et atteindre l'immortalité spirituelle.",
+        "de": "Wir verehren den dreiäugigen Herrn Shiva, der alle Wesen nährt und erhält. So wie sich eine reife Frucht ganz natürlich von ihrem Stiel löst, mögen wir von Bindung und Tod befreit werden und spirituelle Unsterblichkeit erlangen.",
+        "es": "Adoramos al Señor Shiva de tres ojos, quien nutre y sostiene a todos los seres. Así como un fruto maduro se separa naturalmente de su tallo, seamos liberados de las ataduras y de la muerte, y alcancemos la inmortalidad espiritual.",
+        "pt": "Adoramos o Senhor Shiva de três olhos, que nutre e sustenta todos os seres. Assim como um fruto maduro se separa naturalmente de seu caule, possamos ser libertados do cativeiro e da morte e alcançar a imortalidade espiritual.",
+        "id": "Kami memuja Dewa Siwa bermata tiga, yang memelihara dan menopang semua makhluk. Sebagaimana buah yang matang terlepas secara alami dari tangkainya, semoga kami terbebas dari belenggu dan kematian serta mencapai keabadian spiritual.",
+        "th": "เราขอบูชาพระศิวะผู้ทรงมีสามพระเนตร ผู้ทรงหล่อเลี้ยงและค้ำจุนสรรพสัตว์ทั้งปวง ดุจดังผลไม้สุกที่หลุดออกจากขั้วอย่างเป็นธรรมชาติ ขอให้เราพ้นจากเครื่องผูกมัดและความตาย เพื่อบรรลุสู่ความเป็นอมตะทางจิตวิญญาณด้วยเทอญ"
       },
       "keywords": {
         "hi": [
@@ -109,6 +199,181 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "महामृत्युञ्जयमन्त्रः",
+          "मृत्युञ्जयमन्त्रः",
+          "त्र्यम्बकमन्त्रः",
+          "रुद्रमन्त्रः",
+          "शिवमन्त्रः",
+          "महादेवः",
+          "रुद्रः",
+          "त्रिनेत्रः",
+          "वैदिकमन्त्रः"
+        ],
+        "pa": [
+          "ਮਹਾਮ੍ਰਿਤਯੁੰਜਯ ਮੰਤਰ",
+          "ਮ੍ਰਿਤਯੁੰਜਯ ਮੰਤਰ",
+          "ਤ੍ਰਿਅੰਬਕ ਮੰਤਰ",
+          "ਰੁਦਰ ਮੰਤਰ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ",
+          "ਅਰੋਗਤਾ ਮੰਤਰ",
+          "ਵੈਦਿਕ ਮੰਤਰ"
+        ],
+        "gu": [
+          "મહામૃત્યુંજય મંત્ર",
+          "મૃત્યુંજય મંત્ર",
+          "ત્ર્યંબક મંત્ર",
+          "રુદ્ર મંત્ર",
+          "શિવ મંત્ર",
+          "મહાદેવ",
+          "આરોગ્ય મંત્ર",
+          "વૈદિક મંત્ર"
+        ],
+        "mr": [
+          "महामृत्युंजय मंत्र",
+          "मृत्युंजय मंत्र",
+          "त्र्यंबक मंत्र",
+          "रुद्र मंत्र",
+          "शिव मंत्र",
+          "महादेव",
+          "आरोग्य मंत्र",
+          "वैदिक मंत्र"
+        ],
+        "bn": [
+          "মহামৃত্যুঞ্জয় মন্ত্র",
+          "মৃত্যুঞ্জয় মন্ত্র",
+          "ত্র্যম্বক মন্ত্র",
+          "রুদ্র মন্ত্র",
+          "শিব মন্ত্র",
+          "মহাদেব",
+          "আরোগ্য মন্ত্র",
+          "বৈদিক মন্ত্র"
+        ],
+        "as": [
+          "মহামৃত্যুঞ্জয় মন্ত্ৰ",
+          "মৃত্যুঞ্জয় মন্ত্ৰ",
+          "ত্ৰ্যম্বক মন্ত্ৰ",
+          "ৰুদ্ৰ মন্ত্ৰ",
+          "শিৱ মন্ত্ৰ",
+          "মহাদেৱ",
+          "আৰোগ্য মন্ত্ৰ",
+          "বৈদিক মন্ত্ৰ"
+        ],
+        "ta": [
+          "மஹாமிருத்யுஞ்சய மந்திரம்",
+          "மிருத்யுஞ்சய மந்திரம்",
+          "திரியம்பக மந்திரம்",
+          "ருத்ர மந்திரம்",
+          "சிவ மந்திரம்",
+          "மகாதேவன்",
+          "வேத மந்திரம்"
+        ],
+        "te": [
+          "మహామృత్యుంజయ మంత్రం",
+          "మృత్యుంజయ మంత్రం",
+          "త్ర్యంబక మంత్రం",
+          "రుద్ర మంత్రం",
+          "శివ మంత్రం",
+          "మహాదేవ",
+          "వైదిక మంత్రం"
+        ],
+        "kn": [
+          "ಮಹಾಮೃತ್ಯುಂಜಯ ಮಂತ್ರ",
+          "ಮೃತ್ಯುಂಜಯ ಮಂತ್ರ",
+          "ತ್ರ್ಯಂಬಕ ಮಂತ್ರ",
+          "ರುದ್ರ ಮಂತ್ರ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಮಹಾದೇವ",
+          "ವೈದಿಕ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "മഹാമൃത്യുഞ്ജയ മന്ത്രം",
+          "മൃത്യുഞ്ജയ മന്ത്രം",
+          "ത്ര്യംബക മന്ത്രം",
+          "രുദ്ര മന്ത്രം",
+          "ശിവ മന്ത്രം",
+          "മഹാദേവൻ",
+          "വൈദിക മന്ത്രം"
+        ],
+        "or": [
+          "ମହାମୃତ୍ୟୁଞ୍ଜୟ ମନ୍ତ୍ର",
+          "ମୃତ୍ୟୁଞ୍ଜୟ ମନ୍ତ୍ର",
+          "ତ୍ର୍ୟମ୍ବକ ମନ୍ତ୍ର",
+          "ରୁଦ୍ର ମନ୍ତ୍ର",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ମହାଦେବ",
+          "ବୈଦିକ ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "महामृत्युञ्जय मन्त्र",
+          "मृत्युञ्जय मन्त्र",
+          "त्र्यम्बक मन्त्र",
+          "रुद्र मन्त्र",
+          "शिव मन्त्र",
+          "महादेव",
+          "आरोग्य मन्त्र",
+          "वैदिक मन्त्र"
+        ],
+        "fr": [
+          "mantra mahamrityunjaya",
+          "tryambakam",
+          "mantra rudra",
+          "mantra shiva",
+          "mahadev",
+          "guérison",
+          "mantra védique",
+          "protection"
+        ],
+        "de": [
+          "mahamrityunjaya mantra",
+          "tryambakam",
+          "rudra mantra",
+          "shiva mantra",
+          "mahadev",
+          "heilung",
+          "vedisches mantra",
+          "schutz"
+        ],
+        "es": [
+          "mantra mahamrityunjaya",
+          "tryambakam",
+          "mantra rudra",
+          "mantra shiva",
+          "mahadev",
+          "sanación",
+          "mantra védico",
+          "protección"
+        ],
+        "pt": [
+          "mantra mahamrityunjaya",
+          "tryambakam",
+          "mantra rudra",
+          "mantra shiva",
+          "mahadev",
+          "cura",
+          "mantra védico",
+          "proteção"
+        ],
+        "id": [
+          "mantra mahamrityunjaya",
+          "tryambakam",
+          "mantra rudra",
+          "mantra siwa",
+          "mahadewa",
+          "penyembuhan",
+          "mantra weda",
+          "perlindungan"
+        ],
+        "th": [
+          "มนต์มหามฤตยูญชัย",
+          "ตริยัมพกัม",
+          "มนต์รุทระ",
+          "มนต์พระศิวะ",
+          "มหาเทพ",
+          "มนต์พระเวท",
+          "การเยียวยา"
         ]
       },
       "audio": "mahamrityunjaya_mantra.mp3"

@@ -4,26 +4,116 @@
   "category": "durga",
   "title": {
     "hi": "चन्द्रघण्टा मंत्र",
-    "en": "Chandraghanta Mantra"
+    "en": "Chandraghanta Mantra",
+    "sa": "चन्द्रघण्टामन्त्रः",
+    "pa": "ਚੰਦਰਘੰਟਾ ਮੰਤਰ",
+    "gu": "ચંદ્રઘંટા મંત્ર",
+    "mr": "चंद्रघंटा मंत्र",
+    "bn": "চন্দ্রঘণ্টা মন্ত্র",
+    "as": "চন্দ্ৰঘণ্টা মন্ত্ৰ",
+    "ta": "சந்திரகண்டா மந்திரம்",
+    "te": "చంద్రఘంటా మంత్రం",
+    "kn": "ಚಂದ್ರಘಂಟಾ ಮಂತ್ರ",
+    "ml": "ചന്ദ്രഘണ്ടാ മന്ത്രം",
+    "or": "ଚନ୍ଦ୍ରଘଣ୍ଟା ମନ୍ତ୍ର",
+    "ne": "चन्द्रघण्टा मन्त्र",
+    "fr": "Mantra de Chandraghanta",
+    "de": "Chandraghanta-Mantra",
+    "es": "Mantra de Chandraghanta",
+    "pt": "Mantra de Chandraghanta",
+    "id": "Mantra Chandraghanta",
+    "th": "มนต์พระแม่จันทรฆัณฏา"
   },
   "mantras": [
     {
       "id": "chandraghanta_mantra",
       "title": {
         "hi": "चन्द्रघण्टा मंत्र",
-        "en": "Chandraghanta Mantra"
+        "en": "Chandraghanta Mantra",
+        "sa": "चन्द्रघण्टामन्त्रः",
+        "pa": "ਚੰਦਰਘੰਟਾ ਮੰਤਰ",
+        "gu": "ચંદ્રઘંટા મંત્ર",
+        "mr": "चंद्रघंटा मंत्र",
+        "bn": "চন্দ্রঘণ্টা মন্ত্র",
+        "as": "চন্দ্ৰঘণ্টা মন্ত্ৰ",
+        "ta": "சந்திரகண்டா மந்திரம்",
+        "te": "చంద్రఘంటా మంత్రం",
+        "kn": "ಚಂದ್ರಘಂಟಾ ಮಂತ್ರ",
+        "ml": "ചന്ദ്രഘണ്ടാ മന്ത്രം",
+        "or": "ଚନ୍ଦ୍ରଘଣ୍ଟା ମନ୍ତ୍ର",
+        "ne": "चन्द्रघण्टा मन्त्र",
+        "fr": "Mantra de Chandraghanta",
+        "de": "Chandraghanta-Mantra",
+        "es": "Mantra de Chandraghanta",
+        "pt": "Mantra de Chandraghanta",
+        "id": "Mantra Chandraghanta",
+        "th": "มนต์พระแม่จันทรฆัณฏา"
       },
       "mantra": {
         "hi": "ॐ देवी चन्द्रघण्टायै नमः॥",
-        "en": "Om Devī Candraghaṇṭāyai Namaḥ"
+        "en": "Om Devī Candraghaṇṭāyai Namaḥ",
+        "sa": "ॐ देवी चन्द्रघण्टायै नमः॥",
+        "pa": "ॐ ਦੇਵੀ ਚਨ੍ਦ੍ਰਘਣ੍ਟਾਯੈ ਨਮਹ॥",
+        "gu": "ૐ દેવી ચન્દ્રઘણ્ટાયૈ નમઃ॥",
+        "mr": "ॐ देवी चन्द्रघण्टायै नमः॥",
+        "bn": "ॐ দেবী চন্দ্রঘণ্টাযৈ নমঃ॥",
+        "as": "ॐ দেৱী চন্দ্ৰঘণ্টাযৈ নমঃ॥",
+        "ta": "ஓம் தேவீ சந்த்ரகண்டாயை நமஃ..",
+        "te": "ఓం దేవీ చన్ద్రఘణ్టాయై నమః॥",
+        "kn": "ಓಂ ದೇವೀ ಚನ್ದ್ರಘಣ್ಟಾಯೈ ನಮಃ॥",
+        "ml": "ഓം ദേവീ ചന്ദ്രഘണ്ടായൈ നമഃ॥",
+        "or": "ଓଁ ଦେବୀ ଚନ୍ଦ୍ରଘଣ୍ଟାଯୈ ନମଃ॥",
+        "ne": "ॐ देवी चन्द्रघण्टायै नमः॥",
+        "fr": "Om Devī Candraghaṇṭāyai Namaḥ",
+        "de": "Om Devī Candraghaṇṭāyai Namaḥ",
+        "es": "Om Devī Candraghaṇṭāyai Namaḥ",
+        "pt": "Om Devī Candraghaṇṭāyai Namaḥ",
+        "id": "Om Devī Candraghaṇṭāyai Namaḥ",
+        "th": "Om Devī Candraghaṇṭāyai Namaḥ"
       },
       "description": {
         "hi": "माँ चन्द्रघण्टा नवदुर्गा का तृतीय स्वरूप हैं। वे साहस, शौर्य, रक्षा एवं भय के नाश की अधिष्ठात्री हैं।",
-        "en": "Goddess Chandraghanta is the third form of Navadurga and represents courage, valor, protection, and the removal of fear."
+        "en": "Goddess Chandraghanta is the third form of Navadurga and represents courage, valor, protection, and the removal of fear.",
+        "sa": "माता चन्द्रघण्टा नवदुर्गायाः तृतीयं स्वरूपम् अस्ति। सा साहस-शौर्य-रक्षा-भयनाशानाम् अधिष्ठात्री।",
+        "pa": "ਮਾਂ ਚੰਦਰਘੰਟਾ ਨਵਦੁਰਗਾ ਦਾ ਤੀਜਾ ਸਰੂਪ ਹਨ। ਉਹ ਸਾਹਸ, ਬਹਾਦਰੀ, ਰੱਖਿਆ ਅਤੇ ਡਰ ਦੇ ਨਾਸ਼ ਦੀ ਅਧਿਸ਼ਠਾਤਰੀ ਹਨ।",
+        "gu": "માતા ચંદ્રઘંટા નવદુર્ગાનું તૃતીય સ્વરૂપ છે. તેઓ સાહસ, શૌર્ય, રક્ષા અને ભયના નાશનાં અધિષ્ઠાત્રી છે.",
+        "mr": "माँ चंद्रघंटा नवदुर्गाचे तृतीय रूप आहे. त्या साहस, शौर्य, संरक्षण आणि भयाच्या नाशाच्या अधिष्ठात्री आहेत.",
+        "bn": "মা চন্দ্রঘণ্টা নবদুর্গার তৃতীয় স্বরূপ। তিনি সাহস, শৌর্য, রক্ষা ও ভয়নাশের অধিষ্ঠাত্রী।",
+        "as": "মা চন্দ্ৰঘণ্টা নৱদুৰ্গাৰ তৃতীয় স্বৰূপ। তেওঁ সাহস, শৌৰ্য, ৰক্ষা আৰু ভয় নাশৰ অধিষ্ঠাত্ৰী।",
+        "ta": "அன்னை சந்திரகண்டா நவதுர்கையின் மூன்றாவது வடிவம் ஆவார். அவர் துணிச்சல், வீரம், பாதுகாப்பு மற்றும் அச்சத்தை நீக்குபவர்.",
+        "te": "చంద్రఘంటా మాత నవదుర్గలలో మూడవ స్వరూపం. ఆమె ధైర్యం, శౌర్యం, రక్షణ మరియు భయ నివారణకు అధిష్ఠాత్రి.",
+        "kn": "ಮಾತೆ ಚಂದ್ರಘಂಟಾ ನವದುರ್ಗೆಯ ಮೂರನೆಯ ಸ್ವರೂಪ. ಆಕೆ ಸಾಹಸ, ಶೌರ್ಯ, ರಕ್ಷಣೆ ಮತ್ತು ಭಯನಾಶದ ಅಧಿಷ್ಠಾತ್ರಿ.",
+        "ml": "മാതാ ചന്ദ്രഘണ്ട നവദുർഗ്ഗയുടെ മൂന്നാമത്തെ സ്വരൂപമാണ്. ധൈര്യം, ശൗര്യം, സംരക്ഷണം, ഭയനാശം എന്നിവയുടെ അധിഷ്ഠാത്രിയാണ് അവിടുന്ന്.",
+        "or": "ମାଆ ଚନ୍ଦ୍ରଘଣ୍ଟା ନବଦୁର୍ଗାଙ୍କର ତୃତୀୟ ସ୍ୱରୂପ। ସେ ସାହସ, ଶୌର୍ଯ୍ୟ, ରକ୍ଷା ଏବଂ ଭୟ ନାଶର ଅଧିଷ୍ଠାତ୍ରୀ।",
+        "ne": "माँ चन्द्रघण्टा नवदुर्गाको तृतीय स्वरूप हुन्। उनी साहस, शौर्य, रक्षा र भय नाशकी अधिष्ठात्री हुन्।",
+        "fr": "La Déesse Chandraghanta est la troisième forme de Navadurga et incarne le courage, la vaillance, la protection et la dissipation de la peur.",
+        "de": "Göttin Chandraghanta ist die dritte Form der Navadurga und steht für Mut, Tapferkeit, Schutz und die Beseitigung von Furcht.",
+        "es": "La Diosa Chandraghanta es la tercera forma de Navadurga y representa el valor, la valentía, la protección y la eliminación del miedo.",
+        "pt": "A Deusa Chandraghanta é a terceira forma de Navadurga e representa a coragem, o valor, a proteção e a remoção do medo.",
+        "id": "Dewi Chandraghanta adalah wujud ketiga Navadurga yang melambangkan keberanian, kegagahan, perlindungan, dan penghapus rasa takut.",
+        "th": "พระแม่จันทรฆัณฏาทรงเป็นปางที่สามของนวทุรคา และทรงเป็นสัญลักษณ์แห่งความกล้าหาญ ความองอาจ การคุ้มครอง และการขจัดความหวาดกลัว"
       },
       "meaning": {
         "hi": "मैं माँ चन्द्रघण्टा को प्रणाम करता हूँ, जो अपने भक्तों की रक्षा करती हैं।",
-        "en": "I bow to Goddess Chandraghanta, who protects Her devotees and removes fear."
+        "en": "I bow to Goddess Chandraghanta, who protects Her devotees and removes fear.",
+        "sa": "अहं मातरं चन्द्रघण्टां प्रणमामि, या स्वभक्तान् रक्षति भयं च नाशयति।",
+        "pa": "ਮੈਂ ਮਾਂ ਚੰਦਰਘੰਟਾ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ, ਜੋ ਆਪਣੇ ਭਗਤਾਂ ਦੀ ਰੱਖਿਆ ਕਰਦੇ ਹਨ ਅਤੇ ਡਰ ਦੂਰ ਕਰਦੇ ਹਨ।",
+        "gu": "હું માતા ચંદ્રઘંટાને પ્રણામ કરું છું, જે પોતાના ભક્તોની રક્ષા કરે છે અને ભય દૂર કરે છે.",
+        "mr": "मी माँ चंद्रघंटाला वंदन करतो, जी आपल्या भक्तांचे रक्षण करते आणि भय दूर करते.",
+        "bn": "আমি মা চন্দ্রঘণ্টাকে প্রণাম করি, যিনি তাঁর ভক্তদের রক্ষা করেন ও ভয় দূর করেন।",
+        "as": "মই মা চন্দ্ৰঘণ্টাক প্ৰণাম জনাইছোঁ, যিয়ে নিজৰ ভক্তসকলক ৰক্ষা কৰে আৰু ভয় দূৰ কৰে।",
+        "ta": "தன் பக்தர்களைக் காத்து அச்சத்தை நீக்கும் அன்னை சந்திரகண்டாவை நான் வணங்குகிறேன்.",
+        "te": "తన భక్తులను రక్షించి భయాన్ని తొలగించే చంద్రఘంటా మాతకు నేను నమస్కరిస్తున్నాను.",
+        "kn": "ತನ್ನ ಭಕ್ತರನ್ನು ರಕ್ಷಿಸಿ ಭಯವನ್ನು ದೂರ ಮಾಡುವ ಮಾತೆ ಚಂದ್ರಘಂಟಾಳಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "തന്റെ ഭക്തരെ സംരക്ഷിക്കുകയും ഭയം അകറ്റുകയും ചെയ്യുന്ന മാതാ ചന്ദ്രഘണ്ടയെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ମାଆ ଚନ୍ଦ୍ରଘଣ୍ଟାଙ୍କୁ ପ୍ରଣାମ କରୁଛି, ଯିଏ ନିଜ ଭକ୍ତମାନଙ୍କୁ ରକ୍ଷା କରନ୍ତି ଏବଂ ଭୟ ଦୂର କରନ୍ତି।",
+        "ne": "म माँ चन्द्रघण्टालाई प्रणाम गर्दछु, जसले आफ्ना भक्तहरूको रक्षा गर्छिन् र भय हटाउँछिन्।",
+        "fr": "Je m’incline devant la Déesse Chandraghanta, qui protège ses dévots et dissipe toute peur.",
+        "de": "Ich verneige mich vor Göttin Chandraghanta, die ihre Verehrer beschützt und alle Furcht vertreibt.",
+        "es": "Me inclino ante la Diosa Chandraghanta, quien protege a sus devotos y disipa el miedo.",
+        "pt": "Eu me inclino diante da Deusa Chandraghanta, que protege seus devotos e afasta o medo.",
+        "id": "Aku bersujud kepada Dewi Chandraghanta, yang melindungi para bhakta-Nya dan melenyapkan ketakutan.",
+        "th": "ข้าพเจ้าขอน้อมสักการะพระแม่จันทรฆัณฏา ผู้ทรงคุ้มครองเหล่าสาวกและขจัดความกลัวทั้งปวง"
       },
       "keywords": {
         "hi": [
@@ -45,6 +135,132 @@
           "ya devi sarva bhuteshu",
           "sarva mangal mangalye",
           "om aing hring kling"
+        ],
+        "sa": [
+          "चन्द्रघण्टा",
+          "तृतीयनवरात्रः",
+          "देवीचन्द्रघण्टा",
+          "मन्त्रः",
+          "दुर्गा"
+        ],
+        "pa": [
+          "ਚੰਦਰਘੰਟਾ",
+          "ਤੀਜਾ ਨਵਰਾਤਰਾ",
+          "ਦੇਵੀ ਚੰਦਰਘੰਟਾ",
+          "ਮੰਤਰ",
+          "ਦੁਰਗਾ"
+        ],
+        "gu": [
+          "ચંદ્રઘંટા",
+          "તૃતીય નવરાત્ર",
+          "દેવી ચંદ્રઘંટા",
+          "મંત્ર",
+          "દુર્ગા"
+        ],
+        "mr": [
+          "चंद्रघंटा",
+          "तृतीय नवरात्र",
+          "देवी चंद्रघंटा",
+          "मंत्र",
+          "दुर्गा"
+        ],
+        "bn": [
+          "চন্দ্রঘণ্টা",
+          "তৃতীয় নবরাত্র",
+          "দেবী চন্দ্রঘণ্টা",
+          "মন্ত্র",
+          "দুর্গা"
+        ],
+        "as": [
+          "চন্দ্ৰঘণ্টা",
+          "তৃতীয় নৱৰাত্ৰ",
+          "দেৱী চন্দ্ৰঘণ্টা",
+          "মন্ত্ৰ",
+          "দুৰ্গা"
+        ],
+        "ta": [
+          "சந்திரகண்டா",
+          "மூன்றாம் நவராத்திரி",
+          "தேவி சந்திரகண்டா",
+          "மந்திரம்",
+          "துர்கா"
+        ],
+        "te": [
+          "చంద్రఘంట",
+          "మూడవ నవదుర్గ",
+          "దేవి చంద్రఘంట",
+          "మంత్రం",
+          "దుర్గా"
+        ],
+        "kn": [
+          "ಚಂದ್ರಘಂಟಾ",
+          "ಮೂರನೇ ನವರಾತ್ರಿ",
+          "ದೇವಿ ಚಂದ್ರಘಂಟಾ",
+          "ಮಂತ್ರ",
+          "ದುರ್ಗಾ"
+        ],
+        "ml": [
+          "ചന്ദ്രഘണ്ട",
+          "മൂന്നാം നവദുർഗ്ഗ",
+          "ദേവി ചന്ദ്രഘണ്ട",
+          "മന്ത്രം",
+          "ദുർഗ്ഗ"
+        ],
+        "or": [
+          "ଚନ୍ଦ୍ରଘଣ୍ଟା",
+          "ତୃତୀୟ ନବରାତ୍ର",
+          "ଦେବୀ ଚନ୍ଦ୍ରଘଣ୍ଟା",
+          "ମନ୍ତ୍ର",
+          "ଦୁର୍ଗା"
+        ],
+        "ne": [
+          "चन्द्रघण्टा",
+          "तृतीय नवरात्र",
+          "देवी चन्द्रघण्टा",
+          "मन्त्र",
+          "दुर्गा"
+        ],
+        "fr": [
+          "chandraghanta",
+          "troisième navadurga",
+          "déesse chandraghanta",
+          "durga",
+          "mantra"
+        ],
+        "de": [
+          "chandraghanta",
+          "dritte navadurga",
+          "göttin chandraghanta",
+          "durga",
+          "mantra"
+        ],
+        "es": [
+          "chandraghanta",
+          "tercera navadurga",
+          "diosa chandraghanta",
+          "durga",
+          "mantra"
+        ],
+        "pt": [
+          "chandraghanta",
+          "terceira navadurga",
+          "deusa chandraghanta",
+          "durga",
+          "mantra"
+        ],
+        "id": [
+          "chandraghanta",
+          "navadurga ketiga",
+          "dewi chandraghanta",
+          "durga",
+          "mantra"
+        ],
+        "th": [
+          "จันทรฆัณฏา",
+          "นวทุรคา",
+          "นวราตรี",
+          "พระแม่ทุรคา",
+          "มนต์"
         ]
       },
       "audio": "",

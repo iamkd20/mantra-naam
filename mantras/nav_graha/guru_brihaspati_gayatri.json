@@ -4,26 +4,116 @@
   "category": "nav_graha",
   "title": {
     "hi": "बृहस्पति गायत्री मंत्र",
-    "en": "Brihaspati Gayatri Mantra"
+    "en": "Brihaspati Gayatri Mantra",
+    "sa": "बृहस्पति गायत्री मन्त्रः",
+    "pa": "ਬ੍ਰਿਹਸਪਤੀ ਗਾਇਤਰੀ ਮੰਤਰ",
+    "gu": "બૃહસ્પતિ ગાયત્રી મંત્ર",
+    "mr": "बृहस्पती गायत्री मंत्र",
+    "bn": "বৃহস্পতি গায়ত্রী মন্ত্র",
+    "as": "বৃহস্পতি গায়ত্ৰী মন্ত্ৰ",
+    "ta": "பிருஹஸ்பதி காயத்ரி மந்திரம்",
+    "te": "బృహస్పతి గాయత్రీ మంత్రం",
+    "kn": "ಬೃಹಸ್ಪತಿ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+    "ml": "ബൃഹസ്പതി ഗായത്രി മന്ത്രം",
+    "or": "ବୃହସ୍ପତି ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+    "ne": "बृहस्पति गायत्री मन्त्र",
+    "fr": "Mantra Brihaspati Gayatri",
+    "de": "Brihaspati Gayatri Mantra",
+    "es": "Mantra Brihaspati Gayatri",
+    "pt": "Mantra Brihaspati Gayatri",
+    "id": "Mantra Brihaspati Gayatri",
+    "th": "มนต์พฤหัสบดี คายตรี"
   },
   "mantras": [
     {
       "id": "guru_brihaspati_gayatri",
       "title": {
         "hi": "बृहस्पति गायत्री मंत्र",
-        "en": "Brihaspati Gayatri Mantra"
+        "en": "Brihaspati Gayatri Mantra",
+        "sa": "बृहस्पति गायत्री मन्त्रः",
+        "pa": "ਬ੍ਰਿਹਸਪਤੀ ਗਾਇਤਰੀ ਮੰਤਰ",
+        "gu": "બૃહસ્પતિ ગાયત્રી મંત્ર",
+        "mr": "बृहस्पती गायत्री मंत्र",
+        "bn": "বৃহস্পতি গায়ত্রী মন্ত্র",
+        "as": "বৃহস্পতি গায়ত্ৰী মন্ত্ৰ",
+        "ta": "பிருஹஸ்பதி காயத்ரி மந்திரம்",
+        "te": "బృహస్పతి గాయత్రీ మంత్రం",
+        "kn": "ಬೃಹಸ್ಪತಿ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+        "ml": "ബൃഹസ്പതി ഗായത്രി മന്ത്രം",
+        "or": "ବୃହସ୍ପତି ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+        "ne": "बृहस्पति गायत्री मन्त्र",
+        "fr": "Mantra Brihaspati Gayatri",
+        "de": "Brihaspati Gayatri Mantra",
+        "es": "Mantra Brihaspati Gayatri",
+        "pt": "Mantra Brihaspati Gayatri",
+        "id": "Mantra Brihaspati Gayatri",
+        "th": "มนต์พฤหัสบดี คายตรี"
       },
       "mantra": {
         "hi": "ॐ अंगिरसाय विद्महे दिव्यदेहाय धीमहि । तन्नो जीवः प्रचोदयात् ॥",
-        "en": "Om Angirasaya Vidmahe Divyadehaya Dhimahi. Tanno Jivah Prachodayat."
+        "en": "Om Angirasaya Vidmahe Divyadehaya Dhimahi. Tanno Jivah Prachodayat.",
+        "sa": "ॐ अंगिरसाय विद्महे दिव्यदेहाय धीमहि । तन्नो जीवः प्रचोदयात् ॥",
+        "pa": "ॐ ਅਂਗਿਰਸਾਯ ਵਿਦ੍ਮਹੇ ਦਿਵ੍ਯਦੇਹਾਯ ਧੀਮਹਿ । ਤਨ੍ਨੋ ਜੀਵਹ ਪ੍ਰਚੋਦਯਾਤ੍ ॥",
+        "gu": "ૐ અંગિરસાય વિદ્મહે દિવ્યદેહાય ધીમહિ । તન્નો જીવઃ પ્રચોદયાત્ ॥",
+        "mr": "ॐ अंगिरसाय विद्महे दिव्यदेहाय धीमहि । तन्नो जीवः प्रचोदयात् ॥",
+        "bn": "ॐ অংগিরসায বিদ্মহে দিব্যদেহায ধীমহি । তন্নো জীবঃ প্রচোদযাত্ ॥",
+        "as": "ॐ অংগিৰসায ৱিদ্মহে দিৱ্যদেহায ধীমহি । তন্নো জীৱঃ প্ৰচোদযাত্ ॥",
+        "ta": "ஓம் அம்கிரஸாய வித்மஹே திவ்யதேஹாய தீமஹி . தந்நோ ஜீவஃ ப்ரசோதயாத் ..",
+        "te": "ఓం అంగిరసాయ విద్మహే దివ్యదేహాయ ధీమహి । తన్నో జీవః ప్రచోదయాత్ ॥",
+        "kn": "ಓಂ ಅಂಗಿರಸಾಯ ವಿದ್ಮಹೇ ದಿವ್ಯದೇಹಾಯ ಧೀಮಹಿ । ತನ್ನೋ ಜೀವಃ ಪ್ರಚೋದಯಾತ್ ॥",
+        "ml": "ഓം അംഗിരസായ വിദ്മഹേ ദിവ്യദേഹായ ധീമഹി । തന്നോ ജീവഃ പ്രചോദയാത് ॥",
+        "or": "ଓଁ ଅଂଗିରସାଯ ବିଦ୍ମହେ ଦିବ୍ଯଦେହାଯ ଧୀମହି । ତନ୍ନୋ ଜୀବଃ ପ୍ରଚୋଦଯାତ୍ ॥",
+        "ne": "ॐ अंगिरसाय विद्महे दिव्यदेहाय धीमहि । तन्नो जीवः प्रचोदयात् ॥",
+        "fr": "Om Angirasaya Vidmahe Divyadehaya Dhimahi. Tanno Jivah Prachodayat.",
+        "de": "Om Angirasaya Vidmahe Divyadehaya Dhimahi. Tanno Jivah Prachodayat.",
+        "es": "Om Angirasaya Vidmahe Divyadehaya Dhimahi. Tanno Jivah Prachodayat.",
+        "pt": "Om Angirasaya Vidmahe Divyadehaya Dhimahi. Tanno Jivah Prachodayat.",
+        "id": "Om Angirasaya Vidmahe Divyadehaya Dhimahi. Tanno Jivah Prachodayat.",
+        "th": "Om Angirasaya Vidmahe Divyadehaya Dhimahi. Tanno Jivah Prachodayat."
       },
       "description": {
         "hi": "बृहस्पति के ज्ञान और मार्गदर्शन के प्रतीकात्मक स्वरूप का ध्यान।",
-        "en": "A devotional chant associated with Brihaspati Gayatri Mantra, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "en": "A devotional chant associated with Brihaspati Gayatri Mantra, traditionally used for remembrance, reflection, and focused spiritual practice.",
+        "sa": "बृहस्पतेः ज्ञानस्य मार्गदर्शनस्य च प्रतीकात्मकस्य स्वरूपस्य ध्यानार्थं भक्तिमन्त्रः।",
+        "pa": "ਬ੍ਰਿਹਸਪਤੀ ਦੇ ਗਿਆਨ ਅਤੇ ਮਾਰਗਦਰਸ਼ਨ ਦੇ ਪ੍ਰਤੀਕਾਤਮਕ ਸਰੂਪ ਦਾ ਧਿਆਨ ਕਰਨ ਵਾਲਾ ਭਗਤੀ ਮੰਤਰ।",
+        "gu": "બૃહસ્પતિના જ્ઞાન અને માર્ગદર્શનના પ્રતીકાત્મક સ્વરૂપના ધ્યાન માટેનો ભક્તિ મંત્ર.",
+        "mr": "बृहस्पतींच्या ज्ञान आणि मार्गदर्शनाच्या प्रतीकात्मक स्वरूपाचे ध्यान करणारा भक्ती मंत्र.",
+        "bn": "বৃহস্পতির জ্ঞান ও দিকনির্দেশনার প্রতীকী রূপের ধ্যানের সাথে যুক্ত ভক্তিমূলক মন্ত্র।",
+        "as": "বৃহস্পতিৰ জ্ঞান আৰু মাৰ্গদৰ্শনৰ প্ৰতীকী স্বৰূপৰ ধ্যানৰ সৈতে জড়িত ভক্তিমূলক মন্ত্ৰ।",
+        "ta": "பிருஹஸ்பதியின் ஞானம் மற்றும் வழிகாட்டுதலின் அடையாள வடிவைத் தியானிக்கப் பயன்படும் பக்தி மந்திரம்.",
+        "te": "బృహస్పతి యొక్క జ్ఞానం మరియు మార్గదర్శకత్వం యొక్క ప్రతీకాత్మక రూపాన్ని స్మరించుకోవడానికి ఉపయోగించే భక్తి మంత్రం.",
+        "kn": "ಬೃಹಸ್ಪತಿಯ ಜ್ಞಾನ ಮತ್ತು ಮಾರ್ಗದರ್ಶನದ ಸಾಂಕೇತಿಕ ಸ್ವರೂಪವನ್ನು ಧ್ಯಾನಿಸಲು ಬಳಸುವ ಭಕ್ತಿ ಮಂತ್ರ.",
+        "ml": "ബൃഹസ്പതിയുടെ ജ്ഞാനത്തിന്റെയും മാർഗ്ഗദർശനത്തിന്റെയും പ്രതീകാത്മക രൂപത്തെ ധ്യാനിക്കുന്നതിനുള്ള ഭക്തിമന്ത്രം.",
+        "or": "ବୃହସ୍ପତିଙ୍କ ଜ୍ଞାନ ଓ ମାର୍ଗଦର୍ଶନର ପ୍ରତୀକାତ୍ମକ ସ୍ୱରୂପର ଧ୍ୟାନ ପାଇଁ ଉଦ୍ଦିଷ୍ଟ ଭକ୍ତି ମନ୍ତ୍ର।",
+        "ne": "बृहस्पतिको ज्ञान र मार्गदर्शनको प्रतीकात्मक स्वरूपको ध्यानका लागि प्रयोग गरिने भक्ति मन्त्र।",
+        "fr": "Un chant dévotionnel associé au mantra Brihaspati Gayatri, traditionnellement utilisé pour le recueillement, la réflexion et la pratique spirituelle concentrée.",
+        "de": "Ein Andachtsgesang zum Brihaspati-Gayatri-Mantra, der traditionell für Besinnung, Reflexion und konzentrierte spirituelle Praxis verwendet wird.",
+        "es": "Un canto devocional asociado con el mantra Brihaspati Gayatri, utilizado tradicionalmente para el recuerdo, la reflexión y la práctica espiritual enfocada.",
+        "pt": "Um canto devocional associado ao mantra Brihaspati Gayatri, tradicionalmente usado para lembrança, reflexão e prática espiritual focada.",
+        "id": "Nyanyian devosional yang terkait dengan Mantra Brihaspati Gayatri, yang secara tradisional digunakan untuk perenungan, refleksi, dan praktik spiritual yang terfokus.",
+        "th": "บทสวดภักดีที่เกี่ยวข้องกับมนต์พฤหัสบดีคายตรี ซึ่งนิยมใช้ในการรำลึก ไตร่ตรอง และปฏิบัติธรรมอย่างมีสมาธิ"
       },
       "meaning": {
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
+        "sa": "एषः जपः संबद्धम् आराध्यं आध्यात्मिकपरम्परां वा प्रति श्रद्धां स्मरणं आध्यात्मिकप्रेरणां च व्यनक्ति।",
+        "pa": "ਇਹ ਜਾਪ ਸੰਬੰਧਿਤ ਇਸ਼ਟ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਨਾ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જપ સંબંધિત આરાધ્ય કે આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप संबंधित आराध्य किंवा आध्यात्मिक परंपरेप्रती श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ সংশ্লিষ্ট আরাধ্য বা আধ্যাত্মিক ঐতিহ্যের প্রতি শ্রদ্ধা, স্মরণ এবং আধ্যাত্মিক প্রেরণার অনুভূতি প্রকাশ করে।",
+        "as": "এই জপে সংশ্লিষ্ট আৰাধ্য বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱ প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம் தொடர்புடைய தெய்வம் அல்லது ஆன்மீக மரபின் மீது உள்ள பக்தி, நினைவுகூரல் மற்றும் ஆன்மீக உத்வேகத்தை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం సంబంధిత ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణ భావాన్ని వ్యక్తపరుస్తుంది.",
+        "kn": "ಈ ಜಪವು ಸಂಬಂಧಿತ ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಬಗ್ಗೆ ಭಕ್ತಿ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ബന്ധപ്പെട്ട ആരാധ്യദേവതയോടോ ആത്മീയ പാരമ്പര്യത്തോടോ ഉള്ള ഭക്തിയും സ്മരണയും ആത്മീയ പ്രചോദനവും പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ସମ୍ବନ୍ଧିତ ଆରାଧ୍ୟ କିମ୍ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଓ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप सम्बन्धित आराध्य वा आध्यात्मिक परम्पराप्रतिको श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime le respect, le souvenir et l'intention dévotionnelle de chercher l'inspiration auprès de la tradition spirituelle ou de la divinité associée.",
+        "de": "Dieser Gesang drückt Ehrfurcht, Erinnerung und die hingebungsvolle Absicht aus, Inspiration durch die jeweilige spirituelle Tradition oder Gottheit zu suchen.",
+        "es": "Este canto expresa reverencia, recuerdo y la intención devocional de buscar inspiración a través de la tradición espiritual o deidad asociada.",
+        "pt": "Este canto expressa reverência, lembrança e a intenção devocional de buscar inspiração através da tradição espiritual ou divindade associada.",
+        "id": "Nyanyian ini mengungkapkan rasa hormat, pengingatan, dan niat penuh bakti untuk mencari inspirasi melalui tradisi spiritual atau dewa yang terkait.",
+        "th": "บทสวดนี้แสดงถึงความเคารพ การรำลึก และความตั้งใจอันเปี่ยมด้วยศรัทธาเพื่อแสวงหาแรงบันดาลใจผ่านสายธรรมหรือเทพเจ้าที่เกี่ยวข้อง"
       },
       "keywords": {
         "hi": [
@@ -51,6 +141,150 @@
           "mantr",
           "brihaspati gayatri matra",
           "matra"
+        ],
+        "sa": [
+          "बृहस्पति गायत्री मन्त्रः",
+          "नवग्रह",
+          "मन्त्रः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः"
+        ],
+        "pa": [
+          "ਬ੍ਰਿਹਸਪਤੀ ਗਾਇਤਰੀ ਮੰਤਰ",
+          "ਨਵਗ੍ਰਹਿ",
+          "ਮੰਤਰ",
+          "ਜਾਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ"
+        ],
+        "gu": [
+          "બૃહસ્પતિ ગાયત્રી મંત્ર",
+          "નવગ્રહ",
+          "મંત્ર",
+          "જપ",
+          "ધ્યાન",
+          "ભક્તિ"
+        ],
+        "mr": [
+          "बृहस्पती गायत्री मंत्र",
+          "नवग्रह",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ती"
+        ],
+        "bn": [
+          "বৃহস্পতি গায়ত্রী মন্ত্র",
+          "নবগ্রহ",
+          "মন্ত্র",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "as": [
+          "বৃহস্পতি গায়ত্ৰী মন্ত্ৰ",
+          "নৱগ্ৰহ",
+          "মন্ত্ৰ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "ta": [
+          "பிருஹஸ்பதி காயத்ரி மந்திரம்",
+          "நவக்கிரகம்",
+          "மந்திரம்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி"
+        ],
+        "te": [
+          "బృహస్పతి గాయత్రీ మంత్రం",
+          "నవగ్రహాలు",
+          "మంత్రం",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి"
+        ],
+        "kn": [
+          "ಬೃಹಸ್ಪತಿ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+          "ನವಗ್ರಹ",
+          "ಮಂತ್ರ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ"
+        ],
+        "ml": [
+          "ബൃഹസ്പതി ഗായത്രി മന്ത്രം",
+          "നവഗ്രഹം",
+          "മന്ത്രം",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി"
+        ],
+        "or": [
+          "ବୃହସ୍ପତି ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+          "ନବଗ୍ରହ",
+          "ମନ୍ତ୍ର",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି"
+        ],
+        "ne": [
+          "बृहस्पति गायत्री मन्त्र",
+          "नवग्रह",
+          "मन्त्र",
+          "जप",
+          "ध्यान",
+          "भक्ति"
+        ],
+        "fr": [
+          "brihaspati gayatri mantra",
+          "navagraha",
+          "mantra",
+          "japa",
+          "méditation",
+          "dévotion"
+        ],
+        "de": [
+          "brihaspati gayatri mantra",
+          "navagraha",
+          "mantra",
+          "japa",
+          "meditation",
+          "hingabe"
+        ],
+        "es": [
+          "brihaspati gayatri mantra",
+          "navagraha",
+          "mantra",
+          "japa",
+          "meditación",
+          "devoción"
+        ],
+        "pt": [
+          "brihaspati gayatri mantra",
+          "navagraha",
+          "mantra",
+          "japa",
+          "meditação",
+          "devoção"
+        ],
+        "id": [
+          "brihaspati gayatri mantra",
+          "nawagraha",
+          "mantra",
+          "japa",
+          "meditasi",
+          "bakti"
+        ],
+        "th": [
+          "มนต์พฤหัสบดีคายตรี",
+          "นวเคราะห์",
+          "มนต์",
+          "สวดมนต์",
+          "สมาธิ",
+          "ภักดี"
         ]
       },
       "audio": "guru_brihaspati_gayatri.mp3"

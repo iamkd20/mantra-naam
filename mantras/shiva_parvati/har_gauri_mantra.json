@@ -4,26 +4,116 @@
   "category": "shiva_parvati",
   "title": {
     "hi": "हर गौरी मंत्र",
-    "en": "Hara Gauri Mantra"
+    "en": "Hara Gauri Mantra",
+    "sa": "हरगौरीमन्त्रः",
+    "pa": "ਹਰ ਗੌਰੀ ਮੰਤਰ",
+    "gu": "હર ગૌરી મંત્ર",
+    "mr": "हर गौरी मंत्र",
+    "bn": "হর গৌরী মন্ত্র",
+    "as": "হৰ গৌৰী মন্ত্ৰ",
+    "ta": "ஹர கௌரி மந்திரம்",
+    "te": "హర గౌరీ మంత్రం",
+    "kn": "ಹರ ಗೌರಿ ಮಂತ್ರ",
+    "ml": "ഹര ഗൗരി മന്ത്രം",
+    "or": "ହର ଗୌରୀ ମନ୍ତ୍ର",
+    "ne": "हर गौरी मन्त्र",
+    "fr": "Mantra Hara Gauri",
+    "de": "Hara Gauri Mantra",
+    "es": "Mantra Hara Gauri",
+    "pt": "Mantra Hara Gauri",
+    "id": "Mantra Hara Gauri",
+    "th": "หระ เคารี มันตรา"
   },
   "mantras": [
     {
       "id": "har_gauri_mantra",
       "title": {
         "hi": "हर गौरी मंत्र",
-        "en": "Hara Gauri Mantra"
+        "en": "Hara Gauri Mantra",
+        "sa": "हरगौरीमन्त्रः",
+        "pa": "ਹਰ ਗੌਰੀ ਮੰਤਰ",
+        "gu": "હર ગૌરી મંત્ર",
+        "mr": "हर गौरी मंत्र",
+        "bn": "হর গৌরী মন্ত্র",
+        "as": "হৰ গৌৰী মন্ত্ৰ",
+        "ta": "ஹர கௌரி மந்திரம்",
+        "te": "హర గౌరీ మంత్రం",
+        "kn": "ಹರ ಗೌರಿ ಮಂತ್ರ",
+        "ml": "ഹര ഗൗരി മന്ത്രം",
+        "or": "ହର ଗୌରୀ ମନ୍ତ୍ର",
+        "ne": "हर गौरी मन्त्र",
+        "fr": "Mantra Hara Gauri",
+        "de": "Hara Gauri Mantra",
+        "es": "Mantra Hara Gauri",
+        "pt": "Mantra Hara Gauri",
+        "id": "Mantra Hara Gauri",
+        "th": "หระ เคารี มันตรา"
       },
       "mantra": {
         "hi": "ॐ हर गौर्यै नमः ॥",
-        "en": "Om Hara Gauryai Namah."
+        "en": "Om Hara Gauryai Namah.",
+        "sa": "ॐ हर गौर्यै नमः ॥",
+        "pa": "ॐ ਹਰ ਗੌਰ੍ਯੈ ਨਮਹ ॥",
+        "gu": "ૐ હર ગૌર્યૈ નમઃ ॥",
+        "mr": "ॐ हर गौर्यै नमः ॥",
+        "bn": "ॐ হর গৌর্যৈ নমঃ ॥",
+        "as": "ॐ হৰ গৌৰ্যৈ নমঃ ॥",
+        "ta": "ஓம் ஹர கௌர்யை நமஃ ..",
+        "te": "ఓం హర గౌర్యై నమః ॥",
+        "kn": "ಓಂ ಹರ ಗೌರ್ಯೈ ನಮಃ ॥",
+        "ml": "ഓം ഹര ഗൌര്യൈ നമഃ ॥",
+        "or": "ଓଁ ହର ଗୌର୍ଯୈ ନମଃ ॥",
+        "ne": "ॐ हर गौर्यै नमः ॥",
+        "fr": "Om Hara Gauryai Namah.",
+        "de": "Om Hara Gauryai Namah.",
+        "es": "Om Hara Gauryai Namah.",
+        "pt": "Om Hara Gauryai Namah.",
+        "id": "Om Hara Gauryai Namah.",
+        "th": "Om Hara Gauryai Namah."
       },
       "description": {
         "hi": "यह मंत्र भगवान हर और देवी गौरी के दिव्य युगल स्वरूप के स्मरण के लिए एक सरल संयुक्त नमस्कार है।",
-        "en": "This is a simple paired salutation for remembering the divine union of Lord Hara and Goddess Gauri."
+        "en": "This is a simple paired salutation for remembering the divine union of Lord Hara and Goddess Gauri.",
+        "sa": "भगवतः हरस्य देव्याः गौर्याश्च दिव्ययुगलस्वरूपस्य स्मरणाय सरलः संयुक्तः नमस्कारमन्त्रः।",
+        "pa": "ਇਹ ਮੰਤਰ ਭਗਵਾਨ ਹਰ ਅਤੇ ਦੇਵੀ ਗੌਰੀ ਦੇ ਦਿਵਿਆ ਯੁਗਲ ਸਰੂਪ ਦੇ ਸਿਮਰਨ ਲਈ ਇੱਕ ਸਰਲ ਸੰਯੁਕਤ ਨਮਸਕਾਰ ਹੈ।",
+        "gu": "આ મંત્ર ભગવાન હર અને દેવી ગૌરીના દિવ્ય યુગલ સ્વરૂપના સ્મરણ માટે એક સરળ સંયુક્ત નમસ્કાર છે.",
+        "mr": "हा मंत्र भगवान हर आणि देवी गौरी यांच्या दिव्य युगल स्वरूपाच्या स्मरणासाठी एक सोपा संयुक्त नमस्कार आहे.",
+        "bn": "এই মন্ত্রটি ভগবান হর ও দেবী গৌরীর দিব্য যুগল রূপ স্মরণের জন্য একটি সরল যুগ্ম নমস্কার।",
+        "as": "এই মন্ত্ৰ ভগৱান হৰ আৰু দেৱী গৌৰীৰ দিব্য যুগল স্বৰূপ স্মৰণৰ বাবে এটা সৰল যুগ্ম নমস্কাৰ।",
+        "ta": "பகவான் ஹரனும் அன்னை கௌரியும் இணைந்த தெய்வீக வடிவத்தை நினைவுகூரும் எளிய இணைந்த வணக்க மந்திரம்.",
+        "te": "హరుడు మరియు గౌరీ దేవి యొక్క దివ్య యుగళ స్వరూపాన్ని స్మరించే సరళమైన సంయుక్త నమస్కార మంత్రం.",
+        "kn": "ಭಗವಾನ್ ಹರ ಮತ್ತು ದೇವಿ ಗೌರಿಯ ದಿವ್ಯ ಯುಗಳ ಸ್ವರೂಪವನ್ನು ಸ್ಮರಿಸುವ ಸರಳ ಸಂಯುಕ್ತ ನಮಸ್ಕಾರ ಮಂತ್ರ.",
+        "ml": "ഭഗവാൻ ഹരന്റെയും ഗൗരീദേവിയുടെയും ദിവ്യമായ ഐക്യത്തെ സ്മരിക്കുന്ന ലളിതമായ നമസ്കാര മന്ത്രം.",
+        "or": "ଏହି ମନ୍ତ୍ର ଭଗବାନ ହର ଏବଂ ଦେବୀ ଗୌରୀଙ୍କ ଦିବ୍ୟ ଯୁଗଳ ସ୍ୱରୂପର ସ୍ମରଣ ପାଇଁ ଏକ ସରଳ ଯୁଗ୍ମ ନମସ୍କାର।",
+        "ne": "यो मन्त्र भगवान् हर र देवी गौरीको दिव्य युगल स्वरूपको स्मरणका लागि एक सरल संयुक्त नमस्कार हो।",
+        "fr": "Une salutation jumelée simple pour se souvenir de l'union divine du Seigneur Hara et de la Déesse Gauri.",
+        "de": "Eine einfache gemeinsame Ehrerbietung zum Gedenken an die göttliche Einheit von Gott Hara und Göttin Gauri.",
+        "es": "Una sencilla salutación conjunta para recordar la unión divina del Señor Hara y la Diosa Gauri.",
+        "pt": "Uma simples saudação conjunta para recordar a união divina do Senhor Hara e da Deusa Gauri.",
+        "id": "Penghormatan berpasangan yang sederhana untuk mengenang kesatuan ilahi Dewa Hara dan Dewi Gauri.",
+        "th": "บทสวดนอบน้อมร่วมกันอันเรียบง่ายเพื่อระลึกถึงความเป็นหนึ่งเดียวอันศักดิ์สิทธิ์ของพระหระและพระแม่เคารี"
       },
       "meaning": {
         "hi": "मैं भगवान हर और देवी गौरी को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Hara and Goddess Gauri."
+        "en": "I bow to Lord Hara and Goddess Gauri.",
+        "sa": "भगवन्तं हरं देवीं गौरीं च प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਹਰ ਅਤੇ ਦੇਵੀ ਗੌਰੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન હર અને દેવી ગૌરીને પ્રણામ કરું છું.",
+        "mr": "मी भगवान हर आणि देवी गौरी यांना प्रणाम करतो.",
+        "bn": "আমি ভগবান হর ও দেবী গৌরীকে প্রণাম করি।",
+        "as": "মই ভগৱান হৰ আৰু দেৱী গৌৰীক প্ৰণাম জনাওঁ।",
+        "ta": "பகவான் ஹரனையும் அன்னை கௌரியையும் வணங்குகிறேன்.",
+        "te": "భగవాన్ హరునికి మరియు గౌరీ దేవికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಭಗವಾನ್ ಹರ ಮತ್ತು ದೇವಿ ಗೌರಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഭഗവാൻ ഹരനെയും ഗൗരീദേവിയെയും നമിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ହର ଏବଂ ଦେବୀ ଗୌରୀଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् हर र देवी गौरीलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Hara et la Déesse Gauri.",
+        "de": "Ich verneige mich vor Gott Hara und Göttin Gauri.",
+        "es": "Me inclino ante el Señor Hara y la Diosa Gauri.",
+        "pt": "Eu me inclino diante do Senhor Hara e da Deusa Gauri.",
+        "id": "Aku bersujud kepada Dewa Hara dan Dewi Gauri.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระหระและพระแม่เคารี"
       },
       "keywords": {
         "hi": [
@@ -59,6 +149,109 @@
           "siwa",
           "om namah shivay",
           "har har mahadev"
+        ],
+        "sa": [
+          "हरगौरीमन्त्रः",
+          "ॐ हर गौर्यै नमः",
+          "हरगौरी",
+          "शिवगौरी"
+        ],
+        "pa": [
+          "ਹਰ ਗੌਰੀ ਮੰਤਰ",
+          "ਓਮ ਹਰ ਗੌਰਯੈ ਨਮਹ",
+          "ਹਰ ਗੌਰੀ",
+          "ਸ਼ਿਵ ਗੌਰੀ"
+        ],
+        "gu": [
+          "હર ગૌરી મંત્ર",
+          "ૐ હર ગૌર્યૈ નમઃ",
+          "હર ગૌરી",
+          "શિવ ગૌરી"
+        ],
+        "mr": [
+          "हर गौरी मंत्र",
+          "ॐ हर गौर्यै नमः",
+          "हर गौरी",
+          "शिव गौरी"
+        ],
+        "bn": [
+          "হর গৌরী মন্ত্র",
+          "ওঁ হর গৌর্যৈ নমঃ",
+          "হর গৌরী",
+          "শিব গৌরী"
+        ],
+        "as": [
+          "হৰ গৌৰী মন্ত্ৰ",
+          "ওঁ হৰ গৌৰ্যৈ নমঃ",
+          "হৰ গৌৰী",
+          "শিৱ গৌৰী"
+        ],
+        "ta": [
+          "ஹர கௌரி மந்திரம்",
+          "ஹர கௌரி",
+          "சிவ கௌரி"
+        ],
+        "te": [
+          "హర గౌరీ మంత్రం",
+          "హర గౌరి",
+          "శివ గౌరి"
+        ],
+        "kn": [
+          "ಹರ ಗೌರಿ ಮಂತ್ರ",
+          "ಹರ ಗೌರಿ",
+          "ಶಿವ ಗೌರಿ"
+        ],
+        "ml": [
+          "ഹര ഗൗരി മന്ത്രം",
+          "ഹര ഗൗരി",
+          "ശിവ ഗൗരി"
+        ],
+        "or": [
+          "ହର ଗୌରୀ ମନ୍ତ୍ର",
+          "ହର ଗୌରୀ",
+          "ଶିବ ଗୌରୀ"
+        ],
+        "ne": [
+          "हर गौरी मन्त्र",
+          "ॐ हर गौर्यै नमः",
+          "हर गौरी",
+          "शिव गौरी"
+        ],
+        "fr": [
+          "hara gauri mantra",
+          "om hara gauryai namah",
+          "hara gauri",
+          "shiva gauri"
+        ],
+        "de": [
+          "hara gauri mantra",
+          "om hara gauryai namah",
+          "hara gauri",
+          "shiva gauri"
+        ],
+        "es": [
+          "hara gauri mantra",
+          "om hara gauryai namah",
+          "hara gauri",
+          "shiva gauri"
+        ],
+        "pt": [
+          "hara gauri mantra",
+          "om hara gauryai namah",
+          "hara gauri",
+          "shiva gauri"
+        ],
+        "id": [
+          "hara gauri mantra",
+          "om hara gauryai namah",
+          "hara gauri",
+          "siwa gauri"
+        ],
+        "th": [
+          "หระ เคารี มันตรา",
+          "โอม หระ เคารไย นะมะห์",
+          "หระ เคารี",
+          "พระศิวะ พระแม่เคารี"
         ]
       },
       "audio": "har_gauri_mantra.mp3"

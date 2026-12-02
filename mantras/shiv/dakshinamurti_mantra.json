@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "दक्षिणामूर्ति मंत्र",
-    "en": "Dakshinamurti Mantra"
+    "en": "Dakshinamurti Mantra",
+    "sa": "दक्षिणामूर्तिमन्त्रः",
+    "pa": "ਦਕਸ਼ਿਣਾਮੂਰਤੀ ਮੰਤਰ",
+    "gu": "દક્ષિણામૂર્તિ મંત્ર",
+    "mr": "दक्षिणामूर्ती मंत्र",
+    "bn": "দক্ষিণামূর্তি মন্ত্র",
+    "as": "দক্ষিণামূৰ্তি মন্ত্ৰ",
+    "ta": "தட்சிணாமூர்த்தி மந்திரம்",
+    "te": "దక్షిణామూర్తి మంత్రం",
+    "kn": "ದಕ್ಷಿಣಾಮೂರ್ತಿ ಮಂತ್ರ",
+    "ml": "ദക്ഷിണാമൂർത്തി മന്ത്രം",
+    "or": "ଦକ୍ଷିଣାମୂର୍ତ୍ତି ମନ୍ତ୍ର",
+    "ne": "दक्षिणामूर्ति मन्त्र",
+    "fr": "Mantra de Dakshinamurti",
+    "de": "Dakshinamurti-Mantra",
+    "es": "Mantra de Dakshinamurti",
+    "pt": "Mantra de Dakshinamurti",
+    "id": "Mantra Dakshinamurti",
+    "th": "มนต์พระทักษิณามูรติ"
   },
   "mantras": [
     {
       "id": "dakshinamurti_mantra",
       "title": {
         "hi": "दक्षिणामूर्ति मंत्र",
-        "en": "Dakshinamurti Mantra"
+        "en": "Dakshinamurti Mantra",
+        "sa": "दक्षिणामूर्तिमन्त्रः",
+        "pa": "ਦਕਸ਼ਿਣਾਮੂਰਤੀ ਮੰਤਰ",
+        "gu": "દક્ષિણામૂર્તિ મંત્ર",
+        "mr": "दक्षिणामूर्ती मंत्र",
+        "bn": "দক্ষিণামূর্তি মন্ত্র",
+        "as": "দক্ষিণামূৰ্তি মন্ত্ৰ",
+        "ta": "தட்சிணாமூர்த்தி மந்திரம்",
+        "te": "దక్షిణామూర్తి మంత్రం",
+        "kn": "ದಕ್ಷಿಣಾಮೂರ್ತಿ ಮಂತ್ರ",
+        "ml": "ദക്ഷിണാമൂർത്തി മന്ത്രം",
+        "or": "ଦକ୍ଷିଣାମୂର୍ତ୍ତି ମନ୍ତ୍ର",
+        "ne": "दक्षिणामूर्ति मन्त्र",
+        "fr": "Mantra de Dakshinamurti",
+        "de": "Dakshinamurti-Mantra",
+        "es": "Mantra de Dakshinamurti",
+        "pt": "Mantra de Dakshinamurti",
+        "id": "Mantra Dakshinamurti",
+        "th": "มนต์พระทักษิณามูรติ"
       },
       "mantra": {
         "hi": "ॐ नमो भगवते दक्षिणामूर्तये । मह्यं मेधां प्रज्ञां प्रयच्छ स्वाहा ॥",
-        "en": "Om Namo Bhagavate Dakshinamurtaye, Mahyam Medham Prajnam Prayachchha Swaha."
+        "en": "Om Namo Bhagavate Dakshinamurtaye, Mahyam Medham Prajnam Prayachchha Swaha.",
+        "sa": "ॐ नमो भगवते दक्षिणामूर्तये । मह्यं मेधां प्रज्ञां प्रयच्छ स्वाहा ॥",
+        "pa": "ॐ ਨਮੋ ਭਗਵਤੇ ਦਕ੍ਸ਼ਿਣਾਮੂਰ੍ਤਯੇ । ਮਹ੍ਯਂ ਮੇਧਾਂ ਪ੍ਰਜ੍ਞਾਂ ਪ੍ਰਯਚ੍ਛ ਸ੍ਵਾਹਾ ॥",
+        "gu": "ૐ નમો ભગવતે દક્ષિણામૂર્તયે । મહ્યં મેધાં પ્રજ્ઞાં પ્રયચ્છ સ્વાહા ॥",
+        "mr": "ॐ नमो भगवते दक्षिणामूर्तये । मह्यं मेधां प्रज्ञां प्रयच्छ स्वाहा ॥",
+        "bn": "ॐ নমো ভগবতে দক্ষিণামূর্তযে । মহ্যং মেধাং প্রজ্ঞাং প্রযচ্ছ স্বাহা ॥",
+        "as": "ॐ নমো ভগৱতে দক্ষিণামূৰ্তযে । মহ্যং মেধাং প্ৰজ্ঞাং প্ৰযচ্ছ স্ৱাহা ॥",
+        "ta": "ஓம் நமோ பகவதே தக்ஷிணாமூர்தயே . மஹ்யம் மேதாம் ப்ரஜ்ஞாம் ப்ரயச்ச ஸ்வாஹா ..",
+        "te": "ఓం నమో భగవతే దక్షిణామూర్తయే । మహ్యం మేధాం ప్రజ్ఞాం ప్రయచ్ఛ స్వాహా ॥",
+        "kn": "ಓಂ ನಮೋ ಭಗವತೇ ದಕ್ಷಿಣಾಮೂರ್ತಯೇ । ಮಹ್ಯಂ ಮೇಧಾಂ ಪ್ರಜ್ಞಾಂ ಪ್ರಯಚ್ಛ ಸ್ವಾಹಾ ॥",
+        "ml": "ഓം നമോ ഭഗവതേ ദക്ഷിണാമൂര്തയേ । മഹ്യം മേധാം പ്രജ്ഞാം പ്രയച്ഛ സ്വാഹാ ॥",
+        "or": "ଓଁ ନମୋ ଭଗବତେ ଦକ୍ଷିଣାମୂର୍ତଯେ । ମହ୍ଯଂ ମେଧାଂ ପ୍ରଜ୍ଞାଂ ପ୍ରଯଚ୍ଛ ସ୍ବାହା ॥",
+        "ne": "ॐ नमो भगवते दक्षिणामूर्तये । मह्यं मेधां प्रज्ञां प्रयच्छ स्वाहा ॥",
+        "fr": "Om Namo Bhagavate Dakshinamurtaye, Mahyam Medham Prajnam Prayachchha Swaha.",
+        "de": "Om Namo Bhagavate Dakshinamurtaye, Mahyam Medham Prajnam Prayachchha Swaha.",
+        "es": "Om Namo Bhagavate Dakshinamurtaye, Mahyam Medham Prajnam Prayachchha Swaha.",
+        "pt": "Om Namo Bhagavate Dakshinamurtaye, Mahyam Medham Prajnam Prayachchha Swaha.",
+        "id": "Om Namo Bhagavate Dakshinamurtaye, Mahyam Medham Prajnam Prayachchha Swaha.",
+        "th": "Om Namo Bhagavate Dakshinamurtaye, Mahyam Medham Prajnam Prayachchha Swaha."
       },
       "description": {
         "hi": "दक्षिणामूर्ति मंत्र भगवान शिव के गुरु स्वरूप की उपासना का अत्यंत पवित्र मंत्र है। दक्षिणामूर्ति को समस्त विद्याओं के आदिगुरु तथा मौन उपदेश द्वारा आत्मज्ञान प्रदान करने वाले भगवान शिव का स्वरूप माना जाता है। यह मंत्र ज्ञान, विवेक, स्मरण शक्ति, अध्ययन, आध्यात्मिक साधना तथा आत्मबोध के लिए श्रद्धापूर्वक जपा जाता है।",
-        "en": "The Dakshinamurti Mantra is a sacred prayer dedicated to Lord Shiva in His form as the Supreme Guru. Dakshinamurti is revered as the eternal teacher who imparts self-knowledge through silence. This mantra is traditionally chanted for wisdom, learning, clarity, spiritual growth, and self-realization."
+        "en": "The Dakshinamurti Mantra is a sacred prayer dedicated to Lord Shiva in His form as the Supreme Guru. Dakshinamurti is revered as the eternal teacher who imparts self-knowledge through silence. This mantra is traditionally chanted for wisdom, learning, clarity, spiritual growth, and self-realization.",
+        "sa": "दक्षिणामूर्तिमन्त्रः भगवतः शिवस्य गुरुस्वरूपस्य उपासनायाः अत्यन्तं पवित्रः मन्त्रः अस्ति। दक्षिणामूर्तिः समस्तविद्यानाम् आदिगुरुः मौनोपदेशेन आत्मज्ञानप्रदश्च शिवरूपः मन्यते। अयं मन्त्रः ज्ञानाय विवेकाय स्मरणशक्तये अध्ययनाय आध्यात्मिकसाधनायै आत्मबोधाय च श्रद्धया जप्यते।",
+        "pa": "ਦਕਸ਼ਿਣਾਮੂਰਤੀ ਮੰਤਰ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਗੁਰੂ ਸਰੂਪ ਦੀ ਉਪਾਸਨਾ ਦਾ ਬਹੁਤ ਹੀ ਪਵਿੱਤਰ ਮੰਤਰ ਹੈ। ਦਕਸ਼ਿਣਾਮੂਰਤੀ ਨੂੰ ਸਾਰੀਆਂ ਵਿੱਦਿਆਵਾਂ ਦੇ ਆਦਿਗੁਰੂ ਅਤੇ ਮੌਨ ਉਪਦੇਸ਼ ਰਾਹੀਂ ਆਤਮ-ਗਿਆਨ ਪ੍ਰਦਾਨ ਕਰਨ ਵਾਲੇ ਸ਼ਿਵ ਸਰੂਪ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਇਹ ਮੰਤਰ ਗਿਆਨ, ਵਿਵੇਕ, ਯਾਦ ਸ਼ਕਤੀ, ਅਧਿਐਨ ਅਤੇ ਆਤਮ-ਬੋਧ ਲਈ ਸ਼ਰਧਾ ਨਾਲ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "દક્ષિણામૂર્તિ મંત્ર ભગવાન શિવના ગુરુ સ્વરૂપની ઉપાસનાનો અત્યંત પવિત્ર મંત્ર છે. દક્ષિણામૂર્તિને સર્વ વિદ્યાઓના આદિગુરુ તથા મૌન ઉપદેશ દ્વારા આત્મજ્ઞાન પ્રદાન કરનાર શિવ સ્વરૂપ માનવામાં આવે છે. આ મંત્ર જ્ઞાન, વિવેક, સ્મરણશક્તિ, અધ્યયન અને આત્મબોધ માટે શ્રદ્ધાપૂર્વક જપવામાં આવે છે.",
+        "mr": "दक्षिणामूर्ती मंत्र हा भगवान शिवाच्या गुरु स्वरूपाच्या उपासनेचा अत्यंत पवित्र मंत्र आहे. दक्षिणामूर्ती हे सर्व विद्यांचे आदिगुरू आणि मौन उपदेशातून आत्मज्ञान देणारे शिवाचे रूप मानले जातात. हा मंत्र ज्ञान, विवेक, स्मरणशक्ती, अध्ययन आणि आत्मबोधासाठी श्रद्धेने जपला जातो.",
+        "bn": "দক্ষিণামূর্তি মন্ত্র ভগবান শিবের গুরু রূপের উপাসনার অত্যন্ত পবিত্র মন্ত্র। দক্ষিণামূর্তিকে সর্ববিদ্যার আদিগুরু এবং মৌন উপদেশের মাধ্যমে আত্মজ্ঞান দানকারী শিবরূপ হিসেবে পূজা করা হয়। জ্ঞান, বিবেক, স্মৃতিশক্তি, অধ্যয়ন ও আত্মোপলব্ধির জন্য এই মন্ত্র শ্রদ্ধার সঙ্গে জপ করা হয়।",
+        "as": "দক্ষিণামূৰ্তি মন্ত্ৰ ভগৱান শিৱৰ গুৰু স্বৰূপৰ উপাসনাৰ অত্যন্ত পৱিত্ৰ মন্ত্ৰ। দক্ষিণামূৰ্তিক সকলো বিদ্যাৰ আদিগুৰু আৰু মৌন উপদেশৰ দ্বাৰা আত্মজ্ঞান প্ৰদান কৰা শিৱৰ ৰূপ বুলি গণ্য কৰা হয়। জ্ঞান, বিবেক, স্মৃতিশক্তি, অধ্যয়ন আৰু আত্মবোধৰ বাবে এই মন্ত্ৰ শ্ৰদ্ধাৰে জপ কৰা হয়।",
+        "ta": "தட்சிணாமூர்த்தி மந்திரம் சிவபெருமானின் குரு வடிவத்திற்கு அர்ப்பணிக்கப்பட்ட புனித மந்திரமாகும். மௌன உபதேசத்தால் ஆத்ம ஞானம் அருளும் ஆதிகுருவாக தட்சிணாமூர்த்தி போற்றப்படுகிறார். அறிவு, விவேகம், கல்வி, தெளிவு மற்றும் ஆன்மீக வளர்ச்சிக்காக இந்த மந்திரம் பாராயணம் செய்யப்படுகிறது.",
+        "te": "దక్షిణామూర్తి మంత్రం పరమగురువైన శివుని రూపానికి అంకితమైన పవిత్ర ప్రార్థన. మౌన ఉపదేశం ద్వారా ఆత్మజ్ఞానాన్ని ప్రసాదించే ఆదిగురువుగా దక్షిణామూర్తి పూజింపబడతారు. జ్ఞానం, వివేకం, విద్య, స్పష్టత మరియు ఆత్మానుభూతి కోసం ఈ మంత్రాన్ని జపిస్తారు.",
+        "kn": "ದಕ್ಷಿಣಾಮೂರ್ತಿ ಮಂತ್ರವು ಪರಮ ಗುರುವಿನ ರೂಪದಲ್ಲಿರುವ ಶಿವನಿಗೆ ಸಮರ್ಪಿತವಾದ ಪವಿತ್ರ ಮಂತ್ರವಾಗಿದೆ. ಮೌನೋಪದೇಶದ ಮೂಲಕ ಆತ್ಮಜ್ಞಾನವನ್ನು ನೀಡುವ ಆದಿಗುರುವಾಗಿ ದಕ್ಷಿಣಾಮೂರ್ತಿಯನ್ನು ಪೂಜಿಸಲಾಗುತ್ತದೆ. ಜ್ಞಾನ, ವಿವೇಕ, ವಿದ್ಯಾಭ್ಯಾಸ ಮತ್ತು ಆತ್ಮಸಾಕ್ಷಾತ್ಕಾರಕ್ಕಾಗಿ ಇದನ್ನು ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ദക്ഷിണാമൂർത്തി മന്ത്രം പരമഗുരുവായ ശിവന് സമർപ്പിച്ചിട്ടുള്ള പവിത്രമായ പ്രാർത്ഥനയാണ്. മൗനത്തിലൂടെ ആത്മജ്ഞാനം പകർന്നുനൽകുന്ന ആദിഗുരുവായി ദക്ഷിണാമൂർത്തി ആരാധിക്കപ്പെടുന്നു. ജ്ഞാനം, പഠനം, വിവേകം, ആത്മീയ വളർച്ച, ആത്മസാക്ഷാത്കാരം എന്നിവയ്ക്കായി ഈ മന്ത്രം ജപിക്കുന്നു.",
+        "or": "ଦକ୍ଷିଣାମୂର୍ତ୍ତି ମନ୍ତ୍ର ଭଗବାନ ଶିବଙ୍କ ଗୁରୁ ସ୍ୱରୂପଙ୍କ ଉପାସନାର ଅତ୍ୟନ୍ତ ପବିତ୍ର ମନ୍ତ୍ର। ଦକ୍ଷିଣାମୂର୍ତ୍ତିଙ୍କୁ ସମସ୍ତ ବିଦ୍ୟାର ଆଦିଗୁରୁ ଏବଂ ମୌନ ଉପଦେଶ ଦ୍ୱାରା ଆତ୍ମଜ୍ଞାନ ପ୍ରଦାନକାରୀ ଶିବସ୍ୱରୂପ ବୋଲି ମନାଯାଏ। ଜ୍ଞାନ, ବିବେକ, ସ୍ମରଣଶକ୍ତି, ଅଧ୍ୟୟନ ଓ ଆତ୍ମବୋଧ ପାଇଁ ଏହି ମନ୍ତ୍ର ଜପ କରାଯାଏ।",
+        "ne": "दक्षिणामूर्ति मन्त्र भगवान् शिवको गुरु स्वरूपको उपासनाको अत्यन्त पवित्र मन्त्र हो। दक्षिणामूर्तिलाई समस्त विद्याका आदिगुरु तथा मौन उपदेशद्वारा आत्मज्ञान प्रदान गर्ने शिवको स्वरूप मानिन्छ। यो मन्त्र ज्ञान, विवेक, स्मरणशक्ति, अध्ययन र आत्मबोधका लागि श्रद्धापूर्वक जपिन्छ।",
+        "fr": "Le mantra de Dakshinamurti est une prière sacrée dédiée au Seigneur Shiva sous sa forme de Guru Suprême. Dakshinamurti est vénéré comme le maître éternel qui transmet la connaissance de soi par le silence. Ce mantra est récité pour la sagesse, l'étude, la clarté et la réalisation de soi.",
+        "de": "Das Dakshinamurti-Mantra ist ein heiliges Gebet an Shiva in seiner Form als höchster Guru. Dakshinamurti wird als ewiger Lehrer verehrt, der Selbsterkenntnis durch Stille vermittelt. Dieses Mantra wird traditionell für Weisheit, Lernen, Klarheit, spirituelles Wachstum und Selbsterkenntnis gechantet.",
+        "es": "El mantra de Dakshinamurti es una oración sagrada dedicada al Señor Shiva como el Gurú Supremo. Dakshinamurti es venerado como el maestro eterno que imparte el autoconocimiento a través del silencio. Se recita para obtener sabiduría, aprendizaje, claridad y autorrealización.",
+        "pt": "O mantra de Dakshinamurti é uma prece sagrada dedicada ao Senhor Shiva como o Guru Supremo. Dakshinamurti é reverenciado como o mestre eterno que transmite o autoconhecimento pelo silêncio. É entoado em busca de sabedoria, aprendizado, clareza e autorrealização.",
+        "id": "Mantra Dakshinamurti adalah doa suci yang dipersembahkan kepada Dewa Siwa dalam wujud-Nya sebagai Guru Agung. Dakshinamurti dihormati sebagai guru abadi yang menganugerahkan pengetahuan diri melalui keheningan. Mantra ini dilantunkan untuk kebijaksanaan, pembelajaran, kejernihan, dan pencerahan diri.",
+        "th": "มนต์พระทักษิณามูรติเป็นบทสวดอันศักดิ์สิทธิ์ที่อุทิศแด่พระศิวะในปางพระบรมครู พระทักษิณามูรติทรงเป็นครูนิรันดร์ผู้ประทานความรู้แจ้งแห่งตนผ่านความสงบเงียบ นิยมสวดเพื่อเสริมปัญญา การเรียนรู้ ความกระจ่าง และการรู้แจ้งแห่งตน"
       },
       "meaning": {
         "hi": "मैं भगवान दक्षिणामूर्ति को प्रणाम करता हूँ। हे प्रभु! मुझे उत्तम बुद्धि, मेधा, प्रज्ञा, विवेक तथा आत्मज्ञान प्रदान करें।",
-        "en": "I bow to Lord Dakshinamurti. O Divine Teacher, bless me with intelligence, wisdom, discernment, insight, and self-knowledge."
+        "en": "I bow to Lord Dakshinamurti. O Divine Teacher, bless me with intelligence, wisdom, discernment, insight, and self-knowledge.",
+        "sa": "अहं भगवन्तं दक्षिणामूर्तिं प्रणमामि। हे प्रभो, मह्यम् उत्तमां बुद्धिं मेधां प्रज्ञां विवेकम् आत्मज्ञानं च प्रयच्छ।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਦਕਸ਼ਿਣਾਮੂਰਤੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ। ਹੇ ਪ੍ਰਭੂ, ਮੈਨੂੰ ਉੱਤਮ ਬੁੱਧੀ, ਮੇਧਾ, ਪ੍ਰਗਿਆ, ਵਿਵੇਕ ਅਤੇ ਆਤਮ-ਗਿਆਨ ਪ੍ਰਦਾਨ ਕਰੋ।",
+        "gu": "હું ભગવાન દક્ષિણામૂર્તિને પ્રણામ કરું છું. હે પ્રભુ! મને ઉત્તમ બુદ્ધિ, મેધા, પ્રજ્ઞા, વિવેક અને આત્મજ્ઞાન પ્રદાન કરો.",
+        "mr": "मी भगवान दक्षिणामूर्तींना वंदन करतो. हे प्रभू, मला उत्तम बुद्धी, मेधा, प्रज्ञा, विवेक आणि आत्मज्ञान प्रदान करा.",
+        "bn": "আমি ভগবান দক্ষিণামূর্তিকে প্রণাম করি। হে দিব্য গুরু, আমাকে উত্তম বুদ্ধি, প্রজ্ঞা, বিবেক ও আত্মজ্ঞান দান করুন।",
+        "as": "মই ভগৱান দক্ষিণামূৰ্তিক প্ৰণাম কৰোঁ। হে দিব্য গুৰু, মোক উত্তম বুদ্ধি, প্ৰজ্ঞা, বিবেক আৰু আত্মজ্ঞান প্ৰদান কৰক।",
+        "ta": "பகவான் தட்சிணாமூர்த்தியை வணங்குகிறேன். தெய்வீக குருவே, எனக்கு நல்ல அறிவு, ஞானம், பகுத்தறிவு, நுண்ணறிவு மற்றும் ஆத்ம ஞானத்தை அருள்வீராக.",
+        "te": "భగవాన్ దక్షిణామూర్తికి నమస్కరిస్తున్నాను. ఓ దివ్య గురువా, నాకు మంచి బుద్ధి, జ్ఞానం, వివేకం, ప్రజ్ఞ మరియు ఆత్మజ్ఞానాన్ని ప్రసాదించు.",
+        "kn": "ಭಗವಾನ್ ದಕ್ಷಿಣಾಮೂರ್ತಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ. ಓ ದಿವ್ಯ ಗುರುವೇ, ನನಗೆ ಉತ್ತಮ ಬುದ್ಧಿ, ಜ್ಞಾನ, ವಿವೇಕ, ಪ್ರಜ್ಞೆ ಮತ್ತು ಆತ್ಮಜ್ಞಾನವನ್ನು ಅನುಗ್ರಹಿಸಿ.",
+        "ml": "ഭഗവാൻ ദക്ഷിണാമൂർത്തിയെ ഞാൻ വന്ദിക്കുന്നു. അല്ലയോ ദിവ്യഗുരോ, എനിക്ക് നല്ല ബുദ്ധിയും ജ്ഞാനവും വിവേകവും ഉൾക്കാഴ്ചയും ആത്മജ്ഞാനവും നൽകേണമേ.",
+        "or": "ମୁଁ ଭଗବାନ ଦକ୍ଷିଣାମୂର୍ତ୍ତିଙ୍କୁ ପ୍ରଣାମ କରୁଛି। ହେ ଦିବ୍ୟ ଗୁରୁ! ମୋତେ ଉତ୍ତମ ବୁଦ୍ଧି, ମେଧା, ପ୍ରଜ୍ଞା, ବିବେକ ଓ ଆତ୍ମଜ୍ଞାନ ପ୍ରଦାନ କରନ୍ତୁ।",
+        "ne": "म भगवान् दक्षिणामूर्तिलाई प्रणाम गर्दछु। हे प्रभु! मलाई उत्तम बुद्धि, मेधा, प्रज्ञा, विवेक तथा आत्मज्ञान प्रदान गर्नुहोस्।",
+        "fr": "Je m'incline devant le Seigneur Dakshinamurti. Ô Divin Maître, accorde-moi l'intelligence, la sagesse, le discernement, la clairvoyance et la connaissance de soi.",
+        "de": "Ich verneige mich vor Dakshinamurti. O Göttlicher Lehrer, segne mich mit Verstand, Weisheit, Urteilskraft, Einsicht und Selbsterkenntnis.",
+        "es": "Me inclino ante el Señor Dakshinamurti. Oh Divino Maestro, bendíceme con inteligencia, sabiduría, discernimiento, lucidez y autoconocimiento.",
+        "pt": "Curvo-me diante do Senhor Dakshinamurti. Ó Divino Mestre, abençoa-me com inteligência, sabedoria, discernimento, lucidez e autoconhecimento.",
+        "id": "Aku bersujud kepada Dewa Dakshinamurti. Ya Guru Ilahi, berkahilah aku dengan kecerdasan, kebijaksanaan, ketajaman batin, wawasan, dan pengetahuan diri.",
+        "th": "ข้าพเจ้าขอน้อมสักการะแด่พระทักษิณามูรติ ข้าแต่พระบรมครูอันศักดิ์สิทธิ์ โปรดประทานสติปัญญา ความรอบรู้ วิจารณญาณ ความเข้าใจอันลึกซึ้ง และการรู้แจ้งแห่งตนแก่ข้าพเจ้าด้วยเทอญ"
       },
       "keywords": {
         "hi": [
@@ -95,6 +185,170 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "दक्षिणामूर्तिमन्त्रः",
+          "दक्षिणामूर्तिः",
+          "गुरुशिवः",
+          "ज्ञानमन्त्रः",
+          "विद्यामन्त्रः",
+          "मेधामन्त्रः",
+          "प्रज्ञामन्त्रः",
+          "महादेवः",
+          "शिवः"
+        ],
+        "pa": [
+          "ਦਕਸ਼ਿਣਾਮੂਰਤੀ ਮੰਤਰ",
+          "ਦਕਸ਼ਿਣਾਮੂਰਤੀ",
+          "ਗੁਰੂ ਸ਼ਿਵ",
+          "ਗਿਆਨ ਮੰਤਰ",
+          "ਵਿੱਦਿਆ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ",
+          "ਸ਼ਿਵ"
+        ],
+        "gu": [
+          "દક્ષિણામૂર્તિ મંત્ર",
+          "દક્ષિણામૂર્તિ",
+          "ગુરુ શિવ",
+          "જ્ઞાન મંત્ર",
+          "વિદ્યા મંત્ર",
+          "મહાદેવ",
+          "શિવ"
+        ],
+        "mr": [
+          "दक्षिणामूर्ती मंत्र",
+          "दक्षिणामूर्ती",
+          "गुरु शिव",
+          "ज्ञान मंत्र",
+          "विद्या मंत्र",
+          "महादेव",
+          "शिव"
+        ],
+        "bn": [
+          "দক্ষিণামূর্তি মন্ত্র",
+          "দক্ষিণামূর্তি",
+          "গুরু শিব",
+          "জ্ঞান মন্ত্র",
+          "বিদ্যা মন্ত্র",
+          "মহাদেব",
+          "শিব"
+        ],
+        "as": [
+          "দক্ষিণামূৰ্তি মন্ত্ৰ",
+          "দক্ষিণামূৰ্তি",
+          "গুৰু শিৱ",
+          "জ্ঞান মন্ত্ৰ",
+          "বিদ্যা মন্ত্ৰ",
+          "মহাদেৱ",
+          "শিৱ"
+        ],
+        "ta": [
+          "தட்சிணாமூர்த்தி மந்திரம்",
+          "தட்சிணாமூர்த்தி",
+          "குரு சிவன்",
+          "ஞான மந்திரம்",
+          "கல்வி மந்திரம்",
+          "மகாதேவன்",
+          "சிவன்"
+        ],
+        "te": [
+          "దక్షిణామూర్తి మంత్రం",
+          "దక్షిణామూర్తి",
+          "గురు శివుడు",
+          "జ్ఞాన మంత్రం",
+          "విద్యా మంత్రం",
+          "మహాదేవ",
+          "శివ"
+        ],
+        "kn": [
+          "ದಕ್ಷಿಣಾಮೂರ್ತಿ ಮಂತ್ರ",
+          "ದಕ್ಷಿಣಾಮೂರ್ತಿ",
+          "ಗುರು ಶಿವ",
+          "ಜ್ಞಾನ ಮಂತ್ರ",
+          "ವಿದ್ಯಾ ಮಂತ್ರ",
+          "ಮಹಾದೇವ",
+          "ಶಿವ"
+        ],
+        "ml": [
+          "ദക്ഷിണാമൂർത്തി മന്ത്രം",
+          "ദക്ഷിണാമൂർത്തി",
+          "ഗുരു ശിവൻ",
+          "ജ്ഞാന മന്ത്രം",
+          "വിദ്യാ മന്ത്രം",
+          "മഹാദേവൻ",
+          "ശിവൻ"
+        ],
+        "or": [
+          "ଦକ୍ଷିଣାମୂର୍ତ୍ତି ମନ୍ତ୍ର",
+          "ଦକ୍ଷିଣାମୂର୍ତ୍ତି",
+          "ଗୁରୁ ଶିବ",
+          "ଜ୍ଞାନ ମନ୍ତ୍ର",
+          "ବିଦ୍ୟା ମନ୍ତ୍ର",
+          "ମହାଦେବ",
+          "ଶିବ"
+        ],
+        "ne": [
+          "दक्षिणामूर्ति मन्त्र",
+          "दक्षिणामूर्ति",
+          "गुरु शिव",
+          "ज्ञान मन्त्र",
+          "विद्या मन्त्र",
+          "महादेव",
+          "शिव"
+        ],
+        "fr": [
+          "mantra dakshinamurti",
+          "dakshinamurti",
+          "guru shiva",
+          "mantra sagesse",
+          "mantra connaissance",
+          "mahadev",
+          "shiva"
+        ],
+        "de": [
+          "dakshinamurti mantra",
+          "dakshinamurti",
+          "guru shiva",
+          "weisheitsmantra",
+          "wissensmantra",
+          "mahadev",
+          "shiva"
+        ],
+        "es": [
+          "mantra dakshinamurti",
+          "dakshinamurti",
+          "guru shiva",
+          "mantra sabiduría",
+          "mantra conocimiento",
+          "mahadev",
+          "shiva"
+        ],
+        "pt": [
+          "mantra dakshinamurti",
+          "dakshinamurti",
+          "guru shiva",
+          "mantra sabedoria",
+          "mantra conhecimento",
+          "mahadev",
+          "shiva"
+        ],
+        "id": [
+          "mantra dakshinamurti",
+          "dakshinamurti",
+          "guru siwa",
+          "mantra kebijaksanaan",
+          "mantra pengetahuan",
+          "mahadewa",
+          "siwa"
+        ],
+        "th": [
+          "มนต์พระทักษิณามูรติ",
+          "พระทักษิณามูรติ",
+          "ครูพระศิวะ",
+          "มนต์แห่งปัญญา",
+          "มนต์แห่งความรู้",
+          "มหาเทพ",
+          "พระศิวะ"
         ]
       },
       "audio": "dakshinamurti_mantra.mp3"

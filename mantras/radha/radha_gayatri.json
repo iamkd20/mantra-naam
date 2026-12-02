@@ -4,26 +4,116 @@
   "category": "radha",
   "title": {
     "hi": "ॐ वृषभानुजायै विद्महे कृष्णप्रियायै धीमहि। तन्नो राधा प्रचोदयात्॥",
-    "en": "Radha Gayatri"
+    "en": "Radha Gayatri",
+    "sa": "राधागायत्री",
+    "pa": "ਰਾਧਾ ਗਾਇਤ੍ਰੀ",
+    "gu": "રાધા ગાયત્રી",
+    "mr": "राधा गायत्री",
+    "bn": "রাধা গায়ত্রী",
+    "as": "ৰাধা গায়ত্ৰী",
+    "ta": "ராதா காயத்ரி",
+    "te": "రాధా గాయత్రి",
+    "kn": "ರಾಧಾ ಗಾಯತ್ರಿ",
+    "ml": "രാധാ ഗായത്രി",
+    "or": "ରାଧା ଗାୟତ୍ରୀ",
+    "ne": "राधा गायत्री",
+    "fr": "Gayatri de Radha",
+    "de": "Radha-Gayatri",
+    "es": "Gayatri de Radha",
+    "pt": "Gayatri de Radha",
+    "id": "Gayatri Radha",
+    "th": "คายตรีพระแม่ราธา"
   },
   "mantras": [
     {
       "id": "radha_gayatri",
       "title": {
         "hi": "ॐ वृषभानुजायै विद्महे कृष्णप्रियायै धीमहि। तन्नो राधा प्रचोदयात्॥",
-        "en": "Radha Gayatri"
+        "en": "Radha Gayatri",
+        "sa": "राधागायत्री",
+        "pa": "ਰਾਧਾ ਗਾਇਤ੍ਰੀ",
+        "gu": "રાધા ગાયત્રી",
+        "mr": "राधा गायत्री",
+        "bn": "রাধা গায়ত্রী",
+        "as": "ৰাধা গায়ত্ৰী",
+        "ta": "ராதா காயத்ரி",
+        "te": "రాధా గాయత్రి",
+        "kn": "ರಾಧಾ ಗಾಯತ್ರಿ",
+        "ml": "രാധാ ഗായത്രി",
+        "or": "ରାଧା ଗାୟତ୍ରୀ",
+        "ne": "राधा गायत्री",
+        "fr": "Gayatri de Radha",
+        "de": "Radha-Gayatri",
+        "es": "Gayatri de Radha",
+        "pt": "Gayatri de Radha",
+        "id": "Gayatri Radha",
+        "th": "คายตรีพระแม่ราธา"
       },
       "mantra": {
         "hi": "ॐ वृषभानुजायै विद्महे कृष्णप्रियायै धीमहि। तन्नो राधा प्रचोदयात्॥",
-        "en": "Om Vrishabhanujāyai Vidmahe Krishna-priyāyai Dhimahi Tanno Radha Prachodayat"
+        "en": "Om Vrishabhanujāyai Vidmahe Krishna-priyāyai Dhimahi Tanno Radha Prachodayat",
+        "sa": "ॐ वृषभानुजायै विद्महे कृष्णप्रियायै धीमहि। तन्नो राधा प्रचोदयात्॥",
+        "pa": "ॐ ਵ੍ਰਿਸ਼ਭਾਨੁਜਾਯੈ ਵਿਦ੍ਮਹੇ ਕ੍ਰਿਸ਼੍ਣਪ੍ਰਿਯਾਯੈ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਰਾਧਾ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ વૃષભાનુજાયૈ વિદ્મહે કૃષ્ણપ્રિયાયૈ ધીમહિ। તન્નો રાધા પ્રચોદયાત્॥",
+        "mr": "ॐ वृषभानुजायै विद्महे कृष्णप्रियायै धीमहि। तन्नो राधा प्रचोदयात्॥",
+        "bn": "ॐ বৃষভানুজাযৈ বিদ্মহে কৃষ্ণপ্রিযাযৈ ধীমহি। তন্নো রাধা প্রচোদযাত্॥",
+        "as": "ॐ ৱৃষভানুজাযৈ ৱিদ্মহে কৃষ্ণপ্ৰিযাযৈ ধীমহি। তন্নো ৰাধা প্ৰচোদযাত্॥",
+        "ta": "ஓம் வ்ரிஷபாநுஜாயை வித்மஹே க்ரிஷ்ணப்ரியாயை தீமஹி. தந்நோ ராதா ப்ரசோதயாத்..",
+        "te": "ఓం వృషభానుజాయై విద్మహే కృష్ణప్రియాయై ధీమహి। తన్నో రాధా ప్రచోదయాత్॥",
+        "kn": "ಓಂ ವೃಷಭಾನುಜಾಯೈ ವಿದ್ಮಹೇ ಕೃಷ್ಣಪ್ರಿಯಾಯೈ ಧೀಮಹಿ। ತನ್ನೋ ರಾಧಾ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം വൃഷഭാനുജായൈ വിദ്മഹേ കൃഷ്ണപ്രിയായൈ ധീമഹി। തന്നോ രാധാ പ്രചോദയാത്॥",
+        "or": "ଓଁ ବୃଷଭାନୁଜାଯୈ ବିଦ୍ମହେ କୃଷ୍ଣପ୍ରିଯାଯୈ ଧୀମହି। ତନ୍ନୋ ରାଧା ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ वृषभानुजायै विद्महे कृष्णप्रियायै धीमहि। तन्नो राधा प्रचोदयात्॥",
+        "fr": "Om Vrishabhanujāyai Vidmahe Krishna-priyāyai Dhimahi Tanno Radha Prachodayat",
+        "de": "Om Vrishabhanujāyai Vidmahe Krishna-priyāyai Dhimahi Tanno Radha Prachodayat",
+        "es": "Om Vrishabhanujāyai Vidmahe Krishna-priyāyai Dhimahi Tanno Radha Prachodayat",
+        "pt": "Om Vrishabhanujāyai Vidmahe Krishna-priyāyai Dhimahi Tanno Radha Prachodayat",
+        "id": "Om Vrishabhanujāyai Vidmahe Krishna-priyāyai Dhimahi Tanno Radha Prachodayat",
+        "th": "Om Vrishabhanujāyai Vidmahe Krishna-priyāyai Dhimahi Tanno Radha Prachodayat"
       },
       "description": {
         "hi": "राधा रानी के स्मरण और भक्ति के लिए प्रचलित गायत्री रूप।",
-        "en": "A commonly used Gayatri-style invocation for devotional remembrance of Radha Rani."
+        "en": "A commonly used Gayatri-style invocation for devotional remembrance of Radha Rani.",
+        "sa": "राधारण्याः स्मरणाय भक्तये च प्रचलितं गायत्रीरूपम्।",
+        "pa": "ਰਾਧਾ ਰਾਣੀ ਦੇ ਸਿਮਰਨ ਅਤੇ ਭਗਤੀ ਲਈ ਪ੍ਰਚਲਿਤ ਗਾਇਤ੍ਰੀ ਰੂਪ।",
+        "gu": "રાધા રાણીના સ્મરણ અને ભક્તિ માટે પ્રચલિત ગાયત્રી સ્વરૂપ.",
+        "mr": "राधा राणींच्या स्मरण आणि भक्तीसाठी प्रचलित गायत्री रूप.",
+        "bn": "রাধা রানীর স্মরণ ও ভক্তির জন্য প্রচলিত গায়ত্রী রূপ।",
+        "as": "ৰাধা ৰাণীৰ স্মৰণ আৰু ভক্তিৰ বাবে প্ৰচলিত গায়ত্ৰী ৰূপ।",
+        "ta": "ராதா ராணியை பக்தியுடன் நினைவுகூரப் பயன்படும் புகழ்பெற்ற காயத்ரி மந்திரம்.",
+        "te": "రాధా రాణిని భక్తితో స్మరించుకోవడానికి ప్రచారంలో ఉన్న గాయత్రీ రూపం.",
+        "kn": "ರಾಧಾ ರಾಣಿಯನ್ನು ಭಕ್ತಿಯಿಂದ ಸ್ಮರಿಸಲು ಬಳಸುವ ಪ್ರಚಲಿತ ಗಾಯತ್ರಿ ರೂಪ.",
+        "ml": "രാധാ റാണിയെ ഭക്തിയോടെ സ്മരിക്കുന്നതിനായി പ്രചാരത്തിലുള്ള ഗായത്രി രൂപം.",
+        "or": "ରାଧା ରାଣୀଙ୍କ ସ୍ମରଣ ଓ ଭକ୍ତି ପାଇଁ ପ୍ରଚଳିତ ଗାୟତ୍ରୀ ରୂପ।",
+        "ne": "राधा रानीको स्मरण र भक्तिका लागि प्रचलित गायत्री रूप।",
+        "fr": "Une invocation courante de style Gayatri pour le recueillement dévotionnel envers Radha Rani.",
+        "de": "Eine verbreitete Anrufung im Gayatri-Stil zur hingebungsvollen Verehrung von Radha Rani.",
+        "es": "Una invocación habitual de estilo Gayatri para el recuerdo devocional de Radha Rani.",
+        "pt": "Uma invocação comum no estilo Gayatri para a lembrança devocional de Radha Rani.",
+        "id": "Doa bergaya Gayatri yang umum digunakan untuk mengenang Radha Rani dengan penuh bakti.",
+        "th": "บทสวดคายตรีที่นิยมใช้เพื่อรำลึกและบูชาพระแม่ราธาราณีด้วยความภักดี"
       },
       "meaning": {
         "hi": "मैं वृषभानु नंदिनी, प्रेम स्वरूपा श्री राधा रानी को प्रणाम करता हूँ।",
-        "en": "I bow to Shri Radha Rani, the daughter of Vrishabhanu and the embodiment of divine love."
+        "en": "I bow to Shri Radha Rani, the daughter of Vrishabhanu and the embodiment of divine love.",
+        "sa": "अहं वृषभानुनन्दिनीं प्रेमस्वरूपां श्रीराधारानीं प्रणमामि।",
+        "pa": "ਮੈਂ ਵ੍ਰਿਸ਼ਭਾਨੁ ਨੰਦਿਨੀ, ਪ੍ਰੇਮ ਸਵਰੂਪਾ ਸ੍ਰੀ ਰਾਧਾ ਰਾਣੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું વૃષભાનુ નંદિની, પ્રેમ સ્વરૂપા શ્રી રાધા રાણીને પ્રણામ કરું છું.",
+        "mr": "मी वृषभानू नंदिनी, प्रेमस्वरूपा श्री राधा राणींना प्रणाम करतो.",
+        "bn": "আমি বৃষভানু নন্দিনী, প্রেমস্বরূপা শ্রী রাধা রানীকে প্রণাম জানাই।",
+        "as": "মই বৃষভানু নন্দিনী, প্ৰেমস্বৰূপা শ্ৰী ৰাধা ৰাণীক প্ৰণাম জনাইছোঁ।",
+        "ta": "விருஷபானுவின் புதல்வியும் தெய்வீக அன்பின் வடிவமுமான ஸ்ரீ ராதா ராணியை நான் வணங்குகிறேன்.",
+        "te": "వృషభాను పుత్రిక మరియు దివ్య ప్రేమ స్వరూపిణి అయిన శ్రీ రాధా రాణికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ವೃಷಭಾನುವಿನ ಪುತ್ರಿ ಹಾಗೂ ದಿವ್ಯ ಪ್ರೇಮ ಸ್ವರೂಪಿಣಿಯಾದ ಶ್ರೀ ರಾಧಾ ರಾಣಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "വൃഷഭാനുവിന്റെ പുത്രിയും ദിവ്യപ്രേമസ്വരൂപിണിയുമായ ശ്രീ രാധാ റാണിയെ ഞാൻ നമസ്കരിക്കുന്നു.",
+        "or": "ମୁଁ ବୃଷଭାନୁ ନନ୍ଦିନୀ, ପ୍ରେମସ୍ୱରୂପା ଶ୍ରୀ ରାଧା ରାଣୀଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म वृषभानु नन्दिनी, प्रेमस्वरूपा श्री राधा रानीलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant Shri Radha Rani, fille de Vrishabhanu et incarnation de l'amour divin.",
+        "de": "Ich verneige mich vor Shri Radha Rani, der Tochter von Vrishabhanu und Verkörperung göttlicher Liebe.",
+        "es": "Me inclino ante Shri Radha Rani, hija de Vrishabhanu y encarnación del amor divino.",
+        "pt": "Eu me curvo diante de Shri Radha Rani, filha de Vrishabhanu e personificação do amor divino.",
+        "id": "Saya bersujud kepada Shri Radha Rani, putri Vrishabhanu dan perwujudan cinta ilahi.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระศรีราธาราณี พระธิดาแห่งพระเจ้าวฤษภานุ ผู้ทรงเป็นอวตารแห่งความรักอันบริสุทธิ์"
       },
       "keywords": {
         "hi": [
@@ -47,6 +137,132 @@
           "kishen",
           "krsna",
           "radhe krishan"
+        ],
+        "sa": [
+          "राधा",
+          "राधे",
+          "राधारानी",
+          "किशोरी",
+          "कृष्णः"
+        ],
+        "pa": [
+          "ਰਾਧਾ",
+          "ਰਾਧੇ",
+          "ਰਾਧਾ ਰਾਣੀ",
+          "ਕਿਸ਼ੋਰੀ",
+          "ਕ੍ਰਿਸ਼ਨ"
+        ],
+        "gu": [
+          "રાધા",
+          "રાધે",
+          "રાધારાણી",
+          "કિશોરી",
+          "કૃષ્ણ"
+        ],
+        "mr": [
+          "राधा",
+          "राधे",
+          "राधाराणी",
+          "किशोरी",
+          "कृष्ण"
+        ],
+        "bn": [
+          "রাধা",
+          "রাধে",
+          "রাধারানী",
+          "কিশোরী",
+          "কৃষ্ণ"
+        ],
+        "as": [
+          "ৰাধা",
+          "ৰাধে",
+          "ৰাধাৰাণী",
+          "কিশোৰী",
+          "কৃষ্ণ"
+        ],
+        "ta": [
+          "ராதா",
+          "ராதே",
+          "ராதா ராணி",
+          "கிஷோரி",
+          "கிருஷ்ணர்"
+        ],
+        "te": [
+          "రాధా",
+          "రాధే",
+          "రాధారాణి",
+          "కిశోరి",
+          "కృష్ణ"
+        ],
+        "kn": [
+          "ರಾಧಾ",
+          "ರಾಧೇ",
+          "ರಾಧಾರಾಣಿ",
+          "ಕಿಶೋರಿ",
+          "ಕೃಷ್ಣ"
+        ],
+        "ml": [
+          "രാധ",
+          "രാധേ",
+          "രാധാറാണി",
+          "കിശോരി",
+          "കൃഷ്ണൻ"
+        ],
+        "or": [
+          "ରାଧା",
+          "ରାଧେ",
+          "ରାଧାରାଣୀ",
+          "କିଶୋରୀ",
+          "କୃଷ୍ଣ"
+        ],
+        "ne": [
+          "राधा",
+          "राधे",
+          "राधारानी",
+          "किशोरी",
+          "कृष्ण"
+        ],
+        "fr": [
+          "radha",
+          "radhe",
+          "radharani",
+          "kishori",
+          "krishna"
+        ],
+        "de": [
+          "radha",
+          "radhe",
+          "radharani",
+          "kishori",
+          "krishna"
+        ],
+        "es": [
+          "radha",
+          "radhe",
+          "radharani",
+          "kishori",
+          "krishna"
+        ],
+        "pt": [
+          "radha",
+          "radhe",
+          "radharani",
+          "kishori",
+          "krishna"
+        ],
+        "id": [
+          "radha",
+          "radhe",
+          "radharani",
+          "kishori",
+          "krishna"
+        ],
+        "th": [
+          "พระแม่ราธา",
+          "ราเธ",
+          "ราธาราณี",
+          "กิโศรี",
+          "พระกฤษณะ"
         ]
       },
       "audio": ""

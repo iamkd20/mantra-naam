@@ -4,26 +4,116 @@
   "category": "vitthal",
   "title": {
     "hi": "ॐ विठ्ठलाय नमः",
-    "en": "Om Vitthalaya Namah"
+    "en": "Om Vitthalaya Namah",
+    "sa": "ॐ विठ्ठलाय नमः",
+    "pa": "ਓਮ ਵਿਠਲਾਯ ਨਮਹ",
+    "gu": "ૐ વિઠ્ઠલાય નમઃ",
+    "mr": "ॐ विठ्ठलाय नमः",
+    "bn": "ওঁ বিঠ্ঠলায় নমঃ",
+    "as": "ওঁ বিঠ্ঠলায় নমঃ",
+    "ta": "ஓம் விட்டலாய நமஃ",
+    "te": "ఓం విఠ్ఠలాయ నమః",
+    "kn": "ಓಂ ವಿಠ್ಠಲಾಯ ನಮಃ",
+    "ml": "ഓം വിഠ്ഠലായ നമഃ",
+    "or": "ଓଁ ବିଠ୍ଠଲାୟ ନମଃ",
+    "ne": "ॐ विठ्ठलाय नमः",
+    "fr": "Om Vitthalaya Namah",
+    "de": "Om Vitthalaya Namah",
+    "es": "Om Vitthalaya Namah",
+    "pt": "Om Vitthalaya Namah",
+    "id": "Om Vitthalaya Namah",
+    "th": "โอม วิฏฐลายะ นะมะห์"
   },
   "mantras": [
     {
       "id": "om_vitthalaya_namah",
       "title": {
         "hi": "ॐ विठ्ठलाय नमः",
-        "en": "Om Vitthalaya Namah"
+        "en": "Om Vitthalaya Namah",
+        "sa": "ॐ विठ्ठलाय नमः",
+        "pa": "ਓਮ ਵਿਠਲਾਯ ਨਮਹ",
+        "gu": "ૐ વિઠ્ઠલાય નમઃ",
+        "mr": "ॐ विठ्ठलाय नमः",
+        "bn": "ওঁ বিঠ্ঠলায় নমঃ",
+        "as": "ওঁ বিঠ্ঠলায় নমঃ",
+        "ta": "ஓம் விட்டலாய நமஃ",
+        "te": "ఓం విఠ్ఠలాయ నమః",
+        "kn": "ಓಂ ವಿಠ್ಠಲಾಯ ನಮಃ",
+        "ml": "ഓം വിഠ്ഠലായ നമഃ",
+        "or": "ଓଁ ବିଠ୍ଠଲାୟ ନମଃ",
+        "ne": "ॐ विठ्ठलाय नमः",
+        "fr": "Om Vitthalaya Namah",
+        "de": "Om Vitthalaya Namah",
+        "es": "Om Vitthalaya Namah",
+        "pt": "Om Vitthalaya Namah",
+        "id": "Om Vitthalaya Namah",
+        "th": "โอม วิฏฐลายะ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ विठ्ठलाय नमः ॥",
-        "en": "Om Vitthalaya Namah."
+        "en": "Om Vitthalaya Namah.",
+        "sa": "ॐ विठ्ठलाय नमः ॥",
+        "pa": "ॐ ਵਿਠ੍ਠਲਾਯ ਨਮਹ ॥",
+        "gu": "ૐ વિઠ્ઠલાય નમઃ ॥",
+        "mr": "ॐ विठ्ठलाय नमः ॥",
+        "bn": "ॐ বিঠ্ঠলায নমঃ ॥",
+        "as": "ॐ ৱিঠ্ঠলায নমঃ ॥",
+        "ta": "ஓம் விட்டலாய நமஃ ..",
+        "te": "ఓం విఠ్ఠలాయ నమః ॥",
+        "kn": "ಓಂ ವಿಠ್ಠಲಾಯ ನಮಃ ॥",
+        "ml": "ഓം വിഠ്ഠലായ നമഃ ॥",
+        "or": "ଓଁ ବିଠ୍ଠଲାଯ ନମଃ ॥",
+        "ne": "ॐ विठ्ठलाय नमः ॥",
+        "fr": "Om Vitthalaya Namah.",
+        "de": "Om Vitthalaya Namah.",
+        "es": "Om Vitthalaya Namah.",
+        "pt": "Om Vitthalaya Namah.",
+        "id": "Om Vitthalaya Namah.",
+        "th": "Om Vitthalaya Namah."
       },
       "description": {
         "hi": "भगवान विठ्ठल के प्रति संक्षिप्त नाम-जप।",
-        "en": "A devotional chant associated with Om Vitthalaya Namah, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "en": "A devotional chant associated with Om Vitthalaya Namah, traditionally used for remembrance, reflection, and focused spiritual practice.",
+        "sa": "भगवन्तं विठ्ठलं प्रति संक्षिप्तः नामजपः।",
+        "pa": "ਭਗਵਾਨ ਵਿਠਲ ਪ੍ਰਤੀ ਸੰਖੇਪ ਨਾਮ ਜਾਪ।",
+        "gu": "ભગવાન વિઠ્ઠલ પ્રત્યે સંક્ષિપ્ત નામ-જપ.",
+        "mr": "भगवान विठ्ठलाप्रती संक्षिप्त नामजप.",
+        "bn": "ভগবান বিঠ্ঠলের প্রতি সংক্ষিপ্ত নাম-জপ।",
+        "as": "ভগৱান বিঠ্ঠলৰ প্ৰতি সংক্ষিপ্ত নাম-জপ।",
+        "ta": "பகவான் விட்டலனைப் போற்றும் சுருக்கமான நாம ஜபம்.",
+        "te": "భగవాన్ విఠ్ఠల పట్ల సంక్షిప్త నామ జపం.",
+        "kn": "ಭಗವಾನ್ ವಿಠ್ಠಲನಿಗೆ ಸಮರ್ಪಿತವಾದ ಸಂಕ್ಷಿಪ್ತ ನಾಮಜಪ.",
+        "ml": "ഭഗവാൻ വിഠ്ഠലനോടുള്ള സംക്ഷിപ്ത നാമജപം.",
+        "or": "ଭଗବାନ ବିଠ୍ଠଲଙ୍କ ପ୍ରତି ସଂକ୍ଷିପ୍ତ ନାମଜପ।",
+        "ne": "भगवान् विठ्ठलप्रतिको संक्षिप्त नाम-जप।",
+        "fr": "Un chant dévotionnel court dédié au Seigneur Vitthal, récité pour le recueillement et la pratique spirituelle.",
+        "de": "Ein kurzer Andachtsgesang an Gott Vitthal zur inneren Sammlung, Besinnung und spirituellen Praxis.",
+        "es": "Un canto devocional breve dedicado al Señor Vitthal, utilizado para el recuerdo, la reflexión y la práctica espiritual.",
+        "pt": "Um canto devocional breve dedicado ao Senhor Vitthal, usado para lembrança, reflexão e prática espiritual.",
+        "id": "Zikir nama singkat yang ditujukan kepada Dewa Vitthal untuk perenungan dan latihan spiritual yang khusyuk.",
+        "th": "บทสวดนามอันสั้นกระชับแด่พระวิฏฐละ ใช้สวดเพื่อการระลึกถึง การเจริญสติ และการปฏิบัติธรรม"
       },
       "meaning": {
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
+        "sa": "अयं जपः आराध्यं देवं आध्यात्मिकपरम्परां च प्रति श्रद्धां स्मरणम् आध्यात्मिकप्रेरणां च व्यञ्जयति।",
+        "pa": "ਇਹ ਜਾਪ ਸਤਿਕਾਰਯੋਗ ਦੇਵਤੇ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਣਾ ਦੀ ਭਾਵਨਾ ਨੂੰ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જપ આરાધ્ય દેવ અથવા આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप आराध्य देव किंवा आध्यात्मिक परंपरेबद्दलची श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ আরাধ্য দেবতা বা আধ্যাত্মিক ঐতিহ্যের প্রতি শ্রদ্ধা, স্মরণ এবং আধ্যাত্মিক প্রেরণার ভাব প্রকাশ করে।",
+        "as": "এই জপে আৰাধ্য দেৱতা বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱ প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம் வழிபடப்படும் தெய்வம் அல்லது ஆன்மீக மரபின் மீது உள்ள பக்தி, நினைவு மற்றும் ஆன்மீக உத்வேகத்தை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణను వ్యక్తపరుస్తుంది.",
+        "kn": "ಈ ಜಪವು ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಬಗೆಗಿನ ಶ್ರದ್ಧೆ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ആരാധ്യദേവനോടോ ആത്മീയ പാരമ്പര്യത്തോടോ ഉള്ള ഭക്തിയും സ്മരണയും ആത്മീയ പ്രചോദനവും പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ଆରାଧ୍ୟ ଦେବତା କିମ୍ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप आराध्य देव वा आध्यात्मिक परम्पराप्रतिको श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime la révérence, le souvenir et l'intention dévotionnelle de recevoir l'inspiration spirituelle de la divinité.",
+        "de": "Dieser Gesang drückt Verehrung, Andacht und das Streben nach spiritueller Inspiration durch die göttliche Tradition aus.",
+        "es": "Este canto expresa reverencia, recuerdo y la intención devocional de buscar inspiración espiritual a través de la deidad.",
+        "pt": "Este canto expressa reverência, lembrança e a intenção devocional de buscar inspiração espiritual por meio da divindade.",
+        "id": "Doa ini mengungkapkan rasa hormat, ingatan suci, dan niat tulus untuk memohon inspirasi spiritual dari Dewa yang dipuja.",
+        "th": "บทสวดนี้แสดงถึงความเคารพศรัทธา การระลึกถึง และความตั้งใจอันบริสุทธิ์ในการขอรับแรงบันดาลใจทางจิตวิญญาณ"
       },
       "keywords": {
         "hi": [
@@ -46,6 +136,131 @@
           "mntra",
           "mantr",
           "matra"
+        ],
+        "sa": [
+          "ॐ विठ्ठलाय नमः",
+          "विठ्ठलः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः"
+        ],
+        "pa": [
+          "ਓਮ ਵਿਠਲਾਯ ਨਮਹ",
+          "ਵਿਠਲ",
+          "ਜਾਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ"
+        ],
+        "gu": [
+          "ૐ વિઠ્ઠલાય નમઃ",
+          "વિઠ્ઠલ",
+          "જપ",
+          "ધ્યાન",
+          "ભક્તિ"
+        ],
+        "mr": [
+          "ॐ विठ्ठलाय नमः",
+          "विठ्ठल",
+          "जप",
+          "ध्यान",
+          "भक्ती"
+        ],
+        "bn": [
+          "ওঁ বিঠ্ঠলায় নমঃ",
+          "বিঠ্ঠল",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "as": [
+          "ওঁ বিঠ্ঠলায় নমঃ",
+          "বিঠ্ঠল",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "ta": [
+          "ஓம் விட்டலாய நமஃ",
+          "விட்டலன்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி"
+        ],
+        "te": [
+          "ఓం విఠ్ఠలాయ నమః",
+          "విఠ్ఠల",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి"
+        ],
+        "kn": [
+          "ಓಂ ವಿಠ್ಠಲಾಯ ನಮಃ",
+          "ವಿಠ್ಠಲ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ"
+        ],
+        "ml": [
+          "ഓം വിഠ്ഠലായ നമഃ",
+          "വിഠ്ഠലൻ",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി"
+        ],
+        "or": [
+          "ଓଁ ବିଠ୍ଠଲାୟ ନମଃ",
+          "ବିଠ୍ଠଲ",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି"
+        ],
+        "ne": [
+          "ॐ विठ्ठलाय नमः",
+          "विठ्ठल",
+          "जप",
+          "ध्यान",
+          "भक्ति"
+        ],
+        "fr": [
+          "om vitthalaya namah",
+          "vitthal",
+          "japa",
+          "méditation",
+          "dévotion"
+        ],
+        "de": [
+          "om vitthalaya namah",
+          "vitthal",
+          "japa",
+          "meditation",
+          "hingabe"
+        ],
+        "es": [
+          "om vitthalaya namah",
+          "vitthal",
+          "japa",
+          "meditación",
+          "devoción"
+        ],
+        "pt": [
+          "om vitthalaya namah",
+          "vitthal",
+          "japa",
+          "meditação",
+          "devoção"
+        ],
+        "id": [
+          "om vitthalaya namah",
+          "vitthal",
+          "japa",
+          "meditasi",
+          "bakti"
+        ],
+        "th": [
+          "โอม วิฏฐลายะ นะมะห์",
+          "พระวิฏฐละ",
+          "สมาธิ",
+          "บทสวดมนต์"
         ]
       },
       "audio": "om_vitthalaya_namah.mp3"

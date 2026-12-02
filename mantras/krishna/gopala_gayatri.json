@@ -4,26 +4,116 @@
   "category": "krishna",
   "title": {
     "hi": "गोपाल गायत्री",
-    "en": "Gopala Gayatri"
+    "en": "Gopala Gayatri",
+    "sa": "गोपालगायत्री",
+    "pa": "ਗੋਪਾਲ ਗਾਇਤ੍ਰੀ",
+    "gu": "ગોપાલ ગાયત્રી",
+    "mr": "गोपाळ गायत्री",
+    "bn": "গোপাল গায়ত্রী",
+    "as": "গোপাল গায়ত্ৰী",
+    "ta": "கோபால காயத்ரி",
+    "te": "గోపాల గాయత్రి",
+    "kn": "ಗೋಪಾಲ ಗಾಯತ್ರಿ",
+    "ml": "ഗോപാല ഗായത്രി",
+    "or": "ଗୋପାଳ ଗାୟତ୍ରୀ",
+    "ne": "गोपाल गायत्री",
+    "fr": "Gayatri de Gopala",
+    "de": "Gopala-Gayatri",
+    "es": "Gayatri de Gopala",
+    "pt": "Gayatri de Gopala",
+    "id": "Gayatri Gopala",
+    "th": "คายตรีพระโคบาล"
   },
   "mantras": [
     {
       "id": "gopala_gayatri",
       "title": {
         "hi": "गोपाल गायत्री",
-        "en": "Gopala Gayatri"
+        "en": "Gopala Gayatri",
+        "sa": "गोपालगायत्री",
+        "pa": "ਗੋਪਾਲ ਗਾਇਤ੍ਰੀ",
+        "gu": "ગોપાલ ગાયત્રી",
+        "mr": "गोपाळ गायत्री",
+        "bn": "গোপাল গায়ত্রী",
+        "as": "গোপাল গায়ত্ৰী",
+        "ta": "கோபால காயத்ரி",
+        "te": "గోపాల గాయత్రి",
+        "kn": "ಗೋಪಾಲ ಗಾಯತ್ರಿ",
+        "ml": "ഗോപാല ഗായത്രി",
+        "or": "ଗୋପାଳ ଗାୟତ୍ରୀ",
+        "ne": "गोपाल गायत्री",
+        "fr": "Gayatri de Gopala",
+        "de": "Gopala-Gayatri",
+        "es": "Gayatri de Gopala",
+        "pt": "Gayatri de Gopala",
+        "id": "Gayatri Gopala",
+        "th": "คายตรีพระโคบาล"
       },
       "mantra": {
         "hi": "ॐ कृष्णाय विद्महे दामोदराय धीमहि। तन्नो गोपालः प्रचोदयात्॥",
-        "en": "Om Kṛṣṇāya Vidmahe Dāmodarāya Dhīmahi Tanno Gopālaḥ Pracodayāt"
+        "en": "Om Kṛṣṇāya Vidmahe Dāmodarāya Dhīmahi Tanno Gopālaḥ Pracodayāt",
+        "sa": "ॐ कृष्णाय विद्महे दामोदराय धीमहि। तन्नो गोपालः प्रचोदयात्॥",
+        "pa": "ॐ ਕ੍ਰਿਸ਼੍ਣਾਯ ਵਿਦ੍ਮਹੇ ਦਾਮੋਦਰਾਯ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਗੋਪਾਲਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ કૃષ્ણાય વિદ્મહે દામોદરાય ધીમહિ। તન્નો ગોપાલઃ પ્રચોદયાત્॥",
+        "mr": "ॐ कृष्णाय विद्महे दामोदराय धीमहि। तन्नो गोपालः प्रचोदयात्॥",
+        "bn": "ॐ কৃষ্ণায বিদ্মহে দামোদরায ধীমহি। তন্নো গোপালঃ প্রচোদযাত্॥",
+        "as": "ॐ কৃষ্ণায ৱিদ্মহে দামোদৰায ধীমহি। তন্নো গোপালঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் க்ரிஷ்ணாய வித்மஹே தாமோதராய தீமஹி. தந்நோ கோபாலஃ ப்ரசோதயாத்..",
+        "te": "ఓం కృష్ణాయ విద్మహే దామోదరాయ ధీమహి। తన్నో గోపాలః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಕೃಷ್ಣಾಯ ವಿದ್ಮಹೇ ದಾಮೋದರಾಯ ಧೀಮಹಿ। ತನ್ನೋ ಗೋಪಾಲಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം കൃഷ്ണായ വിദ്മഹേ ദാമോദരായ ധീമഹി। തന്നോ ഗോപാലഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ କୃଷ୍ଣାଯ ବିଦ୍ମହେ ଦାମୋଦରାଯ ଧୀମହି। ତନ୍ନୋ ଗୋପାଲଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ कृष्णाय विद्महे दामोदराय धीमहि। तन्नो गोपालः प्रचोदयात्॥",
+        "fr": "Om Kṛṣṇāya Vidmahe Dāmodarāya Dhīmahi Tanno Gopālaḥ Pracodayāt",
+        "de": "Om Kṛṣṇāya Vidmahe Dāmodarāya Dhīmahi Tanno Gopālaḥ Pracodayāt",
+        "es": "Om Kṛṣṇāya Vidmahe Dāmodarāya Dhīmahi Tanno Gopālaḥ Pracodayāt",
+        "pt": "Om Kṛṣṇāya Vidmahe Dāmodarāya Dhīmahi Tanno Gopālaḥ Pracodayāt",
+        "id": "Om Kṛṣṇāya Vidmahe Dāmodarāya Dhīmahi Tanno Gopālaḥ Pracodayāt",
+        "th": "Om Kṛṣṇāya Vidmahe Dāmodarāya Dhīmahi Tanno Gopālaḥ Pracodayāt"
       },
       "description": {
         "hi": "भगवान गोपाल श्रीकृष्ण की कृपा एवं वात्सल्य भाव की प्राप्ति हेतु गायत्री मंत्र।",
-        "en": "A Gayatri mantra dedicated to Lord Gopala Krishna for divine grace and loving devotion."
+        "en": "A Gayatri mantra dedicated to Lord Gopala Krishna for divine grace and loving devotion.",
+        "sa": "भगवतः गोपालश्रीकृष्णस्य कृपां वात्सल्यभावं च प्राप्तुं गायत्रीमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਗੋਪਾਲ ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਦੀ ਕਿਰਪਾ ਅਤੇ ਵਾਤਸੱਲਯ ਭਾਵ ਦੀ ਪ੍ਰਾਪਤੀ ਲਈ ਗਾਇਤ੍ਰੀ ਮੰਤਰ।",
+        "gu": "ભગવાન ગોપાલ શ્રીકૃષ્ણની કૃપા અને વાત્સલ્ય ભાવની પ્રાપ્તિ માટે ગાયત્રી મંત્ર.",
+        "mr": "भगवान गोपाळ श्रीकृष्णांची कृपा आणि वात्सल्य भाव प्राप्त करण्यासाठी गायत्री मंत्र.",
+        "bn": "ভগবান গোপাল শ্রীকৃষ্ণের কৃপা ও বাৎসল্য ভাব লাভের জন্য গায়ত্রী মন্ত্র।",
+        "as": "ভগৱান গোপাল শ্ৰীকৃষ্ণৰ কৃপা আৰু বাৎসল্য ভাৱ লাভৰ বাবে গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "தெய்வீக அருளையும் அன்பான பக்தியையும் பெற பகவான் கோபால கிருஷ்ணருக்கு அர்ப்பணிக்கப்பட்ட காயத்ரி மந்திரம்.",
+        "te": "దివ్య కృప మరియు వాత్సల్య భక్తి కోసం భగవాన్ గోపాల కృష్ణునికి అంకితమైన గాయత్రీ మంత్రం.",
+        "kn": "ದಿವ್ಯ ಕೃಪೆ ಮತ್ತು ಪ್ರೀತಿಯ ಭಕ್ತಿಗಾಗಿ ಭಗವಾನ್ ಗೋಪಾಲ ಕೃಷ್ಣನಿಗೆ ಸಮರ್ಪಿತವಾದ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "ദിവ്യാനുഗ്രഹത്തിനും വാത്സല്യഭക്തിക്കുമായി ഭഗവാൻ ഗോപാല കൃഷ്ണന് സമർപ്പിച്ച ഗായത്രി മന്ത്രം.",
+        "or": "ଭଗବାନ ଗୋପାଳ ଶ୍ରୀକୃଷ୍ଣଙ୍କ କୃପା ଓ ବାତ୍ସଲ୍ୟ ଭାବ ପ୍ରାପ୍ତି ପାଇଁ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "भगवान् गोपाल श्रीकृष्णको कृपा र वात्सल्य भाव प्राप्तिका लागि गायत्री मन्त्र।",
+        "fr": "Un mantra Gayatri dédié au Seigneur Gopala Krishna pour obtenir Sa grâce divine et une dévotion aimante.",
+        "de": "Ein Gayatri-Mantra für den Herrn Gopala Krishna um göttliche Gnade und liebevolle Hingabe.",
+        "es": "Un mantra Gayatri dedicado al Señor Gopala Krishna para alcanzar la gracia divina y la devoción amorosa.",
+        "pt": "Um mantra Gayatri dedicado ao Senhor Gopala Krishna pela graça divina e devoção amorosa.",
+        "id": "Mantra Gayatri yang dipersembahkan kepada Dewa Gopala Krishna untuk memohon anugerah ilahi dan bakti penuh kasih.",
+        "th": "มนต์คายตรีที่อุทิศแด่พระโคบาลกฤษณะ เพื่อขอพระเมตตาและความภักดีอันเปี่ยมรัก"
       },
       "meaning": {
         "hi": "हम भगवान गोपाल का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon Lord Gopala. May He inspire and illuminate our intellect."
+        "en": "We meditate upon Lord Gopala. May He inspire and illuminate our intellect.",
+        "sa": "वयं भगवन्तं गोपालं धीमहि। सः अस्माकं बुद्धिं प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਭਗਵਾਨ ਗੋਪਾਲ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰੇਰਿਤ ਅਤੇ ਪ੍ਰਕਾਸ਼ਮਾਨ ਕਰਨ।",
+        "gu": "અમે ભગવાન ગોપાલનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત અને પ્રકાશિત કરે.",
+        "mr": "आम्ही भगवान गोपाळांचे ध्यान करतो. ते आमच्या बुद्धीला प्रेरित आणि प्रकाशित करोत.",
+        "bn": "আমরা ভগবান গোপালের ধ্যান করি। তিনি আমাদের বুদ্ধিকে অনুপ্রাণিত ও আলোকিত করুন।",
+        "as": "আমি ভগৱান গোপালৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক অনুপ্ৰাণিত আৰু আলোকিত কৰক।",
+        "ta": "நாம் பகவான் கோபாலரைத் தியானிக்கிறோம். அவர் நம் அறிவைத் தூண்டி ஒளிரச் செய்வாராக.",
+        "te": "మేము భగవాన్ గోపాలుని ధ్యానిస్తున్నాము. ఆయన మా బుద్ధిని ప్రేరేపించి ప్రకాశింపజేయుగాక.",
+        "kn": "ನಾವು ಭಗವಾನ್ ಗೋಪಾಲನನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಅವರು ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಪ್ರೇರೇಪಿಸಿ ಬೆಳಗಲಿ.",
+        "ml": "നാം ഭഗവാൻ ഗോപാലനെ ധ്യാനിക്കുന്നു. അവിടുന്ന് നമ്മുടെ ബുദ്ധിയെ പ്രചോദിപ്പിക്കുകയും പ്രകാശിപ്പിക്കുകയും ചെയ്യട്ടെ.",
+        "or": "ଆମେ ଭଗବାନ ଗୋପାଳଙ୍କୁ ଧ୍ଯାନ କରୁଛୁ। ସେ ଆମ ବୁଦ୍ଧିକୁ ପ୍ରେରିତ ଓ ଆଲୋକିତ କରନ୍ତୁ।",
+        "ne": "हामी भगवान् गोपालको ध्यान गर्दछौँ। उहाँले हाम्रो बुद्धिलाई प्रेरित र प्रकाशित गरून्।",
+        "fr": "Nous méditons sur le Seigneur Gopala. Puisse-t-Il inspirer et illuminer notre intellect.",
+        "de": "Wir meditieren über den Herrn Gopala. Möge Er unseren Verstand inspirieren und erleuchten.",
+        "es": "Meditamos en el Señor Gopala. Que Él inspire e ilumine nuestro intelecto.",
+        "pt": "Meditamos no Senhor Gopala. Que Ele inspire e ilumine nosso intelecto.",
+        "id": "Kami bermeditasi kepada Dewa Gopala. Semoga Beliau mengilhami dan menerangi akal budi kami.",
+        "th": "เราทั้งหลายต่างทำสมาธิรำลึกถึงพระโคบาล ขอพระองค์ทรงดลบันดาลและส่องสว่างปัญญาแก่เรา"
       },
       "keywords": {
         "hi": [
@@ -39,6 +129,114 @@
           "gopala gayatri",
           "damodara",
           "gopala"
+        ],
+        "sa": [
+          "गोपालगायत्री",
+          "दामोदरः",
+          "गोपालः",
+          "कृष्णः"
+        ],
+        "pa": [
+          "ਗੋਪਾਲ ਗਾਇਤ੍ਰੀ",
+          "ਦਾਮੋਦਰ",
+          "ਗੋਪਾਲ",
+          "ਕ੍ਰਿਸ਼ਨ"
+        ],
+        "gu": [
+          "ગોપાલ ગાયત્રી",
+          "દામોદર",
+          "ગોપાલ",
+          "કૃષ્ણ"
+        ],
+        "mr": [
+          "गोपाळ गायत्री",
+          "दामोदर",
+          "गोपाळ",
+          "कृष्ण"
+        ],
+        "bn": [
+          "গোপাল গায়ত্রী",
+          "দামোদর",
+          "গোপাল",
+          "কৃষ্ণ"
+        ],
+        "as": [
+          "গোপাল গায়ত্ৰী",
+          "দামোদৰ",
+          "গোপাল",
+          "কৃষ্ণ"
+        ],
+        "ta": [
+          "கோபால காயத்ரி",
+          "தாமோதரர்",
+          "கோபாலர்",
+          "கிருஷ்ணர்"
+        ],
+        "te": [
+          "గోపాల గాయత్రి",
+          "దామోదర",
+          "గోపాల",
+          "కృష్ణ"
+        ],
+        "kn": [
+          "ಗೋಪಾಲ ಗಾಯತ್ರಿ",
+          "ದಾಮೋದರ",
+          "ಗೋಪಾಲ",
+          "ಕೃಷ್ಣ"
+        ],
+        "ml": [
+          "ഗോപാല ഗായത്രി",
+          "ദാമോദരൻ",
+          "ഗോപാലൻ",
+          "കൃഷ്ണൻ"
+        ],
+        "or": [
+          "ଗୋପାଳ ଗାୟତ୍ରୀ",
+          "ଦାମୋଦର",
+          "ଗୋପାଳ",
+          "କୃଷ୍ଣ"
+        ],
+        "ne": [
+          "गोपाल गायत्री",
+          "दामोदर",
+          "गोपाल",
+          "कृष्ण"
+        ],
+        "fr": [
+          "gopala gayatri",
+          "damodara",
+          "gopala",
+          "krishna"
+        ],
+        "de": [
+          "gopala gayatri",
+          "damodara",
+          "gopala",
+          "krishna"
+        ],
+        "es": [
+          "gopala gayatri",
+          "damodara",
+          "gopala",
+          "krishna"
+        ],
+        "pt": [
+          "gopala gayatri",
+          "damodara",
+          "gopala",
+          "krishna"
+        ],
+        "id": [
+          "gopala gayatri",
+          "damodara",
+          "gopala",
+          "krishna"
+        ],
+        "th": [
+          "คายตรีพระโคบาล",
+          "ทาโมทระ",
+          "พระโคบาล",
+          "พระกฤษณะ"
         ]
       },
       "audio": ""

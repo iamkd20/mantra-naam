@@ -4,26 +4,116 @@
   "category": "santoshi_mata",
   "title": {
     "hi": "ॐ श्री संतोषी मातायै नमः",
-    "en": "Om Shri Santoshi Matayai Namah"
+    "en": "Om Shri Santoshi Matayai Namah",
+    "sa": "ॐ श्री संतोषी मातायै नमः",
+    "pa": "ਓਮ ਸ੍ਰੀ ਸੰਤੋਸ਼ੀ ਮਾਤਾਯੈ ਨਮਹ",
+    "gu": "ૐ શ્રી સંતોષી માતાયૈ નમઃ",
+    "mr": "ॐ श्री संतोषी मातायै नमः",
+    "bn": "ওঁ শ্রী সন্তোষী মাতায়ৈ নমঃ",
+    "as": "ওঁ শ্ৰী সন্তোষী মাতায়ৈ নমঃ",
+    "ta": "ஓம் ஸ்ரீ சந்தோஷி மாதாயை நமஹ",
+    "te": "ఓం శ్రీ సంతోషి మాతాయై నమః",
+    "kn": "ಓಂ ಶ್ರೀ ಸಂತೋಷಿ ಮಾತಾಯೈ ನಮಃ",
+    "ml": "ഓം ശ്രീ സന്തോഷി മാതായൈ നമഃ",
+    "or": "ଓଁ ଶ୍ରୀ ସନ୍ତୋଷୀ ମାତାୟୈ ନମଃ",
+    "ne": "ॐ श्री सन्तोषी मातायै नमः",
+    "fr": "Om Shri Santoshi Matayai Namah",
+    "de": "Om Shri Santoshi Matayai Namah",
+    "es": "Om Shri Santoshi Matayai Namah",
+    "pt": "Om Shri Santoshi Matayai Namah",
+    "id": "Om Shri Santoshi Matayai Namah",
+    "th": "โอม ศรี สันโตษี มาตาไย นะมะห์"
   },
   "mantras": [
     {
       "id": "om_shri_santoshi_matayai",
       "title": {
         "hi": "ॐ श्री संतोषी मातायै नमः",
-        "en": "Om Shri Santoshi Matayai Namah"
+        "en": "Om Shri Santoshi Matayai Namah",
+        "sa": "ॐ श्री संतोषी मातायै नमः",
+        "pa": "ਓਮ ਸ੍ਰੀ ਸੰਤੋਸ਼ੀ ਮਾਤਾਯੈ ਨਮਹ",
+        "gu": "ૐ શ્રી સંતોષી માતાયૈ નમઃ",
+        "mr": "ॐ श्री संतोषी मातायै नमः",
+        "bn": "ওঁ শ্রী সন্তোষী মাতায়ৈ নমঃ",
+        "as": "ওঁ শ্ৰী সন্তোষী মাতায়ৈ নমঃ",
+        "ta": "ஓம் ஸ்ரீ சந்தோஷி மாதாயை நமஹ",
+        "te": "ఓం శ్రీ సంతోషి మాతాయై నమః",
+        "kn": "ಓಂ ಶ್ರೀ ಸಂತೋಷಿ ಮಾತಾಯೈ ನಮಃ",
+        "ml": "ഓം ശ്രീ സന്തോഷി മാതായൈ നമഃ",
+        "or": "ଓଁ ଶ୍ରୀ ସନ୍ତୋଷୀ ମାତାୟୈ ନମଃ",
+        "ne": "ॐ श्री सन्तोषी मातायै नमः",
+        "fr": "Om Shri Santoshi Matayai Namah",
+        "de": "Om Shri Santoshi Matayai Namah",
+        "es": "Om Shri Santoshi Matayai Namah",
+        "pt": "Om Shri Santoshi Matayai Namah",
+        "id": "Om Shri Santoshi Matayai Namah",
+        "th": "โอม ศรี สันโตษี มาตาไย นะมะห์"
       },
       "mantra": {
         "hi": "ॐ श्री संतोषी मातायै नमः॥",
-        "en": "Om Shri Santoshi Matayai Namah"
+        "en": "Om Shri Santoshi Matayai Namah",
+        "sa": "ॐ श्री संतोषी मातायै नमः॥",
+        "pa": "ॐ ਸ਼੍ਰੀ ਸਂਤੋਸ਼ੀ ਮਾਤਾਯੈ ਨਮਹ॥",
+        "gu": "ૐ શ્રી સંતોષી માતાયૈ નમઃ॥",
+        "mr": "ॐ श्री संतोषी मातायै नमः॥",
+        "bn": "ॐ শ্রী সংতোষী মাতাযৈ নমঃ॥",
+        "as": "ॐ শ্ৰী সংতোষী মাতাযৈ নমঃ॥",
+        "ta": "ஓம் ஶ்ரீ ஸம்தோஷீ மாதாயை நமஃ..",
+        "te": "ఓం శ్రీ సంతోషీ మాతాయై నమః॥",
+        "kn": "ಓಂ ಶ್ರೀ ಸಂತೋಷೀ ಮಾತಾಯೈ ನಮಃ॥",
+        "ml": "ഓം ശ്രീ സംതോഷീ മാതായൈ നമഃ॥",
+        "or": "ଓଁ ଶ୍ରୀ ସଂତୋଷୀ ମାତାଯୈ ନମଃ॥",
+        "ne": "ॐ श्री संतोषी मातायै नमः॥",
+        "fr": "Om Shri Santoshi Matayai Namah",
+        "de": "Om Shri Santoshi Matayai Namah",
+        "es": "Om Shri Santoshi Matayai Namah",
+        "pt": "Om Shri Santoshi Matayai Namah",
+        "id": "Om Shri Santoshi Matayai Namah",
+        "th": "Om Shri Santoshi Matayai Namah"
       },
       "description": {
         "hi": "संतोषी माता का मूल ध्यान मंत्र।",
-        "en": "The core meditation mantra of Santoshi Mata."
+        "en": "The core meditation mantra of Santoshi Mata.",
+        "sa": "संतोषीमातुः मूलध्यानमन्त्रः।",
+        "pa": "ਸੰਤੋਸ਼ੀ ਮਾਤਾ ਦਾ ਮੂਲ ਧਿਆਨ ਮੰਤਰ।",
+        "gu": "સંતોષી માતાનો મૂળ ધ્યાન મંત્ર.",
+        "mr": "संतोषी मातेचा मूळ ध्यान मंत्र.",
+        "bn": "সন্তোষী মাতার মূল ধ্যান মন্ত্র।",
+        "as": "সন্তোষী মাতাৰ মূল ধ্যান মন্ত্ৰ।",
+        "ta": "சந்தோஷி மாதாவின் மூல தியான மந்திரம்.",
+        "te": "సంతోషి మాత యొక్క మూల ధ్యాన మంత్రం.",
+        "kn": "ಸಂತೋಷಿ ಮಾತೆಯ ಮೂಲ ಧ್ಯಾನ ಮಂತ್ರ.",
+        "ml": "സന്തോഷി മാതാവിന്റെ മൂല ധ്യാന മന്ത്രം.",
+        "or": "ସନ୍ତୋଷୀ ମାତାଙ୍କର ମୂଳ ଧ୍ୟାନ ମନ୍ତ୍ର।",
+        "ne": "सन्तोषी माताको मूल ध्यान मन्त्र।",
+        "fr": "Le mantra fondamental de méditation dédié à Santoshi Mata.",
+        "de": "Das grundlegende Meditationsmantra für Santoshi Mata.",
+        "es": "El mantra central de meditación de Santoshi Mata.",
+        "pt": "O mantra central de meditação de Santoshi Mata.",
+        "id": "Mantra meditasi inti untuk Dewi Santoshi Mata.",
+        "th": "มนต์สมาธิหลักแห่งพระแม่สันโตษี"
       },
       "meaning": {
         "hi": "मैं श्री संतोषी माता को प्रणाम करता हूँ।",
-        "en": "I bow to Shri Santoshi Mata."
+        "en": "I bow to Shri Santoshi Mata.",
+        "sa": "अहं श्रीसंतोषीमात्रे प्रणमामि।",
+        "pa": "ਮੈਂ ਸ੍ਰੀ ਸੰਤੋਸ਼ੀ ਮਾਤਾ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું શ્રી સંતોષી માતાને પ્રણામ કરું છું.",
+        "mr": "मी श्री संतोषी मातेला वंदन करतो.",
+        "bn": "আমি শ্রী সন্তোষী মাতাকে প্রণাম করি।",
+        "as": "মই শ্ৰী সন্তোষী মাতাক প্ৰণাম জনাওঁ।",
+        "ta": "ஸ்ரீ சந்தோஷி மாதாவை நான் வணங்குகிறேன்.",
+        "te": "నేను శ్రీ సంతోషి మాతకు నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಶ್ರೀ ಸಂತೋಷಿ ಮಾತೆಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ശ്രീ സന്തോഷി മാതാവിനെ വന്ദിക്കുന്നു.",
+        "or": "ମୁଁ ଶ୍ରୀ ସନ୍ତୋଷୀ ମାତାଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म श्री सन्तोषी मातालाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant Shri Santoshi Mata.",
+        "de": "Ich verneige mich vor Shri Santoshi Mata.",
+        "es": "Me inclino ante Shri Santoshi Mata.",
+        "pt": "Eu me curvo diante de Shri Santoshi Mata.",
+        "id": "Saya bersujud kepada Shri Santoshi Mata.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระแม่ศรีสันโตษี"
       },
       "keywords": {
         "hi": [
@@ -34,6 +124,101 @@
           "santoshi",
           "matayai",
           "mata"
+        ],
+        "sa": [
+          "संतोषीमाता",
+          "मातायै",
+          "ध्यानमन्त्रः"
+        ],
+        "pa": [
+          "ਸੰਤੋਸ਼ੀ ਮਾਤਾ",
+          "ਮਾਤਾਯੈ",
+          "ਮੰਤਰ"
+        ],
+        "gu": [
+          "સંતોષી માતા",
+          "માતાયૈ",
+          "મંત્ર"
+        ],
+        "mr": [
+          "संतोषी माता",
+          "मातायै",
+          "मंत्र"
+        ],
+        "bn": [
+          "সন্তোষী মাতা",
+          "মাতায়ৈ",
+          "মন্ত্র"
+        ],
+        "as": [
+          "সন্তোষী মাতা",
+          "মাতায়ৈ",
+          "মন্ত্ৰ"
+        ],
+        "ta": [
+          "சந்தோஷி மாதா",
+          "மாதாயை",
+          "மந்திரம்"
+        ],
+        "te": [
+          "సంతోషి మాత",
+          "మాతాయై",
+          "మంత్రం"
+        ],
+        "kn": [
+          "ಸಂತೋಷಿ ಮಾತಾ",
+          "ಮಾತಾಯೈ",
+          "ಮಂತ್ರ"
+        ],
+        "ml": [
+          "സന്തോഷി മാതാവ്",
+          "മാതായൈ",
+          "മന്ത്രം"
+        ],
+        "or": [
+          "ସନ୍ତୋଷୀ ମାତା",
+          "ମାତାୟୈ",
+          "ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "सन्तोषी माता",
+          "मातायै",
+          "मन्त्र"
+        ],
+        "fr": [
+          "santoshi",
+          "matayai",
+          "santoshi mata",
+          "mantra"
+        ],
+        "de": [
+          "santoshi",
+          "matayai",
+          "santoshi mata",
+          "mantra"
+        ],
+        "es": [
+          "santoshi",
+          "matayai",
+          "santoshi mata",
+          "mantra"
+        ],
+        "pt": [
+          "santoshi",
+          "matayai",
+          "santoshi mata",
+          "mantra"
+        ],
+        "id": [
+          "santoshi",
+          "matayai",
+          "santoshi mata",
+          "mantra"
+        ],
+        "th": [
+          "พระแม่สันโตษี",
+          "มาตาไย",
+          "มนต์"
         ]
       },
       "audio": ""

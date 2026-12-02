@@ -3,29 +3,130 @@
   "id": "buddham_saranam_gacchami",
   "category": "buddha",
   "title": {
+    "en": "Buddham Saranam Gachchhami",
     "hi": "बुद्धं शरणं गच्छामि",
-    "en": "Buddham Saranam Gachchhami"
+    "sa": "बुद्धं शरणं गच्छामि",
+    "pa": "ਬੁੱਧੰ ਸ਼ਰਣੰ ਗੱਛਾਮਿ",
+    "gu": "બુદ્ધં શરણં ગચ્છામિ",
+    "mr": "बुद्धं शरणं गच्छामि",
+    "bn": "বুদ্ধং শরণং গচ্ছামি",
+    "as": "বুদ্ধং শৰণং গচ্ছামি",
+    "ta": "புத்தம் சரணம் கச்சாமி",
+    "te": "బుద్ధం శరణం గచ్ఛామి",
+    "kn": "ಬುದ್ಧಂ ಶರಣಂ ಗಚ್ಛಾಮಿ",
+    "ml": "ബുദ്ധം ശരണം ഗച്ഛാമി",
+    "or": "ବୁଦ୍ଧଂ ଶରଣଂ ଗଚ୍ଛାମି",
+    "ne": "बुद्धं शरणं गच्छामि",
+    "fr": "Buddham Saranam Gachchhami",
+    "de": "Buddham Saranam Gachchhami",
+    "es": "Buddham Saranam Gachchhami",
+    "pt": "Buddham Saranam Gachchhami",
+    "id": "Buddham Saranam Gachchhami",
+    "th": "พุทธัง สะระณัง คัจฉามิ"
   },
   "mantras": [
     {
       "id": "buddham_saranam_gacchami",
       "title": {
+        "en": "Buddham Saranam Gachchhami",
         "hi": "बुद्धं शरणं गच्छामि",
-        "en": "Buddham Saranam Gachchhami"
+        "sa": "बुद्धं शरणं गच्छामि",
+        "pa": "ਬੁੱਧੰ ਸ਼ਰਣੰ ਗੱਛਾਮਿ",
+        "gu": "બુદ્ધં શરણં ગચ્છામિ",
+        "mr": "बुद्धं शरणं गच्छामि",
+        "bn": "বুদ্ধং শরণং গচ্ছামি",
+        "as": "বুদ্ধং শৰণং গচ্ছামি",
+        "ta": "புத்தம் சரணம் கச்சாமி",
+        "te": "బుద్ధం శరణం గచ్ఛామి",
+        "kn": "ಬುದ್ಧಂ ಶರಣಂ ಗಚ್ಛಾಮಿ",
+        "ml": "ബുദ്ധം ശരണം ഗച്ഛാമി",
+        "or": "ବୁଦ୍ଧଂ ଶରଣଂ ଗଚ୍ଛାମି",
+        "ne": "बुद्धं शरणं गच्छामि",
+        "fr": "Buddham Saranam Gachchhami",
+        "de": "Buddham Saranam Gachchhami",
+        "es": "Buddham Saranam Gachchhami",
+        "pt": "Buddham Saranam Gachchhami",
+        "id": "Buddham Saranam Gachchhami",
+        "th": "พุทธัง สะระณัง คัจฉามิ"
       },
       "mantra": {
         "hi": "बुद्धं शरणं गच्छामि॥",
-        "en": "Buddham Saranam Gachchhami."
+        "en": "Buddham Saranam Gachchhami.",
+        "sa": "बुद्धं शरणं गच्छामि॥",
+        "pa": "ਬੁਦ੍ਧਂ ਸ਼ਰਣਂ ਗਚ੍ਛਾਮਿ॥",
+        "gu": "બુદ્ધં શરણં ગચ્છામિ॥",
+        "mr": "बुद्धं शरणं गच्छामि॥",
+        "bn": "বুদ্ধং শরণং গচ্ছামি॥",
+        "as": "বুদ্ধং শৰণং গচ্ছামি॥",
+        "ta": "புத்தம் ஶரணம் கச்சாமி..",
+        "te": "బుద్ధం శరణం గచ్ఛామి॥",
+        "kn": "ಬುದ್ಧಂ ಶರಣಂ ಗಚ್ಛಾಮಿ॥",
+        "ml": "ബുദ്ധം ശരണം ഗച്ഛാമി॥",
+        "or": "ବୁଦ୍ଧଂ ଶରଣଂ ଗଚ୍ଛାମି॥",
+        "ne": "बुद्धं शरणं गच्छामि॥",
+        "fr": "Buddham Saranam Gachchhami.",
+        "de": "Buddham Saranam Gachchhami.",
+        "es": "Buddham Saranam Gachchhami.",
+        "pt": "Buddham Saranam Gachchhami.",
+        "id": "Buddham Saranam Gachchhami.",
+        "th": "Buddham Saranam Gachchhami."
       },
       "description": {
+        "en": "The first of the Three Refuges, expressing the commitment to take refuge in the Buddha, the Awakened One.",
         "hi": "त्रिशरण का प्रथम सूत्र, जिसमें भगवान बुद्ध की शरण ग्रहण करने की भावना व्यक्त की जाती है।",
-        "en": "The first of the Three Refuges, expressing the commitment to take refuge in the Buddha, the Awakened One."
+        "sa": "त्रिशरणस्य प्रथमं सूत्रम्, यस्मिन् भगवतः बुद्धस्य शरणं ग्रहणस्य भावना प्रकाश्यते।",
+        "pa": "ਤ੍ਰਿਸ਼ਰਣ ਦਾ ਪਹਿਲਾ ਸੂਤਰ, ਜਿਸ ਵਿੱਚ ਭਗਵਾਨ ਬੁੱਧ ਦੀ ਸ਼ਰਣ ਲੈਣ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।",
+        "gu": "ત્રિશરણનું પ્રથમ સૂત્ર, જેમાં ભગવાન બુદ્ધનું શરણ ગ્રહણ કરવાની ભાવના વ્યક્ત થાય છે.",
+        "mr": "त्रिशरणाचे पहिले सूत्र, ज्यामध्ये भगवान बुद्धांचा शरण स्वीकारण्याची भावना व्यक्त केली जाते.",
+        "bn": "ত্রিশরণের প্রথম সূত্র, যেখানে ভগবান বুদ্ধের শরণ গ্রহণের ভাবনা প্রকাশ করা হয়।",
+        "as": "ত্ৰিশৰণৰ প্ৰথম সূত্ৰ, য’ত ভগৱান বুদ্ধৰ শৰণ লোৱাৰ ভাৱনা প্ৰকাশ কৰা হয়।",
+        "ta": "மும்மணிகளில் சரணடைவதன் முதல் வாசகம்; ஞானம் பெற்ற புத்த பகவானிடம் சரணடையும் உறுதியை வெளிப்படுத்துகிறது.",
+        "te": "త్రిశరణంలోని మొదటి సూత్రం, ఇందులో జ్ఞానోదయమైన బుద్ధ భగవానుని శరణు వేడే భావం వ్యక్తమవుతుంది.",
+        "kn": "ತ್ರಿಶರಣದ ಮೊದಲ ಸೂತ್ರ, ಇದರಲ್ಲಿ ಜ್ಞಾನೋದಯ ಹೊಂದಿದ ಭಗವಾನ್ ಬುದ್ಧನ ಶರಣು ಪಡೆಯುವ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ത്രിശരണത്തിലെ ഒന്നാമത്തെ സൂത്രം; ബുദ്ധഭഗവാന്റെ ശരണം പ്രാപിക്കാനുള്ള സമർപ്പണഭാവം ഇതിൽ പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ତ୍ରିଶରଣର ପ୍ରଥମ ସୂତ୍ର, ଯେଉଁଥିରେ ଭଗବାନ ବୁଦ୍ଧଙ୍କ ଶରଣ ଗ୍ରହଣ କରିବାର ଭାବନା ପ୍ରକାଶ କରାଯାଏ।",
+        "ne": "त्रिशरणको प्रथम सूत्र, जसमा भगवान् बुद्धको शरण ग्रहण गर्ने भावना व्यक्त गरिन्छ।",
+        "fr": "Le premier des Trois Refuges, exprimant l’engagement de prendre refuge dans le Bouddha, l’Éveillé.",
+        "de": "Die erste der Drei Zufluchten, die die Hingabe ausdrückt, Zuflucht zum Buddha, dem Erwachten, zu nehmen.",
+        "es": "El primero de los Tres Refugios, que expresa el compromiso de refugiarse en el Buda, el Despierto.",
+        "pt": "O primeiro dos Três Refúgios, expressando o compromisso de buscar refúgio no Buda, o Desperto.",
+        "id": "Yang pertama dari Tiga Perlindungan, yang mengungkapkan tekad untuk berlindung kepada Buddha, Sang Tercerahkan.",
+        "th": "บทแรกแห่งไตรสรณคมน์ แสดงถึงความตั้งมั่นในการขอถึงพระพุทธเจ้า ผู้ทรงตรัสรู้ชอบด้วยพระองค์เอง เป็นที่พึ่ง"
       },
       "meaning": {
+        "en": "I take refuge in the Buddha.",
         "hi": "मैं बुद्ध की शरण में जाता हूँ।",
-        "en": "I take refuge in the Buddha."
+        "sa": "अहं बुद्धस्य शरणं गच्छामि।",
+        "pa": "ਮੈਂ ਬੁੱਧ ਦੀ ਸ਼ਰਣ ਵਿੱਚ ਜਾਂਦਾ ਹਾਂ।",
+        "gu": "હું બુદ્ધના શરણમાં જાઉં છું.",
+        "mr": "मी बुद्धाच्या शरण जातो.",
+        "bn": "আমি বুদ্ধের শরণ গ্রহণ করি।",
+        "as": "মই বুদ্ধৰ শৰণ লওঁ।",
+        "ta": "நான் புத்தரைச் சரணடைகிறேன்.",
+        "te": "నేను బుద్ధుని శరణు వేడుతున్నాను.",
+        "kn": "ನಾನು ಬುದ್ಧನ ಶರಣು ಹೋಗುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ബുദ്ധനെ ശരണം പ്രാപിക്കുന്നു.",
+        "or": "ମୁଁ ବୁଦ୍ଧଙ୍କ ଶରଣରେ ଯାଉଛି।",
+        "ne": "म बुद्धको शरणमा जान्छु।",
+        "fr": "Je prends refuge dans le Bouddha.",
+        "de": "Ich nehme Zuflucht zum Buddha.",
+        "es": "Tomo refugio en el Buda.",
+        "pt": "Eu busco refúgio no Buda.",
+        "id": "Aku berlindung kepada Buddha.",
+        "th": "ข้าพเจ้าขอถึงซึ่งพระพุทธเจ้าเป็นที่พึ่ง"
       },
       "keywords": {
+        "en": [
+          "buddham saranam gachchhami",
+          "refuge in buddha",
+          "buddha mantra",
+          "lord buddha",
+          "gautama buddha",
+          "shakyamuni buddha",
+          "three refuges",
+          "buddhist mantra",
+          "buddhism"
+        ],
         "hi": [
           "बुद्धं शरणं गच्छामि",
           "बुद्ध की शरण",
@@ -37,16 +138,148 @@
           "बौद्ध मंत्र",
           "बौद्ध धर्म"
         ],
-        "en": [
+        "sa": [
+          "बुद्धं शरणं गच्छामि",
+          "बुद्धशरणम्",
+          "बुद्धमन्त्रः",
+          "भगवान् बुद्धः",
+          "त्रिशरणम्",
+          "बौद्धमन्त्रः"
+        ],
+        "pa": [
+          "ਬੁੱਧੰ ਸ਼ਰਣੰ ਗੱਛਾਮਿ",
+          "ਬੁੱਧ ਦੀ ਸ਼ਰਣ",
+          "ਬੁੱਧ ਮੰਤਰ",
+          "ਭਗਵਾਨ ਬੁੱਧ",
+          "ਤ੍ਰਿਸ਼ਰਣ",
+          "ਬੁੱਧ ਧਰਮ"
+        ],
+        "gu": [
+          "બુદ્ધં શરણં ગચ્છામિ",
+          "બુદ્ધનું શરણ",
+          "બુદ્ધ મંત્ર",
+          "ભગવાન બુદ્ધ",
+          "ત્રિશરણ",
+          "બૌદ્ધ ધર્મ"
+        ],
+        "mr": [
+          "बुद्धं शरणं गच्छामि",
+          "बुद्ध शरण",
+          "बुद्ध मंत्र",
+          "भगवान बुद्ध",
+          "त्रिशरण",
+          "बौद्ध धर्म"
+        ],
+        "bn": [
+          "বুদ্ধং শরণং গচ্ছামি",
+          "বুদ্ধের শরণ",
+          "বুদ্ধ মন্ত্র",
+          "গৌতম বুদ্ধ",
+          "ত্রিশরণ",
+          "বৌদ্ধ ধর্ম"
+        ],
+        "as": [
+          "বুদ্ধং শৰণং গচ্ছামি",
+          "বুদ্ধৰ শৰণ",
+          "বুদ্ধ মন্ত্ৰ",
+          "গৌতম বুদ্ধ",
+          "ত্ৰিশৰণ",
+          "বৌদ্ধ ধৰ্ম"
+        ],
+        "ta": [
+          "புத்தம் சரணம் கச்சாமி",
+          "புத்தர் சரணம்",
+          "புத்த மந்திரம்",
+          "கௌதம புத்தர்",
+          "மும்மணிகள்",
+          "பௌத்தம்"
+        ],
+        "te": [
+          "బుద్ధం శరణం గచ్ఛామి",
+          "బుద్ధ శరణు",
+          "బుద్ధ మంత్రం",
+          "గౌతమ బుద్ధుడు",
+          "త్రిశరణం",
+          "బౌద్ధ మతం"
+        ],
+        "kn": [
+          "ಬುದ್ಧಂ ಶರಣಂ ಗಚ್ಛಾಮಿ",
+          "ಬುದ್ಧನ ಶರಣು",
+          "ಬುದ್ಧ ಮಂತ್ರ",
+          "ಗೌತಮ ಬುದ್ಧ",
+          "ತ್ರಿಶರಣ",
+          "ಬೌದ್ಧ ಧರ್ಮ"
+        ],
+        "ml": [
+          "ബുദ്ധം ശരണം ഗച്ഛാമി",
+          "ബുദ്ധ ശരണം",
+          "ബുദ്ധ മന്ത്രം",
+          "ഗൗതമ ബുദ്ധൻ",
+          "ത്രിശരണം",
+          "ബുദ്ധമതം"
+        ],
+        "or": [
+          "ବୁଦ୍ଧଂ ଶରଣଂ ଗଚ୍ଛାମି",
+          "ବୁଦ୍ଧଙ୍କ ଶରଣ",
+          "ବୁଦ୍ଧ ମନ୍ତ୍ର",
+          "ଗୌତମ ବୁଦ୍ଧ",
+          "ତ୍ରିଶରଣ",
+          "ବୌଦ୍ଧ ଧର୍ମ"
+        ],
+        "ne": [
+          "बुद्धं शरणं गच्छामि",
+          "बुद्धको शरण",
+          "बुद्ध मन्त्र",
+          "गौतम बुद्ध",
+          "त्रिशरण",
+          "बौद्ध धर्म"
+        ],
+        "fr": [
           "buddham saranam gachchhami",
-          "refuge in buddha",
-          "buddha mantra",
-          "lord buddha",
+          "refuge dans le bouddha",
+          "mantra bouddhiste",
+          "gautama bouddha",
+          "trois refuges",
+          "bouddhisme"
+        ],
+        "de": [
+          "buddham saranam gachchhami",
+          "zuflucht zum buddha",
+          "buddhistisches mantra",
           "gautama buddha",
-          "shakyamuni buddha",
-          "three refuges",
-          "buddhist mantra",
-          "buddhism"
+          "drei zufluchten",
+          "buddhismus"
+        ],
+        "es": [
+          "buddham saranam gachchhami",
+          "refugio en buda",
+          "mantra budista",
+          "buda gautama",
+          "tres refugios",
+          "budismo"
+        ],
+        "pt": [
+          "buddham saranam gachchhami",
+          "refúgio em buda",
+          "mantra budista",
+          "buda gautama",
+          "três refúgios",
+          "budismo"
+        ],
+        "id": [
+          "buddham saranam gachchhami",
+          "berlindung pada buddha",
+          "mantra buddha",
+          "gautama buddha",
+          "tiga perlindungan",
+          "buddhisme"
+        ],
+        "th": [
+          "พุทธัง สะระณัง คัจฉามิ",
+          "ไตรสรณคมน์",
+          "พระพุทธเจ้า",
+          "บทสวดพุทธ",
+          "พระพุทธศาสนา"
         ]
       },
       "audio": ""

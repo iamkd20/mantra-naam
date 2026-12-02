@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "शिवे भगवे मंत्र",
-    "en": "Shive Bhagave Mantra"
+    "en": "Shive Bhagave Mantra",
+    "sa": "शिवे भगवे मन्त्रः",
+    "pa": "ਸ਼ਿਵੇ ਭਗਵੇ ਮੰਤਰ",
+    "gu": "શિવે ભગવે મંત્ર",
+    "mr": "शिवे भगवे मंत्र",
+    "bn": "শিবে ভগবে মন্ত্র",
+    "as": "শিৱে ভগৱে মন্ত্ৰ",
+    "ta": "சிவே பகவே மந்திரம்",
+    "te": "శివే భగవే మంత్రం",
+    "kn": "ಶಿವೇ ಭಗವೇ ಮಂತ್ರ",
+    "ml": "ശിവേ ഭഗവേ മന്ത്രം",
+    "or": "ଶିବେ ଭଗବେ ମନ୍ତ୍ର",
+    "ne": "शिवे भगवे मन्त्र",
+    "fr": "Mantra Shive Bhagave",
+    "de": "Shive-Bhagave-Mantra",
+    "es": "Mantra Shive Bhagave",
+    "pt": "Mantra Shive Bhagave",
+    "id": "Mantra Shive Bhagave",
+    "th": "มนต์ศิเว ภคเว"
   },
   "mantras": [
     {
       "id": "shiva_shive_bhagave",
       "title": {
         "hi": "शिवे भगवे मंत्र",
-        "en": "Shive Bhagave Mantra"
+        "en": "Shive Bhagave Mantra",
+        "sa": "शिवे भगवे मन्त्रः",
+        "pa": "ਸ਼ਿਵੇ ਭਗਵੇ ਮੰਤਰ",
+        "gu": "શિવે ભગવે મંત્ર",
+        "mr": "शिवे भगवे मंत्र",
+        "bn": "শিবে ভগবে মন্ত্র",
+        "as": "শিৱে ভগৱে মন্ত্ৰ",
+        "ta": "சிவே பகவே மந்திரம்",
+        "te": "శివే భగవే మంత్రం",
+        "kn": "ಶಿವೇ ಭಗವೇ ಮಂತ್ರ",
+        "ml": "ശിവേ ഭഗവേ മന്ത്രം",
+        "or": "ଶିବେ ଭଗବେ ମନ୍ତ୍ର",
+        "ne": "शिवे भगवे मन्त्र",
+        "fr": "Mantra Shive Bhagave",
+        "de": "Shive-Bhagave-Mantra",
+        "es": "Mantra Shive Bhagave",
+        "pt": "Mantra Shive Bhagave",
+        "id": "Mantra Shive Bhagave",
+        "th": "มนต์ศิเว ภคเว"
       },
       "mantra": {
         "hi": "ॐ शिवे भगवे भगे-भगे भगं|\nक्षोभय-क्षोभय-मोहय-मोहय||\nछादय-छादय, क्लेदय-क्लेदय|\nक्लीं शरीरे ॐ फट् स्वाहा||",
-        "en": "Om Shive Bhagave Bhage-Bhage Bhagam |\nKshobhaya-Kshobhaya-Mohaya-Mohaya ||\nChhaadaya-Chhaadaya, Kledaya-Kledaya |\nKleem Shareere Om Phat Swaahaa ||"
+        "en": "Om Shive Bhagave Bhage-Bhage Bhagam |\nKshobhaya-Kshobhaya-Mohaya-Mohaya ||\nChhaadaya-Chhaadaya, Kledaya-Kledaya |\nKleem Shareere Om Phat Swaahaa ||",
+        "sa": "ॐ शिवे भगवे भगे-भगे भगं|\nक्षोभय-क्षोभय-मोहय-मोहय||\nछादय-छादय, क्लेदय-क्लेदय|\nक्लीं शरीरे ॐ फट् स्वाहा||",
+        "pa": "ॐ ਸ਼ਿਵੇ ਭਗਵੇ ਭਗੇ-ਭਗੇ ਭਗਂ|\nਕ੍ਸ਼ੋਭਯ-ਕ੍ਸ਼ੋਭਯ-ਮੋਹਯ-ਮੋਹਯ||\nਛਾਦਯ-ਛਾਦਯ, ਕ੍ਲੇਦਯ-ਕ੍ਲੇਦਯ|\nਕ੍ਲੀਂ ਸ਼ਰੀਰੇ ॐ ਫਟ੍ ਸ੍ਵਾਹਾ||",
+        "gu": "ૐ શિવે ભગવે ભગે-ભગે ભગં|\nક્ષોભય-ક્ષોભય-મોહય-મોહય||\nછાદય-છાદય, ક્લેદય-ક્લેદય|\nક્લીં શરીરે ૐ ફટ્ સ્વાહા||",
+        "mr": "ॐ शिवे भगवे भगे-भगे भगं|\nक्षोभय-क्षोभय-मोहय-मोहय||\nछादय-छादय, क्लेदय-क्लेदय|\nक्लीं शरीरे ॐ फट् स्वाहा||",
+        "bn": "ॐ শিবে ভগবে ভগে-ভগে ভগং|\nক্ষোভয-ক্ষোভয-মোহয-মোহয||\nছাদয-ছাদয, ক্লেদয-ক্লেদয|\nক্লীং শরীরে ॐ ফট্ স্বাহা||",
+        "as": "ॐ শিৱে ভগৱে ভগে-ভগে ভগং|\nক্ষোভয-ক্ষোভয-মোহয-মোহয||\nছাদয-ছাদয, ক্লেদয-ক্লেদয|\nক্লীং শৰীৰে ॐ ফট্ স্ৱাহা||",
+        "ta": "ஓம் ஶிவே பகவே பகே-பகே பகம்|\nக்ஷோபய-க்ஷோபய-மோஹய-மோஹய||\nசாதய-சாதய, க்லேதய-க்லேதய|\nக்லீம் ஶரீரே ஓம் பட் ஸ்வாஹா||",
+        "te": "ఓం శివే భగవే భగే-భగే భగం|\nక్షోభయ-క్షోభయ-మోహయ-మోహయ||\nఛాదయ-ఛాదయ, క్లేదయ-క్లేదయ|\nక్లీం శరీరే ఓం ఫట్ స్వాహా||",
+        "kn": "ಓಂ ಶಿವೇ ಭಗವೇ ಭಗೇ-ಭಗೇ ಭಗಂ|\nಕ್ಷೋಭಯ-ಕ್ಷೋಭಯ-ಮೋಹಯ-ಮೋಹಯ||\nಛಾದಯ-ಛಾದಯ, ಕ್ಲೇದಯ-ಕ್ಲೇದಯ|\nಕ್ಲೀಂ ಶರೀರೇ ಓಂ ಫಟ್ ಸ್ವಾಹಾ||",
+        "ml": "ഓം ശിവേ ഭഗവേ ഭഗേ-ഭഗേ ഭഗം|\nക്ഷോഭയ-ക്ഷോഭയ-മോഹയ-മോഹയ||\nഛാദയ-ഛാദയ, ക്ലേദയ-ക്ലേദയ|\nക്ലീം ശരീരേ ഓം ഫട് സ്വാഹാ||",
+        "or": "ଓଁ ଶିବେ ଭଗବେ ଭଗେ-ଭଗେ ଭଗଂ|\nକ୍ଷୋଭଯ-କ୍ଷୋଭଯ-ମୋହଯ-ମୋହଯ||\nଛାଦଯ-ଛାଦଯ, କ୍ଲେଦଯ-କ୍ଲେଦଯ|\nକ୍ଲୀଂ ଶରୀରେ ଓଁ ଫଟ୍ ସ୍ବାହା||",
+        "ne": "ॐ शिवे भगवे भगे-भगे भगं|\nक्षोभय-क्षोभय-मोहय-मोहय||\nछादय-छादय, क्लेदय-क्लेदय|\nक्लीं शरीरे ॐ फट् स्वाहा||",
+        "fr": "Om Shive Bhagave Bhage-Bhage Bhagam |\nKshobhaya-Kshobhaya-Mohaya-Mohaya ||\nChhaadaya-Chhaadaya, Kledaya-Kledaya |\nKleem Shareere Om Phat Swaahaa ||",
+        "de": "Om Shive Bhagave Bhage-Bhage Bhagam |\nKshobhaya-Kshobhaya-Mohaya-Mohaya ||\nChhaadaya-Chhaadaya, Kledaya-Kledaya |\nKleem Shareere Om Phat Swaahaa ||",
+        "es": "Om Shive Bhagave Bhage-Bhage Bhagam |\nKshobhaya-Kshobhaya-Mohaya-Mohaya ||\nChhaadaya-Chhaadaya, Kledaya-Kledaya |\nKleem Shareere Om Phat Swaahaa ||",
+        "pt": "Om Shive Bhagave Bhage-Bhage Bhagam |\nKshobhaya-Kshobhaya-Mohaya-Mohaya ||\nChhaadaya-Chhaadaya, Kledaya-Kledaya |\nKleem Shareere Om Phat Swaahaa ||",
+        "id": "Om Shive Bhagave Bhage-Bhage Bhagam |\nKshobhaya-Kshobhaya-Mohaya-Mohaya ||\nChhaadaya-Chhaadaya, Kledaya-Kledaya |\nKleem Shareere Om Phat Swaahaa ||",
+        "th": "Om Shive Bhagave Bhage-Bhage Bhagam |\nKshobhaya-Kshobhaya-Mohaya-Mohaya ||\nChhaadaya-Chhaadaya, Kledaya-Kledaya |\nKleem Shareere Om Phat Swaahaa ||"
       },
       "description": {
         "hi": "यह भगवान शिव का एक तीव्र तांत्रिक वशीकरण और आकर्षण मंत्र है। (क्षोभय = मन को आंदोलित करें, मोहय = मोहित करें, छादय = आवरण करें, क्लेदय = पिघलाएं)।",
-        "en": "This is an intense Tantrik Vashikaran (attraction) mantra of Lord Shiva. (Kshobhaya = Agitate/Stir the mind, Mohaya = Infatuate, Chhadaya = Envelop, Kledaya = Melt/Moisten)."
+        "en": "This is an intense Tantrik Vashikaran (attraction) mantra of Lord Shiva. (Kshobhaya = Agitate/Stir the mind, Mohaya = Infatuate, Chhadaya = Envelop, Kledaya = Melt/Moisten).",
+        "sa": "अयं भगवतः शिवस्य तीव्रः तान्त्रिकः वशीकरण-आकर्षणमन्त्रः अस्ति। (क्षोभय = मनः आन्दोलय, मोहय = मोहय, छादय = आच्छादय, क्लेदय = आर्द्रय)।",
+        "pa": "ਇਹ ਭਗਵਾਨ ਸ਼ਿਵ ਦਾ ਇੱਕ ਤੀਬਰ ਤਾਂਤਰਿਕ ਵਸ਼ੀਕਰਨ ਅਤੇ ਆਕਰਸ਼ਣ ਮੰਤਰ ਹੈ। (ਕਸ਼ੋਭਯ = ਮਨ ਨੂੰ ਹਲਚਲ ਕਰੋ, ਮੋਹਯ = ਮੋਹਿਤ ਕਰੋ, ਛਾਦਯ = ਢੱਕ ਲਓ, ਕਲੇਦਯ = ਪਿਘਲਾਓ)।",
+        "gu": "આ ભગવાન શિવનો એક તીવ્ર તાંત્રિક વશીકરણ અને આકર્ષણ મંત્ર છે. (ક્ષોભય = મનને આંદોલિત કરો, મોહય = મોહિત કરો, છાદય = આવરણ કરો, ક્લેદય = પિગળાવો).",
+        "mr": "हा भगवान शिवाचा एक तीव्र तांत्रिक वशीकरण आणि आकर्षण मंत्र आहे. (क्षोभय = मन आंदोलित करा, मोहय = मोहित करा, छादय = आच्छादित करा, क्लेदय = विरघळवा).",
+        "bn": "এটি ভগবান শিবের একটি তীব্র তান্ত্রিক বশীকরণ ও আকর্ষণ মন্ত্র। (ক্ষোভয় = মনকে আলোড়িত করো, মোহয় = মোহিত করো, ছাদয় = আচ্ছাদিত করো, ক্লেদয় = দ্রবীভূত করো)।",
+        "as": "এইটো ভগৱান শিৱৰ এটা তীব্ৰ তান্ত্ৰিক বশীকৰণ আৰু আকৰ্ষণ মন্ত্ৰ। (ক্ষোভয় = মন আন্দোলিত কৰা, মোহয় = মোহিত কৰা, ছাদয় = আৱৰণ কৰা, ক্লেদয় = দ্ৰৱীভূত কৰা)।",
+        "ta": "இது சிவபெருமானின் தீவிர தாந்திரீக வசீகர மற்றும் ஈர்ப்பு மந்திரமாகும். (க்ஷோபய = மனதை அசைத்திடு, மோஹய = ஈர்த்திடு, சாதய = சூழ்ந்திடு, க்லேதய = உருக்கு).",
+        "te": "ఇది శివుని తీవ్రమైన తాంత్రిక వశీకరణ మరియు ఆకర్షణ మంత్రం. (క్షోభయ = మనసును కదిలించు, మోహయ = మోహింపజేయు, ఛాదయ = ఆవరించు, క్లేదయ = కరిగించు).",
+        "kn": "ಇದು ಶಿವನ ತೀವ್ರವಾದ ತಾಂತ್ರಿಕ ವಶೀಕರಣ ಮತ್ತು ಆಕರ್ಷಣ ಮಂತ್ರವಾಗಿದೆ. (ಕ್ಷೋಭಯ = ಮನಸ್ಸನ್ನು ಕಲಕು, ಮೋಹಯ = ಮೋಹಿಸು, ಛಾದಯ = ಆವರಿಸು, ಕ್ಲೇದಯ = ಕರಗಿಸು).",
+        "ml": "ഇത് ശിവന്റെ തീവ്രമായ താന്ത്രിക വശീകരണ ആകർഷണ മന്ത്രമാണ്. (ക്ഷോഭയ = മനസ്സിനെ ഇളക്കുക, മോഹയ = മോഹിപ്പിക്കുക, ഛാദയ = ആവരണം ചെയ്യുക, ക്ലേദയ = അലിയിക്കുക).",
+        "or": "ଏହା ଭଗବାନ ଶିବଙ୍କର ଏକ ତୀବ୍ର ତାନ୍ତ୍ରିକ ବଶୀକରଣ ଓ ଆକର୍ଷଣ ମନ୍ତ୍ର। (କ୍ଷୋଭୟ = ମନକୁ ଆନ୍ଦୋଳିତ କର, ମୋହୟ = ମୋହିତ କର, ଛାଦୟ = ଆଚ୍ଛାଦିତ କର, କ୍ଲେଦୟ = ତରଳାଇ ଦିଅ)।",
+        "ne": "यो भगवान् शिवको एक तीव्र तान्त्रिक वशीकरण र आकर्षण मन्त्र हो। (क्षोभय = मनलाई आन्दोलित गर, मोहय = मोहित गर, छादय = आवरण गर, क्लेदय = पगाल)।",
+        "fr": "Il s'agit d'un puissant mantra tantrique d'attraction (Vashikaran) du Seigneur Shiva. (Kshobhaya = agiter l'esprit, Mohaya = fasciner, Chhadaya = envelopper, Kledaya = attendrir/faire fondre).",
+        "de": "Dies ist ein intensives tantrisches Vashikaran- (Anziehungs-)Mantra des Herrn Shiva. (Kshobhaya = den Geist bewegen, Mohaya = bezaubern, Chhadaya = umhüllen, Kledaya = erweichen/schmelzen).",
+        "es": "Este es un intenso mantra tántrico Vashikaran (de atracción) del Señor Shiva. (Kshobhaya = agitar la mente, Mohaya = fascinar, Chhadaya = envolver, Kledaya = ablandar/derretir).",
+        "pt": "Este é um intenso mantra tântrico Vashikaran (de atração) do Senhor Shiva. (Kshobhaya = agitar a mente, Mohaya = fascinar, Chhadaya = envolver, Kledaya = amolecer/derreter).",
+        "id": "Ini adalah mantra Vashikaran (daya tarik) tantra yang kuat dari Dewa Siwa. (Kshobhaya = menggugah pikiran, Mohaya = memikat, Chhadaya = melingkupi, Kledaya = meluluhkan).",
+        "th": "นี่คือมนต์ตันตระวศีกรณะ (มนต์แห่งเสน่ห์ดึงดูด) อันเข้มขลังของพระศิวะ (กโษภยะ = กระตุ้นจิตใจ, โมหยะ = ทำให้หลงใหล, ฉาทยะ = โอบล้อม, เกลทยะ = ทำให้หลอมละลาย)"
       },
       "meaning": {
         "hi": "हे शिवे! हे भगवे! मन को आंदोलित करें, मोहित करें, आवरण करें, और पिघलाएं। (यह शिव का एक तीव्र तांत्रिक मंत्र है)।",
-        "en": "O Shive! O Bhagave! Agitate the mind, infatuate, envelop, and melt it. (This is an intense Tantric mantra of Lord Shiva)."
+        "en": "O Shive! O Bhagave! Agitate the mind, infatuate, envelop, and melt it. (This is an intense Tantric mantra of Lord Shiva).",
+        "sa": "हे शिवे, हे भगवे, मनः आन्दोलय, मोहय, आच्छादय, क्लेदय च। (अयं शिवस्य तीव्रः तान्त्रिकः मन्त्रः अस्ति)।",
+        "pa": "ਹੇ ਸ਼ਿਵੇ! ਹੇ ਭਗਵੇ! ਮਨ ਨੂੰ ਹਲਚਲ ਕਰੋ, ਮੋਹਿਤ ਕਰੋ, ਢੱਕ ਲਓ ਅਤੇ ਪਿਘਲਾ ਦਿਓ। (ਇਹ ਸ਼ਿਵ ਦਾ ਇੱਕ ਤੀਬਰ ਤਾਂਤਰਿਕ ਮੰਤਰ ਹੈ)।",
+        "gu": "હે શિવે! હે ભગવે! મનને આંદોલિત કરો, મોહિત કરો, આવરણ કરો અને પિગળાવો. (આ શિવનો એક તીવ્ર તાંત્રિક મંત્ર છે).",
+        "mr": "हे शिवे! हे भगवे! मन आंदोलित करा, मोहित करा, आच्छादित करा आणि विरघळवा. (हा शिवाचा एक तीव्र तांत्रिक मंत्र आहे).",
+        "bn": "হে শিবে! হে ভগবে! মনকে আলোড়িত করো, মোহিত করো, আচ্ছাদিত করো এবং দ্রবীভূত করো। (এটি শিবের একটি তীব্র তান্ত্রিক মন্ত্র)।",
+        "as": "হে শিৱে! হে ভগৱে! মন আন্দোলিত কৰা, মোহিত কৰা, আৱৰণ কৰা আৰু দ্ৰৱীভূত কৰা। (এইটো শিৱৰ এটা তীব্ৰ তান্ত্ৰিক মন্ত্ৰ)।",
+        "ta": "ஓ சிவே! ஓ பகவே! மனதை அசைத்திடு, ஈர்த்திடு, சூழ்ந்திடு, உருக்கிடு. (இது சிவபெருமானின் தீவிர தாந்திரீக மந்திரமாகும்).",
+        "te": "ఓ శివే! ఓ భగవే! మనసును కదిలించు, మోహింపజేయు, ఆవరించు మరియు కరిగించు. (ఇది శివుని తీవ్ర తాంత్రిక మంత్రం).",
+        "kn": "ಓ ಶಿವೇ! ಓ ಭಗವೇ! ಮನಸ್ಸನ್ನು ಕಲಕು, ಮೋಹಿಸು, ಆವರಿಸು ಮತ್ತು ಕರಗಿಸು. (ಇದು ಶಿವನ ತೀವ್ರವಾದ ತಾಂತ್ರಿಕ ಮಂತ್ರವಾಗಿದೆ).",
+        "ml": "അല്ലയോ ശിവേ! അല്ലയോ ഭഗവേ! മനസ്സിനെ ഇളക്കൂ, മോഹിപ്പിക്കൂ, ആവരണം ചെയ്യൂ, അലിയിക്കൂ. (ഇത് ശിവന്റെ തീവ്രമായ താന്ത്രിക മന്ത്രമാണ്).",
+        "or": "ହେ ଶିବେ! ହେ ଭଗବେ! ମନକୁ ଆନ୍ଦୋଳିତ କର, ମୋହିତ କର, ଆଚ୍ଛାଦିତ କର ଏବଂ ତରଳାଇ ଦିଅ। (ଏହା ଶିବଙ୍କର ଏକ ତୀବ୍ର ତାନ୍ତ୍ରିକ ମନ୍ତ୍ର)।",
+        "ne": "हे शिवे! हे भगवे! मनलाई आन्दोलित गर, मोहित गर, आवरण गर र पगाल। (यो शिवको एक तीव्र तान्त्रिक मन्त्र हो)।",
+        "fr": "Ô Shive ! Ô Bhagave ! Agite l'esprit, fascine-le, enveloppe-le et fais-le fondre. (C'est un puissant mantra tantrique du Seigneur Shiva).",
+        "de": "O Shive! O Bhagave! Bewege den Geist, verzaubere, umhülle und schmelze ihn. (Dies ist ein intensives tantrisches Mantra des Herrn Shiva).",
+        "es": "¡Oh Shive! ¡Oh Bhagave! Agita la mente, fascínala, envuélvela y derrítela. (Este es un intenso mantra tántrico del Señor Shiva).",
+        "pt": "Ó Shive! Ó Bhagave! Agita a mente, fascina-a, envolve-a e derrete-a. (Este é um intenso mantra tântrico do Senhor Shiva).",
+        "id": "Wahai Shive! Wahai Bhagave! Gugahlah pikiran, pikatlah, lingkupilah, dan luluhkanlah. (Ini adalah mantra tantra yang kuat dari Dewa Siwa).",
+        "th": "ข้าแต่พระศิเว ข้าแต่พระภคเว โปรดกระตุ้นจิตใจ ทำให้หลงใหล โอบล้อม และหลอมละลายดวงจิต (นี่คือมนต์ตันตระอันเข้มขลังของพระศิวะ)"
       },
       "keywords": {
         "hi": [
@@ -49,6 +139,114 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "शिवे भगवे मन्त्रः",
+          "तान्त्रिकमन्त्रः",
+          "शिवमन्त्रः",
+          "वशीकरणमन्त्रः"
+        ],
+        "pa": [
+          "ਸ਼ਿਵੇ ਭਗਵੇ ਮੰਤਰ",
+          "ਤਾਂਤਰਿਕ ਮੰਤਰ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ"
+        ],
+        "gu": [
+          "શિવે ભગવે મંત્ર",
+          "તાંત્રિક મંત્ર",
+          "શિવ મંત્ર",
+          "મહાદેવ"
+        ],
+        "mr": [
+          "शिवे भगवे मंत्र",
+          "तांत्रिक मंत्र",
+          "शिव मंत्र",
+          "महादेव"
+        ],
+        "bn": [
+          "শিবে ভগবে মন্ত্র",
+          "তান্ত্রিক মন্ত্র",
+          "শিব মন্ত্র",
+          "মহাদেব"
+        ],
+        "as": [
+          "শিৱে ভগৱে মন্ত্ৰ",
+          "তান্ত্ৰিক মন্ত্ৰ",
+          "শিৱ মন্ত্ৰ",
+          "মহাদেৱ"
+        ],
+        "ta": [
+          "சிவே பகவே மந்திரம்",
+          "தாந்திரீக மந்திரம்",
+          "சிவ மந்திரம்",
+          "மகாதேவன்"
+        ],
+        "te": [
+          "శివే భగవే మంత్రం",
+          "తాంత్రిక మంత్రం",
+          "శివ మంత్రం",
+          "మహాదేవ"
+        ],
+        "kn": [
+          "ಶಿವೇ ಭಗವೇ ಮಂತ್ರ",
+          "ತಾಂತ್ರಿಕ ಮಂತ್ರ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಮಹಾದೇವ"
+        ],
+        "ml": [
+          "ശിവേ ഭഗവേ മന്ത്രം",
+          "താന്ത്രിക മന്ത്രം",
+          "ശിവ മന്ത്രം",
+          "മഹാദേവൻ"
+        ],
+        "or": [
+          "ଶିବେ ଭଗବେ ମନ୍ତ୍ର",
+          "ତାନ୍ତ୍ରିକ ମନ୍ତ୍ର",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ମହାଦେବ"
+        ],
+        "ne": [
+          "शिवे भगवे मन्त्र",
+          "तान्त्रिक मन्त्र",
+          "शिव मन्त्र",
+          "महादेव"
+        ],
+        "fr": [
+          "mantra shive bhagave",
+          "mantra tantrique",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "de": [
+          "shive bhagave mantra",
+          "tantrisches mantra",
+          "shiva mantra",
+          "mahadev"
+        ],
+        "es": [
+          "mantra shive bhagave",
+          "mantra tántrico",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "pt": [
+          "mantra shive bhagave",
+          "mantra tântrico",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "id": [
+          "mantra shive bhagave",
+          "mantra tantra",
+          "mantra siwa",
+          "mahadewa"
+        ],
+        "th": [
+          "มนต์ศิเว ภคเว",
+          "มนต์ตันตระ",
+          "มนต์พระศิวะ",
+          "มหาเทพ"
         ]
       },
       "audio": "shiva_shive_bhagave.mp3"

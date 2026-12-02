@@ -4,26 +4,116 @@
   "category": "shiva_parvati",
   "title": {
     "hi": "हे गौरी शंकर अर्धांगिनी मंत्र",
-    "en": "Hey Gauri Shankar Ardhangini Mantra"
+    "en": "Hey Gauri Shankar Ardhangini Mantra",
+    "sa": "हे गौरी शङ्करार्धाङ्गिनी मन्त्रः",
+    "pa": "ਹੇ ਗੌਰੀ ਸ਼ੰਕਰ ਅਰਧਾਂਗਿਨੀ ਮੰਤਰ",
+    "gu": "હે ગૌરી શંકર અર્ધાંગિની મંત્ર",
+    "mr": "हे गौरी शंकर अर्धांगिनी मंत्र",
+    "bn": "হে গৌরী শঙ্কর অর্ধাঙ্গিনী মন্ত্র",
+    "as": "হে গৌৰী শংকৰ অৰ্ধাংগিনী মন্ত্ৰ",
+    "ta": "ஹே கௌரி சங்கர அர்த்தாங்கினி மந்திரம்",
+    "te": "హే గౌరీ శంకర అర్ధాంగిని మంత్రం",
+    "kn": "ಹೇ ಗೌರಿ ಶಂಕರ ಅರ್ಧಾಂಗಿನಿ ಮಂತ್ರ",
+    "ml": "ഹേ ഗൗരി ശങ്കര അർദ്ധാംഗിനി മന്ത്രം",
+    "or": "ହେ ଗୌରୀ ଶଙ୍କର ଅର୍ଦ୍ଧାଙ୍ଗିନୀ ମନ୍ତ୍ର",
+    "ne": "हे गौरी शङ्कर अर्धाङ्गिनी मन्त्र",
+    "fr": "Mantra Hey Gauri Shankar Ardhangini",
+    "de": "Hey Gauri Shankar Ardhangini Mantra",
+    "es": "Mantra Hey Gauri Shankar Ardhangini",
+    "pt": "Mantra Hey Gauri Shankar Ardhangini",
+    "id": "Mantra Hey Gauri Shankar Ardhangini",
+    "th": "เฮ เคารี ศังกร อรรธางคินี มันตรา"
   },
   "mantras": [
     {
       "id": "hey_gauri_shankar_ardhangini",
       "title": {
         "hi": "हे गौरी शंकर अर्धांगिनी मंत्र",
-        "en": "Hey Gauri Shankar Ardhangini Mantra"
+        "en": "Hey Gauri Shankar Ardhangini Mantra",
+        "sa": "हे गौरी शङ्करार्धाङ्गिनी मन्त्रः",
+        "pa": "ਹੇ ਗੌਰੀ ਸ਼ੰਕਰ ਅਰਧਾਂਗਿਨੀ ਮੰਤਰ",
+        "gu": "હે ગૌરી શંકર અર્ધાંગિની મંત્ર",
+        "mr": "हे गौरी शंकर अर्धांगिनी मंत्र",
+        "bn": "হে গৌরী শঙ্কর অর্ধাঙ্গিনী মন্ত্র",
+        "as": "হে গৌৰী শংকৰ অৰ্ধাংগিনী মন্ত্ৰ",
+        "ta": "ஹே கௌரி சங்கர அர்த்தாங்கினி மந்திரம்",
+        "te": "హే గౌరీ శంకర అర్ధాంగిని మంత్రం",
+        "kn": "ಹೇ ಗೌರಿ ಶಂಕರ ಅರ್ಧಾಂಗಿನಿ ಮಂತ್ರ",
+        "ml": "ഹേ ഗൗരി ശങ്കര അർദ്ധാംഗിനി മന്ത്രം",
+        "or": "ହେ ଗୌରୀ ଶଙ୍କର ଅର୍ଦ୍ଧାଙ୍ଗିନୀ ମନ୍ତ୍ର",
+        "ne": "हे गौरी शङ्कर अर्धाङ्गिनी मन्त्र",
+        "fr": "Mantra Hey Gauri Shankar Ardhangini",
+        "de": "Hey Gauri Shankar Ardhangini Mantra",
+        "es": "Mantra Hey Gauri Shankar Ardhangini",
+        "pt": "Mantra Hey Gauri Shankar Ardhangini",
+        "id": "Mantra Hey Gauri Shankar Ardhangini",
+        "th": "เฮ เคารี ศังกร อรรธางคินี มันตรา"
       },
       "mantra": {
         "hi": "हे गौरी शंकर अर्धांगिनी यथा त्वं शंकर प्रिया, तथा माम कुरु कल्याणी कांतकांता सुदुर्लाभाम्॥",
-        "en": "Hey Gauri Shankar Ardhangini Yatha Tvam Shankar Priya, Tatha Mam Kuru Kalyani Kantakanta Sudurlabham."
+        "en": "Hey Gauri Shankar Ardhangini Yatha Tvam Shankar Priya, Tatha Mam Kuru Kalyani Kantakanta Sudurlabham.",
+        "sa": "हे गौरी शंकर अर्धांगिनी यथा त्वं शंकर प्रिया, तथा माम कुरु कल्याणी कांतकांता सुदुर्लाभाम्॥",
+        "pa": "ਹੇ ਗੌਰੀ ਸ਼ਂਕਰ ਅਰ੍ਧਾਂਗਿਨੀ ਯਥਾ ਤ੍ਵਂ ਸ਼ਂਕਰ ਪ੍ਰਿਯਾ, ਤਥਾ ਮਾਮ ਕੁਰੁ ਕਲ੍ਯਾਣੀ ਕਾਂਤਕਾਂਤਾ ਸੁਦੁਰ੍ਲਾਭਾਮ੍॥",
+        "gu": "હે ગૌરી શંકર અર્ધાંગિની યથા ત્વં શંકર પ્રિયા, તથા મામ કુરુ કલ્યાણી કાંતકાંતા સુદુર્લાભામ્॥",
+        "mr": "हे गौरी शंकर अर्धांगिनी यथा त्वं शंकर प्रिया, तथा माम कुरु कल्याणी कांतकांता सुदुर्लाभाम्॥",
+        "bn": "হে গৌরী শংকর অর্ধাংগিনী যথা ত্বং শংকর প্রিযা, তথা মাম কুরু কল্যাণী কাংতকাংতা সুদুর্লাভাম্॥",
+        "as": "হে গৌৰী শংকৰ অৰ্ধাংগিনী যথা ত্ৱং শংকৰ প্ৰিযা, তথা মাম কুৰু কল্যাণী কাংতকাংতা সুদুৰ্লাভাম্॥",
+        "ta": "ஹே கௌரீ ஶம்கர அர்தாம்கிநீ யதா த்வம் ஶம்கர ப்ரியா, ததா மாம குரு கல்யாணீ காம்தகாம்தா ஸுதுர்லாபாம்..",
+        "te": "హే గౌరీ శంకర అర్ధాంగినీ యథా త్వం శంకర ప్రియా, తథా మామ కురు కల్యాణీ కాంతకాంతా సుదుర్లాభామ్॥",
+        "kn": "ಹೇ ಗೌರೀ ಶಂಕರ ಅರ್ಧಾಂಗಿನೀ ಯಥಾ ತ್ವಂ ಶಂಕರ ಪ್ರಿಯಾ, ತಥಾ ಮಾಮ ಕುರು ಕಲ್ಯಾಣೀ ಕಾಂತಕಾಂತಾ ಸುದುರ್ಲಾಭಾಮ್॥",
+        "ml": "ഹേ ഗൌരീ ശംകര അര്ധാംഗിനീ യഥാ ത്വം ശംകര പ്രിയാ, തഥാ മാമ കുരു കല്യാണീ കാംതകാംതാ സുദുര്ലാഭാമ്॥",
+        "or": "ହେ ଗୌରୀ ଶଂକର ଅର୍ଧାଂଗିନୀ ଯଥା ତ୍ବଂ ଶଂକର ପ୍ରିଯା, ତଥା ମାମ କୁରୁ କଲ୍ଯାଣୀ କାଂତକାଂତା ସୁଦୁର୍ଲାଭାମ୍॥",
+        "ne": "हे गौरी शंकर अर्धांगिनी यथा त्वं शंकर प्रिया, तथा माम कुरु कल्याणी कांतकांता सुदुर्लाभाम्॥",
+        "fr": "Hey Gauri Shankar Ardhangini Yatha Tvam Shankar Priya, Tatha Mam Kuru Kalyani Kantakanta Sudurlabham.",
+        "de": "Hey Gauri Shankar Ardhangini Yatha Tvam Shankar Priya, Tatha Mam Kuru Kalyani Kantakanta Sudurlabham.",
+        "es": "Hey Gauri Shankar Ardhangini Yatha Tvam Shankar Priya, Tatha Mam Kuru Kalyani Kantakanta Sudurlabham.",
+        "pt": "Hey Gauri Shankar Ardhangini Yatha Tvam Shankar Priya, Tatha Mam Kuru Kalyani Kantakanta Sudurlabham.",
+        "id": "Hey Gauri Shankar Ardhangini Yatha Tvam Shankar Priya, Tatha Mam Kuru Kalyani Kantakanta Sudurlabham.",
+        "th": "Hey Gauri Shankar Ardhangini Yatha Tvam Shankar Priya, Tatha Mam Kuru Kalyani Kantakanta Sudurlabham."
       },
       "description": {
         "hi": "मनचाहे वर की प्राप्ति के लिए शिव-पार्वती का एक सिद्ध और अत्यंत फलदायी मंत्र।",
-        "en": "A proven and highly fruitful mantra of Shiva-Parvati chanted by women to attain a desired and virtuous husband."
+        "en": "A proven and highly fruitful mantra of Shiva-Parvati chanted by women to attain a desired and virtuous husband.",
+        "sa": "मनोवाञ्छितवरप्राप्तये स्त्रीभिः जप्यमानः शिवपार्वत्योः सिद्धः अत्यन्तफलदायी च मन्त्रः।",
+        "pa": "ਮਨਚਾਹਿਆ ਅਤੇ ਗੁਣਵਾਨ ਵਰ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਔਰਤਾਂ ਵੱਲੋਂ ਜਪਿਆ ਜਾਣ ਵਾਲਾ ਸ਼ਿਵ-ਪਾਰਵਤੀ ਦਾ ਇੱਕ ਸਿੱਧ ਅਤੇ ਬਹੁਤ ਫਲਦਾਇਕ ਮੰਤਰ।",
+        "gu": "મનગમતો અને સદ્ગુણી વર મેળવવા માટે સ્ત્રીઓ દ્વારા જપવામાં આવતો શિવ-પાર્વતીનો એક સિદ્ધ અને અત્યંત ફળદાયી મંત્ર.",
+        "mr": "मनासारखा आणि सद्गुणी वर मिळवण्यासाठी स्त्रियांकडून जपला जाणारा शिव-पार्वतीचा एक सिद्ध आणि अत्यंत फलदायी मंत्र.",
+        "bn": "মনোমতো ও গুণবান বর লাভের জন্য নারীদের দ্বারা জপিত শিব-পার্বতীর একটি সিদ্ধ ও অত্যন্ত ফলদায়ক মন্ত্র।",
+        "as": "মনৰ পচন্দৰ আৰু গুণৱান বৰ লাভৰ বাবে নাৰীসকলে জপ কৰা শিৱ-পাৰ্বতীৰ এক সিদ্ধ আৰু অতি ফলদায়ক মন্ত্ৰ।",
+        "ta": "விரும்பிய நற்குணமுள்ள கணவரைப் பெற பெண்களால் ஜபிக்கப்படும் சிவன்-பார்வதியின் சித்தமான மற்றும் மிகுந்த பலன் தரும் மந்திரம்.",
+        "te": "కోరుకున్న సుగుణవంతుడైన భర్తను పొందడానికి స్త్రీలు జపించే శివపార్వతుల సిద్ధ మరియు అత్యంత ఫలప్రదమైన మంత్రం.",
+        "kn": "ಮನಸ್ಸಿಗೆ ಒಪ್ಪುವ ಮತ್ತು ಸದ್ಗುಣಿಯಾದ ಪತಿಯನ್ನು ಪಡೆಯಲು ಮಹಿಳೆಯರು ಜಪಿಸುವ ಶಿವ-ಪಾರ್ವತಿಯರ ಸಿದ್ಧ ಹಾಗೂ ಅತ್ಯಂತ ಫಲದಾಯಕ ಮಂತ್ರ.",
+        "ml": "ആഗ്രഹിച്ച സദ്ഗുണസമ്പന്നനായ ഭർത്താവിനെ ലഭിക്കുന്നതിനായി സ്ത്രീകൾ ജപിക്കുന്ന ശിവ-പാർവ്വതിമാരുടെ സിദ്ധവും അത്യന്തം ഫലപ്രദവുമായ മന്ത്രം.",
+        "or": "ମନପସନ୍ଦ ଏବଂ ସଦ୍‌ଗୁଣୀ ବର ପ୍ରାପ୍ତି ପାଇଁ ମହିଳାମାନଙ୍କ ଦ୍ୱାରା ଜପ କରାଯାଉଥିବା ଶିବ-ପାର୍ବତୀଙ୍କର ଏକ ସିଦ୍ଧ ଏବଂ ଅତ୍ୟନ୍ତ ଫଳପ୍ରଦ ମନ୍ତ୍ର।",
+        "ne": "मनचाहिएको र सद्गुणी वर प्राप्त गर्नका लागि महिलाहरूले जप्ने शिव-पार्वतीको एक सिद्ध र अत्यन्त फलदायी मन्त्र।",
+        "fr": "Un mantra éprouvé et très fructueux de Shiva et Parvati, récité par les femmes pour obtenir un époux désiré et vertueux.",
+        "de": "Ein bewährtes und äußerst fruchtbares Mantra von Shiva und Parvati, das von Frauen rezitiert wird, um einen ersehnten und tugendhaften Ehemann zu finden.",
+        "es": "Un mantra probado y muy fructífero de Shiva y Parvati, recitado por mujeres para alcanzar un esposo deseado y virtuoso.",
+        "pt": "Um mantra consagrado e muito frutífero de Shiva e Parvati, recitado por mulheres para alcançar um marido desejado e virtuoso.",
+        "id": "Mantra mujarab dari Siwa-Parvati yang dilafalkan oleh wanita untuk memperoleh suami yang diidamkan dan berbudi luhur.",
+        "th": "มนตราอันศักดิ์สิทธิ์และสัมฤทธิ์ผลยิ่งแห่งพระศิวะและพระแม่ปารวตี ซึ่งสตรีนิยมสวดเพื่อขอพรให้ได้คู่ครองที่ดีงามและสมปรารถนา"
       },
       "meaning": {
         "hi": "हे माता गौरी, शंकर की अर्धांगिनी! जिस प्रकार आप भगवान शिव की प्रिय हैं, उसी प्रकार हे कल्याणी, मुझे भी मेरे मनचाहे और सुदुर्लभ वर का प्रेम और सान्निध्य प्रदान करें।",
-        "en": "O Goddess Gauri, the half of Lord Shankar! Just as you are beloved to Lord Shiva, O Kalyani, bless me similarly with the love and companionship of a rare and desired husband."
+        "en": "O Goddess Gauri, the half of Lord Shankar! Just as you are beloved to Lord Shiva, O Kalyani, bless me similarly with the love and companionship of a rare and desired husband.",
+        "sa": "हे मातः गौरि, शङ्करार्धाङ्गिनि! यथा त्वं भगवतः शिवस्य प्रिया असि, तथैव हे कल्याणि, मह्यमपि मनोवाञ्छितस्य सुदुर्लभस्य वरस्य प्रेम सान्निध्यं च प्रयच्छ।",
+        "pa": "ਹੇ ਮਾਤਾ ਗੌਰੀ, ਸ਼ੰਕਰ ਦੀ ਅਰਧਾਂਗਿਨੀ! ਜਿਸ ਤਰ੍ਹਾਂ ਤੁਸੀਂ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਪਿਆਰੇ ਹੋ, ਉਸੇ ਤਰ੍ਹਾਂ ਹੇ ਕਲਿਆਣੀ, ਮੈਨੂੰ ਵੀ ਮੇਰੇ ਮਨਚਾਹੇ ਅਤੇ ਸੁਦੁਰਲੱਭ ਵਰ ਦਾ ਪ੍ਰੇਮ ਅਤੇ ਸਾਥ ਪ੍ਰਦਾਨ ਕਰੋ।",
+        "gu": "હે માતા ગૌરી, શંકરની અર્ધાંગિની! જે રીતે આપ ભગવાન શિવને પ્રિય છો, તે જ રીતે હે કલ્યાણી, મને પણ મારા મનગમતા અને સુદુર્લભ વરનો પ્રેમ અને સાંનિધ્ય પ્રદાન કરો.",
+        "mr": "हे माता गौरी, शंकराची अर्धांगिनी! ज्याप्रमाणे तू भगवान शिवाची प्रिय आहेस, त्याचप्रमाणे हे कल्याणी, मलाही माझ्या मनासारख्या आणि सुदुर्लभ वराचे प्रेम व सहवास प्रदान कर.",
+        "bn": "হে মাতা গৌরী, শঙ্করের অর্ধাঙ্গিনী! যেভাবে আপনি ভগবান শিবের প্রিয়, সেইভাবেই হে কল্যাণী, আমাকেও আমার মনের মতো ও সুদুর্লভ বরের প্রেম ও সান্নিধ্য প্রদান করুন।",
+        "as": "হে মাতা গৌৰী, শংকৰৰ অৰ্ধাংগিনী! যিদৰে আপুনি ভগৱান শিৱৰ প্ৰিয়, সেইদৰেই হে কল্যাণী, মোকো মোৰ মনৰ পচন্দৰ আৰু সুদুৰ্লভ বৰৰ প্ৰেম আৰু সান্নিধ্য প্ৰদান কৰক।",
+        "ta": "ஓ சங்கரனின் பாதி உடலான அன்னை கௌரியே! சிவபெருமானுக்கு நீங்கள் எவ்வாறு பிரியமானவரோ, அதேபோல் ஓ கல்யாணி, எனக்கும் நான் விரும்பும் அரிய நற்குண மணாளனின் அன்பையும் துணையையும் அருளுங்கள்.",
+        "te": "ఓ శంకరుని అర్ధాంగి అయిన గౌరీ మాతా! నీవు పరమశివునికి ఎంత ప్రియమైనదానివో, ఓ కల్యాణీ, అలాగే నాకు కూడా నా మనసుకు నచ్చిన అరుదైన వరుని ప్రేమను, సాన్నిధ్యాన్ని ప్రసాదించు.",
+        "kn": "ಓ ಶಂಕರನ ಅರ್ಧಾಂಗಿಯಾದ ಮಾತೆ ಗೌರಿ! ನೀನು ಹೇಗೆ ಭಗವಾನ್ ಶಿವನಿಗೆ ಪ್ರಿಯಳಾಗಿರುವೆಯೋ, ಹಾಗೆಯೇ ಓ ಕಲ್ಯಾಣಿ, ನನಗೂ ನನ್ನ ಮನೋಭೀಷ್ಟವಾದ ಹಾಗೂ ದುರ್ಲಭನಾದ ಪತಿಯ ಪ್ರೇಮ ಮತ್ತು ಸಾನ್ನಿಧ್ಯವನ್ನು ಕರುಣಿಸು.",
+        "ml": "ഹേ ശങ്കരന്റെ അർദ്ധാംഗിനിയായ ഗൗരീ മാതാവേ! അങ്ങ് ഭഗവാൻ ശിവന് എപ്രകാരം പ്രിയപ്പെട്ടവളാണോ, അതുപോലെ ഹേ കല്യാണി, എനിക്കും ഞാൻ ആഗ്രഹിക്കുന്ന ഉത്തമനായ വരന്റെ സ്നേഹവും സാമീപ്യവും നൽകേണമേ.",
+        "or": "ହେ ମାତା ଗୌରୀ, ଶଙ୍କରଙ୍କ ଅର୍ଦ୍ଧାଙ୍ଗିନୀ! ଯେପରି ଆପଣ ଭଗବାନ ଶିବଙ୍କ ପ୍ରିୟ, ସେହିପରି ହେ କଲ୍ୟାଣୀ, ମୋତେ ମଧ୍ୟ ମୋର ମନପସନ୍ଦ ଏବଂ ସୁଦୁର୍ଲଭ ବରଙ୍କ ପ୍ରେମ ଓ ସାନ୍ନିଧ୍ୟ ପ୍ରଦାନ କରନ୍ତୁ।",
+        "ne": "हे माता गौरी, शङ्करकी अर्धाङ्गिनी! जसरी हजुर भगवान् शिवकी प्रिय हुनुहुन्छ, त्यसैगरी हे कल्याणी, मलाई पनि मेरो मनचाहिएको र सुदुर्लभ वरको प्रेम र सान्निध्य प्रदान गर्नुहोस्।",
+        "fr": "Ô Déesse Gauri, moitié du Seigneur Shankar ! Tout comme tu es bien-aimée du Seigneur Shiva, ô Kalyani, accorde-moi de même l'amour et la compagnie d'un époux rare et désiré.",
+        "de": "O Göttin Gauri, bessere Hälfte von Gott Shankar! So wie du von Gott Shiva geliebt wirst, o Kalyani, segne auch mich mit der Liebe und Gefährtenschaft eines ersehnten und seltenen Ehemanns.",
+        "es": "¡Oh Diosa Gauri, mitad del Señor Shankar! Así como eres amada por el Señor Shiva, oh Kalyani, bendíceme de igual modo con el amor y la compañía de un esposo anhelado y virtuoso.",
+        "pt": "Ó Deusa Gauri, metade do Senhor Shankar! Assim como és amada pelo Senhor Shiva, ó Kalyani, abençoa-me igualmente com o amor e a companhia de um marido raro e desejado.",
+        "id": "Wahai Dewi Gauri, belahan jiwa Dewa Shankar! Sebagaimana Engkau dicintai oleh Dewa Siwa, wahai Kalyani, karuniailah aku kasih sayang dan pendampingan seorang suami idaman yang mulia.",
+        "th": "ข้าแต่พระแม่เคารี พระชายาครึ่งพระองค์แห่งพระศังกร ดังที่พระองค์ทรงเป็นที่รักยิ่งของพระศิวะ โอ้พระแม่กัลยาณี ขอทรงประทานความรักและการเคียงคู่กับคู่ครองอันประเสริฐที่ข้าพเจ้าปรารถนา"
       },
       "keywords": {
         "hi": [
@@ -53,6 +143,114 @@
           "marriage matra",
           "om namah shivay",
           "har har mahadev"
+        ],
+        "sa": [
+          "मनोवाञ्छितवरमन्त्रः",
+          "गौरीशङ्करार्धाङ्गिनी",
+          "विवाहमन्त्रः",
+          "शिवपार्वती"
+        ],
+        "pa": [
+          "ਮਨਚਾਹਿਆ ਵਰ ਮੰਤਰ",
+          "ਗੌਰੀ ਸ਼ੰਕਰ ਅਰਧਾਂਗਿਨੀ",
+          "ਵਿਆਹ ਮੰਤਰ",
+          "ਸ਼ਿਵ ਪਾਰਵਤੀ"
+        ],
+        "gu": [
+          "મનગમતો વર મંત્ર",
+          "ગૌરી શંકર અર્ધાંગિની",
+          "વિવાહ મંત્ર",
+          "શિવ પાર્વતી"
+        ],
+        "mr": [
+          "मनपसंत वर मंत्र",
+          "गौरी शंकर अर्धांगिनी",
+          "विवाह मंत्र",
+          "शिव पार्वती"
+        ],
+        "bn": [
+          "মনোমতো বর মন্ত্র",
+          "গৌরী শঙ্কর অর্ধাঙ্গিনী",
+          "বিবাহ মন্ত্র",
+          "শিব পার্বতী"
+        ],
+        "as": [
+          "মনপচন্দ বৰ মন্ত্ৰ",
+          "গৌৰী শংকৰ অৰ্ধাংগিনী",
+          "বিবাহ মন্ত্ৰ",
+          "শিৱ পাৰ্বতী"
+        ],
+        "ta": [
+          "நல்ல கணவர் மந்திரம்",
+          "கௌரி சங்கர அர்த்தாங்கினி",
+          "திருமண மந்திரம்",
+          "சிவன் பார்வதி"
+        ],
+        "te": [
+          "మంచి భర్త మంత్రం",
+          "గౌరీ శంకర అర్ధాంగిని",
+          "వివాహ మంత్రం",
+          "శివ పార్వతి"
+        ],
+        "kn": [
+          "ವಿವಾಹ ಮಂತ್ರ",
+          "ಗೌರಿ ಶಂಕರ ಅರ್ಧಾಂಗಿನಿ",
+          "ಮನೋಭೀಷ್ಟ ಪತಿ ಮಂತ್ರ",
+          "ಶಿವ ಪಾರ್ವತಿ"
+        ],
+        "ml": [
+          "വിവാഹ മന്ത്രം",
+          "ഗൗരി ശങ്കര അർദ്ധാംഗിനി",
+          "ഇഷ്ടവര പ്രാപ്തി മന്ത്രം",
+          "ശിവ പാർവ്വതി"
+        ],
+        "or": [
+          "ବିବାହ ମନ୍ତ୍ର",
+          "ଗୌରୀ ଶଙ୍କର ଅର୍ଦ୍ଧାଙ୍ଗିନୀ",
+          "ମନପସନ୍ଦ ବର ମନ୍ତ୍ର",
+          "ଶିବ ପାର୍ବତୀ"
+        ],
+        "ne": [
+          "मनचाहिएको वर मन्त्र",
+          "गौरी शङ्कर अर्धाङ्गिनी",
+          "विवाह मन्त्र",
+          "शिव पार्वती"
+        ],
+        "fr": [
+          "mantra mariage",
+          "gauri shankar ardhangini",
+          "époux désiré",
+          "shiva parvati"
+        ],
+        "de": [
+          "ehemantra",
+          "gauri shankar ardhangini",
+          "wunschpartner mantra",
+          "shiva parvati"
+        ],
+        "es": [
+          "mantra matrimonio",
+          "gauri shankar ardhangini",
+          "esposo deseado",
+          "shiva parvati"
+        ],
+        "pt": [
+          "mantra casamento",
+          "gauri shankar ardhangini",
+          "marido desejado",
+          "shiva parvati"
+        ],
+        "id": [
+          "mantra jodoh",
+          "gauri shankar ardhangini",
+          "mantra pernikahan",
+          "siwa parvati"
+        ],
+        "th": [
+          "มนตราขอคู่ครอง",
+          "เคารี ศังกร อรรธางคินี",
+          "มนตราแต่งงาน",
+          "พระศิวะ พระแม่ปารวตี"
         ]
       },
       "audio": "hey_gauri_shankar_ardhangini.mp3"

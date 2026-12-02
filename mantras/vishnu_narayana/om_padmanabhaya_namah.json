@@ -4,26 +4,116 @@
   "category": "vishnu_narayana",
   "title": {
     "hi": "ॐ पद्मनाभाय नमः",
-    "en": "Om Padmanabhaya Namah"
+    "en": "Om Padmanabhaya Namah",
+    "sa": "ॐ पद्मनाभाय नमः",
+    "pa": "ਓਮ ਪਦਮਨਾਭਾਯ ਨਮਹ",
+    "gu": "ૐ પદ્મનાભાય નમઃ",
+    "mr": "ॐ पद्मनाभाय नमः",
+    "bn": "ওঁ পদ্মনাভায় নমঃ",
+    "as": "ওঁ পদ্মনাভায় নমঃ",
+    "ta": "ஓம் பத்மநாபாய நமஃ",
+    "te": "ఓం పద్మనాభాయ నమః",
+    "kn": "ಓಂ ಪದ್ಮನಾಭಾಯ ನಮಃ",
+    "ml": "ഓം പത്മനാഭായ നമഃ",
+    "or": "ଓଁ ପଦ୍ମନାଭାୟ ନମଃ",
+    "ne": "ॐ पद्मनाभाय नमः",
+    "fr": "Om Padmanabhaya Namah",
+    "de": "Om Padmanabhaya Namah",
+    "es": "Om Padmanabhaya Namah",
+    "pt": "Om Padmanabhaya Namah",
+    "id": "Om Padmanabhaya Namah",
+    "th": "โอม ปัทมนาภายะ นะมะห์"
   },
   "mantras": [
     {
       "id": "om_padmanabhaya_namah",
       "title": {
         "hi": "ॐ पद्मनाभाय नमः",
-        "en": "Om Padmanabhaya Namah"
+        "en": "Om Padmanabhaya Namah",
+        "sa": "ॐ पद्मनाभाय नमः",
+        "pa": "ਓਮ ਪਦਮਨਾਭਾਯ ਨਮਹ",
+        "gu": "ૐ પદ્મનાભાય નમઃ",
+        "mr": "ॐ पद्मनाभाय नमः",
+        "bn": "ওঁ পদ্মনাভায় নমঃ",
+        "as": "ওঁ পদ্মনাভায় নমঃ",
+        "ta": "ஓம் பத்மநாபாய நமஃ",
+        "te": "ఓం పద్మనాభాయ నమః",
+        "kn": "ಓಂ ಪದ್ಮನಾಭಾಯ ನಮಃ",
+        "ml": "ഓം പത്മനാഭായ നമഃ",
+        "or": "ଓଁ ପଦ୍ମନାଭାୟ ନମଃ",
+        "ne": "ॐ पद्मनाभाय नमः",
+        "fr": "Om Padmanabhaya Namah",
+        "de": "Om Padmanabhaya Namah",
+        "es": "Om Padmanabhaya Namah",
+        "pt": "Om Padmanabhaya Namah",
+        "id": "Om Padmanabhaya Namah",
+        "th": "โอม ปัทมนาภายะ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ पद्मनाभाय नमः॥",
-        "en": "Om Padmanābhāya Namaḥ"
+        "en": "Om Padmanābhāya Namaḥ",
+        "sa": "ॐ पद्मनाभाय नमः॥",
+        "pa": "ॐ ਪਦ੍ਮਨਾਭਾਯ ਨਮਹ॥",
+        "gu": "ૐ પદ્મનાભાય નમઃ॥",
+        "mr": "ॐ पद्मनाभाय नमः॥",
+        "bn": "ॐ পদ্মনাভায নমঃ॥",
+        "as": "ॐ পদ্মনাভায নমঃ॥",
+        "ta": "ஓம் பத்மநாபாய நமஃ..",
+        "te": "ఓం పద్మనాభాయ నమః॥",
+        "kn": "ಓಂ ಪದ್ಮನಾಭಾಯ ನಮಃ॥",
+        "ml": "ഓം പദ്മനാഭായ നമഃ॥",
+        "or": "ଓଁ ପଦ୍ମନାଭାଯ ନମଃ॥",
+        "ne": "ॐ पद्मनाभाय नमः॥",
+        "fr": "Om Padmanābhāya Namaḥ",
+        "de": "Om Padmanābhāya Namaḥ",
+        "es": "Om Padmanābhāya Namaḥ",
+        "pt": "Om Padmanābhāya Namaḥ",
+        "id": "Om Padmanābhāya Namaḥ",
+        "th": "Om Padmanābhāya Namaḥ"
       },
       "description": {
         "hi": "भगवान विष्णु के पद्मनाभ स्वरूप का संक्षिप्त एवं पवित्र मंत्र।",
-        "en": "A short sacred mantra dedicated to Lord Vishnu in His Padmanabha form."
+        "en": "A short sacred mantra dedicated to Lord Vishnu in His Padmanabha form.",
+        "sa": "भगवतः विष्णोः पद्मनाभस्वरूपस्य संक्षिप्तः पवित्रश्च मन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਵਿਸ਼ਨੂੰ ਦੇ ਪਦਮਨਾਭ ਸਰੂਪ ਦਾ ਸੰਖੇਪ ਅਤੇ ਪਵਿੱਤਰ ਮੰਤਰ।",
+        "gu": "ભગવાન વિષ્ણુના પદ્મનાભ સ્વરૂપનો સંક્ષિપ્ત અને પવિત્ર મંત્ર.",
+        "mr": "भगवान विष्णूच्या पद्मनाभ स्वरूपाचा संक्षिप्त आणि पवित्र मंत्र.",
+        "bn": "ভগবান বিষ্ণুর পদ্মনাভ রূপের সংক্ষিপ্ত ও পবিত্র মন্ত্র।",
+        "as": "ভগৱান বিষ্ণুৰ পদ্মনাভ স্বৰূপৰ সংক্ষিপ্ত আৰু পৱিত্ৰ মন্ত্ৰ।",
+        "ta": "பகவான் விஷ்ணுவின் பத்மநாப திருவடிவத்திற்கு அர்ப்பணிக்கப்பட்ட சுருக்கமான புனித மந்திரம்.",
+        "te": "శ్రీ మహావిష్ణువు యొక్క పద్మనాభ స్వరూపానికి అంకితమైన సంక్షిప్త పవిత్ర మంత్రం.",
+        "kn": "ಭಗವಾನ್ ವಿಷ್ಣುವಿನ ಪದ್ಮನಾಭ ಸ್ವರೂಪಕ್ಕೆ ಸಮರ್ಪಿತವಾದ ಸಂಕ್ಷಿಪ್ತ ಪವಿತ್ರ ಮಂತ್ರ.",
+        "ml": "ഭഗവാൻ വിഷ്ണുവിന്റെ പത്മനാഭ ഭാവത്തിന് സമർപ്പിച്ച ഹ്രസ്വവും പവിത്രവുമായ മന്ത്രം.",
+        "or": "ଭଗବାନ ବିଷ୍ଣୁଙ୍କ ପଦ୍ମନାଭ ସ୍ୱରୂପର ସଂକ୍ଷିପ୍ତ ଓ ପବିତ୍ର ମନ୍ତ୍ର।",
+        "ne": "भगवान् विष्णुको पद्मनाभ स्वरूपको संक्षिप्त र पवित्र मन्त्र।",
+        "fr": "Un court mantra sacré dédié au Seigneur Vishnou sous sa forme de Padmanabha.",
+        "de": "Ein kurzes heiliges Mantra für Gott Vishnu in Seiner Gestalt als Padmanabha.",
+        "es": "Un breve mantra sagrado dedicado al Señor Vishnu en Su forma de Padmanabha.",
+        "pt": "Um breve mantra sagrado dedicado ao Senhor Vishnu em Sua forma de Padmanabha.",
+        "id": "Mantra suci singkat yang dipersembahkan kepada Dewa Wisnu dalam wujud Padmanabha.",
+        "th": "มนตราอันสั้นและศักดิ์สิทธิ์แด่พระวิษณุในปางพระปัทมนาภะ"
       },
       "meaning": {
         "hi": "मैं भगवान पद्मनाभ को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Padmanabha."
+        "en": "I bow to Lord Padmanabha.",
+        "sa": "भगवन्तं पद्मनाभं प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਪਦਮਨਾਭ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન પદ્મનાભને પ્રણામ કરું છું.",
+        "mr": "मी भगवान पद्मनाभाला प्रणाम करतो.",
+        "bn": "আমি ভগবান পদ্মনাভকে প্রণাম করি।",
+        "as": "মই ভগৱান পদ্মনাভক প্ৰণাম জনাওঁ।",
+        "ta": "பகவான் பத்மநாபனை வணங்குகிறேன்.",
+        "te": "భగవాన్ పద్మనాభునికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಭಗವಾನ್ ಪದ್ಮನಾಭನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഭഗവാൻ പത്മനാഭനെ നമിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ପଦ୍ମନାଭଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् पद्मनाभलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Padmanabha.",
+        "de": "Ich verneige mich vor Gott Padmanabha.",
+        "es": "Me inclino ante el Señor Padmanabha.",
+        "pt": "Eu me inclino diante do Senhor Padmanabha.",
+        "id": "Aku bersujud kepada Dewa Padmanabha.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระปัทมนาภะ"
       },
       "keywords": {
         "hi": [
@@ -36,6 +126,114 @@
           "vishnu",
           "padmanabhaya namah",
           "narayana"
+        ],
+        "sa": [
+          "पद्मनाभः",
+          "विष्णुः",
+          "पद्मनाभाय नमः",
+          "नारायणः"
+        ],
+        "pa": [
+          "ਪਦਮਨਾਭ",
+          "ਵਿਸ਼ਨੂੰ",
+          "ਪਦਮਨਾਭਾਯ ਨਮਹ",
+          "ਨਾਰਾਇਣ"
+        ],
+        "gu": [
+          "પદ્મનાભ",
+          "વિષ્ણુ",
+          "પદ્મનાભાય નમઃ",
+          "નારાયણ"
+        ],
+        "mr": [
+          "पद्मनाभ",
+          "विष्णू",
+          "पद्मनाभाय नमः",
+          "नारायण"
+        ],
+        "bn": [
+          "পদ্মনাভ",
+          "বিষ্ণু",
+          "পদ্মনাভায় নমঃ",
+          "নারায়ণ"
+        ],
+        "as": [
+          "পদ্মনাভ",
+          "বিষ্ণু",
+          "পদ্মনাভায় নমঃ",
+          "নাৰায়ণ"
+        ],
+        "ta": [
+          "பத்மநாபன்",
+          "விஷ்ணு",
+          "பத்மநாபாய நமஃ",
+          "நாராயணன்"
+        ],
+        "te": [
+          "పద్మనాభుడు",
+          "విష్ణువు",
+          "పద్మనాభాయ నమః",
+          "నారాయణుడు"
+        ],
+        "kn": [
+          "ಪದ್ಮನಾಭ",
+          "ವಿಷ್ಣು",
+          "ಪದ್ಮನಾಭಾಯ ನಮಃ",
+          "ನಾರಾಯಣ"
+        ],
+        "ml": [
+          "പത്മനാഭൻ",
+          "വിഷ്ണു",
+          "പത്മനാഭായ നമഃ",
+          "നാരായണൻ"
+        ],
+        "or": [
+          "ପଦ୍ମନାଭ",
+          "ବିଷ୍ଣୁ",
+          "ପଦ୍ମନାଭାୟ ନମଃ",
+          "ନାରାୟଣ"
+        ],
+        "ne": [
+          "पद्मनाभ",
+          "विष्णु",
+          "पद्मनाभाय नमः",
+          "नारायण"
+        ],
+        "fr": [
+          "padmanabha",
+          "vishnou",
+          "padmanabhaya namah",
+          "narayana"
+        ],
+        "de": [
+          "padmanabha",
+          "vishnu",
+          "padmanabhaya namah",
+          "narayana"
+        ],
+        "es": [
+          "padmanabha",
+          "vishnu",
+          "padmanabhaya namah",
+          "narayana"
+        ],
+        "pt": [
+          "padmanabha",
+          "vishnu",
+          "padmanabhaya namah",
+          "narayana"
+        ],
+        "id": [
+          "padmanabha",
+          "wisnu",
+          "padmanabhaya namah",
+          "narayana"
+        ],
+        "th": [
+          "พระปัทมนาภะ",
+          "พระวิษณุ",
+          "ปัทมนาภายะ นะมะห์",
+          "พระนารายณ์"
         ]
       },
       "audio": ""

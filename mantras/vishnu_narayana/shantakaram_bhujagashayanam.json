@@ -4,26 +4,116 @@
   "category": "vishnu_narayana",
   "title": {
     "hi": "शान्ताकारं भुजगशयनम्",
-    "en": "Shantakaram Bhujagashayanam"
+    "en": "Shantakaram Bhujagashayanam",
+    "sa": "शान्ताकारं भुजगशयनम्",
+    "pa": "ਸ਼ਾਂਤਾਕਾਰਮ ਭੁਜਗਸ਼ਯਨਮ",
+    "gu": "શાન્તાકારં ભુજગશયનમ્",
+    "mr": "शान्ताकारं भुजगशयनम्",
+    "bn": "শান্তাকারং ভুজগশয়নম্",
+    "as": "শান্তাকাৰং ভুজগশয়নম্",
+    "ta": "சாந்தாகாரம் புஜகசயனம்",
+    "te": "శాంతాకారం భుజగశయనమ్",
+    "kn": "ಶಾಂತಾಕಾರಂ ಭುಜಗಶಯನಂ",
+    "ml": "ശാന്താകാരം ഭുജഗശയനം",
+    "or": "ଶାନ୍ତାକାରଂ ଭୁଜଗଶୟନମ୍",
+    "ne": "शान्ताकारं भुजगशयनम्",
+    "fr": "Shantakaram Bhujagashayanam",
+    "de": "Shantakaram Bhujagashayanam",
+    "es": "Shantakaram Bhujagashayanam",
+    "pt": "Shantakaram Bhujagashayanam",
+    "id": "Shantakaram Bhujagashayanam",
+    "th": "ศานตาการัม ภุชคะศะยะนัม"
   },
   "mantras": [
     {
       "id": "shantakaram_bhujagashayanam",
       "title": {
         "hi": "शान्ताकारं भुजगशयनम्",
-        "en": "Shantakaram Bhujagashayanam"
+        "en": "Shantakaram Bhujagashayanam",
+        "sa": "शान्ताकारं भुजगशयनम्",
+        "pa": "ਸ਼ਾਂਤਾਕਾਰਮ ਭੁਜਗਸ਼ਯਨਮ",
+        "gu": "શાન્તાકારં ભુજગશયનમ્",
+        "mr": "शान्ताकारं भुजगशयनम्",
+        "bn": "শান্তাকারং ভুজগশয়নম্",
+        "as": "শান্তাকাৰং ভুজগশয়নম্",
+        "ta": "சாந்தாகாரம் புஜகசயனம்",
+        "te": "శాంతాకారం భుజగశయనమ్",
+        "kn": "ಶಾಂತಾಕಾರಂ ಭುಜಗಶಯನಂ",
+        "ml": "ശാന്താകാരം ഭുജഗശയനം",
+        "or": "ଶାନ୍ତାକାରଂ ଭୁଜଗଶୟନମ୍",
+        "ne": "शान्ताकारं भुजगशयनम्",
+        "fr": "Shantakaram Bhujagashayanam",
+        "de": "Shantakaram Bhujagashayanam",
+        "es": "Shantakaram Bhujagashayanam",
+        "pt": "Shantakaram Bhujagashayanam",
+        "id": "Shantakaram Bhujagashayanam",
+        "th": "ศานตาการัม ภุชคะศะยะนัม"
       },
       "mantra": {
         "hi": "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशम्। विश्वाधारं गगनसदृशं मेघवर्णं शुभाङ्गम्॥ लक्ष्मीकान्तं कमलनयनं योगिभिर्ध्यानगम्यम्। वन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम्॥",
-        "en": "Śāntākāraṁ Bhujagaśayanaṁ Padmanābhaṁ Sureśam Viśvādhāraṁ Gaganasadṛśaṁ Meghavarṇaṁ Śubhāṅgam Lakṣmīkāntaṁ Kamalanayanaṁ Yogibhirdhyānagamyam Vande Viṣṇuṁ Bhavabhayaharaṁ Sarvalokaikanātham"
+        "en": "Śāntākāraṁ Bhujagaśayanaṁ Padmanābhaṁ Sureśam Viśvādhāraṁ Gaganasadṛśaṁ Meghavarṇaṁ Śubhāṅgam Lakṣmīkāntaṁ Kamalanayanaṁ Yogibhirdhyānagamyam Vande Viṣṇuṁ Bhavabhayaharaṁ Sarvalokaikanātham",
+        "sa": "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशम्। विश्वाधारं गगनसदृशं मेघवर्णं शुभाङ्गम्॥ लक्ष्मीकान्तं कमलनयनं योगिभिर्ध्यानगम्यम्। वन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम्॥",
+        "pa": "ਸ਼ਾਨ੍ਤਾਕਾਰਂ ਭੁਜਗਸ਼ਯਨਂ ਪਦ੍ਮਨਾਭਂ ਸੁਰੇਸ਼ਮ੍। ਵਿਸ਼੍ਵਾਧਾਰਂ ਗਗਨਸਦ੍ਰਿਸ਼ਂ ਮੇਘਵਰ੍ਣਂ ਸ਼ੁਭਾਙ੍ਗਮ੍॥ ਲਕ੍ਸ਼੍ਮੀਕਾਨ੍ਤਂ ਕਮਲਨਯਨਂ ਯੋਗਿਭਿਰ੍ਧ੍ਯਾਨਗਮ੍ਯਮ੍। ਵਨ੍ਦੇ ਵਿਸ਼੍ਣੁਂ ਭਵਭਯਹਰਂ ਸਰ੍ਵਲੋਕੈਕਨਾਥਮ੍॥",
+        "gu": "શાન્તાકારં ભુજગશયનં પદ્મનાભં સુરેશમ્। વિશ્વાધારં ગગનસદૃશં મેઘવર્ણં શુભાઙ્ગમ્॥ લક્ષ્મીકાન્તં કમલનયનં યોગિભિર્ધ્યાનગમ્યમ્। વન્દે વિષ્ણું ભવભયહરં સર્વલોકૈકનાથમ્॥",
+        "mr": "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशम्। विश्वाधारं गगनसदृशं मेघवर्णं शुभाङ्गम्॥ लक्ष्मीकान्तं कमलनयनं योगिभिर्ध्यानगम्यम्। वन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम्॥",
+        "bn": "শান্তাকারং ভুজগশযনং পদ্মনাভং সুরেশম্। বিশ্বাধারং গগনসদৃশং মেঘবর্ণং শুভাঙ্গম্॥ লক্ষ্মীকান্তং কমলনযনং যোগিভির্ধ্যানগম্যম্। বন্দে বিষ্ণুং ভবভযহরং সর্বলোকৈকনাথম্॥",
+        "as": "শান্তাকাৰং ভুজগশযনং পদ্মনাভং সুৰেশম্। ৱিশ্ৱাধাৰং গগনসদৃশং মেঘৱৰ্ণং শুভাঙ্গম্॥ লক্ষ্মীকান্তং কমলনযনং যোগিভিৰ্ধ্যানগম্যম্। ৱন্দে ৱিষ্ণুং ভৱভযহৰং সৰ্ৱলোকৈকনাথম্॥",
+        "ta": "ஶாந்தாகாரம் புஜகஶயநம் பத்மநாபம் ஸுரேஶம். விஶ்வாதாரம் ககநஸத்ரிஶம் மேகவர்ணம் ஶுபாங்கம்.. லக்ஷ்மீகாந்தம் கமலநயநம் யோகிபிர்த்யாநகம்யம். வந்தே விஷ்ணும் பவபயஹரம் ஸர்வலோகைகநாதம்..",
+        "te": "శాన్తాకారం భుజగశయనం పద్మనాభం సురేశమ్। విశ్వాధారం గగనసదృశం మేఘవర్ణం శుభాఙ్గమ్॥ లక్ష్మీకాన్తం కమలనయనం యోగిభిర్ధ్యానగమ్యమ్। వన్దే విష్ణుం భవభయహరం సర్వలోకైకనాథమ్॥",
+        "kn": "ಶಾನ್ತಾಕಾರಂ ಭುಜಗಶಯನಂ ಪದ್ಮನಾಭಂ ಸುರೇಶಮ್। ವಿಶ್ವಾಧಾರಂ ಗಗನಸದೃಶಂ ಮೇಘವರ್ಣಂ ಶುಭಾಙ್ಗಮ್॥ ಲಕ್ಷ್ಮೀಕಾನ್ತಂ ಕಮಲನಯನಂ ಯೋಗಿಭಿರ್ಧ್ಯಾನಗಮ್ಯಮ್। ವನ್ದೇ ವಿಷ್ಣುಂ ಭವಭಯಹರಂ ಸರ್ವಲೋಕೈಕನಾಥಮ್॥",
+        "ml": "ശാന്താകാരം ഭുജഗശയനം പദ്മനാഭം സുരേശമ്। വിശ്വാധാരം ഗഗനസദൃശം മേഘവര്ണം ശുഭാങ്ഗമ്॥ ലക്ഷ്മീകാന്തം കമലനയനം യോഗിഭിര്ധ്യാനഗമ്യമ്। വന്ദേ വിഷ്ണും ഭവഭയഹരം സര്വലോകൈകനാഥമ്॥",
+        "or": "ଶାନ୍ତାକାରଂ ଭୁଜଗଶଯନଂ ପଦ୍ମନାଭଂ ସୁରେଶମ୍। ବିଶ୍ବାଧାରଂ ଗଗନସଦୃଶଂ ମେଘବର୍ଣଂ ଶୁଭାଙ୍ଗମ୍॥ ଲକ୍ଷ୍ମୀକାନ୍ତଂ କମଲନଯନଂ ଯୋଗିଭିର୍ଧ୍ଯାନଗମ୍ଯମ୍। ବନ୍ଦେ ବିଷ୍ଣୁଂ ଭବଭଯହରଂ ସର୍ବଲୋକୈକନାଥମ୍॥",
+        "ne": "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशम्। विश्वाधारं गगनसदृशं मेघवर्णं शुभाङ्गम्॥ लक्ष्मीकान्तं कमलनयनं योगिभिर्ध्यानगम्यम्। वन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम्॥",
+        "fr": "Śāntākāraṁ Bhujagaśayanaṁ Padmanābhaṁ Sureśam Viśvādhāraṁ Gaganasadṛśaṁ Meghavarṇaṁ Śubhāṅgam Lakṣmīkāntaṁ Kamalanayanaṁ Yogibhirdhyānagamyam Vande Viṣṇuṁ Bhavabhayaharaṁ Sarvalokaikanātham",
+        "de": "Śāntākāraṁ Bhujagaśayanaṁ Padmanābhaṁ Sureśam Viśvādhāraṁ Gaganasadṛśaṁ Meghavarṇaṁ Śubhāṅgam Lakṣmīkāntaṁ Kamalanayanaṁ Yogibhirdhyānagamyam Vande Viṣṇuṁ Bhavabhayaharaṁ Sarvalokaikanātham",
+        "es": "Śāntākāraṁ Bhujagaśayanaṁ Padmanābhaṁ Sureśam Viśvādhāraṁ Gaganasadṛśaṁ Meghavarṇaṁ Śubhāṅgam Lakṣmīkāntaṁ Kamalanayanaṁ Yogibhirdhyānagamyam Vande Viṣṇuṁ Bhavabhayaharaṁ Sarvalokaikanātham",
+        "pt": "Śāntākāraṁ Bhujagaśayanaṁ Padmanābhaṁ Sureśam Viśvādhāraṁ Gaganasadṛśaṁ Meghavarṇaṁ Śubhāṅgam Lakṣmīkāntaṁ Kamalanayanaṁ Yogibhirdhyānagamyam Vande Viṣṇuṁ Bhavabhayaharaṁ Sarvalokaikanātham",
+        "id": "Śāntākāraṁ Bhujagaśayanaṁ Padmanābhaṁ Sureśam Viśvādhāraṁ Gaganasadṛśaṁ Meghavarṇaṁ Śubhāṅgam Lakṣmīkāntaṁ Kamalanayanaṁ Yogibhirdhyānagamyam Vande Viṣṇuṁ Bhavabhayaharaṁ Sarvalokaikanātham",
+        "th": "Śāntākāraṁ Bhujagaśayanaṁ Padmanābhaṁ Sureśam Viśvādhāraṁ Gaganasadṛśaṁ Meghavarṇaṁ Śubhāṅgam Lakṣmīkāntaṁ Kamalanayanaṁ Yogibhirdhyānagamyam Vande Viṣṇuṁ Bhavabhayaharaṁ Sarvalokaikanātham"
       },
       "description": {
         "hi": "भगवान विष्णु के दिव्य स्वरूप का ध्यान करने वाला अत्यंत प्रसिद्ध ध्यान श्लोक।",
-        "en": "A famous meditation verse describing the divine form of Lord Vishnu."
+        "en": "A famous meditation verse describing the divine form of Lord Vishnu.",
+        "sa": "भगवतः विष्णोः दिव्यस्वरूपस्य ध्यानं कारयन् अत्यन्तप्रसिद्धः ध्यानश्लोकः।",
+        "pa": "ਭਗਵਾਨ ਵਿਸ਼ਨੂੰ ਦੇ ਦਿਵਿਆ ਸਰੂਪ ਦਾ ਧਿਆਨ ਕਰਵਾਉਣ ਵਾਲਾ ਬਹੁਤ ਪ੍ਰਸਿੱਧ ਧਿਆਨ ਸ਼ਲੋਕ।",
+        "gu": "ભગવાન વિષ્ણુના દિવ્ય સ્વરૂપનું ધ્યાન ધરાવતો અત્યંત પ્રસિદ્ધ ધ્યાન શ્લોક.",
+        "mr": "भगवान विष्णूच्या दिव्य स्वरूपाचे ध्यान करणारा अत्यंत प्रसिद्ध ध्यान श्लोक.",
+        "bn": "ভগবান বিষ্ণুর দিব্য রূপের ধ্যানকারী অত্যন্ত প্রসিদ্ধ ধ্যান শ্লোক।",
+        "as": "ভগৱান বিষ্ণুৰ দিব্য স্বৰূপৰ ধ্যান কৰোৱা অতি প্ৰসিদ্ধ ধ্যান শ্লোক।",
+        "ta": "பகவான் விஷ்ணுவின் தெய்வீக திருவுருவத்தை வர்ணிக்கும் புகழ்பெற்ற தியான சுலோகம்.",
+        "te": "శ్రీ మహావిష్ణువు యొక్క దివ్య స్వరూపాన్ని వర్ణించే అత్యంత ప్రసిద్ధ ధ్యాన శ్లోకం.",
+        "kn": "ಭಗವಾನ್ ವಿಷ್ಣುವಿನ ದಿವ್ಯ ಸ್ವರೂಪವನ್ನು ವರ್ಣಿಸುವ ಪ್ರಸಿದ್ಧ ಧ್ಯಾನ ಶ್ಲೋಕ.",
+        "ml": "ഭഗവാൻ വിഷ്ണുവിന്റെ ദിവ്യരൂപത്തെ വർണ്ണിക്കുന്ന അതിപ്രശസ്തമായ ധ്യാനശ്ലോകം.",
+        "or": "ଭଗବାନ ବିଷ୍ଣୁଙ୍କ ଦିବ୍ୟ ସ୍ୱରୂପର ଧ୍ୟାନ କରାଉଥିବା ଅତ୍ୟନ୍ତ ପ୍ରସିଦ୍ଧ ଧ୍ୟାନ ଶ୍ଳୋକ।",
+        "ne": "भगवान् विष्णुको दिव्य स्वरूपको ध्यान गराउने अत्यन्त प्रसिद्ध ध्यान श्लोक।",
+        "fr": "Un célèbre verset de méditation décrivant la forme divine du Seigneur Vishnou.",
+        "de": "Ein berühmter Meditationsvers, der die göttliche Gestalt des Herrn Vishnu beschreibt.",
+        "es": "Un famoso verso de meditación que describe la forma divina del Señor Vishnu.",
+        "pt": "Um famoso verso de meditação que descreve a forma divina do Senhor Vishnu.",
+        "id": "Sloka meditasi terkenal yang menggambarkan wujud ilahi Dewa Wisnu.",
+        "th": "โศลกเจริญสมาธิอันเลื่องชื่อซึ่งพรรณนาพระวรกายอันศักดิ์สิทธิ์แห่งพระวิษณุ"
       },
       "meaning": {
         "hi": "मैं भगवान विष्णु को प्रणाम करता हूँ जो शांतस्वरूप, पद्मनाभ, लक्ष्मीपति तथा समस्त लोकों के स्वामी हैं।",
-        "en": "I bow to Lord Vishnu, the peaceful Lord, Padmanabha, consort of Lakshmi, and Lord of all worlds."
+        "en": "I bow to Lord Vishnu, the peaceful Lord, Padmanabha, consort of Lakshmi, and Lord of all worlds.",
+        "sa": "शान्ताकारं पद्मनाभं लक्ष्मीकान्तं समस्तलोकनाथं च भगवन्तं विष्णुं प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਵਿਸ਼ਨੂੰ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ ਜੋ ਸ਼ਾਂਤ ਸਰੂਪ, ਪਦਮਨਾਭ, ਲਕਸ਼ਮੀਪਤੀ ਅਤੇ ਸਾਰੇ ਲੋਕਾਂ ਦੇ ਸੁਆਮੀ ਹਨ।",
+        "gu": "હું ભગવાન વિષ્ણુને પ્રણામ કરું છું જે શાંતસ્વરૂપ, પદ્મનાભ, લક્ષ્મીપતિ અને સમસ્ત લોકોના સ્વામી છે.",
+        "mr": "मी शांतस्वरूप, पद्मनाभ, लक्ष्मीपती आणि सर्व लोकांचे स्वामी असलेल्या भगवान विष्णूंना प्रणाम करतो.",
+        "bn": "আমি শান্তস্বরূপ, পদ্মনাভ, লক্ষ্মীপতি এবং সমগ্র লোকের অধিপতি ভগবান বিষ্ণুকে প্রণাম করি।",
+        "as": "মই শান্তস্বৰূপ, পদ্মনাভ, লক্ষ্মীপতি আৰু সমগ্ৰ লোকৰ স্বামী ভগৱান বিষ্ণুক প্ৰণাম জনাওঁ।",
+        "ta": "சாந்தமான திருவுருவம் கொண்டவரும், பத்மநாபனும், லட்சுமியின் கணவரும், அனைத்து உலகங்களுக்கும் நாதனுமான பகவான் விஷ்ணுவை வணங்குகிறேன்.",
+        "te": "శాంత స్వరూపుడు, పద్మనాభుడు, లక్ష్మీపతి మరియు సకల లోకాలకు నాథుడైన శ్రీమహావిష్ణువుకు నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಶಾಂತ ಸ್ವರೂಪನೂ, ಪದ್ಮನಾಭನೂ, ಲಕ್ಷ್ಮೀಪತಿಯೂ ಮತ್ತು ಸಕಲ ಲೋಕಗಳ ಒಡೆಯನೂ ಆದ ಭಗವಾನ್ ವಿಷ್ಣುವಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ശാന്തസ്വരൂപനും പത്മനാഭനും ലക്ഷ്മീപതിയും സർവ്വലോകനാഥനുമായ ഭഗവാൻ വിഷ്ണുവിനെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ଶାନ୍ତସ୍ୱରୂପ, ପଦ୍ମନାଭ, ଲକ୍ଷ୍ମୀପତି ଏବଂ ସମସ୍ତ ଲୋକର ସ୍ୱାମୀ ଭଗବାନ ବିଷ୍ଣୁଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म शान्तस्वरूप, पद्मनाभ, लक्ष्मीपति तथा समस्त लोकका स्वामी भगवान् विष्णुलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Vishnou, le Seigneur paisible, Padmanabha, époux de Lakshmi et Seigneur de tous les mondes.",
+        "de": "Ich verneige mich vor Gott Vishnu, dem friedvollen Herrn, Padmanabha, Gemahl Lakshmis und Herrn aller Welten.",
+        "es": "Me inclino ante el Señor Vishnu, el Señor sereno, Padmanabha, consorte de Lakshmi y Señor de todos los mundos.",
+        "pt": "Eu me inclino diante do Senhor Vishnu, o Senhor sereno, Padmanabha, consorte de Lakshmi e Senhor de todos os mundos.",
+        "id": "Aku bersujud kepada Dewa Wisnu, Tuhan yang penuh kedamaian, Padmanabha, suami Dewi Lakshmi, dan Penguasa seluruh alam.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระวิษณุ พระผู้ทรงพระพักตร์อันสงบ พระปัทมนาภะ พระสวามีแห่งพระแม่ลักษมี และจอมแห่งโลกทั้งปวง"
       },
       "keywords": {
         "hi": [
@@ -37,6 +127,132 @@
           "vishnu dhyana",
           "vishnu",
           "narayana"
+        ],
+        "sa": [
+          "शान्ताकारम्",
+          "पद्मनाभः",
+          "विष्णुध्यानम्",
+          "विष्णुः",
+          "नारायणः"
+        ],
+        "pa": [
+          "ਸ਼ਾਂਤਾਕਾਰਮ",
+          "ਪਦਮਨਾਭ",
+          "ਵਿਸ਼ਨੂੰ ਧਿਆਨ",
+          "ਵਿਸ਼ਨੂੰ",
+          "ਨਾਰਾਇਣ"
+        ],
+        "gu": [
+          "શાન્તાકારમ્",
+          "પદ્મનાભ",
+          "વિષ્ણુ ધ્યાન",
+          "વિષ્ણુ",
+          "નારાયણ"
+        ],
+        "mr": [
+          "शान्ताकारम्",
+          "पद्मनाभ",
+          "विष्णू ध्यान",
+          "विष्णू",
+          "नारायण"
+        ],
+        "bn": [
+          "শান্তাকারম্",
+          "পদ্মনাভ",
+          "বিষ্ণু ধ্যান",
+          "বিষ্ণু",
+          "নারায়ণ"
+        ],
+        "as": [
+          "শান্তাকাৰম্",
+          "পদ্মনাভ",
+          "বিষ্ণু ধ্যান",
+          "বিষ্ণু",
+          "নাৰায়ণ"
+        ],
+        "ta": [
+          "சாந்தாகாரம்",
+          "பத்மநாபன்",
+          "விஷ்ணு தியானம்",
+          "விஷ்ணு",
+          "நாராயணன்"
+        ],
+        "te": [
+          "శాంతాకారం",
+          "పద్మనాభుడు",
+          "విష్ణు ధ్యానం",
+          "విష్ణువు",
+          "నారాయణుడు"
+        ],
+        "kn": [
+          "ಶಾಂತಾಕಾರಂ",
+          "ಪದ್ಮನಾಭ",
+          "ವಿಷ್ಣು ಧ್ಯಾನ",
+          "ವಿಷ್ಣು",
+          "ನಾರಾಯಣ"
+        ],
+        "ml": [
+          "ശാന്താകാരം",
+          "പത്മനാഭൻ",
+          "വിഷ്ണു ധ്യാനം",
+          "വിഷ്ണു",
+          "നാരായണൻ"
+        ],
+        "or": [
+          "ଶାନ୍ତାକାରମ୍",
+          "ପଦ୍ମନାଭ",
+          "ବିଷ୍ଣୁ ଧ୍ୟାନ",
+          "ବିଷ୍ଣୁ",
+          "ନାରାୟଣ"
+        ],
+        "ne": [
+          "शान्ताकारम्",
+          "पद्मनाभ",
+          "विष्णु ध्यान",
+          "विष्णु",
+          "नारायण"
+        ],
+        "fr": [
+          "shantakaram",
+          "padmanabha",
+          "méditation vishnou",
+          "vishnou",
+          "narayana"
+        ],
+        "de": [
+          "shantakaram",
+          "padmanabha",
+          "vishnu dhyana",
+          "vishnu",
+          "narayana"
+        ],
+        "es": [
+          "shantakaram",
+          "padmanabha",
+          "vishnu dhyana",
+          "vishnu",
+          "narayana"
+        ],
+        "pt": [
+          "shantakaram",
+          "padmanabha",
+          "vishnu dhyana",
+          "vishnu",
+          "narayana"
+        ],
+        "id": [
+          "shantakaram",
+          "padmanabha",
+          "wisnu dhyana",
+          "wisnu",
+          "narayana"
+        ],
+        "th": [
+          "ศานตาการัม",
+          "พระปัทมนาภะ",
+          "วิษณุธยาน",
+          "พระวิษณุ",
+          "พระนารายณ์"
         ]
       },
       "audio": ""

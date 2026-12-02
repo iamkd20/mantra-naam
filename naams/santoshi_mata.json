@@ -3,77 +3,275 @@
   "category": "santoshi_mata",
   "title": {
     "hi": "संतोषी माता",
-    "en": "Santoshi Mata"
+    "en": "Santoshi Mata",
+    "sa": "संतोषी माता",
+    "pa": "ਸੰਤੋਸ਼ੀ ਮਾਤਾ",
+    "gu": "સંતોષી માતા",
+    "mr": "संतोषी माता",
+    "bn": "সন্তোষী মাতা",
+    "as": "সন্তোষী মাতা",
+    "ta": "சந்தோஷி மாதா",
+    "te": "సంతోషి మాత",
+    "kn": "ಸಂತೋಷಿ ಮಾತೆ",
+    "ml": "സന്തോഷി മാതാവ്",
+    "or": "ସନ୍ତୋଷୀ ମାତା",
+    "ne": "सन्तोषी माता",
+    "fr": "Mère Santoshi",
+    "de": "Mutter Santoshi",
+    "es": "Madre Santoshi",
+    "pt": "Mãe Santoshi",
+    "id": "Bunda Santoshi",
+    "th": "พระแม่สันโตษี"
   },
   "names": [
     {
       "id": "santoshi_mata_santoshi_mata",
       "name": {
         "hi": "संतोषी माता",
-        "en": "Santoshi Mata"
+        "en": "Santoshi Mata",
+        "sa": "संतोषी माता",
+        "pa": "ਸਂਤੋਸ਼ੀ ਮਾਤਾ",
+        "gu": "સંતોષી માતા",
+        "mr": "संतोषी माता",
+        "bn": "সংতোষী মাতা",
+        "as": "সংতোষী মাতা",
+        "ta": "ஸம்தோஷீ மாதா",
+        "te": "సంతోషీ మాతా",
+        "kn": "ಸಂತೋಷೀ ಮಾತಾ",
+        "ml": "സംതോഷീ മാതാ",
+        "or": "ସଂତୋଷୀ ମାତା",
+        "ne": "संतोषी माता",
+        "fr": "Santoshi Mata",
+        "de": "Santoshi Mata",
+        "es": "Santoshi Mata",
+        "pt": "Santoshi Mata",
+        "id": "Santoshi Mata",
+        "th": "Santoshi Mata"
       }
     },
     {
       "id": "santoshi_mata_maa_santoshi",
       "name": {
         "hi": "माँ संतोषी",
-        "en": "Maa Santoshi"
+        "en": "Maa Santoshi",
+        "sa": "माँ संतोषी",
+        "pa": "ਮਾਁ ਸਂਤੋਸ਼ੀ",
+        "gu": "માઁ સંતોષી",
+        "mr": "माँ संतोषी",
+        "bn": "মাঁ সংতোষী",
+        "as": "মাঁ সংতোষী",
+        "ta": "மாம் ஸம்தோஷீ",
+        "te": "మాఀ సంతోషీ",
+        "kn": "ಮಾಁ ಸಂತೋಷೀ",
+        "ml": "മാഁ സംതോഷീ",
+        "or": "ମାଁ ସଂତୋଷୀ",
+        "ne": "माँ संतोषी",
+        "fr": "Maa Santoshi",
+        "de": "Maa Santoshi",
+        "es": "Maa Santoshi",
+        "pt": "Maa Santoshi",
+        "id": "Maa Santoshi",
+        "th": "Maa Santoshi"
       }
     },
     {
       "id": "santoshi_mata_santoshi",
       "name": {
         "hi": "संतोषी",
-        "en": "Santoshi"
+        "en": "Santoshi",
+        "sa": "संतोषी",
+        "pa": "ਸਂਤੋਸ਼ੀ",
+        "gu": "સંતોષી",
+        "mr": "संतोषी",
+        "bn": "সংতোষী",
+        "as": "সংতোষী",
+        "ta": "ஸம்தோஷீ",
+        "te": "సంతోషీ",
+        "kn": "ಸಂತೋಷೀ",
+        "ml": "സംതോഷീ",
+        "or": "ସଂତୋଷୀ",
+        "ne": "संतोषी",
+        "fr": "Santoshi",
+        "de": "Santoshi",
+        "es": "Santoshi",
+        "pt": "Santoshi",
+        "id": "Santoshi",
+        "th": "Santoshi"
       }
     },
     {
       "id": "santoshi_mata_jai_santoshi_mata",
       "name": {
         "hi": "जय संतोषी माता",
-        "en": "Jai Santoshi Mata"
+        "en": "Jai Santoshi Mata",
+        "sa": "जय संतोषी माता",
+        "pa": "ਜਯ ਸਂਤੋਸ਼ੀ ਮਾਤਾ",
+        "gu": "જય સંતોષી માતા",
+        "mr": "जय संतोषी माता",
+        "bn": "জয সংতোষী মাতা",
+        "as": "জয সংতোষী মাতা",
+        "ta": "ஜய ஸம்தோஷீ மாதா",
+        "te": "జయ సంతోషీ మాతా",
+        "kn": "ಜಯ ಸಂತೋಷೀ ಮಾತಾ",
+        "ml": "ജയ സംതോഷീ മാതാ",
+        "or": "ଜଯ ସଂତୋଷୀ ମାତା",
+        "ne": "जय संतोषी माता",
+        "fr": "Jai Santoshi Mata",
+        "de": "Jai Santoshi Mata",
+        "es": "Jai Santoshi Mata",
+        "pt": "Jai Santoshi Mata",
+        "id": "Jai Santoshi Mata",
+        "th": "Jai Santoshi Mata"
       }
     },
     {
       "id": "santoshi_mata_santosh_datri",
       "name": {
         "hi": "संतोषदात्री",
-        "en": "Santosh Datri"
+        "en": "Santosh Datri",
+        "sa": "संतोषदात्री",
+        "pa": "ਸਂਤੋਸ਼ਦਾਤ੍ਰੀ",
+        "gu": "સંતોષદાત્રી",
+        "mr": "संतोषदात्री",
+        "bn": "সংতোষদাত্রী",
+        "as": "সংতোষদাত্ৰী",
+        "ta": "ஸம்தோஷதாத்ரீ",
+        "te": "సంతోషదాత్రీ",
+        "kn": "ಸಂತೋಷದಾತ್ರೀ",
+        "ml": "സംതോഷദാത്രീ",
+        "or": "ସଂତୋଷଦାତ୍ରୀ",
+        "ne": "संतोषदात्री",
+        "fr": "Santosh Datri",
+        "de": "Santosh Datri",
+        "es": "Santosh Datri",
+        "pt": "Santosh Datri",
+        "id": "Santosh Datri",
+        "th": "Santosh Datri"
       }
     },
     {
       "id": "santoshi_mata_vratadhari",
       "name": {
         "hi": "व्रतधारी",
-        "en": "Vratadhari"
+        "en": "Vratadhari",
+        "sa": "व्रतधारी",
+        "pa": "ਵ੍ਰਤਧਾਰੀ",
+        "gu": "વ્રતધારી",
+        "mr": "व्रतधारी",
+        "bn": "ব্রতধারী",
+        "as": "ৱ্ৰতধাৰী",
+        "ta": "வ்ரததாரீ",
+        "te": "వ్రతధారీ",
+        "kn": "ವ್ರತಧಾರೀ",
+        "ml": "വ്രതധാരീ",
+        "or": "ବ୍ରତଧାରୀ",
+        "ne": "व्रतधारी",
+        "fr": "Vratadhari",
+        "de": "Vratadhari",
+        "es": "Vratadhari",
+        "pt": "Vratadhari",
+        "id": "Vratadhari",
+        "th": "Vratadhari"
       }
     },
     {
       "id": "santoshi_mata_shubhada",
       "name": {
         "hi": "शुभदा",
-        "en": "Shubhada"
+        "en": "Shubhada",
+        "sa": "शुभदा",
+        "pa": "ਸ਼ੁਭਦਾ",
+        "gu": "શુભદા",
+        "mr": "शुभदा",
+        "bn": "শুভদা",
+        "as": "শুভদা",
+        "ta": "ஶுபதா",
+        "te": "శుభదా",
+        "kn": "ಶುಭದಾ",
+        "ml": "ശുഭദാ",
+        "or": "ଶୁଭଦା",
+        "ne": "शुभदा",
+        "fr": "Shubhada",
+        "de": "Shubhada",
+        "es": "Shubhada",
+        "pt": "Shubhada",
+        "id": "Shubhada",
+        "th": "Shubhada"
       }
     },
     {
       "id": "santoshi_mata_mangalakari",
       "name": {
         "hi": "मंगलकरी",
-        "en": "Mangalakari"
+        "en": "Mangalakari",
+        "sa": "मंगलकरी",
+        "pa": "ਮਂਗਲਕਰੀ",
+        "gu": "મંગલકરી",
+        "mr": "मंगलकरी",
+        "bn": "মংগলকরী",
+        "as": "মংগলকৰী",
+        "ta": "மம்கலகரீ",
+        "te": "మంగలకరీ",
+        "kn": "ಮಂಗಲಕರೀ",
+        "ml": "മംഗലകരീ",
+        "or": "ମଂଗଲକରୀ",
+        "ne": "मंगलकरी",
+        "fr": "Mangalakari",
+        "de": "Mangalakari",
+        "es": "Mangalakari",
+        "pt": "Mangalakari",
+        "id": "Mangalakari",
+        "th": "Mangalakari"
       }
     },
     {
       "id": "santoshi_mata_shukravar_priya",
       "name": {
         "hi": "शुक्रवार प्रिया",
-        "en": "Shukravar Priya"
+        "en": "Shukravar Priya",
+        "sa": "शुक्रवार प्रिया",
+        "pa": "ਸ਼ੁਕ੍ਰਵਾਰ ਪ੍ਰਿਯਾ",
+        "gu": "શુક્રવાર પ્રિયા",
+        "mr": "शुक्रवार प्रिया",
+        "bn": "শুক্রবার প্রিযা",
+        "as": "শুক্ৰৱাৰ প্ৰিযা",
+        "ta": "ஶுக்ரவார ப்ரியா",
+        "te": "శుక్రవార ప్రియా",
+        "kn": "ಶುಕ್ರವಾರ ಪ್ರಿಯಾ",
+        "ml": "ശുക്രവാര പ്രിയാ",
+        "or": "ଶୁକ୍ରବାର ପ୍ରିଯା",
+        "ne": "शुक्रवार प्रिया",
+        "fr": "Shukravar Priya",
+        "de": "Shukravar Priya",
+        "es": "Shukravar Priya",
+        "pt": "Shukravar Priya",
+        "id": "Shukravar Priya",
+        "th": "Shukravar Priya"
       }
     },
     {
       "id": "santoshi_mata_ganesha_putri",
       "name": {
         "hi": "गणेश पुत्री",
-        "en": "Ganesha Putri"
+        "en": "Ganesha Putri",
+        "sa": "गणेश पुत्री",
+        "pa": "ਗਣੇਸ਼ ਪੁਤ੍ਰੀ",
+        "gu": "ગણેશ પુત્રી",
+        "mr": "गणेश पुत्री",
+        "bn": "গণেশ পুত্রী",
+        "as": "গণেশ পুত্ৰী",
+        "ta": "கணேஶ புத்ரீ",
+        "te": "గణేశ పుత్రీ",
+        "kn": "ಗಣೇಶ ಪುತ್ರೀ",
+        "ml": "ഗണേശ പുത്രീ",
+        "or": "ଗଣେଶ ପୁତ୍ରୀ",
+        "ne": "गणेश पुत्री",
+        "fr": "Ganesha Putri",
+        "de": "Ganesha Putri",
+        "es": "Ganesha Putri",
+        "pt": "Ganesha Putri",
+        "id": "Ganesha Putri",
+        "th": "Ganesha Putri"
       }
     }
   ]

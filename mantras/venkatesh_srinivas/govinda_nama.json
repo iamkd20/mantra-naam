@@ -4,26 +4,116 @@
   "category": "venkatesh_srinivas",
   "title": {
     "hi": "गोविंदा गोविंदा",
-    "en": "Govinda Govinda"
+    "en": "Govinda Govinda",
+    "sa": "गोविन्दा गोविन्दा",
+    "pa": "ਗੋਵਿੰਦਾ ਗੋਵਿੰਦਾ",
+    "gu": "ગોવિંદા ગોવિંદા",
+    "mr": "गोविंदा गोविंदा",
+    "bn": "গোবিন্দা গোবিন্দা",
+    "as": "গোবিন্দা গোবিন্দা",
+    "ta": "கோவிந்தா கோவிந்தா",
+    "te": "గోవిందా గోవిందా",
+    "kn": "ಗೋವಿಂದಾ ಗೋವಿಂದಾ",
+    "ml": "ഗോവിന്ദാ ഗോവിന്ദാ",
+    "or": "ଗୋବିନ୍ଦା ଗୋବିନ୍ଦା",
+    "ne": "गोविन्दा गोविन्दा",
+    "fr": "Govinda Govinda",
+    "de": "Govinda Govinda",
+    "es": "Govinda Govinda",
+    "pt": "Govinda Govinda",
+    "id": "Govinda Govinda",
+    "th": "โควินทา โควินทา"
   },
   "mantras": [
     {
       "id": "govinda_nama",
       "title": {
         "hi": "गोविंदा गोविंदा",
-        "en": "Govinda Govinda"
+        "en": "Govinda Govinda",
+        "sa": "गोविन्दा गोविन्दा",
+        "pa": "ਗੋਵਿੰਦਾ ਗੋਵਿੰਦਾ",
+        "gu": "ગોવિંદા ગોવિંદા",
+        "mr": "गोविंदा गोविंदा",
+        "bn": "গোবিন্দা গোবিন্দা",
+        "as": "গোবিন্দা গোবিন্দা",
+        "ta": "கோவிந்தா கோவிந்தா",
+        "te": "గోవిందా గోవిందా",
+        "kn": "ಗೋವಿಂದಾ ಗೋವಿಂದಾ",
+        "ml": "ഗോവിന്ദാ ഗോവിന്ദാ",
+        "or": "ଗୋବିନ୍ଦା ଗୋବିନ୍ଦା",
+        "ne": "गोविन्दा गोविन्दा",
+        "fr": "Govinda Govinda",
+        "de": "Govinda Govinda",
+        "es": "Govinda Govinda",
+        "pt": "Govinda Govinda",
+        "id": "Govinda Govinda",
+        "th": "โควินทา โควินทา"
       },
       "mantra": {
         "hi": "गोविंदा गोविंदा ॥",
-        "en": "Govinda Govinda."
+        "en": "Govinda Govinda.",
+        "sa": "गोविंदा गोविंदा ॥",
+        "pa": "ਗੋਵਿਂਦਾ ਗੋਵਿਂਦਾ ॥",
+        "gu": "ગોવિંદા ગોવિંદા ॥",
+        "mr": "गोविंदा गोविंदा ॥",
+        "bn": "গোবিংদা গোবিংদা ॥",
+        "as": "গোৱিংদা গোৱিংদা ॥",
+        "ta": "கோவிம்தா கோவிம்தா ..",
+        "te": "గోవిందా గోవిందా ॥",
+        "kn": "ಗೋವಿಂದಾ ಗೋವಿಂದಾ ॥",
+        "ml": "ഗോവിംദാ ഗോവിംദാ ॥",
+        "or": "ଗୋବିଂଦା ଗୋବିଂଦା ॥",
+        "ne": "गोविंदा गोविंदा ॥",
+        "fr": "Govinda Govinda.",
+        "de": "Govinda Govinda.",
+        "es": "Govinda Govinda.",
+        "pt": "Govinda Govinda.",
+        "id": "Govinda Govinda.",
+        "th": "Govinda Govinda."
       },
       "description": {
         "hi": "तिरुपति और वैष्णव भक्ति में अत्यंत लोकप्रिय नाम-स्मरण।",
-        "en": "A devotional chant associated with Govinda Govinda, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "en": "A devotional chant associated with Govinda Govinda, traditionally used for remembrance, reflection, and focused spiritual practice.",
+        "sa": "तिरुपति-परम्परायां वैष्णवभक्तौ च अत्यन्तं लोकप्रियं नामस्मरणम्।",
+        "pa": "ਤਿਰੂਪਤੀ ਅਤੇ ਵੈਸ਼ਨਵ ਭਗਤੀ ਵਿੱਚ ਬਹੁਤ ਹੀ ਹਰਮਨਪਿਆਰਾ ਨਾਮ-ਸਿਮਰਨ।",
+        "gu": "તિરુપતિ અને વૈષ્ણવ ભક્તિમાં અત્યંત લોકપ્રિય નામ-સ્મરણ.",
+        "mr": "तिरुपती आणि वैष्णव भक्तीमध्ये अत्यंत लोकप्रिय नामस्मरण.",
+        "bn": "তিরুপতি এবং বৈষ্ণব ভক্তিতে অত্যন্ত জনপ্রিয় নামস্মরণ।",
+        "as": "তিৰুপতি আৰু বৈষ্ণৱ ভক্তিত অতি জনপ্ৰিয় নামস্মৰণ।",
+        "ta": "திருப்பதி மற்றும் வைணவ பக்தி மரபில் மிகவும் பிரபலமான திருநாம ஸ்மரணை.",
+        "te": "తిరుపతి మరియు వైష్ణవ భక్తి సంప్రదాయంలో అత్యంత ప్రజాదరణ పొందిన నామస్మరణ.",
+        "kn": "ತಿರುಪತಿ ಮತ್ತು ವೈಷ್ಣವ ಭಕ್ತಿ ಪರಂಪರೆಯಲ್ಲಿ ಅತ್ಯಂತ ಜನಪ್ರಿಯವಾದ ನಾಮಸ್ಮರಣೆ.",
+        "ml": "തിരുപ്പതിയിലും വൈഷ്ണവ ഭക്തിയിലും ഏറെ പ്രചാരമുള്ള നാമസ്മരണ.",
+        "or": "ତିରୁପତି ଏବଂ ବୈଷ୍ଣବ ଭକ୍ତିରେ ଅତ୍ୟନ୍ତ ଲୋକପ୍ରିୟ ନାମ-ସ୍ମରଣ।",
+        "ne": "तिरुपति र वैष्णव भक्तिमा अत्यन्त लोकप्रिय नाम-स्मरण।",
+        "fr": "Un chant dévotionnel associé à « Govinda Govinda », traditionnellement récité dans la ferveur de Tirupati pour le recueillement et la pratique spirituelle.",
+        "de": "Ein hingebungsvoller Gesang um „Govinda Govinda“, der traditionell für Besinnung, Einkehr und spirituelle Praxis genutzt wird.",
+        "es": "Un canto devocional asociado con «Govinda Govinda», usado tradicionalmente para el recuerdo, la reflexión y la práctica espiritual.",
+        "pt": "Um cântico devocional associado a “Govinda Govinda”, tradicionalmente usado para lembrança, reflexão e prática espiritual.",
+        "id": "Pelantunan bakti yang dikaitkan dengan “Govinda Govinda”, secara tradisional digunakan untuk mengenang, merenung, dan latihan spiritual.",
+        "th": "บทสวดขานพระนาม “โควินทา โควินทา” อันเป็นที่นิยมยิ่งในสายภักดีแห่งติรูปติและไวษณพ เพื่อการระลึกถึงและเจริญสมาธิ"
       },
       "meaning": {
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
+        "sa": "अयं जपः सम्बद्ध-आराध्यं वा आध्यात्मिकपरम्परां प्रति श्रद्धां स्मरणं च आध्यात्मिकप्रेरणायाः भावं च व्यनक्ति।",
+        "pa": "ਇਹ ਜਾਪ ਸਬੰਧਤ ਆਰਾਧਿਆ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਣਾ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જપ સંબંધિત આરાધ્ય અથવા આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप संबंधित आराध्य किंवा आध्यात्मिक परंपरेबद्दल श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ সংশ্লিষ্ট আরাধ্য বা আধ্যাত্মিক ঐতিহ্যের প্রতি শ্রদ্ধা, স্মরণ এবং আধ্যাত্মিক অনুপ্রেরণার অনুভূতি প্রকাশ করে।",
+        "as": "এই জপে সংশ্লিষ্ট আৰাধ্য বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱনা প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம் தொடர்புடைய இறைவன் அல்லது ஆன்மீக மரபின் மீதான பக்தி, நினைவுகூரல் மற்றும் ஆன்மீக உத்வேகம் பெறும் உணர்வை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం సంబంధిత ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణను పొందే భావనను వ్యక్తపరుస్తుంది.",
+        "kn": "ಈ ಜಪವು ಸಂಬಂಧಿತ ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಮೇಲಿನ ಶ್ರದ್ಧೆ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ബന്ധപ്പെട്ട ആരാധനാമൂർത്തിയോടും ആത്മീയ പാരമ്പര്യത്തോടുമുള്ള ഭക്തി, സ്മരണ, ആത്മീയ പ്രചോദനം എന്നിവയെ പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ସମ୍ବନ୍ଧିତ ଆରାଧ୍ୟ କିମ୍ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप सम्बन्धित आराध्य वा आध्यात्मिक परम्पराप्रतिको श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime le respect, le souvenir et l’intention dévotionnelle de puiser une inspiration spirituelle auprès de la divinité ou tradition associée.",
+        "de": "Dieser Gesang drückt Ehrfurcht, Gedenken und die hingebungsvolle Absicht aus, durch die jeweilige spirituelle Tradition oder Gottheit Inspiration zu finden.",
+        "es": "Este canto expresa reverencia, recuerdo y la intención devocional de buscar inspiración a través de la tradición espiritual o deidad asociada.",
+        "pt": "Este cântico expressa reverência, lembrança e a intenção devocional de buscar inspiração por meio da tradição espiritual ou divindade associada.",
+        "id": "Pelantunan ini mengungkapkan rasa hormat, ingatan, serta niat bakti untuk memohon inspirasi melalui tradisi spiritual atau dewa yang terkait.",
+        "th": "บทสวดนี้แสดงถึงความเคารพ การระลึกถึง และความตั้งใจอันเปี่ยมด้วยศรัทธาในการแสวงหาแรงบันดาลใจผ่านเทพเจ้าหรือสายธรรมที่เกี่ยวข้อง"
       },
       "keywords": {
         "hi": [
@@ -47,6 +137,168 @@
           "mntra",
           "mantr",
           "matra"
+        ],
+        "sa": [
+          "गोविन्दा गोविन्दा",
+          "गोविन्दनाम",
+          "वेंकटेशः",
+          "मन्त्रः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः"
+        ],
+        "pa": [
+          "ਗੋਵਿੰਦਾ ਗੋਵਿੰਦਾ",
+          "ਗੋਵਿੰਦ ਨਾਮ",
+          "ਵੇਂਕਟੇਸ਼",
+          "ਮੰਤਰ",
+          "ਜਾਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ"
+        ],
+        "gu": [
+          "ગોવિંદા ગોવિંદા",
+          "ગોવિંદ નામ",
+          "વેંકટેશ",
+          "મંત્ર",
+          "જપ",
+          "ધ્યાન",
+          "ભક્તિ"
+        ],
+        "mr": [
+          "गोविंदा गोविंदा",
+          "गोविंद नाम",
+          "व्यंकटेश",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ती"
+        ],
+        "bn": [
+          "গোবিন্দা গোবিন্দা",
+          "গোবিন্দ নাম",
+          "বেঙ্কটেশ",
+          "মন্ত্র",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "as": [
+          "গোবিন্দা গোবিন্দা",
+          "গোবিন্দ নাম",
+          "বেংকটেশ",
+          "মন্ত্ৰ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "ta": [
+          "கோவிந்தா கோவிந்தா",
+          "கோவிந்த நாமம்",
+          "வெங்கடேசன்",
+          "மந்திரம்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி"
+        ],
+        "te": [
+          "గోవిందా గోవిందా",
+          "గోవింద నామం",
+          "వేంకటేశ్వర",
+          "మంత్రం",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి"
+        ],
+        "kn": [
+          "ಗೋವಿಂದಾ ಗೋವಿಂದಾ",
+          "ಗೋವಿಂದ ನಾಮ",
+          "ವೆಂಕಟೇಶ",
+          "ಮಂತ್ರ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ"
+        ],
+        "ml": [
+          "ഗോവിന്ദാ ഗോവിന്ദാ",
+          "ഗോവിന്ദ നാമം",
+          "വെങ്കിടേശൻ",
+          "മന്ത്രം",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി"
+        ],
+        "or": [
+          "ଗୋବିନ୍ଦା ଗୋବିନ୍ଦା",
+          "ଗୋବିନ୍ଦ ନାମ",
+          "ଭେଙ୍କଟେଶ",
+          "ମନ୍ତ୍ର",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି"
+        ],
+        "ne": [
+          "गोविन्दा गोविन्दा",
+          "गोविन्द नाम",
+          "वेंकटेश",
+          "मन्त्र",
+          "जप",
+          "ध्यान",
+          "भक्ति"
+        ],
+        "fr": [
+          "govinda govinda",
+          "govinda nama",
+          "venkatesh srinivas",
+          "mantra",
+          "japa",
+          "méditation",
+          "dévotion"
+        ],
+        "de": [
+          "govinda govinda",
+          "govinda nama",
+          "venkatesh srinivas",
+          "mantra",
+          "japa",
+          "meditation",
+          "hingabe"
+        ],
+        "es": [
+          "govinda govinda",
+          "govinda nama",
+          "venkatesh srinivas",
+          "mantra",
+          "japa",
+          "meditación",
+          "devoción"
+        ],
+        "pt": [
+          "govinda govinda",
+          "govinda nama",
+          "venkatesh srinivas",
+          "mantra",
+          "japa",
+          "meditação",
+          "devoção"
+        ],
+        "id": [
+          "govinda govinda",
+          "govinda nama",
+          "venkatesh srinivas",
+          "mantra",
+          "japa",
+          "meditasi",
+          "bakti"
+        ],
+        "th": [
+          "โควินทา โควินทา",
+          "โควินทมนต์",
+          "พระเวงกเฏศวร",
+          "มนต์",
+          "ภาวนา",
+          "สมาธิ",
+          "ศรัทธา"
         ]
       },
       "audio": "govinda_nama.mp3"

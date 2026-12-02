@@ -3,36 +3,221 @@
   "id": "brahma_beej",
   "category": "brahma",
   "title": {
+    "en": "Brahma Beej Mantra",
     "hi": "ब्रह्मा बीज मंत्र",
-    "en": "Brahma Beej Mantra"
+    "sa": "ब्रह्मा बीजमन्त्रः",
+    "pa": "ਬ੍ਰਹਮਾ ਬੀਜ ਮੰਤਰ",
+    "gu": "બ્રહ્મા બીજ મંત્ર",
+    "mr": "ब्रह्मा बीज मंत्र",
+    "bn": "ব্রহ্মা বীজ মন্ত্র",
+    "as": "ব্ৰহ্মা বীজ মন্ত্ৰ",
+    "ta": "பிரம்மா பீஜ மந்திரம்",
+    "te": "బ్రహ్మ బీజ మంత్రం",
+    "kn": "ಬ್ರಹ್ಮ ಬೀಜ ಮಂತ್ರ",
+    "ml": "ബ്രഹ്മ ബീജമന്ത്രം",
+    "or": "ବ୍ରହ୍ମା ବୀଜ ମନ୍ତ୍ର",
+    "ne": "ब्रह्मा बीज मन्त्र",
+    "fr": "Bija Mantra de Brahma",
+    "de": "Brahma-Bija-Mantra",
+    "es": "Mantra Beej de Brahma",
+    "pt": "Mantra Beej de Brahma",
+    "id": "Mantra Beej Brahma",
+    "th": "พีชะมนตราพระพรหม"
   },
   "mantras": [
     {
       "id": "brahma_beej",
       "title": {
+        "en": "Brahma Beej Mantra",
         "hi": "ब्रह्मा बीज मंत्र",
-        "en": "Brahma Beej Mantra"
+        "sa": "ब्रह्मा बीजमन्त्रः",
+        "pa": "ਬ੍ਰਹਮਾ ਬੀਜ ਮੰਤਰ",
+        "gu": "બ્રહ્મા બીજ મંત્ર",
+        "mr": "ब्रह्मा बीज मंत्र",
+        "bn": "ব্রহ্মা বীজ মন্ত্র",
+        "as": "ব্ৰহ্মা বীজ মন্ত্ৰ",
+        "ta": "பிரம்மா பீஜ மந்திரம்",
+        "te": "బ్రహ్మ బీజ మంత్రం",
+        "kn": "ಬ್ರಹ್ಮ ಬೀಜ ಮಂತ್ರ",
+        "ml": "ബ്രഹ്മ ബീജമന്ത്രം",
+        "or": "ବ୍ରହ୍ମା ବୀଜ ମନ୍ତ୍ର",
+        "ne": "ब्रह्मा बीज मन्त्र",
+        "fr": "Bija Mantra de Brahma",
+        "de": "Brahma-Bija-Mantra",
+        "es": "Mantra Beej de Brahma",
+        "pt": "Mantra Beej de Brahma",
+        "id": "Mantra Beej Brahma",
+        "th": "พีชะมนตราพระพรหม"
       },
       "mantra": {
         "hi": "ॐ ऐं ह्रीं श्रीं क्लीं सौः सः हंसाय नमः॥",
-        "en": "Om Aim Hreem Shreem Kleem Sauh Sah Hamsaya Namah"
+        "en": "Om Aim Hreem Shreem Kleem Sauh Sah Hamsaya Namah",
+        "sa": "ॐ ऐं ह्रीं श्रीं क्लीं सौः सः हंसाय नमः॥",
+        "pa": "ॐ ਐਂ ਹ੍ਰੀਂ ਸ਼੍ਰੀਂ ਕ੍ਲੀਂ ਸੌਹ ਸਹ ਹਂਸਾਯ ਨਮਹ॥",
+        "gu": "ૐ ઐં હ્રીં શ્રીં ક્લીં સૌઃ સઃ હંસાય નમઃ॥",
+        "mr": "ॐ ऐं ह्रीं श्रीं क्लीं सौः सः हंसाय नमः॥",
+        "bn": "ॐ ঐং হ্রীং শ্রীং ক্লীং সৌঃ সঃ হংসায নমঃ॥",
+        "as": "ॐ ঐং হ্ৰীং শ্ৰীং ক্লীং সৌঃ সঃ হংসায নমঃ॥",
+        "ta": "ஓம் ஐம் ஹ்ரீம் ஶ்ரீம் க்லீம் ஸௌஃ ஸஃ ஹம்ஸாய நமஃ..",
+        "te": "ఓం ఐం హ్రీం శ్రీం క్లీం సౌః సః హంసాయ నమః॥",
+        "kn": "ಓಂ ಐಂ ಹ್ರೀಂ ಶ್ರೀಂ ಕ್ಲೀಂ ಸೌಃ ಸಃ ಹಂಸಾಯ ನಮಃ॥",
+        "ml": "ഓം ഐം ഹ്രീം ശ്രീം ക്ലീം സൌഃ സഃ ഹംസായ നമഃ॥",
+        "or": "ଓଁ ଐଂ ହ୍ରୀଂ ଶ୍ରୀଂ କ୍ଲୀଂ ସୌଃ ସଃ ହଂସାଯ ନମଃ॥",
+        "ne": "ॐ ऐं ह्रीं श्रीं क्लीं सौः सः हंसाय नमः॥",
+        "fr": "Om Aim Hreem Shreem Kleem Sauh Sah Hamsaya Namah",
+        "de": "Om Aim Hreem Shreem Kleem Sauh Sah Hamsaya Namah",
+        "es": "Om Aim Hreem Shreem Kleem Sauh Sah Hamsaya Namah",
+        "pt": "Om Aim Hreem Shreem Kleem Sauh Sah Hamsaya Namah",
+        "id": "Om Aim Hreem Shreem Kleem Sauh Sah Hamsaya Namah",
+        "th": "Om Aim Hreem Shreem Kleem Sauh Sah Hamsaya Namah"
       },
       "description": {
+        "en": "Beej mantra of Lord Brahma.",
         "hi": "भगवान ब्रह्मा का बीज मंत्र।",
-        "en": "Beej mantra of Lord Brahma."
+        "sa": "भगवतः ब्रह्मणः बीजमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਬ੍ਰਹਮਾ ਦਾ ਬੀਜ ਮੰਤਰ।",
+        "gu": "ભગવાન બ્રહ્માનો બીજ મંત્ર.",
+        "mr": "भगवान ब्रह्मा यांचा बीज मंत्र.",
+        "bn": "ভগবান ব্রহ্মার বীজ মন্ত্র।",
+        "as": "ভগৱান ব্ৰহ্মাৰ বীজ মন্ত্ৰ।",
+        "ta": "பிரம்ம தேவரின் பீஜ மந்திரம்.",
+        "te": "బ్రహ్మ దేవుని బీజ మంత్రం.",
+        "kn": "ಬ್ರಹ್ಮ ದೇವರ ಬೀಜ ಮಂತ್ರ.",
+        "ml": "ബ്രഹ്മദേവന്റെ ബീജമന്ത്രം.",
+        "or": "ଭଗବାନ ବ୍ରହ୍ମାଙ୍କ ବୀଜ ମନ୍ତ୍ର।",
+        "ne": "भगवान् ब्रह्माको बीज मन्त्र।",
+        "fr": "Mantra Beej du Seigneur Brahma.",
+        "de": "Bija-Mantra von Lord Brahma.",
+        "es": "Mantra Beej del Señor Brahma.",
+        "pt": "Mantra Beej do Senhor Brahma.",
+        "id": "Mantra Beej Dewa Brahma.",
+        "th": "พีชะมนตราแห่งพระพรหม"
       },
       "meaning": {
+        "en": "I bow to the creator Brahma.",
         "hi": "मैं सृष्टिकर्ता ब्रह्मा को प्रणाम करता हूँ।",
-        "en": "I bow to the creator Brahma."
+        "sa": "अहं सृष्टिकर्तारं ब्रह्माणं प्रणमामि।",
+        "pa": "ਮੈਂ ਸ੍ਰਿਸ਼ਟੀਕਰਤਾ ਬ੍ਰਹਮਾ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું સૃષ્ટિકર્તા બ્રહ્માને પ્રણામ કરું છું.",
+        "mr": "मी सृष्टिकर्ते ब्रह्मा यांना प्रणाम करतो.",
+        "bn": "আমি সৃষ্টিকর্তা ব্রহ্মাকে প্রণাম করি।",
+        "as": "মই সৃষ্টিকৰ্তা ব্ৰহ্মাক প্ৰণাম জনাওঁ।",
+        "ta": "படைப்புக் கடவுளான பிரம்மனை வணங்குகிறேன்.",
+        "te": "సృష్టికర్త అయిన బ్రహ్మ దేవునికి నమస్కరిస్తున్నాను.",
+        "kn": "ಸೃಷ್ಟಿಕರ್ತನಾದ ಬ್ರಹ್ಮನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "സൃഷ്ടികർത്താവായ ബ്രഹ്മാവിനെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ସୃଷ୍ଟିକର୍ତ୍ତା ବ୍ରହ୍ମାଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म सृष्टिकर्ता ब्रह्मालाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant Brahma, le créateur.",
+        "de": "Ich verneige mich vor dem Schöpfer Brahma.",
+        "es": "Me inclino ante el creador Brahma.",
+        "pt": "Eu me inclino diante do criador Brahma.",
+        "id": "Aku bersujud kepada sang pencipta Brahma.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระพรหมผู้ทรงสร้างโลก"
       },
       "keywords": {
+        "en": [
+          "beej",
+          "brahma"
+        ],
         "hi": [
           "बीज",
           "ब्रह्मा"
         ],
-        "en": [
+        "sa": [
+          "बीजम्",
+          "ब्रह्मा",
+          "बीजमन्त्रः"
+        ],
+        "pa": [
+          "ਬੀਜ",
+          "ਬ੍ਰਹਮਾ",
+          "ਬੀਜ ਮੰਤਰ"
+        ],
+        "gu": [
+          "બીજ",
+          "બ્રહ્મા",
+          "બીજ મંત્ર"
+        ],
+        "mr": [
+          "बीज",
+          "ब्रह्मा",
+          "बीज मंत्र"
+        ],
+        "bn": [
+          "বীজ",
+          "ব্রহ্মা",
+          "বীজ মন্ত্র"
+        ],
+        "as": [
+          "বীজ",
+          "ব্ৰহ্মা",
+          "বীজ মন্ত্ৰ"
+        ],
+        "ta": [
+          "பீஜம்",
+          "பிரம்மா",
+          "பீஜ மந்திரம்"
+        ],
+        "te": [
+          "బీజం",
+          "బ్రహ్మ",
+          "బీజ మంత్రం"
+        ],
+        "kn": [
+          "ಬೀಜ",
+          "ಬ್ರಹ್ಮ",
+          "ಬೀಜ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ബീജം",
+          "ബ്രഹ്മാവ്",
+          "ബീജമന്ത്രം"
+        ],
+        "or": [
+          "ବୀଜ",
+          "ବ୍ରହ୍ମା",
+          "ବୀଜ ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "बीज",
+          "ब्रह्मा",
+          "बीज मन्त्र"
+        ],
+        "fr": [
+          "bija",
           "beej",
-          "brahma"
+          "brahma",
+          "mantra"
+        ],
+        "de": [
+          "bija",
+          "beej",
+          "brahma",
+          "mantra"
+        ],
+        "es": [
+          "bija",
+          "beej",
+          "brahma",
+          "mantra"
+        ],
+        "pt": [
+          "bija",
+          "beej",
+          "brahma",
+          "mantra"
+        ],
+        "id": [
+          "bija",
+          "beej",
+          "brahma",
+          "mantra"
+        ],
+        "th": [
+          "พีชะ",
+          "พระพรหม",
+          "พีชะมนตรา"
         ]
       },
       "audio": ""

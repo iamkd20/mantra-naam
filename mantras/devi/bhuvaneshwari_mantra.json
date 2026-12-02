@@ -4,26 +4,116 @@
   "category": "devi",
   "title": {
     "hi": "भुवनेश्वरी मंत्र",
-    "en": "Bhuvaneshwari Mantra"
+    "en": "Bhuvaneshwari Mantra",
+    "sa": "भुवनेश्वरीमन्त्रः",
+    "pa": "ਭੁਵਨੇਸ਼ਵਰੀ ਮੰਤਰ",
+    "gu": "ભુવનેશ્વરી મંત્ર",
+    "mr": "भुवनेश्वरी मंत्र",
+    "bn": "ভুবনেশ্বরী মন্ত্র",
+    "as": "ভুৱনেশ্বৰী মন্ত্ৰ",
+    "ta": "புவனேஸ்வரி மந்திரம்",
+    "te": "భువనేశ్వరీ మంత్రం",
+    "kn": "ಭುವನೇಶ್ವರಿ ಮಂತ್ರ",
+    "ml": "ഭുവനേശ്വരി മന്ത്രം",
+    "or": "ଭୁବନେଶ୍ୱରୀ ମନ୍ତ୍ର",
+    "ne": "भुवनेश्वरी मन्त्र",
+    "fr": "Mantra de Bhuvaneshwari",
+    "de": "Bhuvaneshwari-Mantra",
+    "es": "Mantra de Bhuvaneshwari",
+    "pt": "Mantra de Bhuvaneshwari",
+    "id": "Mantra Bhuvaneshwari",
+    "th": "มนต์พระแม่ภุวเนศวรี"
   },
   "mantras": [
     {
       "id": "bhuvaneshwari_mantra",
       "title": {
         "hi": "भुवनेश्वरी मंत्र",
-        "en": "Bhuvaneshwari Mantra"
+        "en": "Bhuvaneshwari Mantra",
+        "sa": "भुवनेश्वरीमन्त्रः",
+        "pa": "ਭੁਵਨੇਸ਼ਵਰੀ ਮੰਤਰ",
+        "gu": "ભુવનેશ્વરી મંત્ર",
+        "mr": "भुवनेश्वरी मंत्र",
+        "bn": "ভুবনেশ্বরী মন্ত্র",
+        "as": "ভুৱনেশ্বৰী মন্ত্ৰ",
+        "ta": "புவனேஸ்வரி மந்திரம்",
+        "te": "భువనేశ్వరీ మంత్రం",
+        "kn": "ಭುವನೇಶ್ವರಿ ಮಂತ್ರ",
+        "ml": "ഭുവനേശ്വരി മന്ത്രം",
+        "or": "ଭୁବନେଶ୍ୱରୀ ମନ୍ତ୍ର",
+        "ne": "भुवनेश्वरी मन्त्र",
+        "fr": "Mantra de Bhuvaneshwari",
+        "de": "Bhuvaneshwari-Mantra",
+        "es": "Mantra de Bhuvaneshwari",
+        "pt": "Mantra de Bhuvaneshwari",
+        "id": "Mantra Bhuvaneshwari",
+        "th": "มนต์พระแม่ภุวเนศวรี"
       },
       "mantra": {
         "hi": "ॐ ह्रीं भुवनेश्वर्यै नमः॥",
-        "en": "Om Hreem Bhuvaneshwaryai Namah"
+        "en": "Om Hreem Bhuvaneshwaryai Namah",
+        "sa": "ॐ ह्रीं भुवनेश्वर्यै नमः॥",
+        "pa": "ॐ ਹ੍ਰੀਂ ਭੁਵਨੇਸ਼੍ਵਰ੍ਯੈ ਨਮਹ॥",
+        "gu": "ૐ હ્રીં ભુવનેશ્વર્યૈ નમઃ॥",
+        "mr": "ॐ ह्रीं भुवनेश्वर्यै नमः॥",
+        "bn": "ॐ হ্রীং ভুবনেশ্বর্যৈ নমঃ॥",
+        "as": "ॐ হ্ৰীং ভুৱনেশ্ৱৰ্যৈ নমঃ॥",
+        "ta": "ஓம் ஹ்ரீம் புவநேஶ்வர்யை நமஃ..",
+        "te": "ఓం హ్రీం భువనేశ్వర్యై నమః॥",
+        "kn": "ಓಂ ಹ್ರೀಂ ಭುವನೇಶ್ವರ್ಯೈ ನಮಃ॥",
+        "ml": "ഓം ഹ്രീം ഭുവനേശ്വര്യൈ നമഃ॥",
+        "or": "ଓଁ ହ୍ରୀଂ ଭୁବନେଶ୍ବର୍ଯୈ ନମଃ॥",
+        "ne": "ॐ ह्रीं भुवनेश्वर्यै नमः॥",
+        "fr": "Om Hreem Bhuvaneshwaryai Namah",
+        "de": "Om Hreem Bhuvaneshwaryai Namah",
+        "es": "Om Hreem Bhuvaneshwaryai Namah",
+        "pt": "Om Hreem Bhuvaneshwaryai Namah",
+        "id": "Om Hreem Bhuvaneshwaryai Namah",
+        "th": "Om Hreem Bhuvaneshwaryai Namah"
       },
       "description": {
         "hi": "दस महाविद्याओं में से एक, माता भुवनेश्वरी का बीज मंत्र।",
-        "en": "Beej mantra of Mother Bhuvaneshwari, one of the Dasa Mahavidyas."
+        "en": "Beej mantra of Mother Bhuvaneshwari, one of the Dasa Mahavidyas.",
+        "sa": "दशमहाविद्यासु अन्यतमायाः मातुः भुवनेश्वर्याः बीजमन्त्रः।",
+        "pa": "ਦਸ ਮਹਾਵਿਦਿਆਵਾਂ ਵਿੱਚੋਂ ਇੱਕ, ਮਾਤਾ ਭੁਵਨੇਸ਼ਵਰੀ ਦਾ ਬੀਜ ਮੰਤਰ।",
+        "gu": "દસ મહાવિદ્યાઓમાંની એક, માતા ભુવનેશ્વરીનો બીજ મંત્ર.",
+        "mr": "दशमहाविद्यांपैकी एक असलेल्या माता भुवनेश्वरीचा बीज मंत्र.",
+        "bn": "দশমহাবিদ্যার অন্যতম দেবী ভুবনেশ্বরীর বীজ মন্ত্র।",
+        "as": "দশমহাবিদ্যাৰ অন্যতম মাতা ভুৱনেশ্বৰীৰ বীজ মন্ত্ৰ।",
+        "ta": "தச மகாவித்யைகளில் ஒருவரான அன்னை புவனேஸ்வரியின் பீஜ மந்திரம்.",
+        "te": "దశమహావిద్యలలో ఒకరైన భువనేశ్వరీ మాత బీజ మంత్రం.",
+        "kn": "ದಶಮಹಾವಿದ್ಯೆಗಳಲ್ಲಿ ಒಬ್ಬರಾದ ಮಾತೆ ಭುವನೇಶ್ವರಿಯ ಬೀಜ ಮಂತ್ರ.",
+        "ml": "ദശമഹാവിദ്യകളിൽ ഒന്നായ ഭുവനേശ്വരി മാതാവിന്റെ ബീജ മന്ത്രം.",
+        "or": "ଦଶମହାବିଦ୍ୟାଙ୍କ ମଧ୍ୟରୁ ଅନ୍ୟତମା ମାତା ଭୁବନେଶ୍ୱରୀଙ୍କ ବୀଜ ମନ୍ତ୍ର।",
+        "ne": "दशमहाविद्यामध्ये एक माता भुवनेश्वरीको बीज मन्त्र।",
+        "fr": "Mantra Bija de la Mère Bhuvaneshwari, l’une des Dasa Mahavidyas.",
+        "de": "Bija-Mantra der Mutter Bhuvaneshwari, einer der Dasa Mahavidyas.",
+        "es": "Mantra Bija de la Madre Bhuvaneshwari, una de las Dasa Mahavidyas.",
+        "pt": "Mantra Bija da Mãe Bhuvaneshwari, uma das Dasa Mahavidyas.",
+        "id": "Mantra Bija Dewi Bhuvaneshwari, salah satu dari Dasa Mahavidya.",
+        "th": "พีชมนต์ของพระแม่ภุวเนศวรี หนึ่งในทศมหาวิทยา"
       },
       "meaning": {
         "hi": "मैं माता भुवनेश्वरी को प्रणाम करता हूँ।",
-        "en": "I bow to Mother Bhuvaneshwari."
+        "en": "I bow to Mother Bhuvaneshwari.",
+        "sa": "अहं मातरं भुवनेश्वरीं प्रणमामि।",
+        "pa": "ਮੈਂ ਮਾਤਾ ਭੁਵਨੇਸ਼ਵਰੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું માતા ભુવનેશ્વરીને પ્રણામ કરું છું.",
+        "mr": "मी माता भुवनेश्वरीला नमस्कार करतो.",
+        "bn": "আমি মাতা ভুবনেশ্বরীকে প্রণাম করি।",
+        "as": "মই মাতা ভুৱনেশ্বৰীক প্ৰণাম জনাইছোঁ।",
+        "ta": "அன்னை புவனேஸ்வரியை நான் வணங்குகிறேன்.",
+        "te": "నేను భువనేశ్వరీ మాతకు నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಮಾತೆ ಭುವನೇಶ್ವರಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഭുവനേശ്വരി മാതാവിനെ നമസ്കരിക്കുന്നു.",
+        "or": "ମୁଁ ମାତା ଭୁବନେଶ୍ୱରୀଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म माता भुवनेश्वरीलाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant la Mère Bhuvaneshwari.",
+        "de": "Ich verneige mich vor Mutter Bhuvaneshwari.",
+        "es": "Me inclino ante la Madre Bhuvaneshwari.",
+        "pt": "Eu me inclino diante da Mãe Bhuvaneshwari.",
+        "id": "Aku bersujud kepada Ibu Bhuvaneshwari.",
+        "th": "ข้าพเจ้าขอน้อมสักการะพระแม่ภุวเนศวรี"
       },
       "keywords": {
         "hi": [
@@ -33,6 +123,96 @@
         "en": [
           "bhuvaneshwari",
           "mahavidya"
+        ],
+        "sa": [
+          "भुवनेश्वरी",
+          "महाविद्या",
+          "भुवनेश्वरीमन्त्रः"
+        ],
+        "pa": [
+          "ਭੁਵਨੇਸ਼ਵਰੀ",
+          "ਮਹਾਵਿਦਿਆ",
+          "ਭੁਵਨੇਸ਼ਵਰੀ ਮੰਤਰ"
+        ],
+        "gu": [
+          "ભુવનેશ્વરી",
+          "મહાવિદ્યા",
+          "ભુવનેશ્વરી મંત્ર"
+        ],
+        "mr": [
+          "भुवनेश्वरी",
+          "महाविद्या",
+          "भुवनेश्वरी मंत्र"
+        ],
+        "bn": [
+          "ভুবনেশ্বরী",
+          "মহাবিদ্যা",
+          "ভুবনেশ্বরী মন্ত্র"
+        ],
+        "as": [
+          "ভুৱনেশ্বৰী",
+          "মহাবিদ্যা",
+          "ভুৱনেশ্বৰী মন্ত্ৰ"
+        ],
+        "ta": [
+          "புவனேஸ்வரி",
+          "மகாவித்யா",
+          "புவனேஸ்வரி மந்திரம்"
+        ],
+        "te": [
+          "భువనేశ్వరి",
+          "మహావిద్య",
+          "భువనేశ్వరీ మంత్రం"
+        ],
+        "kn": [
+          "ಭುವನೇಶ್ವರಿ",
+          "ಮಹಾವಿದ್ಯಾ",
+          "ಭುವನೇಶ್ವರಿ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ഭുവനേശ്വരി",
+          "മഹാവിദ്യ",
+          "ഭുവനേശ്വരി മന്ത്രം"
+        ],
+        "or": [
+          "ଭୁବନେଶ୍ୱରୀ",
+          "ମହାବିଦ୍ୟା",
+          "ଭୁବନେଶ୍ୱରୀ ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "भुवनेश्वरी",
+          "महाविद्या",
+          "भुवनेश्वरी मन्त्र"
+        ],
+        "fr": [
+          "bhuvaneshwari",
+          "mahavidya",
+          "mantra bhuvaneshwari"
+        ],
+        "de": [
+          "bhuvaneshwari",
+          "mahavidya",
+          "bhuvaneshwari mantra"
+        ],
+        "es": [
+          "bhuvaneshwari",
+          "mahavidya",
+          "mantra bhuvaneshwari"
+        ],
+        "pt": [
+          "bhuvaneshwari",
+          "mahavidya",
+          "mantra bhuvaneshwari"
+        ],
+        "id": [
+          "bhuvaneshwari",
+          "mahavidya",
+          "mantra bhuvaneshwari"
+        ],
+        "th": [
+          "ภุวเนศวรี",
+          "มหาวิทยา",
+          "มนต์ภุวเนศวรี"
         ]
       },
       "audio": ""

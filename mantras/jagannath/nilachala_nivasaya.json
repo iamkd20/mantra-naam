@@ -4,26 +4,116 @@
   "category": "jagannath",
   "title": {
     "hi": "नीलाचल निवासाय",
-    "en": "Nilachala Nivasaya"
+    "en": "Nilachala Nivasaya",
+    "sa": "नीलाचलनिवासाय",
+    "pa": "ਨੀਲਾਚਲ ਨਿਵਾਸਾਯ",
+    "gu": "નીલાચલ નિવાસાય",
+    "mr": "नीलाचल निवासाय",
+    "bn": "নীলাচল নিবাসায়",
+    "as": "নীলাচল নিৱাসায়",
+    "ta": "நீலாசல நிவாசாய",
+    "te": "నీలాచల నివాసాయ",
+    "kn": "ನೀಲಾಚಲ ನಿವಾಸಾಯ",
+    "ml": "നീലാചല നിവാസായ",
+    "or": "ନୀଳାଚଳ ନିବାସାୟ",
+    "ne": "नीलाचल निवासाय",
+    "fr": "Nilachala Nivasaya",
+    "de": "Nilachala Nivasaya",
+    "es": "Nilachala Nivasaya",
+    "pt": "Nilachala Nivasaya",
+    "id": "Nilachala Nivasaya",
+    "th": "นีลาจล นิวาสายะ (Nilachala Nivasaya)"
   },
   "mantras": [
     {
       "id": "nilachala_nivasaya",
       "title": {
         "hi": "नीलाचल निवासाय",
-        "en": "Nilachala Nivasaya"
+        "en": "Nilachala Nivasaya",
+        "sa": "नीलाचलनिवासाय",
+        "pa": "ਨੀਲਾਚਲ ਨਿਵਾਸਾਯ",
+        "gu": "નીલાચલ નિવાસાય",
+        "mr": "नीलाचल निवासाय",
+        "bn": "নীলাচল নিবাসায়",
+        "as": "নীলাচল নিৱাসায়",
+        "ta": "நீலாசல நிவாசாய",
+        "te": "నీలాచల నివాసాయ",
+        "kn": "ನೀಲಾಚಲ ನಿವಾಸಾಯ",
+        "ml": "നീലാചല നിവാസായ",
+        "or": "ନୀଳାଚଳ ନିବାସାୟ",
+        "ne": "नीलाचल निवासाय",
+        "fr": "Nilachala Nivasaya",
+        "de": "Nilachala Nivasaya",
+        "es": "Nilachala Nivasaya",
+        "pt": "Nilachala Nivasaya",
+        "id": "Nilachala Nivasaya",
+        "th": "นีลาจล นิวาสายะ (Nilachala Nivasaya)"
       },
       "mantra": {
         "hi": "नीलाचल निवासाय नित्याय परमात्मने। बलभद्रसुभद्राभ्यां जगन्नाथाय ते नमः॥",
-        "en": "Nīlācala Nivāsāya Nityāya Paramātmane Balabhadra Subhadrābhyāṁ Jagannāthāya Te Namaḥ"
+        "en": "Nīlācala Nivāsāya Nityāya Paramātmane Balabhadra Subhadrābhyāṁ Jagannāthāya Te Namaḥ",
+        "sa": "नीलाचल निवासाय नित्याय परमात्मने। बलभद्रसुभद्राभ्यां जगन्नाथाय ते नमः॥",
+        "pa": "ਨੀਲਾਚਲ ਨਿਵਾਸਾਯ ਨਿਤ੍ਯਾਯ ਪਰਮਾਤ੍ਮਨੇ। ਬਲਭਦ੍ਰਸੁਭਦ੍ਰਾਭ੍ਯਾਂ ਜਗਨ੍ਨਾਥਾਯ ਤੇ ਨਮਹ॥",
+        "gu": "નીલાચલ નિવાસાય નિત્યાય પરમાત્મને। બલભદ્રસુભદ્રાભ્યાં જગન્નાથાય તે નમઃ॥",
+        "mr": "नीलाचल निवासाय नित्याय परमात्मने। बलभद्रसुभद्राभ्यां जगन्नाथाय ते नमः॥",
+        "bn": "নীলাচল নিবাসায নিত্যায পরমাত্মনে। বলভদ্রসুভদ্রাভ্যাং জগন্নাথায তে নমঃ॥",
+        "as": "নীলাচল নিৱাসায নিত্যায পৰমাত্মনে। বলভদ্ৰসুভদ্ৰাভ্যাং জগন্নাথায তে নমঃ॥",
+        "ta": "நீலாசல நிவாஸாய நித்யாய பரமாத்மநே. பலபத்ரஸுபத்ராப்யாம் ஜகந்நாதாய தே நமஃ..",
+        "te": "నీలాచల నివాసాయ నిత్యాయ పరమాత్మనే। బలభద్రసుభద్రాభ్యాం జగన్నాథాయ తే నమః॥",
+        "kn": "ನೀಲಾಚಲ ನಿವಾಸಾಯ ನಿತ್ಯಾಯ ಪರಮಾತ್ಮನೇ। ಬಲಭದ್ರಸುಭದ್ರಾಭ್ಯಾಂ ಜಗನ್ನಾಥಾಯ ತೇ ನಮಃ॥",
+        "ml": "നീലാചല നിവാസായ നിത്യായ പരമാത്മനേ। ബലഭദ്രസുഭദ്രാഭ്യാം ജഗന്നാഥായ തേ നമഃ॥",
+        "or": "ନୀଲାଚଲ ନିବାସାଯ ନିତ୍ଯାଯ ପରମାତ୍ମନେ। ବଲଭଦ୍ରସୁଭଦ୍ରାଭ୍ଯାଂ ଜଗନ୍ନାଥାଯ ତେ ନମଃ॥",
+        "ne": "नीलाचल निवासाय नित्याय परमात्मने। बलभद्रसुभद्राभ्यां जगन्नाथाय ते नमः॥",
+        "fr": "Nīlācala Nivāsāya Nityāya Paramātmane Balabhadra Subhadrābhyāṁ Jagannāthāya Te Namaḥ",
+        "de": "Nīlācala Nivāsāya Nityāya Paramātmane Balabhadra Subhadrābhyāṁ Jagannāthāya Te Namaḥ",
+        "es": "Nīlācala Nivāsāya Nityāya Paramātmane Balabhadra Subhadrābhyāṁ Jagannāthāya Te Namaḥ",
+        "pt": "Nīlācala Nivāsāya Nityāya Paramātmane Balabhadra Subhadrābhyāṁ Jagannāthāya Te Namaḥ",
+        "id": "Nīlācala Nivāsāya Nityāya Paramātmane Balabhadra Subhadrābhyāṁ Jagannāthāya Te Namaḥ",
+        "th": "Nīlācala Nivāsāya Nityāya Paramātmane Balabhadra Subhadrābhyāṁ Jagannāthāya Te Namaḥ"
       },
       "description": {
         "hi": "पुरी नीलाचल में विराजमान भगवान जगन्नाथ की स्तुति।",
-        "en": "A devotional prayer to Lord Jagannath, who resides at Nilachala (Puri)."
+        "en": "A devotional prayer to Lord Jagannath, who resides at Nilachala (Puri).",
+        "sa": "पुर्यां नीलाचले विराजमानस्य भगवतः जगन्नाथस्य स्तुतिः।",
+        "pa": "ਪੁਰੀ ਦੇ ਨੀਲਾਚਲ ਵਿੱਚ ਬਿਰਾਜਮਾਨ ਭਗਵਾਨ ਜਗਨਨਾਥ ਦੀ ਉਸਤਤ।",
+        "gu": "પુરીના નીલાચલમાં બિરાજમાન ભગવાન જગન્નાથની સ્તુતિ.",
+        "mr": "पुरी येथील नीलाचलावर विराजमान भगवान जगन्नाथांची स्तुती.",
+        "bn": "পুরীর নীলাচলে বিরাজমান ভগবান জগন্নাথের স্তুতি।",
+        "as": "পুৰীৰ নীলাচলত বিৰাজমান ভগৱান জগন্নাথৰ স্তুতি।",
+        "ta": "புரியில் உள்ள நீலாசலத்தில் வீற்றிருக்கும் பகவான் ஜகந்நாதரின் துதிப் பாடல்.",
+        "te": "పురిలోని నీలాచలంలో కొలువై ఉన్న భగవాన్ జగన్నాథుని స్తుతి.",
+        "kn": "ಪುರಿಯ ನೀಲಾಚಲದಲ್ಲಿ ನೆಲೆಸಿರುವ ಭಗವಾನ್ ಜಗನ್ನಾಥರ ಸ್ತುತಿ.",
+        "ml": "പുരിയിലെ നീലാചലത്തിൽ വസിക്കുന്ന ഭഗവാൻ ജഗന്നാഥനുള്ള സ്തുതി.",
+        "or": "ପୁରୀ ନୀଳାଚଳରେ ବିରାଜମାନ ମହାପ୍ରଭୁ ଶ୍ରୀଜଗନ୍ନାଥଙ୍କ ସ୍ତୁତି।",
+        "ne": "पुरीको नीलाचलमा विराजमान भगवान् जगन्नाथको स्तुति।",
+        "fr": "Prière dévotionnelle adressée au Seigneur Jagannath, qui réside à Nilachala (Puri).",
+        "de": "Ein Andachtsgebet an Herrn Jagannath, der in Nilachala (Puri) wohnt.",
+        "es": "Oración devocional al Señor Jagannath, quien reside en Nilachala (Puri).",
+        "pt": "Oração devocional ao Senhor Jagannath, que reside em Nilachala (Puri).",
+        "id": "Doa devosi kepada Dewa Jagannath yang bersemayam di Nilachala (Puri).",
+        "th": "บทสวดสรรเสริญองค์พระชคันนาถผู้สถิต ณ นีลาจล (เมืองปุรี)"
       },
       "meaning": {
         "hi": "नीलाचल में विराजमान परमात्मा भगवान जगन्नाथ को प्रणाम।",
-        "en": "Salutations to Lord Jagannath, the Supreme Lord residing at Nilachala."
+        "en": "Salutations to Lord Jagannath, the Supreme Lord residing at Nilachala.",
+        "sa": "नीलाचले विराजमानाय परमात्मने भगवते जगन्नाथाय नमः।",
+        "pa": "ਨੀਲਾਚਲ ਵਿੱਚ ਬਿਰਾਜਮਾਨ ਪਰਮਾਤਮਾ ਭਗਵਾਨ ਜਗਨਨਾਥ ਨੂੰ ਪ੍ਰਣਾਮ।",
+        "gu": "નીલાચલમાં બિરાજમાન પરમાત્મા ભગવાન જગન્નાથને પ્રણામ.",
+        "mr": "नीलाचलावर विराजमान परमात्मा भगवान जगन्नाथांना प्रणाम.",
+        "bn": "নীলাচলে বিরাজমান পরমাত্মা ভগবান জগন্নাথকে প্রণাম।",
+        "as": "নীলাচলত বিৰাজমান পৰমাত্মা ভগৱান জগন্নাথক প্ৰণাম।",
+        "ta": "நீலாசலத்தில் எழுந்தருளியுள்ள பரம்பொருளான பகவான் ஜகந்நாதருக்கு வணக்கங்கள்.",
+        "te": "నీలాచలంలో కొలువై ఉన్న పరమాత్మ భగవాన్ జగన్నాథునికి నమస్కారాలు.",
+        "kn": "ನೀಲಾಚಲದಲ್ಲಿ ನೆಲೆಸಿರುವ ಪರಮಾತ್ಮ ಭಗವಾನ್ ಜಗನ್ನಾಥರಿಗೆ ನಮಸ್ಕಾರಗಳು.",
+        "ml": "നീലാചലത്തിൽ വസിക്കുന്ന പരമാത്മാവായ ഭഗവാൻ ജഗന്നാഥന് പ്രണാമം.",
+        "or": "ନୀଳାଚଳରେ ବିରାଜମାନ ପରମାତ୍ମା ମହାପ୍ରଭୁ ଶ୍ରୀଜଗନ୍ନାଥଙ୍କୁ ପ୍ରଣାମ।",
+        "ne": "नीलाचलमा विराजमान परमात्मा भगवान् जगन्नाथलाई प्रणाम।",
+        "fr": "Salutations au Seigneur Jagannath, le Seigneur Suprême résidant à Nilachala.",
+        "de": "Ehrerbietung an Herrn Jagannath, den Höchsten Herrn, der in Nilachala weilt.",
+        "es": "Saludos al Señor Jagannath, el Señor Supremo que reside en Nilachala.",
+        "pt": "Saudações ao Senhor Jagannath, o Senhor Supremo que reside em Nilachala.",
+        "id": "Salam hormat kepada Dewa Jagannath, Tuhan Yang Maha Kuasa yang bersemayam di Nilachala.",
+        "th": "ขอนอบน้อมแด่พระชคันนาถ พระผู้เป็นเจ้าสูงสุดผู้สถิต ณ นีลาจล"
       },
       "keywords": {
         "hi": [
@@ -39,6 +129,102 @@
           "jagnath",
           "krishna",
           "jugganath"
+        ],
+        "sa": [
+          "नीलाचलः",
+          "पुरी",
+          "जगन्नाथः"
+        ],
+        "pa": [
+          "ਨੀਲਾਚਲ",
+          "ਪੁਰੀ",
+          "ਜਗਨਨਾਥ"
+        ],
+        "gu": [
+          "નીલાચલ",
+          "પુરી",
+          "જગન્નાથ"
+        ],
+        "mr": [
+          "नीलाचल",
+          "पुरी",
+          "जगन्नाथ"
+        ],
+        "bn": [
+          "নীলাচল",
+          "পুরী",
+          "জগন্নাথ"
+        ],
+        "as": [
+          "নীলাচল",
+          "পুৰী",
+          "জগন্নাথ"
+        ],
+        "ta": [
+          "நீலாசலம்",
+          "புரி",
+          "ஜகந்நாதர்"
+        ],
+        "te": [
+          "నీలాచలం",
+          "పురి",
+          "జగన్నాథుడు"
+        ],
+        "kn": [
+          "ನೀಲಾಚಲ",
+          "ಪುರಿ",
+          "ಜಗನ್ನಾಥ"
+        ],
+        "ml": [
+          "നീലാചലം",
+          "പുരി",
+          "ജഗന്നാഥൻ"
+        ],
+        "or": [
+          "ନୀଳାଚଳ",
+          "ପୁରୀ",
+          "ଜଗନ୍ନାଥ"
+        ],
+        "ne": [
+          "नीलाचल",
+          "पुरी",
+          "जगन्नाथ"
+        ],
+        "fr": [
+          "nilachala",
+          "puri",
+          "jagannath",
+          "krishna"
+        ],
+        "de": [
+          "nilachala",
+          "puri",
+          "jagannath",
+          "krishna"
+        ],
+        "es": [
+          "nilachala",
+          "puri",
+          "jagannath",
+          "krishna"
+        ],
+        "pt": [
+          "nilachala",
+          "puri",
+          "jagannath",
+          "krishna"
+        ],
+        "id": [
+          "nilachala",
+          "puri",
+          "jagannath",
+          "krishna"
+        ],
+        "th": [
+          "นีลาจล",
+          "ปุรี",
+          "ชคันนาถ",
+          "กฤษณะ"
         ]
       },
       "audio": ""

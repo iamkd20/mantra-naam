@@ -4,26 +4,116 @@
   "category": "vaishno_devi",
   "title": {
     "hi": "ॐ श्री वैष्णव्यै नमः",
-    "en": "Om Shri Vaishnavyai Namah"
+    "en": "Om Shri Vaishnavyai Namah",
+    "sa": "ॐ श्रीवैष्णव्यै नमः",
+    "pa": "ਓਮ ਸ਼੍ਰੀ ਵੈਸ਼ਨਵਯੈ ਨਮਹ",
+    "gu": "ૐ શ્રી વૈષ્ણવ્યૈ નમઃ",
+    "mr": "ॐ श्री वैष्णव्यै नमः",
+    "bn": "ওঁ শ্রী বৈষ্ণব্যৈ নমঃ",
+    "as": "ওঁ শ্ৰী বৈষ্ণৱ্যৈ নমঃ",
+    "ta": "ஓம் ஸ்ரீ வைஷ்ணவ்யை நமஃ",
+    "te": "ఓం శ్రీ వైష్ణవ్యై నమః",
+    "kn": "ಓಂ ಶ್ರೀ ವೈಷ್ಣವ್ಯೈ ನಮಃ",
+    "ml": "ഓം ശ്രീ വൈഷ്ണവ്യൈ നമഃ",
+    "or": "ଓଁ ଶ୍ରୀ ବୈଷ୍ଣବ୍ୟୈ ନମଃ",
+    "ne": "ॐ श्री वैष्णव्यै नमः",
+    "fr": "Om Shri Vaishnavyai Namah",
+    "de": "Om Shri Vaishnavyai Namah",
+    "es": "Om Shri Vaishnavyai Namah",
+    "pt": "Om Shri Vaishnavyai Namah",
+    "id": "Om Shri Vaishnavyai Namah",
+    "th": "โอม ศรี ไวษณัวยัย นะมะห์"
   },
   "mantras": [
     {
       "id": "om_shri_vaishnavi_namah",
       "title": {
         "hi": "ॐ श्री वैष्णव्यै नमः",
-        "en": "Om Shri Vaishnavyai Namah"
+        "en": "Om Shri Vaishnavyai Namah",
+        "sa": "ॐ श्रीवैष्णव्यै नमः",
+        "pa": "ਓਮ ਸ਼੍ਰੀ ਵੈਸ਼ਨਵਯੈ ਨਮਹ",
+        "gu": "ૐ શ્રી વૈષ્ણવ્યૈ નમઃ",
+        "mr": "ॐ श्री वैष्णव्यै नमः",
+        "bn": "ওঁ শ্রী বৈষ্ণব্যৈ নমঃ",
+        "as": "ওঁ শ্ৰী বৈষ্ণৱ্যৈ নমঃ",
+        "ta": "ஓம் ஸ்ரீ வைஷ்ணவ்யை நமஃ",
+        "te": "ఓం శ్రీ వైష్ణవ్యై నమః",
+        "kn": "ಓಂ ಶ್ರೀ ವೈಷ್ಣವ್ಯೈ ನಮಃ",
+        "ml": "ഓം ശ്രീ വൈഷ്ണവ്യൈ നമഃ",
+        "or": "ଓଁ ଶ୍ରୀ ବୈଷ୍ଣବ୍ୟୈ ନମଃ",
+        "ne": "ॐ श्री वैष्णव्यै नमः",
+        "fr": "Om Shri Vaishnavyai Namah",
+        "de": "Om Shri Vaishnavyai Namah",
+        "es": "Om Shri Vaishnavyai Namah",
+        "pt": "Om Shri Vaishnavyai Namah",
+        "id": "Om Shri Vaishnavyai Namah",
+        "th": "โอม ศรี ไวษณัวยัย นะมะห์"
       },
       "mantra": {
         "hi": "ॐ श्री वैष्णव्यै नमः॥",
-        "en": "Om Shri Vaishnavyai Namah"
+        "en": "Om Shri Vaishnavyai Namah",
+        "sa": "ॐ श्री वैष्णव्यै नमः॥",
+        "pa": "ॐ ਸ਼੍ਰੀ ਵੈਸ਼੍ਣਵ੍ਯੈ ਨਮਹ॥",
+        "gu": "ૐ શ્રી વૈષ્ણવ્યૈ નમઃ॥",
+        "mr": "ॐ श्री वैष्णव्यै नमः॥",
+        "bn": "ॐ শ্রী বৈষ্ণব্যৈ নমঃ॥",
+        "as": "ॐ শ্ৰী ৱৈষ্ণৱ্যৈ নমঃ॥",
+        "ta": "ஓம் ஶ்ரீ வைஷ்ணவ்யை நமஃ..",
+        "te": "ఓం శ్రీ వైష్ణవ్యై నమః॥",
+        "kn": "ಓಂ ಶ್ರೀ ವೈಷ್ಣವ್ಯೈ ನಮಃ॥",
+        "ml": "ഓം ശ്രീ വൈഷ്ണവ്യൈ നമഃ॥",
+        "or": "ଓଁ ଶ୍ରୀ ବୈଷ୍ଣବ୍ଯୈ ନମଃ॥",
+        "ne": "ॐ श्री वैष्णव्यै नमः॥",
+        "fr": "Om Shri Vaishnavyai Namah",
+        "de": "Om Shri Vaishnavyai Namah",
+        "es": "Om Shri Vaishnavyai Namah",
+        "pt": "Om Shri Vaishnavyai Namah",
+        "id": "Om Shri Vaishnavyai Namah",
+        "th": "Om Shri Vaishnavyai Namah"
       },
       "description": {
         "hi": "माँ वैष्णो देवी का ध्यान मंत्र।",
-        "en": "Meditation mantra of Maa Vaishno Devi."
+        "en": "Meditation mantra of Maa Vaishno Devi.",
+        "sa": "मातुः वैष्णोदेव्याः ध्यानमन्त्रः।",
+        "pa": "ਮਾਂ ਵੈਸ਼ਨੋ ਦੇਵੀ ਦਾ ਧਿਆਨ ਮੰਤਰ।",
+        "gu": "માતા વૈષ્ણો દેવીનો ધ્યાન મંત્ર.",
+        "mr": "आई वैष्णोदेवीचा ध्यान मंत्र.",
+        "bn": "মা বৈষ্ণো দেবীর ধ্যান মন্ত্র।",
+        "as": "মা বৈষ্ণো দেৱীৰ ধ্যান মন্ত্ৰ।",
+        "ta": "அன்னை வைஷ்ணோ தேவியின் தியான மந்திரம்.",
+        "te": "మాతా వైష్ణో దేవి ధ్యాన మంత్రం.",
+        "kn": "ಮಾತೆ ವೈಷ್ಣೋದೇವಿಯ ಧ್ಯಾನ ಮಂತ್ರ.",
+        "ml": "വൈഷ്ണോദേവി മാതാവിന്റെ ധ്യാനമന്ത്രം.",
+        "or": "ମାଆ ବୈଷ୍ଣୋ ଦେବୀଙ୍କର ଧ୍ୟାନ ମନ୍ତ୍ର।",
+        "ne": "माता वैष्णो देवीको ध्यान मन्त्र।",
+        "fr": "Mantra de méditation dédié à Maa Vaishno Devi.",
+        "de": "Meditationsmantra für Maa Vaishno Devi.",
+        "es": "Mantra de meditación de Maa Vaishno Devi.",
+        "pt": "Mantra de meditação de Maa Vaishno Devi.",
+        "id": "Mantra meditasi untuk Maa Vaishno Devi.",
+        "th": "มนตราเจริญสมาธิบูชาพระแม่ไวษโณเทวี"
       },
       "meaning": {
         "hi": "मैं माँ वैष्णवी को प्रणाम करता हूँ।",
-        "en": "I bow to Maa Vaishnavi."
+        "en": "I bow to Maa Vaishnavi.",
+        "sa": "मातरं वैष्णवीं प्रणमामि।",
+        "pa": "ਮੈਂ ਮਾਂ ਵੈਸ਼ਨਵੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું માતા વૈષ્ણવીને પ્રણામ કરું છું.",
+        "mr": "मी आई वैष्णवीला प्रणाम करतो.",
+        "bn": "আমি মা বৈষ্ণবীকে প্রণাম করি।",
+        "as": "মই মা বৈষ্ণৱীক প্ৰণাম জনাওঁ।",
+        "ta": "அன்னை வைஷ்ணவியை வணங்குகிறேன்.",
+        "te": "నేను వైష్ణవి మాతకు నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಮಾತೆ ವೈಷ್ಣವಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ വൈഷ്ണവി മാതാവിനെ നമിക്കുന്നു.",
+        "or": "ମୁଁ ମାଆ ବୈଷ୍ଣବୀଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म माता वैष्णवीलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant Maa Vaishnavi.",
+        "de": "Ich verneige mich vor Maa Vaishnavi.",
+        "es": "Me inclino ante Maa Vaishnavi.",
+        "pt": "Eu me inclino diante de Maa Vaishnavi.",
+        "id": "Aku bersujud kepada Maa Vaishnavi.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระแม่ไวษณวี"
       },
       "keywords": {
         "hi": [
@@ -33,6 +123,96 @@
         "en": [
           "vaishnavyai",
           "vaishno"
+        ],
+        "sa": [
+          "वैष्णव्यै",
+          "वैष्णोदेवी",
+          "ध्यानमन्त्रः"
+        ],
+        "pa": [
+          "ਵੈਸ਼ਨਵਯੈ",
+          "ਵੈਸ਼ਨੋ ਦੇਵੀ",
+          "ਧਿਆਨ ਮੰਤਰ"
+        ],
+        "gu": [
+          "વૈષ્ણવ્યૈ",
+          "વૈષ્ણો દેવી",
+          "ધ્યાન મંત્ર"
+        ],
+        "mr": [
+          "वैष्णव्यै",
+          "वैष्णोदेवी",
+          "ध्यान मंत्र"
+        ],
+        "bn": [
+          "বৈষ্ণব্যৈ",
+          "বৈষ্ণো দেবী",
+          "ধ্যান মন্ত্র"
+        ],
+        "as": [
+          "বৈষ্ণৱ্যৈ",
+          "বৈষ্ণো দেৱী",
+          "ধ্যান মন্ত্ৰ"
+        ],
+        "ta": [
+          "வைஷ்ணவ்யை",
+          "வைஷ்ணோ தேவி",
+          "தியான மந்திரம்"
+        ],
+        "te": [
+          "వైష్ణవ్యై",
+          "వైష్ణో దేవి",
+          "ధ్యాన మంత్రం"
+        ],
+        "kn": [
+          "ವೈಷ್ಣವ್ಯೈ",
+          "ವೈಷ್ಣೋದೇವಿ",
+          "ಧ್ಯಾನ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "വൈഷ്ണവ്യൈ",
+          "വൈഷ്ണോദേവി",
+          "ധ്യാനമന്ത്രം"
+        ],
+        "or": [
+          "ବୈଷ୍ଣବ୍ୟୈ",
+          "ବୈଷ୍ଣୋ ଦେବୀ",
+          "ଧ୍ୟାନ ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "वैष्णव्यै",
+          "वैष्णो देवी",
+          "ध्यान मन्त्र"
+        ],
+        "fr": [
+          "vaishnavyai",
+          "vaishno devi",
+          "mantra de méditation"
+        ],
+        "de": [
+          "vaishnavyai",
+          "vaishno devi",
+          "meditationsmantra"
+        ],
+        "es": [
+          "vaishnavyai",
+          "vaishno devi",
+          "mantra de meditación"
+        ],
+        "pt": [
+          "vaishnavyai",
+          "vaishno devi",
+          "mantra de meditação"
+        ],
+        "id": [
+          "vaishnavyai",
+          "vaishno devi",
+          "mantra meditasi"
+        ],
+        "th": [
+          "ไวษณัวยัย",
+          "พระแม่ไวษโณเทวี",
+          "มนตราสมาธิ"
         ]
       },
       "audio": ""

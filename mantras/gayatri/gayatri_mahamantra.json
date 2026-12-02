@@ -3,29 +3,128 @@
   "id": "gayatri_mahamantra",
   "category": "gayatri",
   "title": {
+    "en": "Gayatri Mahamantra",
     "hi": "गायत्री महामन्त्र",
-    "en": "Gayatri Mahamantra"
+    "sa": "गायत्रीमहामन्त्रः",
+    "pa": "ਗਾਇਤ੍ਰੀ ਮਹਾਮੰਤਰ",
+    "gu": "ગાયત્રી મહામંત્ર",
+    "mr": "गायत्री महामंत्र",
+    "bn": "গায়ত্রী মহামন্ত্র",
+    "as": "গায়ত্ৰী মহামন্ত্ৰ",
+    "ta": "காயத்ரி மஹாமந்திரம்",
+    "te": "గాయత్రీ మహామంత్రం",
+    "kn": "ಗಾಯತ್ರಿ ಮಹಾಮಂತ್ರ",
+    "ml": "ഗായത്രീ മഹാമന്ത്രം",
+    "or": "ଗାୟତ୍ରୀ ମହାମନ୍ତ୍ର",
+    "ne": "गायत्री महामन्त्र",
+    "fr": "Gayatri Mahamantra",
+    "de": "Gayatri-Mahamantra",
+    "es": "Gayatri Mahamantra",
+    "pt": "Gayatri Mahamantra",
+    "id": "Gayatri Mahamantra",
+    "th": "คายตรีมหามนตรา"
   },
   "mantras": [
     {
       "id": "gayatri_mahamantra",
       "title": {
+        "en": "Gayatri Mahamantra",
         "hi": "गायत्री महामन्त्र",
-        "en": "Gayatri Mahamantra"
+        "sa": "गायत्रीमहामन्त्रः",
+        "pa": "ਗਾਇਤ੍ਰੀ ਮਹਾਮੰਤਰ",
+        "gu": "ગાયત્રી મહામંત્ર",
+        "mr": "गायत्री महामंत्र",
+        "bn": "গায়ত্রী মহামন্ত্র",
+        "as": "গায়ত্ৰী মহামন্ত্ৰ",
+        "ta": "காயத்ரி மஹாமந்திரம்",
+        "te": "గాయత్రీ మహామంత్రం",
+        "kn": "ಗಾಯತ್ರಿ ಮಹಾಮಂತ್ರ",
+        "ml": "ഗായത്രീ മഹാമന്ത്രം",
+        "or": "ଗାୟତ୍ରୀ ମହାମନ୍ତ୍ର",
+        "ne": "गायत्री महामन्त्र",
+        "fr": "Gayatri Mahamantra",
+        "de": "Gayatri-Mahamantra",
+        "es": "Gayatri Mahamantra",
+        "pt": "Gayatri Mahamantra",
+        "id": "Gayatri Mahamantra",
+        "th": "คายตรีมหามนตรา"
       },
       "mantra": {
         "hi": "ॐ भूर्भुवः स्वः। तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि। धियो यो नः प्रचोदयात्॥",
-        "en": "Om Bhur Bhuvah Svah Tat Savitur Varenyam Bhargo Devasya Dhimahi Dhiyo Yo Nah Prachodayat"
+        "en": "Om Bhur Bhuvah Svah Tat Savitur Varenyam Bhargo Devasya Dhimahi Dhiyo Yo Nah Prachodayat",
+        "sa": "ॐ भूर्भुवः स्वः। तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि। धियो यो नः प्रचोदयात्॥",
+        "pa": "ॐ ਭੂਰ੍ਭੁਵਹ ਸ੍ਵਹ। ਤਤ੍ਸਵਿਤੁਰ੍ਵਰੇਣ੍ਯਂ ਭਰ੍ਗੋ ਦੇਵਸ੍ਯ ਧੀਮਹਿ। ਧਿਯੋ ਯੋ ਨਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ ભૂર્ભુવઃ સ્વઃ। તત્સવિતુર્વરેણ્યં ભર્ગો દેવસ્ય ધીમહિ। ધિયો યો નઃ પ્રચોદયાત્॥",
+        "mr": "ॐ भूर्भुवः स्वः। तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि। धियो यो नः प्रचोदयात्॥",
+        "bn": "ॐ ভূর্ভুবঃ স্বঃ। তত্সবিতুর্বরেণ্যং ভর্গো দেবস্য ধীমহি। ধিযো যো নঃ প্রচোদযাত্॥",
+        "as": "ॐ ভূৰ্ভুৱঃ স্ৱঃ। তত্সৱিতুৰ্ৱৰেণ্যং ভৰ্গো দেৱস্য ধীমহি। ধিযো যো নঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் பூர்புவஃ ஸ்வஃ. தத்ஸவிதுர்வரேண்யம் பர்கோ தேவஸ்ய தீமஹி. தியோ யோ நஃ ப்ரசோதயாத்..",
+        "te": "ఓం భూర్భువః స్వః। తత్సవితుర్వరేణ్యం భర్గో దేవస్య ధీమహి। ధియో యో నః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಭೂರ್ಭುವಃ ಸ್ವಃ। ತತ್ಸವಿತುರ್ವರೇಣ್ಯಂ ಭರ್ಗೋ ದೇವಸ್ಯ ಧೀಮಹಿ। ಧಿಯೋ ಯೋ ನಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം ഭൂര്ഭുവഃ സ്വഃ। തത്സവിതുര്വരേണ്യം ഭര്ഗോ ദേവസ്യ ധീമഹി। ധിയോ യോ നഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ ଭୂର୍ଭୁବଃ ସ୍ବଃ। ତତ୍ସବିତୁର୍ବରେଣ୍ଯଂ ଭର୍ଗୋ ଦେବସ୍ଯ ଧୀମହି। ଧିଯୋ ଯୋ ନଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ भूर्भुवः स्वः। तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि। धियो यो नः प्रचोदयात्॥",
+        "fr": "Om Bhur Bhuvah Svah Tat Savitur Varenyam Bhargo Devasya Dhimahi Dhiyo Yo Nah Prachodayat",
+        "de": "Om Bhur Bhuvah Svah Tat Savitur Varenyam Bhargo Devasya Dhimahi Dhiyo Yo Nah Prachodayat",
+        "es": "Om Bhur Bhuvah Svah Tat Savitur Varenyam Bhargo Devasya Dhimahi Dhiyo Yo Nah Prachodayat",
+        "pt": "Om Bhur Bhuvah Svah Tat Savitur Varenyam Bhargo Devasya Dhimahi Dhiyo Yo Nah Prachodayat",
+        "id": "Om Bhur Bhuvah Svah Tat Savitur Varenyam Bhargo Devasya Dhimahi Dhiyo Yo Nah Prachodayat",
+        "th": "Om Bhur Bhuvah Svah Tat Savitur Varenyam Bhargo Devasya Dhimahi Dhiyo Yo Nah Prachodayat"
       },
       "description": {
+        "en": "The renowned Gayatri Mahamantra from the Vedic tradition.",
         "hi": "वेदों में अत्यंत प्रसिद्ध गायत्री महामंत्र।",
-        "en": "The renowned Gayatri Mahamantra from the Vedic tradition."
+        "sa": "वेदेषु अत्यन्तं प्रसिद्धः गायत्रीमहामन्त्रः।",
+        "pa": "ਵੇਦਾਂ ਦੀ ਪਰੰਪਰਾ ਦਾ ਪ੍ਰਸਿੱਧ ਗਾਇਤ੍ਰੀ ਮਹਾਮੰਤਰ।",
+        "gu": "વૈદિક પરંપરાનો અત્યંત પ્રસિદ્ધ ગાયત્રી મહામંત્ર.",
+        "mr": "वैदिक परंपरेतील अत्यंत प्रसिद्ध गायत्री महामंत्र.",
+        "bn": "বৈদিক ঐতিহ্যের অত্যন্ত প্রসিদ্ধ গায়ত্রী মহামন্ত্র।",
+        "as": "বৈদিক পৰম্পৰাৰ অত্যন্ত প্ৰসিদ্ধ গায়ত্ৰী মহামন্ত্ৰ।",
+        "ta": "வேத மரபின் மிகவும் புகழ்பெற்ற காயத்ரி மஹாமந்திரம்.",
+        "te": "వేద సంప్రదాయంలో అత్యంత ప్రసిద్ధి చెందిన గాయత్రీ మహామంత్రం.",
+        "kn": "ವೇದ ಪರಂಪರೆಯಲ್ಲಿ ಅತ್ಯಂತ ಪ್ರಸಿದ್ಧವಾದ ಗಾಯತ್ರಿ ಮಹಾಮಂತ್ರ.",
+        "ml": "വൈദിക പാരമ്പര്യത്തിലെ ഏറെ പ്രശസ്തമായ ഗായത്രീ മഹാമന്ത്രം.",
+        "or": "ବୈଦିକ ପରମ୍ପରାର ଅତ୍ୟନ୍ତ ପ୍ରସିଦ୍ଧ ଗାୟତ୍ରୀ ମହାମନ୍ତ୍ର।",
+        "ne": "वैदिक परम्पराको अत्यन्त प्रसिद्ध गायत्री महामन्त्र।",
+        "fr": "Le célèbre Gayatri Mahamantra issu de la tradition védique.",
+        "de": "Das berühmte Gayatri-Mahamantra aus der vedischen Tradition.",
+        "es": "El renombrado Gayatri Mahamantra de la tradición védica.",
+        "pt": "O renomado Gayatri Mahamantra da tradição védica.",
+        "id": "Gayatri Mahamantra yang terkenal dari tradisi Weda.",
+        "th": "คายตรีมหามนตราอันเลื่องชื่อจากประเพณีแห่งพระเวท"
       },
       "meaning": {
+        "en": "We meditate on the glory of that Supreme Being who has produced this universe; may He enlighten our minds.",
         "hi": "हम उस प्राणस्वरूप, दुःखनाशक, सुखस्वरूप, श्रेष्ठ, तेजस्वी, पापनाशक, देवस्वरूप परमात्मा को अंतरात्मा में धारण करें। वह परमात्मा हमारी बुद्धि को सन्मार्ग में प्रेरित करे।",
-        "en": "We meditate on the glory of that Supreme Being who has produced this universe; may He enlighten our minds."
+        "sa": "वयं सवितुः परमात्मनः तं वरेण्यं भर्गः (तेजः) ध्यायामहे, यः इदं विश्वं सृष्टवान्; सः अस्माकं धियः (बुद्धीः) सन्मार्गे प्रचोदयतु।",
+        "pa": "ਅਸੀਂ ਉਸ ਪ੍ਰਾਣ-ਸਰੂਪ, ਦੁੱਖ-ਨਾਸ਼ਕ, ਸੁੱਖ-ਸਰੂਪ, ਸ੍ਰੇਸ਼ਠ, ਤੇਜੱਸਵੀ ਪਰਮਾਤਮਾ ਦੀ ਮਹਿਮਾ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ ਜਿਸ ਨੇ ਇਸ ਬ੍ਰਹਿਮੰਡ ਦੀ ਰਚਨਾ ਕੀਤੀ; ਉਹ ਸਾਡੇ ਮਨ ਅਤੇ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਨ।",
+        "gu": "આપણે તે પ્રાણસ્વરૂપ, દુઃખનાશક, સુખસ્વરૂપ, શ્રેષ્ઠ અને તેજસ્વી પરમાત્માના મહિમાનું ધ્યાન ધરીએ છીએ જેમણે આ વિશ્વનું સર્જન કર્યું છે; તેઓ આપણી બુદ્ધિને સન્માર્ગે પ્રેરિત કરે.",
+        "mr": "ज्या परमेश्वराने हे विश्व निर्माण केले, त्या तेजस्वी परमात्म्याच्या महिमेचे आपण ध्यान करतो; तो आपली बुद्धी सन्मार्गाकडे प्रवृत्त करो.",
+        "bn": "যিনি এই বিশ্ব সৃষ্টি করেছেন, সেই পরমাত্মার মহিমা আমরা ধ্যান করি; তিনি যেন আমাদের মন ও বুদ্ধিকে আলোকিত করেন।",
+        "as": "যি পৰমাত্মাই এই বিশ্ব সৃষ্টি কৰিছে, সেই পৰমাত্মাৰ মহিমা আমি ধ্যান কৰোঁ; তেওঁ আমাৰ মন আৰু বুদ্ধিক আলোকিত কৰক।",
+        "ta": "இந்தப் பிரபஞ்சத்தைப் படைத்த அந்தப் பரம்பொருளின் ஒளியையும் பெருமையையும் தியானிக்கிறோம்; அவர் நம் அறிவை ஒளிரச் செய்து நல்வழியில் நடத்துவாராக.",
+        "te": "ఈ విశ్వాన్ని సృష్టించిన ఆ పరమాత్మ తేజస్సును మనం ధ్యానిస్తున్నాము; ఆయన మన బుద్ధిని జ్ఞానంతో ప్రకాశింపజేయుగాక.",
+        "kn": "ಈ ವಿಶ್ವವನ್ನು ಸೃಷ್ಟಿಸಿದ ಆ ಪರಮಾತ್ಮನ ಮಹಿಮೆಯನ್ನು ನಾವು ಧ್ಯಾನಿಸುತ್ತೇವೆ; ಆತನು ನಮ್ಮ ಮನಸ್ಸನ್ನು ಮತ್ತು ಬುದ್ಧಿಯನ್ನು ಬೆಳಗಿಸಲಿ.",
+        "ml": "ഈ പ്രപഞ്ചത്തെ സൃഷ്ടിച്ച ആ പരമാത്മാവിന്റെ മഹത്വത്തെ നാം ധ്യാനിക്കുന്നു; അവിടുന്ന് നമ്മുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.",
+        "or": "ଯିଏ ଏହି ବିଶ୍ୱ ସୃଷ୍ଟି କରିଛନ୍ତି, ସେହି ପରମାତ୍ମାଙ୍କ ମହିମା ଆମେ ଧ୍ୟାନ କରୁ; ସେ ଆମର ବୁଦ୍ଧିକୁ ସନ୍ମାର୍ଗରେ ଆଲୋକିତ କରନ୍ତୁ।",
+        "ne": "जसले यो विश्वको सृष्टि गर्नुभएको छ, ती प्राणस्वरूप, दुःखनाशक, तेजस्वी परमात्माको महिमाको हामी ध्यान गर्दछौँ; उहाँले हाम्रो बुद्धिलाई सन्मार्गमा प्रेरित गरून्।",
+        "fr": "Nous méditons sur la gloire de l’Être Suprême qui a créé cet univers ; puisse-t-Il illuminer nos esprits.",
+        "de": "Wir meditieren über die Herrlichkeit jenes Höchsten Wesens, das dieses Universum erschaffen hat; möge Er unseren Geist erleuchten.",
+        "es": "Meditamos en la gloria de aquel Ser Supremo que ha creado este universo; que Él ilumine nuestras mentes.",
+        "pt": "Meditamos na glória daquele Ser Supremo que criou este universo; que Ele ilumine nossas mentes.",
+        "id": "Kami bermeditasi pada keagungan Sang Maha Kuasa yang telah menciptakan alam semesta ini; semoga Dia menerangi pikiran kami.",
+        "th": "เราทำสมาธิภาวนาถึงพระบารมีอันรุ่งโรจน์แห่งพระผู้เป็นเจ้าสูงสุดผู้ทรงสร้างจักรวาลนี้ ขอพระองค์โปรดประทานแสงสว่างแก่จิตใจของเรา"
       },
       "keywords": {
+        "en": [
+          "gayatri",
+          "mahamantra",
+          "bhur bhuvah",
+          "tat savitur",
+          "gaytri",
+          "gaitri",
+          "om bhurbh bhubat"
+        ],
         "hi": [
           "गायत्री",
           "महामंत्र",
@@ -37,14 +136,136 @@
           "गाएत्री",
           "भूरभुव"
         ],
-        "en": [
+        "sa": [
+          "गायत्री",
+          "महामन्त्रः",
+          "भूर्भुवः",
+          "तत्सवितुर्वरेण्यम्",
+          "भर्गो देवस्य धीमहि"
+        ],
+        "pa": [
+          "ਗਾਇਤ੍ਰੀ",
+          "ਮਹਾਮੰਤਰ",
+          "ਭੂਰਭੁਵਹ",
+          "ਤਤਸਵਿਤੁਰਵਰੇਣਯਮ",
+          "ਭਰਗੋ",
+          "ਧੀਮਹਿ"
+        ],
+        "gu": [
+          "ગાયત્રી",
+          "મહામંત્ર",
+          "ભૂર્ભુવઃ",
+          "તત્સવિતુર્વરેણ્યમ્",
+          "ભર્ગો",
+          "ધીમહિ"
+        ],
+        "mr": [
+          "गायत्री",
+          "महामंत्र",
+          "भूर्भुवः",
+          "तत्सवितुर्वरेण्यं",
+          "भर्गो",
+          "धीमहि"
+        ],
+        "bn": [
+          "গায়ত্রী",
+          "মহামন্ত্র",
+          "ভূর্ভুবঃ",
+          "তৎসবিতুর্বরেণ্যং",
+          "ভর্গো",
+          "ধীমহি"
+        ],
+        "as": [
+          "গায়ত্ৰী",
+          "মহামন্ত্ৰ",
+          "ভূৰ্ভুৱঃ",
+          "তৎসৱিতুৰ্বৰেণ্যং",
+          "ভৰ্গো",
+          "ধীমহি"
+        ],
+        "ta": [
+          "காயத்ரி",
+          "மஹாமந்திரம்",
+          "பூர்புவஸ்ஸுவஹ",
+          "தத் சவிதுர் வரேண்யம்",
+          "மந்திரம்"
+        ],
+        "te": [
+          "గాయత్రి",
+          "మహామంత్రం",
+          "భూర్భువః",
+          "తత్సవితుర్వరేణ్యం",
+          "మంత్రం"
+        ],
+        "kn": [
+          "ಗಾಯತ್ರಿ",
+          "ಮಹಾಮಂತ್ರ",
+          "ಭೂರ್ಭುವಃ",
+          "ತತ್ಸವಿತುರ್ವರೇಣ್ಯಂ",
+          "ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ഗായത്രി",
+          "മഹാമന്ത്രം",
+          "ഭൂർഭുവഃ",
+          "തത്സവിതുർവരേണ്യം",
+          "മന്ത്രം"
+        ],
+        "or": [
+          "ଗାୟତ୍ରୀ",
+          "ମହାମନ୍ତ୍ର",
+          "ଭୂର୍ଭୁବଃ",
+          "ତତ୍ସବିତୁର୍ବରେଣ୍ୟଂ",
+          "ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "गायत्री",
+          "महामन्त्र",
+          "भूर्भुवः",
+          "तत्सवितुर्वरेण्यं",
+          "भर्गो",
+          "धीमहि"
+        ],
+        "fr": [
           "gayatri",
           "mahamantra",
-          "bhur bhuvah",
-          "tat savitur",
-          "gaytri",
-          "gaitri",
-          "om bhurbh bhubat"
+          "bhur bhuvah svah",
+          "tat savitur varenyam",
+          "mantra védique"
+        ],
+        "de": [
+          "gayatri",
+          "mahamantra",
+          "bhur bhuvah svah",
+          "tat savitur varenyam",
+          "vedisches mantra"
+        ],
+        "es": [
+          "gayatri",
+          "mahamantra",
+          "bhur bhuvah svah",
+          "tat savitur varenyam",
+          "mantra védico"
+        ],
+        "pt": [
+          "gayatri",
+          "mahamantra",
+          "bhur bhuvah svah",
+          "tat savitur varenyam",
+          "mantra védico"
+        ],
+        "id": [
+          "gayatri",
+          "mahamantra",
+          "bhur bhuvah svah",
+          "tat savitur varenyam",
+          "mantra weda"
+        ],
+        "th": [
+          "คายตรี",
+          "มหามนตรา",
+          "ภูร์ ภุวะห์ สวะห์",
+          "ตัตสะวิตุร วะเรณยัม"
         ]
       },
       "audio": ""

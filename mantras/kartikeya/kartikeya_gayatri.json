@@ -4,26 +4,116 @@
   "category": "kartikeya",
   "title": {
     "hi": "ॐ तत्पुरुषाय विद्महे महासेनाय धीमहि। तन्नः षण्मुखः प्रचोदयात्॥",
-    "en": "Kartikeya Gayatri"
+    "en": "Kartikeya Gayatri",
+    "sa": "कार्तिकेयगायत्री",
+    "pa": "ਕਾਰਤਿਕੇਯ ਗਾਇਤ੍ਰੀ",
+    "gu": "કાર્તિકેય ગાયત્રી",
+    "mr": "कार्तिकेय गायत्री",
+    "bn": "কার্তিকেয় গায়ত্রী",
+    "as": "কাৰ্তিকেয় গায়ত্ৰী",
+    "ta": "கார்த்திகேய காயத்ரி",
+    "te": "కార్తికేయ గాయత్రి",
+    "kn": "ಕಾರ್ತಿಕೇಯ ಗಾಯತ್ರಿ",
+    "ml": "കാർത്തികേയ ഗായത്രി",
+    "or": "କାର୍ତ୍ତିକେୟ ଗାୟତ୍ରୀ",
+    "ne": "कार्तिकेय गायत्री",
+    "fr": "Gayatri de Kartikeya",
+    "de": "Kartikeya-Gayatri",
+    "es": "Gayatri de Kartikeya",
+    "pt": "Gayatri de Kartikeya",
+    "id": "Gayatri Kartikeya",
+    "th": "คายตรีพระขันทกุมาร"
   },
   "mantras": [
     {
       "id": "kartikeya_gayatri",
       "title": {
         "hi": "ॐ तत्पुरुषाय विद्महे महासेनाय धीमहि। तन्नः षण्मुखः प्रचोदयात्॥",
-        "en": "Kartikeya Gayatri"
+        "en": "Kartikeya Gayatri",
+        "sa": "कार्तिकेयगायत्री",
+        "pa": "ਕਾਰਤਿਕੇਯ ਗਾਇਤ੍ਰੀ",
+        "gu": "કાર્તિકેય ગાયત્રી",
+        "mr": "कार्तिकेय गायत्री",
+        "bn": "কার্তিকেয় গায়ত্রী",
+        "as": "কাৰ্তিকেয় গায়ত্ৰী",
+        "ta": "கார்த்திகேய காயத்ரி",
+        "te": "కార్తికేయ గాయత్రి",
+        "kn": "ಕಾರ್ತಿಕೇಯ ಗಾಯತ್ರಿ",
+        "ml": "കാർത്തികേയ ഗായത്രി",
+        "or": "କାର୍ତ୍ତିକେୟ ଗାୟତ୍ରୀ",
+        "ne": "कार्तिकेय गायत्री",
+        "fr": "Gayatri de Kartikeya",
+        "de": "Kartikeya-Gayatri",
+        "es": "Gayatri de Kartikeya",
+        "pt": "Gayatri de Kartikeya",
+        "id": "Gayatri Kartikeya",
+        "th": "คายตรีพระขันทกุมาร"
       },
       "mantra": {
         "hi": "ॐ तत्पुरुषाय विद्महे महासेनाय धीमहि। तन्नः षण्मुखः प्रचोदयात्॥",
-        "en": "Om Tatpurushaya Vidmahe Mahasenaya Dhimahi Tannah Shanmukhah Prachodayat"
+        "en": "Om Tatpurushaya Vidmahe Mahasenaya Dhimahi Tannah Shanmukhah Prachodayat",
+        "sa": "ॐ तत्पुरुषाय विद्महे महासेनाय धीमहि। तन्नः षण्मुखः प्रचोदयात्॥",
+        "pa": "ॐ ਤਤ੍ਪੁਰੁਸ਼ਾਯ ਵਿਦ੍ਮਹੇ ਮਹਾਸੇਨਾਯ ਧੀਮਹਿ। ਤਨ੍ਨਹ ਸ਼ਣ੍ਮੁਖਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ તત્પુરુષાય વિદ્મહે મહાસેનાય ધીમહિ। તન્નઃ ષણ્મુખઃ પ્રચોદયાત્॥",
+        "mr": "ॐ तत्पुरुषाय विद्महे महासेनाय धीमहि। तन्नः षण्मुखः प्रचोदयात्॥",
+        "bn": "ॐ তত্পুরুষায বিদ্মহে মহাসেনায ধীমহি। তন্নঃ ষণ্মুখঃ প্রচোদযাত্॥",
+        "as": "ॐ তত্পুৰুষায ৱিদ্মহে মহাসেনায ধীমহি। তন্নঃ ষণ্মুখঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் தத்புருஷாய வித்மஹே மஹாஸேநாய தீமஹி. தந்நஃ ஷண்முகஃ ப்ரசோதயாத்..",
+        "te": "ఓం తత్పురుషాయ విద్మహే మహాసేనాయ ధీమహి। తన్నః షణ్ముఖః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ತತ್ಪುರುಷಾಯ ವಿದ್ಮಹೇ ಮಹಾಸೇನಾಯ ಧೀಮಹಿ। ತನ್ನಃ ಷಣ್ಮುಖಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം തത്പുരുഷായ വിദ്മഹേ മഹാസേനായ ധീമഹി। തന്നഃ ഷണ്മുഖഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ ତତ୍ପୁରୁଷାଯ ବିଦ୍ମହେ ମହାସେନାଯ ଧୀମହି। ତନ୍ନଃ ଷଣ୍ମୁଖଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ तत्पुरुषाय विद्महे महासेनाय धीमहि। तन्नः षण्मुखः प्रचोदयात्॥",
+        "fr": "Om Tatpurushaya Vidmahe Mahasenaya Dhimahi Tannah Shanmukhah Prachodayat",
+        "de": "Om Tatpurushaya Vidmahe Mahasenaya Dhimahi Tannah Shanmukhah Prachodayat",
+        "es": "Om Tatpurushaya Vidmahe Mahasenaya Dhimahi Tannah Shanmukhah Prachodayat",
+        "pt": "Om Tatpurushaya Vidmahe Mahasenaya Dhimahi Tannah Shanmukhah Prachodayat",
+        "id": "Om Tatpurushaya Vidmahe Mahasenaya Dhimahi Tannah Shanmukhah Prachodayat",
+        "th": "Om Tatpurushaya Vidmahe Mahasenaya Dhimahi Tannah Shanmukhah Prachodayat"
       },
       "description": {
         "hi": "स्कंद/कार्तिकेय के स्मरण का प्रसिद्ध गायत्री रूप।",
-        "en": "A well-known Gayatri-style invocation of Skanda/Kartikeya."
+        "en": "A well-known Gayatri-style invocation of Skanda/Kartikeya.",
+        "sa": "स्कन्दस्य कार्तिकेयस्य स्मरणाय प्रसिद्धं गायत्रीरूपम्।",
+        "pa": "ਸਕੰਦ/ਕਾਰਤਿਕੇਯ ਦੇ ਸਿਮਰਨ ਦਾ ਪ੍ਰਸਿੱਧ ਗਾਇਤ੍ਰੀ ਰੂਪ।",
+        "gu": "સ્કંદ/કાર્તિકેયના સ્મરણનું પ્રસિદ્ધ ગાયત્રી સ્વરૂપ.",
+        "mr": "स्कंद/कार्तिकेय यांच्या स्मरणाचे प्रसिद्ध गायत्री रूप.",
+        "bn": "স্কন্দ/কার্তিকেয়র স্মরণের প্রসিদ্ধ গায়ত্রী রূপ।",
+        "as": "স্কন্দ/কাৰ্তিকেয়ৰ স্মৰণৰ প্ৰসিদ্ধ গায়ত্ৰী ৰূপ।",
+        "ta": "ஸ்கந்தர்/கார்த்திகேயரை நினைவுகூரும் புகழ்பெற்ற காயத்ரி மந்திரம்.",
+        "te": "స్కందుడు/కార్తికేయుని స్మరణకు ప్రసిద్ధ గాయత్రీ రూపం.",
+        "kn": "ಸ್ಕಂದ/ಕಾರ್ತಿಕೇಯನ ಸ್ಮರಣೆಯ ಪ್ರಸಿದ್ಧ ಗಾಯತ್ರಿ ರೂಪ.",
+        "ml": "സ്കന്ദൻ/കാർത്തികേയനെ സ്മരിക്കുന്നതിനുള്ള പ്രശസ്തമായ ഗായത്രി രൂപം.",
+        "or": "ସ୍କନ୍ଦ/କାର୍ତ୍ତିକେୟଙ୍କ ସ୍ମରଣର ପ୍ରସିଦ୍ଧ ଗାୟତ୍ରୀ ରୂପ।",
+        "ne": "स्कन्द/कार्तिकेयको स्मरणको प्रसिद्ध गायत्री रूप।",
+        "fr": "Une invocation bien connue de style Gayatri dédiée à Skanda/Kartikeya.",
+        "de": "Eine bekannte Anrufung im Gayatri-Stil an Skanda/Kartikeya.",
+        "es": "Una conocida invocación de estilo Gayatri dedicada a Skanda/Kartikeya.",
+        "pt": "Uma conhecida invocação no estilo Gayatri dedicada a Skanda/Kartikeya.",
+        "id": "Doa bergaya Gayatri yang terkenal untuk mengenang Skanda/Kartikeya.",
+        "th": "บทสวดคายตรีอันเลื่องชื่อเพื่อรำลึกถึงพระสกันทะ/พระขันทกุมาร"
       },
       "meaning": {
         "hi": "मैं भगवान कार्तिकेय (मुरुगन) को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Kartikeya (Murugan)."
+        "en": "I bow to Lord Kartikeya (Murugan).",
+        "sa": "अहं भगवन्तं कार्तिकेयं (मुरुगनं) प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਕਾਰਤਿਕੇਯ (ਮੁਰੂਗਨ) ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન કાર્તિકેય (મુરુગન) ને પ્રણામ કરું છું.",
+        "mr": "मी भगवान कार्तिकेय (मुरुगन) यांना प्रणाम करतो.",
+        "bn": "আমি ভগবান কার্তিকেয়কে (মুরুগান) প্রণাম জানাই।",
+        "as": "মই ভগৱান কাৰ্তিকেয়ক (মুৰুগান) প্ৰণাম জনাইছোঁ।",
+        "ta": "நான் பகவான் கார்த்திகேயரை (முருகன்) வணங்குகிறேன்.",
+        "te": "నేను భగవాన్ కార్తికేయునికి (మురుగన్) నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಭಗವಾನ್ ಕಾರ್ತಿಕೇಯನಿಗೆ (ಮುರುಗನ್) ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഭഗവാൻ കാർത്തികേയനെ (മുരുകൻ) നമസ്കരിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ କାର୍ତ୍ତିକେୟ (ମୁରୁଗନ)ଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् कार्तिकेय (मुरुगन) लाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Kartikeya (Murugan).",
+        "de": "Ich verneige mich vor dem Herrn Kartikeya (Murugan).",
+        "es": "Me inclino ante el Señor Kartikeya (Murugan).",
+        "pt": "Eu me curvo diante do Senhor Kartikeya (Murugan).",
+        "id": "Saya bersujud kepada Dewa Kartikeya (Murugan).",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระขันทกุมาร (พระมุรุกัน)"
       },
       "keywords": {
         "hi": [
@@ -40,6 +130,114 @@
           "karthik",
           "muruga",
           "murghan"
+        ],
+        "sa": [
+          "कार्तिकेयः",
+          "मुरुगन्",
+          "स्कन्दः",
+          "कार्तिकेयगायत्री"
+        ],
+        "pa": [
+          "ਕਾਰਤਿਕੇਯ",
+          "ਮੁਰੂਗਨ",
+          "ਸਕੰਦ",
+          "ਗਾਇਤ੍ਰੀ"
+        ],
+        "gu": [
+          "કાર્તિકેય",
+          "મુરુગન",
+          "સ્કંદ",
+          "ગાયત્રી"
+        ],
+        "mr": [
+          "कार्तिकेय",
+          "मुरुगन",
+          "स्कंद",
+          "गायत्री"
+        ],
+        "bn": [
+          "কার্তিকেয়",
+          "মুরুগান",
+          "স্কন্দ",
+          "গায়ত্রী"
+        ],
+        "as": [
+          "কাৰ্তিকেয়",
+          "মুৰুগান",
+          "স্কন্দ",
+          "গায়ত্ৰী"
+        ],
+        "ta": [
+          "கார்த்திகேயர்",
+          "முருகன்",
+          "ஸ்கந்தர்",
+          "காயத்ரி"
+        ],
+        "te": [
+          "కార్తికేయ",
+          "మురుగన్",
+          "స్కంద",
+          "గాయత్రి"
+        ],
+        "kn": [
+          "ಕಾರ್ತಿಕೇಯ",
+          "ಮುರುಗನ್",
+          "ಸ್ಕಂದ",
+          "ಗಾಯತ್ರಿ"
+        ],
+        "ml": [
+          "കാർത്തികേയൻ",
+          "മുരുകൻ",
+          "സ്കന്ദൻ",
+          "ഗായത്രി"
+        ],
+        "or": [
+          "କାର୍ତ୍ତିକେୟ",
+          "ମୁରୁଗନ",
+          "ସ୍କନ୍ଦ",
+          "ଗାୟତ୍ରୀ"
+        ],
+        "ne": [
+          "कार्तिकेय",
+          "मुरुगन",
+          "स्कन्द",
+          "गायत्री"
+        ],
+        "fr": [
+          "kartikeya",
+          "murugan",
+          "skanda",
+          "gayatri"
+        ],
+        "de": [
+          "kartikeya",
+          "murugan",
+          "skanda",
+          "gayatri"
+        ],
+        "es": [
+          "kartikeya",
+          "murugan",
+          "skanda",
+          "gayatri"
+        ],
+        "pt": [
+          "kartikeya",
+          "murugan",
+          "skanda",
+          "gayatri"
+        ],
+        "id": [
+          "kartikeya",
+          "murugan",
+          "skanda",
+          "gayatri"
+        ],
+        "th": [
+          "พระขันทกุมาร",
+          "พระมุรุกัน",
+          "พระสกันทะ",
+          "คายตรี"
         ]
       },
       "audio": ""

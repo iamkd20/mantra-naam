@@ -4,26 +4,116 @@
   "category": "kartikeya",
   "title": {
     "hi": "ॐ सरवणभवाय नमः॥",
-    "en": "Om Saravanabhavaya Namah"
+    "en": "Om Saravanabhavaya Namah",
+    "sa": "ॐ सरवणभवाय नमः॥",
+    "pa": "ॐ ਸਰਵਣਭਵਾਯ ਨਮਹ॥",
+    "gu": "ૐ સરવણભવાય નમઃ॥",
+    "mr": "ॐ सरवणभवाय नमः॥",
+    "bn": "ॐ সরবণভবায় নমঃ॥",
+    "as": "ॐ সৰৱণভৱায় নমঃ॥",
+    "ta": "ஓம் சரவணபவாய நமஃ",
+    "te": "ఓం శరవణభవాయ నమః॥",
+    "kn": "ಓಂ ಶರವಣಭವಾಯ ನಮಃ॥",
+    "ml": "ഓം ശരവണഭവായ നമഃ॥",
+    "or": "ଓଁ ଶରବଣଭବାୟ ନମଃ॥",
+    "ne": "ॐ सरवणभवाय नमः॥",
+    "fr": "Om Saravanabhavaya Namah",
+    "de": "Om Saravanabhavaya Namah",
+    "es": "Om Saravanabhavaya Namah",
+    "pt": "Om Saravanabhavaya Namah",
+    "id": "Om Saravanabhavaya Namah",
+    "th": "โอม สะระวะณะภะวายะ นะมะห์"
   },
   "mantras": [
     {
       "id": "saravanabhava",
       "title": {
         "hi": "ॐ सरवणभवाय नमः॥",
-        "en": "Om Saravanabhavaya Namah"
+        "en": "Om Saravanabhavaya Namah",
+        "sa": "ॐ सरवणभवाय नमः॥",
+        "pa": "ॐ ਸਰਵਣਭਵਾਯ ਨਮਹ॥",
+        "gu": "ૐ સરવણભવાય નમઃ॥",
+        "mr": "ॐ सरवणभवाय नमः॥",
+        "bn": "ॐ সরবণভবায় নমঃ॥",
+        "as": "ॐ সৰৱণভৱায় নমঃ॥",
+        "ta": "ஓம் சரவணபவாய நமஃ",
+        "te": "ఓం శరవణభవాయ నమః॥",
+        "kn": "ಓಂ ಶರವಣಭವಾಯ ನಮಃ॥",
+        "ml": "ഓം ശരവണഭവായ നമഃ॥",
+        "or": "ଓଁ ଶରବଣଭବାୟ ନମଃ॥",
+        "ne": "ॐ सरवणभवाय नमः॥",
+        "fr": "Om Saravanabhavaya Namah",
+        "de": "Om Saravanabhavaya Namah",
+        "es": "Om Saravanabhavaya Namah",
+        "pt": "Om Saravanabhavaya Namah",
+        "id": "Om Saravanabhavaya Namah",
+        "th": "โอม สะระวะณะภะวายะ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ सरवणभवाय नमः॥",
-        "en": "Om Saravanabhavaya Namah"
+        "en": "Om Saravanabhavaya Namah",
+        "sa": "ॐ सरवणभवाय नमः॥",
+        "pa": "ॐ ਸਰਵਣਭਵਾਯ ਨਮਹ॥",
+        "gu": "ૐ સરવણભવાય નમઃ॥",
+        "mr": "ॐ सरवणभवाय नमः॥",
+        "bn": "ॐ সরবণভবায নমঃ॥",
+        "as": "ॐ সৰৱণভৱায নমঃ॥",
+        "ta": "ஓம் ஸரவணபவாய நமஃ..",
+        "te": "ఓం సరవణభవాయ నమః॥",
+        "kn": "ಓಂ ಸರವಣಭವಾಯ ನಮಃ॥",
+        "ml": "ഓം സരവണഭവായ നമഃ॥",
+        "or": "ଓଁ ସରବଣଭବାଯ ନମଃ॥",
+        "ne": "ॐ सरवणभवाय नमः॥",
+        "fr": "Om Saravanabhavaya Namah",
+        "de": "Om Saravanabhavaya Namah",
+        "es": "Om Saravanabhavaya Namah",
+        "pt": "Om Saravanabhavaya Namah",
+        "id": "Om Saravanabhavaya Namah",
+        "th": "Om Saravanabhavaya Namah"
       },
       "description": {
         "hi": "मुरुगन/स्कंद का प्रसिद्ध मंत्र।",
-        "en": "A popular mantra of Murugan/Skanda."
+        "en": "A popular mantra of Murugan/Skanda.",
+        "sa": "मुरुगनस्य स्कन्दस्य प्रसिद्धः मन्त्रः।",
+        "pa": "ਮੁਰੂਗਨ/ਸਕੰਦ ਦਾ ਪ੍ਰਸਿੱਧ ਮੰਤਰ।",
+        "gu": "મુરુગન/સ્કંદનો પ્રસિદ્ધ મંત્ર.",
+        "mr": "मुरुगन/स्कंद यांचा प्रसिद्ध मंत्र.",
+        "bn": "মুরুগান/স্কন্দের প্রসিদ্ধ মন্ত্র।",
+        "as": "মুৰুগান/স্কন্দৰ প্ৰসিদ্ধ মন্ত্ৰ।",
+        "ta": "முருகன்/ஸ்கந்தரின் புகழ்பெற்ற மந்திரம்.",
+        "te": "మురుగన్/స్కందుని ప్రసిద్ధ మంత్రం.",
+        "kn": "ಮುರುಗನ್/ಸ್ಕಂದನ ಪ್ರಸಿದ್ಧ ಮಂತ್ರ.",
+        "ml": "മുരുകൻ/സ്കന്ദന്റെ പ്രശസ്തമായ മന്ത്രം.",
+        "or": "ମୁରୁଗନ/ସ୍କନ୍ଦଙ୍କ ପ୍ରସିଦ୍ଧ ମନ୍ତ୍ର।",
+        "ne": "मुरुगन/स्कन्दको प्रसिद्ध मन्त्र।",
+        "fr": "Un mantra populaire de Murugan/Skanda.",
+        "de": "Ein beliebtes Mantra von Murugan/Skanda.",
+        "es": "Un mantra popular de Murugan/Skanda.",
+        "pt": "Um mantra popular de Murugan/Skanda.",
+        "id": "Mantra populer dari Murugan/Skanda.",
+        "th": "มนต์อันเป็นที่นิยมของพระมุรุกัน/พระสกันทะ"
       },
       "meaning": {
         "hi": "मैं भगवान कार्तिकेय (मुरुगन) को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Kartikeya (Murugan)."
+        "en": "I bow to Lord Kartikeya (Murugan).",
+        "sa": "अहं भगवन्तं कार्तिकेयं (मुरुगनं) प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਕਾਰਤਿਕੇਯ (ਮੁਰੂਗਨ) ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન કાર્તિકેય (મુરુગન) ને પ્રણામ કરું છું.",
+        "mr": "मी भगवान कार्तिकेय (मुरुगन) यांना प्रणाम करतो.",
+        "bn": "আমি ভগবান কার্তিকেয়কে (মুরুগান) প্রণাম জানাই।",
+        "as": "মই ভগৱান কাৰ্তিকেয়ক (মুৰুগান) প্ৰণাম জনাইছোঁ।",
+        "ta": "நான் பகவான் கார்த்திகேயரை (முருகன்) வணங்குகிறேன்.",
+        "te": "నేను భగవాన్ కార్తికేయునికి (మురుగన్) నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಭಗವಾನ್ ಕಾರ್ತಿಕೇಯನಿಗೆ (ಮುರುಗನ್) ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഭഗവാൻ കാർത്തികേയനെ (മുരുകൻ) നമസ്കരിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ କାର୍ତ୍ତିକେୟ (ମୁରୁଗନ)ଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् कार्तिकेय (मुरुगन) लाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Kartikeya (Murugan).",
+        "de": "Ich verneige mich vor dem Herrn Kartikeya (Murugan).",
+        "es": "Me inclino ante el Señor Kartikeya (Murugan).",
+        "pt": "Eu me curvo diante do Senhor Kartikeya (Murugan).",
+        "id": "Saya bersujud kepada Dewa Kartikeya (Murugan).",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระขันทกุมาร (พระมุรุกัน)"
       },
       "keywords": {
         "hi": [
@@ -31,6 +121,101 @@
         ],
         "en": [
           "Om Saravanabhavaya Namah"
+        ],
+        "sa": [
+          "ॐ सरवणभवाय नमः",
+          "मुरुगन्मन्त्रः",
+          "स्कन्दः"
+        ],
+        "pa": [
+          "ॐ ਸਰਵਣਭਵਾਯ ਨਮਹ",
+          "ਮੁਰੂਗਨ",
+          "ਕਾਰਤਿਕੇਯ"
+        ],
+        "gu": [
+          "ૐ સરવણભવાય નમઃ",
+          "મુરુગન",
+          "કાર્તિકેય"
+        ],
+        "mr": [
+          "ॐ सरवणभवाय नमः",
+          "मुरुगन",
+          "कार्तिकेय"
+        ],
+        "bn": [
+          "ॐ সরবণভবায় নমঃ",
+          "মুরুগান",
+          "কার্তিকেয়"
+        ],
+        "as": [
+          "ॐ সৰৱণভৱায় নমঃ",
+          "মুৰুগান",
+          "কাৰ্তিকেয়"
+        ],
+        "ta": [
+          "ஓம் சரவணபவாய நமஃ",
+          "சரவணபவ",
+          "முருகன்"
+        ],
+        "te": [
+          "ఓం శరవణభవాయ నమః",
+          "శరవణభవ",
+          "మురుగన్"
+        ],
+        "kn": [
+          "ಓಂ ಶರವಣಭವಾಯ ನಮಃ",
+          "ಶರವಣಭವ",
+          "ಮುರುಗನ್"
+        ],
+        "ml": [
+          "ഓം ശരവണഭവായ നമഃ",
+          "ശരവണഭവ",
+          "മുരുകൻ"
+        ],
+        "or": [
+          "ଓଁ ଶରବଣଭବାୟ ନମଃ",
+          "ଶରବଣଭବ",
+          "ମୁରୁଗନ"
+        ],
+        "ne": [
+          "ॐ सरवणभवाय नमः",
+          "मुरुगन",
+          "कार्तिकेय"
+        ],
+        "fr": [
+          "om saravanabhavaya namah",
+          "saravanabhava",
+          "murugan",
+          "kartikeya"
+        ],
+        "de": [
+          "om saravanabhavaya namah",
+          "saravanabhava",
+          "murugan",
+          "kartikeya"
+        ],
+        "es": [
+          "om saravanabhavaya namah",
+          "saravanabhava",
+          "murugan",
+          "kartikeya"
+        ],
+        "pt": [
+          "om saravanabhavaya namah",
+          "saravanabhava",
+          "murugan",
+          "kartikeya"
+        ],
+        "id": [
+          "om saravanabhavaya namah",
+          "saravanabhava",
+          "murugan",
+          "kartikeya"
+        ],
+        "th": [
+          "โอม สะระวะณะภะวายะ นะมะห์",
+          "สะระวะณะภะวะ",
+          "พระมุรุกัน"
         ]
       },
       "audio": ""

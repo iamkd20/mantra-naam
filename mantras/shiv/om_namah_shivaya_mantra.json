@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "ॐ नमः शिवाय",
-    "en": "Om Namah Shivaya"
+    "en": "Om Namah Shivaya",
+    "sa": "ॐ नमः शिवाय",
+    "pa": "ॐ ਨਮਃ ਸ਼ਿਵਾਯ",
+    "gu": "ૐ નમઃ શિવાય",
+    "mr": "ॐ नमः शिवाय",
+    "bn": "ওম্ নমঃ শিবায়",
+    "as": "ওঁ নমঃ শিৱায়",
+    "ta": "ஓம் நமஹ சிவாய",
+    "te": "ఓం నమః శివాయ",
+    "kn": "ಓಂ ನಮಃ ಶಿವಾಯ",
+    "ml": "ഓം നമഃ ശിവായ",
+    "or": "ଓଁ ନମଃ ଶିବାୟ",
+    "ne": "ॐ नमः शिवाय",
+    "fr": "Om Namah Shivaya",
+    "de": "Om Namah Shivaya",
+    "es": "Om Namah Shivaya",
+    "pt": "Om Namah Shivaya",
+    "id": "Om Namah Shivaya",
+    "th": "โอม นะมะห์ ศิวายะ"
   },
   "mantras": [
     {
       "id": "om_namah_shivaya_mantra",
       "title": {
         "hi": "ॐ नमः शिवाय",
-        "en": "Om Namah Shivaya"
+        "en": "Om Namah Shivaya",
+        "sa": "ॐ नमः शिवाय",
+        "pa": "ॐ ਨਮਃ ਸ਼ਿਵਾਯ",
+        "gu": "ૐ નમઃ શિવાય",
+        "mr": "ॐ नमः शिवाय",
+        "bn": "ওম্ নমঃ শিবায়",
+        "as": "ওঁ নমঃ শিৱায়",
+        "ta": "ஓம் நமஹ சிவாய",
+        "te": "ఓం నమః శివాయ",
+        "kn": "ಓಂ ನಮಃ ಶಿವಾಯ",
+        "ml": "ഓം നമഃ ശിവായ",
+        "or": "ଓଁ ନମଃ ଶିବାୟ",
+        "ne": "ॐ नमः शिवाय",
+        "fr": "Om Namah Shivaya",
+        "de": "Om Namah Shivaya",
+        "es": "Om Namah Shivaya",
+        "pt": "Om Namah Shivaya",
+        "id": "Om Namah Shivaya",
+        "th": "โอม นะมะห์ ศิวายะ"
       },
       "mantra": {
         "hi": "ॐ नमः शिवाय ॥",
-        "en": "Om Namah Shivaya."
+        "en": "Om Namah Shivaya.",
+        "sa": "ॐ नमः शिवाय ॥",
+        "pa": "ॐ ਨਮਹ ਸ਼ਿਵਾਯ ॥",
+        "gu": "ૐ નમઃ શિવાય ॥",
+        "mr": "ॐ नमः शिवाय ॥",
+        "bn": "ॐ নমঃ শিবায ॥",
+        "as": "ॐ নমঃ শিৱায ॥",
+        "ta": "ஓம் நமஃ ஶிவாய ..",
+        "te": "ఓం నమః శివాయ ॥",
+        "kn": "ಓಂ ನಮಃ ಶಿವಾಯ ॥",
+        "ml": "ഓം നമഃ ശിവായ ॥",
+        "or": "ଓଁ ନମଃ ଶିବାଯ ॥",
+        "ne": "ॐ नमः शिवाय ॥",
+        "fr": "Om Namah Shivaya.",
+        "de": "Om Namah Shivaya.",
+        "es": "Om Namah Shivaya.",
+        "pt": "Om Namah Shivaya.",
+        "id": "Om Namah Shivaya.",
+        "th": "Om Namah Shivaya."
       },
       "description": {
         "hi": "ॐ नमः शिवाय भगवान शिव को समर्पित प्रसिद्ध पंचाक्षरी मंत्र है। यह शिव उपासना, नाम-स्मरण, ध्यान और दैनिक जप में सबसे व्यापक रूप से प्रचलित मंत्रों में से एक है। 'नमः शिवाय' का भाव भगवान शिव के प्रति श्रद्धा, विनम्रता और समर्पण का है। भक्त इस मंत्र का जप मानसिक शांति, एकाग्रता, आध्यात्मिक साधना और शिव भक्ति के लिए करते हैं।",
-        "en": "Om Namah Shivaya is the renowned Panchakshari mantra dedicated to Lord Shiva. It is one of the most widely practiced Shiva mantras and is used in worship, meditation, remembrance, and daily japa. The phrase expresses reverence, humility, and surrender to Shiva. Devotees traditionally chant it for inner peace, concentration, spiritual practice, and devotion to Lord Shiva."
+        "en": "Om Namah Shivaya is the renowned Panchakshari mantra dedicated to Lord Shiva. It is one of the most widely practiced Shiva mantras and is used in worship, meditation, remembrance, and daily japa. The phrase expresses reverence, humility, and surrender to Shiva. Devotees traditionally chant it for inner peace, concentration, spiritual practice, and devotion to Lord Shiva.",
+        "sa": "ॐ नमः शिवाय इति भगवते शिवाय समर्पितः प्रसिद्धः पञ्चाक्षरीमन्त्रः अस्ति। शिवोपासनायां नामस्मरणे ध्यानाय नित्यजपे च अयं सर्वाधिकप्रचलितेषु मन्त्रेषु अन्यतमः अस्ति। 'नमः शिवाय' इति वाक्यं शिवं प्रति श्रद्धां विनम्रतां समर्पणं च व्यनक्ति। भक्ताः अस्य जपं मानसिकशान्तये एकाग्रतायै आध्यात्मिकसाधनायै शिवभक्तये च कुर्वन्ति।",
+        "pa": "ॐ ਨਮਃ ਸ਼ਿਵਾਯ ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਸਮਰਪਿਤ ਪ੍ਰਸਿੱਧ ਪੰਚਾਕਸ਼ਰੀ ਮੰਤਰ ਹੈ। ਇਹ ਸ਼ਿਵ ਉਪਾਸਨਾ, ਨਾਮ-ਸਿਮਰਨ, ਧਿਆਨ ਅਤੇ ਰੋਜ਼ਾਨਾ ਜਾਪ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਪ੍ਰਚਲਿਤ ਮੰਤਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ। 'ਨਮਃ ਸ਼ਿਵਾਯ' ਸ਼ਿਵ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਨਿਮਰਤਾ ਅਤੇ ਸਮਰਪਣ ਦਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ। ਭਗਤ ਇਸ ਦਾ ਜਾਪ ਮਾਨਸਿਕ ਸ਼ਾਂਤੀ, ਇਕਾਗਰਤਾ, ਅਧਿਆਤਮਿਕ ਸਾਧਨਾ ਅਤੇ ਸ਼ਿਵ ਭਗਤੀ ਲਈ ਕਰਦੇ ਹਨ।",
+        "gu": "ૐ નમઃ શિવાય ભગવાન શિવને સમર્પિત પ્રસિદ્ધ પંચાક્ષરી મંત્ર છે. તે શિવ ઉપાસના, નામ-સ્મરણ, ધ્યાન અને દૈનિક જાપમાં સૌથી વધુ પ્રચલિત મંત્રોમાંનો એક છે. 'નમઃ શિવાય' ભગવાન શિવ પ્રત્યે શ્રદ્ધા, વિનમ્રતા અને સમર્પણ વ્યક્ત કરે છે. ભક્તો માનસિક શાંતિ, એકાગ્રતા અને શિવભક્તિ માટે તેનો જાપ કરે છે.",
+        "mr": "ॐ नमः शिवाय हा भगवान शिवाला समर्पित प्रसिद्ध पंचाक्षरी मंत्र आहे. शिवोपासना, नामस्मरण, ध्यान आणि दैनंदिन जपामध्ये हा सर्वाधिक प्रचलित मंत्रांपैकी एक आहे. 'नमः शिवाय' मधून भगवान शिवाप्रती श्रद्धा, नम्रता आणि समर्पण व्यक्त होते. भक्त मानसिक शांती, एकाग्रता आणि शिवभक्तीसाठी याचा जप करतात.",
+        "bn": "ওম্ নমঃ শিবায় ভগবান শিবের উদ্দেশ্যে নিবেদিত প্রসিদ্ধ পঞ্চাক্ষরী মন্ত্র। এটি শিবোপাসনা, নাম-স্মরণ, ধ্যান ও নিত্য জপে সর্বাধিক প্রচলিত মন্ত্রগুলির অন্যতম। 'নমঃ শিবায়' শিবের প্রতি শ্রদ্ধা, বিনয় ও আত্মসমর্পণ প্রকাশ করে। মানসিক শান্তি, একাগ্রতা ও শিবভক্তির জন্য ভক্তরা এই মন্ত্র জপ করেন।",
+        "as": "ওঁ নমঃ শিৱায় ভগৱান শিৱত উৎসৰ্গিত প্ৰসিদ্ধ পঞ্চাক্ষৰী মন্ত্ৰ। শিৱ উপাসনা, নাম-স্মৰণ, ধ্যান আৰু নিত্য জপত এইটো সৰ্বাধিক প্ৰচলিত মন্ত্ৰসমূহৰ অন্যতম। 'নমঃ শিৱায়' পদটোৱে শিৱৰ প্ৰতি শ্ৰদ্ধা, বিনম্ৰতা আৰু সমৰ্পণ প্ৰকাশ কৰে। ভক্তসকলে মানসিক শান্তি, একাগ্ৰতা আৰু শিৱভক্তিৰ বাবে এই মন্ত্ৰ জপ কৰে।",
+        "ta": "ஓம் நமஹ சிவாய என்பது சிவபெருமானுக்கு அர்ப்பணிக்கப்பட்ட புகழ்பெற்ற பஞ்சாட்சர மந்திரமாகும். வழிபாடு, தியானம், இறைநினைவு மற்றும் தினசரி ஜபத்தில் மிகப் பரவலாகப் பயன்படுத்தப்படும் மந்திரங்களில் இதுவும் ஒன்றாகும். மன அமைதி, ஒருமுகத்தன்மை, ஆன்மீகப் பயிற்சி மற்றும் சிவபக்திக்காக பக்தர்கள் இதை ஜபிக்கின்றனர்.",
+        "te": "ఓం నమః శివాయ అనేది శివునికి అంకితమైన ప్రసిద్ధ పంచాక్షరీ మంత్రం. పూజ, ధ్యానం, స్మరణ మరియు నిత్య జపంలో విస్తృతంగా ఉపయోగించే మంత్రాలలో ఇది ఒకటి. ఇది శివుని పట్ల భక్తి, వినయం మరియు శరణాగతిని వ్యక్తపరుస్తుంది. మనశ్శాంతి, ఏకాగ్రత మరియు ఆధ్యాత్మిక సాధన కోసం భక్తులు దీనిని జపిస్తారు.",
+        "kn": "ಓಂ ನಮಃ ಶಿವಾಯ ಎಂಬುದು ಶಿವನಿಗೆ ಸಮರ್ಪಿತವಾದ ಪ್ರಸಿದ್ಧ ಪಂಚಾಕ್ಷರಿ ಮಂತ್ರವಾಗಿದೆ. ಪೂಜೆ, ಧ್ಯಾನ, ಸ್ಮರಣೆ ಮತ್ತು ದೈನಂದಿನ ಜಪದಲ್ಲಿ ಅತ್ಯಂತ ವ್ಯಾಪಕವಾಗಿ ಪಠಿಸುವ ಮಂತ್ರಗಳಲ್ಲಿ ಇದೂ ಒಂದಾಗಿದೆ. ಮನಃಶಾಂತಿ, ಏಕಾಗ್ರತೆ, ಆಧ್ಯಾತ್ಮಿಕ ಸಾಧನೆ ಮತ್ತು ಶಿವಭಕ್ತಿಗಾಗಿ ಭಕ್ತರು ಇದನ್ನು ಜಪಿಸುತ್ತಾರೆ.",
+        "ml": "ഓം നമഃ ശിവായ എന്നത് ശിവന് സമർപ്പിച്ചിട്ടുള്ള പ്രസിദ്ധമായ പഞ്ചാക്ഷരി മന്ത്രമാണ്. ആരാധനയിലും ധ്യാനത്തിലും നിത്യജപത്തിലും ഏറ്റവും വ്യാപകമായി ഉപയോഗിക്കുന്ന ശിവമന്ത്രങ്ങളിൽ ഒന്നാണിത്. മനഃശാന്തി, ഏകാഗ്രത, ആത്മീയ സാധന, ശിവഭക്തി എന്നിവയ്ക്കായി ഭക്തർ ഇത് ജപിക്കുന്നു.",
+        "or": "ଓଁ ନମଃ ଶିବାୟ ଭଗବାନ ଶିବଙ୍କୁ ସମର୍ପିତ ପ୍ରସିଦ୍ଧ ପଞ୍ଚାକ୍ଷରୀ ମନ୍ତ୍ର। ଶିବ ଉପାସନା, ନାମ-ସ୍ମରଣ, ଧ୍ୟାନ ଏବଂ ନିତ୍ୟ ଜପରେ ଏହା ସର୍ବାଧିକ ପ୍ରଚଳିତ ମନ୍ତ୍ରଗୁଡ଼ିକ ମଧ୍ୟରୁ ଅନ୍ୟତମ। ମାନସିକ ଶାନ୍ତି, ଏକାଗ୍ରତା ଓ ଶିବଭକ୍ତି ପାଇଁ ଭକ୍ତମାନେ ଏହା ଜପ କରନ୍ତି।",
+        "ne": "ॐ नमः शिवाय भगवान् शिवमा समर्पित प्रसिद्ध पञ्चाक्षरी मन्त्र हो। यो शिव उपासना, नाम-स्मरण, ध्यान र दैनिक जपमा सबैभन्दा व्यापक रूपमा प्रचलित मन्त्रहरूमध्ये एक हो। 'नमः शिवाय' ले शिवप्रति श्रद्धा, विनम्रता र समर्पण व्यक्त गर्दछ। भक्तहरूले मानसिक शान्ति, एकाग्रता र शिवभक्तिका लागि यो मन्त्र जप्दछन्।",
+        "fr": "Om Namah Shivaya est le célèbre mantra Panchakshari dédié au Seigneur Shiva. C'est l'un des mantras shivaïtes les plus répandus, utilisé dans le culte, la méditation et le japa quotidien. Il exprime la révérence, l'humilité et l'abandon à Shiva, et est récité pour la paix intérieure, la concentration et la dévotion.",
+        "de": "Om Namah Shivaya ist das berühmte Panchakshari-Mantra, das Shiva gewidmet ist. Es gehört zu den am weitesten verbreiteten Shiva-Mantras und wird in Verehrung, Meditation und täglichem Japa genutzt. Es drückt Ehrfurcht, Demut und Hingabe aus und wird für inneren Frieden sowie Konzentration gechantet.",
+        "es": "Om Namah Shivaya es el célebre mantra Panchakshari dedicado al Señor Shiva. Es uno de los mantras más practicados en la adoración, la meditación y el japa diario. Expresa reverencia, humildad y entrega a Shiva, y se recita para obtener paz interior, concentración y devoción.",
+        "pt": "Om Namah Shivaya é o renomado mantra Panchakshari dedicado ao Senhor Shiva. É um dos mantras mais praticados no culto, na meditação e no japa diário. Expressa reverência, humildade e entrega a Shiva, sendo entoado para alcançar paz interior, concentração e devoção.",
+        "id": "Om Namah Shivaya adalah mantra Panchakshari yang terkenal dan dipersembahkan kepada Dewa Siwa. Mantra ini merupakan salah satu mantra Siwa yang paling luas diamalkan dalam pemujaan, meditasi, dan japa harian untuk memohon ketenangan batin, konsentrasi, dan bakti kepada Siwa.",
+        "th": "โอม นะมะห์ ศิวายะ เป็นมนต์ปัญจักษรีอันเลื่องลือที่อุทิศแด่พระศิวะ เป็นหนึ่งในมนต์พระศิวะที่นิยมสวดอย่างแพร่หลายที่สุดทั้งในการบูชา สมาธิ และภาวนาประจำวัน เพื่อแสดงความเคารพ นอบน้อม และความภักดีต่อพระศิวะ รวมถึงเสริมความสงบภายในใจและสมาธิ"
       },
       "meaning": {
         "hi": "मैं भगवान शिव को नमन करता हूँ। ‘नमः शिवाय’ भगवान शिव के प्रति श्रद्धा, भक्ति, समर्पण और आंतरिक शुद्धि की भावना व्यक्त करता है।",
-        "en": "I bow to Lord Shiva. ‘Namah Shivaya’ expresses reverence, devotion, surrender, and an aspiration toward inner purification."
+        "en": "I bow to Lord Shiva. ‘Namah Shivaya’ expresses reverence, devotion, surrender, and an aspiration toward inner purification.",
+        "sa": "अहं भगवन्तं शिवं प्रणमामि। 'नमः शिवाय' इति भगवन्तं शिवं प्रति श्रद्धां भक्तिं समर्पणम् आन्तरिकशुद्धिभावनां च व्यनक्ति।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਨਮਨ ਕਰਦਾ ਹਾਂ। 'ਨਮਃ ਸ਼ਿਵਾਯ' ਭਗਵਾਨ ਸ਼ਿਵ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਭਗਤੀ, ਸਮਰਪਣ ਅਤੇ ਅੰਦਰੂਨੀ ਸ਼ੁੱਧਤਾ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "હું ભગવાન શિવને નમન કરું છું. 'નમઃ શિવાય' ભગવાન શિવ પ્રત્યે શ્રદ્ધા, ભક્તિ, સમર્પણ અને આંતરિક શુદ્ધિની ભાવના વ્યક્ત કરે છે.",
+        "mr": "मी भगवान शिवाला वंदन करतो. 'नमः शिवाय' यातून भगवान शिवाप्रती श्रद्धा, भक्ती, समर्पण आणि आंतरिक शुद्धीची भावना व्यक्त होते.",
+        "bn": "আমি ভগবান শিবকে প্রণাম করি। 'নমঃ শিবায়' ভগবান শিবের প্রতি শ্রদ্ধা, ভক্তি, সমর্পণ ও অন্তরের পবিত্রতার আকাঙ্ক্ষা প্রকাশ করে।",
+        "as": "মই ভগৱান শিৱক প্ৰণাম কৰোঁ। 'নমঃ শিৱায়' পদে ভগৱান শিৱৰ প্ৰতি শ্ৰদ্ধা, ভক্তি, সমৰ্পণ আৰু অন্তৰৰ শুদ্ধতাৰ ভাৱনা প্ৰকাশ কৰে।",
+        "ta": "சிவபெருமானை வணங்குகிறேன். 'நமஹ சிவாய' என்பது இறைவன் மீதான மரியாதை, பக்தி, சரணாகதி மற்றும் அகத் தூய்மைக்கான விருப்பத்தை வெளிப்படுத்துகிறது.",
+        "te": "భగవాన్ శివునికి నమస్కరిస్తున్నాను. 'నమః శివాయ' అనేది శివుని పట్ల గౌరవం, భక్తి, శరణాగతి మరియు అంతరంగ శుద్ధిని వ్యక్తపరుస్తుంది.",
+        "kn": "ಭಗವಾನ್ ಶಿವನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ. 'ನಮಃ ಶಿವಾಯ' ಎಂಬುದು ಶಿವನ ಮೇಲಿನ ಭಕ್ತಿ, ಗೌರವ, ಶರಣಾಗತಿ ಮತ್ತು ಆಂತರಿಕ ಶುದ್ಧತೆಯ ಹಂಬಲವನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഭഗവാൻ ശിവനെ ഞാൻ നമിക്കുന്നു. 'നമഃ ശിവായ' എന്നത് ശിവനോടുള്ള ഭക്തിയും ആദരവും സമർപ്പണവും ആന്തരിക ശുദ്ധീകരണത്തിനായുള്ള ആഗ്രഹവും പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ଶିବଙ୍କୁ ନମସ୍କାର କରୁଛି। 'ନମଃ ଶିବାୟ' ଭଗବାନ ଶିବଙ୍କ ପ୍ରତି ଶ୍ରଦ୍ଧା, ଭକ୍ତି, ସମର୍ପଣ ଓ ଆନ୍ତରିକ ଶୁଦ୍ଧିର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "म भगवान् शिवलाई नमन गर्दछु। 'नमः शिवाय' ले भगवान् शिवप्रति श्रद्धा, भक्ति, समर्पण र आन्तरिक शुद्धिको भावना व्यक्त गर्दछ।",
+        "fr": "Je m'incline devant le Seigneur Shiva. « Namah Shivaya » exprime la révérence, la dévotion, l'abandon et une aspiration à la purification intérieure.",
+        "de": "Ich verneige mich vor Shiva. ‚Namah Shivaya‘ drückt Verehrung, Hingabe, Demut und das Streben nach innerer Reinigung aus.",
+        "es": "Me inclino ante el Señor Shiva. «Namah Shivaya» expresa reverencia, devoción, entrega y un anhelo de purificación interior.",
+        "pt": "Curvo-me diante do Senhor Shiva. «Namah Shivaya» expressa reverência, devoção, entrega e o anseio pela purificação interior.",
+        "id": "Aku bersujud kepada Dewa Siwa. 'Namah Shivaya' mengungkapkan rasa hormat, bakti, penyerahan diri, dan dambaan akan penyucian batin.",
+        "th": "ข้าพเจ้าขอน้อมสักการะแด่พระศิวะ คำว่า 'นะมะห์ ศิวายะ' แสดงถึงความเคารพ ความภักดี การน้อมถวายตน และความปรารถนาสู่ความบริสุทธิ์ภายในใจ"
       },
       "keywords": {
         "hi": [
@@ -91,6 +181,169 @@
           "siwa chant",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "ॐ नमः शिवाय",
+          "शिवः",
+          "महादेवः",
+          "पञ्चाक्षरीमन्त्रः",
+          "शिवमन्त्रः",
+          "हर हर महादेव",
+          "रुद्रः"
+        ],
+        "pa": [
+          "ॐ ਨਮਃ ਸ਼ਿਵਾਯ",
+          "ਸ਼ਿਵ",
+          "ਮਹਾਦੇਵ",
+          "ਭੋਲੇਨਾਥ",
+          "ਸ਼ੰਕਰ",
+          "ਪੰਚਾਕਸ਼ਰੀ ਮੰਤਰ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਹਰ ਹਰ ਮਹਾਦੇਵ"
+        ],
+        "gu": [
+          "ૐ નમઃ શિવાય",
+          "શિવ",
+          "મહાદેવ",
+          "ભોલેનાથ",
+          "શંકર",
+          "પંચાક્ષરી મંત્ર",
+          "શિવ મંત્ર",
+          "હર હર મહાદેવ"
+        ],
+        "mr": [
+          "ॐ नमः शिवाय",
+          "शिव",
+          "महादेव",
+          "भोलेनाथ",
+          "शंकर",
+          "पंचाक्षरी मंत्र",
+          "शिव मंत्र",
+          "हर हर महादेव"
+        ],
+        "bn": [
+          "ওম্ নমঃ শিবায়",
+          "শিব",
+          "মহাদেব",
+          "ভোলেনাথ",
+          "শংকর",
+          "পঞ্চাক্ষরী মন্ত্র",
+          "শিব মন্ত্র",
+          "হর হর মহাদেব"
+        ],
+        "as": [
+          "ওঁ নমঃ শিৱায়",
+          "শিৱ",
+          "মহাদেৱ",
+          "ভোলেনাথ",
+          "শংকৰ",
+          "পঞ্চাক্ষৰী মন্ত্ৰ",
+          "শিৱ মন্ত্ৰ",
+          "হৰ হৰ মহাদেৱ"
+        ],
+        "ta": [
+          "ஓம் நமஹ சிவாய",
+          "சிவன்",
+          "மகாதேவன்",
+          "பஞ்சாட்சர மந்திரம்",
+          "சிவ மந்திரம்",
+          "ஹர ஹர மகாதேவ"
+        ],
+        "te": [
+          "ఓం నమః శివాయ",
+          "శివుడు",
+          "మహాదేవ",
+          "పంచాక్షరీ మంత్రం",
+          "శివ మంత్రం",
+          "హర హర మహాదేవ"
+        ],
+        "kn": [
+          "ಓಂ ನಮಃ ಶಿವಾಯ",
+          "ಶಿವ",
+          "ಮಹಾದೇವ",
+          "ಪಂಚಾಕ್ಷರಿ ಮಂತ್ರ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಹರ ಹರ ಮಹಾದೇವ"
+        ],
+        "ml": [
+          "ഓം നമഃ ശിവായ",
+          "ശിവൻ",
+          "മഹാദേവൻ",
+          "പഞ്ചാക്ഷരി മന്ത്രം",
+          "ശിവ മന്ത്രം",
+          "ഹര ഹര മഹാദേവ"
+        ],
+        "or": [
+          "ଓଁ ନମଃ ଶିବାୟ",
+          "ଶିବ",
+          "ମହାଦେବ",
+          "ଭୋଳେନାଥ",
+          "ଶଙ୍କର",
+          "ପଞ୍ଚାକ୍ଷରୀ ମନ୍ତ୍ର",
+          "ଶିବ ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "ॐ नमः शिवाय",
+          "शिव",
+          "महादेव",
+          "भोलेनाथ",
+          "शङ्कर",
+          "पञ्चाक्षरी मन्त्र",
+          "शिव मन्त्र",
+          "हर हर महादेव"
+        ],
+        "fr": [
+          "om namah shivaya",
+          "shiva",
+          "mahadev",
+          "bholenath",
+          "shankara",
+          "panchakshari",
+          "mantra shiva"
+        ],
+        "de": [
+          "om namah shivaya",
+          "shiva",
+          "mahadev",
+          "bholenath",
+          "shankara",
+          "panchakshari",
+          "shiva mantra"
+        ],
+        "es": [
+          "om namah shivaya",
+          "shiva",
+          "mahadev",
+          "bholenath",
+          "shankara",
+          "panchakshari",
+          "mantra shiva"
+        ],
+        "pt": [
+          "om namah shivaya",
+          "shiva",
+          "mahadev",
+          "bholenath",
+          "shankara",
+          "panchakshari",
+          "mantra shiva"
+        ],
+        "id": [
+          "om namah shivaya",
+          "siwa",
+          "mahadewa",
+          "bholenath",
+          "sangkara",
+          "panchakshari",
+          "mantra siwa"
+        ],
+        "th": [
+          "โอม นะมะห์ ศิวายะ",
+          "พระศิวะ",
+          "มหาเทพ",
+          "ปัญจักษรี",
+          "มนต์พระศิวะ",
+          "หร หร มหาเทวะ"
         ]
       },
       "audio": "om_namah_shivaya.mp3"

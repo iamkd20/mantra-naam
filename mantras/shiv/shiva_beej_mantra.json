@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "शिव बीज मंत्र",
-    "en": "Shiva Beej Mantra"
+    "en": "Shiva Beej Mantra",
+    "sa": "शिवबीजमन्त्रः",
+    "pa": "ਸ਼ਿਵ ਬੀਜ ਮੰਤਰ",
+    "gu": "શિવ બીજ મંત્ર",
+    "mr": "शिव बीज मंत्र",
+    "bn": "শিব বীজ মন্ত্র",
+    "as": "শিৱ বীজ মন্ত্ৰ",
+    "ta": "சிவ பீஜ மந்திரம்",
+    "te": "శివ బీజ మంత్రం",
+    "kn": "ಶಿವ ಬೀಜ ಮಂತ್ರ",
+    "ml": "ശിവ ബീജ മന്ത്രം",
+    "or": "ଶିବ ବୀଜ ମନ୍ତ୍ର",
+    "ne": "शिव बीज मन्त्र",
+    "fr": "Mantra germe de Shiva (Beej)",
+    "de": "Shiva-Beej-Mantra",
+    "es": "Mantra semilla de Shiva (Beej)",
+    "pt": "Mantra semente de Shiva (Beej)",
+    "id": "Mantra Beej Siwa",
+    "th": "ศิวะ พีชมนต์"
   },
   "mantras": [
     {
       "id": "shiva_beej_mantra",
       "title": {
         "hi": "शिव बीज मंत्र",
-        "en": "Shiva Beej Mantra"
+        "en": "Shiva Beej Mantra",
+        "sa": "शिवबीजमन्त्रः",
+        "pa": "ਸ਼ਿਵ ਬੀਜ ਮੰਤਰ",
+        "gu": "શિવ બીજ મંત્ર",
+        "mr": "शिव बीज मंत्र",
+        "bn": "শিব বীজ মন্ত্র",
+        "as": "শিৱ বীজ মন্ত্ৰ",
+        "ta": "சிவ பீஜ மந்திரம்",
+        "te": "శివ బీజ మంత్రం",
+        "kn": "ಶಿವ ಬೀಜ ಮಂತ್ರ",
+        "ml": "ശിവ ബീജ മന്ത്രം",
+        "or": "ଶିବ ବୀଜ ମନ୍ତ୍ର",
+        "ne": "शिव बीज मन्त्र",
+        "fr": "Mantra germe de Shiva (Beej)",
+        "de": "Shiva-Beej-Mantra",
+        "es": "Mantra semilla de Shiva (Beej)",
+        "pt": "Mantra semente de Shiva (Beej)",
+        "id": "Mantra Beej Siwa",
+        "th": "ศิวะ พีชมนต์"
       },
       "mantra": {
         "hi": "ॐ हौं जूं सः ॥",
-        "en": "Om Haum Joom Sah"
+        "en": "Om Haum Joom Sah",
+        "sa": "ॐ हौं जूं सः ॥",
+        "pa": "ॐ ਹੌਂ ਜੂਂ ਸਹ ॥",
+        "gu": "ૐ હૌં જૂં સઃ ॥",
+        "mr": "ॐ हौं जूं सः ॥",
+        "bn": "ॐ হৌং জূং সঃ ॥",
+        "as": "ॐ হৌং জূং সঃ ॥",
+        "ta": "ஓம் ஹௌம் ஜூம் ஸஃ ..",
+        "te": "ఓం హౌం జూం సః ॥",
+        "kn": "ಓಂ ಹೌಂ ಜೂಂ ಸಃ ॥",
+        "ml": "ഓം ഹൌം ജൂം സഃ ॥",
+        "or": "ଓଁ ହୌଂ ଜୂଂ ସଃ ॥",
+        "ne": "ॐ हौं जूं सः ॥",
+        "fr": "Om Haum Joom Sah",
+        "de": "Om Haum Joom Sah",
+        "es": "Om Haum Joom Sah",
+        "pt": "Om Haum Joom Sah",
+        "id": "Om Haum Joom Sah",
+        "th": "Om Haum Joom Sah"
       },
       "description": {
         "hi": "शिव बीज मंत्र भगवान शिव की दिव्य चेतना का संक्षिप्त एवं अत्यंत शक्तिशाली बीज मंत्र माना जाता है। तांत्रिक तथा वैदिक साधना की अनेक परंपराओं में इसका जप भगवान शिव का ध्यान, आंतरिक शुद्धि, आध्यात्मिक जागरण तथा शिव कृपा की कामना के लिए किया जाता है। बीज मंत्र होने के कारण इसमें अत्यंत सूक्ष्म आध्यात्मिक शक्ति निहित मानी जाती है।",
-        "en": "The Shiva Beej Mantra is a sacred seed mantra associated with Lord Shiva. Revered in several Vedic and Tantric traditions, it is chanted to invoke Lord Shiva's divine presence, cultivate inner purity, deepen meditation, and strengthen spiritual awareness. As a bija mantra, it is regarded as a condensed form of spiritual energy."
+        "en": "The Shiva Beej Mantra is a sacred seed mantra associated with Lord Shiva. Revered in several Vedic and Tantric traditions, it is chanted to invoke Lord Shiva's divine presence, cultivate inner purity, deepen meditation, and strengthen spiritual awareness. As a bija mantra, it is regarded as a condensed form of spiritual energy.",
+        "sa": "शिवबीजमन्त्रः भगवतः शिवस्य दिव्यचेतनायाः सङ्क्षिप्तः अत्यन्तं शक्तिशाली च बीजमन्त्रः मन्यते। तान्त्रिक-वैदिकसाधनापरम्परासु अस्य जपः शिवध्यानाय आन्तरिकशुद्धये आध्यात्मिकजागरणाय शिवकृपाप्राप्तये च क्रियते। बीजमन्त्रत्वात् अस्मिन् सूक्ष्मा आध्यात्मिकशक्तिः निहिता मन्यते।",
+        "pa": "ਸ਼ਿਵ ਬੀਜ ਮੰਤਰ ਭਗਵਾਨ ਸ਼ਿਵ ਦੀ ਦਿਵਯ ਚੇਤਨਾ ਦਾ ਸੰਖੇਪ ਅਤੇ ਬਹੁਤ ਸ਼ਕਤੀਸ਼ਾਲੀ ਬੀਜ ਮੰਤਰ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਤਾਂਤਰਿਕ ਅਤੇ ਵੈਦਿਕ ਸਾਧਨਾ ਪਰੰਪਰਾਵਾਂ ਵਿੱਚ ਇਸ ਦਾ ਜਾਪ ਸ਼ਿਵ ਧਿਆਨ, ਅੰਦਰੂਨੀ ਸ਼ੁੱਧਤਾ, ਅਧਿਆਤਮਿਕ ਜਾਗ੍ਰਿਤੀ ਅਤੇ ਸ਼ਿਵ ਕਿਰਪਾ ਲਈ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਬੀਜ ਮੰਤਰ ਹੋਣ ਕਰਕੇ ਇਸ ਵਿੱਚ ਸੂਖਮ ਅਧਿਆਤਮਿਕ ਸ਼ਕਤੀ ਸਮਾਈ ਮੰਨੀ ਜਾਂਦੀ ਹੈ।",
+        "gu": "શિવ બીજ મંત્ર ભગવાન શિવની દિવ્ય ચેતનાનો સંક્ષિપ્ત અને અત્યંત શક્તિશાળી બીજ મંત્ર માનવામાં આવે છે. તાંત્રિક અને વૈદિક સાધના પરંપરાઓમાં તેનો જાપ શિવધ્યાન, આંતરિક શુદ્ધિ, આધ્યાત્મિક જાગૃતિ અને શિવકૃપા માટે કરવામાં આવે છે.",
+        "mr": "शिव बीज मंत्र हा भगवान शिवाच्या दिव्य चेतनेचा संक्षिप्त आणि अत्यंत शक्तिशाली बीज मंत्र मानला जातो. तांत्रिक व वैदिक साधना परंपरेत याचा जप शिवध्यान, आंतरिक शुद्धी, आध्यात्मिक जागृती आणि शिवकृपेसाठी केला जातो.",
+        "bn": "শিব বীজ মন্ত্র ভগবান শিবের দিব্য চেতনার সংক্ষিপ্ত ও অত্যন্ত শক্তিশালী বীজ মন্ত্র হিসেবে পরিচিত। বৈদিক ও তান্ত্রিক সাধনায় ভগবান শিবের সান্নিধ্য লাভ, অন্তরের শুদ্ধতা, গভীর ধ্যান ও আধ্যাত্মিক চেতনা জাগ্রত করতে এটি জপ করা হয়।",
+        "as": "শিৱ বীজ মন্ত্ৰ ভগৱান শিৱৰ দিব্য চেতনাৰ সংক্ষিপ্ত আৰু অতি শক্তিশালী বীজ মন্ত্ৰ। বৈদিক আৰু তান্ত্ৰিক সাধনাত শিৱৰ ধ্যান, অন্তৰৰ শুদ্ধতা, আধ্যাত্মিক জাগৰণ আৰু শিৱ কৃপাৰ বাবে ইয়াক জপ কৰা হয়।",
+        "ta": "சிவ பீஜ மந்திரம் சிவபெருமானுடன் தொடர்புடைய புனித விதை (பீஜ) மந்திரமாகும். வேத மற்றும் தாந்திரீக மரபுகளில், சிவனின் தெய்வீக இருப்பை உணரவும், அகத் தூய்மை, ஆழ்ந்த தியானம் மற்றும் ஆன்மீக விழிப்புணர்வை வளர்க்கவும் இது ஜபிக்கப்படுகிறது.",
+        "te": "శివ బీజ మంత్రం శివునికి సంబంధించిన పవిత్ర బీజాక్షర మంత్రం. వైదిక మరియు తాంత్రిక సంప్రదాయాలలో శివుని దివ్య సన్నిధిని పొందడానికి, అంతరంగ శుద్ధి, ధ్యానం మరియు ఆధ్యాత్మిక చైతన్యం కోసం దీనిని జపిస్తారు.",
+        "kn": "ಶಿವ ಬೀಜ ಮಂತ್ರವು ಶಿವನಿಗೆ ಸಂಬಂಧಿಸಿದ ಪವಿತ್ರ ಬೀಜ ಮಂತ್ರವಾಗಿದೆ. ವೈದಿಕ ಮತ್ತು ತಾಂತ್ರಿಕ ಸಂಪ್ರದಾಯಗಳಲ್ಲಿ ಶಿವನ ದಿವ್ಯ ಸಾನ್ನಿಧ್ಯ, ಆಂತರಿಕ ಶುದ್ಧಿ, ಧ್ಯಾನ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಜಾಗೃತಿಗಾಗಿ ಇದನ್ನು ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ശിവ ബീജ മന്ത്രം ശിവനുമായി ബന്ധപ്പെട്ട പുണ്യ ബീജമന്ത്രമാണ്. വേദ, താന്ത്രിക പാരമ്പര്യങ്ങളിൽ ശിവസാന്നിധ്യം അനുഭവിക്കാനും ആന്തരിക ശുദ്ധിക്കും ധ്യാനത്തിനും ആത്മീയ ഉണർവിനുമായി ഇത് ജപിക്കുന്നു.",
+        "or": "ଶିବ ବୀଜ ମନ୍ତ୍ର ଭଗବାନ ଶିବଙ୍କ ସହ ଜଡ଼ିତ ପବିତ୍ର ବୀଜ ମନ୍ତ୍ର। ବୈଦିକ ଓ ତାନ୍ତ୍ରିକ ପରମ୍ପରାରେ ଶିବ ଧ୍ୟାନ, ଆନ୍ତରିକ ଶୁଦ୍ଧି ଓ ଆଧ୍ୟାତ୍ମିକ ଜାଗରଣ ପାଇଁ ଏହା ଜପ କରାଯାଏ।",
+        "ne": "शिव बीज मन्त्र भगवान् शिवको दिव्य चेतनाको सङ्क्षिप्त एवं अत्यन्त शक्तिशाली बीज मन्त्र मानिन्छ। तान्त्रिक तथा वैदिक साधनाका अनेक परम्परामा यसको जप भगवान् शिवको ध्यान, आन्तरिक शुद्धि, आध्यात्मिक जागरण तथा शिव कृपाको कामनाका लागि गरिन्छ।",
+        "fr": "Le Shiva Beej Mantra est un mantra germe sacré associé au Seigneur Shiva. Vénéré dans plusieurs traditions védiques et tantriques, il est récité pour invoquer la présence divine de Shiva, cultiver la pureté intérieure, approfondir la méditation et éveiller la conscience spirituelle.",
+        "de": "Das Shiva-Beej-Mantra ist ein heiliges Keimmantra, das mit Shiva verbunden ist. In verschiedenen vedischen und tantrischen Traditionen verehrt, wird es gechantet, um Shivas göttliche Gegenwart anzurufen, innere Reinheit zu pflegen und Meditation sowie spirituelles Bewusstsein zu vertiefen.",
+        "es": "El mantra Beej de Shiva es un mantra semilla sagrado asociado con el Señor Shiva. Venerado en varias tradiciones védicas y tántricas, se recita para invocar su presencia divina, cultivar la pureza interior y profundizar la meditación y la conciencia espiritual.",
+        "pt": "O mantra Beej de Shiva é um mantra semente sagrado associado ao Senhor Shiva. Reverenciado em várias tradições védicas e tântricas, é entoado para invocar sua presença divina, cultivar a pureza interior e aprofundar a meditação e a consciência espiritual.",
+        "id": "Mantra Beej Siwa adalah mantra benih suci yang dikaitkan dengan Dewa Siwa. Dihormati dalam berbagai tradisi Weda dan Tantra, mantra ini dilantunkan untuk memohon kehadiran ilahi Siwa, menumbuhkan kemurnian batin, dan memperdalam meditasi serta kesadaran spiritual.",
+        "th": "ศิวะ พีชมนต์ เป็นมนต์หัวใจอันศักดิ์สิทธิ์ที่เกี่ยวข้องกับพระศิวะ เป็นที่เคารพในสายพระเวทและตันตระ นิยมสวดเพื่ออัญเชิญพระบารมีของพระศิวะ เสริมสร้างความบริสุทธิ์ภายใน สมาธิอันล้ำลึก และการตื่นรู้ทางจิตวิญญาณ"
       },
       "meaning": {
         "hi": "बीज मंत्रों का सामान्य शब्दार्थ नहीं होता। 'हौं' भगवान शिव की चेतना का प्रमुख बीज माना जाता है, 'जूं' संरक्षण एवं आध्यात्मिक शक्ति का प्रतीक है तथा 'सः' परम दिव्य चेतना का द्योतक माना जाता है।",
-        "en": "Seed mantras are not interpreted literally. 'Haum' is traditionally associated with Lord Shiva, 'Joom' symbolizes protection and spiritual power, while 'Sah' represents the Supreme Divine Consciousness."
+        "en": "Seed mantras are not interpreted literally. 'Haum' is traditionally associated with Lord Shiva, 'Joom' symbolizes protection and spiritual power, while 'Sah' represents the Supreme Divine Consciousness.",
+        "sa": "बीजमन्त्राणां सामान्यः शब्दार्थः न भवति। 'हौं' भगवतः शिवस्य चेतनायाः प्रमुखं बीजं मन्यते, 'जूं' रक्षणस्य आध्यात्मिकशक्तेश्च प्रतीकम्, 'सः' च परमदिव्यचेतनायाः द्योतकं मन्यते।",
+        "pa": "ਬੀਜ ਮੰਤਰਾਂ ਦਾ ਸਧਾਰਨ ਸ਼ਬਦੀ ਅਰਥ ਨਹੀਂ ਹੁੰਦਾ। 'ਹੌਂ' ਭਗਵਾਨ ਸ਼ਿਵ ਦੀ ਚੇਤਨਾ ਦਾ ਪ੍ਰਮੁੱਖ ਬੀਜ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ, 'ਜੂੰ' ਰੱਖਿਆ ਅਤੇ ਅਧਿਆਤਮਿਕ ਸ਼ਕਤੀ ਦਾ ਪ੍ਰਤੀਕ ਹੈ, ਜਦਕਿ 'ਸਃ' ਪਰਮ ਦਿਵਯ ਚੇਤਨਾ ਦਾ ਸੂਚਕ ਹੈ।",
+        "gu": "બીજ મંત્રોનો સામાન્ય શાબ્દિક અર્થ હોતો નથી. 'હૌં' ભગવાન શિવની ચેતનાનું મુખ્ય બીજ મનાય છે, 'જૂં' રક્ષણ અને આધ્યાત્મિક શક્તિનું પ્રતીક છે, તથા 'સઃ' પરમ દિવ્ય ચેતનાનો દ્યોતક છે.",
+        "mr": "बीज मंत्रांचा सामान्य शब्दशः अर्थ नसतो. 'हौं' हे भगवान शिवाच्या चेतनेचे प्रमुख बीज मानले जाते, 'जूं' हे रक्षण आणि आध्यात्मिक शक्तीचे प्रतीक आहे, तर 'सः' हे परम दिव्य चेतनेचे द्योतक आहे.",
+        "bn": "বীজ মন্ত্রের আক্ষরিক অর্থ হয় না। 'হৌঁ' ভগবান শিবের চেতনার বীজ, 'জূঁ' সুরক্ষা ও আধ্যাত্মিক শক্তির প্রতীক এবং 'সঃ' পরম দিব্য চেতনার দ্যোতক।",
+        "as": "বীজ মন্ত্ৰৰ সাধাৰণ আক্ষৰিক অৰ্থ নাথাকে। 'হৌঁ' ভগৱান শিৱৰ চেতনাৰ বীজ, 'জূঁ' সুৰক্ষা আৰু আধ্যাত্মিক শক্তিৰ প্ৰতীক আৰু 'সঃ' পৰম দিব্য চেতনাৰ সূচক।",
+        "ta": "பீஜ மந்திரங்களுக்கு நேரடி வார்த்தை அர்த்தம் இல்லை. 'ஹௌம்' சிவபெருமானையும், 'ஜூம்' பாதுகாப்பு மற்றும் ஆன்மீக சக்தியையும், 'சஹ' பரம்பொருள் உணர்வையும் குறிக்கின்றன.",
+        "te": "బీజ మంత్రాలకు సాధారణ అక్షరార్థం ఉండదు. 'హౌం' శివ చైతన్యానికి ప్రతీక, 'జూం' రక్షణ మరియు ఆధ్యాత్మిక శక్తిని సూచిస్తుంది, 'సః' పరమ దివ్య చైతన్యాన్ని తెలియజేస్తుంది.",
+        "kn": "ಬೀಜ ಮಂತ್ರಗಳಿಗೆ ಸಾಮಾನ್ಯ ಶಬ್ದಾರ್ಥವಿರುವುದಿಲ್ಲ. 'ಹೌಂ' ಶಿವನ ಚೈತನ್ಯದ ಬೀಜವಾಗಿದ್ದು, 'ಜೂಂ' ರಕ್ಷಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಶಕ್ತಿಯನ್ನು, ಹಾಗೂ 'ಸಃ' ಪರಮ ದಿವ್ಯ ಚೈತನ್ಯವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "ml": "ബീജമന്ത്രങ്ങൾക്ക് അക്ഷരാർത്ഥത്തിലുള്ള അർത്ഥമില്ല. 'ഹൗം' ശിവചൈതന്യത്തെയും, 'ജൂം' സംരക്ഷണത്തെയും ആത്മീയ ശക്തിയെയും, 'സഃ' പരമദിവ്യചൈതന്യത്തെയും കുറിക്കുന്നു.",
+        "or": "ବୀଜ ମନ୍ତ୍ରର ସାଧାରଣ ଶବ୍ଦାର୍ଥ ନଥାଏ। 'ହୌଂ' ଭଗବାନ ଶିବଙ୍କ ଚେତନାର ବୀଜ, 'ଜୂଂ' ସୁରକ୍ଷା ଓ ଆଧ୍ୟାତ୍ମିକ ଶକ୍ତିର ପ୍ରତୀକ ଏବଂ 'ସଃ' ପରମ ଦିବ୍ୟ ଚେତନାର ଦ୍ୟୋତକ।",
+        "ne": "बीज मन्त्रहरूको सामान्य शब्दार्थ हुँदैन। 'हौं' भगवान् शिवको चेतनाको प्रमुख बीज मानिन्छ, 'जूं' संरक्षण र आध्यात्मिक शक्तिको प्रतीक हो तथा 'सः' परम दिव्य चेतनाको द्योतक मानिन्छ।",
+        "fr": "Les mantras germes ne s'interprètent pas littéralement. « Haum » est traditionnellement associé au Seigneur Shiva, « Joom » symbolise la protection et la force spirituelle, tandis que « Sah » représente la Conscience Divine Suprême.",
+        "de": "Keimmantras werden nicht wörtlich übersetzt. ‚Haum‘ wird traditionell mit Shiva verbunden, ‚Joom‘ symbolisiert Schutz und spirituelle Kraft, während ‚Sah‘ das höchste göttliche Bewusstsein darstellt.",
+        "es": "Los mantras semilla no se interpretan literalmente. «Haum» se asocia tradicionalmente con el Señor Shiva, «Joom» simboliza la protección y el poder espiritual, mientras que «Sah» representa la Conciencia Divina Suprema.",
+        "pt": "Os mantras semente não são interpretados literalmente. «Haum» é tradicionalmente associado ao Senhor Shiva, «Joom» simboliza proteção e força espiritual, enquanto «Sah» representa a Consciência Divina Suprema.",
+        "id": "Mantra benih tidak diartikan secara harfiah. 'Haum' secara tradisional dikaitkan dengan Dewa Siwa, 'Joom' melambangkan perlindungan dan kekuatan spiritual, sedangkan 'Sah' mewakili Kesadaran Ilahi Tertinggi.",
+        "th": "พีชมนต์ไม่ได้แปลความหมายตรงตามตัวอักษร 'เฮาม์' สื่อถึงพระศิวะ 'จูม' สื่อถึงความคุ้มครองและพลังทางจิตวิญญาณ ส่วน 'สะห์' หมายถึงจิตสำนึกอันศักดิ์สิทธิ์สูงสุด"
       },
       "keywords": {
         "hi": [
@@ -93,6 +183,168 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "शिवबीजमन्त्रः",
+          "हौं",
+          "ॐ हौं जूं सः",
+          "महादेवः",
+          "शिवः",
+          "बीजमन्त्रः",
+          "तान्त्रिकमन्त्रः"
+        ],
+        "pa": [
+          "ਸ਼ਿਵ ਬੀਜ ਮੰਤਰ",
+          "ਹੌਂ",
+          "ॐ ਹੌਂ ਜੂੰ ਸਃ",
+          "ਮਹਾਦੇਵ",
+          "ਸ਼ਿਵ",
+          "ਬੀਜ ਮੰਤਰ",
+          "ਤਾਂਤਰਿਕ ਮੰਤਰ"
+        ],
+        "gu": [
+          "શિવ બીજ મંત્ર",
+          "હૌં",
+          "ૐ હૌં જૂં સઃ",
+          "મહાદેવ",
+          "શિવ",
+          "બીજ મંત્ર",
+          "તાંત્રિક મંત્ર"
+        ],
+        "mr": [
+          "शिव बीज मंत्र",
+          "हौं",
+          "ॐ हौं जूं सः",
+          "महादेव",
+          "शिव",
+          "बीज मंत्र",
+          "तांत्रिक मंत्र"
+        ],
+        "bn": [
+          "শিব বীজ মন্ত্র",
+          "হৌঁ",
+          "ওম্ হৌঁ জূঁ সঃ",
+          "মহাদেব",
+          "শিব",
+          "বীজ মন্ত্র",
+          "তান্ত্রিক মন্ত্র"
+        ],
+        "as": [
+          "শিৱ বীজ মন্ত্ৰ",
+          "হৌঁ",
+          "ওঁ হৌঁ জূঁ সঃ",
+          "মহাদেৱ",
+          "শিৱ",
+          "বীজ মন্ত্ৰ",
+          "তান্ত্ৰিক মন্ত্ৰ"
+        ],
+        "ta": [
+          "சிவ பீஜ மந்திரம்",
+          "ஹௌம்",
+          "ஓம் ஹௌம் ஜூம் சஹ",
+          "மகாதேவன்",
+          "சிவன்",
+          "பீஜ மந்திரம்",
+          "தாந்திரீக மந்திரம்"
+        ],
+        "te": [
+          "శివ బీజ మంత్రం",
+          "హౌం",
+          "ఓం హౌం జూం సః",
+          "మహాదేవ",
+          "శివుడు",
+          "బీజ మంత్రం",
+          "తాంత్రిక మంత్రం"
+        ],
+        "kn": [
+          "ಶಿವ ಬೀಜ ಮಂತ್ರ",
+          "ಹೌಂ",
+          "ಓಂ ಹೌಂ ಜೂಂ ಸಃ",
+          "ಮಹಾದೇವ",
+          "ಶಿವ",
+          "ಬೀಜ ಮಂತ್ರ",
+          "ತಾಂತ್ರಿಕ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ശിവ ബീജ മന്ത്രം",
+          "ഹൗം",
+          "ഓം ഹൗം ജൂം സഃ",
+          "മഹാദേവൻ",
+          "ശിവൻ",
+          "ബീജ മന്ത്രം",
+          "താന്ത്രിക മന്ത്രം"
+        ],
+        "or": [
+          "ଶିବ ବୀଜ ମନ୍ତ୍ର",
+          "ହୌଂ",
+          "ଓଁ ହୌଂ ଜୂଂ ସଃ",
+          "ମହାଦେବ",
+          "ଶିବ",
+          "ବୀଜ ମନ୍ତ୍ର",
+          "ତାନ୍ତ୍ରିକ ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "शिव बीज मन्त्र",
+          "हौं",
+          "ॐ हौं जूं सः",
+          "महादेव",
+          "शिव",
+          "बीज मन्त्र",
+          "तान्त्रिक मन्त्र"
+        ],
+        "fr": [
+          "shiva beej mantra",
+          "om haum joom sah",
+          "haum",
+          "mahadev",
+          "shiva",
+          "mantra germe",
+          "mantra tantrique"
+        ],
+        "de": [
+          "shiva beej mantra",
+          "om haum joom sah",
+          "haum",
+          "mahadev",
+          "shiva",
+          "keimmantra",
+          "tantrisches mantra"
+        ],
+        "es": [
+          "shiva beej mantra",
+          "om haum joom sah",
+          "haum",
+          "mahadev",
+          "shiva",
+          "mantra semilla",
+          "mantra tántrico"
+        ],
+        "pt": [
+          "shiva beej mantra",
+          "om haum joom sah",
+          "haum",
+          "mahadev",
+          "shiva",
+          "mantra semente",
+          "mantra tântrico"
+        ],
+        "id": [
+          "shiva beej mantra",
+          "om haum joom sah",
+          "haum",
+          "mahadewa",
+          "siwa",
+          "mantra benih",
+          "mantra tantra"
+        ],
+        "th": [
+          "ศิวะ พีชมนต์",
+          "โอม เฮาม์ จูม สะห์",
+          "เฮาม์",
+          "มหาเทพ",
+          "พระศิวะ",
+          "พีชมนต์",
+          "มนต์ตันตระ"
         ]
       },
       "audio": "shiva_beej_mantra.mp3"

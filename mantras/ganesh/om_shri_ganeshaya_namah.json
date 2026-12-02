@@ -4,26 +4,116 @@
   "category": "ganesh",
   "title": {
     "hi": "ॐ श्री गणेशाय नमः",
-    "en": "Om Shri Ganeshaya Namah"
+    "en": "Om Shri Ganeshaya Namah",
+    "sa": "ॐ श्रीगणेशाय नमः",
+    "pa": "ॐ ਸ੍ਰੀ ਗਣੇਸ਼ਾਯ ਨਮਹ",
+    "gu": "ૐ શ્રી ગણેશાય નમઃ",
+    "mr": "ॐ श्री गणेशाय नमः",
+    "bn": "ॐ শ্রী গণেশায় নমঃ",
+    "as": "ॐ শ্ৰী গণেশায় নমঃ",
+    "ta": "ஓம் ஸ்ரீ கணேசாய நமஹ",
+    "te": "ఓం శ్రీ గణేశాయ నమః",
+    "kn": "ಓಂ ಶ್ರೀ ಗಣೇಶಾಯ ನಮಃ",
+    "ml": "ഓം ശ്രീ ഗണേശായ നമഃ",
+    "or": "ଓଁ ଶ୍ରୀ ଗଣେଶାୟ ନମଃ",
+    "ne": "ॐ श्री गणेशाय नमः",
+    "fr": "Om Shri Ganeshaya Namah",
+    "de": "Om Shri Ganeshaya Namah",
+    "es": "Om Shri Ganeshaya Namah",
+    "pt": "Om Shri Ganeshaya Namah",
+    "id": "Om Shri Ganeshaya Namah",
+    "th": "โอม ศรี คเณศายะ นะมะห์"
   },
   "mantras": [
     {
       "id": "om_shri_ganeshaya_namah",
       "title": {
         "hi": "ॐ श्री गणेशाय नमः",
-        "en": "Om Shri Ganeshaya Namah"
+        "en": "Om Shri Ganeshaya Namah",
+        "sa": "ॐ श्रीगणेशाय नमः",
+        "pa": "ॐ ਸ੍ਰੀ ਗਣੇਸ਼ਾਯ ਨਮਹ",
+        "gu": "ૐ શ્રી ગણેશાય નમઃ",
+        "mr": "ॐ श्री गणेशाय नमः",
+        "bn": "ॐ শ্রী গণেশায় নমঃ",
+        "as": "ॐ শ্ৰী গণেশায় নমঃ",
+        "ta": "ஓம் ஸ்ரீ கணேசாய நமஹ",
+        "te": "ఓం శ్రీ గణేశాయ నమః",
+        "kn": "ಓಂ ಶ್ರೀ ಗಣೇಶಾಯ ನಮಃ",
+        "ml": "ഓം ശ്രീ ഗണേശായ നമഃ",
+        "or": "ଓଁ ଶ୍ରୀ ଗଣେଶାୟ ନମଃ",
+        "ne": "ॐ श्री गणेशाय नमः",
+        "fr": "Om Shri Ganeshaya Namah",
+        "de": "Om Shri Ganeshaya Namah",
+        "es": "Om Shri Ganeshaya Namah",
+        "pt": "Om Shri Ganeshaya Namah",
+        "id": "Om Shri Ganeshaya Namah",
+        "th": "โอม ศรี คเณศายะ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ श्री गणेशाय नमः॥",
-        "en": "Om Śrī Gaṇeśāya Namaḥ"
+        "en": "Om Śrī Gaṇeśāya Namaḥ",
+        "sa": "ॐ श्री गणेशाय नमः॥",
+        "pa": "ॐ ਸ਼੍ਰੀ ਗਣੇਸ਼ਾਯ ਨਮਹ॥",
+        "gu": "ૐ શ્રી ગણેશાય નમઃ॥",
+        "mr": "ॐ श्री गणेशाय नमः॥",
+        "bn": "ॐ শ্রী গণেশায নমঃ॥",
+        "as": "ॐ শ্ৰী গণেশায নমঃ॥",
+        "ta": "ஓம் ஶ்ரீ கணேஶாய நமஃ..",
+        "te": "ఓం శ్రీ గణేశాయ నమః॥",
+        "kn": "ಓಂ ಶ್ರೀ ಗಣೇಶಾಯ ನಮಃ॥",
+        "ml": "ഓം ശ്രീ ഗണേശായ നമഃ॥",
+        "or": "ଓଁ ଶ୍ରୀ ଗଣେଶାଯ ନମଃ॥",
+        "ne": "ॐ श्री गणेशाय नमः॥",
+        "fr": "Om Śrī Gaṇeśāya Namaḥ",
+        "de": "Om Śrī Gaṇeśāya Namaḥ",
+        "es": "Om Śrī Gaṇeśāya Namaḥ",
+        "pt": "Om Śrī Gaṇeśāya Namaḥ",
+        "id": "Om Śrī Gaṇeśāya Namaḥ",
+        "th": "Om Śrī Gaṇeśāya Namaḥ"
       },
       "description": {
         "hi": "भगवान श्रीगणेश को समर्पित सरल एवं मंगलकारी नाम मंत्र।",
-        "en": "A simple and auspicious mantra dedicated to Lord Ganesha."
+        "en": "A simple and auspicious mantra dedicated to Lord Ganesha.",
+        "sa": "भगवते श्रीगणेशाय समर्पितः सरलः मङ्गलकारी नाममन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਸ੍ਰੀ ਗਣੇਸ਼ ਨੂੰ ਸਮਰਪਿਤ ਸਰਲ ਅਤੇ ਮੰਗਲਕਾਰੀ ਨਾਮ ਮੰਤਰ।",
+        "gu": "ભગવાન શ્રીગણેશને સમર્પિત સરળ અને મંગળકારી નામ મંત્ર.",
+        "mr": "भगवान श्रीगणेशाला समर्पित सोपा आणि मंगलकारी नाम मंत्र.",
+        "bn": "ভগবান শ্রীগণেশকে নিবেদিত সরল ও মঙ্গলকারী নাম মন্ত্র।",
+        "as": "ভগৱান শ্ৰীগণেশলৈ সমৰ্পিত সৰল আৰু মংগলকাৰী নাম মন্ত্ৰ।",
+        "ta": "விநாயகப் பெருமானுக்கு அர்ப்பணிக்கப்பட்ட எளிய மற்றும் மங்களகரமான நாம மந்திரம்.",
+        "te": "శ్రీ గణేశునికి అంకితం చేయబడిన సరళమైన మరియు శుభప్రదమైన నామ మంత్రం.",
+        "kn": "ಭಗವಾನ್ ಶ್ರೀಗಣೇಶನಿಗೆ ಸಮರ್ಪಿತವಾದ ಸರಳ ಮತ್ತು ಮಂಗಳಕರ ನಾಮ ಮಂತ್ರ.",
+        "ml": "ശ്രീഗണപതി ഭഗവാന് സമർപ്പിച്ച ലളിതവും മംഗളകരവുമായ നാമമന്ത്രം.",
+        "or": "ଭଗବାନ ଶ୍ରୀଗଣେଶଙ୍କୁ ସମର୍ପିତ ସରଳ ଏବଂ ମଙ୍ଗଳକାରୀ ନାମ ମନ୍ତ୍ର।",
+        "ne": "भगवान् श्रीगणेशलाई समर्पित सरल एवं मङ्गलकारी नाम मन्त्र।",
+        "fr": "Un mantra simple et auspicieux dédié au Seigneur Ganesh.",
+        "de": "Ein einfaches und segensreiches Mantra für Herrn Ganesha.",
+        "es": "Un mantra sencillo y auspicioso dedicado al Señor Ganesha.",
+        "pt": "Um mantra simples e auspicioso dedicado ao Senhor Ganesha.",
+        "id": "Mantra sederhana dan penuh berkah yang dipersembahkan kepada Dewa Ganesha.",
+        "th": "มนต์อันเรียบง่ายและเป็นสิริมงคลเพื่อบูชาองค์พระศรีคเณศ"
       },
       "meaning": {
         "hi": "मैं भगवान श्रीगणेश को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Ganesha."
+        "en": "I bow to Lord Ganesha.",
+        "sa": "अहं भगवन्तं श्रीगणेशं प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਸ੍ਰੀ ਗਣੇਸ਼ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન શ્રીગણેશને પ્રણામ કરું છું.",
+        "mr": "मी भगवान श्रीगणेशाला वंदन करतो.",
+        "bn": "আমি ভগবান শ্রীগণেশকে প্রণাম করি।",
+        "as": "মই ভগৱান শ্ৰীগণেশক প্ৰণাম জনাইছোঁ।",
+        "ta": "விநாயகப் பெருமானை நான் வணங்குகிறேன்.",
+        "te": "భగవాన్ శ్రీ గణేశునికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಭಗವಾನ್ ಶ್ರೀಗಣೇಶನಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഭഗവാൻ ശ്രീഗണപതിയെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ଶ୍ରୀଗଣେଶଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् श्रीगणेशलाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant le Seigneur Ganesh.",
+        "de": "Ich verneige mich vor Herrn Ganesha.",
+        "es": "Me inclino ante el Señor Ganesha.",
+        "pt": "Eu me inclino diante do Senhor Ganesha.",
+        "id": "Aku bersujud kepada Tuhan Ganesha.",
+        "th": "ข้าพเจ้าขอน้อมสักการะแด่องค์พระพิฆเนศ"
       },
       "keywords": {
         "hi": [
@@ -42,6 +132,98 @@
           "ganpati",
           "ganapati",
           "ganeshji"
+        ],
+        "sa": [
+          "गणेशाय नमः",
+          "श्रीगणेशः",
+          "गणपतिः"
+        ],
+        "pa": [
+          "ਗਣੇਸ਼ਾਯ ਨਮਹ",
+          "ਸ੍ਰੀ ਗਣੇਸ਼",
+          "ਗਣਪਤੀ"
+        ],
+        "gu": [
+          "ગણેશાય નમઃ",
+          "શ્રી ગણેશ",
+          "ગણપતિ"
+        ],
+        "mr": [
+          "गणेशाय नमः",
+          "श्री गणेश",
+          "गणपती"
+        ],
+        "bn": [
+          "গণেশায় নমঃ",
+          "শ্রী গণেশ",
+          "গণপতি"
+        ],
+        "as": [
+          "গণেশায় নমঃ",
+          "শ্ৰী গণেশ",
+          "গণপতি"
+        ],
+        "ta": [
+          "கணேசாய நமஹ",
+          "ஸ்ரீ கணேசன்",
+          "விநாயகர்",
+          "கணபதி"
+        ],
+        "te": [
+          "గణేశాయ నమః",
+          "శ్రీ గణేశుడు",
+          "గణపతి"
+        ],
+        "kn": [
+          "ಗಣೇಶಾಯ ನಮಃ",
+          "ಶ್ರೀ ಗಣೇಶ",
+          "ಗಣಪತಿ"
+        ],
+        "ml": [
+          "ഗണേശായ നമഃ",
+          "ശ്രീ ഗണപതി",
+          "ഗണേശൻ"
+        ],
+        "or": [
+          "ଗଣେଶାୟ ନମଃ",
+          "ଶ୍ରୀ ଗଣେଶ",
+          "ଗଣପତି"
+        ],
+        "ne": [
+          "गणेशाय नमः",
+          "श्री गणेश",
+          "गणपति"
+        ],
+        "fr": [
+          "ganeshaya namah",
+          "shri ganesh",
+          "ganapati"
+        ],
+        "de": [
+          "ganeshaya namah",
+          "shri ganesha",
+          "ganapati"
+        ],
+        "es": [
+          "ganeshaya namah",
+          "shri ganesha",
+          "ganapati"
+        ],
+        "pt": [
+          "ganeshaya namah",
+          "shri ganesha",
+          "ganapati"
+        ],
+        "id": [
+          "ganeshaya namah",
+          "shri ganesha",
+          "ganapati"
+        ],
+        "th": [
+          "คเณศายะ นะมะห์",
+          "ศรีคเณศ",
+          "พระพิฆเนศ",
+          "คณปติ"
         ]
       },
       "audio": ""

@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "नीलकण्ठ मंत्र",
-    "en": "Neelkantha Mantra"
+    "en": "Neelkantha Mantra",
+    "sa": "नीलकण्ठमन्त्रः",
+    "pa": "ਨੀਲਕੰਠ ਮੰਤਰ",
+    "gu": "નીલકંઠ મંત્ર",
+    "mr": "नीलकंठ मंत्र",
+    "bn": "নীলকণ্ঠ মন্ত্র",
+    "as": "নীলকণ্ঠ মন্ত্ৰ",
+    "ta": "நீலகண்டர் மந்திரம்",
+    "te": "నీలకంఠ మంత్రం",
+    "kn": "ನೀಲಕಂಠ ಮಂತ್ರ",
+    "ml": "നീലകണ്ഠ മന്ത്രം",
+    "or": "ନୀଳକଣ୍ଠ ମନ୍ତ୍ର",
+    "ne": "नीलकण्ठ मन्त्र",
+    "fr": "Mantra de Neelkantha",
+    "de": "Neelkantha-Mantra",
+    "es": "Mantra de Neelkantha",
+    "pt": "Mantra de Neelkantha",
+    "id": "Mantra Neelkantha",
+    "th": "มนต์พระนีลกัณฐะ"
   },
   "mantras": [
     {
       "id": "neelkantha_mantra",
       "title": {
         "hi": "नीलकण्ठ मंत्र",
-        "en": "Neelakantha Mantra"
+        "en": "Neelakantha Mantra",
+        "sa": "नीलकण्ठमन्त्रः",
+        "pa": "ਨੀਲਕੰਠ ਮੰਤਰ",
+        "gu": "નીલકંઠ મંત્ર",
+        "mr": "नीलकंठ मंत्र",
+        "bn": "নীলকণ্ঠ মন্ত্র",
+        "as": "নীলকণ্ঠ মন্ত্ৰ",
+        "ta": "நீலகண்டர் மந்திரம்",
+        "te": "నీలకంఠ మంత్రం",
+        "kn": "ನೀಲಕಂಠ ಮಂತ್ರ",
+        "ml": "നീലകണ്ഠ മന്ത്രം",
+        "or": "ନୀଳକଣ୍ଠ ମନ୍ତ୍ର",
+        "ne": "नीलकण्ठ मन्त्र",
+        "fr": "Mantra de Neelkantha",
+        "de": "Neelkantha-Mantra",
+        "es": "Mantra de Neelkantha",
+        "pt": "Mantra de Neelkantha",
+        "id": "Mantra Neelkantha",
+        "th": "มนต์พระนีลกัณฐะ"
       },
       "mantra": {
         "hi": "ॐ नीलकण्ठाय नमः ॥",
-        "en": "Om Neelkanthaya Namah."
+        "en": "Om Neelkanthaya Namah.",
+        "sa": "ॐ नीलकण्ठाय नमः ॥",
+        "pa": "ॐ ਨੀਲਕਣ੍ਠਾਯ ਨਮਹ ॥",
+        "gu": "ૐ નીલકણ્ઠાય નમઃ ॥",
+        "mr": "ॐ नीलकण्ठाय नमः ॥",
+        "bn": "ॐ নীলকণ্ঠায নমঃ ॥",
+        "as": "ॐ নীলকণ্ঠায নমঃ ॥",
+        "ta": "ஓம் நீலகண்டாய நமஃ ..",
+        "te": "ఓం నీలకణ్ఠాయ నమః ॥",
+        "kn": "ಓಂ ನೀಲಕಣ್ಠಾಯ ನಮಃ ॥",
+        "ml": "ഓം നീലകണ്ഠായ നമഃ ॥",
+        "or": "ଓଁ ନୀଲକଣ୍ଠାଯ ନମଃ ॥",
+        "ne": "ॐ नीलकण्ठाय नमः ॥",
+        "fr": "Om Neelkanthaya Namah.",
+        "de": "Om Neelkanthaya Namah.",
+        "es": "Om Neelkanthaya Namah.",
+        "pt": "Om Neelkanthaya Namah.",
+        "id": "Om Neelkanthaya Namah.",
+        "th": "Om Neelkanthaya Namah."
       },
       "description": {
         "hi": "नीलकण्ठ मंत्र भगवान शिव के उस दिव्य स्वरूप को समर्पित है जिसने समुद्र मंथन के समय निकले कालकूट (हलाहल) विष का पान कर समस्त सृष्टि की रक्षा की। इसी कारण भगवान शिव 'नीलकण्ठ' कहलाए। यह मंत्र भगवान शिव के त्याग, करुणा, धैर्य तथा लोककल्याण की भावना का स्मरण कराता है और श्रद्धापूर्वक जपा जाता है।",
-        "en": "The Neelkantha Mantra is dedicated to Lord Shiva in His form as Neelkantha, the Blue-Throated One. According to Hindu tradition, Lord Shiva consumed the deadly Halahala poison during the Samudra Manthana to protect the universe. This mantra honors His compassion, sacrifice, courage, and divine protection."
+        "en": "The Neelkantha Mantra is dedicated to Lord Shiva in His form as Neelkantha, the Blue-Throated One. According to Hindu tradition, Lord Shiva consumed the deadly Halahala poison during the Samudra Manthana to protect the universe. This mantra honors His compassion, sacrifice, courage, and divine protection.",
+        "sa": "नीलकण्ठमन्त्रः भगवतः शिवस्य तस्मै दिव्यस्वरूपाय समर्पितः येन समुद्रमन्थनसमये निर्गतं कालकूटं (हलाहलं) विषं पीत्वा समस्ता सृष्टिः रक्षिता। अत एव भगवान् शिवः 'नीलकण्ठः' इति ख्यातम् अवाप। अयं मन्त्रः भगवतः शिवस्य त्यागं करुणां धैर्यं लोककल्याणभावनां च स्मारयति श्रद्धया च जप्यते।",
+        "pa": "ਨੀਲਕੰਠ ਮੰਤਰ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਉਸ ਦਿਵਯ ਸਰੂਪ ਨੂੰ ਸਮਰਪਿਤ ਹੈ ਜਿਸ ਨੇ ਸਮੁੰਦਰ ਮੰਥਨ ਵੇਲੇ ਨਿਕਲਿਆ ਹਲਾਹਲ ਜ਼ਹਿਰ ਪੀ ਕੇ ਸਾਰੀ ਸ੍ਰਿਸ਼ਟੀ ਦੀ ਰੱਖਿਆ ਕੀਤੀ। ਇਸੇ ਕਾਰਨ ਭਗਵਾਨ ਸ਼ਿਵ 'ਨੀਲਕੰਠ' ਕਹਾਏ। ਇਹ ਮੰਤਰ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਤਿਆਗ, ਕਰੁਣਾ, ਧੀਰਜ ਅਤੇ ਲੋਕ-ਕਲਿਆਣ ਦੀ ਭਾਵਨਾ ਦੀ ਯਾਦ ਦਿਵਾਉਂਦਾ ਹੈ।",
+        "gu": "નીલકંઠ મંત્ર ભગવાન શિવના તે દિવ્ય સ્વરૂપને સમર્પિત છે જેમણે સમુદ્ર મંથન સમયે નીકળેલા હળાહળ વિષનું પાન કરીને સમસ્ત સૃષ્ટિની રક્ષા કરી. આ કારણે ભગવાન શિવ 'નીલકંઠ' કહેવાયા. આ મંત્ર શિવના ત્યાગ, કરુણા, ધૈર્ય અને દિવ્ય રક્ષણની ભાવનાનું સ્મરણ કરાવે છે.",
+        "mr": "नीलकंठ मंत्र हा भगवान शिवाच्या त्या दिव्य स्वरूपाला समर्पित आहे ज्यांनी समुद्रमंथनाच्या वेळी निघालेले हलाहल विष प्राशन करून संपूर्ण सृष्टीचे रक्षण केले. यामुळेच भगवान शिव 'नीलकंठ' म्हणून ओळखले जातात. हा मंत्र शिवाचा त्याग, करुणा, धैर्य आणि रक्षणभावाचे स्मरण करून देतो.",
+        "bn": "নীলকণ্ঠ মন্ত্র ভগবান শিবের সেই দিব্য রূপে উৎসর্গীকৃত যিনি সমুদ্রমন্থনের সময় উদ্ভূত হলাহল বিষ পান করে সমগ্র সৃষ্টিকে রক্ষা করেছিলেন। সেই কারণেই তিনি 'নীলকণ্ঠ' নামে পরিচিত। এই মন্ত্র তাঁর করুণা, ত্যাগ, সাহস ও সুরক্ষার মহিমা স্মরণ করায়।",
+        "as": "নীলকণ্ঠ মন্ত্ৰ ভগৱান শিৱৰ সেই দিব্য স্বৰূপত উৎসৰ্গিত যিজনে সমুদ্ৰমন্থনৰ সময়ত ওলোৱা হলাহল বিষ পান কৰি সমগ্ৰ সৃষ্টি ৰক্ষা কৰিছিল। সেইবাবেই ভগৱান শিৱ 'নীলকণ্ঠ' নামেৰে পৰিচিত। এই মন্ত্ৰই তেওঁৰ ত্যাগ, কৰুণা, ধৈৰ্য আৰু সুৰক্ষাৰ স্মৰণ কৰায়।",
+        "ta": "நீலகண்டர் மந்திரம் பாற்கடல் கடைந்தபோது வெளிப்பட்ட ஆலகால விஷத்தை அருந்தி உலகைக் காத்த நீலகண்ட சிவபெருமானுக்கு அர்ப்பணிக்கப்பட்டது. இம்மந்திரம் அவருடைய கருணை, தியாகம், துணிவு மற்றும் தெய்வீகப் பாதுகாப்பைப் போற்றுகிறது.",
+        "te": "నీలకంఠ మంత్రం సముద్ర మథనం సమయంలో పుట్టిన హాలాహల విషాన్ని సేవించి సకల సృష్టిని రక్షించిన నీలకంఠ శివునికి అంకితం చేయబడింది. ఈ మంత్రం ఆయన కరుణ, త్యాగం, ధైర్యం మరియు దివ్య రక్షణను స్మరిస్తుంది.",
+        "kn": "ನೀಲಕಂಠ ಮಂತ್ರವು ಸಮುದ್ರ ಮಂಥನದ ಸಮಯದಲ್ಲಿ ಉದ್ಭವಿಸಿದ ಹಾಲಾಹಲ ವಿಷವನ್ನು ಸೇವಿಸಿ ಸೃಷ್ಟಿಯನ್ನು ರಕ್ಷಿಸಿದ ನೀಲಕಂಠ ರೂಪದ ಶಿವನಿಗೆ ಸಮರ್ಪಿತವಾಗಿದೆ. ಈ ಮಂತ್ರವು ಅವರ ಕರುಣೆ, ತ್ಯಾಗ, ಧೈರ್ಯ ಮತ್ತು ರಕ್ಷಣೆಯನ್ನು ಸ್ಮರಿಸುತ್ತದೆ.",
+        "ml": "നീലകണ്ഠ മന്ത്രം പാലാഴി മഥന സമയത്ത് ഉയർന്നുവന്ന കാളകൂട വിഷം പാനം ചെയ്ത് പ്രപഞ്ചത്തെ രക്ഷിച്ച നീലകണ്ഠനായ ശിവന് സമർപ്പിച്ചിട്ടുള്ളതാണ്. ഈ മന്ത്രം അദ്ദേഹത്തിന്റെ കരുണയും ത്യാഗവും ധൈര്യവും സംരക്ഷണവും വാഴ്ത്തുന്നു.",
+        "or": "ନୀଳକଣ୍ଠ ମନ୍ତ୍ର ଭଗବାନ ଶିବଙ୍କ ସେହି ଦିବ୍ୟ ସ୍ୱରୂପଙ୍କୁ ସମର୍ପିତ ଯିଏ ସମୁଦ୍ର ମନ୍ଥନ ସମୟରେ ବାହାରିଥିବା ହଳାହଳ ବିଷ ପାନ କରି ସମଗ୍ର ସୃଷ୍ଟିକୁ ରକ୍ଷା କରିଥିଲେ। ଏହି ମନ୍ତ୍ର ତାଙ୍କର ତ୍ୟାଗ, କରୁଣା, ଧୈର୍ଯ୍ୟ ଓ ସୁରକ୍ଷାର ସ୍ମରଣ କରାଏ।",
+        "ne": "नीलकण्ठ मन्त्र भगवान् शिवको त्यस दिव्य स्वरूपमा समर्पित छ जसले समुद्र मन्थनका बेला निस्केको कालकूट (हलाहल) विष पान गरी समस्त सृष्टिको रक्षा गर्नुभयो। यसै कारण भगवान् शिव 'नीलकण्ठ' कहलिनुभयो। यो मन्त्रले शिवको त्याग, करुणा, धैर्य तथा लोककल्याणको भावनाको स्मरण गराउँछ।",
+        "fr": "Le mantra de Neelkantha est dédié au Seigneur Shiva sous sa forme de Neelkantha, celui à la gorge bleue. Selon la tradition, Shiva but le poison mortel Halahala lors du barattage de l'océan de lait pour protéger l'univers. Ce mantra célèbre sa compassion, son sacrifice, son courage et sa protection divine.",
+        "de": "Das Neelkantha-Mantra ist Shiva in seiner Gestalt als Neelkantha, dem Blaukehligen, gewidmet. Der Überlieferung nach trank Shiva während des Quirlen des Milchozeans das tödliche Halahala-Gift, um das Universum zu retten. Dieses Mantra ehrt sein Mitgefühl, seine Opferbereitschaft, seinen Mut und seinen göttlichen Schutz.",
+        "es": "El mantra de Neelkantha está dedicado al Señor Shiva como Neelkantha, el de garganta azul. Según la tradición, Shiva bebió el veneno mortal Halahala durante el batido del océano para proteger el universo. Este mantra honra su compasión, sacrificio, valentía y protección divina.",
+        "pt": "O mantra de Neelkantha é dedicado ao Senhor Shiva como Neelkantha, o de garganta azul. Segundo a tradição, Shiva bebeu o veneno mortal Halahala durante a agitação do oceano para proteger o universo. Este mantra honra sua compaixão, sacrifício, coragem e proteção divina.",
+        "id": "Mantra Neelkantha dipersembahkan kepada Dewa Siwa sebagai Neelkantha, Yang Berleher Biru. Menurut tradisi Hindu, Siwa meminum racun mematikan Halahala saat Samudra Manthana demi melindungi alam semesta. Mantra ini memuliakan kasih sayang, pengorbanan, keberanian, dan perlindungan ilahi-Nya.",
+        "th": "มนต์พระนีลกัณฐะอุทิศแด่พระศิวะในปางพระนีลกัณฐะ (ผู้มีพระศอสีน้ำเงิน) ตามคัมภีร์ฮินดู พระศิวะทรงดื่มพิษร้ายหะลาหละในคราวกวนเกษียรสมุทรเพื่อปกป้องจักรวาล มนต์นี้จึงเป็นการสรรเสริญพระมหากรุณาธิคุณ ความเสียสละ ความกล้าหาญ และการคุ้มครองอันศักดิ์สิทธิ์ของพระองค์"
       },
       "meaning": {
         "hi": "मैं भगवान नीलकण्ठ को प्रणाम करता हूँ, जिन्होंने सम्पूर्ण सृष्टि की रक्षा के लिए विष का पान किया। वे हमें धैर्य, करुणा, साहस और आध्यात्मिक शक्ति प्रदान करें।",
-        "en": "I bow to Lord Neelkantha, who consumed the cosmic poison to protect creation. May He bless us with courage, compassion, patience, and spiritual strength."
+        "en": "I bow to Lord Neelkantha, who consumed the cosmic poison to protect creation. May He bless us with courage, compassion, patience, and spiritual strength.",
+        "sa": "सकलसृष्टिरक्षणाय विषं पीतवन्तं भगवन्तं नीलकण्ठं प्रणमामि। सः अस्मभ्यं धैर्यं करुणां साहसम् आध्यात्मिकशक्तिं च प्रयच्छतु।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਨੀਲਕੰਠ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ, ਜਿਨ੍ਹਾਂ ਨੇ ਸਾਰੀ ਸ੍ਰਿਸ਼ਟੀ ਦੀ ਰੱਖਿਆ ਲਈ ਜ਼ਹਿਰ ਪੀਤਾ। ਉਹ ਸਾਨੂੰ ਧੀਰਜ, ਕਰੁਣਾ, ਸਾਹਸ ਅਤੇ ਅਧਿਆਤਮਿਕ ਸ਼ਕਤੀ ਪ੍ਰਦਾਨ ਕਰਨ।",
+        "gu": "હું ભગવાન નીલકંઠને પ્રણામ કરું છું, જેમણે સમગ્ર સૃષ્ટિની રક્ષા માટે વિષનું પાન કર્યું. તેઓ અમને ધૈર્ય, કરુણા, સાહસ અને આધ્યાત્મિક શક્તિ પ્રદાન કરે.",
+        "mr": "संपूर्ण सृष्टीच्या रक्षणासाठी विष प्राशन करणाऱ्या भगवान नीलकंठांना मी वंदन करतो. ते आम्हाला धैर्य, करुणा, धैर्यशील साहस आणि आध्यात्मिक शक्ती देवोत.",
+        "bn": "সমগ্র সৃষ্টিকে রক্ষার জন্য যিনি বিষ পান করেছিলেন, সেই ভগবান নীলকণ্ঠকে আমি প্রণাম করি। তিনি আমাদের সাহস, করুণা, ধৈর্য ও আধ্যাত্মিক শক্তি দান করুন।",
+        "as": "সমগ্ৰ সৃষ্টি ৰক্ষাৰ বাবে বিষ পান কৰা ভগৱান নীলকণ্ঠক মই প্ৰণাম কৰোঁ। তেওঁ আমাক ধৈৰ্য, কৰুণা, সাহস আৰু আধ্যাত্মিক শক্তি প্ৰদান কৰক।",
+        "ta": "படைப்புகளைக் காக்க ஆலகால விஷத்தை அருந்திய பகவான் நீலகண்டரை வணங்குகிறேன். அவர் நமக்குத் துணிவு, கருணை, பொறுமை மற்றும் ஆன்மீக வலிமையை அருள்வாராக.",
+        "te": "సమస్త సృష్టిని రక్షించడానికి విషాన్ని సేవించిన భగవాన్ నీలకంఠునికి నమస్కరిస్తున్నాను. ఆయన మాకు ధైర్యం, కరుణ, ఓర్పు మరియు ఆధ్యాత్మిక శక్తిని ప్రసాదించుగాక.",
+        "kn": "ಸಕಲ ಸೃಷ್ಟಿಯನ್ನು ರಕ್ಷಿಸಲು ವಿಷವನ್ನು ಸೇವಿಸಿದ ಭಗವಾನ್ ನೀಲಕಂಠರಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ. ಅವರು ನಮಗೆ ಧೈರ್ಯ, ಕರುಣೆ, ತಾಳ್ಮೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಶಕ್ತಿಯನ್ನು ನೀಡಲಿ.",
+        "ml": "സകല സൃഷ്ടികളെയും സംരക്ഷിക്കാൻ വിഷം പാനം ചെയ്ത ഭഗവാൻ നീലകണ്ഠനെ ഞാൻ വന്ദിക്കുന്നു. അദ്ദേഹം നമുക്ക് ധൈര്യവും കരുണയും ക്ഷമയും ആത്മീയ ശക്തിയും നൽകി അനുഗ്രഹിക്കട്ടെ.",
+        "or": "ସମଗ୍ର ସୃଷ୍ଟିର ରକ୍ଷା ପାଇଁ ବିଷ ପାନ କରିଥିବା ଭଗବାନ ନୀଳକଣ୍ଠଙ୍କୁ ମୁଁ ପ୍ରଣାମ କରୁଛି। ସେ ଆମକୁ ଧୈର୍ଯ୍ୟ, କରୁଣା, ସାହସ ଓ ଆଧ୍ୟାତ୍ମିକ ଶକ୍ତି ପ୍ରଦାନ କରନ୍ତୁ।",
+        "ne": "म भगवान् नीलकण्ठलाई प्रणाम गर्दछु, जसले सम्पूर्ण सृष्टिको रक्षाका लागि विष पान गर्नुभयो। उहाँले हामीलाई धैर्य, करुणा, साहस र आध्यात्मिक शक्ति प्रदान गरून्।",
+        "fr": "Je m'incline devant le Seigneur Neelkantha, qui but le poison cosmique pour protéger la création. Puisse-t-il nous bénir de courage, de compassion, de patience et de force spirituelle.",
+        "de": "Ich verneige mich vor Neelkantha, der das kosmische Gift trank, um die Schöpfung zu bewahren. Möge er uns mit Mut, Mitgefühl, Geduld und spiritueller Kraft segnen.",
+        "es": "Me inclino ante el Señor Neelkantha, quien consumió el veneno cósmico para proteger la creación. Que nos bendiga con valentía, compasión, paciencia y fuerza espiritual.",
+        "pt": "Curvo-me diante do Senhor Neelkantha, que consumiu o veneno cósmico para proteger a criação. Que ele nos abençoe com coragem, compaixão, paciência e força espiritual.",
+        "id": "Aku bersujud kepada Dewa Neelkantha, yang meminum racun kosmis demi melindungi ciptaan. Semoga Beliau memberkahi kami dengan keberanian, kasih sayang, kesabaran, dan kekuatan spiritual.",
+        "th": "ข้าพเจ้าขอน้อมสักการะแด่พระนีลกัณฐะ ผู้ทรงดื่มพิษร้ายแห่งจักรวาลเพื่อปกป้องสรรพสิ่ง ขอพระองค์ทรงประทานความกล้าหาญ ความเมตตา ความอดทน และพลังทางจิตวิญญาณแก่เราด้วยเทอญ"
       },
       "keywords": {
         "hi": [
@@ -87,6 +177,166 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "नीलकण्ठमन्त्रः",
+          "ॐ नीलकण्ठाय नमः",
+          "नीलकण्ठः",
+          "महादेवः",
+          "शिवः",
+          "हलाहलम्",
+          "समुद्रमन्थनम्"
+        ],
+        "pa": [
+          "ਨੀਲਕੰਠ ਮੰਤਰ",
+          "ॐ ਨੀਲਕੰਠਾਯ ਨਮਃ",
+          "ਨੀਲਕੰਠ",
+          "ਮਹਾਦੇਵ",
+          "ਸ਼ਿਵ",
+          "ਹਲਾਹਲ",
+          "ਸਮੁੰਦਰ ਮੰਥਨ"
+        ],
+        "gu": [
+          "નીલકંઠ મંત્ર",
+          "ૐ નીલકંઠાય નમઃ",
+          "નીલકંઠ",
+          "મહાદેવ",
+          "શિવ",
+          "હળાહળ",
+          "સમુદ્ર મંથન"
+        ],
+        "mr": [
+          "नीलकंठ मंत्र",
+          "ॐ नीलकंठाय नमः",
+          "नीलकंठ",
+          "महादेव",
+          "शिव",
+          "हलाहल",
+          "समुद्र मंथन"
+        ],
+        "bn": [
+          "নীলকণ্ঠ মন্ত্র",
+          "ওম্ নীলকণ্ঠায় নমঃ",
+          "নীলকণ্ঠ",
+          "মহাদেব",
+          "শিব",
+          "হলাহল",
+          "সমুদ্র মন্থন"
+        ],
+        "as": [
+          "নীলকণ্ঠ মন্ত্ৰ",
+          "ওঁ নীলকণ্ঠায় নমঃ",
+          "নীলকণ্ঠ",
+          "মহাদেৱ",
+          "শিৱ",
+          "হলাহল",
+          "সমুদ্ৰ মন্থন"
+        ],
+        "ta": [
+          "நீலகண்டர் மந்திரம்",
+          "ஓம் நீலகண்டாய நமஹ",
+          "நீலகண்டர்",
+          "மகாதேவன்",
+          "சிவன்",
+          "ஆலகாலம்"
+        ],
+        "te": [
+          "నీలకంఠ మంత్రం",
+          "ఓం నీలకంఠాయ నమః",
+          "నీలకంఠ",
+          "మహాదేవ",
+          "శివ",
+          "హాలాహలం",
+          "సముద్ర మథనం"
+        ],
+        "kn": [
+          "ನೀಲಕಂಠ ಮಂತ್ರ",
+          "ಓಂ ನೀಲಕಂಠಾಯ ನಮಃ",
+          "ನೀಲಕಂಠ",
+          "ಮಹಾದೇವ",
+          "ಶಿವ",
+          "ಹಾಲಾಹಲ",
+          "ಸಮುದ್ರ ಮಂಥನ"
+        ],
+        "ml": [
+          "നീലകണ്ഠ മന്ത്രം",
+          "ഓം നീലകണ്ഠായ നമഃ",
+          "നീലകണ്ഠൻ",
+          "മഹാദേവൻ",
+          "ശിവൻ",
+          "കാളകൂടം",
+          "പാലാഴി മഥനം"
+        ],
+        "or": [
+          "ନୀଳକଣ୍ଠ ମନ୍ତ୍ର",
+          "ଓଁ ନୀଳକଣ୍ଠାୟ ନମଃ",
+          "ନୀଳକଣ୍ଠ",
+          "ମହାଦେବ",
+          "ଶିବ",
+          "ହଳାହଳ",
+          "ସମୁଦ୍ର ମନ୍ଥନ"
+        ],
+        "ne": [
+          "नीलकण्ठ मन्त्र",
+          "ॐ नीलकण्ठाय नमः",
+          "नीलकण्ठ",
+          "महादेव",
+          "शिव",
+          "हलाहल",
+          "समुद्र मन्थन"
+        ],
+        "fr": [
+          "mantra neelkantha",
+          "om neelakanthaya namah",
+          "neelkantha",
+          "mahadev",
+          "shiva",
+          "halahala",
+          "samudra manthana"
+        ],
+        "de": [
+          "neelkantha mantra",
+          "om neelakanthaya namah",
+          "neelkantha",
+          "mahadev",
+          "shiva",
+          "halahala",
+          "samudra manthana"
+        ],
+        "es": [
+          "mantra neelkantha",
+          "om neelakanthaya namah",
+          "neelkantha",
+          "mahadev",
+          "shiva",
+          "halahala",
+          "samudra manthana"
+        ],
+        "pt": [
+          "mantra neelkantha",
+          "om neelakanthaya namah",
+          "neelkantha",
+          "mahadev",
+          "shiva",
+          "halahala",
+          "samudra manthana"
+        ],
+        "id": [
+          "mantra neelkantha",
+          "om neelakanthaya namah",
+          "neelkantha",
+          "mahadewa",
+          "siwa",
+          "halahala",
+          "samudra manthana"
+        ],
+        "th": [
+          "มนต์พระนีลกัณฐะ",
+          "โอม นีลกัณฐายะ นะมะห์",
+          "พระนีลกัณฐะ",
+          "มหาเทพ",
+          "พระศิวะ",
+          "พิษหะลาหละ"
         ]
       },
       "audio": "neelkantha_mantra.mp3"

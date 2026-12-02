@@ -3,29 +3,126 @@
   "id": "harivarasanam",
   "category": "ayyappa",
   "title": {
+    "en": "Harivarasanam",
     "hi": "हरिवरासनम्",
-    "en": "Harivarasanam"
+    "sa": "हरिवरासनम्",
+    "pa": "ਹਰਿਵਰਾਸਨਮ੍",
+    "gu": "હરિવરાસનમ્",
+    "mr": "हरिवरासनम्",
+    "bn": "হরিভরাসানম্",
+    "as": "হৰিৱৰাসনম্",
+    "ta": "ஹரிவராசனம்",
+    "te": "హరివరాసనం",
+    "kn": "ಹರಿವರಾಸನಂ",
+    "ml": "ഹരിവരാസനം",
+    "or": "ହରିବରାସନମ୍",
+    "ne": "हरिवरासनम्",
+    "fr": "Harivarasanam",
+    "de": "Harivarasanam",
+    "es": "Harivarasanam",
+    "pt": "Harivarasanam",
+    "id": "Harivarasanam",
+    "th": "หริวราสนัม"
   },
   "mantras": [
     {
       "id": "harivarasanam",
       "title": {
+        "en": "Harivarasanam",
         "hi": "हरिवरासनम्",
-        "en": "Harivarasanam"
+        "sa": "हरिवरासनम्",
+        "pa": "ਹਰਿਵਰਾਸਨਮ੍",
+        "gu": "હરિવરાસનમ્",
+        "mr": "हरिवरासनम्",
+        "bn": "হরিভরাসানম্",
+        "as": "হৰিৱৰাসনম্",
+        "ta": "ஹரிவராசனம்",
+        "te": "హరివరాసనం",
+        "kn": "ಹರಿವರಾಸನಂ",
+        "ml": "ഹരിവരാസനം",
+        "or": "ହରିବରାସନମ୍",
+        "ne": "हरिवरासनम्",
+        "fr": "Harivarasanam",
+        "de": "Harivarasanam",
+        "es": "Harivarasanam",
+        "pt": "Harivarasanam",
+        "id": "Harivarasanam",
+        "th": "หริวราสนัม"
       },
       "mantra": {
         "hi": "हरिवरासनं विश्वमोहनं हरिदधीश्वरं आराध्यपादुकम् । अरिविमर्दनं नित्यनर्तनं हरिहरात्मजं देवमाश्रये ॥",
-        "en": "Harivarasanam Vishwamohanam, Haridadhiswaram Aaradhyapadukam | Arivimardanam Nityanartanam, Hariharatmajam Devamashraye ||"
+        "en": "Harivarasanam Vishwamohanam, Haridadhiswaram Aaradhyapadukam | Arivimardanam Nityanartanam, Hariharatmajam Devamashraye ||",
+        "sa": "हरिवरासनं विश्वमोहनं हरिदधीश्वरं आराध्यपादुकम् । अरिविमर्दनं नित्यनर्तनं हरिहरात्मजं देवमाश्रये ॥",
+        "pa": "ਹਰਿਵਰਾਸਨਂ ਵਿਸ਼੍ਵਮੋਹਨਂ ਹਰਿਦਧੀਸ਼੍ਵਰਂ ਆਰਾਧ੍ਯਪਾਦੁਕਮ੍ । ਅਰਿਵਿਮਰ੍ਦਨਂ ਨਿਤ੍ਯਨਰ੍ਤਨਂ ਹਰਿਹਰਾਤ੍ਮਜਂ ਦੇਵਮਾਸ਼੍ਰਯੇ ॥",
+        "gu": "હરિવરાસનં વિશ્વમોહનં હરિદધીશ્વરં આરાધ્યપાદુકમ્ । અરિવિમર્દનં નિત્યનર્તનં હરિહરાત્મજં દેવમાશ્રયે ॥",
+        "mr": "हरिवरासनं विश्वमोहनं हरिदधीश्वरं आराध्यपादुकम् । अरिविमर्दनं नित्यनर्तनं हरिहरात्मजं देवमाश्रये ॥",
+        "bn": "হরিবরাসনং বিশ্বমোহনং হরিদধীশ্বরং আরাধ্যপাদুকম্ । অরিবিমর্দনং নিত্যনর্তনং হরিহরাত্মজং দেবমাশ্রযে ॥",
+        "as": "হৰিৱৰাসনং ৱিশ্ৱমোহনং হৰিদধীশ্ৱৰং আৰাধ্যপাদুকম্ । অৰিৱিমৰ্দনং নিত্যনৰ্তনং হৰিহৰাত্মজং দেৱমাশ্ৰযে ॥",
+        "ta": "ஹரிவராஸநம் விஶ்வமோஹநம் ஹரிததீஶ்வரம் ஆராத்யபாதுகம் . அரிவிமர்தநம் நித்யநர்தநம் ஹரிஹராத்மஜம் தேவமாஶ்ரயே ..",
+        "te": "హరివరాసనం విశ్వమోహనం హరిదధీశ్వరం ఆరాధ్యపాదుకమ్ । అరివిమర్దనం నిత్యనర్తనం హరిహరాత్మజం దేవమాశ్రయే ॥",
+        "kn": "ಹರಿವರಾಸನಂ ವಿಶ್ವಮೋಹನಂ ಹರಿದಧೀಶ್ವರಂ ಆರಾಧ್ಯಪಾದುಕಮ್ । ಅರಿವಿಮರ್ದನಂ ನಿತ್ಯನರ್ತನಂ ಹರಿಹರಾತ್ಮಜಂ ದೇವಮಾಶ್ರಯೇ ॥",
+        "ml": "ഹരിവരാസനം വിശ്വമോഹനം ഹരിദധീശ്വരം ആരാധ്യപാദുകമ് । അരിവിമര്ദനം നിത്യനര്തനം ഹരിഹരാത്മജം ദേവമാശ്രയേ ॥",
+        "or": "ହରିବରାସନଂ ବିଶ୍ବମୋହନଂ ହରିଦଧୀଶ୍ବରଂ ଆରାଧ୍ଯପାଦୁକମ୍ । ଅରିବିମର୍ଦନଂ ନିତ୍ଯନର୍ତନଂ ହରିହରାତ୍ମଜଂ ଦେବମାଶ୍ରଯେ ॥",
+        "ne": "हरिवरासनं विश्वमोहनं हरिदधीश्वरं आराध्यपादुकम् । अरिविमर्दनं नित्यनर्तनं हरिहरात्मजं देवमाश्रये ॥",
+        "fr": "Harivarasanam Vishwamohanam, Haridadhiswaram Aaradhyapadukam | Arivimardanam Nityanartanam, Hariharatmajam Devamashraye ||",
+        "de": "Harivarasanam Vishwamohanam, Haridadhiswaram Aaradhyapadukam | Arivimardanam Nityanartanam, Hariharatmajam Devamashraye ||",
+        "es": "Harivarasanam Vishwamohanam, Haridadhiswaram Aaradhyapadukam | Arivimardanam Nityanartanam, Hariharatmajam Devamashraye ||",
+        "pt": "Harivarasanam Vishwamohanam, Haridadhiswaram Aaradhyapadukam | Arivimardanam Nityanartanam, Hariharatmajam Devamashraye ||",
+        "id": "Harivarasanam Vishwamohanam, Haridadhiswaram Aaradhyapadukam | Arivimardanam Nityanartanam, Hariharatmajam Devamashraye ||",
+        "th": "Harivarasanam Vishwamohanam, Haridadhiswaram Aaradhyapadukam | Arivimardanam Nityanartanam, Hariharatmajam Devamashraye ||"
       },
       "description": {
+        "en": "This famous stotram is traditionally sung at the Sabarimala temple every night to lull Lord Ayyappa to sleep.",
         "hi": "यह सुप्रसिद्ध स्तोत्र भगवान अय्यप्पा को शयन कराने (निद्रा में सुलाने) के लिए प्रतिदिन सबरीमाला मंदिर में गाया जाता है।",
-        "en": "This famous stotram is traditionally sung at the Sabarimala temple every night to lull Lord Ayyappa to sleep."
+        "sa": "इदं सुप्रसिद्धं स्तोत्रं भगवतः अय्यप्पायाः शयनाय प्रतिदिनं सबरीमालामन्दिरे गीयते।",
+        "pa": "ਇਹ ਪ੍ਰਸਿੱਧ ਸਤੋਤਰ ਭਗਵਾਨ ਅਯੱਪਾ ਨੂੰ ਸੁਲਾਉਣ ਲਈ ਹਰ ਰਾਤ ਸਬਰੀਮਾਲਾ ਮੰਦਰ ਵਿੱਚ ਗਾਇਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "આ સુપ્રસિદ્ધ સ્તોત્ર ભગવાન અય્યપ્પાને પોઢાડવા (નિદ્રામાં સુવડાવવા) માટે દરરોજ રાત્રે સબરીમાલા મંદિરમાં ગાવામાં આવે છે.",
+        "mr": "हे सुप्रसिद्ध स्तोत्र भगवान अय्यप्पा यांना निजवण्यासाठी दररोज रात्री सबरीमाला मंदिरात गायले जाते.",
+        "bn": "এই সুপ্রসিদ্ধ স্তোত্রটি ভগবান অয়্যপ্পাকে শয়ন করানোর জন্য প্রতিদিন রাতে শবরীমালা মন্দিরে গাওয়া হয়।",
+        "as": "এই সুপ্ৰসিদ্ধ স্তোত্ৰ ভগৱান অয়্যপ্পাক শয়ন কৰোৱাৰ বাবে প্ৰতিদিনে নিশা সবৰীমালা মন্দিৰত গোৱা হয়।",
+        "ta": "பகவான் ஐயப்பனைப் பள்ளியறைக்கு எழுந்தருளச் செய்ய சபரிமலை கோயிலில் தினமும் இரவு பாடப்படும் புகழ்பெற்ற தோத்திரம் இதுவாகும்.",
+        "te": "శ్రీ అయ్యప్ప స్వామిని పవళింపు సేవలో నిదురపుచ్చడానికి ప్రతి రాత్రి శబరిమల ఆలయంలో పాడే ప్రసిద్ధ స్తోత్రం ఇది.",
+        "kn": "ಭಗವಾನ್ ಅಯ್ಯಪ್ಪನನ್ನು ನಿದ್ರೆಗೆ ಕರೆದೊಯ್ಯಲು ಶಬರಿಮಲೆ ದೇವಸ್ಥಾನದಲ್ಲಿ ಪ್ರತಿದಿನ ರಾತ್ರಿ ಹಾಡುವ ಪ್ರಸಿದ್ಧ ಸ್ತೋತ್ರವಿದು.",
+        "ml": "ഭഗവാൻ അയ്യപ്പനെ ഉറക്കുന്നതിനായി ശബരിമല ക്ഷേത്രത്തിൽ എല്ലാ ദിവസവും രാത്രി ആലപിക്കുന്ന പ്രശസ്തമായ സ്തോത്രമാണിത്.",
+        "or": "ଏହି ସୁପ୍ରସିଦ୍ଧ ସ୍ତୋତ୍ର ଭଗବାନ ଅୟ୍ୟପ୍ପାଙ୍କୁ ଶୟନ କରାଇବା ପାଇଁ ପ୍ରତିଦିନ ରାତିରେ ସବରୀମାଳା ମନ୍ଦିରରେ ଗାନ କରାଯାଏ।",
+        "ne": "यो सुप्रसिद्ध स्तोत्र भगवान् अय्यप्पालाई शयन गराउनका लागि प्रतिदिन राति सबरीमाला मन्दिरमा गाइन्छ।",
+        "fr": "Ce célèbre stotram est traditionnellement chanté chaque soir au temple de Sabarimala pour endormir le Seigneur Ayyappa.",
+        "de": "Dieses berühmte Stotram wird traditionell jeden Abend im Sabarimala-Tempel gesungen, um Lord Ayyappa in den Schlaf zu wiegen.",
+        "es": "Este famoso stotram se canta tradicionalmente cada noche en el templo de Sabarimala para arrullar al Señor Ayyappa.",
+        "pt": "Este famoso stotram é cantado tradicionalmente todas as noites no templo de Sabarimala para ninar o Senhor Ayyappa.",
+        "id": "Stotram terkenal ini secara tradisional dinyanyikan setiap malam di kuil Sabarimala untuk menidurkan Dewa Ayyappa.",
+        "th": "บทสวดอันโด่งดังนี้ขับขานเป็นประจำทุกค่ำคืนที่วัดศบรีมาลาเพื่อกล่อมพระอัยยัปปาเข้าบรรทม"
       },
       "meaning": {
+        "en": "I take refuge in Lord Ayyappa, the son of Hari and Hara, who enchants the universe, destroys enemies, and dances eternally.",
         "hi": "मैं उन भगवान अय्यप्पा की शरण लेता हूँ, जो हरि (विष्णु) और हर (शिव) के पुत्र हैं, जो विश्व को मोहित करते हैं और शत्रुओं का नाश करते हैं।",
-        "en": "I take refuge in Lord Ayyappa, the son of Hari and Hara, who enchants the universe, destroys enemies, and dances eternally."
+        "sa": "अहं तस्य भगवतः अय्यप्पायाः शरणं गच्छामि, यः हरिहरयोः पुत्रः, विश्वं मोहयति, शत्रून् नाशयति, नित्यं च नृत्यति।",
+        "pa": "ਮੈਂ ਉਨ੍ਹਾਂ ਭਗਵਾਨ ਅਯੱਪਾ ਦੀ ਸ਼ਰਣ ਲੈਂਦਾ ਹਾਂ, ਜੋ ਹਰਿ (ਵਿਸ਼ਣੂ) ਅਤੇ ਹਰ (ਸ਼ਿਵ) ਦੇ ਪੁੱਤਰ ਹਨ, ਜੋ ਸੰਸਾਰ ਨੂੰ ਮੋਹਿਤ ਕਰਦੇ ਹਨ, ਸ਼ਤਰੂਆਂ ਦਾ ਨਾਸ਼ ਕਰਦੇ ਹਨ ਅਤੇ ਸਦਾ ਨ੍ਰਿਤ ਕਰਦੇ ਹਨ।",
+        "gu": "હું તે ભગવાન અય્યપ્પાનું શરણ લઉં છું, જે હરિ (વિષ્ણુ) અને હર (શિવ) ના પુત્ર છે, જે વિશ્વને મોહિત કરે છે, શત્રુઓનો નાશ કરે છે અને સદા નૃત્ય કરે છે.",
+        "mr": "मी त्या भगवान अय्यप्पांच्या शरण जातो, जे हरी (विष्णू) आणि हर (शिव) यांचे पुत्र आहेत, जे विश्वाला मोहित करतात, शत्रूंचा नाश करतात आणि सदैव नृत्य करतात.",
+        "bn": "আমি সেই ভগবান অয়্যপ্পার শরণ নিই, যিনি হরি (বিষ্ণু) ও হর (শিব)-এর পুত্র, যিনি বিশ্বকে মোহিত করেন, শত্রু বিনাশ করেন এবং নিত্য নৃত্য করেন।",
+        "as": "মই সেই ভগৱান অয়্যপ্পাৰ শৰণ লওঁ, যি হৰি (বিষ্ণু) আৰু হৰ (শিৱ)ৰ পুত্ৰ, যিয়ে বিশ্ববাসীক মোহিত কৰে, শত্ৰু নাশ কৰে আৰু সদায় নৃত্য কৰে।",
+        "ta": "ஹரியும் ஹரனும் ஈன்ற புதல்வனும், உலகை மயக்குபவரும், பகைவர்களை அழிப்பவரும், நித்திய நடனம் ஆடுபவருமான பகவான் ஐயப்பனைச் சரணடைகிறேன்.",
+        "te": "హరిహరుల పుత్రుడై, విశ్వాన్ని మోహింపజేస్తూ, శత్రువులను సంహరిస్తూ నిత్యం నర్తించే శ్రీ అయ్యప్ప స్వామిని నేను శరణు వేడుతున్నాను.",
+        "kn": "ಹರಿ (ವಿಷ್ಣು) ಮತ್ತು ಹರ (ಶಿವ) ರ ಪುತ್ರನೂ, ಜಗತ್ತನ್ನು ಮೋಹಿಸುವವನೂ, ಶತ್ರುಗಳನ್ನು ನಾಶಮಾಡುವವನೂ ಮತ್ತು ನಿತ್ಯ ನರ್ತನ ಮಾಡುವವನೂ ಆದ ಭಗವಾನ್ ಅಯ್ಯಪ್ಪನಿಗೆ ನಾನು ಶರಣಾಗುತ್ತೇನೆ.",
+        "ml": "ഹരിയുടെയും ഹരന്റെയും പുത്രനും, ലോകത്തെ മോഹിപ്പിക്കുന്നവനും, ശത്രുക്കളെ നശിപ്പിക്കുന്നവനും, നിത്യവും നൃത്തം ചെയ്യുന്നവനുമായ ഭഗവാൻ അയ്യപ്പനെ ഞാൻ ശരണം പ്രാപിക്കുന്നു.",
+        "or": "ମୁଁ ସେହି ଭଗବାନ ଅୟ୍ୟପ୍ପାଙ୍କ ଶରଣ ନେଉଛି, ଯିଏ ହରି (ବିଷ୍ଣୁ) ଏବଂ ହର (ଶିବ)ଙ୍କ ପୁତ୍ର, ଯିଏ ବିଶ୍ୱକୁ ମୋହିତ କରନ୍ତି, ଶତ୍ରୁମାନଙ୍କୁ ନାଶ କରନ୍ତି ଏବଂ ନିତ୍ୟ ନୃତ୍ୟ କରନ୍ତି।",
+        "ne": "म ती भगवान् अय्यप्पाको शरण लिन्छु, जो हरि (विष्णु) र हर (शिव) का पुत्र हुनुहुन्छ, जसले विश्वलाई मोहित पार्नुहुन्छ, शत्रुहरूको नाश गर्नुहुन्छ र नित्य नृत्य गर्नुहुन्छ।",
+        "fr": "Je prends refuge en le Seigneur Ayyappa, fils de Hari et de Hara, qui enchante l’univers, détruit les ennemis et danse éternellement.",
+        "de": "Ich suche Zuflucht bei Lord Ayyappa, dem Sohn von Hari und Hara, der das Universum verzaubert, Feinde vernichtet und ewig tanzt.",
+        "es": "Me refugio en el Señor Ayyappa, hijo de Hari y Hara, quien encanta al universo, destruye a los enemigos y danza eternamente.",
+        "pt": "Busco refúgio no Senhor Ayyappa, filho de Hari e Hara, que encanta o universo, destrói os inimigos e dança eternamente.",
+        "id": "Aku berlindung kepada Dewa Ayyappa, putra Hari dan Hara, yang mempesona alam semesta, menghancurkan musuh, dan menari abadi.",
+        "th": "ข้าพเจ้าขอพึ่งพิงพระอัยยัปปา พระบุตรแห่งพระหริและพระหร ผู้ทรงสะกดใจทั่วทั้งจักรวาล ทรงปราบศัตรู และทรงฟ้อนรำเป็นนิจนิรันดร์"
       },
       "keywords": {
+        "en": [
+          "harivarasanam",
+          "harivarasanam vishwamohanam",
+          "sabarimala lullaby",
+          "swamiye sharanam ayyappa",
+          "om swamiye"
+        ],
         "hi": [
           "हरिवरासनम्",
           "हरिवरासनं",
@@ -35,12 +132,118 @@
           "अय्यपा",
           "अयप्पा"
         ],
-        "en": [
+        "sa": [
+          "हरिवरासनम्",
+          "सबरीमालास्तोत्रम्",
+          "अय्यप्पा",
+          "शयनस्तोत्रम्"
+        ],
+        "pa": [
+          "ਹਰਿਵਰਾਸਨਮ੍",
+          "ਸਬਰੀਮਾਲਾ ਸਤੋਤਰ",
+          "ਅਯੱਪਾ",
+          "ਲੋਰੀ"
+        ],
+        "gu": [
+          "હરિવરાસનમ્",
+          "સબરીમાલા સ્તોત્ર",
+          "અય્યપ્પા",
+          "શયન સ્તોત્ર"
+        ],
+        "mr": [
+          "हरिवरासनम्",
+          "सबरीमाला स्तोत्र",
+          "अय्यप्पा",
+          "अंगाई गीत"
+        ],
+        "bn": [
+          "হরিভরাসানম্",
+          "শবরীমালা স্তোত্র",
+          "অয়্যপ্পা",
+          "শয়ন স্তোত্র"
+        ],
+        "as": [
+          "হৰিৱৰাসনম্",
+          "সবৰীমালা স্তোত্ৰ",
+          "অয়্যপ্পা",
+          "শয়ন স্তোত্ৰ"
+        ],
+        "ta": [
+          "ஹரிவராசனம்",
+          "சபரிமலை தோத்திரம்",
+          "ஐயப்பன்",
+          "தாலாட்டு"
+        ],
+        "te": [
+          "హరివరాసనం",
+          "శబరిమల స్తోత్రం",
+          "అయ్యప్ప",
+          "పవళింపు సేవ"
+        ],
+        "kn": [
+          "ಹರಿವರಾಸನಂ",
+          "ಶಬರಿಮಲೆ ಸ್ತೋತ್ರ",
+          "ಅಯ್ಯಪ್ಪ",
+          "ಜೋಗುಳ"
+        ],
+        "ml": [
+          "ഹരിവരാസനം",
+          "ശബരിമല സ്തോത്രം",
+          "അയ്യപ്പൻ",
+          "ഉറക്കുപാട്ട്"
+        ],
+        "or": [
+          "ହରିବରାସନମ୍",
+          "ସବରୀମାଳା ସ୍ତୋତ୍ର",
+          "ଅୟ୍ୟପ୍ପା",
+          "ଶୟନ ସ୍ତୋତ୍ର"
+        ],
+        "ne": [
+          "हरिवरासनम्",
+          "सबरीमाला स्तोत्र",
+          "अय्यप्पा",
+          "शयन स्तोत्र"
+        ],
+        "fr": [
           "harivarasanam",
           "harivarasanam vishwamohanam",
-          "sabarimala lullaby",
-          "swamiye sharanam ayyappa",
-          "om swamiye"
+          "berceuse sabarimala",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "de": [
+          "harivarasanam",
+          "harivarasanam vishwamohanam",
+          "sabarimala schlaflied",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "es": [
+          "harivarasanam",
+          "harivarasanam vishwamohanam",
+          "arrullo sabarimala",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "pt": [
+          "harivarasanam",
+          "harivarasanam vishwamohanam",
+          "acalanto sabarimala",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "id": [
+          "harivarasanam",
+          "harivarasanam vishwamohanam",
+          "nina bobo sabarimala",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "th": [
+          "หริวราสนัม",
+          "บทสวดศบรีมาลา",
+          "พระอัยยัปปา",
+          "เพลงกล่อมบรรทม"
         ]
       },
       "audio": "harivarasanam.mp3"

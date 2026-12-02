@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "महाकालेश्वर मंत्र",
-    "en": "Mahakaleshwar Mantra"
+    "en": "Mahakaleshwar Mantra",
+    "sa": "महाकालेश्वरमन्त्रः",
+    "pa": "ਮਹਾਕਾਲੇਸ਼ਵਰ ਮੰਤਰ",
+    "gu": "મહાકાલેશ્વર મંત્ર",
+    "mr": "महाकालेश्वर मंत्र",
+    "bn": "মহাকালেশ্বর মন্ত্র",
+    "as": "মহাকালেশ্বৰ মন্ত্ৰ",
+    "ta": "மஹாகாலேஸ்வரர் மந்திரம்",
+    "te": "మహాకాళేశ్వర మంత్రం",
+    "kn": "ಮಹಾಕಾಳೇಶ್ವರ ಮಂತ್ರ",
+    "ml": "മഹാകാലേശ്വര മന്ത്രം",
+    "or": "ମହାକାଳେଶ୍ୱର ମନ୍ତ୍ର",
+    "ne": "महाकालेश्वर मन्त्र",
+    "fr": "Mantra de Mahakaleshwar",
+    "de": "Mahakaleshwar-Mantra",
+    "es": "Mantra de Mahakaleshwar",
+    "pt": "Mantra de Mahakaleshwar",
+    "id": "Mantra Mahakaleshwar",
+    "th": "มนต์พระมหากาเลศวร"
   },
   "mantras": [
     {
       "id": "mahakaleshwar_mantra",
       "title": {
         "hi": "महाकालेश्वर मंत्र",
-        "en": "Mahakaleshwar Mantra"
+        "en": "Mahakaleshwar Mantra",
+        "sa": "महाकालेश्वरमन्त्रः",
+        "pa": "ਮਹਾਕਾਲੇਸ਼ਵਰ ਮੰਤਰ",
+        "gu": "મહાકાલેશ્વર મંત્ર",
+        "mr": "महाकालेश्वर मंत्र",
+        "bn": "মহাকালেশ্বর মন্ত্র",
+        "as": "মহাকালেশ্বৰ মন্ত্ৰ",
+        "ta": "மஹாகாலேஸ்வரர் மந்திரம்",
+        "te": "మహాకాళేశ్వర మంత్రం",
+        "kn": "ಮಹಾಕಾಳೇಶ್ವರ ಮಂತ್ರ",
+        "ml": "മഹാകാലേശ്വര മന്ത്രം",
+        "or": "ମହାକାଳେଶ୍ୱର ମନ୍ତ୍ର",
+        "ne": "महाकालेश्वर मन्त्र",
+        "fr": "Mantra de Mahakaleshwar",
+        "de": "Mahakaleshwar-Mantra",
+        "es": "Mantra de Mahakaleshwar",
+        "pt": "Mantra de Mahakaleshwar",
+        "id": "Mantra Mahakaleshwar",
+        "th": "มนต์พระมหากาเลศวร"
       },
       "mantra": {
         "hi": "ॐ महाकालेश्वराय नमः ॥",
-        "en": "Om Mahakaleshwaraya Namah."
+        "en": "Om Mahakaleshwaraya Namah.",
+        "sa": "ॐ महाकालेश्वराय नमः ॥",
+        "pa": "ॐ ਮਹਾਕਾਲੇਸ਼੍ਵਰਾਯ ਨਮਹ ॥",
+        "gu": "ૐ મહાકાલેશ્વરાય નમઃ ॥",
+        "mr": "ॐ महाकालेश्वराय नमः ॥",
+        "bn": "ॐ মহাকালেশ্বরায নমঃ ॥",
+        "as": "ॐ মহাকালেশ্ৱৰায নমঃ ॥",
+        "ta": "ஓம் மஹாகாலேஶ்வராய நமஃ ..",
+        "te": "ఓం మహాకాలేశ్వరాయ నమః ॥",
+        "kn": "ಓಂ ಮಹಾಕಾಲೇಶ್ವರಾಯ ನಮಃ ॥",
+        "ml": "ഓം മഹാകാലേശ്വരായ നമഃ ॥",
+        "or": "ଓଁ ମହାକାଲେଶ୍ବରାଯ ନମଃ ॥",
+        "ne": "ॐ महाकालेश्वराय नमः ॥",
+        "fr": "Om Mahakaleshwaraya Namah.",
+        "de": "Om Mahakaleshwaraya Namah.",
+        "es": "Om Mahakaleshwaraya Namah.",
+        "pt": "Om Mahakaleshwaraya Namah.",
+        "id": "Om Mahakaleshwaraya Namah.",
+        "th": "Om Mahakaleshwaraya Namah."
       },
       "description": {
         "hi": "ॐ महाकालेश्वराय नमः भगवान शिव के महाकालेश्वर स्वरूप को समर्पित पवित्र नाम-जप मंत्र है। उज्जैन का श्री महाकालेश्वर ज्योतिर्लिंग भगवान शिव के बारह ज्योतिर्लिंगों में प्रतिष्ठित है और महाकाल की उपासना से गहराई से जुड़ा है। इस मंत्र का जप शिव भक्ति, आंतरिक साहस, आध्यात्मिक साधना और महाकाल स्मरण के लिए किया जाता है।",
-        "en": "Om Mahakaleshwaraya Namah is a sacred devotional name-mantra dedicated to Lord Shiva as Mahakaleshwara. Shri Mahakaleshwar Jyotirlinga in Ujjain is one of the twelve revered Jyotirlingas and is deeply associated with the worship of Mahakala. The mantra is chanted in devotion, remembrance, spiritual practice, and prayer for inner strength."
+        "en": "Om Mahakaleshwaraya Namah is a sacred devotional name-mantra dedicated to Lord Shiva as Mahakaleshwara. Shri Mahakaleshwar Jyotirlinga in Ujjain is one of the twelve revered Jyotirlingas and is deeply associated with the worship of Mahakala. The mantra is chanted in devotion, remembrance, spiritual practice, and prayer for inner strength.",
+        "sa": "ॐ महाकालेश्वराय नमः इति भगवतः शिवस्य महाकालेश्वरस्वरूपाय समर्पितः पवित्रः नामजपमन्त्रः अस्ति। उज्जयिन्याः श्रीमहाकालेश्वरज्योतिर्लिङ्गं द्वादशज्योतिर्लिङ्गेषु प्रतिष्ठितं महाकालोपासनायाश्च गभीरं सम्बन्धं धारयति। अस्य मन्त्रस्य जपः शिवभक्तौ आन्तरिकसाहसाय आध्यात्मिकसाधनायै महाकालस्मरणाय च क्रियते।",
+        "pa": "ॐ ਮਹਾਕਾਲੇਸ਼ਵਰਾਯ ਨਮਃ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਮਹਾਕਾਲੇਸ਼ਵਰ ਸਰੂਪ ਨੂੰ ਸਮਰਪਿਤ ਪਵਿੱਤਰ ਨਾਮ-ਜਾਪ ਮੰਤਰ ਹੈ। ਉਜੈਨ ਦਾ ਸ੍ਰੀ ਮਹਾਕਾਲੇਸ਼ਵਰ ਜੋਤਿਰਲਿੰਗ ਬਾਰਾਂ ਜੋਤਿਰਲਿੰਗਾਂ ਵਿੱਚ ਪ੍ਰਤਿਸ਼ਠਿਤ ਹੈ ਅਤੇ ਮਹਾਕਾਲ ਦੀ ਉਪਾਸਨਾ ਨਾਲ ਗਹਿਰਾਈ ਨਾਲ ਜੁੜਿਆ ਹੋਇਆ ਹੈ। ਇਸ ਮੰਤਰ ਦਾ ਜਾਪ ਸ਼ਿਵ ਭਗਤੀ, ਆਤਮ-ਬਲ, ਅਧਿਆਤਮਿਕ ਸਾਧਨਾ ਅਤੇ ਮਹਾਕਾਲ ਦੇ ਸਿਮਰਨ ਲਈ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ૐ મહાકાલેશ્વરાય નમઃ ભગવાન શિવના મહાકાલેશ્વર સ્વરૂપને સમર્પિત પવિત્ર નામ-જાપ મંત્ર છે. ઉજ્જૈનનું શ્રી મહાકાલેશ્વર જ્યોતિર્લિંગ બાર જ્યોતિર્લિંગોમાં પ્રતિષ્ઠિત છે અને મહાકાળની ઉપાસના સાથે ઊંડાણથી જોડાયેલું છે. આ મંત્રનો જાપ શિવભક્તિ, આંતરિક સાહસ, આધ્યાત્મિક સાધના અને મહાકાળ સ્મરણ માટે કરવામાં આવે છે.",
+        "mr": "ॐ महाकालेश्वराय नमः हा भगवान शिवाच्या महाकालेश्वर स्वरूपाला समर्पित पवित्र नामजप मंत्र आहे. उज्जैनचे श्री महाकालेश्वर ज्योतिर्लिंग बारा ज्योतिर्लिंगांपैकी एक प्रतिष्ठित स्थान असून महाकालाच्या उपासनेशी घट्ट जोडलेले आहे. या मंत्राचा जप शिवभक्ती, आंतरिक धैर्य, आध्यात्मिक साधना आणि महाकाल स्मरणासाठी केला जातो.",
+        "bn": "ওম্ মহাকালেশ্বরায় নমঃ ভগবান শিবের মহাকালেশ্বর রূপে উৎসর্গীকৃত পবিত্র নাম-জপ মন্ত্র। উজ্জয়িনীর শ্রী মহাকালেশ্বর জ্যোতির্লিঙ্গ দ্বাদশ জ্যোতির্লিঙ্গের অন্যতম এবং মহাকাল উপাসনার সঙ্গে গভীরভাবে যুক্ত। শিবভক্তি, অন্তরের শক্তি ও আধ্যাত্মিক সাধনার জন্য এই মন্ত্র জপ করা হয়।",
+        "as": "ওঁ মহাকালেশ্বৰায় নমঃ ভগৱান শিৱৰ মহাকালেশ্বৰ স্বৰূপত উৎসৰ্গিত পৱিত্ৰ নাম-জপ মন্ত্ৰ। উজ্জয়িনীৰ শ্ৰী মহাকালেশ্বৰ জ্যোতিৰ্লিঙ্গ বাৰটা জ্যোতিৰ্লিঙ্গৰ অন্যতম আৰু মহাকাল উপাসনাৰ সৈতে গভীৰভাৱে জড়িত। শিৱভক্তি, অন্তৰৰ শক্তি আৰু আধ্যাত্মিক সাধনাৰ বাবে এই মন্ত্ৰ জপ কৰা হয়।",
+        "ta": "ஓம் மஹாகாலேஸ்வராய நமஹ என்பது மஹாகாலேஸ்வர வடிவமான சிவபெருமானுக்கு அர்ப்பணிக்கப்பட்ட புனித நாம மந்திரமாகும். உஜ்ஜைனில் உள்ள ஸ்ரீ மஹாகாலேஸ்வரர் ஜோதிர்லிங்கம் பன்னிரு ஜோதிர்லிங்கங்களில் ஒன்றாகும். பக்தி, மனவலிமை மற்றும் ஆன்மீக சாதனைக்காக இது ஜபிக்கப்படுகிறது.",
+        "te": "ఓం మహాకాళేశ్వరాయ నమః అనేది మహాకాళేశ్వర రూపంలోని శివునికి అంకితమైన పవిత్ర నామ మంత్రం. ఉజ్జయినిలోని శ్రీ మహాకాళేశ్వర జ్యోతిర్లింగం ద్వాదశ జ్యోతిర్లింగాలలో ఒకటి మరియు మహాకాల ఆరాధనతో లోతుగా ముడిపడి ఉంది. భక్తి, అంతరంగిక బలం మరియు ఆధ్యాత్మిక సాధన కోసం ఈ మంత్రాన్ని జపిస్తారు.",
+        "kn": "ಓಂ ಮಹಾಕಾಳೇಶ್ವರಾಯ ನಮಃ ಎಂಬುದು ಮಹಾಕಾಳೇಶ್ವರ ರೂಪದ ಶಿವನಿಗೆ ಸಮರ್ಪಿತವಾದ ಪವಿತ್ರ ನಾಮಮಂತ್ರವಾಗಿದೆ. ಉಜ್ಜಯಿನಿಯ ಶ್ರೀ ಮಹಾಕಾಳೇಶ್ವರ ಜ್ಯೋತಿರ್ಲಿಂಗವು ದ್ವಾದಶ ಜ್ಯೋತಿರ್ಲಿಂಗಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ. ಭಕ್ತಿ, ಆಂತರಿಕ ಶಕ್ತಿ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಸಾಧನೆಗಾಗಿ ಇದನ್ನು ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ഓം മഹാകാലേശ്വരായ നമഃ എന്നത് മഹാകാലേശ്വര രൂപത്തിലുള്ള ശിവന് സമർപ്പിച്ചിട്ടുള്ള പുണ്യ നാമമന്ത്രമാണ്. ഉജ്ജയിനിലെ ശ്രീ മഹാകാലേശ്വര ജ്യോതിർലിംഗം പന്ത്രണ്ട് ജ്യോതിർലിംഗങ്ങളിൽ ഒന്നാണ്. ഭക്തി, ആത്മശക്തി, ആത്മീയ സാധന എന്നിവയ്ക്കായി ഈ മന്ത്രം ജപിക്കുന്നു.",
+        "or": "ଓଁ ମହାକାଳେଶ୍ୱରାୟ ନମଃ ଭଗବାନ ଶିବଙ୍କ ମହାକାଳେଶ୍ୱର ସ୍ୱରୂପଙ୍କୁ ସମର୍ପିତ ପବିତ୍ର ନାମ-ଜପ ମନ୍ତ୍ର। ଉଜ୍ଜୟିନୀର ଶ୍ରୀ ମହାକାଳେଶ୍ୱର ଜ୍ୟୋତିର୍ଲିଙ୍ଗ ଦ୍ୱାଦଶ ଜ୍ୟୋତିର୍ଲିଙ୍ଗଙ୍କ ମଧ୍ୟରେ ପ୍ରତିଷ୍ଠିତ। ଶିବଭକ୍ତି, ଆନ୍ତରିକ ସାହସ ଓ ଆଧ୍ୟାତ୍ମିକ ସାଧନା ପାଇଁ ଏହା ଜପ କରାଯାଏ।",
+        "ne": "ॐ महाकालेश्वराय नमः भगवान् शिवको महाकालेश्वर स्वरूपमा समर्पित पवित्र नाम-जप मन्त्र हो। उज्जैनको श्री महाकालेश्वर ज्योतिर्लिङ्ग बाह्र ज्योतिर्लिङ्गमध्ये प्रतिष्ठित छ र महाकालको उपासनासँग गहिरो रूपमा जोडिएको छ। शिवभक्ति, आन्तरिक साहस, आध्यात्मिक साधना र महाकाल स्मरणका लागि यो मन्त्र जपिन्छ।",
+        "fr": "Om Mahakaleshwaraya Namah est un mantra sacré dédié au Seigneur Shiva sous sa forme de Mahakaleshwara. Le Jyotirlinga de Shri Mahakaleshwar à Ujjain est l'un des douze Jyotirlingas vénérés, profondément lié au culte de Mahakala. Ce mantra est récité avec dévotion pour la force intérieure et la pratique spirituelle.",
+        "de": "Om Mahakaleshwaraya Namah ist ein heiliges Namensmantra für Shiva als Mahakaleshwara. Das Shri-Mahakaleshwar-Jyotirlinga in Ujjain zählt zu den zwölf verehrten Jyotirlingas und ist eng mit der Verehrung Mahakalas verbunden. Das Mantra wird voller Hingabe zur Stärkung der inneren Kraft gechantet.",
+        "es": "Om Mahakaleshwaraya Namah es un mantra devocional sagrado dedicado al Señor Shiva como Mahakaleshwara. El Jyotirlinga de Shri Mahakaleshwar en Ujjain es uno de los doce Jyotirlingas venerados y está profundamente ligado al culto a Mahakala. Se recita en devoción y oración por fuerza interior.",
+        "pt": "Om Mahakaleshwaraya Namah é um mantra devocional sagrado dedicado ao Senhor Shiva como Mahakaleshwara. O Jyotirlinga de Shri Mahakaleshwar em Ujjain é um dos doze Jyotirlingas reverenciados, ligado ao culto de Mahakala. É entoado em devoção, prática espiritual e prece por força interior.",
+        "id": "Om Mahakaleshwaraya Namah adalah mantra nama suci yang dipersembahkan kepada Dewa Siwa sebagai Mahakaleshwara. Shri Mahakaleshwar Jyotirlinga di Ujjain adalah salah satu dari dua belas Jyotirlinga suci yang erat kaitannya dengan pemujaan Mahakala. Mantra ini dilantunkan untuk bakti, praktik spiritual, dan kekuatan batin.",
+        "th": "โอม มหากาเลศวรายะ นะมะห์ เป็นมนต์อันศักดิ์สิทธิ์ที่อุทิศแด่พระศิวะในพระนามมหากาเลศวร พระศรีมหากาเลศวรชโยติรลึงค์แห่งเมืองอุชเชนเป็นหนึ่งในสิบสองชโยติรลึงค์อันเป็นที่เคารพยิ่ง นิยมสวดเพื่อความภักดี การปฏิบัติธรรม และพลังใจภายใน"
       },
       "meaning": {
         "hi": "उज्जैन के महाकालेश्वर स्वरूप भगवान शिव को नमन।",
-        "en": "Salutations to Lord Shiva as Mahakaleshwara, the revered form worshipped at Ujjain."
+        "en": "Salutations to Lord Shiva as Mahakaleshwara, the revered form worshipped at Ujjain.",
+        "sa": "उज्जयिनीस्थ-महाकालेश्वरस्वरूपाय भगवते शिवाय नमः।",
+        "pa": "ਉਜੈਨ ਦੇ ਮਹਾਕਾਲੇਸ਼ਵਰ ਸਰੂਪ ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਨਮਨ।",
+        "gu": "ઉજ્જૈનના મહાકાલેશ્વર સ્વરૂપ ભગવાન શિવને નમન.",
+        "mr": "उज्जैनच्या महाकालेश्वर स्वरूप भगवान शिवाला वंदन.",
+        "bn": "উজ্জয়িনীতে পূজিত মহাকালেশ্বর রূপী ভগবান শিবকে প্রণাম।",
+        "as": "উজ্জয়িনীৰ মহাকালেশ্বৰ স্বৰূপ ভগৱান শিৱক প্ৰণাম।",
+        "ta": "உஜ்ஜைனில் வழிபடப்படும் மஹாகாலேஸ்வர சிவபெருமானுக்கு வணக்கம்.",
+        "te": "ఉజ్జయినిలో పూజింపబడే మహాకాళేశ్వర శివునికి నమస్కారాలు.",
+        "kn": "ಉಜ್ಜಯಿನಿಯಲ್ಲಿ ಪೂಜಿಸಲ್ಪಡುವ ಮಹಾಕಾಳೇಶ್ವರ ರೂಪದ ಶಿವನಿಗೆ ನಮನಗಳು.",
+        "ml": "ഉജ്ജയിനിൽ ആരാധിക്കപ്പെടുന്ന മഹാകാലേശ്വര ശിവന് നമസ്കാരം.",
+        "or": "ଉଜ୍ଜୟିନୀର ମହାକାଳେଶ୍ୱର ସ୍ୱରୂପ ଭଗବାନ ଶିବଙ୍କୁ ନମସ୍କାର।",
+        "ne": "उज्जैनका महाकालेश्वर स्वरूप भगवान् शिवलाई नमन।",
+        "fr": "Salutations au Seigneur Shiva sous la forme de Mahakaleshwara, vénéré à Ujjain.",
+        "de": "Ehrerbietung an Shiva als Mahakaleshwara, der verehrten Gestalt in Ujjain.",
+        "es": "Saludos al Señor Shiva como Mahakaleshwara, la forma venerada en Ujjain.",
+        "pt": "Saudações ao Senhor Shiva como Mahakaleshwara, a forma reverenciada em Ujjain.",
+        "id": "Sembah sujud kepada Dewa Siwa sebagai Mahakaleshwara, wujud suci yang dipuja di Ujjain.",
+        "th": "ขอนอบน้อมแด่พระศิวะในพระนามมหากาเลศวร พระรูปอันศักดิ์สิทธิ์ที่บูชา ณ เมืองอุชเชน"
       },
       "keywords": {
         "hi": [
@@ -75,6 +165,150 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "महाकालेश्वरमन्त्रः",
+          "महाकालः",
+          "उज्जयिनी",
+          "ज्योतिर्लिङ्गम्",
+          "शिवमन्त्रः",
+          "महादेवः"
+        ],
+        "pa": [
+          "ਮਹਾਕਾਲੇਸ਼ਵਰ ਮੰਤਰ",
+          "ਮਹਾਕਾਲ",
+          "ਉਜੈਨ ਮਹਾਕਾਲ",
+          "ਜੋਤਿਰਲਿੰਗ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ"
+        ],
+        "gu": [
+          "મહાકાલેશ્વર મંત્ર",
+          "મહાકાળ",
+          "ઉજ્જૈન મહાકાળ",
+          "જ્યોતિર્લિંગ",
+          "શિવ મંત્ર",
+          "મહાદેવ"
+        ],
+        "mr": [
+          "महाकालेश्वर मंत्र",
+          "महाकाल",
+          "उज्जैन महाकाल",
+          "ज्योतिर्लिंग",
+          "शिव मंत्र",
+          "महादेव"
+        ],
+        "bn": [
+          "মহাকালেশ্বর মন্ত্র",
+          "মহাকাল",
+          "উজ্জয়িনী",
+          "জ্যোতির্লিঙ্গ",
+          "শিব মন্ত্র",
+          "মহাদেব"
+        ],
+        "as": [
+          "মহাকালেশ্বৰ মন্ত্ৰ",
+          "মহাকাল",
+          "উজ্জয়িনী",
+          "জ্যোতিৰ্লিঙ্গ",
+          "শিৱ মন্ত্ৰ",
+          "মহাদেৱ"
+        ],
+        "ta": [
+          "மஹாகாலேஸ்வரர் மந்திரம்",
+          "மஹாகாலர்",
+          "உஜ்ஜைன்",
+          "ஜோதிர்லிங்கம்",
+          "சிவ மந்திரம்",
+          "மகாதேவன்"
+        ],
+        "te": [
+          "మహాకాళేశ్వర మంత్రం",
+          "మహాకాల",
+          "ఉజ్జయిని",
+          "జ్యోతిర్లింగం",
+          "శివ మంత్రం",
+          "మహాదేవ"
+        ],
+        "kn": [
+          "ಮಹಾಕಾಳೇಶ್ವರ ಮಂತ್ರ",
+          "ಮಹಾಕಾಲ",
+          "ಉಜ್ಜಯಿನಿ",
+          "ಜ್ಯೋತಿರ್ಲಿಂಗ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಮಹಾದೇವ"
+        ],
+        "ml": [
+          "മഹാകാലേശ്വര മന്ത്രം",
+          "മഹാകാലൻ",
+          "ഉജ്ജയിൻ",
+          "ജ്യോതിർലിംഗം",
+          "ശിവ മന്ത്രം",
+          "മഹാദേവൻ"
+        ],
+        "or": [
+          "ମହାକାଳେଶ୍ୱର ମନ୍ତ୍ର",
+          "ମହାକାଳ",
+          "ଉଜ୍ଜୟିନୀ",
+          "ଜ୍ୟୋତିର୍ଲିଙ୍ଗ",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ମହାଦେବ"
+        ],
+        "ne": [
+          "महाकालेश्वर मन्त्र",
+          "महाकाल",
+          "उज्जैन महाकाल",
+          "ज्योतिर्लिङ्ग",
+          "शिव मन्त्र",
+          "महादेव"
+        ],
+        "fr": [
+          "mantra mahakaleshwar",
+          "mahakala",
+          "ujjain",
+          "jyotirlinga",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "de": [
+          "mahakaleshwar mantra",
+          "mahakala",
+          "ujjain",
+          "jyotirlinga",
+          "shiva mantra",
+          "mahadev"
+        ],
+        "es": [
+          "mantra mahakaleshwar",
+          "mahakala",
+          "ujjain",
+          "jyotirlinga",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "pt": [
+          "mantra mahakaleshwar",
+          "mahakala",
+          "ujjain",
+          "jyotirlinga",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "id": [
+          "mantra mahakaleshwar",
+          "mahakala",
+          "ujjain",
+          "jyotirlinga",
+          "mantra siwa",
+          "mahadewa"
+        ],
+        "th": [
+          "มนต์พระมหากาเลศวร",
+          "มหากาล",
+          "อุชเชน",
+          "ชโยติรลึงค์",
+          "มนต์พระศิวะ",
+          "มหาเทพ"
         ]
       },
       "audio": "mahakaleshwar_mantra.mp3"

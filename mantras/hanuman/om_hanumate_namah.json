@@ -4,26 +4,116 @@
   "category": "hanuman",
   "title": {
     "hi": "ॐ हनुमते नमः",
-    "en": "Om Hanumate Namah"
+    "en": "Om Hanumate Namah",
+    "sa": "ॐ हनुमते नमः",
+    "pa": "ॐ ਹਨੁਮਤੇ ਨਮਹ",
+    "gu": "ૐ હનુમતે નમઃ",
+    "mr": "ॐ हनुमते नमः",
+    "bn": "ওম হনুমতে নমঃ",
+    "as": "ওম হনুমতে নমঃ",
+    "ta": "ஓம் ஹனுமதே நமஃ",
+    "te": "ఓం హనుమతే నమః",
+    "kn": "ಓಂ ಹನುಮತೇ ನಮಃ",
+    "ml": "ഓം ഹനുമതേ നമഃ",
+    "or": "ଓଁ ହନୁମତେ ନମଃ",
+    "ne": "ॐ हनुमते नमः",
+    "fr": "Om Hanumate Namah",
+    "de": "Om Hanumate Namah",
+    "es": "Om Hanumate Namah",
+    "pt": "Om Hanumate Namah",
+    "id": "Om Hanumate Namah",
+    "th": "โอม หะนุมะเต นะมะห์ (Om Hanumate Namah)"
   },
   "mantras": [
     {
       "id": "om_hanumate_namah",
       "title": {
         "hi": "ॐ हनुमते नमः",
-        "en": "Om Hanumate Namah"
+        "en": "Om Hanumate Namah",
+        "sa": "ॐ हनुमते नमः",
+        "pa": "ॐ ਹਨੁਮਤੇ ਨਮਹ",
+        "gu": "ૐ હનુમતે નમઃ",
+        "mr": "ॐ हनुमते नमः",
+        "bn": "ওম হনুমতে নমঃ",
+        "as": "ওম হনুমতে নমঃ",
+        "ta": "ஓம் ஹனுமதே நமஃ",
+        "te": "ఓం హనుమతే నమః",
+        "kn": "ಓಂ ಹನುಮತೇ ನಮಃ",
+        "ml": "ഓം ഹനുമതേ നമഃ",
+        "or": "ଓଁ ହନୁମତେ ନମଃ",
+        "ne": "ॐ हनुमते नमः",
+        "fr": "Om Hanumate Namah",
+        "de": "Om Hanumate Namah",
+        "es": "Om Hanumate Namah",
+        "pt": "Om Hanumate Namah",
+        "id": "Om Hanumate Namah",
+        "th": "โอม หะนุมะเต นะมะห์ (Om Hanumate Namah)"
       },
       "mantra": {
         "hi": "ॐ हनुमते नमः ॥",
-        "en": "Om Hanumate Namah."
+        "en": "Om Hanumate Namah.",
+        "sa": "ॐ हनुमते नमः ॥",
+        "pa": "ॐ ਹਨੁਮਤੇ ਨਮਹ ॥",
+        "gu": "ૐ હનુમતે નમઃ ॥",
+        "mr": "ॐ हनुमते नमः ॥",
+        "bn": "ॐ হনুমতে নমঃ ॥",
+        "as": "ॐ হনুমতে নমঃ ॥",
+        "ta": "ஓம் ஹநுமதே நமஃ ..",
+        "te": "ఓం హనుమతే నమః ॥",
+        "kn": "ಓಂ ಹನುಮತೇ ನಮಃ ॥",
+        "ml": "ഓം ഹനുമതേ നമഃ ॥",
+        "or": "ଓଁ ହନୁମତେ ନମଃ ॥",
+        "ne": "ॐ हनुमते नमः ॥",
+        "fr": "Om Hanumate Namah.",
+        "de": "Om Hanumate Namah.",
+        "es": "Om Hanumate Namah.",
+        "pt": "Om Hanumate Namah.",
+        "id": "Om Hanumate Namah.",
+        "th": "Om Hanumate Namah."
       },
       "description": {
         "hi": "हनुमान जी के नाम का संक्षिप्त और व्यापक रूप से प्रचलित जप।",
-        "en": "A devotional chant associated with Om Hanumate Namah, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "en": "A devotional chant associated with Om Hanumate Namah, traditionally used for remembrance, reflection, and focused spiritual practice.",
+        "sa": "स्मरण-चिन्तन-एकाग्रसाधनायां प्रयुक्तः श्रीहनुमतः भक्तिमन्त्रः।",
+        "pa": "ਸਿਮਰਨ, ਚਿੰਤਨ ਅਤੇ ਇਕਾਗਰ ਅਧਿਆਤਮਿਕ ਸਾਧਨਾ ਲਈ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਭਗਵਾਨ ਹਨੂੰਮਾਨ ਦਾ ਸੰਖੇਪ ਅਤੇ ਪ੍ਰਚਲਿਤ ਜਪ।",
+        "gu": "સ્મરણ, ચિંતન અને એકાગ્ર આધ્યાત્મિક સાધના માટે વપરાતો ભગવાન હનુમાનનો સરળ અને પ્રચલિત જપ.",
+        "mr": "स्मरण, चिंतन आणि एकाग्र आध्यात्मिक साधनेसाठी वापरला जाणारा भगवान हनुमानांचा संक्षिप्त आणि प्रचलित जप.",
+        "bn": "স্মরণ, মনন এবং একাগ্র আধ্যাত্মিক সাধনার জন্য প্রচলিত ভগবান হনুমানের ভক্তিমূলক জপ।",
+        "as": "স্মৰণ, চিন্তন আৰু একাগ্ৰ আধ্যাত্মিক সাধনাৰ বাবে প্ৰচলিত ভগৱান হনুমানৰ চমু জপ।",
+        "ta": "நினைவுகூரல், சிந்தனை மற்றும் ஒருமுகப்படுத்தப்பட்ட ஆன்மீக சாதனைக்காகப் பாராயணம் செய்யப்படும் பகவான் ஹனுமானின் பக்தி மந்திரம்.",
+        "te": "స్మరణ, చింతన మరియు ఏకాగ్ర ఆధ్యాత్మిక సాధన కోసం ఉపయోగించే భగవాన్ హనుమంతుని భక్తి జపం.",
+        "kn": "ಸ್ಮರಣೆ, ಚಿಂತನೆ ಮತ್ತು ಏಕಾಗ್ರ ಆಧ್ಯಾತ್ಮಿಕ ಸಾಧನೆಗಾಗಿ ಬಳಸಲಾಗುವ ಭಗವಾನ್ ಹನುಮಂತನ ಭಕ್ತಿ ಜಪ.",
+        "ml": "സ്മരണയ്ക്കും ചിന്തയ്ക്കും ഏകാഗ്രമായ ആത്മീയ സാധനയ്ക്കുമായി പരമ്പരാഗതമായി ഉപയോഗിക്കുന്ന ഭഗവാൻ ഹനുമാന്റെ ഭക്തിജപം.",
+        "or": "ସ୍ମରଣ, ଚିନ୍ତନ ଏବଂ ଏକାଗ୍ର ଆଧ୍ୟାତ୍ମିକ ସାଧନା ପାଇଁ ପ୍ରଚଳିତ ଭଗବାନ ହନୁମାନଙ୍କ ସଂକ୍ଷିପ୍ତ ଜପ।",
+        "ne": "स्मरण, चिन्तन र एकाग्र आध्यात्मिक साधनाका लागि प्रयोग गरिने हनुमान्‌जीको संक्षिप्त जप।",
+        "fr": "Un chant dévotionnel associé à Om Hanumate Namah, traditionnellement utilisé pour le souvenir, la réflexion et la pratique spirituelle concentrée.",
+        "de": "Ein Andachtsgesang zu Om Hanumate Namah, der traditionell für Erinnerung, Besinnung und konzentrierte spirituelle Praxis genutzt wird.",
+        "es": "Un canto devocional asociado con Om Hanumate Namah, utilizado tradicionalmente para el recuerdo, la reflexión y la práctica espiritual concentrada.",
+        "pt": "Um canto devocional associado a Om Hanumate Namah, tradicionalmente usado para lembrança, reflexão e prática espiritual focada.",
+        "id": "Nyanyian devosi yang berkaitan dengan Om Hanumate Namah, yang secara tradisional digunakan untuk pengingatan, perenungan, dan latihan spiritual yang terfokus.",
+        "th": "บทสวดภักดีที่เกี่ยวข้องกับ โอม หะนุมะเต นะมะห์ ซึ่งนิยมใช้เพื่อการระลึกถึง การไตร่ตรอง และการปฏิบัติธรรมอย่างมีสมาธิ"
       },
       "meaning": {
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
+        "sa": "अयं जपः सम्बद्धम् आराध्यम् आध्यात्मिकपरम्परां वा प्रति श्रद्धां स्मरणं दिव्यप्रेरणायाः भावं च प्रकाशयति।",
+        "pa": "ਇਹ ਜਪ ਸਬੰਧਤ ਇਸ਼ਟ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਨਾ ਦੀ ਭਾਵਨਾ ਨੂੰ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જપ સંબંધિત આરાધ્ય અથવા આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप संबंधित आराध्य दैवत किंवा आध्यात्मिक परंपरेबद्दल श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ সংশ্লিষ্ট আরাধ্য বা আধ্যাত্মিক পরম্পরার প্রতি শ্রদ্ধা, স্মরণ এবং আধ্যাত্মিক প্রেরণার ভাব প্রকাশ করে।",
+        "as": "এই জপে সংশ্লিষ্ট আৰাধ্য বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱ প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம் தொடர்புடைய இறைவன் அல்லது ஆன்மீக மரபின் மீதான பக்தி, நினைவுகூரல் மற்றும் ஆன்மீக உத்வேகத்தை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం సంబంధిత ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణ భావాన్ని వ్యక్తపరుస్తుంది.",
+        "kn": "ಈ ಜಪವು ಸಂಬಂಧಿತ ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಬಗ್ಗೆ ಭಕ್ತಿ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ബന്ധപ്പെട്ട ആരാധനാമൂർത്തിയോടോ ആത്മീയ പാരമ്പര്യത്തോടോ ഉള്ള ഭക്തി, സ്മരണ, ആത്മീയ പ്രചോദനം എന്നീ ഭാവങ്ങൾ പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ସମ୍ବନ୍ଧିତ ଆରାଧ୍ୟ କିମ୍ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବ ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप सम्बन्धित आराध्य वा आध्यात्मिक परम्पराप्रतिको श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime la révérence, le souvenir et l'intention dévotionnelle de chercher l'inspiration à travers la tradition spirituelle ou la divinité associée.",
+        "de": "Dieser Gesang drückt Ehrfurcht, Erinnerung und die innige Bitte um Inspiration durch die jeweilige spirituelle Tradition oder Gottheit aus.",
+        "es": "Este canto expresa reverencia, recuerdo y una intención devocional de buscar inspiración a través de la tradición espiritual o deidad asociada.",
+        "pt": "Este canto expressa reverência, lembrança e uma intenção devocional de buscar inspiração por meio da tradição espiritual ou divindade associada.",
+        "id": "Nyanyian suci ini mengungkapkan rasa hormat, pengingatan, dan niat tulus untuk memohon inspirasi melalui tradisi spiritual atau dewa terkait.",
+        "th": "บทสวดนี้แสดงถึงความเคารพ การระลึกถึง และความตั้งใจอันเปี่ยมศรัทธาในการแสวงหาแรงบันดาลใจผ่านสายธรรมหรือองค์เทพที่เกี่ยวข้อง"
       },
       "keywords": {
         "hi": [
@@ -52,6 +142,150 @@
           "hanumana",
           "hanmant",
           "hanumant"
+        ],
+        "sa": [
+          "ॐ हनुमते नमः",
+          "हनुमान्",
+          "मन्त्रः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः"
+        ],
+        "pa": [
+          "ॐ ਹਨੁਮਤੇ ਨਮਹ",
+          "ਹਨੂੰਮਾਨ",
+          "ਮੰਤਰ",
+          "ਜਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ"
+        ],
+        "gu": [
+          "ૐ હનુમતે નમઃ",
+          "હનુમાન",
+          "મંત્ર",
+          "જપ",
+          "ધ્યાન",
+          "ભક્તિ"
+        ],
+        "mr": [
+          "ॐ हनुमते नमः",
+          "हनुमान",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ती"
+        ],
+        "bn": [
+          "ওম হনুমতে নমঃ",
+          "হনুমান",
+          "মন্ত্র",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "as": [
+          "ওম হনুমতে নমঃ",
+          "হনুমান",
+          "মন্ত্ৰ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "ta": [
+          "ஓம் ஹனுமதே நமஃ",
+          "ஹனுமான்",
+          "மந்திரம்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி"
+        ],
+        "te": [
+          "ఓం హనుమతే నమః",
+          "హనుమంతుడు",
+          "మంత్రం",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి"
+        ],
+        "kn": [
+          "ಓಂ ಹನುಮತೇ ನಮಃ",
+          "ಹನುಮಾನ್",
+          "ಮಂತ್ರ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ"
+        ],
+        "ml": [
+          "ഓം ഹനുമതേ നമഃ",
+          "ഹനുമാൻ",
+          "മന്ത്രം",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി"
+        ],
+        "or": [
+          "ଓଁ ହନୁମତେ ନମଃ",
+          "ହନୁମାନ",
+          "ମନ୍ତ୍ର",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି"
+        ],
+        "ne": [
+          "ॐ हनुमते नमः",
+          "हनुमान्",
+          "मन्त्र",
+          "जप",
+          "ध्यान",
+          "भक्ति"
+        ],
+        "fr": [
+          "om hanumate namah",
+          "hanuman",
+          "mantra",
+          "japa",
+          "méditation",
+          "dévotion"
+        ],
+        "de": [
+          "om hanumate namah",
+          "hanuman",
+          "mantra",
+          "japa",
+          "meditation",
+          "hingabe"
+        ],
+        "es": [
+          "om hanumate namah",
+          "hanuman",
+          "mantra",
+          "japa",
+          "meditación",
+          "devoción"
+        ],
+        "pt": [
+          "om hanumate namah",
+          "hanuman",
+          "mantra",
+          "japa",
+          "meditação",
+          "devoção"
+        ],
+        "id": [
+          "om hanumate namah",
+          "hanuman",
+          "mantra",
+          "japa",
+          "meditasi",
+          "bakti"
+        ],
+        "th": [
+          "โอม หะนุมะเต นะมะห์",
+          "หนุมาน",
+          "มนต์",
+          "ภาวนา",
+          "สมาธิ",
+          "ภักดี"
         ]
       },
       "audio": "om_hanumate_namah.mp3"

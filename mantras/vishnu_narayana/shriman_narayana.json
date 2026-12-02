@@ -4,26 +4,116 @@
   "category": "vishnu_narayana",
   "title": {
     "hi": "श्रीमन नारायण",
-    "en": "Shriman Narayana"
+    "en": "Shriman Narayana",
+    "sa": "श्रीमन्नारायणः",
+    "pa": "ਸ਼੍ਰੀਮਨ ਨਾਰਾਇਣ",
+    "gu": "શ્રીમન્ નારાયણ",
+    "mr": "श्रीमन नारायण",
+    "bn": "শ্রীমন্ নারায়ণ",
+    "as": "শ্ৰীমন্ নাৰায়ণ",
+    "ta": "ஸ்ரீமன் நாராயணன்",
+    "te": "శ్రీమన్నారాయణ",
+    "kn": "ಶ್ರೀಮನ್ ನಾರಾಯಣ",
+    "ml": "ശ്രീമൻ നാരായണ",
+    "or": "ଶ୍ରୀମନ୍ ନାରାୟଣ",
+    "ne": "श्रीमन् नारायण",
+    "fr": "Shriman Narayana",
+    "de": "Shriman Narayana",
+    "es": "Shriman Narayana",
+    "pt": "Shriman Narayana",
+    "id": "Shriman Narayana",
+    "th": "ศรีมัน นารายณะ"
   },
   "mantras": [
     {
       "id": "shriman_narayana",
       "title": {
         "hi": "श्रीमन नारायण",
-        "en": "Shriman Narayana"
+        "en": "Shriman Narayana",
+        "sa": "श्रीमन्नारायणः",
+        "pa": "ਸ਼੍ਰੀਮਨ ਨਾਰਾਇਣ",
+        "gu": "શ્રીમન્ નારાયણ",
+        "mr": "श्रीमन नारायण",
+        "bn": "শ্রীমন্ নারায়ণ",
+        "as": "শ্ৰীমন্ নাৰায়ণ",
+        "ta": "ஸ்ரீமன் நாராயணன்",
+        "te": "శ్రీమన్నారాయణ",
+        "kn": "ಶ್ರೀಮನ್ ನಾರಾಯಣ",
+        "ml": "ശ്രീമൻ നാരായണ",
+        "or": "ଶ୍ରୀମନ୍ ନାରାୟଣ",
+        "ne": "श्रीमन् नारायण",
+        "fr": "Shriman Narayana",
+        "de": "Shriman Narayana",
+        "es": "Shriman Narayana",
+        "pt": "Shriman Narayana",
+        "id": "Shriman Narayana",
+        "th": "ศรีมัน นารายณะ"
       },
       "mantra": {
         "hi": "श्रीमन नारायण नारायण नारायण। हरि हरि॥",
-        "en": "Śrīman Nārāyaṇa Nārāyaṇa Nārāyaṇa Hari Hari"
+        "en": "Śrīman Nārāyaṇa Nārāyaṇa Nārāyaṇa Hari Hari",
+        "sa": "श्रीमन नारायण नारायण नारायण। हरि हरि॥",
+        "pa": "ਸ਼੍ਰੀਮਨ ਨਾਰਾਯਣ ਨਾਰਾਯਣ ਨਾਰਾਯਣ। ਹਰਿ ਹਰਿ॥",
+        "gu": "શ્રીમન નારાયણ નારાયણ નારાયણ। હરિ હરિ॥",
+        "mr": "श्रीमन नारायण नारायण नारायण। हरि हरि॥",
+        "bn": "শ্রীমন নারাযণ নারাযণ নারাযণ। হরি হরি॥",
+        "as": "শ্ৰীমন নাৰাযণ নাৰাযণ নাৰাযণ। হৰি হৰি॥",
+        "ta": "ஶ்ரீமந நாராயண நாராயண நாராயண. ஹரி ஹரி..",
+        "te": "శ్రీమన నారాయణ నారాయణ నారాయణ। హరి హరి॥",
+        "kn": "ಶ್ರೀಮನ ನಾರಾಯಣ ನಾರಾಯಣ ನಾರಾಯಣ। ಹರಿ ಹರಿ॥",
+        "ml": "ശ്രീമന നാരായണ നാരായണ നാരായണ। ഹരി ഹരി॥",
+        "or": "ଶ୍ରୀମନ ନାରାଯଣ ନାରାଯଣ ନାରାଯଣ। ହରି ହରି॥",
+        "ne": "श्रीमन नारायण नारायण नारायण। हरि हरि॥",
+        "fr": "Śrīman Nārāyaṇa Nārāyaṇa Nārāyaṇa Hari Hari",
+        "de": "Śrīman Nārāyaṇa Nārāyaṇa Nārāyaṇa Hari Hari",
+        "es": "Śrīman Nārāyaṇa Nārāyaṇa Nārāyaṇa Hari Hari",
+        "pt": "Śrīman Nārāyaṇa Nārāyaṇa Nārāyaṇa Hari Hari",
+        "id": "Śrīman Nārāyaṇa Nārāyaṇa Nārāyaṇa Hari Hari",
+        "th": "Śrīman Nārāyaṇa Nārāyaṇa Nārāyaṇa Hari Hari"
       },
       "description": {
         "hi": "भगवान श्रीमन नारायण का मधुर नामस्मरण मंत्र। यह भक्ति, शांति एवं ईश्वर के प्रति प्रेम जागृत करने के लिए गाया एवं जपा जाता है।",
-        "en": "A devotional chant glorifying Lord Shriman Narayana, recited for devotion, inner peace, and divine remembrance."
+        "en": "A devotional chant glorifying Lord Shriman Narayana, recited for devotion, inner peace, and divine remembrance.",
+        "sa": "भगवतः श्रीमन्नारायणस्य मधुरः नामस्मरणमन्त्रः। अयं भक्तये शान्तये ईश्वरप्रेमजागरणाय च गीयते जप्यते च।",
+        "pa": "ਭਗਵਾਨ ਸ਼੍ਰੀਮਨ ਨਾਰਾਇਣ ਦਾ ਮਧੁਰ ਨਾਮ ਸਿਮਰਨ ਮੰਤਰ। ਇਹ ਭਗਤੀ, ਸ਼ਾਂਤੀ ਅਤੇ ਪ੍ਰਭੂ ਪ੍ਰਤੀ ਪ੍ਰੇਮ ਜਗਾਉਣ ਲਈ ਗਾਇਆ ਅਤੇ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ભગવાન શ્રીમન્ નારાયણનો મધુર નામસ્મરણ મંત્ર. તે ભક્તિ, શાંતિ અને ઈશ્વર પ્રત્યે પ્રેમ જાગૃત કરવા માટે ગવાય અને જપાય છે.",
+        "mr": "भगवान श्रीमन नारायणाचा मधुर नामस्मरण मंत्र. भक्ती, शांती आणि ईश्वराप्रती प्रेम जागृत करण्यासाठी हा गायला आणि जपला जातो.",
+        "bn": "ভগবান শ্রীমন্ নারায়ণের মধুর নামস্মরণ মন্ত্র। এটি ভক্তি, শান্তি ও ঈশ্বরের প্রতি প্রেম জাগ্রত করার জন্য গাওয়া ও জপ করা হয়।",
+        "as": "ভগৱান শ্ৰীমন্ নাৰায়ণৰ মধুৰ নামস্মৰণ মন্ত্ৰ। ই ভক্তি, শান্তি আৰু ঈশ্বৰৰ প্ৰতি প্ৰেম জাগ্ৰত কৰিবলৈ গোৱা আৰু জপ কৰা হয়।",
+        "ta": "பகவான் ஸ்ரீமன் நாராயணனின் மகிமையைப் போற்றும் பக்தி நாம கீர்த்தனம்; பக்தி, மன அமைதி மற்றும் இறைநினைவுக்காகப் பாடப்படுகிறது.",
+        "te": "శ్రీమన్నారాయణుని కీర్తించే మధుర నామస్మరణ మంత్రం; భక్తి, అంతర్గత శాంతి మరియు భగవద్భావం కోసం దీనిని జపిస్తారు మరియు పాడతారు.",
+        "kn": "ಭಗವಾನ್ ಶ್ರೀಮನ್ ನಾರಾಯಣನನ್ನು ಕೀರ್ತಿಸುವ ಮಧುರ ನಾಮಸ್ಮರಣ ಮಂತ್ರ; ಭಕ್ತಿ, ಆಂತರಿಕ ಶಾಂತಿ ಮತ್ತು ದೈವಿಕ ಸ್ಮರಣೆಗಾಗಿ ಇದನ್ನು ಹಾಡಲಾಗುತ್ತದೆ ಹಾಗೂ ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ഭഗവാൻ ശ്രീമൻ നാരായണനെ പ്രകീർത്തിക്കുന്ന ഭക്തിമന്ത്രം; ഭക്തിക്കും ആന്തരിക ശാന്തിക്കും ഈശ്വരസ്മരണയ്ക്കുമായി ഇത് ആലപിക്കുകയും ജപിക്കുകയും ചെയ്യുന്നു.",
+        "or": "ଭଗବାନ ଶ୍ରୀମନ୍ ନାରାୟଣଙ୍କର ମଧୁର ନାମସ୍ମରଣ ମନ୍ତ୍ର। ଭକ୍ତି, ଶାନ୍ତି ଏବଂ ଈଶ୍ୱରଙ୍କ ପ୍ରତି ପ୍ରେମ ଜାଗ୍ରତ କରିବା ପାଇଁ ଏହା ଗାନ ଓ ଜପ କରାଯାଏ।",
+        "ne": "भगवान् श्रीमन् नारायणको मधुर नामस्मरण मन्त्र। यो भक्ति, शान्ति र ईश्वरप्रतिको प्रेम जागृत गर्न गाइन्छ र जपिन्छ।",
+        "fr": "Un chant dévotionnel glorifiant le Seigneur Shriman Narayana, récité pour cultiver la dévotion, la paix intérieure et le souvenir du divin.",
+        "de": "Ein hingebungsvoller Gesang zur Verherrlichung von Gott Shriman Narayana, rezitiert für Hingabe, inneren Frieden und göttliche Andacht.",
+        "es": "Un canto devocional que glorifica al Señor Shriman Narayana, recitado para la devoción, la paz interior y el recuerdo divino.",
+        "pt": "Um canto devocional que glorifica o Senhor Shriman Narayana, recitado para devoção, paz interior e lembrança divina.",
+        "id": "Nyanyian dan mantra bakti yang memuliakan Dewa Shriman Narayana, dilafalkan untuk ketulusan bakti, kedamaian batin, dan ingatan suci.",
+        "th": "บทสวดสรรเสริญพระศรีมันนารายณะ สวดและขับขานเพื่อความศรัทธา ความสงบภายในใจ และการระลึกถึงพระผู้เป็นเจ้า"
       },
       "meaning": {
         "hi": "हे श्रीमन नारायण! मैं बार-बार आपका स्मरण एवं वंदन करता हूँ।",
-        "en": "O Shriman Narayana, I repeatedly remember and bow to You."
+        "en": "O Shriman Narayana, I repeatedly remember and bow to You.",
+        "sa": "हे श्रीमन्नारायण! त्वां पुनः पुनः स्मरामि वन्दे च।",
+        "pa": "ਹੇ ਸ਼੍ਰੀਮਨ ਨਾਰਾਇਣ! ਮੈਂ ਵਾਰ-ਵਾਰ ਤੁਹਾਡਾ ਸਿਮਰਨ ਅਤੇ ਵੰਦਨਾ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હે શ્રીમન્ નારાયણ! હું વારંવાર આપનું સ્મરણ અને વંદન કરું છું.",
+        "mr": "हे श्रीमन नारायण! मी वारंवार तुमचे स्मरण आणि वंदन करतो.",
+        "bn": "হে শ্রীমন্ নারায়ণ! আমি বারবার তোমার স্মরণ ও বন্দনা করি।",
+        "as": "হে শ্ৰীমন্ নাৰায়ণ! মই বাৰে বাৰে তোমাৰ স্মৰণ আৰু বন্দনা কৰোঁ।",
+        "ta": "ஓ ஸ்ரீமன் நாராயணா, நான் உங்களை மீண்டும் மீண்டும் நினைந்து வணங்குகிறேன்.",
+        "te": "ఓ శ్రీమన్నారాయణా! నేను మాటిమాటికీ నిన్ను స్మరిస్తూ నమస్కరిస్తున్నాను.",
+        "kn": "ಓ ಶ್ರೀಮನ್ ನಾರಾಯಣ! ನಾನು ಮತ್ತೆ ಮತ್ತೆ ನಿನ್ನನ್ನು ಸ್ಮರಿಸುತ್ತಾ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഹേ ശ്രീമൻ നാരായണാ! ഞാൻ വീണ്ടും വീണ്ടും അങ്ങയെ സ്മരിക്കുകയും നമിക്കുകയും ചെയ്യുന്നു.",
+        "or": "ହେ ଶ୍ରୀମନ୍ ନାରାୟଣ! ମୁଁ ବାରମ୍ବାର ଆପଣଙ୍କୁ ସ୍ମରଣ ଓ ବନ୍ଦନା କରୁଛି।",
+        "ne": "हे श्रीमन् नारायण! म बारम्बार हजुरको स्मरण र वन्दना गर्दछु।",
+        "fr": "Ô Shriman Narayana, je me souviens de Toi sans cesse et je m'incline devant Toi.",
+        "de": "O Shriman Narayana, ich gedenke Deiner immer wieder und verneige mich vor Dir.",
+        "es": "Oh Shriman Narayana, Te recuerdo una y otra vez y me inclino ante Ti.",
+        "pt": "Ó Shriman Narayana, eu me lembro de Ti repetidamente e me inclino diante de Ti.",
+        "id": "Wahai Shriman Narayana, aku senantiasa mengingat dan bersujud kepada-Mu.",
+        "th": "ข้าแต่พระศรีมันนารายณะ ข้าพเจ้าขอระลึกถึงและก้มกราบพระองค์อยู่เป็นนิจ"
       },
       "keywords": {
         "hi": [
@@ -36,6 +126,114 @@
           "narayana",
           "hari",
           "vishnu"
+        ],
+        "sa": [
+          "श्रीमन्नारायणः",
+          "नारायणः",
+          "हरिः",
+          "विष्णुः"
+        ],
+        "pa": [
+          "ਸ਼੍ਰੀਮਨ ਨਾਰਾਇਣ",
+          "ਨਾਰਾਇਣ",
+          "ਹਰੀ",
+          "ਵਿਸ਼ਨੂੰ"
+        ],
+        "gu": [
+          "શ્રીમન્ નારાયણ",
+          "નારાયણ",
+          "હરિ",
+          "વિષ્ણુ"
+        ],
+        "mr": [
+          "श्रीमन नारायण",
+          "नारायण",
+          "हरी",
+          "विष्णू"
+        ],
+        "bn": [
+          "শ্রীমন্ নারায়ণ",
+          "নারায়ণ",
+          "হরি",
+          "বিষ্ণু"
+        ],
+        "as": [
+          "শ্ৰীমন্ নাৰায়ণ",
+          "নাৰায়ণ",
+          "হৰি",
+          "বিষ্ণু"
+        ],
+        "ta": [
+          "ஸ்ரீமன் நாராயணன்",
+          "நாராயணன்",
+          "ஹரி",
+          "விஷ்ணு"
+        ],
+        "te": [
+          "శ్రీమన్నారాయణ",
+          "నారాయణుడు",
+          "హరి",
+          "విష్ణువు"
+        ],
+        "kn": [
+          "ಶ್ರೀಮನ್ ನಾರಾಯಣ",
+          "ನಾರಾಯಣ",
+          "ಹರಿ",
+          "ವಿಷ್ಣು"
+        ],
+        "ml": [
+          "ശ്രീമൻ നാരായണ",
+          "നാരായണൻ",
+          "ഹരി",
+          "വിഷ്ണു"
+        ],
+        "or": [
+          "ଶ୍ରୀମନ୍ ନାରାୟଣ",
+          "ନାରାୟଣ",
+          "ହରି",
+          "ବିଷ୍ଣୁ"
+        ],
+        "ne": [
+          "श्रीमन् नारायण",
+          "नारायण",
+          "हरि",
+          "विष्णु"
+        ],
+        "fr": [
+          "shriman narayana",
+          "narayana",
+          "hari",
+          "vishnou"
+        ],
+        "de": [
+          "shriman narayana",
+          "narayana",
+          "hari",
+          "vishnu"
+        ],
+        "es": [
+          "shriman narayana",
+          "narayana",
+          "hari",
+          "vishnu"
+        ],
+        "pt": [
+          "shriman narayana",
+          "narayana",
+          "hari",
+          "vishnu"
+        ],
+        "id": [
+          "shriman narayana",
+          "narayana",
+          "hari",
+          "wisnu"
+        ],
+        "th": [
+          "ศรีมัน นารายณะ",
+          "พระนารายณ์",
+          "พระหริ",
+          "พระวิษณุ"
         ]
       },
       "audio": ""

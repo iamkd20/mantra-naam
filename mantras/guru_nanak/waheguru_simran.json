@@ -4,26 +4,116 @@
   "category": "guru_nanak",
   "title": {
     "hi": "वाहेगुरु सिमरन",
-    "en": "Waheguru Simran"
+    "en": "Waheguru Simran",
+    "sa": "वाहेगुरु सिमरन",
+    "pa": "ਵਾਹਿਗੁਰੂ ਸਿਮਰਨ",
+    "gu": "વાહેગુરુ સિમરન",
+    "mr": "वाहेगुरु सिमरन",
+    "bn": "ওয়াহেগুরু সিমরণ",
+    "as": "ৱাহেগুৰু সিমৰণ",
+    "ta": "வாஹேகுரு சிம்ரன்",
+    "te": "వాహేగురు సిమ్రన్",
+    "kn": "ವಾಹೇಗುರು ಸಿಮ್ರನ್",
+    "ml": "വാഹേഗുരു സിമ്രൻ",
+    "or": "ୱାହେଗୁରୁ ସିମରନ",
+    "ne": "वाहेगुरु सिमरन",
+    "fr": "Waheguru Simran",
+    "de": "Waheguru Simran",
+    "es": "Waheguru Simran",
+    "pt": "Waheguru Simran",
+    "id": "Waheguru Simran",
+    "th": "วาเหคุรุ สิมรัน (Waheguru Simran)"
   },
   "mantras": [
     {
       "id": "waheguru_simran",
       "title": {
         "hi": "वाहेगुरु सिमरन",
-        "en": "Waheguru Simran"
+        "en": "Waheguru Simran",
+        "sa": "वाहेगुरु सिमरन",
+        "pa": "ਵਾਹਿਗੁਰੂ ਸਿਮਰਨ",
+        "gu": "વાહેગુરુ સિમરન",
+        "mr": "वाहेगुरु सिमरन",
+        "bn": "ওয়াহেগুরু সিমরণ",
+        "as": "ৱাহেগুৰু সিমৰণ",
+        "ta": "வாஹேகுரு சிம்ரன்",
+        "te": "వాహేగురు సిమ్రన్",
+        "kn": "ವಾಹೇಗುರು ಸಿಮ್ರನ್",
+        "ml": "വാഹേഗുരു സിമ്രൻ",
+        "or": "ୱାହେଗୁରୁ ସିମରନ",
+        "ne": "वाहेगुरु सिमरन",
+        "fr": "Waheguru Simran",
+        "de": "Waheguru Simran",
+        "es": "Waheguru Simran",
+        "pt": "Waheguru Simran",
+        "id": "Waheguru Simran",
+        "th": "วาเหคุรุ สิมรัน (Waheguru Simran)"
       },
       "mantra": {
         "hi": "वाहेगुरु॥",
-        "en": "Waheguru"
+        "en": "Waheguru",
+        "sa": "वाहेगुरु॥",
+        "pa": "ਵਾਹੇਗੁਰੁ॥",
+        "gu": "વાહેગુરુ॥",
+        "mr": "वाहेगुरु॥",
+        "bn": "বাহেগুরু॥",
+        "as": "ৱাহেগুৰু॥",
+        "ta": "வாஹேகுரு..",
+        "te": "వాహేగురు॥",
+        "kn": "ವಾಹೇಗುರು॥",
+        "ml": "വാഹേഗുരു॥",
+        "or": "ବାହେଗୁରୁ॥",
+        "ne": "वाहेगुरु॥",
+        "fr": "Waheguru",
+        "de": "Waheguru",
+        "es": "Waheguru",
+        "pt": "Waheguru",
+        "id": "Waheguru",
+        "th": "Waheguru"
       },
       "description": {
         "hi": "गुरुमत परंपरा में व्यापक नाम सिमरन।",
-        "en": "A widely practiced Naam Simran in the Sikh tradition."
+        "en": "A widely practiced Naam Simran in the Sikh tradition.",
+        "sa": "गुरुमतपरम्परायां व्यापकं नामस्मरणम्।",
+        "pa": "ਗੁਰਮਤਿ ਪਰੰਪਰਾ ਵਿੱਚ ਵਿਆਪਕ ਤੌਰ 'ਤੇ ਕੀਤਾ ਜਾਣ ਵਾਲਾ ਨਾਮ ਸਿਮਰਨ।",
+        "gu": "ગુરુમત પરંપરામાં વ્યાપકપણે પ્રચલિત નામ સિમરન.",
+        "mr": "गुरुमत परंपरेत मोठ्या प्रमाणावर केले जाणारे नाम सिमरन.",
+        "bn": "গুরুমত পরম্পরায় বহুল প্রচলিত নাম সিমরণ।",
+        "as": "গুৰুমত পৰম্পৰাত বহুলভাৱে প্ৰচলিত নাম সিমৰণ।",
+        "ta": "சீக்கிய குருமத் மரபில் பரவலாகப் பின்பற்றப்படும் நாம சிம்ரன்.",
+        "te": "సిక్కు గురుమత్ సంప్రదాయంలో విస్తృతంగా ఆచరించే నామ సిమ్రన్.",
+        "kn": "ಸಿಖ್ ಗುರುಮತ್ ಪರಂಪರೆಯಲ್ಲಿ ವ್ಯಾಪಕವಾಗಿ ಆಚರಿಸಲಾಗುವ ನಾಮ ಸಿಮ್ರನ್.",
+        "ml": "സിഖ് ഗുരുമത് പാരമ്പര്യത്തിൽ വ്യാപകമായി അനുഷ്ഠിക്കുന്ന നാമ സിമ്രൻ.",
+        "or": "ଗୁରୁମତ ପରମ୍ପରାରେ ବ୍ୟାପକ ଭାବେ ପ୍ରଚଳିତ ନାମ ସିମରନ।",
+        "ne": "गुरुमत परम्परामा व्यापक रूपमा गरिने नाम सिमरन।",
+        "fr": "Un Naam Simran largement pratiqué dans la tradition sikhe.",
+        "de": "Ein in der Sikh-Tradition weit verbreitetes Naam Simran.",
+        "es": "Un Naam Simran ampliamente practicado en la tradición sij.",
+        "pt": "Um Naam Simran amplamente praticado na tradição sikh.",
+        "id": "Naam Simran yang banyak diamalkan dalam tradisi Sikh.",
+        "th": "การภาวนานามสิมรันที่ปฏิบัติอย่างแพร่หลายในประเพณีซิกข์"
       },
       "meaning": {
         "hi": "अद्भुत है वह परमात्मा, जो अंधकार से प्रकाश की ओर ले जाता है।",
-        "en": "Wondrous is the Supreme Lord who dispels the darkness of ignorance and brings the light of truth."
+        "en": "Wondrous is the Supreme Lord who dispels the darkness of ignorance and brings the light of truth.",
+        "sa": "अद्भुतः स परमात्मा, यः अज्ञानन्धकारात् सत्यप्रकाशं प्रति नयति।",
+        "pa": "ਅਦਭੁਤ ਹੈ ਉਹ ਪਰਮਾਤਮਾ, ਜੋ ਅਗਿਆਨਤਾ ਦੇ ਹਨੇਰੇ ਨੂੰ ਦੂਰ ਕਰਕੇ ਸੱਚ ਦਾ ਪ੍ਰਕਾਸ਼ ਕਰਦਾ ਹੈ।",
+        "gu": "અદ્ભુત છે તે પરમાત્મા, જે અજ્ઞાનના અંધકારમાંથી સત્યના પ્રકાશ તરફ લઈ જાય છે.",
+        "mr": "अद्भुत आहे तो परमात्मा, जो अज्ञानाच्या अंधारातून सत्याच्या प्रकाशाकडे नेतो.",
+        "bn": "অদ্ভুত সেই পরমাত্মা, যিনি অজ্ঞানতার অন্ধকার দূর করে সত্যের আলোক দান করেন।",
+        "as": "অদ্ভুত সেই পৰমাত্মা, যিয়ে অজ্ঞানতাৰ আন্ধাৰৰ পৰা সত্যৰ পোহৰলৈ লৈ যায়।",
+        "ta": "அறியாமை எனும் இருளை நீக்கி சத்திய ஒளியை வழங்கும் பரம்பொருள் வியக்கத்தக்கவர்.",
+        "te": "అజ్ఞానపు అంధకారాన్ని తొలగించి సత్యపు వెలుగును ప్రసాదించే ఆ పరమాత్మ అద్భుతుడు.",
+        "kn": "ಅಜ್ಞಾನದ ಕತ್ತಲೆಯನ್ನು ಕಳೆದು ಸತ್ಯದ ಬೆಳಕನ್ನು ತರುವ ಆ ಪರಮಾತ್ಮನು ಅದ್ಭುತನು.",
+        "ml": "അജ്ഞാനത്തിന്റെ അന്ധകാരം നീക്കി സത്യത്തിന്റെ വെളിച്ചം നൽകുന്ന പരമാത്മാവ് വിസ്മയകരനാണ്.",
+        "or": "ଅଦ୍ଭୁତ ସେହି ପରମାତ୍ମା, ଯିଏ ଅଜ୍ଞାନର ଅନ୍ଧକାର ଦୂର କରି ସତ୍ୟର ଆଲୋକ ପ୍ରଦାନ କରନ୍ତି।",
+        "ne": "अद्भुत हुनुहुन्छ ती परमात्मा, जसले अज्ञानको अन्धकार हटाई सत्यको प्रकाश प्रदान गर्नुहुन्छ।",
+        "fr": "Merveilleux est le Seigneur Suprême qui dissipe les ténèbres de l'ignorance et apporte la lumière de la vérité.",
+        "de": "Wunderbar ist der Höchste Herr, der die Dunkelheit der Unwissenheit vertreibt und das Licht der Wahrheit bringt.",
+        "es": "Maravilloso es el Señor Supremo que disipa la oscuridad de la ignorancia y trae la luz de la verdad.",
+        "pt": "Maravilhoso é o Senhor Supremo que dissipa a escuridão da ignorância e traz a luz da verdade.",
+        "id": "Sungguh menakjubkan Tuhan Yang Maha Kuasa yang menghalau kegelapan ketidaktahuan dan membawa cahaya kebenaran.",
+        "th": "พระเจ้าผู้สูงสุดทรงอัศจรรย์ยิ่ง พระองค์ทรงขจัดความมืดมิดแห่งอวิชชาและนำมาซึ่งแสงสว่างแห่งสัจธรรม"
       },
       "keywords": {
         "hi": [
@@ -40,6 +130,112 @@
           "wahe guru",
           "waheguroo",
           "vaheguru"
+        ],
+        "sa": [
+          "वाहेगुरु",
+          "सिमरन",
+          "गुरुः"
+        ],
+        "pa": [
+          "ਵਾਹਿਗੁਰੂ",
+          "ਸਿਮਰਨ",
+          "ਵਾਹਿ ਗੁਰੂ",
+          "ਗੁਰੂ",
+          "ਸਿੱਖ"
+        ],
+        "gu": [
+          "વાહેગુરુ",
+          "સિમરન",
+          "વાહે ગુરુ",
+          "ગુરુ"
+        ],
+        "mr": [
+          "वाहेगुरु",
+          "सिमरन",
+          "वाहे गुरु",
+          "गुरु"
+        ],
+        "bn": [
+          "ওয়াহেগুরু",
+          "সিমরণ",
+          "ওয়াহে গুরু",
+          "গুরু"
+        ],
+        "as": [
+          "ৱাহেগুৰু",
+          "সিমৰণ",
+          "ৱাহে গুৰু",
+          "গুৰু"
+        ],
+        "ta": [
+          "வாஹேகுரு",
+          "சிம்ரன்",
+          "சீக்கியம்",
+          "குரு"
+        ],
+        "te": [
+          "వాహేగురు",
+          "సిమ్రన్",
+          "సిక్కు",
+          "గురు"
+        ],
+        "kn": [
+          "ವಾಹೇಗುರು",
+          "ಸಿಮ್ರನ್",
+          "ಸಿಖ್",
+          "ಗುರು"
+        ],
+        "ml": [
+          "വാഹേഗുരു",
+          "സിമ്രൻ",
+          "സിഖ്",
+          "ഗുരു"
+        ],
+        "or": [
+          "ୱାହେଗୁରୁ",
+          "ସିମରନ",
+          "ଗୁରୁ"
+        ],
+        "ne": [
+          "वाहेगुरु",
+          "सिमरन",
+          "गुरु"
+        ],
+        "fr": [
+          "waheguru",
+          "simran",
+          "sikh",
+          "gourou"
+        ],
+        "de": [
+          "waheguru",
+          "simran",
+          "sikh",
+          "guru"
+        ],
+        "es": [
+          "waheguru",
+          "simran",
+          "sij",
+          "gurú"
+        ],
+        "pt": [
+          "waheguru",
+          "simran",
+          "sikh",
+          "guru"
+        ],
+        "id": [
+          "waheguru",
+          "simran",
+          "sikh",
+          "guru"
+        ],
+        "th": [
+          "วาเหคุรุ",
+          "สิมรัน",
+          "ซิกข์",
+          "คุรุ"
         ]
       },
       "audio": ""

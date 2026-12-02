@@ -4,26 +4,116 @@
   "category": "devi",
   "title": {
     "hi": "कामाख्या मंत्र",
-    "en": "Kamakhya Mantra"
+    "en": "Kamakhya Mantra",
+    "sa": "कामाख्यामन्त्रः",
+    "pa": "ਕਾਮਾਖਿਆ ਮੰਤਰ",
+    "gu": "કામાખ્યા મંત્ર",
+    "mr": "कामाख्या मंत्र",
+    "bn": "কামাখ্যা মন্ত্র",
+    "as": "কামাখ্যা মন্ত্ৰ",
+    "ta": "காமாக்கியா மந்திரம்",
+    "te": "కామాఖ్యా మంత్రం",
+    "kn": "ಕಾಮಾಖ್ಯಾ ಮಂತ್ರ",
+    "ml": "കാമാഖ്യാ മന്ത്രം",
+    "or": "କାମାକ୍ଷ୍ୟା ମନ୍ତ୍ର",
+    "ne": "कामाख्या मन्त्र",
+    "fr": "Mantra de Kamakhya",
+    "de": "Kamakhya-Mantra",
+    "es": "Mantra de Kamakhya",
+    "pt": "Mantra de Kamakhya",
+    "id": "Mantra Kamakhya",
+    "th": "มนต์พระแม่กามาคยา"
   },
   "mantras": [
     {
       "id": "kamakhya_mantra",
       "title": {
         "hi": "कामाख्या मंत्र",
-        "en": "Kamakhya Mantra"
+        "en": "Kamakhya Mantra",
+        "sa": "कामाख्यामन्त्रः",
+        "pa": "ਕਾਮਾਖਿਆ ਮੰਤਰ",
+        "gu": "કામાખ્યા મંત્ર",
+        "mr": "कामाख्या मंत्र",
+        "bn": "কামাখ্যা মন্ত্র",
+        "as": "কামাখ্যা মন্ত্ৰ",
+        "ta": "காமாக்கியா மந்திரம்",
+        "te": "కామాఖ్యా మంత్రం",
+        "kn": "ಕಾಮಾಖ್ಯಾ ಮಂತ್ರ",
+        "ml": "കാമാഖ്യാ മന്ത്രം",
+        "or": "କାମାକ୍ଷ୍ୟା ମନ୍ତ୍ର",
+        "ne": "कामाख्या मन्त्र",
+        "fr": "Mantra de Kamakhya",
+        "de": "Kamakhya-Mantra",
+        "es": "Mantra de Kamakhya",
+        "pt": "Mantra de Kamakhya",
+        "id": "Mantra Kamakhya",
+        "th": "มนต์พระแม่กามาคยา"
       },
       "mantra": {
         "hi": "कामाख्ये कामसम्पन्ने कामेश्वरि हरिप्रिये। कामदेहि त्वमेवालि कामेश्वरि नमोऽस्तु ते॥",
-        "en": "Kamakhye Kama Sampanne Kameshwari Hari Priye Kama Dehi Tvamevali Kameshwari Namostute"
+        "en": "Kamakhye Kama Sampanne Kameshwari Hari Priye Kama Dehi Tvamevali Kameshwari Namostute",
+        "sa": "कामाख्ये कामसम्पन्ने कामेश्वरि हरिप्रिये। कामदेहि त्वमेवालि कामेश्वरि नमोऽस्तु ते॥",
+        "pa": "ਕਾਮਾਖ੍ਯੇ ਕਾਮਸਮ੍ਪਨ੍ਨੇ ਕਾਮੇਸ਼੍ਵਰਿ ਹਰਿਪ੍ਰਿਯੇ। ਕਾਮਦੇਹਿ ਤ੍ਵਮੇਵਾਲਿ ਕਾਮੇਸ਼੍ਵਰਿ ਨਮੋਸ੍ਤੁ ਤੇ॥",
+        "gu": "કામાખ્યે કામસમ્પન્ને કામેશ્વરિ હરિપ્રિયે। કામદેહિ ત્વમેવાલિ કામેશ્વરિ નમોઽસ્તુ તે॥",
+        "mr": "कामाख्ये कामसम्पन्ने कामेश्वरि हरिप्रिये। कामदेहि त्वमेवालि कामेश्वरि नमोऽस्तु ते॥",
+        "bn": "কামাখ্যে কামসম্পন্নে কামেশ্বরি হরিপ্রিযে। কামদেহি ত্বমেবালি কামেশ্বরি নমোস্তু তে॥",
+        "as": "কামাখ্যে কামসম্পন্নে কামেশ্ৱৰি হৰিপ্ৰিযে। কামদেহি ত্ৱমেৱালি কামেশ্ৱৰি নমোস্তু তে॥",
+        "ta": "காமாக்யே காமஸம்பந்நே காமேஶ்வரி ஹரிப்ரியே. காமதேஹி த்வமேவாலி காமேஶ்வரி நமோஸ்து தே..",
+        "te": "కామాఖ్యే కామసమ్పన్నే కామేశ్వరి హరిప్రియే। కామదేహి త్వమేవాలి కామేశ్వరి నమోఽస్తు తే॥",
+        "kn": "ಕಾಮಾಖ್ಯೇ ಕಾಮಸಮ್ಪನ್ನೇ ಕಾಮೇಶ್ವರಿ ಹರಿಪ್ರಿಯೇ। ಕಾಮದೇಹಿ ತ್ವಮೇವಾಲಿ ಕಾಮೇಶ್ವರಿ ನಮೋಽಸ್ತು ತೇ॥",
+        "ml": "കാമാഖ്യേ കാമസമ്പന്നേ കാമേശ്വരി ഹരിപ്രിയേ। കാമദേഹി ത്വമേവാലി കാമേശ്വരി നമോഽസ്തു തേ॥",
+        "or": "କାମାଖ୍ଯେ କାମସମ୍ପନ୍ନେ କାମେଶ୍ବରି ହରିପ୍ରିଯେ। କାମଦେହି ତ୍ବମେବାଲି କାମେଶ୍ବରି ନମୋଽସ୍ତୁ ତେ॥",
+        "ne": "कामाख्ये कामसम्पन्ने कामेश्वरि हरिप्रिये। कामदेहि त्वमेवालि कामेश्वरि नमोऽस्तु ते॥",
+        "fr": "Kamakhye Kama Sampanne Kameshwari Hari Priye Kama Dehi Tvamevali Kameshwari Namostute",
+        "de": "Kamakhye Kama Sampanne Kameshwari Hari Priye Kama Dehi Tvamevali Kameshwari Namostute",
+        "es": "Kamakhye Kama Sampanne Kameshwari Hari Priye Kama Dehi Tvamevali Kameshwari Namostute",
+        "pt": "Kamakhye Kama Sampanne Kameshwari Hari Priye Kama Dehi Tvamevali Kameshwari Namostute",
+        "id": "Kamakhye Kama Sampanne Kameshwari Hari Priye Kama Dehi Tvamevali Kameshwari Namostute",
+        "th": "Kamakhye Kama Sampanne Kameshwari Hari Priye Kama Dehi Tvamevali Kameshwari Namostute"
       },
       "description": {
         "hi": "माता कामाख्या की स्तुति।",
-        "en": "Praise of Mother Kamakhya."
+        "en": "Praise of Mother Kamakhya.",
+        "sa": "मातुः कामाख्यायाः स्तुतिः।",
+        "pa": "ਮਾਤਾ ਕਾਮਾਖਿਆ ਦੀ ਉਸਤਤ।",
+        "gu": "માતા કામાખ્યાની સ્તુતિ.",
+        "mr": "माता कामाख्याची स्तुती.",
+        "bn": "মাতা কামাখ্যার স্তুতি।",
+        "as": "মাতা কামাখ্যাৰ স্তুতি।",
+        "ta": "அன்னை காமாக்கியாவின் துதி.",
+        "te": "కామాఖ్యా మాత స్తుతి.",
+        "kn": "ಮಾತೆ ಕಾಮಾಖ್ಯೆಯ ಸ್ತುತಿ.",
+        "ml": "മാതാ കാമാഖ്യയുടെ സ്തുതി.",
+        "or": "ମାତା କାମାକ୍ଷ୍ୟାଙ୍କ ସ୍ତୁତି।",
+        "ne": "माता कामाख्याको स्तुति।",
+        "fr": "Louange à la Mère Kamakhya.",
+        "de": "Lobpreisung der Mutter Kamakhya.",
+        "es": "Alabanza a la Madre Kamakhya.",
+        "pt": "Louvor à Mãe Kamakhya.",
+        "id": "Pujaan kepada Dewi Kamakhya.",
+        "th": "บทสรรเสริญพระแม่กามาคยา"
       },
       "meaning": {
         "hi": "हे कामाख्या, कामेश्वरी, मैं आपको प्रणाम करता हूँ।",
-        "en": "O Kamakhya, Kameshwari, I bow to you."
+        "en": "O Kamakhya, Kameshwari, I bow to you.",
+        "sa": "हे कामाख्ये, कामेश्वरि, अहं त्वां प्रणमामि।",
+        "pa": "ਹੇ ਕਾਮਾਖਿਆ, ਕਾਮੇਸ਼ਵਰੀ, ਮੈਂ ਤੁਹਾਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હે કામાખ્યા, કામેશ્વરી, હું તમને પ્રણામ કરું છું.",
+        "mr": "हे कामाख्ये, कामेश्वरी, मी तुला नमस्कार करतो.",
+        "bn": "হে কামাখ্যা, কামেশ্বরী, আমি আপনাকে প্রণাম করি।",
+        "as": "হে কামাখ্যা, কামেশ্বৰী, মই তোমাক প্ৰণাম জনাইছোঁ।",
+        "ta": "காமாக்கியா, காமேஸ்வரி தாயே, உன்னை வணங்குகிறேன்.",
+        "te": "ఓ కామాఖ్యా, కామేశ్వరి, నీకు నమస్కరిస్తున్నాను.",
+        "kn": "ಹೇ ಕಾಮಾಖ್ಯಾ, ಕಾಮೇಶ್ವರಿ, ನಾನು ನಿನಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "അല്ലയോ കാമാഖ്യാ, കാമേശ്വരി, ഞാൻ നിന്നെ നമിക്കുന്നു.",
+        "or": "ହେ କାମାକ୍ଷ୍ୟା, କାମେଶ୍ୱରୀ, ମୁଁ ଆପଣଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "हे कामाख्या, कामेश्वरी, म तपाईंलाई प्रणाम गर्दछु।",
+        "fr": "Ô Kamakhya, Kameshwari, je m’incline devant toi.",
+        "de": "O Kamakhya, Kameshwari, ich verneige mich vor dir.",
+        "es": "Oh Kamakhya, Kameshwari, me inclino ante ti.",
+        "pt": "Ó Kamakhya, Kameshwari, eu me inclino diante de ti.",
+        "id": "Wahai Kamakhya, Kameshwari, aku bersujud kepada-Mu.",
+        "th": "ข้าแต่พระแม่กามาคยา กาเมศวรี ข้าพเจ้าขอน้อมสักการะพระองค์"
       },
       "keywords": {
         "hi": [
@@ -33,6 +123,96 @@
         "en": [
           "kamakhya",
           "kameshwari"
+        ],
+        "sa": [
+          "कामाख्या",
+          "कामेश्वरी",
+          "कामाख्यामन्त्रः"
+        ],
+        "pa": [
+          "ਕਾਮਾਖਿਆ",
+          "ਕਾਮੇਸ਼ਵਰੀ",
+          "ਕਾਮਾਖਿਆ ਮੰਤਰ"
+        ],
+        "gu": [
+          "કામાખ્યા",
+          "કામેશ્વરી",
+          "કામાખ્યા મંત્ર"
+        ],
+        "mr": [
+          "कामाख्या",
+          "कामेश्वरी",
+          "कामाख्या मंत्र"
+        ],
+        "bn": [
+          "কামাখ্যা",
+          "কামেশ্বরী",
+          "কামাখ্যা মন্ত্র"
+        ],
+        "as": [
+          "কামাখ্যা",
+          "কামেশ্বৰী",
+          "কামাখ্যা মন্ত্ৰ"
+        ],
+        "ta": [
+          "காமாக்கியா",
+          "காமேஸ்வரி",
+          "காமாக்கியா மந்திரம்"
+        ],
+        "te": [
+          "కామాఖ్య",
+          "కామేశ్వరి",
+          "కామాఖ్యా మంత్రం"
+        ],
+        "kn": [
+          "ಕಾಮಾಖ್ಯಾ",
+          "ಕಾಮೇಶ್ವರಿ",
+          "ಕಾಮಾಖ್ಯಾ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "കാമാഖ്യ",
+          "കാമേശ്വരി",
+          "കാമാഖ്യാ മന്ത്രം"
+        ],
+        "or": [
+          "କାମାକ୍ଷ୍ୟା",
+          "କାମେଶ୍ୱରୀ",
+          "କାମାକ୍ଷ୍ୟା ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "कामाख्या",
+          "कामेश्वरी",
+          "कामाख्या मन्त्र"
+        ],
+        "fr": [
+          "kamakhya",
+          "kameshwari",
+          "mantra kamakhya"
+        ],
+        "de": [
+          "kamakhya",
+          "kameshwari",
+          "kamakhya mantra"
+        ],
+        "es": [
+          "kamakhya",
+          "kameshwari",
+          "mantra kamakhya"
+        ],
+        "pt": [
+          "kamakhya",
+          "kameshwari",
+          "mantra kamakhya"
+        ],
+        "id": [
+          "kamakhya",
+          "kameshwari",
+          "mantra kamakhya"
+        ],
+        "th": [
+          "กามาคยา",
+          "กาเมศวรี",
+          "มนต์กามาคยา"
         ]
       },
       "audio": ""

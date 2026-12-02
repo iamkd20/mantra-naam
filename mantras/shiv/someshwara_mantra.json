@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "सोमेश्वर मंत्र",
-    "en": "Someshwara Mantra"
+    "en": "Someshwara Mantra",
+    "sa": "सोमेश्वरमन्त्रः",
+    "pa": "ਸੋਮੇਸ਼ਵਰ ਮੰਤਰ",
+    "gu": "સોમેશ્વર મંત્ર",
+    "mr": "सोमेश्वर मंत्र",
+    "bn": "সোমেশ্বর মন্ত্র",
+    "as": "সোমেশ্বৰ মন্ত্ৰ",
+    "ta": "சோமேஸ்வரர் மந்திரம்",
+    "te": "సోమేశ్వర మంత్రం",
+    "kn": "ಸೋಮೇಶ್ವರ ಮಂತ್ರ",
+    "ml": "സോമേശ്വര മന്ത്രം",
+    "or": "ସୋମେଶ୍ୱର ମନ୍ତ୍ର",
+    "ne": "सोमेश्वर मन्त्र",
+    "fr": "Mantra de Someshwara",
+    "de": "Someshwara-Mantra",
+    "es": "Mantra de Someshwara",
+    "pt": "Mantra de Someshwara",
+    "id": "Mantra Someshwara",
+    "th": "มนต์พระโสเมศวร"
   },
   "mantras": [
     {
       "id": "someshwara_mantra",
       "title": {
         "hi": "सोमेश्वर मंत्र",
-        "en": "Someshwara Mantra"
+        "en": "Someshwara Mantra",
+        "sa": "सोमेश्वरमन्त्रः",
+        "pa": "ਸੋਮੇਸ਼ਵਰ ਮੰਤਰ",
+        "gu": "સોમેશ્વર મંત્ર",
+        "mr": "सोमेश्वर मंत्र",
+        "bn": "সোমেশ্বর মন্ত্র",
+        "as": "সোমেশ্বৰ মন্ত্ৰ",
+        "ta": "சோமேஸ்வரர் மந்திரம்",
+        "te": "సోమేశ్వర మంత్రం",
+        "kn": "ಸೋಮೇಶ್ವರ ಮಂತ್ರ",
+        "ml": "സോമേശ്വര മന്ത്രം",
+        "or": "ସୋମେଶ୍ୱର ମନ୍ତ୍ର",
+        "ne": "सोमेश्वर मन्त्र",
+        "fr": "Mantra de Someshwara",
+        "de": "Someshwara-Mantra",
+        "es": "Mantra de Someshwara",
+        "pt": "Mantra de Someshwara",
+        "id": "Mantra Someshwara",
+        "th": "มนต์พระโสเมศวร"
       },
       "mantra": {
         "hi": "ॐ सोमेश्वराय नमः ॥",
-        "en": "Om Someshwaraya Namah."
+        "en": "Om Someshwaraya Namah.",
+        "sa": "ॐ सोमेश्वराय नमः ॥",
+        "pa": "ॐ ਸੋਮੇਸ਼੍ਵਰਾਯ ਨਮਹ ॥",
+        "gu": "ૐ સોમેશ્વરાય નમઃ ॥",
+        "mr": "ॐ सोमेश्वराय नमः ॥",
+        "bn": "ॐ সোমেশ্বরায নমঃ ॥",
+        "as": "ॐ সোমেশ্ৱৰায নমঃ ॥",
+        "ta": "ஓம் ஸோமேஶ்வராய நமஃ ..",
+        "te": "ఓం సోమేశ్వరాయ నమః ॥",
+        "kn": "ಓಂ ಸೋಮೇಶ್ವರಾಯ ನಮಃ ॥",
+        "ml": "ഓം സോമേശ്വരായ നമഃ ॥",
+        "or": "ଓଁ ସୋମେଶ୍ବରାଯ ନମଃ ॥",
+        "ne": "ॐ सोमेश्वराय नमः ॥",
+        "fr": "Om Someshwaraya Namah.",
+        "de": "Om Someshwaraya Namah.",
+        "es": "Om Someshwaraya Namah.",
+        "pt": "Om Someshwaraya Namah.",
+        "id": "Om Someshwaraya Namah.",
+        "th": "Om Someshwaraya Namah."
       },
       "description": {
         "hi": "सोमेश्वर मंत्र भगवान शिव के सोमेश्वर स्वरूप को समर्पित पवित्र नाम-जप मंत्र है। 'सोमेश्वर' का अर्थ है चन्द्रमा (सोम) के स्वामी। भगवान शिव अपने मस्तक पर अर्धचन्द्र धारण करते हैं, जो शीतलता, संतुलन, शांति और अमृतत्व का प्रतीक है। इस मंत्र का जप श्रद्धापूर्वक भगवान शिव की कृपा, मानसिक शांति, आध्यात्मिक उन्नति तथा चित्त की स्थिरता के लिए किया जाता है।",
-        "en": "The Someshwara Mantra is a sacred devotional chant dedicated to Lord Shiva as Someshwara, the Lord of Soma (the Moon). The crescent moon adorning Lord Shiva's head symbolizes serenity, balance, and divine consciousness. This mantra is traditionally chanted to seek peace of mind, devotion, spiritual growth, and the blessings of Lord Shiva."
+        "en": "The Someshwara Mantra is a sacred devotional chant dedicated to Lord Shiva as Someshwara, the Lord of Soma (the Moon). The crescent moon adorning Lord Shiva's head symbolizes serenity, balance, and divine consciousness. This mantra is traditionally chanted to seek peace of mind, devotion, spiritual growth, and the blessings of Lord Shiva.",
+        "sa": "सोमेश्वरमन्त्रः भगवतः शिवस्य सोमेश्वरस्वरूपाय समर्पितः पवित्रः नामजपमन्त्रः अस्ति। 'सोमेश्वरः' इत्यस्य अर्थः चन्द्रस्य (सोमस्य) स्वामी। भगवान् शिवः स्वमस्तके अर्धचन्द्रं धारयति यः शीतलतायाः सन्तुलनस्य शान्तेः अमृतत्वस्य च प्रतीकः अस्ति। अस्य मन्त्रस्य जपः श्रद्धया शिवकृपायै मानसिकशान्तये आध्यात्मिकोन्नतये चित्तस्थिरतायै च क्रियते।",
+        "pa": "ਸੋਮੇਸ਼ਵਰ ਮੰਤਰ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਸੋਮੇਸ਼ਵਰ ਸਰੂਪ ਨੂੰ ਸਮਰਪਿਤ ਪਵਿੱਤਰ ਨਾਮ-ਜਾਪ ਮੰਤਰ ਹੈ। 'ਸੋਮੇਸ਼ਵਰ' ਦਾ ਅਰਥ ਹੈ ਚੰਦਰਮਾ (ਸੋਮ) ਦੇ ਸੁਆਮੀ। ਭਗਵਾਨ ਸ਼ਿਵ ਆਪਣੇ ਮੱਥੇ 'ਤੇ ਅਰਧ-ਚੰਦਰ ਧਾਰਨ ਕਰਦੇ ਹਨ, ਜੋ ਸ਼ੀਤਲਤਾ, ਸੰਤੁਲਨ ਅਤੇ ਸ਼ਾਂਤੀ ਦਾ ਪ੍ਰਤੀਕ ਹੈ। ਇਹ ਮੰਤਰ ਮਾਨਸਿਕ ਸ਼ਾਂਤੀ, ਭਗਤੀ ਅਤੇ ਅਧਿਆਤਮਿਕ ਤਰੱਕੀ ਲਈ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "સોમેશ્વર મંત્ર ભગવાન શિવના સોમેશ્વર સ્વરૂપને સમર્પિત પવિત્ર નામ-જાપ મંત્ર છે. 'સોમેશ્વર' નો અર્થ ચંદ્ર (સોમ) ના સ્વામી થાય છે. ભગવાન શિવના મસ્તક પર શોભતો અર્ધચંદ્ર શીતળતા, સંતુલન અને શાંતિનું પ્રતીક છે. આ મંત્ર માનસિક શાંતિ, ભક્તિ અને આધ્યાત્મિક ઉન્નતિ માટે જપવામાં આવે છે.",
+        "mr": "सोमेश्वर मंत्र हा भगवान शिवाच्या सोमेश्वर स्वरूपाला समर्पित पवित्र नामजप मंत्र आहे. 'सोमेश्वर' म्हणजे चंद्राचे (सोमाचे) स्वामी. भगवान शिवाच्या मस्तकावरील अर्धचंद्र शीतलता, संतुलन आणि शांतीचे प्रतीक आहे. हा मंत्र मानसिक शांती, भक्ती आणि आध्यात्मिक प्रगतीसाठी जपला जातो.",
+        "bn": "সোমেশ্বর মন্ত্র ভগবান শিবের সোমেশ্বর (চন্দ্রের অধিপতি) রূপে উৎসর্গীকৃত পবিত্র নাম-জপ মন্ত্র। শিবের মস্তকে শোভা পাওয়া অর্ধচন্দ্র প্রশান্তি, ভারসাম্য ও দিব্য চেতনার প্রতীক। মানসিক শান্তি, ভক্তি ও আধ্যাত্মিক উন্নতির জন্য এই মন্ত্র জপ করা হয়।",
+        "as": "সোমেশ্বৰ মন্ত্ৰ ভগৱান শিৱৰ সোমেশ্বৰ (চন্দ্ৰৰ স্বামী) স্বৰূপত উৎসৰ্গিত পৱিত্ৰ নাম-জপ মন্ত্ৰ। শিৱৰ মূৰত থকা অৰ্ধচন্দ্ৰ শীতলতা, ভাৰসাম্য আৰু শান্তিৰ প্ৰতীক। মানসিক শান্তি, ভক্তি আৰু আধ্যাত্মিক উন্নতিৰ বাবে এই মন্ত্ৰ জপ কৰা হয়।",
+        "ta": "சோமேஸ்வரர் மந்திரம் சந்திரனின் (சோமன்) அதிபதியான சோமேஸ்வர சிவபெருமானுக்கு அர்ப்பணிக்கப்பட்ட புனித மந்திரமாகும். சிவனின் தலையில் உள்ள பிறை நிலவு அமைதி, சமநிலை மற்றும் தெய்வீக உணர்வைக் குறிக்கிறது. மன அமைதி, பக்தி மற்றும் ஆன்மீக வளர்ச்சிக்காக இது ஜபிக்கப்படுகிறது.",
+        "te": "సోమేశ్వర మంత్రం చంద్రునికి (సోమునికి) అధిపతి అయిన సోమేశ్వర శివునికి అంకితమైన పవిత్ర మంత్రం. శివుని శిరస్సుపై ఉన్న అర్ధచంద్రుడు ప్రశాంతత, సమతుల్యత మరియు దివ్య చైతన్యానికి ప్రతీక. మనశ్శాంతి, భక్తి మరియు ఆధ్యాత్మిక పురోగతి కోసం దీనిని జపిస్తారు.",
+        "kn": "ಸೋಮೇಶ್ವರ ಮಂತ್ರವು ಚಂದ್ರನ (ಸೋಮ) ಅಧಿಪತಿಯಾದ ಸೋಮೇಶ್ವರ ರೂಪದ ಶಿವನಿಗೆ ಸಮರ್ಪಿತವಾದ ಪವಿತ್ರ ಮಂತ್ರವಾಗಿದೆ. ಶಿವನ ತಲೆಯ ಮೇಲಿರುವ ಅರ್ಧಚಂದ್ರನು ಶಾಂತಿ, ಸಮತೋಲನ ಮತ್ತು ದಿವ್ಯ ಚೈತನ್ಯದ ಸಂಕೇತವಾಗಿದೆ. ಮನಃಶಾಂತಿ, ಭಕ್ತಿ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರಗತಿಗಾಗಿ ಇದನ್ನು ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "സോമേശ്വര മന്ത്രം ചന്ദ്രന്റെ (സോമൻ) നാഥനായ സോമേശ്വര ശിവന് സമർപ്പിച്ചിട്ടുള്ള പുണ്യ മന്ത്രമാണ്. ശിവന്റെ ശിരസ്സിലെ ചന്ദ്രക്കല ശാന്തതയും സന്തുലിതാവസ്ഥയും ദൈവിക ബോധവും പ്രതീകപ്പെടുത്തുന്നു. മനഃശാന്തിക്കും ഭക്തിക്കും ആത്മീയ വളർച്ചയ്ക്കുമായി ഇത് ജപിക്കുന്നു.",
+        "or": "ସୋମେଶ୍ୱର ମନ୍ତ୍ର ଭଗବାନ ଶିବଙ୍କ ସୋମେଶ୍ୱର (ଚନ୍ଦ୍ରଙ୍କ ସ୍ୱାମୀ) ସ୍ୱରୂପଙ୍କୁ ସମର୍ପିତ ପବିତ୍ର ନାମ-ଜପ ମନ୍ତ୍ର। ଶିବଙ୍କ ମସ୍ତକର ଅର୍ଦ୍ଧଚନ୍ଦ୍ର ଶୀତଳତା, ସନ୍ତୁଳନ ଓ ଶାନ୍ତିର ପ୍ରତୀକ। ମାନସିକ ଶାନ୍ତି, ଭକ୍ତି ଓ ଆଧ୍ୟାତ୍ମିକ ଉନ୍ନତି ପାଇଁ ଏହା ଜପ କରାଯାଏ।",
+        "ne": "सोमेश्वर मन्त्र भगवान् शिवको सोमेश्वर स्वरूपमा समर्पित पवित्र नाम-जप मन्त्र हो। 'सोमेश्वर' को अर्थ चन्द्रमा (सोम) का स्वामी हो। भगवान् शिवले आफ्नो मस्तकमा अर्धचन्द्र धारण गर्नुहुन्छ, जुन शीतलता, सन्तुलन, शान्ति र अमृतत्वको प्रतीक हो। मानसिक शान्ति, आध्यात्मिक उन्नति र चित्तको स्थिरताका लागि यो मन्त्र जपिन्छ।",
+        "fr": "Le mantra de Someshwara est un chant sacré dédié au Seigneur Shiva en tant que Someshwara, le Seigneur de Soma (la Lune). Le croissant de lune ornant la tête de Shiva symbolise la sérénité, l'équilibre et la conscience divine. Il est récité pour la paix de l'esprit, la dévotion et l'élévation spirituelle.",
+        "de": "Das Someshwara-Mantra ist ein heiliger Gesang an Shiva als Someshwara, den Herrn des Soma (des Mondes). Die Mondsichel auf Shivas Haupt symbolisiert Gelassenheit, Gleichgewicht und göttliches Bewusstsein. Es wird für inneren Frieden, Hingabe und spirituelles Wachstum gechantet.",
+        "es": "El mantra de Someshwara es un canto sagrado dedicado al Señor Shiva como Someshwara, el Señor de Soma (la Luna). La luna creciente que adorna la cabeza de Shiva simboliza serenidad, equilibrio y conciencia divina. Se recita para obtener paz mental, devoción y crecimiento espiritual.",
+        "pt": "O mantra de Someshwara é um canto sagrado dedicado ao Senhor Shiva como Someshwara, o Senhor de Soma (a Lua). A lua crescente na cabeça de Shiva simboliza serenidade, equilíbrio e consciência divina. É entoado para alcançar paz de espírito, devoção e crescimento espiritual.",
+        "id": "Mantra Someshwara adalah lantunan suci yang dipersembahkan kepada Dewa Siwa sebagai Someshwara, Penguasa Soma (Bulan). Bulan sabit di kepala Siwa melambangkan ketenangan, keseimbangan, dan kesadaran ilahi. Mantra ini dilantunkan untuk memohon kedamaian pikiran, bakti, dan pertumbuhan spiritual.",
+        "th": "มนต์พระโสเมศวรเป็นบทสวดอันศักดิ์สิทธิ์ที่อุทิศแด่พระศิวะในพระนามโสเมศวร เจ้าแห่งดวงจันทร์ (โสมะ) พระจันทร์เสี้ยวบนพระเศียรของพระศิวะเป็นสัญลักษณ์แห่งความสงบ สมดุล และจิตสำนึกอันศักดิ์สิทธิ์ นิยมสวดเพื่อความสงบใจ ความภักดี และความเจริญงอกงามทางจิตวิญญาณ"
       },
       "meaning": {
         "hi": "मैं भगवान सोमेश्वर को प्रणाम करता हूँ, जो भगवान शिव का चन्द्रमा से संबंधित दिव्य स्वरूप हैं।",
-        "en": "I bow to Lord Someshwara, a divine form of Lord Shiva associated with the Moon."
+        "en": "I bow to Lord Someshwara, a divine form of Lord Shiva associated with the Moon.",
+        "sa": "भगवतः शिवस्य चन्द्रसम्बद्धं दिव्यं रूपं भगवन्तं सोमेश्वरं प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਸੋਮੇਸ਼ਵਰ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ, ਜੋ ਭਗਵਾਨ ਸ਼ਿਵ ਦਾ ਚੰਦਰਮਾ ਨਾਲ ਸਬੰਧਤ ਦਿਵਯ ਸਰੂਪ ਹਨ।",
+        "gu": "હું ભગવાન સોમેશ્વરને પ્રણામ કરું છું, જે ભગવાન શિવનું ચંદ્ર સાથે સંકળાયેલું દિવ્ય સ્વરૂપ છે.",
+        "mr": "भगवान शिवाच्या चंद्राशी संबंधित दिव्य स्वरूप असलेल्या भगवान सोमेश्वरांना मी वंदन करतो.",
+        "bn": "চন্দ্রের সঙ্গে সম্পর্কিত ভগবান শিবের দিব্য রূপ ভগবান সোমেশ্বরকে আমি প্রণাম করি।",
+        "as": "চন্দ্ৰৰ সৈতে জড়িত ভগৱান শিৱৰ দিব্য স্বৰূপ ভগৱান সোমেশ্বৰক মই প্ৰণাম কৰোঁ।",
+        "ta": "சந்திரனுடன் தொடர்புடைய சிவபெருமானின் தெய்வீக வடிவமான பகவான் சோமேஸ்வரரை வணங்குகிறேன்.",
+        "te": "చంద్రునితో ముడిపడి ఉన్న శివుని దివ్య స్వరూపమైన భగవాన్ సోమేశ్వరునికి నమస్కరిస్తున్నాను.",
+        "kn": "ಚಂದ್ರನಿಗೆ ಸಂಬಂಧಿಸಿದ ಶಿವನ ದಿವ್ಯ ರೂಪವಾದ ಭಗವಾನ್ ಸೋಮೇಶ್ವರರಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ചന്ദ്രനുമായി ബന്ധപ്പെട്ട ശിവന്റെ ദിവ്യരൂപമായ ഭഗവാൻ സോമേശ്വരനെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ଚନ୍ଦ୍ରଙ୍କ ସହିତ ଜଡ଼ିତ ଭଗବାନ ଶିବଙ୍କ ଦିବ୍ୟ ସ୍ୱରୂପ ଭଗବାନ ସୋମେଶ୍ୱରଙ୍କୁ ମୁଁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् सोमेश्वरलाई प्रणाम गर्दछु, जो भगवान् शिवको चन्द्रमासँग सम्बन्धित दिव्य स्वरूप हुनुहुन्छ।",
+        "fr": "Je m'incline devant le Seigneur Someshwara, forme divine du Seigneur Shiva associée à la Lune.",
+        "de": "Ich verneige mich vor Someshwara, der göttlichen, mit dem Mond verbundenen Gestalt des Herrn Shiva.",
+        "es": "Me inclino ante el Señor Someshwara, una forma divina del Señor Shiva asociada con la Luna.",
+        "pt": "Curvo-me diante do Senhor Someshwara, uma forma divina do Senhor Shiva associada à Lua.",
+        "id": "Aku bersujud kepada Dewa Someshwara, wujud ilahi Dewa Siwa yang berkaitan dengan Bulan.",
+        "th": "ข้าพเจ้าขอน้อมสักการะแด่พระโสเมศวร พระรูปอันศักดิ์สิทธิ์ของพระศิวะผู้ทรงเชื่อมโยงกับดวงจันทร์"
       },
       "keywords": {
         "hi": [
@@ -83,6 +173,168 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "सोमेश्वरमन्त्रः",
+          "ॐ सोमेश्वराय नमः",
+          "सोमेश्वरः",
+          "सोमनाथः",
+          "चन्द्रशेखरः",
+          "महादेवः",
+          "शिवः"
+        ],
+        "pa": [
+          "ਸੋਮੇਸ਼ਵਰ ਮੰਤਰ",
+          "ॐ ਸੋਮੇਸ਼ਵਰਾਯ ਨਮਃ",
+          "ਸੋਮੇਸ਼ਵਰ",
+          "ਸੋਮਨਾਥ",
+          "ਚੰਦਰਸ਼ੇਖਰ",
+          "ਮਹਾਦੇਵ",
+          "ਸ਼ਿਵ"
+        ],
+        "gu": [
+          "સોમેશ્વર મંત્ર",
+          "ૐ સોમેશ્વરાય નમઃ",
+          "સોમેશ્વર",
+          "સોમનાથ",
+          "ચંદ્રશેખર",
+          "મહાદેવ",
+          "શિવ"
+        ],
+        "mr": [
+          "सोमेश्वर मंत्र",
+          "ॐ सोमेश्वराय नमः",
+          "सोमेश्वर",
+          "सोमनाथ",
+          "चन्द्रशेखर",
+          "महादेव",
+          "शिव"
+        ],
+        "bn": [
+          "সোমেশ্বর মন্ত্র",
+          "ওম্ সোমেশ্বরায় নমঃ",
+          "সোমেশ্বর",
+          "সোমনাথ",
+          "চন্দ্রশেখর",
+          "মহাদেব",
+          "শিব"
+        ],
+        "as": [
+          "সোমেশ্বৰ মন্ত্ৰ",
+          "ওঁ সোমেশ্বৰায় নমঃ",
+          "সোমেশ্বৰ",
+          "সোমনাথ",
+          "চন্দ্ৰশেখৰ",
+          "মহাদেৱ",
+          "শিৱ"
+        ],
+        "ta": [
+          "சோமேஸ்வரர் மந்திரம்",
+          "ஓம் சோமேஸ்வராய நமஹ",
+          "சோமேஸ்வரர்",
+          "சோம்நாத்",
+          "சந்திரசேகரர்",
+          "மகாதேவன்",
+          "சிவன்"
+        ],
+        "te": [
+          "సోమేశ్వర మంత్రం",
+          "ఓం సోమేశ్వరాయ నమః",
+          "సోమేశ్వర",
+          "సోమనాథ్",
+          "చంద్రశేఖర",
+          "మహాదేవ",
+          "శివుడు"
+        ],
+        "kn": [
+          "ಸೋಮೇಶ್ವರ ಮಂತ್ರ",
+          "ಓಂ ಸೋಮೇಶ್ವರಾಯ ನಮಃ",
+          "ಸೋಮೇಶ್ವರ",
+          "ಸೋಮನಾಥ",
+          "ಚಂದ್ರಶೇಖರ",
+          "ಮಹಾದೇವ",
+          "ಶಿವ"
+        ],
+        "ml": [
+          "സോമേശ്വര മന്ത്രം",
+          "ഓം സോമേശ്വരായ നമഃ",
+          "സോമേശ്വരൻ",
+          "സോമനാഥ്",
+          "ചന്ദ്രശേഖരൻ",
+          "മഹാദേവൻ",
+          "ശിവൻ"
+        ],
+        "or": [
+          "ସୋମେଶ୍ୱର ମନ୍ତ୍ର",
+          "ଓଁ ସୋମେଶ୍ୱରାୟ ନମଃ",
+          "ସୋମେଶ୍ୱର",
+          "ସୋମନାଥ",
+          "ଚନ୍ଦ୍ରଶେଖର",
+          "ମହାଦେବ",
+          "ଶିବ"
+        ],
+        "ne": [
+          "सोमेश्वर मन्त्र",
+          "ॐ सोमेश्वराय नमः",
+          "सोमेश्वर",
+          "सोमनाथ",
+          "चन्द्रशेखर",
+          "महादेव",
+          "शिव"
+        ],
+        "fr": [
+          "mantra someshwara",
+          "om someshwaraya namah",
+          "someshwara",
+          "somnath",
+          "chandrasekhara",
+          "mahadev",
+          "shiva"
+        ],
+        "de": [
+          "someshwara mantra",
+          "om someshwaraya namah",
+          "someshwara",
+          "somnath",
+          "chandrasekhara",
+          "mahadev",
+          "shiva"
+        ],
+        "es": [
+          "mantra someshwara",
+          "om someshwaraya namah",
+          "someshwara",
+          "somnath",
+          "chandrasekhara",
+          "mahadev",
+          "shiva"
+        ],
+        "pt": [
+          "mantra someshwara",
+          "om someshwaraya namah",
+          "someshwara",
+          "somnath",
+          "chandrasekhara",
+          "mahadev",
+          "shiva"
+        ],
+        "id": [
+          "mantra someshwara",
+          "om someshwaraya namah",
+          "someshwara",
+          "somnath",
+          "chandrasekhara",
+          "mahadewa",
+          "siwa"
+        ],
+        "th": [
+          "มนต์พระโสเมศวร",
+          "โอม โสเมศวรายะ นะมะห์",
+          "โสเมศวร",
+          "โสมนาถ",
+          "จันทรเศขร",
+          "มหาเทพ",
+          "พระศิวะ"
         ]
       },
       "audio": "someshwara_mantra.mp3"

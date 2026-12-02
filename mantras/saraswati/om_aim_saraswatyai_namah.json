@@ -4,26 +4,116 @@
   "category": "saraswati",
   "title": {
     "hi": "ॐ ऐं सरस्वत्यै नमः",
-    "en": "Om Aim Saraswatyai Namah"
+    "en": "Om Aim Saraswatyai Namah",
+    "sa": "ॐ ऐं सरस्वत्यै नमः",
+    "pa": "ਓਮ ਐਂ ਸਰਸਵਤਯੈ ਨਮਹ",
+    "gu": "ૐ ઐં સરસ્વત્યૈ નમઃ",
+    "mr": "ॐ ऐं सरस्वत्यै नमः",
+    "bn": "ওঁ ঐং সরস্বত্যৈ নমঃ",
+    "as": "ওঁ ঐং সৰস্বত্যৈ নমঃ",
+    "ta": "ஓம் ஐம் சரஸ்வத்யை நமஹ",
+    "te": "ఓం ఐం సరస్వత్యై నమః",
+    "kn": "ಓಂ ಐಂ ಸರಸ್ವತ್ಯೈ ನಮಃ",
+    "ml": "ഓം ഐം സരസ്വത്യൈ നമഃ",
+    "or": "ଓଁ ଐଂ ସରସ୍ୱତ୍ୟୈ ନମଃ",
+    "ne": "ॐ ऐं सरस्वत्यै नमः",
+    "fr": "Om Aim Saraswatyai Namah",
+    "de": "Om Aim Saraswatyai Namah",
+    "es": "Om Aim Saraswatyai Namah",
+    "pt": "Om Aim Saraswatyai Namah",
+    "id": "Om Aim Saraswatyai Namah",
+    "th": "โอม ไอม์ สรัสวัตไย นะมะห์"
   },
   "mantras": [
     {
       "id": "om_aim_saraswatyai_namah",
       "title": {
         "hi": "ॐ ऐं सरस्वत्यै नमः",
-        "en": "Om Aim Saraswatyai Namah"
+        "en": "Om Aim Saraswatyai Namah",
+        "sa": "ॐ ऐं सरस्वत्यै नमः",
+        "pa": "ਓਮ ਐਂ ਸਰਸਵਤਯੈ ਨਮਹ",
+        "gu": "ૐ ઐં સરસ્વત્યૈ નમઃ",
+        "mr": "ॐ ऐं सरस्वत्यै नमः",
+        "bn": "ওঁ ঐং সরস্বত্যৈ নমঃ",
+        "as": "ওঁ ঐং সৰস্বত্যৈ নমঃ",
+        "ta": "ஓம் ஐம் சரஸ்வத்யை நமஹ",
+        "te": "ఓం ఐం సరస్వత్యై నమః",
+        "kn": "ಓಂ ಐಂ ಸರಸ್ವತ್ಯೈ ನಮಃ",
+        "ml": "ഓം ഐം സരസ്വത്യൈ നമഃ",
+        "or": "ଓଁ ଐଂ ସରସ୍ୱତ୍ୟୈ ନମଃ",
+        "ne": "ॐ ऐं सरस्वत्यै नमः",
+        "fr": "Om Aim Saraswatyai Namah",
+        "de": "Om Aim Saraswatyai Namah",
+        "es": "Om Aim Saraswatyai Namah",
+        "pt": "Om Aim Saraswatyai Namah",
+        "id": "Om Aim Saraswatyai Namah",
+        "th": "โอม ไอม์ สรัสวัตไย นะมะห์"
       },
       "mantra": {
         "hi": "ॐ ऐं सरस्वत्यै नमः ॥",
-        "en": "Om Aim Saraswatyai Namah."
+        "en": "Om Aim Saraswatyai Namah.",
+        "sa": "ॐ ऐं सरस्वत्यै नमः ॥",
+        "pa": "ॐ ਐਂ ਸਰਸ੍ਵਤ੍ਯੈ ਨਮਹ ॥",
+        "gu": "ૐ ઐં સરસ્વત્યૈ નમઃ ॥",
+        "mr": "ॐ ऐं सरस्वत्यै नमः ॥",
+        "bn": "ॐ ঐং সরস্বত্যৈ নমঃ ॥",
+        "as": "ॐ ঐং সৰস্ৱত্যৈ নমঃ ॥",
+        "ta": "ஓம் ஐம் ஸரஸ்வத்யை நமஃ ..",
+        "te": "ఓం ఐం సరస్వత్యై నమః ॥",
+        "kn": "ಓಂ ಐಂ ಸರಸ್ವತ್ಯೈ ನಮಃ ॥",
+        "ml": "ഓം ഐം സരസ്വത്യൈ നമഃ ॥",
+        "or": "ଓଁ ଐଂ ସରସ୍ବତ୍ଯୈ ନମଃ ॥",
+        "ne": "ॐ ऐं सरस्वत्यै नमः ॥",
+        "fr": "Om Aim Saraswatyai Namah.",
+        "de": "Om Aim Saraswatyai Namah.",
+        "es": "Om Aim Saraswatyai Namah.",
+        "pt": "Om Aim Saraswatyai Namah.",
+        "id": "Om Aim Saraswatyai Namah.",
+        "th": "Om Aim Saraswatyai Namah."
       },
       "description": {
         "hi": "सरस्वती उपासना का लोकप्रिय बीज सहित नाम-मंत्र।",
-        "en": "A devotional chant associated with Om Aim Saraswatyai Namah, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "en": "A devotional chant associated with Om Aim Saraswatyai Namah, traditionally used for remembrance, reflection, and focused spiritual practice.",
+        "sa": "सरस्वत्युपासनायाः लोकप्रियः बीजसहितः नाममन्त्रः।",
+        "pa": "ਸਰਸਵਤੀ ਉਪਾਸਨਾ ਦਾ ਹਰਮਨਪਿਆਰਾ ਬੀਜ ਸਹਿਤ ਨਾਮ ਮੰਤਰ।",
+        "gu": "સરસ્વતી ઉપાસનાનો લોકપ્રિય બીજ સહિત નામ મંત્ર.",
+        "mr": "सरस्वती उपासनेचा लोकप्रिय बीज सहित नाम मंत्र.",
+        "bn": "সরস্বতী উপাসনার জনপ্রিয় বীজযুক্ত নাম মন্ত্র।",
+        "as": "সৰস্বতী উপাসনাৰ জনপ্ৰিয় বীজসহ নাম মন্ত্ৰ।",
+        "ta": "சரஸ்வதி வழிபாட்டில் பீஜத்துடன் கூடிய மிகவும் பிரபலமான நாம மந்திரம்.",
+        "te": "సరస్వతీ ఉపాసనలో బీజాక్షరంతో కూడిన ప్రజాదరణ పొందిన నామ మంత్రం.",
+        "kn": "ಸರಸ್ವತಿ ಉಪಾಸನೆಯ ಜನಪ್ರಿಯ ಬೀಜ ಸಹಿತ ನಾಮ ಮಂತ್ರ.",
+        "ml": "സരസ്വതി ഉപാസനയിലെ ബീജാക്ഷരത്തോടുകൂടിയ ജനപ്രിയ നാമമന്ത്രം.",
+        "or": "ସରସ୍ୱତୀ ଉପାସନାର ଲୋକପ୍ରିୟ ବୀଜ ସହିତ ନାମ ମନ୍ତ୍ର।",
+        "ne": "सरस्वती उपासनाको लोकप्रिय बीज सहितको नाम मन्त्र।",
+        "fr": "Un chant dévotionnel populaire incluant le Bija Aim, dédié à la vénération de Saraswati.",
+        "de": "Ein beliebtes Hingebungsmantra mit dem Aim-Bija zur Verehrung von Saraswati.",
+        "es": "Un popular canto devocional con el mantra semilla Aim dedicado a la adoración de Saraswati.",
+        "pt": "Um cântico devocional popular com o Bija Aim dedicado à adoração de Saraswati.",
+        "id": "Pelantunan bakti populer yang menyertakan Bija Aim dalam pemujaan Dewi Saraswati.",
+        "th": "นามมนต์อันเป็นที่นิยมในการบูชาพระแม่สุรัสวดี พร้อมพืชมนต์ ไอม์"
       },
       "meaning": {
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
+        "sa": "अयं जपः सम्बद्ध-आराध्यं वा आध्यात्मिकपरम्परां प्रति श्रद्धां स्मरणं च आध्यात्मिकप्रेरणायाः भावं च व्यनक्ति।",
+        "pa": "ਇਹ ਜਾਪ ਸਬੰਧਤ ਆਰਾਧਿਆ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਣਾ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જપ સંબંધિત આરાધ્ય અથવા આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप संबंधित आराध्य किंवा आध्यात्मिक परंपरेबद्दल श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ সংশ্লিষ্ট আরাধ্য বা আধ্যাত্মিক ঐতিহ্যের প্রতি শ্রদ্ধা, স্মরণ এবং আধ্যাত্মিক অনুপ্রেরণার অনুভূতি প্রকাশ করে।",
+        "as": "এই জপে সংশ্লিষ্ট আৰাধ্য বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱনা প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம் தொடர்புடைய இறைவன் அல்லது ஆன்மீக மரபின் மீதான பக்தி, நினைவுகூரல் மற்றும் ஆன்மீக உத்வேகம் பெறும் உணர்வை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం సంబంధిత ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణను పొందే భావనను వ్యక్తపరుస్తుంది.",
+        "kn": "ಈ ಜಪವು ಸಂಬಂಧಿತ ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಮೇಲಿನ ಶ್ರದ್ಧೆ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ബന്ധപ്പെട്ട ആരാധനാമൂർത്തിയോടും ആത്മീയ പാരമ്പര്യത്തോടുമുള്ള ഭക്തി, സ്മരണ, ആത്മീയ പ്രചോദനം എന്നിവയെ പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ସମ୍ବନ୍ଧିତ ଆରାଧ୍ୟ କିମ୍ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप सम्बन्धित आराध्य वा आध्यात्मिक परम्पराप्रतिको श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime le respect, le souvenir et l’intention dévotionnelle de puiser une inspiration spirituelle auprès de la divinité ou tradition associée.",
+        "de": "Dieser Gesang drückt Ehrfurcht, Gedenken und die hingebungsvolle Absicht aus, durch die jeweilige spirituelle Tradition oder Gottheit Inspiration zu finden.",
+        "es": "Este canto expresa reverencia, recuerdo y la intención devocional de buscar inspiración a través de la tradición espiritual o deidad asociada.",
+        "pt": "Este cântico expressa reverência, lembrança e a intenção devocional de buscar inspiração por meio da tradição espiritual ou divindade associada.",
+        "id": "Pelantunan ini mengungkapkan rasa hormat, ingatan, serta niat bakti untuk memohon inspirasi melalui tradisi spiritual atau dewa yang terkait.",
+        "th": "บทสวดนี้แสดงถึงความเคารพ การระลึกถึง และความตั้งใจอันเปี่ยมด้วยศรัทธาในการแสวงหาแรงบันดาลใจผ่านเทพเจ้าหรือสายธรรมที่เกี่ยวข้อง"
       },
       "keywords": {
         "hi": [
@@ -55,6 +145,150 @@
           "matra",
           "ya kundendu tushar",
           "om aim saraswatyai"
+        ],
+        "sa": [
+          "ॐ ऐं सरस्वत्यै नमः",
+          "सरस्वती",
+          "मन्त्रः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः"
+        ],
+        "pa": [
+          "ਓਮ ਐਂ ਸਰਸਵਤਯੈ ਨਮਹ",
+          "ਸਰਸਵਤੀ",
+          "ਮੰਤਰ",
+          "ਜਾਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ"
+        ],
+        "gu": [
+          "ૐ ઐં સરસ્વત્યૈ નમઃ",
+          "સરસ્વતી",
+          "મંત્ર",
+          "જપ",
+          "ધ્યાન",
+          "ભક્તિ"
+        ],
+        "mr": [
+          "ॐ ऐं सरस्वत्यै नमः",
+          "सरस्वती",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ती"
+        ],
+        "bn": [
+          "ওঁ ঐং সরস্বত্যৈ নমঃ",
+          "সরস্বতী",
+          "মন্ত্র",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "as": [
+          "ওঁ ঐং সৰস্বত্যৈ নমঃ",
+          "সৰস্বতী",
+          "মন্ত্ৰ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "ta": [
+          "ஓம் ஐம் சரஸ்வத்யை நமஹ",
+          "சரஸ்வதி",
+          "மந்திரம்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி"
+        ],
+        "te": [
+          "ఓం ఐం సరస్వత్యై నమః",
+          "సరస్వతి",
+          "మంత్రం",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి"
+        ],
+        "kn": [
+          "ಓಂ ಐಂ ಸರಸ್ವತ್ಯೈ ನಮಃ",
+          "ಸರಸ್ವತಿ",
+          "ಮಂತ್ರ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ"
+        ],
+        "ml": [
+          "ഓം ഐം സരസ്വത്യൈ നമഃ",
+          "സരസ്വതി",
+          "മന്ത്രം",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി"
+        ],
+        "or": [
+          "ଓଁ ଐଂ ସରସ୍ୱତ୍ୟୈ ନମଃ",
+          "ସରସ୍ୱତୀ",
+          "ମନ୍ତ୍ର",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି"
+        ],
+        "ne": [
+          "ॐ ऐं सरस्वत्यै नमः",
+          "सरस्वती",
+          "मन्त्र",
+          "जप",
+          "ध्यान",
+          "भक्ति"
+        ],
+        "fr": [
+          "om aim saraswatyai namah",
+          "saraswati",
+          "mantra",
+          "japa",
+          "méditation",
+          "dévotion"
+        ],
+        "de": [
+          "om aim saraswatyai namah",
+          "saraswati",
+          "mantra",
+          "japa",
+          "meditation",
+          "hingabe"
+        ],
+        "es": [
+          "om aim saraswatyai namah",
+          "saraswati",
+          "mantra",
+          "japa",
+          "meditación",
+          "devoción"
+        ],
+        "pt": [
+          "om aim saraswatyai namah",
+          "saraswati",
+          "mantra",
+          "japa",
+          "meditação",
+          "devoção"
+        ],
+        "id": [
+          "om aim saraswatyai namah",
+          "saraswati",
+          "mantra",
+          "japa",
+          "meditasi",
+          "bakti"
+        ],
+        "th": [
+          "โอม ไอม์ สรัสวัตไย นะมะห์",
+          "พระแม่สุรัสวดี",
+          "มนต์",
+          "ภาวนา",
+          "สมาธิ",
+          "ศรัทธา"
         ]
       },
       "audio": "om_aim_saraswatyai_namah.mp3"

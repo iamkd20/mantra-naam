@@ -4,26 +4,116 @@
   "category": "radha",
   "title": {
     "hi": "ॐ राधायै नमः॥",
-    "en": "Om Radhayai Namah"
+    "en": "Om Radhayai Namah",
+    "sa": "ॐ राधायै नमः॥",
+    "pa": "ॐ ਰਾਧਾਯੈ ਨਮਹ॥",
+    "gu": "ૐ રાધાયૈ નમઃ॥",
+    "mr": "ॐ राधायै नमः॥",
+    "bn": "ॐ রাধায়ৈ নমঃ॥",
+    "as": "ॐ ৰাধায়ৈ নমঃ॥",
+    "ta": "ஓம் ராதாயை நமஃ",
+    "te": "ఓం రాధాయై నమః॥",
+    "kn": "ಓಂ ರಾಧಾಯೈ ನಮಃ॥",
+    "ml": "ഓം രാധായൈ നമഃ॥",
+    "or": "ଓଁ ରାଧାୟୈ ନମଃ॥",
+    "ne": "ॐ राधायै नमः॥",
+    "fr": "Om Radhayai Namah",
+    "de": "Om Radhayai Namah",
+    "es": "Om Radhayai Namah",
+    "pt": "Om Radhayai Namah",
+    "id": "Om Radhayai Namah",
+    "th": "โอม ราธาไย นะมะห์"
   },
   "mantras": [
     {
       "id": "om_radhayai_namah",
       "title": {
         "hi": "ॐ राधायै नमः॥",
-        "en": "Om Radhayai Namah"
+        "en": "Om Radhayai Namah",
+        "sa": "ॐ राधायै नमः॥",
+        "pa": "ॐ ਰਾਧਾਯੈ ਨਮਹ॥",
+        "gu": "ૐ રાધાયૈ નમઃ॥",
+        "mr": "ॐ राधायै नमः॥",
+        "bn": "ॐ রাধায়ৈ নমঃ॥",
+        "as": "ॐ ৰাধায়ৈ নমঃ॥",
+        "ta": "ஓம் ராதாயை நமஃ",
+        "te": "ఓం రాధాయై నమః॥",
+        "kn": "ಓಂ ರಾಧಾಯೈ ನಮಃ॥",
+        "ml": "ഓം രാധായൈ നമഃ॥",
+        "or": "ଓଁ ରାଧାୟୈ ନମଃ॥",
+        "ne": "ॐ राधायै नमः॥",
+        "fr": "Om Radhayai Namah",
+        "de": "Om Radhayai Namah",
+        "es": "Om Radhayai Namah",
+        "pt": "Om Radhayai Namah",
+        "id": "Om Radhayai Namah",
+        "th": "โอม ราธาไย นะมะห์"
       },
       "mantra": {
         "hi": "ॐ राधायै नमः॥",
-        "en": "Om Radhāyai Namah"
+        "en": "Om Radhāyai Namah",
+        "sa": "ॐ राधायै नमः॥",
+        "pa": "ॐ ਰਾਧਾਯੈ ਨਮਹ॥",
+        "gu": "ૐ રાધાયૈ નમઃ॥",
+        "mr": "ॐ राधायै नमः॥",
+        "bn": "ॐ রাধাযৈ নমঃ॥",
+        "as": "ॐ ৰাধাযৈ নমঃ॥",
+        "ta": "ஓம் ராதாயை நமஃ..",
+        "te": "ఓం రాధాయై నమః॥",
+        "kn": "ಓಂ ರಾಧಾಯೈ ನಮಃ॥",
+        "ml": "ഓം രാധായൈ നമഃ॥",
+        "or": "ଓଁ ରାଧାଯୈ ନମଃ॥",
+        "ne": "ॐ राधायै नमः॥",
+        "fr": "Om Radhāyai Namah",
+        "de": "Om Radhāyai Namah",
+        "es": "Om Radhāyai Namah",
+        "pt": "Om Radhāyai Namah",
+        "id": "Om Radhāyai Namah",
+        "th": "Om Radhāyai Namah"
       },
       "description": {
         "hi": "राधा रानी का सरल जप मंत्र।",
-        "en": "A simple mantra of remembrance of Radha Rani."
+        "en": "A simple mantra of remembrance of Radha Rani.",
+        "sa": "राधारण्याः सरलः जपमन्त्रः।",
+        "pa": "ਰਾਧਾ ਰਾਣੀ ਦੇ ਸਿਮਰਨ ਦਾ ਸਰਲ ਜਪ ਮੰਤਰ।",
+        "gu": "રાધા રાણીના સ્મરણનો સરળ જપ મંત્ર.",
+        "mr": "राधा राणींच्या स्मरणाचा सोपा जप मंत्र.",
+        "bn": "রাধা রানীর স্মরণের সরল জপ মন্ত্র।",
+        "as": "ৰাধা ৰাণীৰ স্মৰণৰ সৰল জপ মন্ত্ৰ।",
+        "ta": "ராதா ராணியை நினைவுகூரும் எளிய ஜப மந்திரம்.",
+        "te": "రాధా రాణిని స్మరించుకునే సరళమైన జప మంత్రం.",
+        "kn": "ರಾಧಾ ರಾಣಿಯನ್ನು ಸ್ಮರಿಸುವ ಸರಳ ಜಪ ಮಂತ್ರ.",
+        "ml": "രാധാ റാണിയെ സ്മരിക്കുന്നതിനുള്ള ലളിതമായ ജപമന്ത്രം.",
+        "or": "ରାଧା ରାଣୀଙ୍କ ସ୍ମରଣର ସରଳ ଜପ ମନ୍ତ୍ର।",
+        "ne": "राधा रानीको सरल जप मन्त्र।",
+        "fr": "Un simple mantra de recueillement dédié à Radha Rani.",
+        "de": "Ein einfaches Mantra zur besinnlichen Erinnerung an Radha Rani.",
+        "es": "Un sencillo mantra de recogimiento dedicado a Radha Rani.",
+        "pt": "Um simples mantra de lembrança dedicado a Radha Rani.",
+        "id": "Mantra sederhana untuk mengenang Radha Rani.",
+        "th": "มนต์ภาวนาอันเรียบง่ายเพื่อรำลึกถึงพระแม่ราธาราณี"
       },
       "meaning": {
         "hi": "मैं वृषभानु नंदिनी, प्रेम स्वरूपा श्री राधा रानी को प्रणाम करता हूँ।",
-        "en": "I bow to Shri Radha Rani, the daughter of Vrishabhanu and the embodiment of divine love."
+        "en": "I bow to Shri Radha Rani, the daughter of Vrishabhanu and the embodiment of divine love.",
+        "sa": "अहं वृषभानुनन्दिनीं प्रेमस्वरूपां श्रीराधारानीं प्रणमामि।",
+        "pa": "ਮੈਂ ਵ੍ਰਿਸ਼ਭਾਨੁ ਨੰਦਿਨੀ, ਪ੍ਰੇਮ ਸਵਰੂਪਾ ਸ੍ਰੀ ਰਾਧਾ ਰਾਣੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું વૃષભાનુ નંદિની, પ્રેમ સ્વરૂપા શ્રી રાધા રાણીને પ્રણામ કરું છું.",
+        "mr": "मी वृषभानू नंदिनी, प्रेमस्वरूपा श्री राधा राणींना प्रणाम करतो.",
+        "bn": "আমি বৃষভানু নন্দিনী, প্রেমস্বরূপা শ্রী রাধা রানীকে প্রণাম জানাই।",
+        "as": "মই বৃষভানু নন্দিনী, প্ৰেমস্বৰূপা শ্ৰী ৰাধা ৰাণীক প্ৰণাম জনাইছোঁ।",
+        "ta": "விருஷபானுவின் புதல்வியும் தெய்வீக அன்பின் வடிவமுமான ஸ்ரீ ராதா ராணியை நான் வணங்குகிறேன்.",
+        "te": "వృషభాను పుత్రిక మరియు దివ్య ప్రేమ స్వరూపిణి అయిన శ్రీ రాధా రాణికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ವೃಷಭಾನುವಿನ ಪುತ್ರಿ ಹಾಗೂ ದಿವ್ಯ ಪ್ರೇಮ ಸ್ವರೂಪಿಣಿಯಾದ ಶ್ರೀ ರಾಧಾ ರಾಣಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "വൃഷഭാനുവിന്റെ പുത്രിയും ദിവ്യപ്രേമസ്വരൂപിണിയുമായ ശ്രീ രാധാ റാണിയെ ഞാൻ നമസ്കരിക്കുന്നു.",
+        "or": "ମୁଁ ବୃଷଭାନୁ ନନ୍ଦିନୀ, ପ୍ରେମସ୍ୱରୂପା ଶ୍ରୀ ରାଧା ରାଣୀଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म वृषभानु नन्दिनी, प्रेमस्वरूपा श्री राधा रानीलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant Shri Radha Rani, fille de Vrishabhanu et incarnation de l'amour divin.",
+        "de": "Ich verneige mich vor Shri Radha Rani, der Tochter von Vrishabhanu und Verkörperung göttlicher Liebe.",
+        "es": "Me inclino ante Shri Radha Rani, hija de Vrishabhanu y encarnación del amor divino.",
+        "pt": "Eu me curvo diante de Shri Radha Rani, filha de Vrishabhanu e personificação do amor divino.",
+        "id": "Saya bersujud kepada Shri Radha Rani, putri Vrishabhanu dan perwujudan cinta ilahi.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระศรีราธาราณี พระธิดาแห่งพระเจ้าวฤษภานุ ผู้ทรงเป็นอวตารแห่งความรักอันบริสุทธิ์"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,114 @@
           "radhe",
           "radharani",
           "kishori"
+        ],
+        "sa": [
+          "ॐ राधायै नमः",
+          "राधे",
+          "राधारानी",
+          "किशोरी"
+        ],
+        "pa": [
+          "ॐ ਰਾਧਾਯੈ ਨਮਹ",
+          "ਰਾਧੇ",
+          "ਰਾਧਾ ਰਾਣੀ",
+          "ਕਿਸ਼ੋਰੀ"
+        ],
+        "gu": [
+          "ૐ રાધાયૈ નમઃ",
+          "રાધે",
+          "રાધારાણી",
+          "કિશોરી"
+        ],
+        "mr": [
+          "ॐ राधायै नमः",
+          "राधे",
+          "राधाराणी",
+          "किशोरी"
+        ],
+        "bn": [
+          "ॐ রাধায়ৈ নমঃ",
+          "রাধে",
+          "রাধারানী",
+          "কিশোরী"
+        ],
+        "as": [
+          "ॐ ৰাধায়ৈ নমঃ",
+          "ৰাধে",
+          "ৰাধাৰাণী",
+          "কিশোৰী"
+        ],
+        "ta": [
+          "ஓம் ராதாயை நமஃ",
+          "ராதே",
+          "ராதா ராணி",
+          "கிஷோரி"
+        ],
+        "te": [
+          "ఓం రాధాయై నమః",
+          "రాధే",
+          "రాధారాణి",
+          "కిశోరి"
+        ],
+        "kn": [
+          "ಓಂ ರಾಧಾಯೈ ನಮಃ",
+          "ರಾಧೇ",
+          "ರಾಧಾರಾಣಿ",
+          "ಕಿಶೋರಿ"
+        ],
+        "ml": [
+          "ഓം രാധായൈ നമഃ",
+          "രാധേ",
+          "രാധാറാണി",
+          "കിശോരി"
+        ],
+        "or": [
+          "ଓଁ ରାଧାୟୈ ନମଃ",
+          "ରାଧେ",
+          "ରାଧାରାଣୀ",
+          "କିଶୋରୀ"
+        ],
+        "ne": [
+          "ॐ राधायै नमः",
+          "राधे",
+          "राधारानी",
+          "किशोरी"
+        ],
+        "fr": [
+          "om radhayai namah",
+          "radhe",
+          "radharani",
+          "kishori"
+        ],
+        "de": [
+          "om radhayai namah",
+          "radhe",
+          "radharani",
+          "kishori"
+        ],
+        "es": [
+          "om radhayai namah",
+          "radhe",
+          "radharani",
+          "kishori"
+        ],
+        "pt": [
+          "om radhayai namah",
+          "radhe",
+          "radharani",
+          "kishori"
+        ],
+        "id": [
+          "om radhayai namah",
+          "radhe",
+          "radharani",
+          "kishori"
+        ],
+        "th": [
+          "โอม ราธาไย นะมะห์",
+          "ราเธ",
+          "ราธาราณี",
+          "กิโศรี"
         ]
       },
       "audio": ""

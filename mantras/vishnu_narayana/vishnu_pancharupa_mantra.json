@@ -4,26 +4,116 @@
   "category": "vishnu_narayana",
   "title": {
     "hi": "विष्णु पंचरूप मंत्र",
-    "en": "Vishnu Pancharupa Mantra"
+    "en": "Vishnu Pancharupa Mantra",
+    "sa": "विष्णुपञ्चरूपमन्त्रः",
+    "pa": "ਵਿਸ਼ਨੂੰ ਪੰਚਰੂਪ ਮੰਤਰ",
+    "gu": "વિષ્ણુ પંચરૂપ મંત્ર",
+    "mr": "विष्णू पंचरूप मंत्र",
+    "bn": "বিষ্ণু পঞ্চরূপ মন্ত্র",
+    "as": "বিষ্ণু পঞ্চৰূপ মন্ত্ৰ",
+    "ta": "விஷ்ணு பஞ்சரூப மந்திரம்",
+    "te": "విష్ణు పంచరూప మంత్రం",
+    "kn": "ವಿಷ್ಣು ಪಂಚರೂಪ ಮಂತ್ರ",
+    "ml": "വിഷ്ണു പഞ്ചരൂപ മന്ത്രം",
+    "or": "ବିଷ୍ଣୁ ପଞ୍ଚରୂପ ମନ୍ତ୍ର",
+    "ne": "विष्णु पञ्चरूप मन्त्र",
+    "fr": "Mantra Vishnu Pancharupa",
+    "de": "Vishnu Pancharupa Mantra",
+    "es": "Mantra Vishnu Pancharupa",
+    "pt": "Mantra Vishnu Pancharupa",
+    "id": "Mantra Vishnu Pancharupa",
+    "th": "วิษณุ ปัญจรูปะ มันตรา"
   },
   "mantras": [
     {
       "id": "vishnu_pancharupa_mantra",
       "title": {
         "hi": "विष्णु पंचरूप मंत्र",
-        "en": "Vishnu Pancharupa Mantra"
+        "en": "Vishnu Pancharupa Mantra",
+        "sa": "विष्णुपञ्चरूपमन्त्रः",
+        "pa": "ਵਿਸ਼ਨੂੰ ਪੰਚਰੂਪ ਮੰਤਰ",
+        "gu": "વિષ્ણુ પંચરૂપ મંત્ર",
+        "mr": "विष्णू पंचरूप मंत्र",
+        "bn": "বিষ্ণু পঞ্চরূপ মন্ত্র",
+        "as": "বিষ্ণু পঞ্চৰূপ মন্ত্ৰ",
+        "ta": "விஷ்ணு பஞ்சரூப மந்திரம்",
+        "te": "విష్ణు పంచరూప మంత్రం",
+        "kn": "ವಿಷ್ಣು ಪಂಚರೂಪ ಮಂತ್ರ",
+        "ml": "വിഷ്ണു പഞ്ചരൂപ മന്ത്രം",
+        "or": "ବିଷ୍ଣୁ ପଞ୍ଚରୂପ ମନ୍ତ୍ର",
+        "ne": "विष्णु पञ्चरूप मन्त्र",
+        "fr": "Mantra Vishnu Pancharupa",
+        "de": "Vishnu Pancharupa Mantra",
+        "es": "Mantra Vishnu Pancharupa",
+        "pt": "Mantra Vishnu Pancharupa",
+        "id": "Mantra Vishnu Pancharupa",
+        "th": "วิษณุ ปัญจรูปะ มันตรา"
       },
       "mantra": {
         "hi": "ॐ नमो नारायणाय। ॐ नमो भगवते वासुदेवाय। ॐ विष्णवे नमः। ॐ श्रीधराय नमः। ॐ माधवाय नमः॥",
-        "en": "Om Namo Nārāyaṇāya, Om Namo Bhagavate Vāsudevāya, Om Viṣṇave Namaḥ, Om Śrīdharāya Namaḥ, Om Mādhavāya Namaḥ"
+        "en": "Om Namo Nārāyaṇāya, Om Namo Bhagavate Vāsudevāya, Om Viṣṇave Namaḥ, Om Śrīdharāya Namaḥ, Om Mādhavāya Namaḥ",
+        "sa": "ॐ नमो नारायणाय। ॐ नमो भगवते वासुदेवाय। ॐ विष्णवे नमः। ॐ श्रीधराय नमः। ॐ माधवाय नमः॥",
+        "pa": "ॐ ਨਮੋ ਨਾਰਾਯਣਾਯ। ॐ ਨਮੋ ਭਗਵਤੇ ਵਾਸੁਦੇਵਾਯ। ॐ ਵਿਸ਼੍ਣਵੇ ਨਮਹ। ॐ ਸ਼੍ਰੀਧਰਾਯ ਨਮਹ। ॐ ਮਾਧਵਾਯ ਨਮਹ॥",
+        "gu": "ૐ નમો નારાયણાય। ૐ નમો ભગવતે વાસુદેવાય। ૐ વિષ્ણવે નમઃ। ૐ શ્રીધરાય નમઃ। ૐ માધવાય નમઃ॥",
+        "mr": "ॐ नमो नारायणाय। ॐ नमो भगवते वासुदेवाय। ॐ विष्णवे नमः। ॐ श्रीधराय नमः। ॐ माधवाय नमः॥",
+        "bn": "ॐ নমো নারাযণায। ॐ নমো ভগবতে বাসুদেবায। ॐ বিষ্ণবে নমঃ। ॐ শ্রীধরায নমঃ। ॐ মাধবায নমঃ॥",
+        "as": "ॐ নমো নাৰাযণায। ॐ নমো ভগৱতে ৱাসুদেৱায। ॐ ৱিষ্ণৱে নমঃ। ॐ শ্ৰীধৰায নমঃ। ॐ মাধৱায নমঃ॥",
+        "ta": "ஓம் நமோ நாராயணாய. ஓம் நமோ பகவதே வாஸுதேவாய. ஓம் விஷ்ணவே நமஃ. ஓம் ஶ்ரீதராய நமஃ. ஓம் மாதவாய நமஃ..",
+        "te": "ఓం నమో నారాయణాయ। ఓం నమో భగవతే వాసుదేవాయ। ఓం విష్ణవే నమః। ఓం శ్రీధరాయ నమః। ఓం మాధవాయ నమః॥",
+        "kn": "ಓಂ ನಮೋ ನಾರಾಯಣಾಯ। ಓಂ ನಮೋ ಭಗವತೇ ವಾಸುದೇವಾಯ। ಓಂ ವಿಷ್ಣವೇ ನಮಃ। ಓಂ ಶ್ರೀಧರಾಯ ನಮಃ। ಓಂ ಮಾಧವಾಯ ನಮಃ॥",
+        "ml": "ഓം നമോ നാരായണായ। ഓം നമോ ഭഗവതേ വാസുദേവായ। ഓം വിഷ്ണവേ നമഃ। ഓം ശ്രീധരായ നമഃ। ഓം മാധവായ നമഃ॥",
+        "or": "ଓଁ ନମୋ ନାରାଯଣାଯ। ଓଁ ନମୋ ଭଗବତେ ବାସୁଦେବାଯ। ଓଁ ବିଷ୍ଣବେ ନମଃ। ଓଁ ଶ୍ରୀଧରାଯ ନମଃ। ଓଁ ମାଧବାଯ ନମଃ॥",
+        "ne": "ॐ नमो नारायणाय। ॐ नमो भगवते वासुदेवाय। ॐ विष्णवे नमः। ॐ श्रीधराय नमः। ॐ माधवाय नमः॥",
+        "fr": "Om Namo Nārāyaṇāya, Om Namo Bhagavate Vāsudevāya, Om Viṣṇave Namaḥ, Om Śrīdharāya Namaḥ, Om Mādhavāya Namaḥ",
+        "de": "Om Namo Nārāyaṇāya, Om Namo Bhagavate Vāsudevāya, Om Viṣṇave Namaḥ, Om Śrīdharāya Namaḥ, Om Mādhavāya Namaḥ",
+        "es": "Om Namo Nārāyaṇāya, Om Namo Bhagavate Vāsudevāya, Om Viṣṇave Namaḥ, Om Śrīdharāya Namaḥ, Om Mādhavāya Namaḥ",
+        "pt": "Om Namo Nārāyaṇāya, Om Namo Bhagavate Vāsudevāya, Om Viṣṇave Namaḥ, Om Śrīdharāya Namaḥ, Om Mādhavāya Namaḥ",
+        "id": "Om Namo Nārāyaṇāya, Om Namo Bhagavate Vāsudevāya, Om Viṣṇave Namaḥ, Om Śrīdharāya Namaḥ, Om Mādhavāya Namaḥ",
+        "th": "Om Namo Nārāyaṇāya, Om Namo Bhagavate Vāsudevāya, Om Viṣṇave Namaḥ, Om Śrīdharāya Namaḥ, Om Mādhavāya Namaḥ"
       },
       "description": {
         "hi": "भगवान विष्णु के प्रमुख स्वरूपों का सामूहिक स्मरण कराने वाला मंत्र।",
-        "en": "A collective invocation of the principal forms and names of Lord Vishnu."
+        "en": "A collective invocation of the principal forms and names of Lord Vishnu.",
+        "sa": "भगवतः विष्णोः प्रमुखस्वरूपाणां सामूहिकस्मरणं कारयन् मन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਵਿਸ਼ਨੂੰ ਦੇ ਪ੍ਰਮੁੱਖ ਸਰੂਪਾਂ ਦਾ ਸਮੂਹਿਕ ਸਿਮਰਨ ਕਰਵਾਉਣ ਵਾਲਾ ਮੰਤਰ।",
+        "gu": "ભગવાન વિષ્ણુનાં મુખ્ય સ્વરૂપોનું સામૂહિક સ્મરણ કરાવતો મંત્ર.",
+        "mr": "भगवान विष्णूच्या प्रमुख स्वरूपांचे सामूहिक स्मरण करून देणारा मंत्र.",
+        "bn": "ভগবান বিষ্ণুর প্রধান রূপসমূহের সম্মিলিত স্মরণ করানো মন্ত্র।",
+        "as": "ভগৱান বিষ্ণুৰ প্ৰধান স্বৰূপসমূহৰ সামূহিক স্মৰণ কৰোৱা মন্ত্ৰ।",
+        "ta": "பகவான் விஷ்ணுவின் முதன்மைத் திருவடிவங்களையும் நாமங்களையும் ஒருசேரப் போற்றும் மந்திரம்.",
+        "te": "శ్రీ మహావిష్ణువు యొక్క ప్రధాన స్వరూపాలు మరియు నామాలను సమష్టిగా స్మరించే మంత్రం.",
+        "kn": "ಭಗವಾನ್ ವಿಷ್ಣುವಿನ ಪ್ರಮುಖ ರೂಪಗಳು ಮತ್ತು ನಾಮಗಳನ್ನು ಸಾಮೂಹಿಕವಾಗಿ ಸ್ಮರಿಸುವ ಮಂತ್ರ.",
+        "ml": "ഭഗവാൻ വിഷ്ണുവിന്റെ പ്രധാന രൂപങ്ങളെയും നാമങ്ങളെയും ഒരുമിച്ച് സ്മരിക്കുന്ന മന്ത്രം.",
+        "or": "ଭଗବାନ ବିଷ୍ଣୁଙ୍କ ପ୍ରମୁଖ ସ୍ୱରୂପଗୁଡ଼ିକର ସାମୂହିକ ସ୍ମରଣ କରାଉଥିବା ମନ୍ତ୍ର।",
+        "ne": "भगवान् विष्णुका प्रमुख स्वरूपहरूको सामूहिक स्मरण गराउने मन्त्र।",
+        "fr": "Une invocation collective des principales formes et noms du Seigneur Vishnou.",
+        "de": "Eine gemeinsame Anrufung der wichtigsten Formen und Namen von Gott Vishnu.",
+        "es": "Una invocación colectiva de las principales formas y nombres del Señor Vishnu.",
+        "pt": "Uma invocação coletiva das principais formas e nomes do Senhor Vishnu.",
+        "id": "Seruan doa kolektif untuk memuliakan wujud-wujud utama dan nama suci Dewa Wisnu.",
+        "th": "มนตราอัญเชิญพระนามและปางสำคัญทั้งห้าของพระวิษณุร่วมกัน"
       },
       "meaning": {
         "hi": "मैं भगवान विष्णु के विभिन्न दिव्य स्वरूपों को प्रणाम करता हूँ।",
-        "en": "I bow to the various divine manifestations of Lord Vishnu."
+        "en": "I bow to the various divine manifestations of Lord Vishnu.",
+        "sa": "भगवतः विष्णोः विविधानि दिव्यस्वरूपाणि प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਵਿਸ਼ਨੂੰ ਦੇ ਵੱਖ-ਵੱਖ ਦਿਵਿਆ ਸਰੂਪਾਂ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન વિષ્ણુનાં વિવિધ દિવ્ય સ્વરૂપોને પ્રણામ કરું છું.",
+        "mr": "मी भगवान विष्णूच्या विविध दिव्य स्वरूपांना प्रणाम करतो.",
+        "bn": "আমি ভগবান বিষ্ণুর বিভিন্ন দিব্য রূপকে প্রণাম করি।",
+        "as": "মই ভগৱান বিষ্ণুৰ বিভিন্ন দিব্য স্বৰূপক প্ৰণাম জনাওঁ।",
+        "ta": "பகவான் விஷ்ணுவின் பல்வேறு தெய்வீக வடிவங்களை வணங்குகிறேன்.",
+        "te": "శ్రీ మహావిష్ణువు యొక్క వివిధ దివ్య స్వరూపాలకు నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಭಗವಾನ್ ವಿಷ್ಣುವಿನ ವಿವಿಧ ದಿವ್ಯ ಸ್ವರೂಪಗಳಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഭഗവാൻ വിഷ്ണുവിന്റെ വിവിധ ദിവ്യരൂപങ്ങളെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ବିଷ୍ଣୁଙ୍କ ବିଭିନ୍ନ ଦିବ୍ୟ ସ୍ୱରୂପକୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् विष्णुका विभिन्न दिव्य स्वरूपहरूलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant les diverses manifestations divines du Seigneur Vishnou.",
+        "de": "Ich verneige mich vor den verschiedenen göttlichen Erscheinungsformen des Herrn Vishnu.",
+        "es": "Me inclino ante las diversas manifestaciones divinas del Señor Vishnu.",
+        "pt": "Eu me inclino diante das diversas manifestações divinas do Senhor Vishnu.",
+        "id": "Aku bersujud kepada berbagai manifestasi ilahi Dewa Wisnu.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่ปางอันศักดิ์สิทธิ์นานาประการแห่งพระวิษณุ"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,96 @@
           "vishnu",
           "pancharupa",
           "narayana"
+        ],
+        "sa": [
+          "विष्णुः",
+          "पञ्चरूपः",
+          "नारायणः"
+        ],
+        "pa": [
+          "ਵਿਸ਼ਨੂੰ",
+          "ਪੰਚਰੂਪ",
+          "ਨਾਰਾਇਣ"
+        ],
+        "gu": [
+          "વિષ્ણુ",
+          "પંચરૂપ",
+          "નારાયણ"
+        ],
+        "mr": [
+          "विष्णू",
+          "पंचरूप",
+          "नारायण"
+        ],
+        "bn": [
+          "বিষ্ণু",
+          "পঞ্চরূপ",
+          "নারায়ণ"
+        ],
+        "as": [
+          "বিষ্ণু",
+          "পঞ্চৰূপ",
+          "নাৰায়ণ"
+        ],
+        "ta": [
+          "விஷ்ணு",
+          "பஞ்சரூபம்",
+          "நாராயணன்"
+        ],
+        "te": [
+          "విష్ణువు",
+          "పంచరూపం",
+          "నారాయణుడు"
+        ],
+        "kn": [
+          "ವಿಷ್ಣು",
+          "ಪಂಚರೂಪ",
+          "ನಾರಾಯಣ"
+        ],
+        "ml": [
+          "വിഷ്ണു",
+          "പഞ്ചരൂപം",
+          "നാരായണൻ"
+        ],
+        "or": [
+          "ବିଷ୍ଣୁ",
+          "ପଞ୍ଚରୂପ",
+          "ନାରାୟଣ"
+        ],
+        "ne": [
+          "विष्णु",
+          "पञ्चरूप",
+          "नारायण"
+        ],
+        "fr": [
+          "vishnou",
+          "pancharupa",
+          "narayana"
+        ],
+        "de": [
+          "vishnu",
+          "pancharupa",
+          "narayana"
+        ],
+        "es": [
+          "vishnu",
+          "pancharupa",
+          "narayana"
+        ],
+        "pt": [
+          "vishnu",
+          "pancharupa",
+          "narayana"
+        ],
+        "id": [
+          "wisnu",
+          "pancharupa",
+          "narayana"
+        ],
+        "th": [
+          "พระวิษณุ",
+          "ปัญจรูปะ",
+          "พระนารายณ์"
         ]
       },
       "audio": ""

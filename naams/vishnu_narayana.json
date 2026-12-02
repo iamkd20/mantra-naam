@@ -5,70 +5,250 @@
       "id": "v_vishnu",
       "name": {
         "hi": "विष्णु",
-        "en": "Vishnu"
+        "en": "Vishnu",
+        "sa": "विष्णु",
+        "pa": "ਵਿਸ਼੍ਣੁ",
+        "gu": "વિષ્ણુ",
+        "mr": "विष्णु",
+        "bn": "বিষ্ণু",
+        "as": "ৱিষ্ণু",
+        "ta": "விஷ்ணு",
+        "te": "విష్ణు",
+        "kn": "ವಿಷ್ಣು",
+        "ml": "വിഷ്ണു",
+        "or": "ବିଷ୍ଣୁ",
+        "ne": "विष्णु",
+        "fr": "Vishnu",
+        "de": "Vishnu",
+        "es": "Vishnu",
+        "pt": "Vishnu",
+        "id": "Vishnu",
+        "th": "Vishnu"
       }
     },
     {
       "id": "v_narayana",
       "name": {
         "hi": "नारायण",
-        "en": "Narayana"
+        "en": "Narayana",
+        "sa": "नारायण",
+        "pa": "ਨਾਰਾਯਣ",
+        "gu": "નારાયણ",
+        "mr": "नारायण",
+        "bn": "নারাযণ",
+        "as": "নাৰাযণ",
+        "ta": "நாராயண",
+        "te": "నారాయణ",
+        "kn": "ನಾರಾಯಣ",
+        "ml": "നാരായണ",
+        "or": "ନାରାଯଣ",
+        "ne": "नारायण",
+        "fr": "Narayana",
+        "de": "Narayana",
+        "es": "Narayana",
+        "pt": "Narayana",
+        "id": "Narayana",
+        "th": "Narayana"
       }
     },
     {
       "id": "v_hari",
       "name": {
         "hi": "हरि",
-        "en": "Hari"
+        "en": "Hari",
+        "sa": "हरि",
+        "pa": "ਹਰਿ",
+        "gu": "હરિ",
+        "mr": "हरि",
+        "bn": "হরি",
+        "as": "হৰি",
+        "ta": "ஹரி",
+        "te": "హరి",
+        "kn": "ಹರಿ",
+        "ml": "ഹരി",
+        "or": "ହରି",
+        "ne": "हरि",
+        "fr": "Hari",
+        "de": "Hari",
+        "es": "Hari",
+        "pt": "Hari",
+        "id": "Hari",
+        "th": "Hari"
       }
     },
     {
       "id": "v_keshava",
       "name": {
         "hi": "केशव",
-        "en": "Keshava"
+        "en": "Keshava",
+        "sa": "केशव",
+        "pa": "ਕੇਸ਼ਵ",
+        "gu": "કેશવ",
+        "mr": "केशव",
+        "bn": "কেশব",
+        "as": "কেশৱ",
+        "ta": "கேஶவ",
+        "te": "కేశవ",
+        "kn": "ಕೇಶವ",
+        "ml": "കേശവ",
+        "or": "କେଶବ",
+        "ne": "केशव",
+        "fr": "Keshava",
+        "de": "Keshava",
+        "es": "Keshava",
+        "pt": "Keshava",
+        "id": "Keshava",
+        "th": "Keshava"
       }
     },
     {
       "id": "v_madhava",
       "name": {
         "hi": "माधव",
-        "en": "Madhava"
+        "en": "Madhava",
+        "sa": "माधव",
+        "pa": "ਮਾਧਵ",
+        "gu": "માધવ",
+        "mr": "माधव",
+        "bn": "মাধব",
+        "as": "মাধৱ",
+        "ta": "மாதவ",
+        "te": "మాధవ",
+        "kn": "ಮಾಧವ",
+        "ml": "മാധവ",
+        "or": "ମାଧବ",
+        "ne": "माधव",
+        "fr": "Madhava",
+        "de": "Madhava",
+        "es": "Madhava",
+        "pt": "Madhava",
+        "id": "Madhava",
+        "th": "Madhava"
       }
     },
     {
       "id": "v_govinda",
       "name": {
         "hi": "गोविन्द",
-        "en": "Govinda"
+        "en": "Govinda",
+        "sa": "गोविन्द",
+        "pa": "ਗੋਵਿਨ੍ਦ",
+        "gu": "ગોવિન્દ",
+        "mr": "गोविन्द",
+        "bn": "গোবিন্দ",
+        "as": "গোৱিন্দ",
+        "ta": "கோவிந்த",
+        "te": "గోవిన్ద",
+        "kn": "ಗೋವಿನ್ದ",
+        "ml": "ഗോവിന്ദ",
+        "or": "ଗୋବିନ୍ଦ",
+        "ne": "गोविन्द",
+        "fr": "Govinda",
+        "de": "Govinda",
+        "es": "Govinda",
+        "pt": "Govinda",
+        "id": "Govinda",
+        "th": "Govinda"
       }
     },
     {
       "id": "v_padmanabha",
       "name": {
         "hi": "पद्मनाभ",
-        "en": "Padmanabha"
+        "en": "Padmanabha",
+        "sa": "पद्मनाभ",
+        "pa": "ਪਦ੍ਮਨਾਭ",
+        "gu": "પદ્મનાભ",
+        "mr": "पद्मनाभ",
+        "bn": "পদ্মনাভ",
+        "as": "পদ্মনাভ",
+        "ta": "பத்மநாப",
+        "te": "పద్మనాభ",
+        "kn": "ಪದ್ಮನಾಭ",
+        "ml": "പദ്മനാഭ",
+        "or": "ପଦ୍ମନାଭ",
+        "ne": "पद्मनाभ",
+        "fr": "Padmanabha",
+        "de": "Padmanabha",
+        "es": "Padmanabha",
+        "pt": "Padmanabha",
+        "id": "Padmanabha",
+        "th": "Padmanabha"
       }
     },
     {
       "id": "v_damodara",
       "name": {
         "hi": "दामोदर",
-        "en": "Damodara"
+        "en": "Damodara",
+        "sa": "दामोदर",
+        "pa": "ਦਾਮੋਦਰ",
+        "gu": "દામોદર",
+        "mr": "दामोदर",
+        "bn": "দামোদর",
+        "as": "দামোদৰ",
+        "ta": "தாமோதர",
+        "te": "దామోదర",
+        "kn": "ದಾಮೋದರ",
+        "ml": "ദാമോദര",
+        "or": "ଦାମୋଦର",
+        "ne": "दामोदर",
+        "fr": "Damodara",
+        "de": "Damodara",
+        "es": "Damodara",
+        "pt": "Damodara",
+        "id": "Damodara",
+        "th": "Damodara"
       }
     },
     {
       "id": "v_mukunda",
       "name": {
         "hi": "मुकुंद",
-        "en": "Mukunda"
+        "en": "Mukunda",
+        "sa": "मुकुंद",
+        "pa": "ਮੁਕੁਂਦ",
+        "gu": "મુકુંદ",
+        "mr": "मुकुंद",
+        "bn": "মুকুংদ",
+        "as": "মুকুংদ",
+        "ta": "முகும்த",
+        "te": "ముకుంద",
+        "kn": "ಮುಕುಂದ",
+        "ml": "മുകുംദ",
+        "or": "ମୁକୁଂଦ",
+        "ne": "मुकुंद",
+        "fr": "Mukunda",
+        "de": "Mukunda",
+        "es": "Mukunda",
+        "pt": "Mukunda",
+        "id": "Mukunda",
+        "th": "Mukunda"
       }
     },
     {
       "id": "v_janardana",
       "name": {
         "hi": "जनार्दन",
-        "en": "Janardana"
+        "en": "Janardana",
+        "sa": "जनार्दन",
+        "pa": "ਜਨਾਰ੍ਦਨ",
+        "gu": "જનાર્દન",
+        "mr": "जनार्दन",
+        "bn": "জনার্দন",
+        "as": "জনাৰ্দন",
+        "ta": "ஜநார்தந",
+        "te": "జనార్దన",
+        "kn": "ಜನಾರ್ದನ",
+        "ml": "ജനാര്ദന",
+        "or": "ଜନାର୍ଦନ",
+        "ne": "जनार्दन",
+        "fr": "Janardana",
+        "de": "Janardana",
+        "es": "Janardana",
+        "pt": "Janardana",
+        "id": "Janardana",
+        "th": "Janardana"
       }
     }
   ]

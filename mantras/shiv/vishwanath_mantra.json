@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "विश्वनाथ मंत्र",
-    "en": "Vishwanath Mantra"
+    "en": "Vishwanath Mantra",
+    "sa": "विश्वनाथमन्त्रः",
+    "pa": "ਵਿਸ਼ਵਨਾਥ ਮੰਤਰ",
+    "gu": "વિશ્વનાથ મંત્ર",
+    "mr": "विश्वनाथ मंत्र",
+    "bn": "বিশ্বনাথ মন্ত্র",
+    "as": "বিশ্বনাথ মন্ত্ৰ",
+    "ta": "விஸ்வநாதர் மந்திரம்",
+    "te": "విశ్వనాథ మంత్రం",
+    "kn": "ವಿಶ್ವನಾಥ ಮಂತ್ರ",
+    "ml": "വിശ്വനാഥ മന്ത്രം",
+    "or": "ବିଶ୍ୱନାଥ ମନ୍ତ୍ର",
+    "ne": "विश्वनाथ मन्त्र",
+    "fr": "Mantra de Vishwanath",
+    "de": "Vishwanath-Mantra",
+    "es": "Mantra de Vishwanath",
+    "pt": "Mantra de Vishwanath",
+    "id": "Mantra Vishwanath",
+    "th": "มนต์พระวิศวนาถ"
   },
   "mantras": [
     {
       "id": "vishwanath_mantra",
       "title": {
         "hi": "विश्वनाथ मंत्र",
-        "en": "Vishwanath Mantra"
+        "en": "Vishwanath Mantra",
+        "sa": "विश्वनाथमन्त्रः",
+        "pa": "ਵਿਸ਼ਵਨਾਥ ਮੰਤਰ",
+        "gu": "વિશ્વનાથ મંત્ર",
+        "mr": "विश्वनाथ मंत्र",
+        "bn": "বিশ্বনাথ মন্ত্র",
+        "as": "বিশ্বনাথ মন্ত্ৰ",
+        "ta": "விஸ்வநாதர் மந்திரம்",
+        "te": "విశ్వనాథ మంత్రం",
+        "kn": "ವಿಶ್ವನಾಥ ಮಂತ್ರ",
+        "ml": "വിശ്വനാഥ മന്ത്രം",
+        "or": "ବିଶ୍ୱନାଥ ମନ୍ତ୍ର",
+        "ne": "विश्वनाथ मन्त्र",
+        "fr": "Mantra de Vishwanath",
+        "de": "Vishwanath-Mantra",
+        "es": "Mantra de Vishwanath",
+        "pt": "Mantra de Vishwanath",
+        "id": "Mantra Vishwanath",
+        "th": "มนต์พระวิศวนาถ"
       },
       "mantra": {
         "hi": "ॐ विश्वनाथाय नमः ॥",
-        "en": "Om Vishwanathaya Namah."
+        "en": "Om Vishwanathaya Namah.",
+        "sa": "ॐ विश्वनाथाय नमः ॥",
+        "pa": "ॐ ਵਿਸ਼੍ਵਨਾਥਾਯ ਨਮਹ ॥",
+        "gu": "ૐ વિશ્વનાથાય નમઃ ॥",
+        "mr": "ॐ विश्वनाथाय नमः ॥",
+        "bn": "ॐ বিশ্বনাথায নমঃ ॥",
+        "as": "ॐ ৱিশ্ৱনাথায নমঃ ॥",
+        "ta": "ஓம் விஶ்வநாதாய நமஃ ..",
+        "te": "ఓం విశ్వనాథాయ నమః ॥",
+        "kn": "ಓಂ ವಿಶ್ವನಾಥಾಯ ನಮಃ ॥",
+        "ml": "ഓം വിശ്വനാഥായ നമഃ ॥",
+        "or": "ଓଁ ବିଶ୍ବନାଥାଯ ନମଃ ॥",
+        "ne": "ॐ विश्वनाथाय नमः ॥",
+        "fr": "Om Vishwanathaya Namah.",
+        "de": "Om Vishwanathaya Namah.",
+        "es": "Om Vishwanathaya Namah.",
+        "pt": "Om Vishwanathaya Namah.",
+        "id": "Om Vishwanathaya Namah.",
+        "th": "Om Vishwanathaya Namah."
       },
       "description": {
         "hi": "विश्वनाथ मंत्र भगवान शिव के विश्वनाथ स्वरूप को समर्पित पवित्र नाम-जप मंत्र है। 'विश्वनाथ' का अर्थ है सम्पूर्ण विश्व के स्वामी। काशी विश्वनाथ ज्योतिर्लिंग भगवान शिव के बारह ज्योतिर्लिंगों में अत्यंत पूजनीय है। इस मंत्र का श्रद्धापूर्वक जप भगवान विश्वनाथ की कृपा, आध्यात्मिक उन्नति, मानसिक शांति तथा शिव भक्ति के लिए किया जाता है।",
-        "en": "The Vishwanath Mantra is a sacred devotional chant dedicated to Lord Shiva as Vishwanath, the Lord of the Universe. Kashi Vishwanath is one of the twelve revered Jyotirlingas and holds immense significance in Hindu tradition. This mantra is traditionally chanted to seek Lord Vishwanath's blessings, inner peace, devotion, and spiritual growth."
+        "en": "The Vishwanath Mantra is a sacred devotional chant dedicated to Lord Shiva as Vishwanath, the Lord of the Universe. Kashi Vishwanath is one of the twelve revered Jyotirlingas and holds immense significance in Hindu tradition. This mantra is traditionally chanted to seek Lord Vishwanath's blessings, inner peace, devotion, and spiritual growth.",
+        "sa": "विश्वनाथमन्त्रः भगवतः शिवस्य विश्वनाथस्वरूपाय समर्पितः पवित्रः नामजपमन्त्रः अस्ति। 'विश्वनाथः' इत्यस्य अर्थः सम्पूर्णविश्वस्य स्वामी। काशीविश्वनाथज्योतिर्लिङ्गं भगवतः शिवस्य द्वादशज्योतिर्लिङ्गेषु अत्यन्तं पूजनीयम् अस्ति। अस्य मन्त्रस्य श्रद्धया जपः विश्वनाथकृपायै आध्यात्मिकोन्नतये मानसिकशान्तये शिवभक्तये च क्रियते।",
+        "pa": "ਵਿਸ਼ਵਨਾਥ ਮੰਤਰ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਵਿਸ਼ਵਨਾਥ ਸਰੂਪ ਨੂੰ ਸਮਰਪਿਤ ਪਵਿੱਤਰ ਨਾਮ-ਜਾਪ ਮੰਤਰ ਹੈ। 'ਵਿਸ਼ਵਨਾਥ' ਦਾ ਅਰਥ ਹੈ ਸਾਰੇ ਬ੍ਰਹਿਮੰਡ ਦੇ ਸੁਆਮੀ। ਕਾਸ਼ੀ ਵਿਸ਼ਵਨਾਥ ਜੋਤਿਰਲਿੰਗ ਬਾਰਾਂ ਜੋਤਿਰਲਿੰਗਾਂ ਵਿੱਚੋਂ ਬਹੁਤ ਪੂਜਨੀਕ ਹੈ। ਸ਼ਰਧਾ ਨਾਲ ਇਸ ਦਾ ਜਾਪ ਭਗਵਾਨ ਵਿਸ਼ਵਨਾਥ ਦੀ ਕਿਰਪਾ, ਮਾਨਸਿਕ ਸ਼ਾਂਤੀ, ਭਗਤੀ ਅਤੇ ਅਧਿਆਤਮਿਕ ਤਰੱਕੀ ਲਈ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
+        "gu": "વિશ્વનાથ મંત્ર ભગવાન શિવના વિશ્વનાથ સ્વરૂપને સમર્પિત પવિત્ર નામ-જાપ મંત્ર છે. 'વિશ્વનાથ' નો અર્થ સમગ્ર વિશ્વના સ્વામી થાય છે. કાશી વિશ્વનાથ જ્યોતિર્લિંગ બાર જ્યોતિર્લિંગોમાં અત્યંત પૂજનીય છે. આ મંત્રનો જાપ ભગવાન વિશ્વનાથની કૃપા, માનસિક શાંતિ, ભક્તિ અને આધ્યાત્મિક ઉન્નતિ માટે કરવામાં આવે છે.",
+        "mr": "विश्वनाथ मंत्र हा भगवान शिवाच्या विश्वनाथ स्वरूपाला समर्पित पवित्र नामजप मंत्र आहे. 'विश्वनाथ' म्हणजे संपूर्ण विश्वाचे स्वामी. काशी विश्वनाथ ज्योतिर्लिंग बारा ज्योतिर्लिंगांपैकी अत्यंत पूजनीय आहे. या मंत्राचा जप भगवान विश्वनाथांची कृपा, मानसिक शांती, भक्ती आणि आध्यात्मिक प्रगतीसाठी केला जातो.",
+        "bn": "বিশ্বনাথ মন্ত্র ভগবান শিবের বিশ্বনাথ (জগতের অধিপতি) রূপে উৎসর্গীকৃত পবিত্র নাম-জপ মন্ত্র। কাশী বিশ্বনাথ দ্বাদশ জ্যোতির্লিঙ্গের অন্যতম এবং হিন্দু পরম্পরায় অত্যন্ত পূজনীয়। ভগবান বিশ্বনাথের কৃপা, মানসিক শান্তি, ভক্তি ও আধ্যাত্মিক উন্নতির জন্য এই মন্ত্র জপ করা হয়।",
+        "as": "বিশ্বনাথ মন্ত্ৰ ভগৱান শিৱৰ বিশ্বনাথ (সমগ্ৰ বিশ্বৰ স্বামী) স্বৰূপত উৎসৰ্গিত পৱিত্ৰ নাম-জপ মন্ত্ৰ। কাশী বিশ্বনাথ বাৰটা জ্যোতিৰ্লিঙ্গৰ অন্যতম। ভগৱান বিশ্বনাথৰ কৃপা, মানসিক শান্তি, ভক্তি আৰু আধ্যাত্মিক উন্নতিৰ বাবে এই মন্ত্ৰ জপ কৰা হয়।",
+        "ta": "விஸ்வநாதர் மந்திரம் பிரபஞ்சத்தின் தலைவரான விஸ்வநாத சிவபெருமானுக்கு அர்ப்பணிக்கப்பட்ட புனித மந்திரமாகும். பன்னிரு ஜோதிர்லிங்கங்களில் ஒன்றான காசி விஸ்வநாதர் திருத்தலம் இந்து மரபில் மிகவும் போற்றப்படுகிறது. இவரது அருள், மன அமைதி, பக்தி மற்றும் ஆன்மீக வளர்ச்சிக்காக இது ஜபிக்கப்படுகிறது.",
+        "te": "విశ్వనాథ మంత్రం విశ్వాధిపతి అయిన విశ్వనాథ శివునికి అంకితమైన పవిత్ర మంత్రం. ద్వాదశ జ్యోతిర్లింగాలలో ఒకటైన కాశీ విశ్వనాథ క్షేత్రం అత్యంత పవిత్రమైనది. విశ్వనాథుని అనుగ్రహం, మనశ్శాంతి, భక్తి మరియు ఆధ్యాత్మిక అభివృద్ధి కోసం దీనిని జపిస్తారు.",
+        "kn": "ವಿಶ್ವನಾಥ ಮಂತ್ರವು ವಿಶ್ವದ ಒಡೆಯನಾದ ವಿಶ್ವನಾಥ ರೂಪದ ಶಿವನಿಗೆ ಸಮರ್ಪಿತವಾದ ಪವಿತ್ರ ಮಂತ್ರವಾಗಿದೆ. ದ್ವಾದಶ ಜ್ಯೋತಿರ್ಲಿಂಗಗಳಲ್ಲಿ ಒಂದಾದ ಕಾಶಿ ವಿಶ್ವನಾಥವು ಅತ್ಯಂತ ಪೂಜನೀಯವಾಗಿದೆ. ವಿಶ್ವನಾಥರ ಅನುಗ್ರಹ, ಮನಃಶಾಂತಿ, ಭಕ್ತಿ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರಗತಿಗಾಗಿ ಇದನ್ನು ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "വിശ്വനാഥ മന്ത്രം പ്രപഞ്ചനാഥനായ വിശ്വനാഥ ശിവന് സമർപ്പിച്ചിട്ടുള്ള പുണ്യ മന്ത്രമാണ്. പന്ത്രണ്ട് ജ്യോതിർലിംഗങ്ങളിൽ ഒന്നായ കാശി വിശ്വനാഥ ക്ഷേത്രം അതിപ്രശസ്തമാണ്. ഭഗവാന്റെ അനുഗ്രഹത്തിനും മനഃശാന്തിക്കും ഭക്തിക്കും ആത്മീയ വളർച്ചയ്ക്കുമായി ഈ മന്ത്രം ജപിക്കുന്നു.",
+        "or": "ବିଶ୍ୱନାଥ ମନ୍ତ୍ର ଭଗବାନ ଶିବଙ୍କ ବିଶ୍ୱନାଥ (ସମ୍ପୂର୍ଣ୍ଣ ବିଶ୍ୱର ସ୍ୱାମୀ) ସ୍ୱରୂପଙ୍କୁ ସମର୍ପିତ ପବିତ୍ର ନାମ-ଜପ ମନ୍ତ୍ର। କାଶୀ ବିଶ୍ୱନାଥ ଦ୍ୱାଦଶ ଜ୍ୟୋତିର୍ଲିଙ୍ଗଙ୍କ ମଧ୍ୟରେ ଅତ୍ୟନ୍ତ ପୂଜନୀୟ। ଭଗବାନ ବିଶ୍ୱନାଥଙ୍କ କୃପା, ମାନସିକ ଶାନ୍ତି ଓ ଆଧ୍ୟାତ୍ମିକ ଉନ୍ନତି ପାଇଁ ଏହା ଜପ କରାଯାଏ।",
+        "ne": "विश्वनाथ मन्त्र भगवान् शिवको विश्वनाथ स्वरूपमा समर्पित पवित्र नाम-जप मन्त्र हो। 'विश्वनाथ' को अर्थ सम्पूर्ण विश्वका स्वामी हो। काशी विश्वनाथ ज्योतिर्लिङ्ग भगवान् शिवका बाह्र ज्योतिर्लिङ्गमध्ये अत्यन्त पूजनीय छ। श्रद्धापूर्वक यस मन्त्रको जप भगवान् विश्वनाथको कृपा, आध्यात्मिक उन्नति, मानसिक शान्ति र शिवभक्तिका लागि गरिन्छ।",
+        "fr": "Le mantra de Vishwanath est un chant sacré dédié au Seigneur Shiva sous sa forme de Vishwanath, le Seigneur de l'Univers. Kashi Vishwanath est l'un des douze Jyotirlingas vénérés et revêt une importance immense dans la tradition hindoue. Il est récité pour recevoir ses bénédictions, la paix intérieure, la dévotion et l'éveil spirituel.",
+        "de": "Das Vishwanath-Mantra ist ein heiliger Gesang an Shiva als Vishwanath, den Herrn des Universums. Kashi Vishwanath ist eines der zwölf verehrten Jyotirlingas und besitzt in der hinduistischen Tradition immense Bedeutung. Es wird traditionell für seinen Segen, inneren Frieden, Hingabe und spirituelles Wachstum gechantet.",
+        "es": "El mantra de Vishwanath es un canto sagrado dedicado al Señor Shiva como Vishwanath, el Señor del Universo. Kashi Vishwanath es uno de los doce Jyotirlingas venerados y posee una inmensa relevancia en la tradición hindú. Se recita para pedir sus bendiciones, paz interior, devoción y crecimiento espiritual.",
+        "pt": "O mantra de Vishwanath é um canto sagrado dedicado ao Senhor Shiva como Vishwanath, o Senhor do Universo. Kashi Vishwanath é um dos doze Jyotirlingas reverenciados e tem imensa relevância na tradição hindu. É entoado para buscar suas bênçãos, paz interior, devoção e crescimento espiritual.",
+        "id": "Mantra Vishwanath adalah lantunan suci yang dipersembahkan kepada Dewa Siwa sebagai Vishwanath, Penguasa Alam Semesta. Kashi Vishwanath adalah salah satu dari dua belas Jyotirlinga suci yang sangat dihormati dalam tradisi Hindu. Mantra ini dilantunkan untuk memohon berkah Vishwanath, kedamaian batin, bakti, dan pertumbuhan spiritual.",
+        "th": "มนต์พระวิศวนาถเป็นบทสวดอันศักดิ์สิทธิ์ที่อุทิศแด่พระศิวะในพระนามวิศวนาถ เจ้าแห่งจักรวาล กาศีวิศวนาถเป็นหนึ่งในสิบสองชโยติรลึงค์อันเป็นที่เคารพยิ่งในประเพณีฮินดู นิยมสวดเพื่อขอพร ความสงบภายในใจ ความภักดี และความเจริญทางจิตวิญญาณ"
       },
       "meaning": {
         "hi": "मैं सम्पूर्ण विश्व के स्वामी भगवान विश्वनाथ को प्रणाम करता हूँ। वे हमें ज्ञान, करुणा, धर्म, आध्यात्मिक प्रकाश तथा मोक्षमार्ग की प्रेरणा प्रदान करें।",
-        "en": "I bow to Lord Vishwanath, the Lord of the Universe. May He bless us with wisdom, compassion, righteousness, spiritual illumination, and guidance toward liberation."
+        "en": "I bow to Lord Vishwanath, the Lord of the Universe. May He bless us with wisdom, compassion, righteousness, spiritual illumination, and guidance toward liberation.",
+        "sa": "सम्पूर्णविश्वस्य स्वामिनं भगवन्तं विश्वनाथं प्रणमामि। सः अस्मभ्यं ज्ञानं करुणां धर्मम् आध्यात्मिकप्रकाशं मोक्षमार्गप्रेरणां च प्रयच्छतु।",
+        "pa": "ਮੈਂ ਸਾਰੇ ਬ੍ਰਹਿਮੰਡ ਦੇ ਸੁਆਮੀ ਭਗਵਾਨ ਵਿਸ਼ਵਨਾਥ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ। ਉਹ ਸਾਨੂੰ ਗਿਆਨ, ਕਰੁਣਾ, ਧਰਮ, ਅਧਿਆਤਮਿਕ ਪ੍ਰਕਾਸ਼ ਅਤੇ ਮੁਕਤੀ ਦੇ ਮਾਰਗ 'ਤੇ ਚੱਲਣ ਦੀ ਪ੍ਰੇਰਨਾ ਦੇਣ।",
+        "gu": "હું સમગ્ર વિશ્વના સ્વામી ભગવાન વિશ્વનાથને પ્રણામ કરું છું. તેઓ અમને જ્ઞાન, કરુણા, ધર્મ, આધ્યાત્મિક પ્રકાશ અને મોક્ષમાર્ગની પ્રેરણા પ્રદાન કરે.",
+        "mr": "मी संपूर्ण विश्वाचे स्वामी भगवान विश्वनाथांना वंदन करतो. ते आम्हाला ज्ञान, करुणा, धर्म, आध्यात्मिक प्रकाश आणि मोक्षमार्गाची प्रेरणा देवोत.",
+        "bn": "আমি সমগ্র বিশ্বের অধিপতি ভগবান বিশ্বনাথকে প্রণাম করি। তিনি যেন আমাদের জ্ঞান, করুণা, ধর্ম, আধ্যাত্মিক আলোক এবং মুক্তির পথের দিশা দান করেন।",
+        "as": "মই সমগ্ৰ বিশ্বৰ স্বামী ভগৱান বিশ্বনাথক প্ৰণাম কৰোঁ। তেওঁ আমাক জ্ঞান, কৰুণা, ধৰ্ম, আধ্যাত্মিক পোহৰ আৰু মোক্ষমাৰ্গৰ প্ৰেৰণা প্ৰদান কৰক।",
+        "ta": "அகில உலகிற்கும் நாயகனான பகவான் விஸ்வநாதரை வணங்குகிறேன். அவர் நமக்கு ஞானம், கருணை, தர்மம், ஆன்மீக ஒளி மற்றும் முக்திக்கான வழிகாட்டுதலை அருள்வாராக.",
+        "te": "విశ్వాధిపతి అయిన భగవాన్ విశ్వనాథునికి నమస్కరిస్తున్నాను. ఆయన మాకు జ్ఞానం, కరుణ, ధర్మం, ఆధ్యాత్మిక వెలుగు మరియు మోక్ష మార్గదర్శకత్వాన్ని ప్రసాదించుగాక.",
+        "kn": "ವಿಶ್ವದ ಒಡೆಯನಾದ ಭಗವಾನ್ ವಿಶ್ವನಾಥರಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ. ಅವರು ನಮಗೆ ಜ್ಞಾನ, ಕರುಣೆ, ಧರ್ಮ, ಆಧ್ಯಾತ್ಮಿಕ ಬೆಳಕು ಮತ್ತು ಮೋಕ್ಷದ ಮಾರ್ಗದರ್ಶನವನ್ನು ಅನುಗ್ರಹಿಸಲಿ.",
+        "ml": "പ്രപഞ്ചനാഥനായ ഭഗവാൻ വിശ്വനാഥനെ ഞാൻ നമിക്കുന്നു. അദ്ദേഹം നമുക്ക് ജ്ഞാനവും കരുണയും ധർമ്മവും ആത്മീയ പ്രകാശവും മോക്ഷമാർഗ്ഗവും നൽകി അനുഗ്രഹിക്കട്ടെ.",
+        "or": "ମୁଁ ସମ୍ପୂର୍ଣ୍ଣ ବିଶ୍ୱର ସ୍ୱାମୀ ଭଗବାନ ବିଶ୍ୱନାଥଙ୍କୁ ପ୍ରଣାମ କରୁଛି। ସେ ଆମକୁ ଜ୍ଞାନ, କରୁଣା, ଧର୍ମ, ଆଧ୍ୟାତ୍ମିକ ଆଲୋକ ଓ ମୋକ୍ଷମାର୍ଗର ପ୍ରେରଣା ଦିଅନ୍ତୁ।",
+        "ne": "म सम्पूर्ण विश्वका स्वामी भगवान् विश्वनाथलाई प्रणाम गर्दछु। उहाँले हामीलाई ज्ञान, करुणा, धर्म, आध्यात्मिक प्रकाश तथा मोक्षमार्गको प्रेरणा प्रदान गरून्।",
+        "fr": "Je m'incline devant le Seigneur Vishwanath, le Maître de l'Univers. Puisse-t-il nous bénir de sagesse, de compassion, de droiture, d'illumination spirituelle et de guidance vers la libération.",
+        "de": "Ich verneige mich vor Vishwanath, dem Herrn des Universums. Möge er uns mit Weisheit, Mitgefühl, Rechtschaffenheit, spiritueller Erleuchtung und Führung zur Befreiung segnen.",
+        "es": "Me inclino ante el Señor Vishwanath, el Señor del Universo. Que nos bendiga con sabiduría, compasión, rectitud, iluminación espiritual y guía hacia la liberación.",
+        "pt": "Curvo-me diante do Senhor Vishwanath, o Senhor do Universo. Que ele nos abençoe com sabedoria, compaixão, retidão, iluminação espiritual e orientação rumo à liberação.",
+        "id": "Aku bersujud kepada Dewa Vishwanath, Penguasa Alam Semesta. Semoga Beliau memberkahi kami dengan kebijaksanaan, kasih sayang, kebenaran, pencerahan spiritual, dan bimbingan menuju pembebasan.",
+        "th": "ข้าพเจ้าขอน้อมสักการะแด่พระวิศวนาถ เจ้าแห่งจักรวาล ขอพระองค์ทรงประทานปัญญา ความเมตตา ธรรมะ แสงสว่างทางจิตวิญญาณ และแนวทางสู่ความหลุดพ้นแก่เราด้วยเทอญ"
       },
       "keywords": {
         "hi": [
@@ -73,6 +163,163 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "विश्वनाथमन्त्रः",
+          "काशीविश्वनाथः",
+          "शिवमन्त्रः",
+          "महादेवः",
+          "विश्वनाथः",
+          "काशी",
+          "ज्योतिर्लिङ्गम्"
+        ],
+        "pa": [
+          "ਵਿਸ਼ਵਨਾਥ ਮੰਤਰ",
+          "ਕਾਸ਼ੀ ਵਿਸ਼ਵਨਾਥ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ",
+          "ਵਿਸ਼ਵਨਾਥ",
+          "ਕਾਸ਼ੀ",
+          "ਜੋਤਿਰਲਿੰਗ"
+        ],
+        "gu": [
+          "વિશ્વનાથ મંત્ર",
+          "કાશી વિશ્વનાથ",
+          "શિવ મંત્ર",
+          "મહાદેવ",
+          "વિશ્વનાથ",
+          "કાશી",
+          "જ્યોતિર્લિંગ"
+        ],
+        "mr": [
+          "विश्वनाथ मंत्र",
+          "काशी विश्वनाथ",
+          "शिव मंत्र",
+          "महादेव",
+          "विश्वनाथ",
+          "काशी",
+          "ज्योतिर्लिंग"
+        ],
+        "bn": [
+          "বিশ্বনাথ মন্ত্র",
+          "কাশী বিশ্বনাথ",
+          "শিব মন্ত্র",
+          "মহাদেব",
+          "বিশ্বনাথ",
+          "কাশী",
+          "জ্যোতির্লিঙ্গ"
+        ],
+        "as": [
+          "বিশ্বনাথ মন্ত্ৰ",
+          "কাশী বিশ্বনাথ",
+          "শিৱ মন্ত্ৰ",
+          "মহাদেৱ",
+          "বিশ্বনাথ",
+          "কাশী",
+          "জ্যোতিৰ্লিঙ্গ"
+        ],
+        "ta": [
+          "விஸ்வநாதர் மந்திரம்",
+          "காசி விஸ்வநாதர்",
+          "சிவ மந்திரம்",
+          "மகாதேவன்",
+          "காசி",
+          "ஜோதிர்லிங்கம்"
+        ],
+        "te": [
+          "విశ్వనాథ మంత్రం",
+          "కాశీ విశ్వనాథ",
+          "శివ మంత్రం",
+          "మహాదేవ",
+          "కాశీ",
+          "జ్యోతిర్లింగం"
+        ],
+        "kn": [
+          "ವಿಶ್ವನಾಥ ಮಂತ್ರ",
+          "ಕಾಶಿ ವಿಶ್ವನಾಥ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಮಹಾದೇವ",
+          "ಕಾಶಿ",
+          "ಜ್ಯೋತಿರ್ಲಿಂಗ"
+        ],
+        "ml": [
+          "വിശ്വനാഥ മന്ത്രം",
+          "കാശി വിശ്വനാഥൻ",
+          "ശിവ മന്ത്രം",
+          "മഹാദേവൻ",
+          "കാശി",
+          "ജ്യോതിർലിംഗം"
+        ],
+        "or": [
+          "ବିଶ୍ୱନାଥ ମନ୍ତ୍ର",
+          "କାଶୀ ବିଶ୍ୱନାଥ",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ମହାଦେବ",
+          "କାଶୀ",
+          "ଜ୍ୟୋତିର୍ଲିଙ୍ଗ"
+        ],
+        "ne": [
+          "विश्वनाथ मन्त्र",
+          "काशी विश्वनाथ",
+          "शिव मन्त्र",
+          "महादेव",
+          "विश्वनाथ",
+          "काशी",
+          "ज्योतिर्लिङ्ग"
+        ],
+        "fr": [
+          "mantra vishwanath",
+          "kashi vishwanath",
+          "mantra shiva",
+          "mahadev",
+          "vishwanath",
+          "kashi",
+          "jyotirlinga"
+        ],
+        "de": [
+          "vishwanath mantra",
+          "kashi vishwanath",
+          "shiva mantra",
+          "mahadev",
+          "vishwanath",
+          "kashi",
+          "jyotirlinga"
+        ],
+        "es": [
+          "mantra vishwanath",
+          "kashi vishwanath",
+          "mantra shiva",
+          "mahadev",
+          "vishwanath",
+          "kashi",
+          "jyotirlinga"
+        ],
+        "pt": [
+          "mantra vishwanath",
+          "kashi vishwanath",
+          "mantra shiva",
+          "mahadev",
+          "vishwanath",
+          "kashi",
+          "jyotirlinga"
+        ],
+        "id": [
+          "mantra vishwanath",
+          "kashi vishwanath",
+          "mantra siwa",
+          "mahadewa",
+          "vishwanath",
+          "kashi",
+          "jyotirlinga"
+        ],
+        "th": [
+          "มนต์พระวิศวนาถ",
+          "กาศี วิศวนาถ",
+          "มนต์พระศิวะ",
+          "มหาเทพ",
+          "วิศวนาถ",
+          "กาศี",
+          "ชโยติรลึงค์"
         ]
       },
       "audio": "vishwanath_mantra.mp3"

@@ -4,26 +4,116 @@
   "category": "lakshmi",
   "title": {
     "hi": "श्रीं एकाक्षर बीज मंत्र (लक्ष्मी बीज)",
-    "en": "Shreem Ekakshar Beej Mantra (Lakshmi Beej)"
+    "en": "Shreem Ekakshar Beej Mantra (Lakshmi Beej)",
+    "sa": "श्रीं एकाक्षरबीजमन्त्रः (लक्ष्मीबीजम्)",
+    "pa": "ਸ਼੍ਰੀਂ ਏਕਾਕਸ਼ਰ ਬੀਜ ਮੰਤਰ (ਲਕਸ਼ਮੀ ਬੀਜ)",
+    "gu": "શ્રીં એકાક્ષર બીજ મંત્ર (લક્ષ્મી બીજ)",
+    "mr": "श्रीं एकाक्षर बीज मंत्र (लक्ष्मी बीज)",
+    "bn": "শ্রীং একাক্ষর বীজ মন্ত্র (লক্ষ্মী বীজ)",
+    "as": "শ্ৰীং একাক্ষৰ বীজ মন্ত্ৰ (লক্ষ্মী বীজ)",
+    "ta": "ஸ்ரீம் ஏகாக்ஷர பீஜ மந்திரம் (லட்சுமி பீஜம்)",
+    "te": "శ్రీం ఏకాక్షర బీజ మంత్రం (లక్ష్మీ బీజం)",
+    "kn": "ಶ್ರೀಂ ಏಕಾಕ್ಷರ ಬೀಜ ಮಂತ್ರ (ಲಕ್ಷ್ಮೀ ಬೀಜ)",
+    "ml": "ശ്രീം ഏകാക്ഷര ബീജ മന്ത്രം (ലക്ഷ്മി ബീജം)",
+    "or": "ଶ୍ରୀଂ ଏକାକ୍ଷର ବୀଜ ମନ୍ତ୍ର (ଲକ୍ଷ୍ମୀ ବୀଜ)",
+    "ne": "श्रीं एकाक्षर बीज मन्त्र (लक्ष्मी बीज)",
+    "fr": "Mantra Bija Shreem à une syllabe (Lakshmi Bija)",
+    "de": "Einsilbiges Shreem-Bija-Mantra (Lakshmi-Bija)",
+    "es": "Mantra Bija Shreem monosilábico (Lakshmi Bija)",
+    "pt": "Mantra Bija Shreem monossilábico (Lakshmi Bija)",
+    "id": "Mantra Bija Shreem satu suku kata (Lakshmi Bija)",
+    "th": "เอกอักษรพีชมนต์ ศรีม (ลักษมีพีช)"
   },
   "mantras": [
     {
       "id": "shreem_beej",
       "title": {
         "hi": "श्रीं बीज मंत्र",
-        "en": "Shreem Beej Mantra"
+        "en": "Shreem Beej Mantra",
+        "sa": "श्रीं बीजमन्त्रः",
+        "pa": "ਸ਼੍ਰੀਂ ਬੀਜ ਮੰਤਰ",
+        "gu": "શ્રીં બીજ મંત્ર",
+        "mr": "श्रीं बीज मंत्र",
+        "bn": "শ্রীং বীজ মন্ত্র",
+        "as": "শ্ৰীং বীজ মন্ত্ৰ",
+        "ta": "ஸ்ரீம் பீஜ மந்திரம்",
+        "te": "శ్రీం బీజ మంత్రం",
+        "kn": "ಶ್ರೀಂ ಬೀಜ ಮಂತ್ರ",
+        "ml": "ശ്രീം ബീജ മന്ത്രം",
+        "or": "ଶ୍ରୀଂ ବୀଜ ମନ୍ତ୍ର",
+        "ne": "श्रीं बीज मन्त्र",
+        "fr": "Mantra Bija Shreem",
+        "de": "Shreem-Bija-Mantra",
+        "es": "Mantra Bija Shreem",
+        "pt": "Mantra Bija Shreem",
+        "id": "Mantra Bija Shreem",
+        "th": "พีชมนต์ ศรีม"
       },
       "mantra": {
         "hi": "श्रीं॥",
-        "en": "Shreem."
+        "en": "Shreem.",
+        "sa": "श्रीं॥",
+        "pa": "ਸ਼੍ਰੀਂ॥",
+        "gu": "શ્રીં॥",
+        "mr": "श्रीं॥",
+        "bn": "শ্রীং॥",
+        "as": "শ্ৰীং॥",
+        "ta": "ஶ்ரீம்..",
+        "te": "శ్రీం॥",
+        "kn": "ಶ್ರೀಂ॥",
+        "ml": "ശ്രീം॥",
+        "or": "ଶ୍ରୀଂ॥",
+        "ne": "श्रीं॥",
+        "fr": "Shreem.",
+        "de": "Shreem.",
+        "es": "Shreem.",
+        "pt": "Shreem.",
+        "id": "Shreem.",
+        "th": "Shreem."
       },
       "description": {
         "hi": "माता महालक्ष्मी का परम कल्याणकारी एकाक्षर श्रीं बीज मंत्र।",
-        "en": "The supremely auspicious single-syllable Shreem seed mantra of Goddess Mahalakshmi."
+        "en": "The supremely auspicious single-syllable Shreem seed mantra of Goddess Mahalakshmi.",
+        "sa": "मातुः महालक्ष्म्याः परमकल्याणकारी एकाक्षरः श्रीं बीजमन्त्रः।",
+        "pa": "ਮਾਤਾ ਮਹਾਲਕਸ਼ਮੀ ਦਾ ਪਰਮ ਕਲਿਆਣਕਾਰੀ ਏਕਾਕਸ਼ਰ ਸ਼੍ਰੀਂ ਬੀਜ ਮੰਤਰ।",
+        "gu": "માતા મહાલક્ષ્મીનો પરમ કલ્યાણકારી એકાક્ષર શ્રીં બીજ મંત્ર.",
+        "mr": "माता महालक्ष्मीचा परम कल्याणकारी एकाक्षर श्रीं बीज मंत्र.",
+        "bn": "মাতা মহালক্ষ্মীর পরম কল্যাণকারী একাক্ষর শ্রীং বীজ মন্ত্র।",
+        "as": "মাতা মহালক্ষ্মীৰ পৰম কল্যাণকাৰী একাক্ষৰ শ্ৰীং বীজ মন্ত্ৰ।",
+        "ta": "தேவி மகாலட்சுமியின் மிக மங்களகரமான ஓரெழுத்து ஸ்ரீம் பீஜ மந்திரம்.",
+        "te": "మహాలక్ష్మీ దేవి యొక్క పరమ మంగళకరమైన ఏకాక్షర శ్రీం బీజ మంత్రం.",
+        "kn": "ದೇವಿ ಮಹಾಲಕ್ಷ್ಮಿಯ ಪರಮ ಮಂಗಳಕರವಾದ ಏಕಾಕ್ಷರ ಶ್ರೀಂ ಬೀಜ ಮಂತ್ರ.",
+        "ml": "മഹാലക്ഷ്മി ദേവിയുടെ പരമ മംഗളകരമായ ഏകാക്ഷര ശ്രീം ബീജ മന്ത്രം.",
+        "or": "ମାତା ମହାଲକ୍ଷ୍ମୀଙ୍କ ପରମ କଲ୍ୟାଣକାରୀ ଏକାକ୍ଷର ଶ୍ରୀଂ ବୀଜ ମନ୍ତ୍ର।",
+        "ne": "माता महालक्ष्मीको परम कल्याणकारी एकाक्षर श्रीं बीज मन्त्र।",
+        "fr": "Le mantra germe suprêmement propice d'une syllabe Shreem de la Déesse Mahalakshmi.",
+        "de": "Das äußerst glückverheißende einsilbige Shreem-Samenmantra der Göttin Mahalakshmi.",
+        "es": "El sumamente auspicioso mantra semilla monosilábico Shreem de la Diosa Mahalakshmi.",
+        "pt": "O mantra semente monossilábico Shreem sumamente auspicioso da Deusa Mahalakshmi.",
+        "id": "Mantra benih satu suku kata Shreem yang sangat penuh berkah dari Dewi Mahalakshmi.",
+        "th": "พีชมนต์พยางค์เดียว ศรีม อันเป็นสิริมงคลสูงสุดแห่งพระแม่มหาลักษมี"
       },
       "meaning": {
         "hi": "'श्रीं' धन, ऐश्वर्य, समृद्धि, सौभाग्य, तेज और आध्यात्मिक संपन्नता का मूल बीज है।",
-        "en": "'Shreem' attracts divine grace, abundance, wealth, prosperity, beauty, and inner radiance."
+        "en": "'Shreem' attracts divine grace, abundance, wealth, prosperity, beauty, and inner radiance.",
+        "sa": "'श्रीं' धनस्य, ऐश्वर्यस्य, समृद्धेः, सौभाग्यस्य, तेजसः, आध्यात्मिकसम्पन्नतायाश्च मूलबीजम् अस्ति।",
+        "pa": "'ਸ਼੍ਰੀਂ' ਦਿਵਿਆ ਕਿਰਪਾ, ਖੁਸ਼ਹਾਲੀ, ਧਨ, ਸੌਭਾਗ, ਸੁੰਦਰਤਾ ਅਤੇ ਅੰਦਰੂਨੀ ਤੇਜ ਨੂੰ ਆਕਰਸ਼ਿਤ ਕਰਦਾ ਹੈ।",
+        "gu": "'શ્રીં' ધન, ઐશ્વર્ય, સમૃદ્ધિ, સૌભાગ્ય, તેજ અને આધ્યાત્મિક સંપન્નતાનું મૂળ બીજ છે.",
+        "mr": "'श्रीं' हे धन, ऐश्वर्य, समृद्धी, सौभाग्य, तेज आणि आध्यात्मिक संपन्नतेचे मूळ बीज आहे.",
+        "bn": "'শ্রীং' ধন, ঐশ্বর্য, সমৃদ্ধি, সৌভাগ্য, তেজ ও আধ্যাত্মিক সম্পদের মূল বীজ।",
+        "as": "'শ্ৰীং' ধন, ঐশ্বৰ্য, সমৃদ্ধি, সৌভাগ্য, তেজ আৰু আধ্যাত্মিক সম্পন্নতাৰ মূল বীজ।",
+        "ta": "'ஸ்ரீம்' என்பது தெய்வீக அருள், செழிப்பு, செல்வம், வளம், அழகு மற்றும் அக ஒளியை ஈர்க்கும் மூல பீஜமாகும்.",
+        "te": "'శ్రీం' అనేది దివ్య కృప, సమృద్ధి, సంపద, అభ్యుదయం, సౌందర్యం మరియు ఆంతరిక తేజస్సును ఆకర్షిస్తుంది.",
+        "kn": "'ಶ್ರೀಂ' ದಿವ್ಯ ಕೃಪೆ, ಸಮೃದ್ಧಿ, ಸಂಪತ್ತು, ಸೌಭಾಗ್ಯ, ಸೌಂದರ್ಯ ಮತ್ತು ಆಂತರಿಕ ತೇಜಸ್ಸನ್ನು ಆಕರ್ಷಿಸುತ್ತದೆ.",
+        "ml": "'ശ്രീം' എന്നത് ദിവ്യാനുഗ്രഹം, സമൃദ്ധി, സമ്പത്ത്, ഐശ്വര്യം, സൗന്ദര്യം, ആന്തരിക തേജസ്സ് എന്നിവയെ ആകർഷിക്കുന്നു.",
+        "or": "'ଶ୍ରୀଂ' ଧନ, ଐଶ୍ୱର୍ଯ୍ୟ, ସମୃଦ୍ଧି, ସୌଭାଗ୍ୟ, ତେଜ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ସମ୍ପନ୍ନତାର ମୂଳ ବୀଜ ଅଟେ।",
+        "ne": "'श्रीं' धन, ऐश्वर्य, समृद्धि, सौभाग्य, तेज र आध्यात्मिक सम्पन्नताको मूल बीज हो।",
+        "fr": "'Shreem' attire la grâce divine, l'abondance, la richesse, la prospérité, la beauté et le rayonnement intérieur.",
+        "de": "'Shreem' zieht göttliche Gnade, Fülle, Reichtum, Wohlstand, Schönheit und innere Strahlkraft an.",
+        "es": "'Shreem' atrae la gracia divina, la abundancia, la riqueza, la prosperidad, la belleza y el resplandor interior.",
+        "pt": "'Shreem' atrai graça divina, abundância, riqueza, prosperidade, beleza e radiância interior.",
+        "id": "'Shreem' menarik anugerah ilahi, kelimpahan, kekayaan, kemakmuran, keindahan, dan cahaya batin.",
+        "th": "'ศรีม' เป็นพลังดึงดูดพระเมตตา ความอุดมสมบูรณ์ ความมั่งคั่ง ความเจริญรุ่งเรือง ความงดงาม และรัศมีแห่งจิตใจ"
       },
       "keywords": {
         "hi": [
@@ -45,6 +135,168 @@
           "beej mantra",
           "lakshmi",
           "prosperity"
+        ],
+        "sa": [
+          "श्रीं",
+          "श्रीबीजम्",
+          "लक्ष्मीबीजम्",
+          "एकाक्षरः",
+          "बीजमन्त्रः",
+          "लक्ष्मीः",
+          "समृद्धिः"
+        ],
+        "pa": [
+          "ਸ਼੍ਰੀਂ",
+          "ਸ਼੍ਰੀ ਬੀਜ",
+          "ਲਕਸ਼ਮੀ ਬੀਜ",
+          "ਏਕਾਕਸ਼ਰ",
+          "ਬੀਜ ਮੰਤਰ",
+          "ਲਕਸ਼ਮੀ",
+          "ਖੁਸ਼ਹਾਲੀ"
+        ],
+        "gu": [
+          "શ્રીં",
+          "શ્રી બીજ",
+          "લક્ષ્મી બીજ",
+          "એકાક્ષર",
+          "બીજ મંત્ર",
+          "લક્ષ્મી",
+          "સમૃદ્ધિ"
+        ],
+        "mr": [
+          "श्रीं",
+          "श्री बीज",
+          "लक्ष्मी बीज",
+          "एकाक्षर",
+          "बीज मंत्र",
+          "लक्ष्मी",
+          "समृद्धी"
+        ],
+        "bn": [
+          "শ্রীং",
+          "শ্রী বীজ",
+          "লক্ষ্মী বীজ",
+          "একাক্ষর",
+          "বীজ মন্ত্র",
+          "লক্ষ্মী",
+          "সমৃদ্ধি"
+        ],
+        "as": [
+          "শ্ৰীং",
+          "শ্ৰী বীজ",
+          "লক্ষ্মী বীজ",
+          "একাক্ষৰ",
+          "বীজ মন্ত্ৰ",
+          "লক্ষ্মী",
+          "সমৃদ্ধি"
+        ],
+        "ta": [
+          "ஸ்ரீம்",
+          "ஸ்ரீ பீஜம்",
+          "லட்சுமி பீஜம்",
+          "ஏகாக்ஷரம்",
+          "பீஜ மந்திரம்",
+          "லட்சுமி",
+          "செழிப்பு"
+        ],
+        "te": [
+          "శ్రీం",
+          "శ్రీ బీజం",
+          "లక్ష్మీ బీజం",
+          "ఏకాక్షరం",
+          "బీజ మంత్రం",
+          "లక్ష్మి",
+          "సమృద్ధి"
+        ],
+        "kn": [
+          "ಶ್ರೀಂ",
+          "ಶ್ರೀ ಬೀಜ",
+          "ಲಕ್ಷ್ಮೀ ಬೀಜ",
+          "ಏಕಾಕ್ಷರ",
+          "ಬೀಜ ಮಂತ್ರ",
+          "ಲಕ್ಷ್ಮಿ",
+          "ಸಮೃದ್ಧಿ"
+        ],
+        "ml": [
+          "ശ്രീം",
+          "ശ്രീ ബീജം",
+          "ലക്ഷ്മി ബീജം",
+          "ഏകാക്ഷരം",
+          "ബീജ മന്ത്രം",
+          "ലക്ഷ്മി",
+          "സമൃദ്ധി"
+        ],
+        "or": [
+          "ଶ୍ରୀଂ",
+          "ଶ୍ରୀ ବୀଜ",
+          "ଲକ୍ଷ୍ମୀ ବୀଜ",
+          "ଏକାକ୍ଷର",
+          "ବୀଜ ମନ୍ତ୍ର",
+          "ଲକ୍ଷ୍ମୀ",
+          "ସମୃଦ୍ଧି"
+        ],
+        "ne": [
+          "श्रीं",
+          "श्री बीज",
+          "लक्ष्मी बीज",
+          "एकाक्षर",
+          "बीज मन्त्र",
+          "लक्ष्मी",
+          "समृद्धि"
+        ],
+        "fr": [
+          "shreem",
+          "shree beej",
+          "lakshmi beej",
+          "ekakshar",
+          "beej mantra",
+          "lakshmi",
+          "prospérité"
+        ],
+        "de": [
+          "shreem",
+          "shree beej",
+          "lakshmi beej",
+          "ekakshar",
+          "beej mantra",
+          "lakshmi",
+          "wohlstand"
+        ],
+        "es": [
+          "shreem",
+          "shree beej",
+          "lakshmi beej",
+          "ekakshar",
+          "beej mantra",
+          "lakshmi",
+          "prosperidad"
+        ],
+        "pt": [
+          "shreem",
+          "shree beej",
+          "lakshmi beej",
+          "ekakshar",
+          "beej mantra",
+          "lakshmi",
+          "prosperidade"
+        ],
+        "id": [
+          "shreem",
+          "shree beej",
+          "lakshmi beej",
+          "ekakshar",
+          "beej mantra",
+          "lakshmi",
+          "kemakmuran"
+        ],
+        "th": [
+          "ศรีม",
+          "ศรี พีช",
+          "ลักษมี พีช",
+          "เอกอักษร",
+          "พีชมนต์",
+          "พระแม่ลักษมี",
+          "ความมั่งคั่ง"
         ]
       },
       "audio": ""
@@ -53,19 +305,91 @@
       "id": "om_shreem_namah",
       "title": {
         "hi": "ॐ श्रीं नमः",
-        "en": "Om Shreem Namah"
+        "en": "Om Shreem Namah",
+        "sa": "ॐ श्रीं नमः",
+        "pa": "ॐ ਸ਼੍ਰੀਂ ਨਮਹ",
+        "gu": "ૐ શ્રીં નમઃ",
+        "mr": "ॐ श्रीं नमः",
+        "bn": "ॐ শ্রীং নমঃ",
+        "as": "ॐ শ্ৰীং নমঃ",
+        "ta": "ஓம் ஸ்ரீம் நமஃ",
+        "te": "ఓం శ్రీం నమః",
+        "kn": "ಓಂ ಶ್ರೀಂ ನಮಃ",
+        "ml": "ഓം ശ്രീം നമഃ",
+        "or": "ଓଁ ଶ୍ରୀଂ ନମଃ",
+        "ne": "ॐ श्रीं नमः",
+        "fr": "Om Shreem Namah",
+        "de": "Om Shreem Namah",
+        "es": "Om Shreem Namah",
+        "pt": "Om Shreem Namah",
+        "id": "Om Shreem Namah",
+        "th": "โอม ศรีม นะมะห์"
       },
       "mantra": {
         "hi": "ॐ श्रीं नमः॥",
-        "en": "Om Shreem Namah."
+        "en": "Om Shreem Namah.",
+        "sa": "ॐ श्रीं नमः॥",
+        "pa": "ॐ ਸ਼੍ਰੀਂ ਨਮਹ॥",
+        "gu": "ૐ શ્રીં નમઃ॥",
+        "mr": "ॐ श्रीं नमः॥",
+        "bn": "ॐ শ্রীং নমঃ॥",
+        "as": "ॐ শ্ৰীং নমঃ॥",
+        "ta": "ஓம் ஶ்ரீம் நமஃ..",
+        "te": "ఓం శ్రీం నమః॥",
+        "kn": "ಓಂ ಶ್ರೀಂ ನಮಃ॥",
+        "ml": "ഓം ശ്രീം നമഃ॥",
+        "or": "ଓଁ ଶ୍ରୀଂ ନମଃ॥",
+        "ne": "ॐ श्रीं नमः॥",
+        "fr": "Om Shreem Namah.",
+        "de": "Om Shreem Namah.",
+        "es": "Om Shreem Namah.",
+        "pt": "Om Shreem Namah.",
+        "id": "Om Shreem Namah.",
+        "th": "Om Shreem Namah."
       },
       "description": {
         "hi": "श्रीं बीज युक्त धन-ऐश्वर्य और सौभाग्य प्रदायक जप मंत्र।",
-        "en": "Devotional mantra infused with Shreem Beej for wealth, joy, and divine auspiciousness."
+        "en": "Devotional mantra infused with Shreem Beej for wealth, joy, and divine auspiciousness.",
+        "sa": "श्रींबीजयुक्तः धनैश्वर्यसौभाग्यप्रदायकः जपमन्त्रः।",
+        "pa": "ਸ਼੍ਰੀਂ ਬੀਜ ਯੁਕਤ ਧਨ, ਐਸ਼ਵਰਯ ਅਤੇ ਸੌਭਾਗ ਪ੍ਰਦਾਨ ਕਰਨ ਵਾਲਾ ਜਪ ਮੰਤਰ।",
+        "gu": "શ્રીં બીજ યુક્ત ધન, ઐશ્વર્ય અને સૌભાગ્ય પ્રદાયક જપ મંત્ર.",
+        "mr": "श्रीं बीज युक्त धन-ऐश्वर्य आणि सौभाग्य देणारा जप मंत्र.",
+        "bn": "শ্রীং বীজ যুক্ত ধন-ঐশ্বর্য ও সৌভাগ্যদায়ক জপ মন্ত্র।",
+        "as": "শ্ৰীং বীজ যুক্ত ধন-ঐশ্বৰ্য আৰু সৌভাগ্যদায়ক জপ মন্ত্ৰ।",
+        "ta": "செல்வம், மகிழ்ச்சி மற்றும் தெய்வீக மங்களத்தைத் தரும் ஸ்ரீம் பீஜம் இணைந்த பக்தி மந்திரம்.",
+        "te": "సంపద, ఆనందం మరియు దివ్య శుభాలను ప్రసాదించే శ్రీం బీజ సహిత భక్తి మంత్రం.",
+        "kn": "ಸಂಪತ್ತು, ಆನಂದ ಮತ್ತು ದಿವ್ಯ ಶುಭವನ್ನು ನೀಡುವ ಶ್ರೀಂ ಬೀಜ ಸಹಿತ ಭಕ್ತಿ ಮಂತ್ರ.",
+        "ml": "സമ്പത്തും സന്തോഷവും ദിവ്യമംഗളവും പ്രദാനം ചെയ്യുന്ന ശ്രീം ബീജസഹിതമായ ഭക്തിമന്ത്രം.",
+        "or": "ଶ୍ରୀଂ ବୀଜ ଯୁକ୍ତ ଧନ-ଐଶ୍ୱର୍ଯ୍ୟ ଏବଂ ସୌଭାଗ୍ୟ ପ୍ରଦାୟକ ଜପ ମନ୍ତ୍ର।",
+        "ne": "श्रीं बीज युक्त धन-ऐश्वर्य र सौभाग्य प्रदायक जप मन्त्र।",
+        "fr": "Mantra dévotionnel imprégné du Bija Shreem pour la richesse, la joie et la grâce divine.",
+        "de": "Hingebungsvolles Mantra mit dem Shreem-Bija für Reichtum, Freude und göttliches Glück.",
+        "es": "Mantra devocional infundido con Shreem Beej para la riqueza, la alegría y los auspicios divinos.",
+        "pt": "Mantra devocional infundido com Shreem Beej para riqueza, alegria e auspiciosidade divina.",
+        "id": "Mantra bakti yang dipadukan dengan Shreem Beej untuk kekayaan, sukacita, dan keberkahan ilahi.",
+        "th": "มนต์ภาวนาที่ผสานพลังพีชมนต์ ศรีม เพื่อความมั่งคั่ง ความสุข และความเป็นสิริมงคล"
       },
       "meaning": {
         "hi": "मैं सुख, शांति, समृद्धि और ऐश्वर्य की अधिष्ठात्री माँ महालक्ष्मी को नमन करता हूँ।",
-        "en": "I bow to Goddess Mahalakshmi, the embodiment of joy, prosperity, and spiritual fullness."
+        "en": "I bow to Goddess Mahalakshmi, the embodiment of joy, prosperity, and spiritual fullness.",
+        "sa": "अहं सुखशान्तिसमृद्ध्यैश्वर्याधिष्ठात्रीं मातरं महालक्ष्मीं नमामि।",
+        "pa": "ਮੈਂ ਸੁੱਖ, ਸ਼ਾਂਤੀ, ਖੁਸ਼ਹਾਲੀ ਅਤੇ ਐਸ਼ਵਰਯ ਦੀ ਅਧਿਸ਼ਠਾਤਰੀ ਮਾਂ ਮਹਾਲਕਸ਼ਮੀ ਨੂੰ ਨਮਨ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું સુખ, શાંતિ, સમૃદ્ધિ અને ઐશ્વર્યની અધિષ્ઠાત્રી માઁ મહાલક્ષ્મીને નમન કરું છું.",
+        "mr": "मी सुख, शांती, समृद्धी आणि ऐश्वर्याची अधिष्ठात्री माँ महालक्ष्मीला नमन करतो.",
+        "bn": "আমি সুখ, শান্তি, সমৃদ্ধি ও ঐশ্বর্যের অধিষ্ঠাত্রী মা মহালক্ষ্মীকে প্রণাম করি।",
+        "as": "মই সুখ, শান্তি, সমৃদ্ধি আৰু ঐশ্বৰ্যৰ অধিষ্ঠাত্ৰী মা মহালক্ষ্মীক প্ৰণাম কৰোঁ।",
+        "ta": "மகிழ்ச்சி, செழிப்பு மற்றும் ஆன்மிக நிறைவின் வடிவமான தேவி மகாலட்சுமியை நான் வணங்குகிறேன்.",
+        "te": "ఆనందం, సమృద్ధి మరియు ఆధ్యాత్మిక పరిపూర్ణతకు స్వరూపమైన మహాలక్ష్మీ దేవికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಆನಂದ, ಸಮೃದ್ಧಿ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪೂರ್ಣತೆಯ ಸ್ವರೂಪಳಾದ ದೇವಿ ಮಹಾಲಕ್ಷ್ಮಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "സന്തോഷത്തിന്റെയും സമൃദ്ധിയുടെയും ആത്മീയ പൂർണ്ണതയുടെയും മൂർത്തിയായ മഹാലക്ഷ്മി ദേവിയെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ସୁଖ, ଶାନ୍ତି, ସମୃଦ୍ଧି ଏବଂ ଐଶ୍ୱର୍ଯ୍ୟର ଅଧିଷ୍ଠାତ୍ରୀ ମାଆ ମହାଲକ୍ଷ୍ମୀଙ୍କୁ ନମନ କରୁଛି।",
+        "ne": "म सुख, शान्ति, समृद्धि र ऐश्वर्यकी अधिष्ठात्री माता महालक्ष्मीलाई नमन गर्दछु।",
+        "fr": "Je m'incline devant la Déesse Mahalakshmi, incarnation de la joie, de la prospérité et de la plénitude spirituelle.",
+        "de": "Ich verneige mich vor der Göttin Mahalakshmi, der Verkörperung von Freude, Wohlstand und spiritueller Fülle.",
+        "es": "Me inclino ante la Diosa Mahalakshmi, la encarnación de la alegría, la prosperidad y la plenitud espiritual.",
+        "pt": "Eu me curvo diante da Deusa Mahalakshmi, a personificação da alegria, prosperidade e plenitude espiritual.",
+        "id": "Saya bersujud kepada Dewi Mahalakshmi, perwujudan sukacita, kemakmuran, dan kepenuhan spiritual.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระแม่มหาลักษมี ผู้ทรงเป็นบ่อเกิดแห่งความสุข ความเจริญรุ่งเรือง และความบริบูรณ์ทางจิตวิญญาณ"
       },
       "keywords": {
         "hi": [
@@ -78,6 +402,96 @@
           "om shreem namah",
           "shreem",
           "lakshmi mantra"
+        ],
+        "sa": [
+          "ॐ श्रीं नमः",
+          "श्रीं",
+          "लक्ष्मीमन्त्रः"
+        ],
+        "pa": [
+          "ॐ ਸ਼੍ਰੀਂ ਨਮਹ",
+          "ਸ਼੍ਰੀਂ",
+          "ਲਕਸ਼ਮੀ ਮੰਤਰ"
+        ],
+        "gu": [
+          "ૐ શ્રીં નમઃ",
+          "શ્રીં",
+          "લક્ષ્મી મંત્ર"
+        ],
+        "mr": [
+          "ॐ श्रीं नमः",
+          "श्रीं",
+          "लक्ष्मी मंत्र"
+        ],
+        "bn": [
+          "ॐ শ্রীং নমঃ",
+          "শ্রীং",
+          "লক্ষ্মী মন্ত্র"
+        ],
+        "as": [
+          "ॐ শ্ৰীং নমঃ",
+          "শ্ৰীং",
+          "লক্ষ্মী মন্ত্ৰ"
+        ],
+        "ta": [
+          "ஓம் ஸ்ரீம் நமஃ",
+          "ஸ்ரீம்",
+          "லட்சுமி மந்திரம்"
+        ],
+        "te": [
+          "ఓం శ్రీం నమః",
+          "శ్రీం",
+          "లక్ష్మీ మంత్రం"
+        ],
+        "kn": [
+          "ಓಂ ಶ್ರೀಂ ನಮಃ",
+          "ಶ್ರೀಂ",
+          "ಲಕ್ಷ್ಮಿ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ഓം ശ്രീം നമഃ",
+          "ശ്രീം",
+          "ലക്ഷ്മി മന്ത്രം"
+        ],
+        "or": [
+          "ଓଁ ଶ୍ରୀଂ ନମଃ",
+          "ଶ୍ରୀଂ",
+          "ଲକ୍ଷ୍ମୀ ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "ॐ श्रीं नमः",
+          "श्रीं",
+          "लक्ष्मी मन्त्र"
+        ],
+        "fr": [
+          "om shreem namah",
+          "shreem",
+          "mantra lakshmi"
+        ],
+        "de": [
+          "om shreem namah",
+          "shreem",
+          "lakshmi mantra"
+        ],
+        "es": [
+          "om shreem namah",
+          "shreem",
+          "mantra lakshmi"
+        ],
+        "pt": [
+          "om shreem namah",
+          "shreem",
+          "mantra lakshmi"
+        ],
+        "id": [
+          "om shreem namah",
+          "shreem",
+          "mantra lakshmi"
+        ],
+        "th": [
+          "โอม ศรีม นะมะห์",
+          "ศรีม",
+          "มนต์ลักษมี"
         ]
       },
       "audio": ""

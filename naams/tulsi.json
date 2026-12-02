@@ -3,70 +3,250 @@
   "category": "tulsi",
   "title": {
     "hi": "तुलसी माता",
-    "en": "Tulsi Mata"
+    "en": "Tulsi Mata",
+    "sa": "तुलसी माता",
+    "pa": "ਤੁਲਸੀ ਮਾਤਾ",
+    "gu": "તુલસી માતા",
+    "mr": "तुलसी माता",
+    "bn": "তুলসী মাতা",
+    "as": "তুলসী মাতা",
+    "ta": "துளசி மாதா",
+    "te": "తులసి మాత",
+    "kn": "ತುಳಸಿ ಮಾತೆ",
+    "ml": "തുളസി മാതാവ്",
+    "or": "ତୁଳସୀ ମାତା",
+    "ne": "तुलसी माता",
+    "fr": "Mère Tulsi",
+    "de": "Mutter Tulsi",
+    "es": "Madre Tulsi",
+    "pt": "Mãe Tulsi",
+    "id": "Bunda Tulsi",
+    "th": "พระแม่ตุลซี"
   },
   "names": [
     {
       "id": "tulsi_tulsi",
       "name": {
         "hi": "तुलसी",
-        "en": "Tulsi"
+        "en": "Tulsi",
+        "sa": "तुलसी",
+        "pa": "ਤੁਲਸੀ",
+        "gu": "તુલસી",
+        "mr": "तुलसी",
+        "bn": "তুলসী",
+        "as": "তুলসী",
+        "ta": "துலஸீ",
+        "te": "తులసీ",
+        "kn": "ತುಲಸೀ",
+        "ml": "തുലസീ",
+        "or": "ତୁଲସୀ",
+        "ne": "तुलसी",
+        "fr": "Tulsi",
+        "de": "Tulsi",
+        "es": "Tulsi",
+        "pt": "Tulsi",
+        "id": "Tulsi",
+        "th": "Tulsi"
       }
     },
     {
       "id": "tulsi_tulsi_mata",
       "name": {
         "hi": "तुलसी माता",
-        "en": "Tulsi Mata"
+        "en": "Tulsi Mata",
+        "sa": "तुलसी माता",
+        "pa": "ਤੁਲਸੀ ਮਾਤਾ",
+        "gu": "તુલસી માતા",
+        "mr": "तुलसी माता",
+        "bn": "তুলসী মাতা",
+        "as": "তুলসী মাতা",
+        "ta": "துலஸீ மாதா",
+        "te": "తులసీ మాతా",
+        "kn": "ತುಲಸೀ ಮಾತಾ",
+        "ml": "തുലസീ മാതാ",
+        "or": "ତୁଲସୀ ମାତା",
+        "ne": "तुलसी माता",
+        "fr": "Tulsi Mata",
+        "de": "Tulsi Mata",
+        "es": "Tulsi Mata",
+        "pt": "Tulsi Mata",
+        "id": "Tulsi Mata",
+        "th": "Tulsi Mata"
       }
     },
     {
       "id": "tulsi_vrinda",
       "name": {
         "hi": "वृंदा",
-        "en": "Vrinda"
+        "en": "Vrinda",
+        "sa": "वृंदा",
+        "pa": "ਵ੍ਰਿਂਦਾ",
+        "gu": "વૃંદા",
+        "mr": "वृंदा",
+        "bn": "বৃংদা",
+        "as": "ৱৃংদা",
+        "ta": "வ்ரிம்தா",
+        "te": "వృందా",
+        "kn": "ವೃಂದಾ",
+        "ml": "വൃംദാ",
+        "or": "ବୃଂଦା",
+        "ne": "वृंदा",
+        "fr": "Vrinda",
+        "de": "Vrinda",
+        "es": "Vrinda",
+        "pt": "Vrinda",
+        "id": "Vrinda",
+        "th": "Vrinda"
       }
     },
     {
       "id": "tulsi_vrinda_devi",
       "name": {
         "hi": "वृंदा देवी",
-        "en": "Vrinda Devi"
+        "en": "Vrinda Devi",
+        "sa": "वृंदा देवी",
+        "pa": "ਵ੍ਰਿਂਦਾ ਦੇਵੀ",
+        "gu": "વૃંદા દેવી",
+        "mr": "वृंदा देवी",
+        "bn": "বৃংদা দেবী",
+        "as": "ৱৃংদা দেৱী",
+        "ta": "வ்ரிம்தா தேவீ",
+        "te": "వృందా దేవీ",
+        "kn": "ವೃಂದಾ ದೇವೀ",
+        "ml": "വൃംദാ ദേവീ",
+        "or": "ବୃଂଦା ଦେବୀ",
+        "ne": "वृंदा देवी",
+        "fr": "Vrinda Devi",
+        "de": "Vrinda Devi",
+        "es": "Vrinda Devi",
+        "pt": "Vrinda Devi",
+        "id": "Vrinda Devi",
+        "th": "Vrinda Devi"
       }
     },
     {
       "id": "tulsi_vishnu_priya",
       "name": {
         "hi": "विष्णुप्रिया",
-        "en": "Vishnu Priya"
+        "en": "Vishnu Priya",
+        "sa": "विष्णुप्रिया",
+        "pa": "ਵਿਸ਼੍ਣੁਪ੍ਰਿਯਾ",
+        "gu": "વિષ્ણુપ્રિયા",
+        "mr": "विष्णुप्रिया",
+        "bn": "বিষ্ণুপ্রিযা",
+        "as": "ৱিষ্ণুপ্ৰিযা",
+        "ta": "விஷ்ணுப்ரியா",
+        "te": "విష్ణుప్రియా",
+        "kn": "ವಿಷ್ಣುಪ್ರಿಯಾ",
+        "ml": "വിഷ്ണുപ്രിയാ",
+        "or": "ବିଷ୍ଣୁପ୍ରିଯା",
+        "ne": "विष्णुप्रिया",
+        "fr": "Vishnu Priya",
+        "de": "Vishnu Priya",
+        "es": "Vishnu Priya",
+        "pt": "Vishnu Priya",
+        "id": "Vishnu Priya",
+        "th": "Vishnu Priya"
       }
     },
     {
       "id": "tulsi_hari_priya",
       "name": {
         "hi": "हरिप्रिया",
-        "en": "Hari Priya"
+        "en": "Hari Priya",
+        "sa": "हरिप्रिया",
+        "pa": "ਹਰਿਪ੍ਰਿਯਾ",
+        "gu": "હરિપ્રિયા",
+        "mr": "हरिप्रिया",
+        "bn": "হরিপ্রিযা",
+        "as": "হৰিপ্ৰিযা",
+        "ta": "ஹரிப்ரியா",
+        "te": "హరిప్రియా",
+        "kn": "ಹರಿಪ್ರಿಯಾ",
+        "ml": "ഹരിപ്രിയാ",
+        "or": "ହରିପ୍ରିଯା",
+        "ne": "हरिप्रिया",
+        "fr": "Hari Priya",
+        "de": "Hari Priya",
+        "es": "Hari Priya",
+        "pt": "Hari Priya",
+        "id": "Hari Priya",
+        "th": "Hari Priya"
       }
     },
     {
       "id": "tulsi_vrindavani",
       "name": {
         "hi": "वृंदावनी",
-        "en": "Vrindavani"
+        "en": "Vrindavani",
+        "sa": "वृंदावनी",
+        "pa": "ਵ੍ਰਿਂਦਾਵਨੀ",
+        "gu": "વૃંદાવની",
+        "mr": "वृंदावनी",
+        "bn": "বৃংদাবনী",
+        "as": "ৱৃংদাৱনী",
+        "ta": "வ்ரிம்தாவநீ",
+        "te": "వృందావనీ",
+        "kn": "ವೃಂದಾವನೀ",
+        "ml": "വൃംദാവനീ",
+        "or": "ବୃଂଦାବନୀ",
+        "ne": "वृंदावनी",
+        "fr": "Vrindavani",
+        "de": "Vrindavani",
+        "es": "Vrindavani",
+        "pt": "Vrindavani",
+        "id": "Vrindavani",
+        "th": "Vrindavani"
       }
     },
     {
       "id": "tulsi_jai_tulsi_mata",
       "name": {
         "hi": "जय तुलसी माता",
-        "en": "Jai Tulsi Mata"
+        "en": "Jai Tulsi Mata",
+        "sa": "जय तुलसी माता",
+        "pa": "ਜਯ ਤੁਲਸੀ ਮਾਤਾ",
+        "gu": "જય તુલસી માતા",
+        "mr": "जय तुलसी माता",
+        "bn": "জয তুলসী মাতা",
+        "as": "জয তুলসী মাতা",
+        "ta": "ஜய துலஸீ மாதா",
+        "te": "జయ తులసీ మాతా",
+        "kn": "ಜಯ ತುಲಸೀ ಮಾತಾ",
+        "ml": "ജയ തുലസീ മാതാ",
+        "or": "ଜଯ ତୁଲସୀ ମାତା",
+        "ne": "जय तुलसी माता",
+        "fr": "Jai Tulsi Mata",
+        "de": "Jai Tulsi Mata",
+        "es": "Jai Tulsi Mata",
+        "pt": "Jai Tulsi Mata",
+        "id": "Jai Tulsi Mata",
+        "th": "Jai Tulsi Mata"
       }
     },
     {
       "id": "t_hari_vallabha",
       "name": {
         "hi": "हरिवल्लभा",
-        "en": "Hari Vallabha"
+        "en": "Hari Vallabha",
+        "sa": "हरिवल्लभा",
+        "pa": "ਹਰਿਵਲ੍ਲਭਾ",
+        "gu": "હરિવલ્લભા",
+        "mr": "हरिवल्लभा",
+        "bn": "হরিবল্লভা",
+        "as": "হৰিৱল্লভা",
+        "ta": "ஹரிவல்லபா",
+        "te": "హరివల్లభా",
+        "kn": "ಹರಿವಲ್ಲಭಾ",
+        "ml": "ഹരിവല്ലഭാ",
+        "or": "ହରିବଲ୍ଲଭା",
+        "ne": "हरिवल्लभा",
+        "fr": "Hari Vallabha",
+        "de": "Hari Vallabha",
+        "es": "Hari Vallabha",
+        "pt": "Hari Vallabha",
+        "id": "Hari Vallabha",
+        "th": "Hari Vallabha"
       }
     }
   ]

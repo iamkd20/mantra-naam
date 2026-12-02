@@ -4,26 +4,116 @@
   "category": "ram",
   "title": {
     "hi": "राम तारक मंत्र",
-    "en": "Ram Tarak Mantra"
+    "en": "Ram Tarak Mantra",
+    "sa": "रामतारकमन्त्रः",
+    "pa": "ਰਾਮ ਤਾਰਕ ਮੰਤਰ",
+    "gu": "રામ તારક મંત્ર",
+    "mr": "राम तारक मंत्र",
+    "bn": "রাম তারক মন্ত্র",
+    "as": "ৰাম তাৰক মন্ত্ৰ",
+    "ta": "ராம தாரக மந்திரம்",
+    "te": "రామ తారక మంత్రం",
+    "kn": "ರಾಮ ತಾರಕ ಮಂತ್ರ",
+    "ml": "രാമ താരക മന്ത്രം",
+    "or": "ରାମ ତାରକ ମନ୍ତ୍ର",
+    "ne": "राम तारक मन्त्र",
+    "fr": "Mantra Tarak de Rama",
+    "de": "Rama-Tarak-Mantra",
+    "es": "Mantra Tarak de Rama",
+    "pt": "Mantra Tarak de Rama",
+    "id": "Mantra Tarak Rama",
+    "th": "มนต์ตารกะพระราม"
   },
   "mantras": [
     {
       "id": "ram_tarak_mantra",
       "title": {
         "hi": "राम तारक मंत्र",
-        "en": "Ram Tarak Mantra"
+        "en": "Ram Tarak Mantra",
+        "sa": "रामतारकमन्त्रः",
+        "pa": "ਰਾਮ ਤਾਰਕ ਮੰਤਰ",
+        "gu": "રામ તારક મંત્ર",
+        "mr": "राम तारक मंत्र",
+        "bn": "রাম তারক মন্ত্র",
+        "as": "ৰাম তাৰক মন্ত্ৰ",
+        "ta": "ராம தாரக மந்திரம்",
+        "te": "రామ తారక మంత్రం",
+        "kn": "ರಾಮ ತಾರಕ ಮಂತ್ರ",
+        "ml": "രാമ താരക മന്ത്രം",
+        "or": "ରାମ ତାରକ ମନ୍ତ୍ର",
+        "ne": "राम तारक मन्त्र",
+        "fr": "Mantra Tarak de Rama",
+        "de": "Rama-Tarak-Mantra",
+        "es": "Mantra Tarak de Rama",
+        "pt": "Mantra Tarak de Rama",
+        "id": "Mantra Tarak Rama",
+        "th": "มนต์ตารกะพระราม"
       },
       "mantra": {
         "hi": "श्री राम जय राम जय जय राम ॥",
-        "en": "Shri Ram Jai Ram Jai Jai Ram."
+        "en": "Shri Ram Jai Ram Jai Jai Ram.",
+        "sa": "श्री राम जय राम जय जय राम ॥",
+        "pa": "ਸ਼੍ਰੀ ਰਾਮ ਜਯ ਰਾਮ ਜਯ ਜਯ ਰਾਮ ॥",
+        "gu": "શ્રી રામ જય રામ જય જય રામ ॥",
+        "mr": "श्री राम जय राम जय जय राम ॥",
+        "bn": "শ্রী রাম জয রাম জয জয রাম ॥",
+        "as": "শ্ৰী ৰাম জয ৰাম জয জয ৰাম ॥",
+        "ta": "ஶ்ரீ ராம ஜய ராம ஜய ஜய ராம ..",
+        "te": "శ్రీ రామ జయ రామ జయ జయ రామ ॥",
+        "kn": "ಶ್ರೀ ರಾಮ ಜಯ ರಾಮ ಜಯ ಜಯ ರಾಮ ॥",
+        "ml": "ശ്രീ രാമ ജയ രാമ ജയ ജയ രാമ ॥",
+        "or": "ଶ୍ରୀ ରାମ ଜଯ ରାମ ଜଯ ଜଯ ରାମ ॥",
+        "ne": "श्री राम जय राम जय जय राम ॥",
+        "fr": "Shri Ram Jai Ram Jai Jai Ram.",
+        "de": "Shri Ram Jai Ram Jai Jai Ram.",
+        "es": "Shri Ram Jai Ram Jai Jai Ram.",
+        "pt": "Shri Ram Jai Ram Jai Jai Ram.",
+        "id": "Shri Ram Jai Ram Jai Jai Ram.",
+        "th": "Shri Ram Jai Ram Jai Jai Ram."
       },
       "description": {
         "hi": "श्रीराम के नाम का अत्यंत लोकप्रिय भक्तिमय जप, जो निरंतर नाम-स्मरण और भक्ति के लिए किया जाता है।",
-        "en": "A devotional chant associated with Ram Tarak Mantra, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "en": "A devotional chant associated with Ram Tarak Mantra, traditionally used for remembrance, reflection, and focused spiritual practice.",
+        "sa": "श्रीरामनाम्नः अत्यन्तं लोकप्रियः भक्तिमयः जपः, यः निरन्तरनामस्मरणाय भक्तये च क्रियते।",
+        "pa": "ਸ੍ਰੀ ਰਾਮ ਦੇ ਨਾਮ ਦਾ ਬਹੁਤ ਹੀ ਹਰਮਨਪਿਆਰਾ ਭਗਤੀ ਭਰਪੂਰ ਜਾਪ, ਜੋ ਨਿਰੰਤਰ ਨਾਮ-ਸਿਮਰਨ ਅਤੇ ਭਗਤੀ ਲਈ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
+        "gu": "શ્રીરામના નામનો અત્યંત લોકપ્રિય ભક્તિમય જપ, જે નિરંતર નામસ્મરણ અને ભક્તિ માટે કરવામાં આવે છે.",
+        "mr": "श्रीरामांच्या नामाचा अत्यंत लोकप्रिय भक्तिमय जप, जो अखंड नामस्मरण आणि भक्तीसाठी केला जातो.",
+        "bn": "শ্রী রামের নামের অত্যন্ত জনপ্রিয় ভক্তিময় জপ, যা নিরন্তর নামস্মরণ ও ভক্তির জন্য করা হয়।",
+        "as": "শ্ৰীৰামৰ নামৰ অতি জনপ্ৰিয় ভক্তিমূলক জপ, যি নিৰন্তৰ নামস্মৰণ আৰু ভক্তিৰ বাবে কৰা হয়।",
+        "ta": "தொடர்ச்சியான நாம ஸ்மரணை மற்றும் பக்திக்காகப் பாராயணம் செய்யப்படும் ஸ்ரீ ராம நாமத்தின் மிகவும் பிரபலமான பக்தி ஜபம்.",
+        "te": "నిరంతర నామస్మరణ మరియు భక్తి కోసం చేసే శ్రీరామ నామ అత్యంత ప్రసిద్ధ భక్తి జపం.",
+        "kn": "ನಿರಂತರ ನಾಮಸ್ಮರಣೆ ಮತ್ತು ಭಕ್ತಿಗಾಗಿ ಜಪಿಸುವ ಶ್ರೀರಾಮ ನಾಮದ ಅತ್ಯಂತ ಜನಪ್ರಿಯ ಭಕ್ತಿ ಮಂತ್ರ.",
+        "ml": "നിരന്തരമായ നാമസ്മരണയ്ക്കും ഭക്തിക്കുമായി ജപിക്കുന്ന ശ്രീരാമനാമത്തിന്റെ ഏറെ ജനപ്രിയമായ ഭക്തിമന്ത്രം.",
+        "or": "ନିରନ୍ତର ନାମସ୍ମରଣ ଏବଂ ଭକ୍ତି ପାଇଁ କରାଯାଉଥିବା ଶ୍ରୀରାମ ନାମର ଅତ୍ୟନ୍ତ ଲୋକପ୍ରିୟ ଭକ୍ତିମୟ ଜପ।",
+        "ne": "निरन्तर नामस्मरण र भक्तिका लागि गरिने श्रीरामको नामको अत्यन्त लोकप्रिय भक्तिमय जप।",
+        "fr": "Un chant dévotionnel très apprécié du nom de Shri Rama, pratiqué pour le recueillement continu et la dévotion.",
+        "de": "Ein beliebtes hingebungsvolles Chanten des Namens Shri Ramas für beständiges Gedenken, Besinnung und geistige Praxis.",
+        "es": "Un popular canto devocional del nombre de Shri Rama, practicado para el recuerdo continuo, la reflexión y la devoción.",
+        "pt": "Um cântico devocional muito popular do nome de Shri Rama, praticado para lembrança contínua, reflexão e devoção.",
+        "id": "Pelantunan bakti yang sangat populer atas nama Shri Rama, dilakukan untuk ingatan terus-menerus, perenungan, dan latihan spiritual.",
+        "th": "บทสวดสรรเสริญพระนามพระรามอันเป็นที่นิยมยิ่ง สำหรับการระลึกถึงพระนามอย่างต่อเนื่อง การใคร่ครวญ และการเจริญสมาธิ"
       },
       "meaning": {
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
+        "sa": "अयं जपः सम्बद्ध-आराध्यं वा आध्यात्मिकपरम्परां प्रति श्रद्धां स्मरणं च आध्यात्मिकप्रेरणायाः भावं च व्यनक्ति।",
+        "pa": "ਇਹ ਜਾਪ ਸਬੰਧਤ ਆਰਾਧਿਆ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਣਾ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જપ સંબંધિત આરાધ્ય અથવા આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप संबंधित आराध्य किंवा आध्यात्मिक परंपरेबद्दल श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ সংশ্লিষ্ট আরাধ্য বা আধ্যাত্মিক ঐতিহ্যের প্রতি শ্রদ্ধা, স্মরণ এবং আধ্যাত্মিক অনুপ্রেরণার অনুভূতি প্রকাশ করে।",
+        "as": "এই জপে সংশ্লিষ্ট আৰাধ্য বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱনা প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம் தொடர்புடைய இறைவன் அல்லது ஆன்மீக மரபின் மீதான பக்தி, நினைவுகூரல் மற்றும் ஆன்மீக உத்வேகம் பெறும் உணர்வை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం సంబంధిత ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణను పొందే భావనను వ్యక్తపరుస్తుంది.",
+        "kn": "ಈ ಜಪವು ಸಂಬಂಧಿತ ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಮೇಲಿನ ಶ್ರದ್ಧೆ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ബന്ധപ്പെട്ട ആരാധനാമൂർത്തിയോടും ആത്മീയ പാരമ്പര്യത്തോടുമുള്ള ഭക്തി, സ്മരണ, ആത്മീയ പ്രചോദനം എന്നിവയെ പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ସମ୍ବନ୍ଧିତ ଆରାଧ୍ୟ କିମ୍ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप सम्बन्धित आराध्य वा आध्यात्मिक परम्पराप्रतिको श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime le respect, le souvenir et l’intention dévotionnelle de puiser une inspiration spirituelle auprès de la divinité ou tradition associée.",
+        "de": "Dieser Gesang drückt Ehrfurcht, Gedenken und die hingebungsvolle Absicht aus, durch die jeweilige spirituelle Tradition oder Gottheit Inspiration zu finden.",
+        "es": "Este canto expresa reverencia, recuerdo y la intención devocional de buscar inspiración a través de la tradición espiritual o deidad asociada.",
+        "pt": "Este cântico expressa reverência, lembrança e a intenção devocional de buscar inspiração por meio da tradição espiritual ou divindade associada.",
+        "id": "Pelantunan ini mengungkapkan rasa hormat, ingatan, serta niat bakti untuk memohon inspirasi melalui tradisi spiritual atau dewa yang terkait.",
+        "th": "บทสวดนี้แสดงถึงความเคารพ การระลึกถึง และความตั้งใจอันเปี่ยมด้วยศรัทธาในการแสวงหาแรงบันดาลใจผ่านเทพเจ้าหรือสายธรรมที่เกี่ยวข้อง"
       },
       "keywords": {
         "hi": [
@@ -54,6 +144,167 @@
           "rama",
           "raam tarak mantra",
           "raam"
+        ],
+        "sa": [
+          "रामतारकमन्त्रः",
+          "तारकमन्त्रः",
+          "रामः",
+          "मन्त्रः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः"
+        ],
+        "pa": [
+          "ਰਾਮ ਤਾਰਕ ਮੰਤਰ",
+          "ਤਾਰਕ ਮੰਤਰ",
+          "ਰਾਮ",
+          "ਮੰਤਰ",
+          "ਜਾਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ"
+        ],
+        "gu": [
+          "રામ તારક મંત્ર",
+          "તારક મંત્ર",
+          "રામ",
+          "મંત્ર",
+          "જપ",
+          "ધ્યાન",
+          "ભક્તિ"
+        ],
+        "mr": [
+          "राम तारक मंत्र",
+          "तारक मंत्र",
+          "राम",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ती"
+        ],
+        "bn": [
+          "রাম তারক মন্ত্র",
+          "তারক মন্ত্র",
+          "রাম",
+          "মন্ত্র",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "as": [
+          "ৰাম তাৰক মন্ত্ৰ",
+          "তাৰক মন্ত্ৰ",
+          "ৰাম",
+          "মন্ত্ৰ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "ta": [
+          "ராம தாரக மந்திரம்",
+          "தாரக மந்திரம்",
+          "ராமர்",
+          "மந்திரம்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி"
+        ],
+        "te": [
+          "రామ తారక మంత్రం",
+          "తారక మంత్రం",
+          "రాముడు",
+          "మంత్రం",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి"
+        ],
+        "kn": [
+          "ರಾಮ ತಾರಕ ಮಂತ್ರ",
+          "ತಾರಕ ಮಂತ್ರ",
+          "ರಾಮ",
+          "ಮಂತ್ರ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ"
+        ],
+        "ml": [
+          "രാമ താരക മന്ത്രം",
+          "താരക മന്ത്രം",
+          "രാമൻ",
+          "മന്ത്രം",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി"
+        ],
+        "or": [
+          "ରାମ ତାରକ ମନ୍ତ୍ର",
+          "ତାରକ ମନ୍ତ୍ର",
+          "ରାମ",
+          "ମନ୍ତ୍ର",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି"
+        ],
+        "ne": [
+          "राम तारक मन्त्र",
+          "तारक मन्त्र",
+          "राम",
+          "मन्त्र",
+          "जप",
+          "ध्यान",
+          "भक्ति"
+        ],
+        "fr": [
+          "ram tarak mantra",
+          "tarak mantra",
+          "rama",
+          "mantra",
+          "japa",
+          "méditation",
+          "dévotion"
+        ],
+        "de": [
+          "ram tarak mantra",
+          "tarak mantra",
+          "rama",
+          "mantra",
+          "japa",
+          "meditation",
+          "hingabe"
+        ],
+        "es": [
+          "ram tarak mantra",
+          "tarak mantra",
+          "rama",
+          "mantra",
+          "japa",
+          "meditación",
+          "devoción"
+        ],
+        "pt": [
+          "ram tarak mantra",
+          "tarak mantra",
+          "rama",
+          "mantra",
+          "japa",
+          "meditação",
+          "devoção"
+        ],
+        "id": [
+          "ram tarak mantra",
+          "tarak mantra",
+          "rama",
+          "mantra",
+          "japa",
+          "meditasi",
+          "bakti"
+        ],
+        "th": [
+          "มนต์ตารกะพระราม",
+          "พระราม",
+          "มนต์",
+          "ภาวนา",
+          "สมาธิ",
+          "ความภักดี"
         ]
       },
       "audio": "ram_tarak_mantra.mp3"

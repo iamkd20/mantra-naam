@@ -4,26 +4,116 @@
   "category": "vitthal",
   "title": {
     "hi": "ॐ श्री पांडुरंगाय नमः",
-    "en": "Om Shri Pandurangaya Namah"
+    "en": "Om Shri Pandurangaya Namah",
+    "sa": "ॐ श्रीपाण्डुरङ्गाय नमः",
+    "pa": "ਓਮ ਸ਼੍ਰੀ ਪਾਂਡੁਰੰਗਾਯ ਨਮਹ",
+    "gu": "ૐ શ્રી પાંડુરંગાય નમઃ",
+    "mr": "ॐ श्री पांडुरंगाय नमः",
+    "bn": "ওঁ শ্রী পাণ্ডুরঙ্গায় নমঃ",
+    "as": "ওঁ শ্ৰী পাণ্ডুৰংগায় নমঃ",
+    "ta": "ஓம் ஸ்ரீ பாண்டுரங்காய நமஃ",
+    "te": "ఓం శ్రీ పాండురంగాయ నమః",
+    "kn": "ಓಂ ಶ್ರೀ ಪಾಂಡುರಂಗಾಯ ನಮಃ",
+    "ml": "ഓം ശ്രീ പാണ്ഡുരംഗായ നമഃ",
+    "or": "ଓଁ ଶ୍ରୀ ପାଣ୍ଡୁରଙ୍ଗାୟ ନମଃ",
+    "ne": "ॐ श्री पाण्डुरङ्गाय नमः",
+    "fr": "Om Shri Pandurangaya Namah",
+    "de": "Om Shri Pandurangaya Namah",
+    "es": "Om Shri Pandurangaya Namah",
+    "pt": "Om Shri Pandurangaya Namah",
+    "id": "Om Shri Pandurangaya Namah",
+    "th": "โอม ศรี ปัณฑุรังคายะ นะมะห์"
   },
   "mantras": [
     {
       "id": "om_shri_pandurangaya_namah",
       "title": {
         "hi": "ॐ श्री पांडुरंगाय नमः",
-        "en": "Om Shri Pandurangaya Namah"
+        "en": "Om Shri Pandurangaya Namah",
+        "sa": "ॐ श्रीपाण्डुरङ्गाय नमः",
+        "pa": "ਓਮ ਸ਼੍ਰੀ ਪਾਂਡੁਰੰਗਾਯ ਨਮਹ",
+        "gu": "ૐ શ્રી પાંડુરંગાય નમઃ",
+        "mr": "ॐ श्री पांडुरंगाय नमः",
+        "bn": "ওঁ শ্রী পাণ্ডুরঙ্গায় নমঃ",
+        "as": "ওঁ শ্ৰী পাণ্ডুৰংগায় নমঃ",
+        "ta": "ஓம் ஸ்ரீ பாண்டுரங்காய நமஃ",
+        "te": "ఓం శ్రీ పాండురంగాయ నమః",
+        "kn": "ಓಂ ಶ್ರೀ ಪಾಂಡುರಂಗಾಯ ನಮಃ",
+        "ml": "ഓം ശ്രീ പാണ്ഡുരംഗായ നമഃ",
+        "or": "ଓଁ ଶ୍ରୀ ପାଣ୍ଡୁରଙ୍ଗାୟ ନମଃ",
+        "ne": "ॐ श्री पाण्डुरङ्गाय नमः",
+        "fr": "Om Shri Pandurangaya Namah",
+        "de": "Om Shri Pandurangaya Namah",
+        "es": "Om Shri Pandurangaya Namah",
+        "pt": "Om Shri Pandurangaya Namah",
+        "id": "Om Shri Pandurangaya Namah",
+        "th": "โอม ศรี ปัณฑุรังคายะ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ श्री पांडुरंगाय नमः॥",
-        "en": "Om Śrī Pāṇḍuraṅgāya Namaḥ"
+        "en": "Om Śrī Pāṇḍuraṅgāya Namaḥ",
+        "sa": "ॐ श्री पांडुरंगाय नमः॥",
+        "pa": "ॐ ਸ਼੍ਰੀ ਪਾਂਡੁਰਂਗਾਯ ਨਮਹ॥",
+        "gu": "ૐ શ્રી પાંડુરંગાય નમઃ॥",
+        "mr": "ॐ श्री पांडुरंगाय नमः॥",
+        "bn": "ॐ শ্রী পাংডুরংগায নমঃ॥",
+        "as": "ॐ শ্ৰী পাংডুৰংগায নমঃ॥",
+        "ta": "ஓம் ஶ்ரீ பாம்டுரம்காய நமஃ..",
+        "te": "ఓం శ్రీ పాండురంగాయ నమః॥",
+        "kn": "ಓಂ ಶ್ರೀ ಪಾಂಡುರಂಗಾಯ ನಮಃ॥",
+        "ml": "ഓം ശ്രീ പാംഡുരംഗായ നമഃ॥",
+        "or": "ଓଁ ଶ୍ରୀ ପାଂଡୁରଂଗାଯ ନମଃ॥",
+        "ne": "ॐ श्री पांडुरंगाय नमः॥",
+        "fr": "Om Śrī Pāṇḍuraṅgāya Namaḥ",
+        "de": "Om Śrī Pāṇḍuraṅgāya Namaḥ",
+        "es": "Om Śrī Pāṇḍuraṅgāya Namaḥ",
+        "pt": "Om Śrī Pāṇḍuraṅgāya Namaḥ",
+        "id": "Om Śrī Pāṇḍuraṅgāya Namaḥ",
+        "th": "Om Śrī Pāṇḍuraṅgāya Namaḥ"
       },
       "description": {
         "hi": "भगवान पांडुरंग (विठोबा) का प्रसिद्ध नमस्कार मंत्र।",
-        "en": "A revered salutation mantra dedicated to Lord Panduranga (Vitthal)."
+        "en": "A revered salutation mantra dedicated to Lord Panduranga (Vitthal).",
+        "sa": "भगवतः पाण्डुरङ्गस्य (विठोबा) प्रसिद्धः नमस्कारमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਪਾਂਡੁਰੰਗ (ਵਿਠੋਬਾ) ਦਾ ਪ੍ਰਸਿੱਧ ਨਮਸਕਾਰ ਮੰਤਰ।",
+        "gu": "ભગવાન પાંડુરંગ (વિઠોબા) નો પ્રસિદ્ધ નમસ્કાર મંત્ર.",
+        "mr": "भगवान पांडुरंग (विठोबा) यांचा प्रसिद्ध नमस्कार मंत्र.",
+        "bn": "ভগবান পাণ্ডুরঙ্গ (বিঠোবা)-র প্রসিদ্ধ নমস্কার মন্ত্র।",
+        "as": "ভগৱান পাণ্ডুৰংগ (বিঠোবা) ৰ প্ৰসিদ্ধ নমস্কাৰ মন্ত্ৰ।",
+        "ta": "பகவான் பாண்டுரங்கனின் (விட்டலன்) புகழ்பெற்ற வணக்க மந்திரம்.",
+        "te": "భగవాన్ పాండురంగ (విఠోబా) ప్రసిద్ధ నమస్కార మంత్రం.",
+        "kn": "ಭಗವಾನ್ ಪಾಂಡುರಂಗ (ವಿಠೋಬಾ) ಅವರ ಪ್ರಸಿದ್ಧ ನಮಸ್ಕಾರ ಮಂತ್ರ.",
+        "ml": "ഭഗവാൻ പാണ്ഡുരംഗന്റെ (വിഠോബ) പ്രശസ്തമായ നമസ്കാര മന്ത്രം.",
+        "or": "ଭଗବାନ ପାଣ୍ଡୁରଙ୍ଗ (ବିଠୋବା) ଙ୍କର ପ୍ରସିଦ୍ଧ ନମସ୍କାର ମନ୍ତ୍ର।",
+        "ne": "भगवान् पाण्डुरङ्ग (विठोबा) को प्रसिद्ध नमस्कार मन्त्र।",
+        "fr": "Un célèbre mantra de salutation dédié au Seigneur Panduranga (Vitthal).",
+        "de": "Ein verehrtes Grußmantra für Gott Panduranga (Vitthal).",
+        "es": "Un venerado mantra de salutación dedicado al Señor Panduranga (Vitthal).",
+        "pt": "Um venerado mantra de saudação dedicado ao Senhor Panduranga (Vitthal).",
+        "id": "Mantra penghormatan terkenal yang ditujukan kepada Dewa Panduranga (Vitthal).",
+        "th": "มนตรานอบน้อมอันศักดิ์สิทธิ์แด่พระปัณฑุรังคะ (พระวิฏฐละ)"
       },
       "meaning": {
         "hi": "मैं भगवान पांडुरंग को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Panduranga."
+        "en": "I bow to Lord Panduranga.",
+        "sa": "भगवन्तं पाण्डुरङ्गं प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਪਾਂਡੁਰੰਗ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન પાંડુરંગને પ્રણામ કરું છું.",
+        "mr": "मी भगवान पांडुरंगाला प्रणाम करतो.",
+        "bn": "আমি ভগবান পাণ্ডুরঙ্গকে প্রণাম করি।",
+        "as": "মই ভগৱান পাণ্ডুৰংগক প্ৰণাম জনাওঁ।",
+        "ta": "பகவான் பாண்டுரங்கனை வணங்குகிறேன்.",
+        "te": "నేను భగవాన్ పాండురంగునికి నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಭಗವಾನ್ ಪಾಂಡುರಂಗನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഭഗവാൻ പാണ്ഡുരംഗനെ നമിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ପାଣ୍ଡୁରଙ୍ଗଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् पाण्डुरङ्गलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Panduranga.",
+        "de": "Ich verneige mich vor Gott Panduranga.",
+        "es": "Me inclino ante el Señor Panduranga.",
+        "pt": "Eu me inclino diante do Senhor Panduranga.",
+        "id": "Aku bersujud kepada Dewa Panduranga.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระปัณฑุรังคะ"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,96 @@
           "panduranga",
           "vitoba",
           "vitthal"
+        ],
+        "sa": [
+          "पाण्डुरङ्गः",
+          "विठोबा",
+          "विठ्ठलः"
+        ],
+        "pa": [
+          "ਪਾਂਡੁਰੰਗ",
+          "ਵਿਠੋਬਾ",
+          "ਵਿਠਲ"
+        ],
+        "gu": [
+          "પાંડુરંગ",
+          "વિઠોબા",
+          "વિઠ્ઠલ"
+        ],
+        "mr": [
+          "पांडुरंग",
+          "विठोबा",
+          "विठ्ठल"
+        ],
+        "bn": [
+          "পাণ্ডুরঙ্গ",
+          "বিঠোবা",
+          "বিঠ্ঠল"
+        ],
+        "as": [
+          "পাণ্ডুৰংগ",
+          "বিঠোবা",
+          "বিঠ্ঠল"
+        ],
+        "ta": [
+          "பாண்டுரங்கன்",
+          "விட்டோபா",
+          "விட்டலன்"
+        ],
+        "te": [
+          "పాండురంగడు",
+          "విఠోబా",
+          "విఠ్ఠల"
+        ],
+        "kn": [
+          "ಪಾಂಡುರಂಗ",
+          "ವಿಠೋಬಾ",
+          "ವಿಠ್ಠಲ"
+        ],
+        "ml": [
+          "പാണ്ഡുരംഗൻ",
+          "വിഠോബ",
+          "വിഠ്ഠലൻ"
+        ],
+        "or": [
+          "ପାଣ୍ଡୁରଙ୍ଗ",
+          "ବିଠୋବା",
+          "ବିଠ୍ଠଲ"
+        ],
+        "ne": [
+          "पाण्डुरङ्ग",
+          "विठोबा",
+          "विठ्ठल"
+        ],
+        "fr": [
+          "panduranga",
+          "vitoba",
+          "vitthal"
+        ],
+        "de": [
+          "panduranga",
+          "vitoba",
+          "vitthal"
+        ],
+        "es": [
+          "panduranga",
+          "vitoba",
+          "vitthal"
+        ],
+        "pt": [
+          "panduranga",
+          "vitoba",
+          "vitthal"
+        ],
+        "id": [
+          "panduranga",
+          "vitoba",
+          "vitthal"
+        ],
+        "th": [
+          "พระปัณฑุรังคะ",
+          "วิโฐบา",
+          "พระวิฏฐละ"
         ]
       },
       "audio": ""

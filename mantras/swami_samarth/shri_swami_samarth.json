@@ -4,26 +4,116 @@
   "category": "swami_samarth",
   "title": {
     "hi": "श्री स्वामी समर्थ॥",
-    "en": "Shri Swami Samarth"
+    "en": "Shri Swami Samarth",
+    "sa": "श्रीस्वामीसमर्थः॥",
+    "pa": "ਸ੍ਰੀ ਸਵਾਮੀ ਸਮਰਥ॥",
+    "gu": "શ્રી સ્વામી સમર્થ॥",
+    "mr": "श्री स्वामी समर्थ॥",
+    "bn": "শ্রী স্বামী সমর্থ॥",
+    "as": "শ্ৰী স্বামী সমৰ্থ॥",
+    "ta": "ஸ்ரீ சுவாமி சமர்த்த்",
+    "te": "శ్రీ స్వామి సమర్థ॥",
+    "kn": "ಶ್ರೀ ಸ್ವಾಮಿ ಸಮರ್ಥ॥",
+    "ml": "ശ്രീ സ്വാമി സമർത്ഥ്॥",
+    "or": "ଶ୍ରୀ ସ୍ୱାମୀ ସମର୍ଥ॥",
+    "ne": "श्री स्वामी समर्थ॥",
+    "fr": "Shri Swami Samarth",
+    "de": "Shri Swami Samarth",
+    "es": "Shri Swami Samarth",
+    "pt": "Shri Swami Samarth",
+    "id": "Shri Swami Samarth",
+    "th": "ศรี สวามี สะมารถ"
   },
   "mantras": [
     {
       "id": "shri_swami_samarth",
       "title": {
         "hi": "श्री स्वामी समर्थ॥",
-        "en": "Shri Swami Samarth"
+        "en": "Shri Swami Samarth",
+        "sa": "श्रीस्वामीसमर्थः॥",
+        "pa": "ਸ੍ਰੀ ਸਵਾਮੀ ਸਮਰਥ॥",
+        "gu": "શ્રી સ્વામી સમર્થ॥",
+        "mr": "श्री स्वामी समर्थ॥",
+        "bn": "শ্রী স্বামী সমর্থ॥",
+        "as": "শ্ৰী স্বামী সমৰ্থ॥",
+        "ta": "ஸ்ரீ சுவாமி சமர்த்த்",
+        "te": "శ్రీ స్వామి సమర్థ॥",
+        "kn": "ಶ್ರೀ ಸ್ವಾಮಿ ಸಮರ್ಥ॥",
+        "ml": "ശ്രീ സ്വാമി സമർത്ഥ്॥",
+        "or": "ଶ୍ରୀ ସ୍ୱାମୀ ସମର୍ଥ॥",
+        "ne": "श्री स्वामी समर्थ॥",
+        "fr": "Shri Swami Samarth",
+        "de": "Shri Swami Samarth",
+        "es": "Shri Swami Samarth",
+        "pt": "Shri Swami Samarth",
+        "id": "Shri Swami Samarth",
+        "th": "ศรี สวามี สะมารถ"
       },
       "mantra": {
         "hi": "श्री स्वामी समर्थ॥",
-        "en": "Shri Swami Samarth"
+        "en": "Shri Swami Samarth",
+        "sa": "श्री स्वामी समर्थ॥",
+        "pa": "ਸ਼੍ਰੀ ਸ੍ਵਾਮੀ ਸਮਰ੍ਥ॥",
+        "gu": "શ્રી સ્વામી સમર્થ॥",
+        "mr": "श्री स्वामी समर्थ॥",
+        "bn": "শ্রী স্বামী সমর্থ॥",
+        "as": "শ্ৰী স্ৱামী সমৰ্থ॥",
+        "ta": "ஶ்ரீ ஸ்வாமீ ஸமர்த..",
+        "te": "శ్రీ స్వామీ సమర్థ॥",
+        "kn": "ಶ್ರೀ ಸ್ವಾಮೀ ಸಮರ್ಥ॥",
+        "ml": "ശ്രീ സ്വാമീ സമര്ഥ॥",
+        "or": "ଶ୍ରୀ ସ୍ବାମୀ ସମର୍ଥ॥",
+        "ne": "श्री स्वामी समर्थ॥",
+        "fr": "Shri Swami Samarth",
+        "de": "Shri Swami Samarth",
+        "es": "Shri Swami Samarth",
+        "pt": "Shri Swami Samarth",
+        "id": "Shri Swami Samarth",
+        "th": "Shri Swami Samarth"
       },
       "description": {
         "hi": "स्वामी समर्थ का लोकप्रिय नाम-जप।",
-        "en": "A popular devotional chant of Swami Samarth."
+        "en": "A popular devotional chant of Swami Samarth.",
+        "sa": "स्वामीसमर्थस्य लोकप्रियः नामजपः।",
+        "pa": "ਸਵਾਮੀ ਸਮਰਥ ਦਾ ਪ੍ਰਸਿੱਧ ਨਾਮ-ਜਪ।",
+        "gu": "સ્વામી સમર્થનો લોકપ્રિય નામ-જપ.",
+        "mr": "स्वामी समर्थ यांचा लोकप्रिय नामजप.",
+        "bn": "স্বামী সমর্থের জনপ্রিয় নাম-জপ।",
+        "as": "স্বামী সমৰ্থৰ জনপ্ৰিয় নাম-জপ।",
+        "ta": "சுவாமி சமர்த்தரின் புகழ்பெற்ற பக்தி நாம ஜபம்.",
+        "te": "స్వామి సమర్థ యొక్క ప్రజాదరణ పొందిన భక్తి నామ జపం.",
+        "kn": "ಸ್ವಾಮಿ ಸಮರ್ಥರ ಜನಪ್ರಿಯ ಭಕ್ತಿ ನಾಮ ಜಪ.",
+        "ml": "സ്വാമി സമർത്ഥിന്റെ പ്രശസ്തമായ ഭക്തി നാമജപം.",
+        "or": "ସ୍ୱାମୀ ସମର୍ଥଙ୍କ ଲୋକପ୍ରିୟ ନାମ-ଜପ।",
+        "ne": "स्वामी समर्थको लोकप्रिय नाम-जप।",
+        "fr": "Un chant dévotionnel populaire de Swami Samarth.",
+        "de": "Ein beliebter Andachtsgesang von Swami Samarth.",
+        "es": "Un popular canto devocional de Swami Samarth.",
+        "pt": "Um popular cântico devocional de Swami Samarth.",
+        "id": "Lantunan doa populer dari Swami Samarth.",
+        "th": "บทสวดมนต์อันเป็นที่นิยมของพระสวามี สะมารถ"
       },
       "meaning": {
         "hi": "मैं भगवान Swami Samarth को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Swami Samarth."
+        "en": "I bow to Lord Swami Samarth.",
+        "sa": "अहं भगवन्तं स्वामीसमर्थं प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਸਵਾਮੀ ਸਮਰਥ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન સ્વામી સમર્થને પ્રણામ કરું છું.",
+        "mr": "मी भगवान स्वामी समर्थ यांना प्रणाम करतो.",
+        "bn": "আমি ভগবান স্বামী সমর্থকে প্রণাম জানাই।",
+        "as": "মই ভগৱান স্বামী সমৰ্থক প্ৰণাম জনাইছোঁ।",
+        "ta": "நான் பகவான் சுவாமி சமர்த்தரை வணங்குகிறேன்.",
+        "te": "నేను భగవాన్ స్వామి సమర్థకు నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಭಗವಾನ್ ಸ್ವಾಮಿ ಸಮರ್ಥರಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഭഗവാൻ സ്വാമി സമർത്ഥിനെ നമസ്കരിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ସ୍ୱାମୀ ସମର୍ଥଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् स्वामी समर्थलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Swami Samarth.",
+        "de": "Ich verneige mich vor dem Herrn Swami Samarth.",
+        "es": "Me inclino ante el Señor Swami Samarth.",
+        "pt": "Eu me curvo diante do Senhor Swami Samarth.",
+        "id": "Saya bersujud kepada Tuhan Swami Samarth.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระสวามี สะมารถ"
       },
       "keywords": {
         "hi": [
@@ -33,6 +123,96 @@
           "Shri Swami Samarth",
           "swami",
           "samarth"
+        ],
+        "sa": [
+          "श्रीस्वामीसमर्थः",
+          "स्वामी",
+          "समर्थः"
+        ],
+        "pa": [
+          "ਸ੍ਰੀ ਸਵਾਮੀ ਸਮਰਥ",
+          "ਸਵਾਮੀ",
+          "ਸਮਰਥ"
+        ],
+        "gu": [
+          "શ્રી સ્વામી સમર્થ",
+          "સ્વામી",
+          "સમર્થ"
+        ],
+        "mr": [
+          "श्री स्वामी समर्थ",
+          "स्वामी",
+          "समर्थ"
+        ],
+        "bn": [
+          "শ্রী স্বামী সমর্থ",
+          "স্বামী",
+          "সমর্থ"
+        ],
+        "as": [
+          "শ্ৰী স্বামী সমৰ্থ",
+          "স্বামী",
+          "সমৰ্থ"
+        ],
+        "ta": [
+          "ஸ்ரீ சுவாமி சமர்த்த்",
+          "சுவாமி",
+          "சமர்த்த்"
+        ],
+        "te": [
+          "శ్రీ స్వామి సమర్థ",
+          "స్వామి",
+          "సమర్థ"
+        ],
+        "kn": [
+          "ಶ್ರೀ ಸ್ವಾಮಿ ಸಮರ್ಥ",
+          "ಸ್ವಾಮಿ",
+          "ಸಮರ್ಥ"
+        ],
+        "ml": [
+          "ശ്രീ സ്വാമി സമർത്ഥ്",
+          "സ്വാമി",
+          "സമർത്ഥ്"
+        ],
+        "or": [
+          "ଶ୍ରୀ ସ୍ୱାମୀ ସମର୍ଥ",
+          "ସ୍ୱାମୀ",
+          "ସମର୍ଥ"
+        ],
+        "ne": [
+          "श्री स्वामी समर्थ",
+          "स्वामी",
+          "समर्थ"
+        ],
+        "fr": [
+          "shri swami samarth",
+          "swami",
+          "samarth"
+        ],
+        "de": [
+          "shri swami samarth",
+          "swami",
+          "samarth"
+        ],
+        "es": [
+          "shri swami samarth",
+          "swami",
+          "samarth"
+        ],
+        "pt": [
+          "shri swami samarth",
+          "swami",
+          "samarth"
+        ],
+        "id": [
+          "shri swami samarth",
+          "swami",
+          "samarth"
+        ],
+        "th": [
+          "ศรี สวามี สะมารถ",
+          "สวามี",
+          "สะมารถ"
         ]
       },
       "audio": ""

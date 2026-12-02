@@ -3,39 +3,119 @@
   "id": "ayyappa_nama_mantra",
   "category": "ayyappa",
   "title": {
+    "en": "Ayyappa Nama Mantra",
     "hi": "अय्यप्पा नाम मंत्र",
-    "en": "Ayyappa Nama Mantra"
+    "sa": "अय्यप्पा नाममन्त्रः",
+    "pa": "ਅਯੱਪਾ ਨਾਮ ਮੰਤਰ",
+    "gu": "અય્યપ્પા નામ મંત્ર",
+    "mr": "अय्यप्पा नाम मंत्र",
+    "bn": "অয়্যপ্পা নাম মন্ত্র",
+    "as": "অয়্যপ্পা নাম মন্ত্ৰ",
+    "ta": "ஐயப்பன் நாம மந்திரம்",
+    "te": "అయ్యప్ప నామ మంత్రం",
+    "kn": "ಅಯ್ಯಪ್ಪ ನಾಮ ಮಂತ್ರ",
+    "ml": "അയ്യപ്പ നാമമന്ത്രം",
+    "or": "ଅୟ୍ୟପ୍ପା ନାମ ମନ୍ତ୍ର",
+    "ne": "अय्यप्पा नाम मन्त्र",
+    "fr": "Nama Mantra d’Ayyappa",
+    "de": "Ayyappa-Nama-Mantra",
+    "es": "Mantra Nama de Ayyappa",
+    "pt": "Mantra Nama de Ayyappa",
+    "id": "Mantra Nama Ayyappa",
+    "th": "นามมนตราพระอัยยัปปา"
   },
   "mantras": [
     {
       "id": "ayyappa_nama_mantra",
       "title": {
+        "en": "Ayyappa Nama Mantra",
         "hi": "अय्यप्पा नाम मंत्र",
-        "en": "Ayyappa Nama Mantra"
+        "sa": "अय्यप्पा नाममन्त्रः",
+        "pa": "ਅਯੱਪਾ ਨਾਮ ਮੰਤਰ",
+        "gu": "અય્યપ્પા નામ મંત્ર",
+        "mr": "अय्यप्पा नाम मंत्र",
+        "bn": "অয়্যপ্পা নাম মন্ত্র",
+        "as": "অয়্যপ্পা নাম মন্ত্ৰ",
+        "ta": "ஐயப்பன் நாம மந்திரம்",
+        "te": "అయ్యప్ప నామ మంత్రం",
+        "kn": "ಅಯ್ಯಪ್ಪ ನಾಮ ಮಂತ್ರ",
+        "ml": "അയ്യപ്പ നാമമന്ത്രം",
+        "or": "ଅୟ୍ୟପ୍ପା ନାମ ମନ୍ତ୍ର",
+        "ne": "अय्यप्पा नाम मन्त्र",
+        "fr": "Nama Mantra d’Ayyappa",
+        "de": "Ayyappa-Nama-Mantra",
+        "es": "Mantra Nama de Ayyappa",
+        "pt": "Mantra Nama de Ayyappa",
+        "id": "Mantra Nama Ayyappa",
+        "th": "นามมนตราพระอัยยัปปา"
       },
       "mantra": {
         "hi": "ॐ अय्यप्पाय नमः ॥",
-        "en": "Om Ayyappaya Namah."
+        "en": "Om Ayyappaya Namah.",
+        "sa": "ॐ अय्यप्पाय नमः ॥",
+        "pa": "ॐ ਅਯ੍ਯਪ੍ਪਾਯ ਨਮਹ ॥",
+        "gu": "ૐ અય્યપ્પાય નમઃ ॥",
+        "mr": "ॐ अय्यप्पाय नमः ॥",
+        "bn": "ॐ অয্যপ্পায নমঃ ॥",
+        "as": "ॐ অয্যপ্পায নমঃ ॥",
+        "ta": "ஓம் அய்யப்பாய நமஃ ..",
+        "te": "ఓం అయ్యప్పాయ నమః ॥",
+        "kn": "ಓಂ ಅಯ್ಯಪ್ಪಾಯ ನಮಃ ॥",
+        "ml": "ഓം അയ്യപ്പായ നമഃ ॥",
+        "or": "ଓଁ ଅଯ୍ଯପ୍ପାଯ ନମଃ ॥",
+        "ne": "ॐ अय्यप्पाय नमः ॥",
+        "fr": "Om Ayyappaya Namah.",
+        "de": "Om Ayyappaya Namah.",
+        "es": "Om Ayyappaya Namah.",
+        "pt": "Om Ayyappaya Namah.",
+        "id": "Om Ayyappaya Namah.",
+        "th": "Om Ayyappaya Namah."
       },
       "description": {
+        "en": "This is a simple and direct devotional chant invoking the divine name of Lord Ayyappa.",
         "hi": "यह भगवान अय्यप्पा के दिव्य नाम का सरल और प्रत्यक्ष भक्तिपूर्ण जप है।",
-        "en": "This is a simple and direct devotional chant invoking the divine name of Lord Ayyappa."
+        "sa": "भगवतः अय्यप्पायाः दिव्यनाम्नः सरलः प्रत्यक्षभक्तिपूर्णश्च जपः।",
+        "pa": "ਇਹ ਭਗਵਾਨ ਅਯੱਪਾ ਦੇ ਪਵਿੱਤਰ ਨਾਮ ਦਾ ਸਰਲ ਅਤੇ ਸਿੱਧਾ ਭਗਤੀਪੂਰਨ ਜਾਪ ਹੈ।",
+        "gu": "આ ભગવાન અય્યપ્પાના દિવ્ય નામનો સરળ અને પ્રત્યક્ષ ભક્તિપૂર્ણ જાપ છે.",
+        "mr": "हा भगवान अय्यप्पा यांच्या दिव्य नामाचा सोपा आणि थेट भक्तिपूर्ण जप आहे.",
+        "bn": "এটি ভগবান অয়্যপ্পার দিব্য নামের সহজ ও প্রত্যক্ষ ভক্তিপূর্ণ জপ।",
+        "as": "এইটো ভগৱান অয়্যপ্পাৰ দিব্য নামৰ সৰল আৰু প্ৰত্যক্ষ ভক্তিপূৰ্ণ জপ।",
+        "ta": "பகவான் ஐயப்பனின் தெய்வீக நாமத்தைப் போற்றும் எளிய மற்றும் நேரடியான பக்தி மந்திரம் இதுவாகும்.",
+        "te": "శ్రీ అయ్యప్ప స్వామి దివ్య నామాన్ని స్మరించే సరళమైన మరియు ప్రత్యక్షమైన భక్తి మంత్రం ఇది.",
+        "kn": "ಭಗವಾನ್ ಅಯ್ಯಪ್ಪನ ದಿವ್ಯ ನಾಮವನ್ನು ಸ್ಮರಿಸುವ ಸರಳ ಮತ್ತು ನೇರ ಭಕ್ತಿಪೂರ್ಣ ಜಪವಿದು.",
+        "ml": "ഭഗവാൻ അയ്യപ്പന്റെ ദിവ്യനാമം ഉരുവിടുന്ന ലളിതവും ഭക്തിനിർഭരവുമായ മന്ത്രമാണിത്.",
+        "or": "ଏହା ଭଗବାନ ଅୟ୍ୟପ୍ପାଙ୍କ ଦିବ୍ୟ ନାମର ସରଳ ଏବଂ ପ୍ରତ୍ୟକ୍ଷ ଭକ୍ତିପୂର୍ଣ୍ଣ ଜପ।",
+        "ne": "यो भगवान् अय्यप्पाको दिव्य नामको सरल र प्रत्यक्ष भक्तिपूर्ण जप हो।",
+        "fr": "C’est un chant dévotionnel simple et direct invoquant le nom divin du Seigneur Ayyappa.",
+        "de": "Dies ist ein einfacher und unmittelbarer Andachtsgesang, der den göttlichen Namen von Lord Ayyappa anruft.",
+        "es": "Este es un canto devocional sencillo y directo que invoca el nombre divino del Señor Ayyappa.",
+        "pt": "Este é um cântico devocional simples e direto que invoca o nome divino do Senhor Ayyappa.",
+        "id": "Ini adalah nyanyian devosi yang sederhana dan langsung untuk memanggil nama suci Dewa Ayyappa.",
+        "th": "นี่คือบทสวดภาวนาอันเรียบง่ายและเปี่ยมด้วยความภักดีเพื่อเอ่ยพระนามอันศักดิ์สิทธิ์ของพระอัยยัปปา"
       },
       "meaning": {
+        "en": "I bow to Lord Ayyappa.",
         "hi": "मैं भगवान अय्यप्पा को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Ayyappa."
+        "sa": "अहं भगवन्तम् अय्यप्पां प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਅਯੱਪਾ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન અય્યપ્પાને પ્રણામ કરું છું.",
+        "mr": "मी भगवान अय्यप्पा यांना प्रणाम करतो.",
+        "bn": "আমি ভগবান অয়্যপ্পাকে প্রণাম করি।",
+        "as": "মই ভগৱান অয়্যপ্পাক প্ৰণাম জনাওঁ।",
+        "ta": "பகவான் ஐயப்பனை வணங்குகிறேன்.",
+        "te": "నేను శ్రీ అయ్యప్ప స్వామికి నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಭಗವಾನ್ ಅಯ್ಯಪ್ಪನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഭഗവാൻ അയ്യപ്പനെ നമിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ଅୟ୍ୟପ୍ପାଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् अय्यप्पालाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant le Seigneur Ayyappa.",
+        "de": "Ich verneige mich vor Lord Ayyappa.",
+        "es": "Me inclino ante el Señor Ayyappa.",
+        "pt": "Eu me inclino diante do Senhor Ayyappa.",
+        "id": "Aku bersujud kepada Dewa Ayyappa.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระอัยยัปปา"
       },
       "keywords": {
-        "hi": [
-          "ॐ अय्यप्पाय नमः",
-          "अय्यप्पा नाम मंत्र",
-          "अय्यप्पा मंत्र",
-          "अय्यप्पा",
-          "मंतर",
-          "मन्त्र",
-          "अय्यपा",
-          "अयप्पा"
-        ],
         "en": [
           "om ayyappaya namah",
           "ayyappa nama mantra",
@@ -64,6 +144,141 @@
           "aiyappa mantra",
           "swamiye sharanam ayyappa",
           "om swamiye"
+        ],
+        "hi": [
+          "ॐ अय्यप्पाय नमः",
+          "अय्यप्पा नाम मंत्र",
+          "अय्यप्पा मंत्र",
+          "अय्यप्पा",
+          "मंतर",
+          "मन्त्र",
+          "अय्यपा",
+          "अयप्पा"
+        ],
+        "sa": [
+          "ॐ अय्यप्पाय नमः",
+          "अय्यप्पा नाममन्त्रः",
+          "अय्यप्पा मन्त्रः",
+          "अय्यप्पा",
+          "मन्त्रः"
+        ],
+        "pa": [
+          "ਓਮ ਅਯੱਪਾਯ ਨਮਹ",
+          "ਅਯੱਪਾ ਨਾਮ ਮੰਤਰ",
+          "ਅਯੱਪਾ ਮੰਤਰ",
+          "ਅਯੱਪਾ",
+          "ਮੰਤਰ"
+        ],
+        "gu": [
+          "ઓમ અય્યપ્પાય નમઃ",
+          "અય્યપ્પા નામ મંત્ર",
+          "અય્યપ્પા મંત્ર",
+          "અય્યપ્પા",
+          "મંત્ર"
+        ],
+        "mr": [
+          "ॐ अय्यप्पाय नमः",
+          "अय्यप्पा नाम मंत्र",
+          "अय्यप्पा मंत्र",
+          "अय्यप्पा",
+          "मंत्र"
+        ],
+        "bn": [
+          "ওঁ অয়্যপ্পায় নমঃ",
+          "অয়্যপ্পা নাম মন্ত্র",
+          "অয়্যপ্পা মন্ত্র",
+          "অয়্যপ্পা",
+          "মন্ত্র"
+        ],
+        "as": [
+          "ওঁ অয়্যপ্পায় নমঃ",
+          "অয়্যপ্পা নাম মন্ত্ৰ",
+          "অয়্যপ্পা মন্ত্ৰ",
+          "অয়্যপ্পা",
+          "মন্ত্ৰ"
+        ],
+        "ta": [
+          "ஓம் ஐயப்பாய நமஹ",
+          "ஐயப்பன் நாம மந்திரம்",
+          "ஐயப்பன் மந்திரம்",
+          "ஐயப்பன்",
+          "மந்திரம்"
+        ],
+        "te": [
+          "ఓం అయ్యప్పాయ నమః",
+          "అయ్యప్ప నామ మంత్రం",
+          "అయ్యప్ప మంత్రం",
+          "అయ్యప్ప",
+          "మంత్రం"
+        ],
+        "kn": [
+          "ಓಂ ಅಯ್ಯಪ್ಪಾಯ ನಮಃ",
+          "ಅಯ್ಯಪ್ಪ ನಾಮ ಮಂತ್ರ",
+          "ಅಯ್ಯಪ್ಪ ಮಂತ್ರ",
+          "ಅಯ್ಯಪ್ಪ",
+          "ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ഓം അയ്യപ്പായ നമഃ",
+          "അയ്യപ്പ നാമമന്ത്രം",
+          "അയ്യപ്പ മന്ത്രം",
+          "അയ്യപ്പൻ",
+          "മന്ത്രം"
+        ],
+        "or": [
+          "ଓଁ ଅୟ୍ୟପ୍ପାୟ ନମଃ",
+          "ଅୟ୍ୟପ୍ପା ନାମ ମନ୍ତ୍ର",
+          "ଅୟ୍ୟପ୍ପା ମନ୍ତ୍ର",
+          "ଅୟ୍ୟପ୍ପା",
+          "ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "ॐ अय्यप्पाय नमः",
+          "अय्यप्पा नाम मन्त्र",
+          "अय्यप्पा मन्त्र",
+          "अय्यप्पा",
+          "मन्त्र"
+        ],
+        "fr": [
+          "om ayyappaya namah",
+          "nama mantra ayyappa",
+          "mantra ayyappa",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "de": [
+          "om ayyappaya namah",
+          "ayyappa nama mantra",
+          "ayyappa mantra",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "es": [
+          "om ayyappaya namah",
+          "mantra nama ayyappa",
+          "mantra ayyappa",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "pt": [
+          "om ayyappaya namah",
+          "mantra nama ayyappa",
+          "mantra ayyappa",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "id": [
+          "om ayyappaya namah",
+          "mantra nama ayyappa",
+          "mantra ayyappa",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "th": [
+          "โอม อัยยัปปายะ นะมะห์",
+          "นามมนตราพระอัยยัปปา",
+          "มนตราพระอัยยัปปา",
+          "พระอัยยัปปา"
         ]
       },
       "audio": "ayyappa_nama_mantra.mp3"

@@ -4,26 +4,116 @@
   "category": "shiva_parvati",
   "title": {
     "hi": "पार्वती गायत्री मंत्र",
-    "en": "Parvati Gayatri Mantra"
+    "en": "Parvati Gayatri Mantra",
+    "sa": "पार्वतीगायत्रीमन्त्रः",
+    "pa": "ਪਾਰਵਤੀ ਗਾਇਤਰੀ ਮੰਤਰ",
+    "gu": "પાર્વતી ગાયત્રી મંત્ર",
+    "mr": "पार्वती गायत्री मंत्र",
+    "bn": "পার্বতী গায়ত্রী মন্ত্র",
+    "as": "পাৰ্বতী গায়ত্ৰী মন্ত্ৰ",
+    "ta": "பார்வதி காயத்ரி மந்திரம்",
+    "te": "పార్వతి గాయత్రీ మంత్రం",
+    "kn": "ಪಾರ್ವತಿ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+    "ml": "പാർവ്വതി ഗായത്രി മന്ത്രം",
+    "or": "ପାର୍ବତୀ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+    "ne": "पार्वती गायत्री मन्त्र",
+    "fr": "Mantra Gayatri de Parvati",
+    "de": "Parvati Gayatri Mantra",
+    "es": "Mantra Gayatri de Parvati",
+    "pt": "Mantra Gayatri de Parvati",
+    "id": "Mantra Gayatri Parvati",
+    "th": "ปารวตี คายัตรี มันตรา"
   },
   "mantras": [
     {
       "id": "parvati_gayatri",
       "title": {
         "hi": "पार्वती गायत्री मंत्र",
-        "en": "Parvati Gayatri Mantra"
+        "en": "Parvati Gayatri Mantra",
+        "sa": "पार्वतीगायत्रीमन्त्रः",
+        "pa": "ਪਾਰਵਤੀ ਗਾਇਤਰੀ ਮੰਤਰ",
+        "gu": "પાર્વતી ગાયત્રી મંત્ર",
+        "mr": "पार्वती गायत्री मंत्र",
+        "bn": "পার্বতী গায়ত্রী মন্ত্র",
+        "as": "পাৰ্বতী গায়ত্ৰী মন্ত্ৰ",
+        "ta": "பார்வதி காயத்ரி மந்திரம்",
+        "te": "పార్వతి గాయత్రీ మంత్రం",
+        "kn": "ಪಾರ್ವತಿ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+        "ml": "പാർവ്വതി ഗായത്രി മന്ത്രം",
+        "or": "ପାର୍ବତୀ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+        "ne": "पार्वती गायत्री मन्त्र",
+        "fr": "Mantra Gayatri de Parvati",
+        "de": "Parvati Gayatri Mantra",
+        "es": "Mantra Gayatri de Parvati",
+        "pt": "Mantra Gayatri de Parvati",
+        "id": "Mantra Gayatri Parvati",
+        "th": "ปารวตี คายัตรี มันตรา"
       },
       "mantra": {
         "hi": "ॐ महादेव्यै विद्महे रुद्रपत्न्यै धीमहि। तन्नो गौरी प्रचोदयात्॥",
-        "en": "Om Mahadevyai Vidmahe Rudra Patnyai Dhimahi Tanno Gauri Prachodayat"
+        "en": "Om Mahadevyai Vidmahe Rudra Patnyai Dhimahi Tanno Gauri Prachodayat",
+        "sa": "ॐ महादेव्यै विद्महे रुद्रपत्न्यै धीमहि। तन्नो गौरी प्रचोदयात्॥",
+        "pa": "ॐ ਮਹਾਦੇਵ੍ਯੈ ਵਿਦ੍ਮਹੇ ਰੁਦ੍ਰਪਤ੍ਨ੍ਯੈ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਗੌਰੀ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ મહાદેવ્યૈ વિદ્મહે રુદ્રપત્ન્યૈ ધીમહિ। તન્નો ગૌરી પ્રચોદયાત્॥",
+        "mr": "ॐ महादेव्यै विद्महे रुद्रपत्न्यै धीमहि। तन्नो गौरी प्रचोदयात्॥",
+        "bn": "ॐ মহাদেব্যৈ বিদ্মহে রুদ্রপত্ন্যৈ ধীমহি। তন্নো গৌরী প্রচোদযাত্॥",
+        "as": "ॐ মহাদেৱ্যৈ ৱিদ্মহে ৰুদ্ৰপত্ন্যৈ ধীমহি। তন্নো গৌৰী প্ৰচোদযাত্॥",
+        "ta": "ஓம் மஹாதேவ்யை வித்மஹே ருத்ரபத்ந்யை தீமஹி. தந்நோ கௌரீ ப்ரசோதயாத்..",
+        "te": "ఓం మహాదేవ్యై విద్మహే రుద్రపత్న్యై ధీమహి। తన్నో గౌరీ ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಮಹಾದೇವ್ಯೈ ವಿದ್ಮಹೇ ರುದ್ರಪತ್ನ್ಯೈ ಧೀಮಹಿ। ತನ್ನೋ ಗೌರೀ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം മഹാദേവ്യൈ വിദ്മഹേ രുദ്രപത്ന്യൈ ധീമഹി। തന്നോ ഗൌരീ പ്രചോദയാത്॥",
+        "or": "ଓଁ ମହାଦେବ୍ଯୈ ବିଦ୍ମହେ ରୁଦ୍ରପତ୍ନ୍ଯୈ ଧୀମହି। ତନ୍ନୋ ଗୌରୀ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ महादेव्यै विद्महे रुद्रपत्न्यै धीमहि। तन्नो गौरी प्रचोदयात्॥",
+        "fr": "Om Mahadevyai Vidmahe Rudra Patnyai Dhimahi Tanno Gauri Prachodayat",
+        "de": "Om Mahadevyai Vidmahe Rudra Patnyai Dhimahi Tanno Gauri Prachodayat",
+        "es": "Om Mahadevyai Vidmahe Rudra Patnyai Dhimahi Tanno Gauri Prachodayat",
+        "pt": "Om Mahadevyai Vidmahe Rudra Patnyai Dhimahi Tanno Gauri Prachodayat",
+        "id": "Om Mahadevyai Vidmahe Rudra Patnyai Dhimahi Tanno Gauri Prachodayat",
+        "th": "Om Mahadevyai Vidmahe Rudra Patnyai Dhimahi Tanno Gauri Prachodayat"
       },
       "description": {
         "hi": "माता पार्वती (गौरी) का गायत्री मंत्र।",
-        "en": "Gayatri mantra of Mother Parvati (Gauri)."
+        "en": "Gayatri mantra of Mother Parvati (Gauri).",
+        "sa": "मातुः पार्वत्याः (गौर्याः) गायत्रीमन्त्रः।",
+        "pa": "ਮਾਤਾ ਪਾਰਵਤੀ (ਗੌਰੀ) ਦਾ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "માતા પાર્વતી (ગૌરી) નો ગાયત્રી મંત્ર.",
+        "mr": "माता पार्वती (गौरी) यांचा गायत्री मंत्र.",
+        "bn": "মাতা পার্বতী (গৌরী)-র গায়ত্রী মন্ত্র।",
+        "as": "মাতা পাৰ্বতী (গৌৰী) ৰ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "அன்னை பார்வதியின் (கௌரி) காயத்ரி மந்திரம்.",
+        "te": "పార్వతీ మాత (గౌరి) గాయత్రీ మంత్రం.",
+        "kn": "ಮಾತೆ ಪಾರ್ವತಿಯ (ಗೌರಿ) ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "പാർവ്വതീ മാതാവിന്റെ (ഗൗരി) ഗായത്രി മന്ത്രം.",
+        "or": "ମାତା ପାର୍ବତୀ (ଗୌରୀ) ଙ୍କର ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "माता पार्वती (गौरी) को गायत्री मन्त्र।",
+        "fr": "Mantra Gayatri de la Mère Parvati (Gauri).",
+        "de": "Gayatri-Mantra von Mutter Parvati (Gauri).",
+        "es": "Mantra Gayatri de la Madre Parvati (Gauri).",
+        "pt": "Mantra Gayatri da Mãe Parvati (Gauri).",
+        "id": "Mantra Gayatri Ibu Parvati (Gauri).",
+        "th": "มนตราคายัตรีของพระแม่ปารวตี (พระแม่เคารี)"
       },
       "meaning": {
         "hi": "हम महादेवी को जानते हैं, रुद्र की पत्नी का ध्यान करते हैं, वह गौरी हमें प्रेरित करें।",
-        "en": "We know Mahadevi, meditate on Rudra's wife, may Gauri inspire us."
+        "en": "We know Mahadevi, meditate on Rudra's wife, may Gauri inspire us.",
+        "sa": "वयं महादेवीं विद्महे, रुद्रपत्नीं धीमहि, तन्नो गौरी प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਮਹਾਂਦੇਵੀ ਨੂੰ ਜਾਣਦੇ ਹਾਂ, ਰੁਦਰ ਦੀ ਪਤਨੀ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ, ਉਹ ਗੌਰੀ ਸਾਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "અમે મહાદેવીને જાણીએ છીએ, રુદ્રનાં પત્નીનું ધ્યાન ધરીએ છીએ, તે ગૌરી અમને પ્રેરિત કરે.",
+        "mr": "आम्ही महादेवीला जाणतो, रुद्राच्या पत्नीचे ध्यान करतो; ती गौरी आम्हाला प्रेरित करो.",
+        "bn": "আমরা মহাদেবীকে জানি, রুদ্রের পত্নীর ধ্যান করি, সেই গৌরী আমাদের অনুপ্রাণিত করুন।",
+        "as": "আমি মহাদেৱীক জানো, ৰুদ্ৰৰ পত্নীৰ ধ্যান কৰোঁ, সেই গৌৰীয়ে আমাক অনুপ্ৰাণিত কৰক।",
+        "ta": "மஹாதேவியை அறிவோம், ருத்ரனின் தேவியைத் தியானிக்கிறோம்; அந்த கௌரி நம்மை நல்வழிப்படுத்தட்டும்.",
+        "te": "మేము మహాదేవిని ఎరుగుదుము, రుద్రుని పత్నిని ధ్యానించుచున్నాము; ఆ గౌరీ దేవి మమ్ము ప్రేరేపించుగాక.",
+        "kn": "ನಾವು ಮಹಾದೇವಿಯನ್ನು ತಿಳಿದಿದ್ದೇವೆ, ರುದ್ರನ ಪತ್ನಿಯನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ; ಆ ಗೌರಿ ನಮಗೆ ಪ್ರೇರಣೆ ನೀಡಲಿ.",
+        "ml": "ഞങ്ങൾ മഹാദേവിയെ അറിയുന്നു, രുദ്രപത്നിയെ ധ്യാനിക്കുന്നു; ആ ഗൗരി ഞങ്ങളെ പ്രചോദിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ମହାଦେବୀଙ୍କୁ ଜାଣୁ, ରୁଦ୍ରଙ୍କ ପତ୍ନୀଙ୍କୁ ଧ୍ୟାନ କରୁ, ସେହି ଗୌରୀ ଆମକୁ ପ୍ରେରଣା ଦିଅନ୍ତୁ।",
+        "ne": "हामी महादेवीलाई जान्दछौं, रुद्रकी पत्नीको ध्यान गर्दछौं; ती गौरीले हामीलाई प्रेरित गरून्।",
+        "fr": "Nous connaissons Mahadevi, nous méditons sur l'épouse de Rudra ; puisse Gauri nous inspirer.",
+        "de": "Wir erkennen Mahadevi und meditieren über die Gemahlin Rudras; möge Gauri uns inspirieren.",
+        "es": "Conocemos a Mahadevi, meditamos en la esposa de Rudra; que Gauri nos inspire.",
+        "pt": "Conhecemos Mahadevi, meditamos na esposa de Rudra; que Gauri nos inspire.",
+        "id": "Kami mengenal Mahadevi, kami bermeditasi kepada istri Rudra; semoga Gauri mengilhami kami.",
+        "th": "ข้าพเจ้าทั้งหลายรู้แจ้งในพระมหาเทวี และเจริญสมาธิระลึกถึงพระชายาแห่งพระรุทร ขอพระแม่เคารีทรงดลบันดาลปัญญาแก่ข้าพเจ้า"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,96 @@
           "parvati",
           "gauri",
           "gayatri"
+        ],
+        "sa": [
+          "पार्वती",
+          "गौरी",
+          "गायत्री"
+        ],
+        "pa": [
+          "ਪਾਰਵਤੀ",
+          "ਗੌਰੀ",
+          "ਗਾਇਤਰੀ"
+        ],
+        "gu": [
+          "પાર્વતી",
+          "ગૌરી",
+          "ગાયત્રી"
+        ],
+        "mr": [
+          "पार्वती",
+          "गौरी",
+          "गायत्री"
+        ],
+        "bn": [
+          "পার্বতী",
+          "গৌরী",
+          "গায়ত্রী"
+        ],
+        "as": [
+          "পাৰ্বতী",
+          "গৌৰী",
+          "গায়ত্ৰী"
+        ],
+        "ta": [
+          "பார்வதி",
+          "கௌரி",
+          "காயத்ரி"
+        ],
+        "te": [
+          "పార్వతి",
+          "గౌరి",
+          "గాయత్రి"
+        ],
+        "kn": [
+          "ಪಾರ್ವತಿ",
+          "ಗೌರಿ",
+          "ಗಾಯತ್ರಿ"
+        ],
+        "ml": [
+          "പാർവ്വതി",
+          "ഗൗരി",
+          "ഗായത്രി"
+        ],
+        "or": [
+          "ପାର୍ବତୀ",
+          "ଗୌରୀ",
+          "ଗାୟତ୍ରୀ"
+        ],
+        "ne": [
+          "पार्वती",
+          "गौरी",
+          "गायत्री"
+        ],
+        "fr": [
+          "parvati",
+          "gauri",
+          "gayatri"
+        ],
+        "de": [
+          "parvati",
+          "gauri",
+          "gayatri"
+        ],
+        "es": [
+          "parvati",
+          "gauri",
+          "gayatri"
+        ],
+        "pt": [
+          "parvati",
+          "gauri",
+          "gayatri"
+        ],
+        "id": [
+          "parvati",
+          "gauri",
+          "gayatri"
+        ],
+        "th": [
+          "พระแม่ปารวตี",
+          "พระแม่เคารี",
+          "คายัตรี"
         ]
       },
       "audio": ""

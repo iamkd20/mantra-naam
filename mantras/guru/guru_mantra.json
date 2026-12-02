@@ -4,26 +4,116 @@
   "category": "guru",
   "title": {
     "hi": "गुरुर् ब्रह्मा गुरुर् विष्णुः गुरुर् देवो महेश्वरः। गुरुः साक्षात् परं ब्रह्म तस्मै श्री गुरवे नमः॥",
-    "en": "Guru Mantra"
+    "en": "Guru Mantra",
+    "sa": "गुरुमन्त्रः",
+    "pa": "ਗੁਰੂ ਮੰਤਰ",
+    "gu": "ગુરુ મંત્ર",
+    "mr": "गुरु मंत्र",
+    "bn": "গুরু মন্ত্র",
+    "as": "গুৰু মন্ত্ৰ",
+    "ta": "குரு மந்திரம்",
+    "te": "గురు మంత్రం",
+    "kn": "ಗುರು ಮಂತ್ರ",
+    "ml": "ഗുരു മന്ത്രം",
+    "or": "ଗୁରୁ ମନ୍ତ୍ର",
+    "ne": "गुरु मन्त्र",
+    "fr": "Mantra du Guru",
+    "de": "Guru-Mantra",
+    "es": "Mantra del Gurú",
+    "pt": "Mantra do Guru",
+    "id": "Mantra Guru",
+    "th": "คุรุมนต์ (Guru Mantra)"
   },
   "mantras": [
     {
       "id": "guru_mantra",
       "title": {
         "hi": "गुरुर् ब्रह्मा गुरुर् विष्णुः गुरुर् देवो महेश्वरः। गुरुः साक्षात् परं ब्रह्म तस्मै श्री गुरवे नमः॥",
-        "en": "Guru Mantra"
+        "en": "Guru Mantra",
+        "sa": "गुरुमन्त्रः",
+        "pa": "ਗੁਰੂ ਮੰਤਰ",
+        "gu": "ગુરુ મંત્ર",
+        "mr": "गुरु मंत्र",
+        "bn": "গুরু মন্ত্র",
+        "as": "গুৰু মন্ত্ৰ",
+        "ta": "குரு மந்திரம்",
+        "te": "గురు మంత్రం",
+        "kn": "ಗುರು ಮಂತ್ರ",
+        "ml": "ഗുരു മന്ത്രം",
+        "or": "ଗୁରୁ ମନ୍ତ୍ର",
+        "ne": "गुरु मन्त्र",
+        "fr": "Mantra du Guru",
+        "de": "Guru-Mantra",
+        "es": "Mantra del Gurú",
+        "pt": "Mantra do Guru",
+        "id": "Mantra Guru",
+        "th": "คุรุมนต์ (Guru Mantra)"
       },
       "mantra": {
         "hi": "गुरुर् ब्रह्मा गुरुर् विष्णुः गुरुर् देवो महेश्वरः। गुरुः साक्षात् परं ब्रह्म तस्मै श्री गुरवे नमः॥",
-        "en": "Gurur Brahma Gurur Vishnuh Gurur Devo Maheshwarah Guruh Sakshat Param Brahma Tasmai Shri Gurave Namah"
+        "en": "Gurur Brahma Gurur Vishnuh Gurur Devo Maheshwarah Guruh Sakshat Param Brahma Tasmai Shri Gurave Namah",
+        "sa": "गुरुर् ब्रह्मा गुरुर् विष्णुः गुरुर् देवो महेश्वरः। गुरुः साक्षात् परं ब्रह्म तस्मै श्री गुरवे नमः॥",
+        "pa": "ਗੁਰੁਰ੍ ਬ੍ਰਹ੍ਮਾ ਗੁਰੁਰ੍ ਵਿਸ਼੍ਣੁਹ ਗੁਰੁਰ੍ ਦੇਵੋ ਮਹੇਸ਼੍ਵਰਹ। ਗੁਰੁਹ ਸਾਕ੍ਸ਼ਾਤ੍ ਪਰਂ ਬ੍ਰਹ੍ਮ ਤਸ੍ਮੈ ਸ਼੍ਰੀ ਗੁਰਵੇ ਨਮਹ॥",
+        "gu": "ગુરુર્ બ્રહ્મા ગુરુર્ વિષ્ણુઃ ગુરુર્ દેવો મહેશ્વરઃ। ગુરુઃ સાક્ષાત્ પરં બ્રહ્મ તસ્મૈ શ્રી ગુરવે નમઃ॥",
+        "mr": "गुरुर् ब्रह्मा गुरुर् विष्णुः गुरुर् देवो महेश्वरः। गुरुः साक्षात् परं ब्रह्म तस्मै श्री गुरवे नमः॥",
+        "bn": "গুরুর্ ব্রহ্মা গুরুর্ বিষ্ণুঃ গুরুর্ দেবো মহেশ্বরঃ। গুরুঃ সাক্ষাত্ পরং ব্রহ্ম তস্মৈ শ্রী গুরবে নমঃ॥",
+        "as": "গুৰুৰ্ ব্ৰহ্মা গুৰুৰ্ ৱিষ্ণুঃ গুৰুৰ্ দেৱো মহেশ্ৱৰঃ। গুৰুঃ সাক্ষাত্ পৰং ব্ৰহ্ম তস্মৈ শ্ৰী গুৰৱে নমঃ॥",
+        "ta": "குருர் ப்ரஹ்மா குருர் விஷ்ணுஃ குருர் தேவோ மஹேஶ்வரஃ. குருஃ ஸாக்ஷாத் பரம் ப்ரஹ்ம தஸ்மை ஶ்ரீ குரவே நமஃ..",
+        "te": "గురుర్ బ్రహ్మా గురుర్ విష్ణుః గురుర్ దేవో మహేశ్వరః। గురుః సాక్షాత్ పరం బ్రహ్మ తస్మై శ్రీ గురవే నమః॥",
+        "kn": "ಗುರುರ್ ಬ್ರಹ್ಮಾ ಗುರುರ್ ವಿಷ್ಣುಃ ಗುರುರ್ ದೇವೋ ಮಹೇಶ್ವರಃ। ಗುರುಃ ಸಾಕ್ಷಾತ್ ಪರಂ ಬ್ರಹ್ಮ ತಸ್ಮೈ ಶ್ರೀ ಗುರವೇ ನಮಃ॥",
+        "ml": "ഗുരുര് ബ്രഹ്മാ ഗുരുര് വിഷ്ണുഃ ഗുരുര് ദേവോ മഹേശ്വരഃ। ഗുരുഃ സാക്ഷാത് പരം ബ്രഹ്മ തസ്മൈ ശ്രീ ഗുരവേ നമഃ॥",
+        "or": "ଗୁରୁର୍ ବ୍ରହ୍ମା ଗୁରୁର୍ ବିଷ୍ଣୁଃ ଗୁରୁର୍ ଦେବୋ ମହେଶ୍ବରଃ। ଗୁରୁଃ ସାକ୍ଷାତ୍ ପରଂ ବ୍ରହ୍ମ ତସ୍ମୈ ଶ୍ରୀ ଗୁରବେ ନମଃ॥",
+        "ne": "गुरुर् ब्रह्मा गुरुर् विष्णुः गुरुर् देवो महेश्वरः। गुरुः साक्षात् परं ब्रह्म तस्मै श्री गुरवे नमः॥",
+        "fr": "Gurur Brahma Gurur Vishnuh Gurur Devo Maheshwarah Guruh Sakshat Param Brahma Tasmai Shri Gurave Namah",
+        "de": "Gurur Brahma Gurur Vishnuh Gurur Devo Maheshwarah Guruh Sakshat Param Brahma Tasmai Shri Gurave Namah",
+        "es": "Gurur Brahma Gurur Vishnuh Gurur Devo Maheshwarah Guruh Sakshat Param Brahma Tasmai Shri Gurave Namah",
+        "pt": "Gurur Brahma Gurur Vishnuh Gurur Devo Maheshwarah Guruh Sakshat Param Brahma Tasmai Shri Gurave Namah",
+        "id": "Gurur Brahma Gurur Vishnuh Gurur Devo Maheshwarah Guruh Sakshat Param Brahma Tasmai Shri Gurave Namah",
+        "th": "Gurur Brahma Gurur Vishnuh Gurur Devo Maheshwarah Guruh Sakshat Param Brahma Tasmai Shri Gurave Namah"
       },
       "description": {
         "hi": "गुरु को दिव्य ज्ञान के स्वरूप में प्रणाम करने वाला प्रसिद्ध श्लोक।",
-        "en": "A well-known verse venerating the Guru as the embodiment of divine knowledge."
+        "en": "A well-known verse venerating the Guru as the embodiment of divine knowledge.",
+        "sa": "दिव्यज्ञानस्वरूपं गुरुं प्रणम्य प्रसिद्धः श्लोकः।",
+        "pa": "ਗੁਰੂ ਨੂੰ ਬ੍ਰਹਮ ਗਿਆਨ ਦੇ ਸਰੂਪ ਵਜੋਂ ਪ੍ਰਣਾਮ ਕਰਨ ਵਾਲਾ ਪ੍ਰਸਿੱਧ ਸ਼ਲੋਕ।",
+        "gu": "ગુરુને દિવ્ય જ્ઞાનના સ્વરૂપ તરીકે પ્રણામ કરતો પ્રસિદ્ધ શ્લોક.",
+        "mr": "गुरूंना दिव्य ज्ञानाचे स्वरूप मानून वंदन करणारा प्रसिद्ध श्लोक.",
+        "bn": "গুরুকে দিব্য জ্ঞানের স্বরূপ হিসেবে প্রণাম জানানোর প্রসিদ্ধ শ্লোক।",
+        "as": "গুৰুক দিব্য জ্ঞানৰ স্বৰূপ হিচাপে প্ৰণাম জনোৱা প্ৰসিদ্ধ শ্লোক।",
+        "ta": "குருவை தெய்வீக ஞானத்தின் வடிவமாகப் போற்றி வணங்கும் புகழ்பெற்ற சுலோகம்.",
+        "te": "గురువును దివ్య జ్ఞాన స్వరూపంగా ప్రణమిల్లే ప్రసిద్ధ శ్లోకం.",
+        "kn": "ಗುರುವನ್ನು ದಿವ್ಯ ಜ್ಞಾನದ ಸ್ವರೂಪವೆಂದು ನಮಿಸುವ ಪ್ರಸಿದ್ಧ ಶ್ಲೋಕ.",
+        "ml": "ഗുരുവിനെ ദിവ്യജ്ഞാനത്തിന്റെ മൂർത്തിയായി വന്ദിക്കുന്ന പ്രശസ്തമായ ശ്ലോകം.",
+        "or": "ଗୁରୁଙ୍କୁ ଦିବ୍ୟ ଜ୍ଞାନର ସ୍ୱରୂପ ଭାବେ ପ୍ରଣାମ କରୁଥିବା ପ୍ରସିଦ୍ଧ ଶ୍ଳୋକ।",
+        "ne": "गुरुलाई दिव्य ज्ञानको स्वरूपका रूपमा प्रणाम गर्ने प्रसिद्ध श्लोक।",
+        "fr": "Verset célèbre vénérant le Guru comme l'incarnation de la connaissance divine.",
+        "de": "Bekannter Vers zur Verehrung des Guru als Verkörperung des göttlichen Wissens.",
+        "es": "Verso célebre que venera al Gurú como la encarnación del conocimiento divino.",
+        "pt": "Verso célebre que venera o Guru como a encarnação do conhecimento divino.",
+        "id": "Syair terkenal yang memuliakan Guru sebagai perwujudan pengetahuan ilahi.",
+        "th": "บทสวดอันเลื่องชื่อที่นอบน้อมต่อพระคุรุในฐานะองค์แห่งปัญญาญาณอันศักดิ์สิทธิ์"
       },
       "meaning": {
         "hi": "मैं भगवान Guru को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Guru."
+        "en": "I bow to Lord Guru.",
+        "sa": "अहं श्रीगुरुं प्रणमामि।",
+        "pa": "ਮੈਂ ਸਤਿਗੁਰੂ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન ગુરુને પ્રણામ કરું છું.",
+        "mr": "मी भगवान गुरूंना प्रणाम करतो.",
+        "bn": "আমি ভগবান গুরুকে প্রণাম করি।",
+        "as": "মই ভগৱান গুৰুক প্ৰণাম জনাওঁ।",
+        "ta": "நான் குரு பகவானை வணங்குகிறேன்.",
+        "te": "నేను గురుదేవునికి నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಗುರುದೇವರಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഗുരുദേവനെ നമസ്കരിക്കുന്നു.",
+        "or": "ମୁଁ ଗୁରୁଦେବଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् गुरुलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Guru.",
+        "de": "Ich verneige mich vor dem göttlichen Guru.",
+        "es": "Me inclino ante el Señor Gurú.",
+        "pt": "Eu me inclino diante do Senhor Guru.",
+        "id": "Saya bersujud kepada Sang Guru Agung.",
+        "th": "ข้าพเจ้าขอนอบน้อมต่อพระคุรุ"
       },
       "keywords": {
         "hi": [
@@ -31,6 +121,80 @@
         ],
         "en": [
           "guru"
+        ],
+        "sa": [
+          "गुरुः",
+          "मन्त्रः"
+        ],
+        "pa": [
+          "ਗੁਰੂ",
+          "ਮੰਤਰ"
+        ],
+        "gu": [
+          "ગુરુ",
+          "મંત્ર"
+        ],
+        "mr": [
+          "गुरु",
+          "मंत्र"
+        ],
+        "bn": [
+          "গুরু",
+          "মন্ত্র"
+        ],
+        "as": [
+          "গুৰু",
+          "মন্ত্ৰ"
+        ],
+        "ta": [
+          "குரு",
+          "மந்திரம்"
+        ],
+        "te": [
+          "గురువు",
+          "మంత్రం"
+        ],
+        "kn": [
+          "ಗುರು",
+          "ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ഗുരു",
+          "മന്ത്രം"
+        ],
+        "or": [
+          "ଗୁରୁ",
+          "ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "गुरु",
+          "मन्त्र"
+        ],
+        "fr": [
+          "gourou",
+          "guru",
+          "mantra"
+        ],
+        "de": [
+          "guru",
+          "mantra"
+        ],
+        "es": [
+          "gurú",
+          "guru",
+          "mantra"
+        ],
+        "pt": [
+          "guru",
+          "mantra"
+        ],
+        "id": [
+          "guru",
+          "mantra"
+        ],
+        "th": [
+          "คุรุ",
+          "มนต์"
         ]
       },
       "audio": ""

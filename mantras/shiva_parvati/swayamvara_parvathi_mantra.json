@@ -4,26 +4,116 @@
   "category": "shiva_parvati",
   "title": {
     "hi": "स्वयंवर पार्वती मंत्र",
-    "en": "Swayamvara Parvathi Mantra"
+    "en": "Swayamvara Parvathi Mantra",
+    "sa": "स्वयंवरपार्वतीमन्त्रः",
+    "pa": "ਸਵਯੰਵਰ ਪਾਰਵਤੀ ਮੰਤਰ",
+    "gu": "સ્વયંવર પાર્વતી મંત્ર",
+    "mr": "स्वयंवर पार्वती मंत्र",
+    "bn": "স্বয়ম্বর পার্বতী মন্ত্র",
+    "as": "স্বয়ম্বৰ পাৰ্বতী মন্ত্ৰ",
+    "ta": "சுயம்வர பார்வதி மந்திரம்",
+    "te": "స్వయంవర పార్వతి మంత్రం",
+    "kn": "ಸ್ವಯಂವರ ಪಾರ್ವತಿ ಮಂತ್ರ",
+    "ml": "സ്വയംവര പാർവ്വതി മന്ത്രം",
+    "or": "ସ୍ୱୟମ୍ବର ପାର୍ବତୀ ମନ୍ତ୍ର",
+    "ne": "स्वयंवर पार्वती मन्त्र",
+    "fr": "Mantra Swayamvara Parvathi",
+    "de": "Swayamvara Parvathi Mantra",
+    "es": "Mantra Swayamvara Parvathi",
+    "pt": "Mantra Swayamvara Parvathi",
+    "id": "Mantra Swayamvara Parvathi",
+    "th": "สวะยัมวะระ ปารวตี มันตรา"
   },
   "mantras": [
     {
       "id": "swayamvara_parvathi_mantra",
       "title": {
         "hi": "स्वयंवर पार्वती मंत्र",
-        "en": "Swayamvara Parvathi Mantra"
+        "en": "Swayamvara Parvathi Mantra",
+        "sa": "स्वयंवरपार्वतीमन्त्रः",
+        "pa": "ਸਵਯੰਵਰ ਪਾਰਵਤੀ ਮੰਤਰ",
+        "gu": "સ્વયંવર પાર્વતી મંત્ર",
+        "mr": "स्वयंवर पार्वती मंत्र",
+        "bn": "স্বয়ম্বর পার্বতী মন্ত্র",
+        "as": "স্বয়ম্বৰ পাৰ্বতী মন্ত্ৰ",
+        "ta": "சுயம்வர பார்வதி மந்திரம்",
+        "te": "స్వయంవర పార్వతి మంత్రం",
+        "kn": "ಸ್ವಯಂವರ ಪಾರ್ವತಿ ಮಂತ್ರ",
+        "ml": "സ്വയംവര പാർവ്വതി മന്ത്രം",
+        "or": "ସ୍ୱୟମ୍ବର ପାର୍ବତୀ ମନ୍ତ୍ର",
+        "ne": "स्वयंवर पार्वती मन्त्र",
+        "fr": "Mantra Swayamvara Parvathi",
+        "de": "Swayamvara Parvathi Mantra",
+        "es": "Mantra Swayamvara Parvathi",
+        "pt": "Mantra Swayamvara Parvathi",
+        "id": "Mantra Swayamvara Parvathi",
+        "th": "สวะยัมวะระ ปารวตี มันตรา"
       },
       "mantra": {
         "hi": "ॐ ह्रीं योगिनि योगिनि योगेश्वरि योग भयंकरि सकल स्थावर जंगमस्य मुख हृदयम् मम वशमाकर्षय आकर्षय नमः॥",
-        "en": "Om Hreem Yogini Yogini Yogeswari Yoga Bhayankari Sakala Sthavara Jangamasya Mukha Hridayam Mama Vasham Akarshaya Akarshaya Namah"
+        "en": "Om Hreem Yogini Yogini Yogeswari Yoga Bhayankari Sakala Sthavara Jangamasya Mukha Hridayam Mama Vasham Akarshaya Akarshaya Namah",
+        "sa": "ॐ ह्रीं योगिनि योगिनि योगेश्वरि योग भयंकरि सकल स्थावर जंगमस्य मुख हृदयम् मम वशमाकर्षय आकर्षय नमः॥",
+        "pa": "ॐ ਹ੍ਰੀਂ ਯੋਗਿਨਿ ਯੋਗਿਨਿ ਯੋਗੇਸ਼੍ਵਰਿ ਯੋਗ ਭਯਂਕਰਿ ਸਕਲ ਸ੍ਥਾਵਰ ਜਂਗਮਸ੍ਯ ਮੁਖ ਹ੍ਰਿਦਯਮ੍ ਮਮ ਵਸ਼ਮਾਕਰ੍ਸ਼ਯ ਆਕਰ੍ਸ਼ਯ ਨਮਹ॥",
+        "gu": "ૐ હ્રીં યોગિનિ યોગિનિ યોગેશ્વરિ યોગ ભયંકરિ સકલ સ્થાવર જંગમસ્ય મુખ હૃદયમ્ મમ વશમાકર્ષય આકર્ષય નમઃ॥",
+        "mr": "ॐ ह्रीं योगिनि योगिनि योगेश्वरि योग भयंकरि सकल स्थावर जंगमस्य मुख हृदयम् मम वशमाकर्षय आकर्षय नमः॥",
+        "bn": "ॐ হ্রীং যোগিনি যোগিনি যোগেশ্বরি যোগ ভযংকরি সকল স্থাবর জংগমস্য মুখ হৃদযম্ মম বশমাকর্ষয আকর্ষয নমঃ॥",
+        "as": "ॐ হ্ৰীং যোগিনি যোগিনি যোগেশ্ৱৰি যোগ ভযংকৰি সকল স্থাৱৰ জংগমস্য মুখ হৃদযম্ মম ৱশমাকৰ্ষয আকৰ্ষয নমঃ॥",
+        "ta": "ஓம் ஹ்ரீம் யோகிநி யோகிநி யோகேஶ்வரி யோக பயம்கரி ஸகல ஸ்தாவர ஜம்கமஸ்ய முக ஹ்ரிதயம் மம வஶமாகர்ஷய ஆகர்ஷய நமஃ..",
+        "te": "ఓం హ్రీం యోగిని యోగిని యోగేశ్వరి యోగ భయంకరి సకల స్థావర జంగమస్య ముఖ హృదయమ్ మమ వశమాకర్షయ ఆకర్షయ నమః॥",
+        "kn": "ಓಂ ಹ್ರೀಂ ಯೋಗಿನಿ ಯೋಗಿನಿ ಯೋಗೇಶ್ವರಿ ಯೋಗ ಭಯಂಕರಿ ಸಕಲ ಸ್ಥಾವರ ಜಂಗಮಸ್ಯ ಮುಖ ಹೃದಯಮ್ ಮಮ ವಶಮಾಕರ್ಷಯ ಆಕರ್ಷಯ ನಮಃ॥",
+        "ml": "ഓം ഹ്രീം യോഗിനി യോഗിനി യോഗേശ്വരി യോഗ ഭയംകരി സകല സ്ഥാവര ജംഗമസ്യ മുഖ ഹൃദയമ് മമ വശമാകര്ഷയ ആകര്ഷയ നമഃ॥",
+        "or": "ଓଁ ହ୍ରୀଂ ଯୋଗିନି ଯୋଗିନି ଯୋଗେଶ୍ବରି ଯୋଗ ଭଯଂକରି ସକଲ ସ୍ଥାବର ଜଂଗମସ୍ଯ ମୁଖ ହୃଦଯମ୍ ମମ ବଶମାକର୍ଷଯ ଆକର୍ଷଯ ନମଃ॥",
+        "ne": "ॐ ह्रीं योगिनि योगिनि योगेश्वरि योग भयंकरि सकल स्थावर जंगमस्य मुख हृदयम् मम वशमाकर्षय आकर्षय नमः॥",
+        "fr": "Om Hreem Yogini Yogini Yogeswari Yoga Bhayankari Sakala Sthavara Jangamasya Mukha Hridayam Mama Vasham Akarshaya Akarshaya Namah",
+        "de": "Om Hreem Yogini Yogini Yogeswari Yoga Bhayankari Sakala Sthavara Jangamasya Mukha Hridayam Mama Vasham Akarshaya Akarshaya Namah",
+        "es": "Om Hreem Yogini Yogini Yogeswari Yoga Bhayankari Sakala Sthavara Jangamasya Mukha Hridayam Mama Vasham Akarshaya Akarshaya Namah",
+        "pt": "Om Hreem Yogini Yogini Yogeswari Yoga Bhayankari Sakala Sthavara Jangamasya Mukha Hridayam Mama Vasham Akarshaya Akarshaya Namah",
+        "id": "Om Hreem Yogini Yogini Yogeswari Yoga Bhayankari Sakala Sthavara Jangamasya Mukha Hridayam Mama Vasham Akarshaya Akarshaya Namah",
+        "th": "Om Hreem Yogini Yogini Yogeswari Yoga Bhayankari Sakala Sthavara Jangamasya Mukha Hridayam Mama Vasham Akarshaya Akarshaya Namah"
       },
       "description": {
         "hi": "विवाह और सुखी वैवाहिक जीवन के लिए शक्तिशाली मंत्र।",
-        "en": "Powerful mantra for marriage and happy married life."
+        "en": "Powerful mantra for marriage and happy married life.",
+        "sa": "विवाहाय सुखिमयवैवाहिकजीवनाय च शक्तिशाली मन्त्रः।",
+        "pa": "ਵਿਆਹ ਅਤੇ ਸੁਖੀ ਵਿਆਹੁਤਾ ਜੀਵਨ ਲਈ ਸ਼ਕਤੀਸ਼ਾਲੀ ਮੰਤਰ।",
+        "gu": "વિવાહ અને સુખી વૈવાહિક જીવન માટે શક્તિશાળી મંત્ર.",
+        "mr": "विवाह आणि सुखी वैवाहिक जीवनासाठी शक्तिशाली मंत्र.",
+        "bn": "বিবাহ ও সুখী বিবাহিত জীবনের জন্য শক্তিশালী মন্ত্র।",
+        "as": "বিবাহ আৰু সুখী বৈবাহিক জীৱনৰ বাবে শক্তিশালী মন্ত্ৰ।",
+        "ta": "திருமணம் மற்றும் மகிழ்ச்சியான இல்லற வாழ்விற்கான சக்திவாய்ந்த மந்திரம்.",
+        "te": "వివాహం మరియు సుఖమయమైన దాంపత్య జీవితం కోసం శక్తివంతమైన మంత్రం.",
+        "kn": "ವಿವಾಹ ಮತ್ತು ಸುಖಮಯ ದಾಂಪತ್ಯ ಜೀವನಕ್ಕಾಗಿ ಶಕ್ತಿಶಾಲಿ ಮಂತ್ರ.",
+        "ml": "വിവാഹത്തിനും സന്തുഷ്ടമായ ദാമ്പത്യജീവിതത്തിനുമുള്ള ശക്തമായ മന്ത്രം.",
+        "or": "ବିବାହ ଏବଂ ସୁଖୀ ବୈବାହିକ ଜୀବନ ପାଇଁ ଶକ୍ତିଶାଳୀ ମନ୍ତ୍ର।",
+        "ne": "विवाह र सुखी वैवाहिक जीवनका लागि शक्तिशाली मन्त्र।",
+        "fr": "Mantra puissant pour le mariage et une vie conjugale heureuse.",
+        "de": "Kraftvolles Mantra für eine glückliche Ehe und Partnerschaft.",
+        "es": "Mantra poderoso para el matrimonio y una vida conyugal feliz.",
+        "pt": "Mantra poderoso para o casamento e uma vida conjugal feliz.",
+        "id": "Mantra ampuh untuk pernikahan dan kehidupan rumah tangga yang bahagia.",
+        "th": "มนตราอันทรงพลังเพื่อการสมรสและชีวิตคู่ที่มีความสุข"
       },
       "meaning": {
         "hi": "हे शिव-पार्वती, मुझ पर कृपा करें।",
-        "en": "O Shiva-Parvati, bless me."
+        "en": "O Shiva-Parvati, bless me.",
+        "sa": "हे शिवपार्वति, मयि कृपां कुरुतम्।",
+        "pa": "ਹੇ ਸ਼ਿਵ-ਪਾਰਵਤੀ, ਮੇਰੇ 'ਤੇ ਕਿਰਪਾ ਕਰੋ।",
+        "gu": "હે શિવ-પાર્વતી, મારા પર કૃપા કરો.",
+        "mr": "हे शिव-पार्वती, माझ्यावर कृपा करा.",
+        "bn": "হে শিব-পার্বতী, আমার প্রতি কৃপা করুন।",
+        "as": "হে শিৱ-পাৰ্বতী, মোৰ ওপৰত কৃপা কৰক।",
+        "ta": "ஓ சிவன்-பார்வதியே, எனக்கு அருள் புரியுங்கள்.",
+        "te": "ఓ శివపార్వతులారా, నన్ను అనుగ్రహించండి.",
+        "kn": "ಓ ಶಿವ-ಪಾರ್ವತಿ, ನನ್ನ ಮೇಲೆ ಕೃಪೆ ತೋರಿ.",
+        "ml": "ഹേ ശിവ-പാർവ്വതിമാരേ, എന്നിൽ കൃപ ചൊരിയേണമേ.",
+        "or": "ହେ ଶିବ-ପାର୍ବତୀ, ମୋ ଉପରେ କୃପା କରନ୍ତୁ।",
+        "ne": "हे शिव-पार्वती, ममाथि कृपा गर्नुहोस्।",
+        "fr": "Ô Shiva-Parvati, bénissez-moi.",
+        "de": "O Shiva-Parvati, segnet mich.",
+        "es": "Oh Shiva-Parvati, bendecidme.",
+        "pt": "Ó Shiva-Parvati, abençoai-me.",
+        "id": "Wahai Siwa-Parvati, berkatilah aku.",
+        "th": "ข้าแต่พระศิวะและพระแม่ปารวตี ขอทรงประทานพรแก่ข้าพเจ้า"
       },
       "keywords": {
         "hi": [
@@ -33,6 +123,96 @@
         "en": [
           "swayamvara",
           "parvathi"
+        ],
+        "sa": [
+          "स्वयंवरः",
+          "पार्वती",
+          "विवाहः"
+        ],
+        "pa": [
+          "ਸਵਯੰਵਰ",
+          "ਪਾਰਵਤੀ",
+          "ਵਿਆਹ"
+        ],
+        "gu": [
+          "સ્વયંવર",
+          "પાર્વતી",
+          "વિવાહ"
+        ],
+        "mr": [
+          "स्वयंवर",
+          "पार्वती",
+          "विवाह"
+        ],
+        "bn": [
+          "স্বয়ম্বর",
+          "পার্বতী",
+          "বিবাহ"
+        ],
+        "as": [
+          "স্বয়ম্বৰ",
+          "পাৰ্বতী",
+          "বিবাহ"
+        ],
+        "ta": [
+          "சுயம்வரம்",
+          "பார்வதி",
+          "திருமணம்"
+        ],
+        "te": [
+          "స్వయంవరం",
+          "పార్వతి",
+          "వివాహం"
+        ],
+        "kn": [
+          "ಸ್ವಯಂವರ",
+          "ಪಾರ್ವತಿ",
+          "ವಿವಾಹ"
+        ],
+        "ml": [
+          "സ്വയംവരം",
+          "പാർവ്വതി",
+          "വിവാഹം"
+        ],
+        "or": [
+          "ସ୍ୱୟମ୍ବର",
+          "ପାର୍ବତୀ",
+          "ବିବାହ"
+        ],
+        "ne": [
+          "स्वयंवर",
+          "पार्वती",
+          "विवाह"
+        ],
+        "fr": [
+          "swayamvara",
+          "parvathi",
+          "mariage"
+        ],
+        "de": [
+          "swayamvara",
+          "parvathi",
+          "ehe"
+        ],
+        "es": [
+          "swayamvara",
+          "parvathi",
+          "matrimonio"
+        ],
+        "pt": [
+          "swayamvara",
+          "parvathi",
+          "casamento"
+        ],
+        "id": [
+          "swayamvara",
+          "parvathi",
+          "pernikahan"
+        ],
+        "th": [
+          "สวะยัมวะระ",
+          "พระแม่ปารวตี",
+          "แต่งงาน"
         ]
       },
       "audio": ""

@@ -3,84 +3,300 @@
   "category": "kali",
   "title": {
     "hi": "माँ काली",
-    "en": "Maa Kali"
+    "en": "Maa Kali",
+    "sa": "माता काली",
+    "pa": "ਮਾਂ ਕਾਲੀ",
+    "gu": "મા કાલી",
+    "mr": "काली माता",
+    "bn": "মা কালী",
+    "as": "মা কালী",
+    "ta": "காளி தேவி",
+    "te": "కాళీ మాత",
+    "kn": "ಕಾಳಿ ಮಾತೆ",
+    "ml": "കാളി മാതാവ്",
+    "or": "ମାଆ କାଳୀ",
+    "ne": "माता काली",
+    "fr": "Mère Kali",
+    "de": "Mutter Kali",
+    "es": "Madre Kali",
+    "pt": "Mãe Kali",
+    "id": "Bunda Kali",
+    "th": "พระแม่กาลี"
   },
   "names": [
     {
       "id": "kali_maa_kali",
       "name": {
         "hi": "माँ काली",
-        "en": "Maa Kali"
+        "en": "Maa Kali",
+        "sa": "माँ काली",
+        "pa": "ਮਾਁ ਕਾਲੀ",
+        "gu": "માઁ કાલી",
+        "mr": "माँ काली",
+        "bn": "মাঁ কালী",
+        "as": "মাঁ কালী",
+        "ta": "மாம் காலீ",
+        "te": "మాఀ కాలీ",
+        "kn": "ಮಾಁ ಕಾಲೀ",
+        "ml": "മാഁ കാലീ",
+        "or": "ମାଁ କାଲୀ",
+        "ne": "माँ काली",
+        "fr": "Maa Kali",
+        "de": "Maa Kali",
+        "es": "Maa Kali",
+        "pt": "Maa Kali",
+        "id": "Maa Kali",
+        "th": "Maa Kali"
       }
     },
     {
       "id": "kali_kali",
       "name": {
         "hi": "काली",
-        "en": "Kali"
+        "en": "Kali",
+        "sa": "काली",
+        "pa": "ਕਾਲੀ",
+        "gu": "કાલી",
+        "mr": "काली",
+        "bn": "কালী",
+        "as": "কালী",
+        "ta": "காலீ",
+        "te": "కాలీ",
+        "kn": "ಕಾಲೀ",
+        "ml": "കാലീ",
+        "or": "କାଲୀ",
+        "ne": "काली",
+        "fr": "Kali",
+        "de": "Kali",
+        "es": "Kali",
+        "pt": "Kali",
+        "id": "Kali",
+        "th": "Kali"
       }
     },
     {
       "id": "kali_mahakali",
       "name": {
         "hi": "महाकाली",
-        "en": "Mahakali"
+        "en": "Mahakali",
+        "sa": "महाकाली",
+        "pa": "ਮਹਾਕਾਲੀ",
+        "gu": "મહાકાલી",
+        "mr": "महाकाली",
+        "bn": "মহাকালী",
+        "as": "মহাকালী",
+        "ta": "மஹாகாலீ",
+        "te": "మహాకాలీ",
+        "kn": "ಮಹಾಕಾಲೀ",
+        "ml": "മഹാകാലീ",
+        "or": "ମହାକାଲୀ",
+        "ne": "महाकाली",
+        "fr": "Mahakali",
+        "de": "Mahakali",
+        "es": "Mahakali",
+        "pt": "Mahakali",
+        "id": "Mahakali",
+        "th": "Mahakali"
       }
     },
     {
       "id": "kali_dakshina_kali",
       "name": {
         "hi": "दक्षिणा काली",
-        "en": "Dakshina Kali"
+        "en": "Dakshina Kali",
+        "sa": "दक्षिणा काली",
+        "pa": "ਦਕ੍ਸ਼ਿਣਾ ਕਾਲੀ",
+        "gu": "દક્ષિણા કાલી",
+        "mr": "दक्षिणा काली",
+        "bn": "দক্ষিণা কালী",
+        "as": "দক্ষিণা কালী",
+        "ta": "தக்ஷிணா காலீ",
+        "te": "దక్షిణా కాలీ",
+        "kn": "ದಕ್ಷಿಣಾ ಕಾಲೀ",
+        "ml": "ദക്ഷിണാ കാലീ",
+        "or": "ଦକ୍ଷିଣା କାଲୀ",
+        "ne": "दक्षिणा काली",
+        "fr": "Dakshina Kali",
+        "de": "Dakshina Kali",
+        "es": "Dakshina Kali",
+        "pt": "Dakshina Kali",
+        "id": "Dakshina Kali",
+        "th": "Dakshina Kali"
       }
     },
     {
       "id": "kali_bhadrakali",
       "name": {
         "hi": "भद्रकाली",
-        "en": "Bhadrakali"
+        "en": "Bhadrakali",
+        "sa": "भद्रकाली",
+        "pa": "ਭਦ੍ਰਕਾਲੀ",
+        "gu": "ભદ્રકાલી",
+        "mr": "भद्रकाली",
+        "bn": "ভদ্রকালী",
+        "as": "ভদ্ৰকালী",
+        "ta": "பத்ரகாலீ",
+        "te": "భద్రకాలీ",
+        "kn": "ಭದ್ರಕಾಲೀ",
+        "ml": "ഭദ്രകാലീ",
+        "or": "ଭଦ୍ରକାଲୀ",
+        "ne": "भद्रकाली",
+        "fr": "Bhadrakali",
+        "de": "Bhadrakali",
+        "es": "Bhadrakali",
+        "pt": "Bhadrakali",
+        "id": "Bhadrakali",
+        "th": "Bhadrakali"
       }
     },
     {
       "id": "kali_kalika",
       "name": {
         "hi": "कालिका",
-        "en": "Kalika"
+        "en": "Kalika",
+        "sa": "कालिका",
+        "pa": "ਕਾਲਿਕਾ",
+        "gu": "કાલિકા",
+        "mr": "कालिका",
+        "bn": "কালিকা",
+        "as": "কালিকা",
+        "ta": "காலிகா",
+        "te": "కాలికా",
+        "kn": "ಕಾಲಿಕಾ",
+        "ml": "കാലികാ",
+        "or": "କାଲିକା",
+        "ne": "कालिका",
+        "fr": "Kalika",
+        "de": "Kalika",
+        "es": "Kalika",
+        "pt": "Kalika",
+        "id": "Kalika",
+        "th": "Kalika"
       }
     },
     {
       "id": "kali_shyama",
       "name": {
         "hi": "श्यामा",
-        "en": "Shyama"
+        "en": "Shyama",
+        "sa": "श्यामा",
+        "pa": "ਸ਼੍ਯਾਮਾ",
+        "gu": "શ્યામા",
+        "mr": "श्यामा",
+        "bn": "শ্যামা",
+        "as": "শ্যামা",
+        "ta": "ஶ்யாமா",
+        "te": "శ్యామా",
+        "kn": "ಶ್ಯಾಮಾ",
+        "ml": "ശ്യാമാ",
+        "or": "ଶ୍ଯାମା",
+        "ne": "श्यामा",
+        "fr": "Shyama",
+        "de": "Shyama",
+        "es": "Shyama",
+        "pt": "Shyama",
+        "id": "Shyama",
+        "th": "Shyama"
       }
     },
     {
       "id": "kali_chamunda",
       "name": {
         "hi": "चामुंडा",
-        "en": "Chamunda"
+        "en": "Chamunda",
+        "sa": "चामुंडा",
+        "pa": "ਚਾਮੁਂਡਾ",
+        "gu": "ચામુંડા",
+        "mr": "चामुंडा",
+        "bn": "চামুংডা",
+        "as": "চামুংডা",
+        "ta": "சாமும்டா",
+        "te": "చాముండా",
+        "kn": "ಚಾಮುಂಡಾ",
+        "ml": "ചാമുംഡാ",
+        "or": "ଚାମୁଂଡା",
+        "ne": "चामुंडा",
+        "fr": "Chamunda",
+        "de": "Chamunda",
+        "es": "Chamunda",
+        "pt": "Chamunda",
+        "id": "Chamunda",
+        "th": "Chamunda"
       }
     },
     {
       "id": "kali_kali_mata",
       "name": {
         "hi": "काली माता",
-        "en": "Kali Mata"
+        "en": "Kali Mata",
+        "sa": "काली माता",
+        "pa": "ਕਾਲੀ ਮਾਤਾ",
+        "gu": "કાલી માતા",
+        "mr": "काली माता",
+        "bn": "কালী মাতা",
+        "as": "কালী মাতা",
+        "ta": "காலீ மாதா",
+        "te": "కాలీ మాతా",
+        "kn": "ಕಾಲೀ ಮಾತಾ",
+        "ml": "കാലീ മാതാ",
+        "or": "କାଲୀ ମାତା",
+        "ne": "काली माता",
+        "fr": "Kali Mata",
+        "de": "Kali Mata",
+        "es": "Kali Mata",
+        "pt": "Kali Mata",
+        "id": "Kali Mata",
+        "th": "Kali Mata"
       }
     },
     {
       "id": "kali_jai_maa_kali",
       "name": {
         "hi": "जय माँ काली",
-        "en": "Jai Maa Kali"
+        "en": "Jai Maa Kali",
+        "sa": "जय माँ काली",
+        "pa": "ਜਯ ਮਾਁ ਕਾਲੀ",
+        "gu": "જય માઁ કાલી",
+        "mr": "जय माँ काली",
+        "bn": "জয মাঁ কালী",
+        "as": "জয মাঁ কালী",
+        "ta": "ஜய மாம் காலீ",
+        "te": "జయ మాఀ కాలీ",
+        "kn": "ಜಯ ಮಾಁ ಕಾಲೀ",
+        "ml": "ജയ മാഁ കാലീ",
+        "or": "ଜଯ ମାଁ କାଲୀ",
+        "ne": "जय माँ काली",
+        "fr": "Jai Maa Kali",
+        "de": "Jai Maa Kali",
+        "es": "Jai Maa Kali",
+        "pt": "Jai Maa Kali",
+        "id": "Jai Maa Kali",
+        "th": "Jai Maa Kali"
       }
     },
     {
       "id": "kali_chandi",
       "name": {
         "hi": "चंडी",
-        "en": "Chandi"
+        "en": "Chandi",
+        "sa": "चंडी",
+        "pa": "ਚਂਡੀ",
+        "gu": "ચંડી",
+        "mr": "चंडी",
+        "bn": "চংডী",
+        "as": "চংডী",
+        "ta": "சம்டீ",
+        "te": "చండీ",
+        "kn": "ಚಂಡೀ",
+        "ml": "ചംഡീ",
+        "or": "ଚଂଡୀ",
+        "ne": "चंडी",
+        "fr": "Chandi",
+        "de": "Chandi",
+        "es": "Chandi",
+        "pt": "Chandi",
+        "id": "Chandi",
+        "th": "Chandi"
       }
     }
   ]

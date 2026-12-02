@@ -5,28 +5,100 @@
       "id": "ku_kuber",
       "name": {
         "hi": "कुबेर",
-        "en": "Kuber"
+        "en": "Kuber",
+        "sa": "कुबेर",
+        "pa": "ਕੁਬੇਰ",
+        "gu": "કુબેર",
+        "mr": "कुबेर",
+        "bn": "কুবের",
+        "as": "কুবেৰ",
+        "ta": "குபேர",
+        "te": "కుబేర",
+        "kn": "ಕುಬೇರ",
+        "ml": "കുബേര",
+        "or": "କୁବେର",
+        "ne": "कुबेर",
+        "fr": "Kuber",
+        "de": "Kuber",
+        "es": "Kuber",
+        "pt": "Kuber",
+        "id": "Kuber",
+        "th": "Kuber"
       }
     },
     {
       "id": "ku_kubera",
       "name": {
         "hi": "कुबेरा",
-        "en": "Kubera"
+        "en": "Kubera",
+        "sa": "कुबेरा",
+        "pa": "ਕੁਬੇਰਾ",
+        "gu": "કુબેરા",
+        "mr": "कुबेरा",
+        "bn": "কুবেরা",
+        "as": "কুবেৰা",
+        "ta": "குபேரா",
+        "te": "కుబేరా",
+        "kn": "ಕುಬೇರಾ",
+        "ml": "കുബേരാ",
+        "or": "କୁବେରା",
+        "ne": "कुबेरा",
+        "fr": "Kubera",
+        "de": "Kubera",
+        "es": "Kubera",
+        "pt": "Kubera",
+        "id": "Kubera",
+        "th": "Kubera"
       }
     },
     {
       "id": "ku_dhanapati",
       "name": {
         "hi": "धनपति",
-        "en": "Dhanapati"
+        "en": "Dhanapati",
+        "sa": "धनपति",
+        "pa": "ਧਨਪਤਿ",
+        "gu": "ધનપતિ",
+        "mr": "धनपति",
+        "bn": "ধনপতি",
+        "as": "ধনপতি",
+        "ta": "தநபதி",
+        "te": "ధనపతి",
+        "kn": "ಧನಪತಿ",
+        "ml": "ധനപതി",
+        "or": "ଧନପତି",
+        "ne": "धनपति",
+        "fr": "Dhanapati",
+        "de": "Dhanapati",
+        "es": "Dhanapati",
+        "pt": "Dhanapati",
+        "id": "Dhanapati",
+        "th": "Dhanapati"
       }
     },
     {
       "id": "ku_yaksharaja",
       "name": {
         "hi": "यक्षराज",
-        "en": "Yaksharaja"
+        "en": "Yaksharaja",
+        "sa": "यक्षराज",
+        "pa": "ਯਕ੍ਸ਼ਰਾਜ",
+        "gu": "યક્ષરાજ",
+        "mr": "यक्षराज",
+        "bn": "যক্ষরাজ",
+        "as": "যক্ষৰাজ",
+        "ta": "யக்ஷராஜ",
+        "te": "యక్షరాజ",
+        "kn": "ಯಕ್ಷರಾಜ",
+        "ml": "യക്ഷരാജ",
+        "or": "ଯକ୍ଷରାଜ",
+        "ne": "यक्षराज",
+        "fr": "Yaksharaja",
+        "de": "Yaksharaja",
+        "es": "Yaksharaja",
+        "pt": "Yaksharaja",
+        "id": "Yaksharaja",
+        "th": "Yaksharaja"
       }
     }
   ]

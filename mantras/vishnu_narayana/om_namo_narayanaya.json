@@ -4,26 +4,116 @@
   "category": "vishnu_narayana",
   "title": {
     "hi": "ॐ नमो नारायणाय",
-    "en": "Om Namo Narayanaya"
+    "en": "Om Namo Narayanaya",
+    "sa": "ॐ नमो नारायणाय",
+    "pa": "ਓਮ ਨਮੋ ਨਾਰਾਇਣਾਯ",
+    "gu": "ૐ નમો નારાયણાય",
+    "mr": "ॐ नमो नारायणाय",
+    "bn": "ওঁ নমো নারায়ণায়",
+    "as": "ওঁ নমো নাৰায়ণায়",
+    "ta": "ஓம் நமோ நாராயணாய",
+    "te": "ఓం నమో నారాయణాయ",
+    "kn": "ಓಂ ನಮೋ ನಾರಾಯಣಾಯ",
+    "ml": "ഓം നമോ നാരായണായ",
+    "or": "ଓଁ ନମୋ ନାରାୟଣାୟ",
+    "ne": "ॐ नमो नारायणाय",
+    "fr": "Om Namo Narayanaya",
+    "de": "Om Namo Narayanaya",
+    "es": "Om Namo Narayanaya",
+    "pt": "Om Namo Narayanaya",
+    "id": "Om Namo Narayanaya",
+    "th": "โอม นะโม นารายะณายะ"
   },
   "mantras": [
     {
       "id": "om_namo_narayanaya",
       "title": {
         "hi": "ॐ नमो नारायणाय",
-        "en": "Om Namo Narayanaya"
+        "en": "Om Namo Narayanaya",
+        "sa": "ॐ नमो नारायणाय",
+        "pa": "ਓਮ ਨਮੋ ਨਾਰਾਇਣਾਯ",
+        "gu": "ૐ નમો નારાયણાય",
+        "mr": "ॐ नमो नारायणाय",
+        "bn": "ওঁ নমো নারায়ণায়",
+        "as": "ওঁ নমো নাৰায়ণায়",
+        "ta": "ஓம் நமோ நாராயணாய",
+        "te": "ఓం నమో నారాయణాయ",
+        "kn": "ಓಂ ನಮೋ ನಾರಾಯಣಾಯ",
+        "ml": "ഓം നമോ നാരായണായ",
+        "or": "ଓଁ ନମୋ ନାରାୟଣାୟ",
+        "ne": "ॐ नमो नारायणाय",
+        "fr": "Om Namo Narayanaya",
+        "de": "Om Namo Narayanaya",
+        "es": "Om Namo Narayanaya",
+        "pt": "Om Namo Narayanaya",
+        "id": "Om Namo Narayanaya",
+        "th": "โอม นะโม นารายะณายะ"
       },
       "mantra": {
         "hi": "ॐ नमो नारायणाय॥",
-        "en": "Om Namo Nārāyaṇāya"
+        "en": "Om Namo Nārāyaṇāya",
+        "sa": "ॐ नमो नारायणाय॥",
+        "pa": "ॐ ਨਮੋ ਨਾਰਾਯਣਾਯ॥",
+        "gu": "ૐ નમો નારાયણાય॥",
+        "mr": "ॐ नमो नारायणाय॥",
+        "bn": "ॐ নমো নারাযণায॥",
+        "as": "ॐ নমো নাৰাযণায॥",
+        "ta": "ஓம் நமோ நாராயணாய..",
+        "te": "ఓం నమో నారాయణాయ॥",
+        "kn": "ಓಂ ನಮೋ ನಾರಾಯಣಾಯ॥",
+        "ml": "ഓം നമോ നാരായണായ॥",
+        "or": "ଓଁ ନମୋ ନାରାଯଣାଯ॥",
+        "ne": "ॐ नमो नारायणाय॥",
+        "fr": "Om Namo Nārāyaṇāya",
+        "de": "Om Namo Nārāyaṇāya",
+        "es": "Om Namo Nārāyaṇāya",
+        "pt": "Om Namo Nārāyaṇāya",
+        "id": "Om Namo Nārāyaṇāya",
+        "th": "Om Namo Nārāyaṇāya"
       },
       "description": {
         "hi": "भगवान नारायण का अष्टाक्षरी महामंत्र। यह वैष्णव परंपरा के सबसे महत्वपूर्ण मंत्रों में से एक माना जाता है तथा भक्ति, शरणागति एवं आत्मशुद्धि के लिए जपा जाता है।",
-        "en": "The sacred eight-syllable Mahamantra of Lord Narayana, one of the most revered mantras in the Vaishnava tradition for devotion, surrender, and purification."
+        "en": "The sacred eight-syllable Mahamantra of Lord Narayana, one of the most revered mantras in the Vaishnava tradition for devotion, surrender, and purification.",
+        "sa": "भगवतः नारायणस्य अष्टाक्षरीमहामन्त्रः। अयं वैष्णवपरम्परायाः सर्वोत्तममन्त्रेषु अन्यतमः मन्यते तथा भक्तये शरणागतये आत्मशुद्धये च जप्यते।",
+        "pa": "ਭਗਵਾਨ ਨਾਰਾਇਣ ਦਾ ਅੱਠ ਅੱਖਰਾਂ ਵਾਲਾ ਮਹਾਂਮੰਤਰ। ਇਹ ਵੈਸ਼ਨਵ ਪਰੰਪਰਾ ਦੇ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਮੰਤਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਭਗਤੀ, ਸ਼ਰਣਾਗਤੀ ਅਤੇ ਆਤਮ-ਸ਼ੁੱਧੀ ਲਈ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ભગવાન નારાયણનો અષ્ટાક્ષરી મહામંત્ર. તે વૈષ્ણવ પરંપરાના સૌથી મહત્વપૂર્ણ મંત્રોમાંનો એક ગણાય છે અને ભક્તિ, શરણાગતિ તેમજ આત્મશુદ્ધિ માટે જપવામાં આવે છે.",
+        "mr": "भगवान नारायणाचा अष्टाक्षरी महामंत्र. वैष्णव परंपरेतील अत्यंत महत्त्वाच्या मंत्रांपैकी हा एक मानला जातो आणि भक्ती, शरणागती व आत्मशुद्धीसाठी जपला जातो.",
+        "bn": "ভগবান নারায়ণের অষ্টাক্ষরী মহামন্ত্র। এটি বৈষ্ণব ঐতিহ্যের অন্যতম গুরুত্বপূর্ণ মন্ত্র হিসেবে গণ্য হয় এবং ভক্তি, শরণাগতি ও আত্মশুদ্ধির জন্য জপ করা হয়।",
+        "as": "ভগৱান নাৰায়ণৰ অষ্টাক্ষৰী মহামন্ত্ৰ। ইয়াক বৈষ্ণৱ পৰম্পৰাৰ অন্যতম গুৰুত্বপূৰ্ণ মন্ত্ৰ হিচাপে গণ্য কৰা হয় আৰু ভক্তি, শৰণাগতি আৰু আত্মশুদ্ধিৰ বাবে জপ কৰা হয়।",
+        "ta": "பகவான் நாராயணனின் புனிதமான எட்டெழுத்து (அஷ்டாட்சர) மஹாமந்திரம். வைணவ மரபில் பக்தி, சரணாகதி மற்றும் ஆன்ம தூய்மைக்காக மிக உயர்ந்ததாகப் போற்றப்படும் மந்திரம்.",
+        "te": "శ్రీమన్నారాయణుని పవిత్ర అష్టాక్షరీ మహామంత్రం. వైష్ణవ సంప్రదాయంలో భక్తి, శరణాగతి మరియు ఆత్మశుద్ధి కోసం జపించే అత్యంత పూజ్యమైన మంత్రాలలో ఒకటి.",
+        "kn": "ಭಗವಾನ್ ನಾರಾಯಣನ ಪವಿತ್ರ ಅಷ್ಟಾಕ್ಷರಿ ಮಹಾಮಂತ್ರ. ವೈಷ್ಣವ ಪರಂಪರೆಯಲ್ಲಿ ಭಕ್ತಿ, ಶರಣಾಗತಿ ಮತ್ತು ಆತ್ಮಶುದ್ಧಿಗಾಗಿ ಜಪಿಸಲಾಗುವ ಅತ್ಯಂತ ಪೂಜ್ಯ ಮಂತ್ರಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ.",
+        "ml": "ഭഗവാൻ നാരായണന്റെ പുണ്യമായ അഷ്ടാക്ഷരി മഹാമന്ത്രം. വൈഷ്ണവ പാരമ്പര്യത്തിൽ ഭക്തിക്കും ശരണാഗതിക്കും ആത്മശുദ്ധിക്കുമായി ജപിക്കുന്ന ഏറ്റവും ശ്രേഷ്ഠമായ മന്ത്രങ്ങളിലൊന്നാണിത്.",
+        "or": "ଭଗବାନ ନାରାୟଣଙ୍କର ଅଷ୍ଟାକ୍ଷରୀ ମହାମନ୍ତ୍ର। ଏହା ବୈଷ୍ଣବ ପରମ୍ପରାର ଅନ୍ୟତମ ପ୍ରମୁଖ ମନ୍ତ୍ର ଭାବେ ପରିଗଣିତ ଏବଂ ଭକ୍ତି, ଶରଣାଗତି ଓ ଆତ୍ମଶୁଦ୍ଧି ପାଇଁ ଜପ କରାଯାଏ।",
+        "ne": "भगवान् नारायणको अष्टाक्षरी महामन्त्र। यो वैष्णव परम्पराको सबैभन्दा महत्त्वपूर्ण मन्त्रहरूमध्ये एक मानिन्छ तथा भक्ति, शरणागति र आत्मशुद्धिका लागि जपिन्छ।",
+        "fr": "Le Mahamantra sacré à huit syllabes du Seigneur Narayana, l'un des mantras les plus vénérés de la tradition vishnouïte pour la dévotion, l'abandon et la purification.",
+        "de": "Das heilige achtsilbige Mahamantra von Gott Narayana, eines der am meisten verehrten Mantras der Vaishnava-Tradition für Hingabe, Vertrauen und innere Reinigung.",
+        "es": "El sagrado Mahamantra de ocho sílabas del Señor Narayana, uno de los mantras más venerados de la tradición vaishnava para la devoción, la entrega y la purificación.",
+        "pt": "O sagrado Mahamantra de oito sílabas do Senhor Narayana, um dos mantras mais reverenciados da tradição vaishnava para devoção, entrega e purificação.",
+        "id": "Mahamantra suci delapan suku kata dari Dewa Narayana, salah satu mantra paling dimuliakan dalam tradisi Waisnawa untuk bakti, penyerahan diri, dan penyucian jiwa.",
+        "th": "มหามนตราแปดพยางค์อันศักดิ์สิทธิ์แห่งพระนารายณ์ หนึ่งในมนตราที่ได้รับการเคารพสูงสุดในสายไวษณพ เพื่อความศรัทธา การน้อมจิต และความบริสุทธิ์แห่งดวงจิต"
       },
       "meaning": {
         "hi": "मैं भगवान नारायण को नमस्कार करता हूँ।",
-        "en": "I bow to Lord Narayana."
+        "en": "I bow to Lord Narayana.",
+        "sa": "भगवन्तं नारायणं नमस्करोमि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਨਾਰਾਇਣ ਨੂੰ ਨਮਸਕਾਰ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન નારાયણને નમસ્કાર કરું છું.",
+        "mr": "मी भगवान नारायणाला नमस्कार करतो.",
+        "bn": "আমি ভগবান নারায়ণকে নমস্কার করি।",
+        "as": "মই ভগৱান নাৰায়ণক নমস্কাৰ কৰোঁ।",
+        "ta": "பகவான் நாராயணனுக்கு நமஸ்காரம் செய்கிறேன்.",
+        "te": "భగవాన్ నారాయణునికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಭಗವಾನ್ ನಾರಾಯಣನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഭഗവാൻ നാരായണനെ നമിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ନାରାୟଣଙ୍କୁ ନମସ୍କାର କରୁଛି।",
+        "ne": "म भगवान् नारायणलाई नमस्कार गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Narayana.",
+        "de": "Ich verneige mich vor Gott Narayana.",
+        "es": "Me inclino ante el Señor Narayana.",
+        "pt": "Eu me inclino diante do Senhor Narayana.",
+        "id": "Aku bersujud kepada Dewa Narayana.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระนารายณ์"
       },
       "keywords": {
         "hi": [
@@ -36,6 +126,114 @@
           "ashtakshari mantra",
           "om namo narayanaya",
           "vishnu"
+        ],
+        "sa": [
+          "नारायणः",
+          "अष्टाक्षरीमन्त्रः",
+          "ॐ नमो नारायणाय",
+          "विष्णुः"
+        ],
+        "pa": [
+          "ਨਾਰਾਇਣ",
+          "ਅਸ਼ਟਾਕਸ਼ਰੀ ਮੰਤਰ",
+          "ਓਮ ਨਮੋ ਨਾਰਾਇਣਾਯ",
+          "ਵਿਸ਼ਨੂੰ"
+        ],
+        "gu": [
+          "નારાયણ",
+          "અષ્ટાક્ષરી મંત્ર",
+          "ૐ નમો નારાયણાય",
+          "વિષ્ણુ"
+        ],
+        "mr": [
+          "नारायण",
+          "अष्टाक्षरी मंत्र",
+          "ॐ नमो नारायणाय",
+          "विष्णू"
+        ],
+        "bn": [
+          "নারায়ণ",
+          "অষ্টাক্ষরী মন্ত্র",
+          "ওঁ নমো নারায়ণায়",
+          "বিষ্ণু"
+        ],
+        "as": [
+          "নাৰায়ণ",
+          "অষ্টাক্ষৰী মন্ত্ৰ",
+          "ওঁ নমো নাৰায়ণায়",
+          "বিষ্ণু"
+        ],
+        "ta": [
+          "நாராயணன்",
+          "அஷ்டாட்சர மந்திரம்",
+          "ஓம் நமோ நாராயணாய",
+          "விஷ்ணு"
+        ],
+        "te": [
+          "నారాయణుడు",
+          "అష్టాక్షరీ మంత్రం",
+          "ఓం నమో నారాయణాయ",
+          "విష్ణువు"
+        ],
+        "kn": [
+          "ನಾರಾಯಣ",
+          "ಅಷ್ಟಾಕ್ಷರಿ ಮಂತ್ರ",
+          "ಓಂ ನಮೋ ನಾರಾಯಣಾಯ",
+          "ವಿಷ್ಣು"
+        ],
+        "ml": [
+          "നാരായണൻ",
+          "അഷ്ടാക്ഷരി മന്ത്രം",
+          "ഓം നമോ നാരായണായ",
+          "വിഷ്ണു"
+        ],
+        "or": [
+          "ନାରାୟଣ",
+          "ଅଷ୍ଟାକ୍ଷରୀ ମନ୍ତ୍ର",
+          "ଓଁ ନମୋ ନାରାୟଣାୟ",
+          "ବିଷ୍ଣୁ"
+        ],
+        "ne": [
+          "नारायण",
+          "अष्टाक्षरी मन्त्र",
+          "ॐ नमो नारायणाय",
+          "विष्णु"
+        ],
+        "fr": [
+          "narayana",
+          "mantra ashtakshari",
+          "om namo narayanaya",
+          "vishnou"
+        ],
+        "de": [
+          "narayana",
+          "ashtakshari mantra",
+          "om namo narayanaya",
+          "vishnu"
+        ],
+        "es": [
+          "narayana",
+          "mantra ashtakshari",
+          "om namo narayanaya",
+          "vishnu"
+        ],
+        "pt": [
+          "narayana",
+          "mantra ashtakshari",
+          "om namo narayanaya",
+          "vishnu"
+        ],
+        "id": [
+          "narayana",
+          "mantra ashtakshari",
+          "om namo narayanaya",
+          "wisnu"
+        ],
+        "th": [
+          "พระนารายณ์",
+          "อัษฎากษรีมันตรา",
+          "โอม นะโม นารายะณายะ",
+          "พระวิษณุ"
         ]
       },
       "audio": ""

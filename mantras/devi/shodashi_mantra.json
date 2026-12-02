@@ -4,26 +4,116 @@
   "category": "devi",
   "title": {
     "hi": "त्रिपुरसुंदरी मंत्र",
-    "en": "Tripurasundari Mantra"
+    "en": "Tripurasundari Mantra",
+    "sa": "त्रिपुरसुन्दरीमन्त्रः",
+    "pa": "ਤ੍ਰਿਪੁਰਸੁੰਦਰੀ ਮੰਤਰ",
+    "gu": "ત્રિપુરસુંદરી મંત્ર",
+    "mr": "त्रिपुरसुंदरी मंत्र",
+    "bn": "ত্রিপুরসুন্দরী মন্ত্র",
+    "as": "ত্ৰিপুৰসুন্দৰী মন্ত্ৰ",
+    "ta": "திரிபுரசுந்தரி மந்திரம்",
+    "te": "త్రిపురసుందరీ మంత్రం",
+    "kn": "ತ್ರಿಪುರಸುಂದರಿ ಮಂತ್ರ",
+    "ml": "ത്രിപുരസുന്ദരി മന്ത്രം",
+    "or": "ତ୍ରିପୁରସୁନ୍ଦରୀ ମନ୍ତ୍ର",
+    "ne": "त्रिपुरसुन्दरी मन्त्र",
+    "fr": "Mantra de Tripurasundari",
+    "de": "Tripurasundari-Mantra",
+    "es": "Mantra de Tripurasundari",
+    "pt": "Mantra de Tripurasundari",
+    "id": "Mantra Tripurasundari",
+    "th": "มนต์พระแม่ตริปุรสุนทรี"
   },
   "mantras": [
     {
       "id": "shodashi_mantra",
       "title": {
         "hi": "त्रिपुरसुंदरी मंत्र",
-        "en": "Tripurasundari Mantra"
+        "en": "Tripurasundari Mantra",
+        "sa": "त्रिपुरसुन्दरीमन्त्रः",
+        "pa": "ਤ੍ਰਿਪੁਰਸੁੰਦਰੀ ਮੰਤਰ",
+        "gu": "ત્રિપુરસુંદરી મંત્ર",
+        "mr": "त्रिपुरसुंदरी मंत्र",
+        "bn": "ত্রিপুরসুন্দরী মন্ত্র",
+        "as": "ত্ৰিপুৰসুন্দৰী মন্ত্ৰ",
+        "ta": "திரிபுரசுந்தரி மந்திரம்",
+        "te": "త్రిపురసుందరీ మంత్రం",
+        "kn": "ತ್ರಿಪುರಸುಂದರಿ ಮಂತ್ರ",
+        "ml": "ത്രിപുരസുന്ദരി മന്ത്രം",
+        "or": "ତ୍ରିପୁରସୁନ୍ଦରୀ ମନ୍ତ୍ର",
+        "ne": "त्रिपुरसुन्दरी मन्त्र",
+        "fr": "Mantra de Tripurasundari",
+        "de": "Tripurasundari-Mantra",
+        "es": "Mantra de Tripurasundari",
+        "pt": "Mantra de Tripurasundari",
+        "id": "Mantra Tripurasundari",
+        "th": "มนต์พระแม่ตริปุรสุนทรี"
       },
       "mantra": {
         "hi": "ऐं ह्रीं श्रीं त्रिपुर सुंदरीयै नमः॥",
-        "en": "Aim Hreem Shreem Tripura Sundariyai Namah"
+        "en": "Aim Hreem Shreem Tripura Sundariyai Namah",
+        "sa": "ऐं ह्रीं श्रीं त्रिपुर सुंदरीयै नमः॥",
+        "pa": "ਐਂ ਹ੍ਰੀਂ ਸ਼੍ਰੀਂ ਤ੍ਰਿਪੁਰ ਸੁਂਦਰੀਯੈ ਨਮਹ॥",
+        "gu": "ઐં હ્રીં શ્રીં ત્રિપુર સુંદરીયૈ નમઃ॥",
+        "mr": "ऐं ह्रीं श्रीं त्रिपुर सुंदरीयै नमः॥",
+        "bn": "ঐং হ্রীং শ্রীং ত্রিপুর সুংদরীযৈ নমঃ॥",
+        "as": "ঐং হ্ৰীং শ্ৰীং ত্ৰিপুৰ সুংদৰীযৈ নমঃ॥",
+        "ta": "ஐம் ஹ்ரீம் ஶ்ரீம் த்ரிபுர ஸும்தரீயை நமஃ..",
+        "te": "ఐం హ్రీం శ్రీం త్రిపుర సుందరీయై నమః॥",
+        "kn": "ಐಂ ಹ್ರೀಂ ಶ್ರೀಂ ತ್ರಿಪುರ ಸುಂದರೀಯೈ ನಮಃ॥",
+        "ml": "ഐം ഹ്രീം ശ്രീം ത്രിപുര സുംദരീയൈ നമഃ॥",
+        "or": "ଐଂ ହ୍ରୀଂ ଶ୍ରୀଂ ତ୍ରିପୁର ସୁଂଦରୀଯୈ ନମଃ॥",
+        "ne": "ऐं ह्रीं श्रीं त्रिपुर सुंदरीयै नमः॥",
+        "fr": "Aim Hreem Shreem Tripura Sundariyai Namah",
+        "de": "Aim Hreem Shreem Tripura Sundariyai Namah",
+        "es": "Aim Hreem Shreem Tripura Sundariyai Namah",
+        "pt": "Aim Hreem Shreem Tripura Sundariyai Namah",
+        "id": "Aim Hreem Shreem Tripura Sundariyai Namah",
+        "th": "Aim Hreem Shreem Tripura Sundariyai Namah"
       },
       "description": {
         "hi": "माता त्रिपुरसुंदरी को समर्पित संक्षिप्त मंत्र।",
-        "en": "A concise devotional mantra dedicated to Tripurasundari."
+        "en": "A concise devotional mantra dedicated to Tripurasundari.",
+        "sa": "मातुः त्रिपुरसुन्दर्याः कृते समर्पितः संक्षिप्तः भक्तिमन्त्रः।",
+        "pa": "ਮਾਤਾ ਤ੍ਰਿਪੁਰਸੁੰਦਰੀ ਨੂੰ ਸਮਰਪਿਤ ਸੰਖੇਪ ਭਗਤੀ ਮੰਤਰ।",
+        "gu": "માતા ત્રિપુરસુંદરીને સમર્પિત સંક્ષિપ્ત ભક્તિ મંત્ર.",
+        "mr": "माता त्रिपुरसुंदरीला समर्पित संक्षिप्त भक्तिमंत्र.",
+        "bn": "মাতা ত্রিপুরসুন্দরীকে নিবেদিত সংক্ষিপ্ত ভক্তিমন্ত্র।",
+        "as": "মাতা ত্ৰিপুৰসুন্দৰীলৈ সমৰ্পিত সংক্ষিপ্ত ভক্তিমন্ত্ৰ।",
+        "ta": "அன்னை திரிபுரசுந்தரிக்கு அர்ப்பணிக்கப்பட்ட சுருக்கமான பக்தி மந்திரம்.",
+        "te": "త్రిపురసుందరీ మాతకు అంకితమైన సంక్షిప్త భక్తి మంత్రం.",
+        "kn": "ಮಾತೆ ತ್ರಿಪುರಸುಂದರಿಗೆ ಸಮರ್ಪಿಸಿದ ಸಂಕ್ಷಿಪ್ತ ಭಕ್ತಿ ಮಂತ್ರ.",
+        "ml": "മാതാ ത്രിപുരസുന്ദരിക്ക് സമർപ്പിച്ച ഹ്രസ്വമായ ഭക്തിമന്ത്രം.",
+        "or": "ମାତା ତ୍ରିପୁରସୁନ୍ଦରୀଙ୍କୁ ସମର୍ପିତ ସଂକ୍ଷିପ୍ତ ଭକ୍ତି ମନ୍ତ୍ର।",
+        "ne": "माता त्रिपुरसुन्दरीलाई समर्पित संक्षिप्त भक्तिमन्त्र।",
+        "fr": "Un mantra dévotionnel concis dédié à Tripurasundari.",
+        "de": "Ein kurzes, hingebungsvolles Mantra für Tripurasundari.",
+        "es": "Un mantra devocional conciso dedicado a Tripurasundari.",
+        "pt": "Um mantra devocional conciso dedicado a Tripurasundari.",
+        "id": "Mantra devosional singkat yang dipersembahkan kepada Tripurasundari.",
+        "th": "มนต์สักการะฉบับย่อแด่พระแม่ตริปุรสุนทรี"
       },
       "meaning": {
         "hi": "माता त्रिपुरसुंदरी को नमस्कार।",
-        "en": "Salutations to Mother Tripurasundari."
+        "en": "Salutations to Mother Tripurasundari.",
+        "sa": "मातुः त्रिपुरसुन्दर्यै नमः।",
+        "pa": "ਮਾਤਾ ਤ੍ਰਿਪੁਰਸੁੰਦਰੀ ਨੂੰ ਨਮਸਕਾਰ।",
+        "gu": "માતા ત્રિપુરસુંદરીને નમસ્કાર.",
+        "mr": "माता त्रिपुरसुंदरीला नमस्कार.",
+        "bn": "মাতা ত্রিপুরসুন্দরীকে নমস্কার।",
+        "as": "মাতা ত্ৰিপুৰসুন্দৰীক নমস্কাৰ।",
+        "ta": "அன்னை திரிபுரசுந்தரிக்கு வணக்கம்.",
+        "te": "త్రిపురసుందరీ మాతకు నమస్కారములు.",
+        "kn": "ಮಾತೆ ತ್ರಿಪುರಸುಂದರಿಗೆ ನಮಸ್ಕಾರಗಳು.",
+        "ml": "മാതാ ത്രിപുരസുന്ദരിക്ക് നമസ്കാരം.",
+        "or": "ମାତା ତ୍ରିପୁରସୁନ୍ଦରୀଙ୍କୁ ନମସ୍କାର।",
+        "ne": "माता त्रिपुरसुन्दरीलाई नमस्कार।",
+        "fr": "Salutations à la Mère Tripurasundari.",
+        "de": "Ehrerbietung an Mutter Tripurasundari.",
+        "es": "Saludos a la Madre Tripurasundari.",
+        "pt": "Saudações à Mãe Tripurasundari.",
+        "id": "Sembah sujud kepada Ibu Tripurasundari.",
+        "th": "ขอนอบน้อมแด่พระแม่ตริปุรสุนทรี"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,96 @@
           "shodashi",
           "tripura sundari",
           "mahavidya"
+        ],
+        "sa": [
+          "षोडशी",
+          "त्रिपुरसुन्दरी",
+          "महाविद्या"
+        ],
+        "pa": [
+          "ਸ਼ੋਡਸ਼ੀ",
+          "ਤ੍ਰਿਪੁਰ ਸੁੰਦਰੀ",
+          "ਮਹਾਵਿਦਿਆ"
+        ],
+        "gu": [
+          "ષોડશી",
+          "ત્રિપુર સુંદરી",
+          "મહાવિદ્યા"
+        ],
+        "mr": [
+          "षोडशी",
+          "त्रिपुर सुंदरी",
+          "महाविद्या"
+        ],
+        "bn": [
+          "ষোড়শী",
+          "ত্রিপুর সুন্দরী",
+          "মহাবিদ্যা"
+        ],
+        "as": [
+          "ষোড়শী",
+          "ত্ৰিপুৰ সুন্দৰী",
+          "মহাবিদ্যা"
+        ],
+        "ta": [
+          "ஷோடசி",
+          "திரிபுரசுந்தரி",
+          "மகாவித்யா"
+        ],
+        "te": [
+          "షోడశి",
+          "త్రిపురసుందరి",
+          "మహావిద్య"
+        ],
+        "kn": [
+          "ಷೋಡಶಿ",
+          "ತ್ರಿಪುರ ಸುಂದರಿ",
+          "ಮಹಾವಿದ್ಯಾ"
+        ],
+        "ml": [
+          "ഷോഡശി",
+          "ത്രിപുര സുന്ദരി",
+          "മഹാവിദ്യ"
+        ],
+        "or": [
+          "ଷୋଡ଼ଶୀ",
+          "ତ୍ରିପୁର ସୁନ୍ଦରୀ",
+          "ମହାବିଦ୍ୟା"
+        ],
+        "ne": [
+          "षोडशी",
+          "त्रिपुर सुन्दरी",
+          "महाविद्या"
+        ],
+        "fr": [
+          "shodashi",
+          "tripura sundari",
+          "mahavidya"
+        ],
+        "de": [
+          "shodashi",
+          "tripura sundari",
+          "mahavidya"
+        ],
+        "es": [
+          "shodashi",
+          "tripura sundari",
+          "mahavidya"
+        ],
+        "pt": [
+          "shodashi",
+          "tripura sundari",
+          "mahavidya"
+        ],
+        "id": [
+          "shodashi",
+          "tripura sundari",
+          "mahavidya"
+        ],
+        "th": [
+          "โษฑศี",
+          "ตริปุรสุนทรี",
+          "มหาวิทยา"
         ]
       },
       "audio": ""

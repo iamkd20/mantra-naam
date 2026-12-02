@@ -4,26 +4,116 @@
   "category": "shiv",
   "title": {
     "hi": "ॐ एकाक्षर प्रणव बीज मंत्र",
-    "en": "Om Ekakshar Pranava Beej Mantra"
+    "en": "Om Ekakshar Pranava Beej Mantra",
+    "sa": "ॐ एकाक्षरप्रणवबीजमन्त्रः",
+    "pa": "ॐ ਏਕਾਕਸ਼ਰ ਪ੍ਰਣਵ ਬੀਜ ਮੰਤਰ",
+    "gu": "ૐ એકાક્ષર પ્રણવ બીજ મંત્ર",
+    "mr": "ॐ एकाक्षर प्रणव बीज मंत्र",
+    "bn": "ওম্ একাক্ষর প্রণব বীজ মন্ত্র",
+    "as": "ওঁ একাক্ষৰ প্ৰণৱ বীজ মন্ত্ৰ",
+    "ta": "ஓம் ஏகாட்சர பிரணவ பீஜ மந்திரம்",
+    "te": "ఓం ఏకాక్షర ప్రణవ బీజ మంత్రం",
+    "kn": "ಓಂ ಏಕಾಕ್ಷರ ಪ್ರಣವ ಬೀಜ ಮಂತ್ರ",
+    "ml": "ഓം ഏകാക്ഷര പ്രണവ ബീജ മന്ത്രം",
+    "or": "ଓଁ ଏକାକ୍ଷର ପ୍ରଣବ ବୀଜ ମନ୍ତ୍ର",
+    "ne": "ॐ एकाक्षर प्रणव बीज मन्त्र",
+    "fr": "Om Ekakshar Pranava Beej Mantra",
+    "de": "Om Ekakshar Pranava Beej Mantra",
+    "es": "Om Ekakshar Pranava Beej Mantra",
+    "pt": "Om Ekakshar Pranava Beej Mantra",
+    "id": "Om Ekakshar Pranava Beej Mantra",
+    "th": "โอม เอกักษร ประณวะ พีชมนต์"
   },
   "mantras": [
     {
       "id": "om_pranava_beej",
       "title": {
         "hi": "ॐ (प्रणव बीज मंत्र)",
-        "en": "Om (Pranava Beej Mantra)"
+        "en": "Om (Pranava Beej Mantra)",
+        "sa": "ॐ (प्रणवबीजमन्त्रः)",
+        "pa": "ॐ (ਪ੍ਰਣਵ ਬੀਜ ਮੰਤਰ)",
+        "gu": "ૐ (પ્રણવ બીજ મંત્ર)",
+        "mr": "ॐ (प्रणव बीज मंत्र)",
+        "bn": "ওম্ (প্রণব বীজ মন্ত্র)",
+        "as": "ওঁ (প্ৰণৱ বীজ মন্ত্ৰ)",
+        "ta": "ஓம் (பிரணவ பீஜ மந்திரம்)",
+        "te": "ఓం (ప్రణవ బీజ మంత్రం)",
+        "kn": "ಓಂ (ಪ್ರಣವ ಬೀಜ ಮಂತ್ರ)",
+        "ml": "ഓം (പ്രണവ ബീജ മന്ത്രം)",
+        "or": "ଓଁ (ପ୍ରଣବ ବୀଜ ମନ୍ତ୍ର)",
+        "ne": "ॐ (प्रणव बीज मन्त्र)",
+        "fr": "Om (Pranava Beej Mantra)",
+        "de": "Om (Pranava-Beej-Mantra)",
+        "es": "Om (Mantra Semilla Pranava)",
+        "pt": "Om (Mantra Semente Pranava)",
+        "id": "Om (Pranava Beej Mantra)",
+        "th": "โอม (ประณวะ พีชมนต์)"
       },
       "mantra": {
         "hi": "ॐ॥",
-        "en": "Om (Aum)."
+        "en": "Om (Aum).",
+        "sa": "ॐ॥",
+        "pa": "ॐ॥",
+        "gu": "ૐ॥",
+        "mr": "ॐ॥",
+        "bn": "ॐ॥",
+        "as": "ॐ॥",
+        "ta": "ஓம்..",
+        "te": "ఓం॥",
+        "kn": "ಓಂ॥",
+        "ml": "ഓം॥",
+        "or": "ଓଁ॥",
+        "ne": "ॐ॥",
+        "fr": "Om (Aum).",
+        "de": "Om (Aum).",
+        "es": "Om (Aum).",
+        "pt": "Om (Aum).",
+        "id": "Om (Aum).",
+        "th": "Om (Aum)."
       },
       "description": {
         "hi": "सृष्टि का मूल नाद, परम ब्रह्म का स्वरूप और महाबीज 'प्रणव' मंत्र।",
-        "en": "The primordial cosmic vibration, representation of Supreme Reality (Brahman), and the primordial seed mantra."
+        "en": "The primordial cosmic vibration, representation of Supreme Reality (Brahman), and the primordial seed mantra.",
+        "sa": "सृष्टेः मूलनादः परब्रह्मणः स्वरूपं महाबीजः 'प्रणवः' मन्त्रः।",
+        "pa": "ਸ੍ਰਿਸ਼ਟੀ ਦਾ ਮੂਲ ਨਾਦ, ਪਰਮ ਬ੍ਰਹਮ ਦਾ ਸਰੂਪ ਅਤੇ ਮਹਾਂ-ਬੀਜ 'ਪ੍ਰਣਵ' ਮੰਤਰ।",
+        "gu": "સૃષ્ટિનો મૂળ નાદ, પરમ બ્રહ્મનું સ્વરૂપ અને મહાબીજ 'પ્રણવ' મંત્ર.",
+        "mr": "सृष्टीचा मूळ नाद, परब्रह्माचे स्वरूप आणि महाबीज 'प्रणव' मंत्र.",
+        "bn": "সৃষ্টির মূল নাদ, পরম ব্রহ্মের স্বরূপ এবং মহাবীজ 'প্রণব' মন্ত্র।",
+        "as": "সৃষ্টিৰ মূল নাদ, পৰম ব্ৰহ্মৰ স্বৰূপ আৰু মহাবীজ 'প্ৰণৱ' মন্ত্ৰ।",
+        "ta": "படைப்பின் ஆதி நாதம், பரப்பிரம்மத்தின் வடிவம் மற்றும் மூல பீஜ மந்திரமான 'பிரணவம்'.",
+        "te": "సృష్టి మూల నాదం, పరబ్రహ్మ స్వరూపం మరియు మహా బీజ మంత్రమైన 'ప్రణవం'.",
+        "kn": "ಸೃಷ್ಟಿಯ ಮೂಲ ನಾದ, ಪರಬ್ರಹ್ಮನ ಸ್ವರೂಪ ಮತ್ತು ಮಹಾ ಬೀಜ ಮಂತ್ರವಾದ 'ಪ್ರಣವ'.",
+        "ml": "പ്രപഞ്ചത്തിന്റെ ആദിനാദവും പരബ്രഹ്മ സ്വരൂപവും മഹാബീജവുമായ 'പ്രണവ' മന്ത്രം.",
+        "or": "ସୃଷ୍ଟିର ମୂଳ ନାଦ, ପରମ ବ୍ରହ୍ମଙ୍କ ସ୍ୱରୂପ ଏବଂ ମହାବୀଜ 'ପ୍ରଣବ' ମନ୍ତ୍ର।",
+        "ne": "सृष्टिको मूल नाद, परम ब्रह्मको स्वरूप र महाबीज 'प्रणव' मन्त्र।",
+        "fr": "La vibration cosmique primordiale, représentation de la Réalité Suprême (Brahman) et mantra germe originel.",
+        "de": "Die kosmische Urschwingung, Ausdruck der höchsten Wirklichkeit (Brahman) und das ursprüngliche Keimmantra.",
+        "es": "La vibración cósmica primordial, representación de la Realidad Suprema (Brahman) y el mantra semilla originario.",
+        "pt": "A vibração cósmica primordial, representação da Realidade Suprema (Brahman) e o mantra semente originário.",
+        "id": "Getaran kosmis purba, perwujudan Realitas Tertinggi (Brahman), dan mantra benih utama.",
+        "th": "เสียงก้องแห่งจักรวาลดั้งเดิม สัญลักษณ์แห่งปรมัตถสัจจะ (พรหมัน) และพีชมนต์แห่งปฐมกาล"
       },
       "meaning": {
         "hi": "'ॐ' अ, उ और म् का संगम है जो सृष्टि, स्थिति और संहार तथा जाग्रत, स्वप्न व सुषुप्ति तीनों अवस्थाओं से परे तुरीय ब्रह्म का द्योतक है।",
-        "en": "'Aum' represents creation, preservation, and dissolution (A-U-M), transcending waking, dream, and deep sleep states to signify the infinite Divine."
+        "en": "'Aum' represents creation, preservation, and dissolution (A-U-M), transcending waking, dream, and deep sleep states to signify the infinite Divine.",
+        "sa": "'ॐ' इति अ-उ-म् वर्णानां सङ्गमः यः सृष्टि-स्थिति-संहाराणां जाग्रत्-स्वप्न-सुषुप्तीनाम् अवस्थानां च परे तुरीयं ब्रह्म द्योतयति।",
+        "pa": "'ॐ' ਅ, ਉ ਅਤੇ ਮ੍ ਦਾ ਸੰਗਮ ਹੈ ਜੋ ਸ੍ਰਿਸ਼ਟੀ, ਸਥਿਤੀ ਅਤੇ ਸੰਹਾਰ ਅਤੇ ਜਾਗ੍ਰਿਤ, ਸੁਪਨ ਅਤੇ ਸੁਸ਼ੁਪਤੀ ਤਿੰਨਾਂ ਅਵਸਥਾਵਾਂ ਤੋਂ ਪਰੇ ਤੁਰੀਆ ਬ੍ਰਹਮ ਦਾ ਪ੍ਰਤੀਕ ਹੈ।",
+        "gu": "'ૐ' એ અ, ઉ અને મ્ નો સંગમ છે જે સૃષ્ટિ, સ્થિતિ અને સંહાર તથા જાગ્રત, સ્વપ્ન અને સુષુપ્તિ ત્રણેય અવસ્થાઓથી પર તુરીય બ્રહ્મનો દ્યોતક છે.",
+        "mr": "'ॐ' हा अ, उ आणि म् यांचा संगम असून तो सृष्टी, स्थिती आणि संहार तसेच जागृत, स्वप्न आणि सुषुप्ती या तीन अवस्थांच्या पलीकडील तुरीय ब्रह्माचा द्योतक आहे.",
+        "bn": "'ওম্' হলো অ, উ এবং ম্-এর মিলন যা সৃষ্টি, স্থিতি ও প্রলয় এবং জাগ্রত, স্বপ্ন ও সুষুপ্তি অবস্থার অতীত অনন্ত পরব্রহ্মকে সূচিত করে।",
+        "as": "'ওঁ' হ'ল অ, উ আৰু ম্-ৰ সংগম যি সৃষ্টি, স্থিতি আৰু সংহাৰ তথা জাগ্ৰত, স্বপ্ন আৰু সুষুপ্তি তিনিওটা অৱস্থাৰ অতীত অনন্ত ব্ৰহ্মক সূচায়।",
+        "ta": "'ஓம்' என்பது அ-உ-ம் ஆகியவற்றின் சங்கமமாகும்; இது படைத்தல், காத்தல், அழித்தல் மற்றும் விழிப்பு, கனவு, ஆழ்ந்த உறக்கம் ஆகிய நிலைகளைக் கடந்த பரம்பொருளைக் குறிக்கிறது.",
+        "te": "'ఓం' అనేది అ-ఉ-మ కారాల కలయిక, ఇది సృష్టి, స్థితి, లయలను మరియు జాగ్రత్, స్వప్న, సుషుప్తి అవస్థలను అధిగమించిన పరబ్రహ్మను సూచిస్తుంది.",
+        "kn": "'ಓಂ' ಎಂಬುದು ಅ-ಉ-ಮ್ ಅಕ್ಷರಗಳ ಸಂಗಮವಾಗಿದ್ದು, ಸೃಷ್ಟಿ, ಸ್ಥಿತಿ ಮತ್ತು ಲಯಗಳನ್ನು ಹಾಗೂ ಜಾಗ್ರತ, ಸ್ವಪ್ನ ಮತ್ತು ಸುಷುಪ್ತಿ ಅವಸ್ಥೆಗಳನ್ನು ಮೀರಿದ ಅನಂತ ದೈವವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+        "ml": "'ഓം' എന്നത് അ-ഉ-മ് എന്നിവയുടെ സംഗമമാണ്; ഇത് സൃഷ്ടി, സ്ഥിതി, സംഹാരം എന്നിവയെയും ജാഗ്രത്, സ്വപ്ന, സുഷുപ്തി അവസ്ഥകളെയും അതിലംഘിക്കുന്ന പരബ്രഹ്മത്തെ കുറിക്കുന്നു.",
+        "or": "'ଓଁ' ହେଉଛି ଅ, ଉ ଓ ମ୍‌ର ସଙ୍ଗମ ଯାହା ସୃଷ୍ଟି, ସ୍ଥିତି ଓ ସଂହାର ଏବଂ ଜାଗ୍ରତ, ସ୍ୱପ୍ନ ଓ ସୁଷୁପ୍ତି ତିନି ଅବସ୍ଥାରୁ ଊର୍ଦ୍ଧ୍ୱରେ ଥିବା ପରମ ବ୍ରହ୍ମଙ୍କ ପ୍ରତୀକ।",
+        "ne": "'ॐ' अ, उ र म् को सङ्गम हो जसले सृष्टि, स्थिति र संहार तथा जाग्रत, स्वप्न र सुषुप्ति तीनै अवस्थाभन्दा पर तुरीय ब्रह्मलाई सङ्केत गर्दछ।",
+        "fr": "« Aum » représente la création, la préservation et la dissolution (A-U-M), transcendant les états de veille, de rêve et de sommeil profond pour signifier le Divin infini.",
+        "de": "‚Aum‘ steht für Schöpfung, Erhaltung und Auflösung (A-U-M) und transzendiert Wachzustand, Traum und Tiefschlaf als Zeichen des unendlichen Göttlichen.",
+        "es": "«Aum» representa la creación, preservación y disolución (A-U-M), trascendiendo los estados de vigilia, sueño y sueño profundo para simbolizar lo Divino infinito.",
+        "pt": "«Aum» representa a criação, preservação e dissolução (A-U-M), transcendendo os estados de vigília, sonho e sono profundo para significar o Divino infinito.",
+        "id": "'Aum' melambangkan penciptaan, pemeliharaan, dan peleburan (A-U-M), melampaui keadaan terjaga, bermimpi, dan tidur lelap untuk menandakan Yang Ilahi yang tak terbatas.",
+        "th": "'โอม (A-U-M)' เป็นสัญลักษณ์แห่งการสร้าง การดำรงอยู่ และการทำลาย ซึ่งอยู่เหนือภาวะตื่น ภาวะฝัน และภาวะหลับสนิท เพื่อสื่อถึงพระเป็นเจ้าอันไร้ขอบเขต"
       },
       "keywords": {
         "hi": [
@@ -45,6 +135,162 @@
           "beej mantra",
           "shiva",
           "brahman"
+        ],
+        "sa": [
+          "ॐ",
+          "ओम्",
+          "प्रणवः",
+          "एकाक्षरः",
+          "बीजमन्त्रः",
+          "शिवः",
+          "ब्रह्म"
+        ],
+        "pa": [
+          "ॐ",
+          "ਓਮ",
+          "ਪ੍ਰਣਵ",
+          "ਏਕਾਕਸ਼ਰ",
+          "ਬੀਜ ਮੰਤਰ",
+          "ਸ਼ਿਵ",
+          "ਬ੍ਰਹਮ"
+        ],
+        "gu": [
+          "ૐ",
+          "ઓમ",
+          "પ્રણવ",
+          "એકાક્ષર",
+          "બીજ મંત્ર",
+          "શિવ",
+          "બ્રહ્મ"
+        ],
+        "mr": [
+          "ॐ",
+          "ओम",
+          "प्रणव",
+          "एकाक्षर",
+          "बीज मंत्र",
+          "शिव",
+          "ब्रह्म"
+        ],
+        "bn": [
+          "ওম্",
+          "ওম",
+          "প্রণব",
+          "একাক্ষর",
+          "বীজ মন্ত্র",
+          "শিব",
+          "ব্রহ্ম"
+        ],
+        "as": [
+          "ওঁ",
+          "ওম",
+          "প্ৰণৱ",
+          "একাক্ষৰ",
+          "বীজ মন্ত্ৰ",
+          "শিৱ",
+          "ব্ৰহ্ম"
+        ],
+        "ta": [
+          "ஓம்",
+          "பிரணவம்",
+          "ஏகாட்சரம்",
+          "பீஜ மந்திரம்",
+          "சிவன்",
+          "பிரம்மம்"
+        ],
+        "te": [
+          "ఓం",
+          "ప్రణవం",
+          "ఏకాక్షరం",
+          "బీజ మంత్రం",
+          "శివ",
+          "బ్రహ్మం"
+        ],
+        "kn": [
+          "ಓಂ",
+          "ಪ್ರಣವ",
+          "ಏಕಾಕ್ಷರ",
+          "ಬೀಜ ಮಂತ್ರ",
+          "ಶಿವ",
+          "ಬ್ರಹ್ಮ"
+        ],
+        "ml": [
+          "ഓം",
+          "പ്രണവം",
+          "ഏകാക്ഷരം",
+          "ബീജ മന്ത്രം",
+          "ശിവൻ",
+          "ബ്രഹ്മം"
+        ],
+        "or": [
+          "ଓଁ",
+          "ପ୍ରଣବ",
+          "ଏକାକ୍ଷର",
+          "ବୀଜ ମନ୍ତ୍ର",
+          "ଶିବ",
+          "ବ୍ରହ୍ମ"
+        ],
+        "ne": [
+          "ॐ",
+          "ओम्",
+          "प्रणव",
+          "एकाक्षर",
+          "बीज मन्त्र",
+          "शिव",
+          "ब्रह्म"
+        ],
+        "fr": [
+          "om",
+          "aum",
+          "pranava",
+          "ekakshar",
+          "mantra germe",
+          "shiva",
+          "brahman"
+        ],
+        "de": [
+          "om",
+          "aum",
+          "pranava",
+          "ekakshar",
+          "beej mantra",
+          "shiva",
+          "brahman"
+        ],
+        "es": [
+          "om",
+          "aum",
+          "pranava",
+          "ekakshar",
+          "mantra semilla",
+          "shiva",
+          "brahman"
+        ],
+        "pt": [
+          "om",
+          "aum",
+          "pranava",
+          "ekakshar",
+          "mantra semente",
+          "shiva",
+          "brahman"
+        ],
+        "id": [
+          "om",
+          "aum",
+          "pranava",
+          "ekakshar",
+          "beej mantra",
+          "siwa",
+          "brahman"
+        ],
+        "th": [
+          "โอม",
+          "ประณวะ",
+          "เอกักษร",
+          "พีชมนต์",
+          "พระศิวะ",
+          "พรหมัน"
         ]
       },
       "audio": ""
@@ -53,19 +299,91 @@
       "id": "om_om_om",
       "title": {
         "hi": "ॐ ॐ ॐ जप",
-        "en": "Om Om Om Japa"
+        "en": "Om Om Om Japa",
+        "sa": "ॐ ॐ ॐ जपः",
+        "pa": "ॐ ॐ ॐ ਜਾਪ",
+        "gu": "ૐ ૐ ૐ જાપ",
+        "mr": "ॐ ॐ ॐ जप",
+        "bn": "ওম্ ওম্ ওম্ জপ",
+        "as": "ওঁ ওঁ ওঁ জপ",
+        "ta": "ஓம் ஓம் ஓம் ஜபம்",
+        "te": "ఓం ఓం ఓం జపం",
+        "kn": "ಓಂ ಓಂ ಓಂ ಜಪ",
+        "ml": "ഓം ഓം ഓം ജപം",
+        "or": "ଓଁ ଓଁ ଓଁ ଜପ",
+        "ne": "ॐ ॐ ॐ जप",
+        "fr": "Om Om Om Japa",
+        "de": "Om Om Om Japa",
+        "es": "Om Om Om Japa",
+        "pt": "Om Om Om Japa",
+        "id": "Om Om Om Japa",
+        "th": "การภาวนา โอม โอม โอม"
       },
       "mantra": {
         "hi": "ॐ ॐ ॐ॥",
-        "en": "Om Om Om."
+        "en": "Om Om Om.",
+        "sa": "ॐ ॐ ॐ॥",
+        "pa": "ॐ ॐ ॐ॥",
+        "gu": "ૐ ૐ ૐ॥",
+        "mr": "ॐ ॐ ॐ॥",
+        "bn": "ॐ ॐ ॐ॥",
+        "as": "ॐ ॐ ॐ॥",
+        "ta": "ஓம் ஓம் ஓம்..",
+        "te": "ఓం ఓం ఓం॥",
+        "kn": "ಓಂ ಓಂ ಓಂ॥",
+        "ml": "ഓം ഓം ഓം॥",
+        "or": "ଓଁ ଓଁ ଓଁ॥",
+        "ne": "ॐ ॐ ॐ॥",
+        "fr": "Om Om Om.",
+        "de": "Om Om Om.",
+        "es": "Om Om Om.",
+        "pt": "Om Om Om.",
+        "id": "Om Om Om.",
+        "th": "Om Om Om."
       },
       "description": {
         "hi": "मन को शांत करने और आत्म-ज्ञान जाग्रत करने वाला अखंड ओंकार जप।",
-        "en": "Continuous Omkara chanting for deep mental peace, meditation, and spiritual awakening."
+        "en": "Continuous Omkara chanting for deep mental peace, meditation, and spiritual awakening.",
+        "sa": "मनसः शान्तये आत्मज्ञानजागरणाय च अखण्डः ओंकारजपः।",
+        "pa": "ਮਨ ਨੂੰ ਸ਼ਾਂਤ ਕਰਨ ਅਤੇ ਆਤਮ-ਗਿਆਨ ਜਗਾਉਣ ਵਾਲਾ ਅਖੰਡ ਓਂਕਾਰ ਜਾਪ।",
+        "gu": "મનને શાંત કરવા અને આત્મજ્ઞાન જાગૃત કરવા માટેનો અખંડ ઓમકાર જાપ.",
+        "mr": "मन शांत करणारा आणि आत्मज्ञान जागृत करणारा अखंड ओंकार जप.",
+        "bn": "মনকে শান্ত করার এবং আত্মজ্ঞান জাগ্রত করার অখণ্ড ওঁকার জপ।",
+        "as": "মনক শান্ত কৰা আৰু আত্মজ্ঞান জাগ্ৰত কৰা অখণ্ড ওঁকাৰ জপ।",
+        "ta": "ஆழ்ந்த மன அமைதி, தியானம் மற்றும் ஆன்மீக விழிப்புணர்விற்கான தொடர் ஓங்கார ஜபம்.",
+        "te": "లోతైన మనశ్శాంతి, ధ్యానం మరియు ఆధ్యాత్మిక జాగృతి కోసం చేసే అఖండ ఓంకార జపం.",
+        "kn": "ಆಳವಾದ ಮನಃಶಾಂತಿ, ಧ್ಯಾನ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಜಾಗೃತಿಗಾಗಿ ನಿರಂತರ ಓಂಕಾರ ಜಪ.",
+        "ml": "ആഴത്തിലുള്ള മനഃശാന്തിക്കും ധ്യാനത്തിനും ആത്മീയ ഉണർവിനുമുള്ള അഖണ്ഡ ഓംകാര ജപം.",
+        "or": "ମନକୁ ଶାନ୍ତ କରିବା ଓ ଆତ୍ମଜ୍ଞାନ ଜାଗ୍ରତ କରିବା ପାଇଁ ଅଖଣ୍ଡ ଓଁକାର ଜପ।",
+        "ne": "मनलाई शान्त पार्ने र आत्मज्ञान जागृत गर्ने अखण्ड ओंकार जप।",
+        "fr": "Récitation continue de l'Omkara pour une paix mentale profonde, la méditation et l'éveil spirituel.",
+        "de": "Ununterbrochenes Omkara-Chanten für tiefen geistigen Frieden, Meditation und spirituelles Erwachen.",
+        "es": "Canto continuo de Omkara para una profunda paz mental, meditación y despertar espiritual.",
+        "pt": "Canto contínuo de Omkara para profunda paz mental, meditação e despertar espiritual.",
+        "id": "Pelantunan Omkara berkelanjutan untuk ketenangan pikiran yang mendalam, meditasi, dan kebangkitan spiritual.",
+        "th": "การสวดโอมการะอย่างต่อเนื่องเพื่อความสงบใจอันล้ำลึก สมาธิ และการตื่นรู้ทางจิตวิญญาณ"
       },
       "meaning": {
         "hi": "परमपिता परमात्मा का निरंतर ध्यान और स्मरण।",
-        "en": "Continuous remembrance and meditation upon the Supreme Omnipresent Reality."
+        "en": "Continuous remembrance and meditation upon the Supreme Omnipresent Reality.",
+        "sa": "परमेश्वरस्य निरन्तरं ध्यानं स्मरणं च।",
+        "pa": "ਪਰਮਾਤਮਾ ਦਾ ਨਿਰੰਤਰ ਧਿਆਨ ਅਤੇ ਸਿਮਰਨ।",
+        "gu": "પરમાત્માનું નિરંતર ધ્યાન અને સ્મરણ.",
+        "mr": "परमात्म्याचे निरंतर ध्यान आणि स्मरण.",
+        "bn": "সর্বব্যাপী পরম সত্যের নিরন্তর স্মরণ ও ধ্যান।",
+        "as": "পৰমাত্মাৰ নিৰন্তৰ ধ্যান আৰু স্মৰণ।",
+        "ta": "எங்கும் நிறைந்த பரம்பொருளின் மீதான தொடர் நினைவும் தியானமும்.",
+        "te": "సర్వవ్యాపి అయిన పరమాత్మ యొక్క నిరంతర స్మరణ మరియు ధ్యానం.",
+        "kn": "ಸರ್ವವ್ಯಾಪಿಯಾದ ಪರಮಾತ್ಮನ ನಿರಂತರ ಸ್ಮರಣೆ ಮತ್ತು ಧ್ಯಾನ.",
+        "ml": "സർവ്വവ്യാപിയായ പരമസത്യത്തിന്റെ നിരന്തരമായ സ്മരണയും ധ്യാനവും.",
+        "or": "ପରମାତ୍ମାଙ୍କର ନିରନ୍ତର ଧ୍ୟାନ ଓ ସ୍ମରଣ।",
+        "ne": "परमेश्वरको निरन्तर ध्यान र स्मरण।",
+        "fr": "Souvenir continu et méditation sur la Réalité Suprême omniprésente.",
+        "de": "Unablässiges Gedenken und Meditation über die allgegenwärtige höchste Wirklichkeit.",
+        "es": "Recuerdo continuo y meditación en la Realidad Suprema omnipresente.",
+        "pt": "Lembrança contínua e meditação na Realidade Suprema onipresente.",
+        "id": "Zikir dan meditasi yang berkesinambungan kepada Realitas Tertinggi yang Maha Hadir.",
+        "th": "การระลึกถึงและทำสมาธิต่อพระเป็นเจ้าผู้ทรงสถิตอยู่ทุกหนแห่งอย่างต่อเนื่อง"
       },
       "keywords": {
         "hi": [
@@ -78,6 +396,114 @@
           "om om om",
           "omkara",
           "meditation"
+        ],
+        "sa": [
+          "ॐ ॐ ॐ",
+          "ओंकारः",
+          "ध्यानम्",
+          "जपः"
+        ],
+        "pa": [
+          "ॐ ॐ ॐ",
+          "ਓਂਕਾਰ",
+          "ਧਿਆਨ",
+          "ਜਾਪ"
+        ],
+        "gu": [
+          "ૐ ૐ ૐ",
+          "ઓમકાર",
+          "ધ્યાન",
+          "જાપ"
+        ],
+        "mr": [
+          "ॐ ॐ ॐ",
+          "ओंकार",
+          "ध्यान",
+          "जप"
+        ],
+        "bn": [
+          "ওম্ ওম্ ওম্",
+          "ওঁকার",
+          "ধ্যান",
+          "জপ"
+        ],
+        "as": [
+          "ওঁ ওঁ ওঁ",
+          "ওঁকাৰ",
+          "ধ্যান",
+          "জপ"
+        ],
+        "ta": [
+          "ஓம் ஓம் ஓம்",
+          "ஓங்காரம்",
+          "தியானம்",
+          "ஜபம்"
+        ],
+        "te": [
+          "ఓం ఓం ఓం",
+          "ఓంకారం",
+          "ధ్యానం",
+          "జపం"
+        ],
+        "kn": [
+          "ಓಂ ಓಂ ಓಂ",
+          "ಓಂಕಾರ",
+          "ಧ್ಯಾನ",
+          "ಜಪ"
+        ],
+        "ml": [
+          "ഓം ഓം ഓം",
+          "ഓംകാരം",
+          "ധ്യാനം",
+          "ജപം"
+        ],
+        "or": [
+          "ଓଁ ଓଁ ଓଁ",
+          "ଓଁକାର",
+          "ଧ୍ୟାନ",
+          "ଜପ"
+        ],
+        "ne": [
+          "ॐ ॐ ॐ",
+          "ओंकार",
+          "ध्यान",
+          "जप"
+        ],
+        "fr": [
+          "om om om",
+          "omkara",
+          "méditation",
+          "japa"
+        ],
+        "de": [
+          "om om om",
+          "omkara",
+          "meditation",
+          "japa"
+        ],
+        "es": [
+          "om om om",
+          "omkara",
+          "meditación",
+          "japa"
+        ],
+        "pt": [
+          "om om om",
+          "omkara",
+          "meditação",
+          "japa"
+        ],
+        "id": [
+          "om om om",
+          "omkara",
+          "meditasi",
+          "japa"
+        ],
+        "th": [
+          "โอม โอม โอม",
+          "โอมการะ",
+          "สมาธิ",
+          "การภาวนา"
         ]
       },
       "audio": ""

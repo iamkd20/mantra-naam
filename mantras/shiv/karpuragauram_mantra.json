@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "कर्पूरगौरं करुणावतारम्",
-    "en": "Karpuragauram Karunavataram"
+    "en": "Karpuragauram Karunavataram",
+    "sa": "कर्पूरगौरं करुणावतारम्",
+    "pa": "ਕਰਪੂਰਗੌਰੰ ਕਰੁਣਾਵਤਾਰਮ੍",
+    "gu": "કર્પૂરગૌરં કરુણાવતારમ્",
+    "mr": "कर्पूरगौरं करुणावतारम्",
+    "bn": "কর্পূরগৌরং করুণাবতারম্",
+    "as": "কৰ্পূৰগৌৰং কৰুণাৱতাৰম্",
+    "ta": "கர்ப்பூரகௌரம் கருணாவதாரம்",
+    "te": "కర్పూరగౌరం కరుణావతారమ్",
+    "kn": "ಕರ್ಪೂರಗೌರಂ ಕರುಣಾವತಾರಮ್",
+    "ml": "കർപ്പൂരഗൗരം കരുണാവതാരം",
+    "or": "କର୍ପୂରଗୌରଂ କରୁଣାବତାରମ୍",
+    "ne": "कर्पूरगौरं करुणावतारम्",
+    "fr": "Karpuragauram Karunavataram",
+    "de": "Karpuragauram Karunavataram",
+    "es": "Karpuragauram Karunavataram",
+    "pt": "Karpuragauram Karunavataram",
+    "id": "Karpuragauram Karunavataram",
+    "th": "กรรปูรเคารัม กรุณาวตารัม"
   },
   "mantras": [
     {
       "id": "shiva_karpuragauram",
       "title": {
         "hi": "कर्पूरगौरं करुणावतारम्",
-        "en": "Karpuragauram Karunavataram"
+        "en": "Karpuragauram Karunavataram",
+        "sa": "कर्पूरगौरं करुणावतारम्",
+        "pa": "ਕਰਪੂਰਗੌਰੰ ਕਰੁਣਾਵਤਾਰਮ੍",
+        "gu": "કર્પૂરગૌરં કરુણાવતારમ્",
+        "mr": "कर्पूरगौरं करुणावतारम्",
+        "bn": "কর্পূরগৌরং করুণাবতারম্",
+        "as": "কৰ্পূৰগৌৰং কৰুণাৱতাৰম্",
+        "ta": "கர்ப்பூரகௌரம் கருணாவதாரம்",
+        "te": "కర్పూరగౌరం కరుణావతారమ్",
+        "kn": "ಕರ್ಪೂರಗೌರಂ ಕರುಣಾವತಾರಮ್",
+        "ml": "കർപ്പൂരഗൗരം കരുണാവതാരം",
+        "or": "କର୍ପୂରଗୌରଂ କରୁଣାବତାରମ୍",
+        "ne": "कर्पूरगौरं करुणावतारम्",
+        "fr": "Karpuragauram Karunavataram",
+        "de": "Karpuragauram Karunavataram",
+        "es": "Karpuragauram Karunavataram",
+        "pt": "Karpuragauram Karunavataram",
+        "id": "Karpuragauram Karunavataram",
+        "th": "กรรปูรเคารัม กรุณาวตารัม"
       },
       "mantra": {
         "hi": "कर्पूरगौरं करुणावतारं संसारसारं भुजगेन्द्रहारम्।\nसदा वसन्तं हृदयारविन्दे भवं भवानीसहितं नमामि॥",
-        "en": "Karpura-gauram Karuna-avataram Samsara-saram Bhujagendra-haram |\nSada vasantam Hridaya-aravinde Bhavam Bhavani-sahitam Namami ||"
+        "en": "Karpura-gauram Karuna-avataram Samsara-saram Bhujagendra-haram |\nSada vasantam Hridaya-aravinde Bhavam Bhavani-sahitam Namami ||",
+        "sa": "कर्पूरगौरं करुणावतारं संसारसारं भुजगेन्द्रहारम्।\nसदा वसन्तं हृदयारविन्दे भवं भवानीसहितं नमामि॥",
+        "pa": "ਕਰ੍ਪੂਰਗੌਰਂ ਕਰੁਣਾਵਤਾਰਂ ਸਂਸਾਰਸਾਰਂ ਭੁਜਗੇਨ੍ਦ੍ਰਹਾਰਮ੍।\nਸਦਾ ਵਸਨ੍ਤਂ ਹ੍ਰਿਦਯਾਰਵਿਨ੍ਦੇ ਭਵਂ ਭਵਾਨੀਸਹਿਤਂ ਨਮਾਮਿ॥",
+        "gu": "કર્પૂરગૌરં કરુણાવતારં સંસારસારં ભુજગેન્દ્રહારમ્।\nસદા વસન્તં હૃદયારવિન્દે ભવં ભવાનીસહિતં નમામિ॥",
+        "mr": "कर्पूरगौरं करुणावतारं संसारसारं भुजगेन्द्रहारम्।\nसदा वसन्तं हृदयारविन्दे भवं भवानीसहितं नमामि॥",
+        "bn": "কর্পূরগৌরং করুণাবতারং সংসারসারং ভুজগেন্দ্রহারম্।\nসদা বসন্তং হৃদযারবিন্দে ভবং ভবানীসহিতং নমামি॥",
+        "as": "কৰ্পূৰগৌৰং কৰুণাৱতাৰং সংসাৰসাৰং ভুজগেন্দ্ৰহাৰম্।\nসদা ৱসন্তং হৃদযাৰৱিন্দে ভৱং ভৱানীসহিতং নমামি॥",
+        "ta": "கர்பூரகௌரம் கருணாவதாரம் ஸம்ஸாரஸாரம் புஜகேந்த்ரஹாரம்.\nஸதா வஸந்தம் ஹ்ரிதயாரவிந்தே பவம் பவாநீஸஹிதம் நமாமி..",
+        "te": "కర్పూరగౌరం కరుణావతారం సంసారసారం భుజగేన్ద్రహారమ్।\nసదా వసన్తం హృదయారవిన్దే భవం భవానీసహితం నమామి॥",
+        "kn": "ಕರ್ಪೂರಗೌರಂ ಕರುಣಾವತಾರಂ ಸಂಸಾರಸಾರಂ ಭುಜಗೇನ್ದ್ರಹಾರಮ್।\nಸದಾ ವಸನ್ತಂ ಹೃದಯಾರವಿನ್ದೇ ಭವಂ ಭವಾನೀಸಹಿತಂ ನಮಾಮಿ॥",
+        "ml": "കര്പൂരഗൌരം കരുണാവതാരം സംസാരസാരം ഭുജഗേന്ദ്രഹാരമ്।\nസദാ വസന്തം ഹൃദയാരവിന്ദേ ഭവം ഭവാനീസഹിതം നമാമി॥",
+        "or": "କର୍ପୂରଗୌରଂ କରୁଣାବତାରଂ ସଂସାରସାରଂ ଭୁଜଗେନ୍ଦ୍ରହାରମ୍।\nସଦା ବସନ୍ତଂ ହୃଦଯାରବିନ୍ଦେ ଭବଂ ଭବାନୀସହିତଂ ନମାମି॥",
+        "ne": "कर्पूरगौरं करुणावतारं संसारसारं भुजगेन्द्रहारम्।\nसदा वसन्तं हृदयारविन्दे भवं भवानीसहितं नमामि॥",
+        "fr": "Karpura-gauram Karuna-avataram Samsara-saram Bhujagendra-haram |\nSada vasantam Hridaya-aravinde Bhavam Bhavani-sahitam Namami ||",
+        "de": "Karpura-gauram Karuna-avataram Samsara-saram Bhujagendra-haram |\nSada vasantam Hridaya-aravinde Bhavam Bhavani-sahitam Namami ||",
+        "es": "Karpura-gauram Karuna-avataram Samsara-saram Bhujagendra-haram |\nSada vasantam Hridaya-aravinde Bhavam Bhavani-sahitam Namami ||",
+        "pt": "Karpura-gauram Karuna-avataram Samsara-saram Bhujagendra-haram |\nSada vasantam Hridaya-aravinde Bhavam Bhavani-sahitam Namami ||",
+        "id": "Karpura-gauram Karuna-avataram Samsara-saram Bhujagendra-haram |\nSada vasantam Hridaya-aravinde Bhavam Bhavani-sahitam Namami ||",
+        "th": "Karpura-gauram Karuna-avataram Samsara-saram Bhujagendra-haram |\nSada vasantam Hridaya-aravinde Bhavam Bhavani-sahitam Namami ||"
       },
       "description": {
         "hi": "जो कर्पूर के समान गौर वर्ण वाले हैं, करुणा के अवतार हैं, जो संसार के सार हैं, और भुजंगों (सांपों) का हार धारण करते हैं। जो सदैव मेरे हृदय रूपी कमल में निवास करते हैं, उन भगवान शिव को माता भवानी सहित मैं प्रणाम करता हूँ।",
-        "en": "I bow to that Lord Shiva, who is as white as camphor, who is the incarnation of compassion, who is the essence of this world, who wears a garland of serpents. Who always resides in the lotus of my heart, I bow to that Lord Shiva along with Goddess Bhavani."
+        "en": "I bow to that Lord Shiva, who is as white as camphor, who is the incarnation of compassion, who is the essence of this world, who wears a garland of serpents. Who always resides in the lotus of my heart, I bow to that Lord Shiva along with Goddess Bhavani.",
+        "sa": "यः कर्पूरसमानगौरवर्णः करुणावतारः संसारसारः भुजगेन्द्रहारश्च अस्ति, यः सदा हृदयारविन्दे निवसति, तं भवान्या सहितं भवं नमामि।",
+        "pa": "ਜੋ ਕਪੂਰ ਵਾਂਗ ਗੋਰੇ ਰੰਗ ਵਾਲੇ, ਕਰੁਣਾ ਦੇ ਅਵਤਾਰ, ਸੰਸਾਰ ਦੇ ਸਾਰ ਅਤੇ ਸੱਪਾਂ ਦੇ ਰਾਜੇ ਦਾ ਹਾਰ ਧਾਰਨ ਕਰਨ ਵਾਲੇ ਹਨ। ਜੋ ਸਦਾ ਹਿਰਦੇ ਰੂਪੀ ਕਮਲ ਵਿੱਚ ਨਿਵਾਸ ਕਰਦੇ ਹਨ, ਉਨ੍ਹਾਂ ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਮਾਤਾ ਭਵਾਨੀ ਸਮੇਤ ਮੈਂ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "જે કપૂર સમાન ગૌર વર્ણના છે, કરુણાના અવતાર છે, સંસારના સાર છે અને સર્પોની માળા ધારણ કરે છે; જેઓ સદૈવ હૃદય રૂપી કમળમાં નિવાસ કરે છે, તે ભગવાન શિવને માતા ભવાની સહિત હું પ્રણામ કરું છું.",
+        "mr": "जे कापराप्रमाणे गौरवर्णीय आहेत, करुणेचे अवतार आहेत, या संसाराचे सार आहेत आणि सर्पांचा हार धारण करतात; जे सदैव हृदयरूपी कमळात निवास करतात, त्या भगवान शिवाला माता भवानीसह मी वंदन करतो.",
+        "bn": "যিনি কর্পূরের ন্যায় গৌরবর্ণ, করুণার অবতার, সংসারের সার এবং ভুজঙ্গরাজের হার ধারণ করেন; যিনি সর্বদা হৃদয়পদ্মে বাস করেন, সেই ভগবান শিবকে মাতা ভবানীসহ আমি প্রণাম করি।",
+        "as": "যি কৰ্পূৰৰ দৰে গৌৰবৰ্ণ, কৰুণাৰ অৱতাৰ, সংসাৰৰ সাৰ আৰু সৰ্পৰাজৰ মালা ধাৰণ কৰে; যি সদায় হৃদয়কমলত বাস কৰে, সেই ভগৱান শিৱক মাতা ভৱানীসহ মই প্ৰণাম কৰোঁ।",
+        "ta": "கற்பூரம் போன்று வெண்மை நிறத்தவரும், கருணையின் வடிவானவரும், உலகின் சாரமானவரும், நாகங்களை மாலையாக அணிந்தவருமாகிய, எப்போதும் இதயத் தாமரையில் வசிக்கும் சிவபெருமானை அன்னை பவானியுடன் சேர்த்து வணங்குகிறேன்.",
+        "te": "కర్పూరం వలె తెల్లని వర్ణం కలవాడు, కరుణావతారుడు, సంసార సారభూతుడు, సర్పరాజ హారాన్ని ధరించినవాడు మరియు ఎల్లప్పుడూ హృదయ కమలంలో నివసించేవాడైన భవానీ సహిత శివునికి నమస్కరిస్తున్నాను.",
+        "kn": "ಕರ್ಪೂರದಂತೆ ಶ್ವೇತವರ್ಣದವರೂ, ಕರುಣೆಯ ಅವತಾರವೂ, ಸಂಸಾರದ ಸಾರವೂ, ಸರ್ಪಗಳ ಹಾರವನ್ನು ಧರಿಸಿದವರೂ ಮತ್ತು ಸದಾ ಹೃದಯ ಕಮಲದಲ್ಲಿ ನೆಲೆಸಿರುವವರೂ ಆದ ಭವಾನಿ ಸಹಿತ ಶಿವನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "കർപ്പൂരം പോലെ വെളുത്ത നിറമുള്ളവനും കരുണയുടെ അവതാരവും സംസാരത്തിന്റെ സാരവും സർപ്പഹാരം ധരിച്ചവനും എല്ലായ്‌പ്പോഴും ഹൃദയകമലത്തിൽ വസിക്കുന്നവനുമായ ഭഗവാൻ ശിവനെ ഭവാനിദേവിയോടൊപ്പം ഞാൻ വന്ദിക്കുന്നു.",
+        "or": "ଯିଏ କର୍ପୂର ପରି ଗୌରବର୍ଣ୍ଣ, କରୁଣାର ଅବତାର, ସଂସାରର ସାର ଏବଂ ସର୍ପହାର ଧାରଣ କରିଛନ୍ତି; ଯିଏ ସର୍ବଦା ହୃଦୟକମଳରେ ନିବାସ କରନ୍ତି, ସେହି ଭଗବାନ ଶିବଙ୍କୁ ମାତା ଭବାନୀଙ୍କ ସହିତ ମୁଁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "जो कर्पूरसमान गौर वर्णका, करुणाका अवतार, संसारका सार र नागहरूको माला धारण गर्ने हुनुहुन्छ; जो सधैँ हृदयको कमलमा निवास गर्नुहुन्छ, ती भगवान् शिवलाई माता भवानीसहित म प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Shiva accompagné de la Déesse Bhavani, lui qui est blanc comme le camphre, incarnation de la compassion, essence de l'univers, paré d'une guirlande de serpents et qui demeure toujours dans le lotus du cœur.",
+        "de": "Ich verneige mich vor dem Herrn Shiva samt Göttin Bhavani – ihm, der reinweiß wie Kampfer ist, die Verkörperung des Mitgefühls, die Essenz der Welt, geschmückt mit einer Schlangengirlande und stets im Lotus des Herzens wohnend.",
+        "es": "Me inclino ante el Señor Shiva junto con la Diosa Bhavani, quien es blanco como el alcanfor, la encarnación de la compasión, la esencia del mundo, adornado con una guirnalda de serpientes y que siempre mora en el loto del corazón.",
+        "pt": "Curvo-me diante do Senhor Shiva acompanhado da Deusa Bhavani, aquele que é branco como a cânfora, a encarnação da compaixão, a essência do mundo, adornado com uma guirlanda de serpentes e que sempre habita no lótus do coração.",
+        "id": "Aku bersujud kepada Dewa Siwa bersama Dewi Bhawani, Dia yang putih bersih bagaikan kapur barus, perwujudan kasih sayang, inti sari alam semesta, berkalung ular, dan senantiasa bersemayam di dalam teratai hati.",
+        "th": "ข้าพเจ้าขอน้อมสักการะแด่พระศิวะพร้อมด้วยพระแม่ภวานี พระผู้มีพระฉวีขาวผ่องดุจการบูร ทรงเป็นอวตารแห่งพระกรุณา ทรงเป็นแก่นสารแห่งโลก ทรงคล้องมาลัยแห่งพญานาค และทรงสถิตอยู่ ณ ดอกบัวแห่งดวงใจเสมอ"
       },
       "meaning": {
         "hi": "जो कर्पूर के समान गौर वर्ण वाले हैं, जो करुणा के साक्षात् अवतार हैं, जो इस संसार के सार हैं और जो सर्पों के राजा (शेषनाग) की माला धारण करते हैं। जो मेरे हृदय रूपी कमल में सदैव निवास करते हैं, उन भगवान शिव और माता भवानी को मैं प्रणाम करता हूँ।",
-        "en": "The one who is as pure and white as camphor, the incarnation of compassion, the essence of the world, who wears the king of serpents as a garland. He who always resides in the lotus of the heart, I bow to that Lord Shiva accompanied by Goddess Bhavani."
+        "en": "The one who is as pure and white as camphor, the incarnation of compassion, the essence of the world, who wears the king of serpents as a garland. He who always resides in the lotus of the heart, I bow to that Lord Shiva accompanied by Goddess Bhavani.",
+        "sa": "यः कर्पूरवद् गौरवर्णः करुणायाः साक्षादवतारः विश्वसारः भुजगेन्द्रहारधारी च, यश्च हृदयकमले सदा वसति, तं भवान्या सहितं शिवं नमामि।",
+        "pa": "ਜੋ ਕਪੂਰ ਵਾਂਗ ਸ਼ੁੱਧ ਅਤੇ ਗੋਰੇ ਰੰਗ ਵਾਲੇ ਹਨ, ਕਰੁਣਾ ਦੇ ਸਾਖਸ਼ਾਤ ਅਵਤਾਰ ਹਨ, ਇਸ ਸੰਸਾਰ ਦੇ ਸਾਰ ਹਨ ਅਤੇ ਸੱਪਾਂ ਦੇ ਰਾਜੇ ਦੀ ਮਾਲਾ ਧਾਰਨ ਕਰਦੇ ਹਨ। ਜੋ ਹਿਰਦੇ ਦੇ ਕਮਲ ਵਿੱਚ ਸਦਾ ਨਿਵਾਸ ਕਰਦੇ ਹਨ, ਉਨ੍ਹਾਂ ਭਗਵਾਨ ਸ਼ਿਵ ਅਤੇ ਮਾਤਾ ਭਵਾਨੀ ਨੂੰ ਮੈਂ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "જે કપૂર સમાન શુદ્ધ અને ગૌર વર્ણના છે, કરુણાના સાક્ષાત્ અવતાર છે, આ સંસારના સાર છે અને સર્પોના રાજાની માળા ધારણ કરે છે. જેઓ હૃદય રૂપી કમળમાં સદૈવ નિવાસ કરે છે, તે ભગવાન શિવ અને માતા ભવાનીને હું પ્રણામ કરું છું.",
+        "mr": "जे कापरासारखे शुद्ध आणि गौरवर्णीय आहेत, करुणेचे साक्षात् अवतार आहेत, जगाचे सार आहेत आणि नागराजाची माला धारण करतात. जे हृदयरूपी कमळात सदैव वास करतात, त्या भगवान शिव आणि माता भवानी यांना मी वंदन करतो.",
+        "bn": "যিনি কর্পূরের মতো শুভ্র ও পবিত্র, করুণার সাক্ষাৎ অবতার, জগতের সার এবং নাগরাজের মালা ধারণ করেন। যিনি সর্বদা হৃদয়পদ্মে বিরাজমান, মাতা ভবানীসহ সেই ভগবান শিবকে আমি প্রণাম করি।",
+        "as": "যি কৰ্পূৰৰ দৰে শুদ্ধ আৰু গৌৰবৰ্ণ, কৰুণাৰ সাক্ষাৎ অৱতাৰ, জগতৰ সাৰ আৰু নাগৰাজৰ মালা ধাৰণ কৰে। যি সদায় হৃদয়ৰ পদুমত বাস কৰে, মাতা ভৱানীসহ সেই ভগৱান শিৱক মই প্ৰণাম কৰোঁ।",
+        "ta": "கற்பூரம் போல் தூய வெண்மை நிறத்தவர், கருணையின் அவதாரம், உலகின் சாரம், நாகராஜனை மாலையாக அணிந்தவர். எப்போதும் இதயத் தாமரையில் வீற்றிருக்கும் அத்தகைய சிவபெருமானையும் அன்னை பவானியையும் வணங்குகிறேன்.",
+        "te": "కర్పూరం వలె స్వచ్ఛమైన తెలుపు రంగు కలవాడు, కరుణావతారుడు, జగత్తుకు సారభూతుడు, నాగరాజును హారంగా ధరించినవాడు మరియు హృదయ కమలంలో నిత్యం నివసించేవాడైన భవానీ సహిత శివునికి నమస్కరిస్తున్నాను.",
+        "kn": "ಕರ್ಪೂರದಂತೆ ಪರಿಶುದ್ಧ ಶ್ವೇತವರ್ಣದವರು, ಕರುಣೆಯ ಅವತಾರ, ಜಗತ್ತಿನ ಸಾರ, ನಾಗರಾಜನನ್ನು ಹಾರವಾಗಿ ಧರಿಸಿದವರು ಹಾಗೂ ಸದಾ ಹೃದಯ ಕಮಲದಲ್ಲಿ ನೆಲೆಸಿರುವ ಭವಾನಿ ಸಹಿತ ಶಿವನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "കർപ്പൂരം പോലെ പരിശുദ്ധനും വെളുത്തവനും കരുണയുടെ അവതാരവും ലോകത്തിന്റെ സാരവും സർപ്പരാജനെ ഹാരമായി അണിഞ്ഞവനും എപ്പോഴും ഹൃദയകമലത്തിൽ വസിക്കുന്നവനുമായ ഭവാനിസമേതനായ ശിവനെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ଯିଏ କର୍ପୂର ପରି ଶୁଦ୍ଧ ଓ ଗୌରବର୍ଣ୍ଣ, କରୁଣାର ସାକ୍ଷାତ୍ ଅବତାର, ଜଗତର ସାର ଏବଂ ସର୍ପରାଜଙ୍କ ମାଳା ଧାରଣ କରିଛନ୍ତି। ଯିଏ ସର୍ବଦା ହୃଦୟକମଳରେ ନିବାସ କରନ୍ତି, ମାତା ଭବାନୀଙ୍କ ସହିତ ସେହି ଭଗବାନ ଶିବଙ୍କୁ ମୁଁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "जो कर्पूरझैँ शुद्ध र गौर वर्णका हुनुहुन्छ, करुणाका साक्षात् अवतार हुनुहुन्छ, संसारका सार हुनुहुन्छ र नागराजको माला धारण गर्नुहुन्छ। जो सधैँ हृदयको कमलमा निवास गर्नुहुन्छ, ती भगवान् शिव र माता भवानीलाई म प्रणाम गर्दछु।",
+        "fr": "Celui qui est pur et blanc comme le camphre, l'incarnation de la compassion, l'essence du monde, qui porte le roi des serpents en guirlande et réside toujours dans le lotus du cœur : je m'incline devant ce Seigneur Shiva accompagné de la Déesse Bhavani.",
+        "de": "Er, der so rein und weiß wie Kampfer ist, die Verkörperung des Mitgefühls, die Essenz der Welt, der den König der Schlangen als Girlande trägt und stets im Lotus des Herzens wohnt – vor diesem Herrn Shiva, begleitet von Göttin Bhavani, verneige ich mich.",
+        "es": "Aquel que es puro y blanco como el alcanfor, la encarnación de la compasión, la esencia del mundo, quien lleva al rey de las serpientes como guirnalda y siempre mora en el loto del corazón: me inclino ante ese Señor Shiva acompañado por la Diosa Bhavani.",
+        "pt": "Aquele que é puro e branco como a cânfora, a encarnação da compaixão, a essência do mundo, que usa o rei das serpentes como guirlanda e sempre habita no lótus do coração: curvo-me diante desse Senhor Shiva acompanhado da Deusa Bhavani.",
+        "id": "Dia yang suci dan putih bagaikan kapur barus, perwujudan kasih sayang, inti sari dunia, yang mengenakan raja ular sebagai kalung bunga, dan senantiasa bersemayam di dalam teratai hati: aku bersujud kepada Dewa Siwa tersebut bersama Dewi Bhawani.",
+        "th": "พระผู้ทรงบริสุทธิ์และขาวผ่องดุจการบูร ทรงเป็นอวตารแห่งความเมตตากรุณา ทรงเป็นแก่นสารแห่งโลก ทรงสวมพญานาคเป็นมาลัย และทรงประทับอยู่ในดอกบัวแห่งดวงใจเสมอ ข้าพเจ้าขอน้อมสักการะพระศิวะพระองค์นั้นพร้อมด้วยพระแม่ภวานี"
       },
       "keywords": {
         "hi": [
@@ -43,6 +133,133 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "कर्पूरगौरं करुणावतारम्",
+          "शिवस्तुतिः",
+          "कर्पूरगौरम्",
+          "महादेवः",
+          "भवानीशङ्करौ",
+          "शिवमन्त्रः"
+        ],
+        "pa": [
+          "ਕਰਪੂਰਗੌਰੰ ਕਰੁਣਾਵਤਾਰਮ੍",
+          "ਸ਼ਿਵ ਆਰਤੀ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ",
+          "ਭਵਾਨੀ ਸ਼ੰਕਰ",
+          "ਸ਼ਿਵ ਮੰਤਰ"
+        ],
+        "gu": [
+          "કર્પૂરગૌરં કરુણાવતારમ્",
+          "શિવ સ્તુતિ",
+          "મહાદેવ",
+          "ભવાની શંકર",
+          "શિવ મંત્ર"
+        ],
+        "mr": [
+          "कर्पूरगौरं करुणावतारम्",
+          "शिव स्तुती",
+          "महादेव",
+          "भवानी शंकर",
+          "शिव मंत्र"
+        ],
+        "bn": [
+          "কর্পূরগৌরং করুণাবতারম্",
+          "শিব স্তুতি",
+          "মহাদেব",
+          "ভবানী শংকর",
+          "শিব মন্ত্র"
+        ],
+        "as": [
+          "কৰ্পূৰগৌৰং কৰুণাৱতাৰম্",
+          "শিৱ স্তুতি",
+          "মহাদেৱ",
+          "ভৱানী শংকৰ",
+          "শিৱ মন্ত্ৰ"
+        ],
+        "ta": [
+          "கர்ப்பூரகௌரம் கருணாவதாரம்",
+          "சிவ துதி",
+          "மகாதேவன்",
+          "பவானி சங்கர்",
+          "சிவ மந்திரம்"
+        ],
+        "te": [
+          "కర్పూరగౌరం కరుణావతారమ్",
+          "శివ స్తుతి",
+          "మహాదేవ",
+          "భవానీ శంకర",
+          "శివ మంత్రం"
+        ],
+        "kn": [
+          "ಕರ್ಪೂರಗೌರಂ ಕರುಣಾವತಾರಮ್",
+          "ಶಿವ ಸ್ತುತಿ",
+          "ಮಹಾದೇವ",
+          "ಭವಾನಿ ಶಂಕರ",
+          "ಶಿವ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "കർപ്പൂരഗൗരം കരുണാവതാരം",
+          "ശിവ സ്തുതി",
+          "മഹാദേവൻ",
+          "ഭവാനി ശങ്കർ",
+          "ശിവ മന്ത്രം"
+        ],
+        "or": [
+          "କର୍ପୂରଗୌରଂ କରୁଣାବତାରମ୍",
+          "ଶିବ ସ୍ତୁତି",
+          "ମହାଦେବ",
+          "ଭବାନୀ ଶଙ୍କର",
+          "ଶିବ ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "कर्पूरगौरं करुणावतारम्",
+          "शिव स्तुति",
+          "महादेव",
+          "भवानी शङ्कर",
+          "शिव मन्त्र"
+        ],
+        "fr": [
+          "karpuragauram karunavataram",
+          "hymne shiva",
+          "mahadev",
+          "bhavani shankara",
+          "mantra shiva"
+        ],
+        "de": [
+          "karpuragauram karunavataram",
+          "shiva hymne",
+          "mahadev",
+          "bhavani shankara",
+          "shiva mantra"
+        ],
+        "es": [
+          "karpuragauram karunavataram",
+          "himno shiva",
+          "mahadev",
+          "bhavani shankara",
+          "mantra shiva"
+        ],
+        "pt": [
+          "karpuragauram karunavataram",
+          "hino shiva",
+          "mahadev",
+          "bhavani shankara",
+          "mantra shiva"
+        ],
+        "id": [
+          "karpuragauram karunavataram",
+          "pujaan siwa",
+          "mahadewa",
+          "bhawani sangkara",
+          "mantra siwa"
+        ],
+        "th": [
+          "กรรปูรเคารัม กรุณาวตารัม",
+          "บทสรรเสริญพระศิวะ",
+          "มหาเทพ",
+          "พระแม่ภวานี",
+          "มนต์พระศิวะ"
         ]
       },
       "audio": "shiva_karpuragauram.mp3"

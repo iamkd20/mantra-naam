@@ -3,38 +3,119 @@
   "id": "datta_gayatri",
   "category": "dattatreya",
   "title": {
+    "en": "Datta Gayatri",
     "hi": "दत्त गायत्री",
-    "en": "Datta Gayatri"
+    "sa": "दत्तगायत्री",
+    "pa": "ਦੱਤ ਗਾਇਤ੍ਰੀ",
+    "gu": "દત્ત ગાયત્રી",
+    "mr": "दत्त गायत्री",
+    "bn": "দত্ত গায়ত্রী",
+    "as": "দত্ত গায়ত্ৰী",
+    "ta": "தத்த காயத்ரி",
+    "te": "దత్త గాయత్రి",
+    "kn": "ದತ್ತ ಗಾಯತ್ರಿ",
+    "ml": "ദത്ത ഗായത്രി",
+    "or": "ଦତ୍ତ ଗାୟତ୍ରୀ",
+    "ne": "दत्त गायत्री",
+    "fr": "Gayatri de Datta",
+    "de": "Datta-Gayatri",
+    "es": "Gayatri de Datta",
+    "pt": "Gayatri de Datta",
+    "id": "Gayatri Datta",
+    "th": "คายตรีพระทัตตะ"
   },
   "mantras": [
     {
       "id": "datta_gayatri",
       "title": {
+        "en": "Datta Gayatri",
         "hi": "दत्त गायत्री",
-        "en": "Datta Gayatri"
+        "sa": "दत्तगायत्री",
+        "pa": "ਦੱਤ ਗਾਇਤ੍ਰੀ",
+        "gu": "દત્ત ગાયત્રી",
+        "mr": "दत्त गायत्री",
+        "bn": "দত্ত গায়ত্রী",
+        "as": "দত্ত গায়ত্ৰী",
+        "ta": "தத்த காயத்ரி",
+        "te": "దత్త గాయత్రి",
+        "kn": "ದತ್ತ ಗಾಯತ್ರಿ",
+        "ml": "ദത്ത ഗായത്രി",
+        "or": "ଦତ୍ତ ଗାୟତ୍ରୀ",
+        "ne": "दत्त गायत्री",
+        "fr": "Gayatri de Datta",
+        "de": "Datta-Gayatri",
+        "es": "Gayatri de Datta",
+        "pt": "Gayatri de Datta",
+        "id": "Gayatri Datta",
+        "th": "คายตรีพระทัตตะ"
       },
       "mantra": {
         "hi": "ॐ दत्तात्रेयाय विद्महे अवधूताय धीमहि। तन्नो दत्तः प्रचोदयात्॥",
-        "en": "Om Dattātreyāya Vidmahe Avadhūtāya Dhīmahi Tanno Dattaḥ Pracodayāt"
+        "en": "Om Dattātreyāya Vidmahe Avadhūtāya Dhīmahi Tanno Dattaḥ Pracodayāt",
+        "sa": "ॐ दत्तात्रेयाय विद्महे अवधूताय धीमहि। तन्नो दत्तः प्रचोदयात्॥",
+        "pa": "ॐ ਦਤ੍ਤਾਤ੍ਰੇਯਾਯ ਵਿਦ੍ਮਹੇ ਅਵਧੂਤਾਯ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਦਤ੍ਤਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ દત્તાત્રેયાય વિદ્મહે અવધૂતાય ધીમહિ। તન્નો દત્તઃ પ્રચોદયાત્॥",
+        "mr": "ॐ दत्तात्रेयाय विद्महे अवधूताय धीमहि। तन्नो दत्तः प्रचोदयात्॥",
+        "bn": "ॐ দত্তাত্রেযায বিদ্মহে অবধূতায ধীমহি। তন্নো দত্তঃ প্রচোদযাত্॥",
+        "as": "ॐ দত্তাত্ৰেযায ৱিদ্মহে অৱধূতায ধীমহি। তন্নো দত্তঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் தத்தாத்ரேயாய வித்மஹே அவதூதாய தீமஹி. தந்நோ தத்தஃ ப்ரசோதயாத்..",
+        "te": "ఓం దత్తాత్రేయాయ విద్మహే అవధూతాయ ధీమహి। తన్నో దత్తః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ದತ್ತಾತ್ರೇಯಾಯ ವಿದ್ಮಹೇ ಅವಧೂತಾಯ ಧೀಮಹಿ। ತನ್ನೋ ದತ್ತಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം ദത്താത്രേയായ വിദ്മഹേ അവധൂതായ ധീമഹി। തന്നോ ദത്തഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ ଦତ୍ତାତ୍ରେଯାଯ ବିଦ୍ମହେ ଅବଧୂତାଯ ଧୀମହି। ତନ୍ନୋ ଦତ୍ତଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ दत्तात्रेयाय विद्महे अवधूताय धीमहि। तन्नो दत्तः प्रचोदयात्॥",
+        "fr": "Om Dattātreyāya Vidmahe Avadhūtāya Dhīmahi Tanno Dattaḥ Pracodayāt",
+        "de": "Om Dattātreyāya Vidmahe Avadhūtāya Dhīmahi Tanno Dattaḥ Pracodayāt",
+        "es": "Om Dattātreyāya Vidmahe Avadhūtāya Dhīmahi Tanno Dattaḥ Pracodayāt",
+        "pt": "Om Dattātreyāya Vidmahe Avadhūtāya Dhīmahi Tanno Dattaḥ Pracodayāt",
+        "id": "Om Dattātreyāya Vidmahe Avadhūtāya Dhīmahi Tanno Dattaḥ Pracodayāt",
+        "th": "Om Dattātreyāya Vidmahe Avadhūtāya Dhīmahi Tanno Dattaḥ Pracodayāt"
       },
       "description": {
+        "en": "A Gayatri mantra invoking Lord Dattatreya for wisdom, renunciation, and divine grace.",
         "hi": "भगवान दत्तात्रेय की कृपा, ज्ञान एवं वैराग्य प्राप्त करने का प्रसिद्ध गायत्री मंत्र।",
-        "en": "A Gayatri mantra invoking Lord Dattatreya for wisdom, renunciation, and divine grace."
+        "sa": "भगवतः दत्तात्रेयस्य कृपां ज्ञानं वैराग्यं च प्राप्तुं प्रसिद्धः गायत्रीमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਦੱਤਾਤ੍ਰੇਯ ਦੀ ਕਿਰਪਾ, ਗਿਆਨ ਅਤੇ ਵੈਰਾਗ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਪ੍ਰਸਿੱਧ ਗਾਇਤ੍ਰੀ ਮੰਤਰ।",
+        "gu": "ભગવાન દત્તાત્રેયની કૃપા, જ્ઞાન અને વૈરાગ્ય પ્રાપ્ત કરવાનો પ્રસિદ્ધ ગાયત્રી મંત્ર.",
+        "mr": "भगवान दत्तात्रेय यांची कृपा, ज्ञान आणि वैराग्य प्राप्त करण्याचा प्रसिद्ध गायत्री मंत्र.",
+        "bn": "ভগবান দত্তাত্রেয়ের কৃপা, জ্ঞান ও বৈরাগ্য লাভের প্রসিদ্ধ গায়ত্রী মন্ত্র।",
+        "as": "ভগৱান দত্তাত্ৰেয়ৰ কৃপা, জ্ঞান আৰু বৈৰাগ্য লাভৰ প্ৰসিদ্ধ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "ஞானம், பற்றின்மை மற்றும் இறையருள் பெற பகவான் தத்தாத்ரேயரைத் துதிக்கும் காயத்ரி மந்திரம்.",
+        "te": "జ్ఞానం, వైరాగ్యం మరియు దైవ కృపను పొందడానికి శ్రీ దత్తాత్రేయ స్వామిని ఆరాధించే ప్రసిద్ధ గాయత్రీ మంత్రం.",
+        "kn": "ಜ್ಞಾನ, ವೈರಾಗ್ಯ ಮತ್ತು ದೈವ ಕೃಪೆಯನ್ನು ಪಡೆಯಲು ಭಗವಾನ್ ದತ್ತಾತ್ರೇಯರನ್ನು ಪ್ರಾರ್ಥಿಸುವ ಪ್ರಸಿದ್ಧ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "ജ്ഞാനം, വൈരാഗ്യം, ദൈവാനുഗ്രഹം എന്നിവയ്ക്കായി ഭഗവാൻ ദത്താത്രേയനെ സ്തുതിക്കുന്ന പ്രശസ്തമായ ഗായത്രീ മന്ത്രം.",
+        "or": "ଭଗବାନ ଦତ୍ତାତ୍ରେୟଙ୍କ କୃପା, ଜ୍ଞାନ ଏବଂ ବୈରାଗ୍ୟ ପ୍ରାପ୍ତ କରିବାର ପ୍ରସିଦ୍ଧ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "भगवान् दत्तात्रेयको कृपा, ज्ञान र वैराग्य प्राप्त गर्ने प्रसिद्ध गायत्री मन्त्र।",
+        "fr": "Un mantra Gayatri invoquant le Seigneur Dattatreya pour la sagesse, le renoncement et la grâce divine.",
+        "de": "Ein Gayatri-Mantra, das Lord Dattatreya um Weisheit, Entsagung und göttliche Gnade anruft.",
+        "es": "Un mantra Gayatri que invoca al Señor Dattatreya para obtener sabiduría, renuncia y gracia divina.",
+        "pt": "Um mantra Gayatri que invoca o Senhor Dattatreya para sabedoria, renúncia e graça divina.",
+        "id": "Mantra Gayatri yang memanggil Dewa Dattatreya untuk kebijaksanaan, ketidakterikatan, dan anugerah ilahi.",
+        "th": "มนตราคายตรีที่อัญเชิญพระทัตตาเตรยะเพื่อขอปัญญา ความปล่อยวาง และพระมหากรุณาธิคุณ"
       },
       "meaning": {
+        "en": "We meditate upon Lord Dattatreya, the Avadhuta. May He enlighten our intellect.",
         "hi": "हम अवधूत भगवान दत्तात्रेय का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon Lord Dattatreya, the Avadhuta. May He enlighten our intellect."
+        "sa": "वयं अवधूतं भगवन्तं दत्तात्रेयं ध्यायामः। सः अस्माकं बुद्धिं प्रेरयतु।",
+        "pa": "ਅਸੀਂ ਅਵਧੂਤ ਭਗਵਾਨ ਦੱਤਾਤ੍ਰੇਯ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਨ।",
+        "gu": "આપણે અવધૂત ભગવાન દત્તાત્રેયનું ધ્યાન ધરીએ છીએ. તેઓ આપણી બુદ્ધિને પ્રબુદ્ધ કરે.",
+        "mr": "आपण अवधूत भगवान दत्तात्रेयांचे ध्यान करतो. ते आपली बुद्धी प्रबुद्ध करोत.",
+        "bn": "আমরা অবধূত ভগবান দত্তাত্রেয়ের ধ্যান করি। তিনি যেন আমাদের বুদ্ধিকে প্রবুদ্ধ করেন।",
+        "as": "আমি অৱধূত ভগৱান দত্তাত্ৰেয়ৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক প্ৰবুদ্ধ কৰক।",
+        "ta": "அவதூதரான பகவான் தத்தாத்ரேயரைத் தியானிக்கிறோம். அவர் நம் அறிவை ஒளிரச் செய்வாராக.",
+        "te": "అవధూత అయిన శ్రీ దత్తాత్రేయ స్వామిని ధ్యానిస్తున్నాము. ఆయన మన బుద్ధిని ప్రకాశింపజేయుగాక.",
+        "kn": "ಅವಧೂತರಾದ ಭಗವಾನ್ ದತ್ತಾತ್ರೇಯರನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಅವರು ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಬೆಳಗಿಸಲಿ.",
+        "ml": "അവധൂതനായ ഭഗവാൻ ദത്താത്രേയനെ നാം ധ്യാനിക്കുന്നു. അവിടുന്ന് നമ്മുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ଅବଧୂତ ଭଗବାନ ଦତ୍ତାତ୍ରେୟଙ୍କୁ ଧ୍ୟାନ କରୁ। ସେ ଆମ ବୁଦ୍ଧିକୁ ପ୍ରବୁଦ୍ଧ କରନ୍ତୁ।",
+        "ne": "हामी अवधूत भगवान् दत्तात्रेयको ध्यान गर्दछौँ। उहाँले हाम्रो बुद्धिलाई प्रबुद्ध गरून्।",
+        "fr": "Nous méditons sur le Seigneur Dattatreya, l’Avadhuta. Puisse-t-Il illuminer notre intellect.",
+        "de": "Wir meditieren über Lord Dattatreya, den Avadhuta. Möge Er unseren Geist erleuchten.",
+        "es": "Meditamos en el Señor Dattatreya, el Avadhuta. Que Él ilumine nuestro intelecto.",
+        "pt": "Meditamos no Senhor Dattatreya, o Avadhuta. Que Ele ilumine nosso intelecto.",
+        "id": "Kami bermeditasi pada Dewa Dattatreya, sang Avadhuta. Semoga Dia menerangi budi kami.",
+        "th": "เราทำสมาธิภาวนาถึงพระทัตตาเตรยะ ผู้ทรงเป็นอวธูต ขอพระองค์โปรดประทานความสว่างไสวแก่ปัญญาของเรา"
       },
       "keywords": {
-        "hi": [
-          "दत्त गायत्री",
-          "अवधूत",
-          "दत्तात्रेय",
-          "मंतर",
-          "मन्त्र",
-          "दतात्रेय",
-          "दत्तात्रे"
-        ],
         "en": [
           "datta gayatri",
           "avadhuta",
@@ -44,6 +125,128 @@
           "dattatrey",
           "om dram dattatreyaya",
           "digambara digambara"
+        ],
+        "hi": [
+          "दत्त गायत्री",
+          "अवधूत",
+          "दत्तात्रेय",
+          "मंतर",
+          "मन्त्र",
+          "दतात्रेय",
+          "दत्तात्रे"
+        ],
+        "sa": [
+          "दत्तगायत्री",
+          "अवधूतः",
+          "दत्तात्रेयः",
+          "दत्तः"
+        ],
+        "pa": [
+          "ਦੱਤ ਗਾਇਤ੍ਰੀ",
+          "ਅਵਧੂਤ",
+          "ਦੱਤਾਤ੍ਰੇਯ",
+          "ਦੱਤ"
+        ],
+        "gu": [
+          "દત્ત ગાયત્રી",
+          "અવધૂત",
+          "દત્તાત્રેય",
+          "દત્ત"
+        ],
+        "mr": [
+          "दत्त गायत्री",
+          "अवधूत",
+          "दत्तात्रेय",
+          "दत्त"
+        ],
+        "bn": [
+          "দত্ত গায়ত্রী",
+          "অবধূত",
+          "দত্তাত্রেয়",
+          "দত্ত"
+        ],
+        "as": [
+          "দত্ত গায়ত্ৰী",
+          "অৱধূত",
+          "দত্তাত্ৰেয়",
+          "দত্ত"
+        ],
+        "ta": [
+          "தத்த காயத்ரி",
+          "அவதூதர்",
+          "தத்தாத்ரேயர்",
+          "தத்தர்"
+        ],
+        "te": [
+          "దత్త గాయత్రి",
+          "అవధూత",
+          "దత్తాత్రేయ",
+          "దత్త"
+        ],
+        "kn": [
+          "ದತ್ತ ಗಾಯತ್ರಿ",
+          "ಅವಧೂತ",
+          "ದತ್ತಾತ್ರೇಯ",
+          "ದತ್ತ"
+        ],
+        "ml": [
+          "ദത്ത ഗായത്രി",
+          "അവധൂതൻ",
+          "ദത്താത്രേയൻ",
+          "ദത്തൻ"
+        ],
+        "or": [
+          "ଦତ୍ତ ଗାୟତ୍ରୀ",
+          "ଅବଧୂତ",
+          "ଦତ୍ତାତ୍ରେୟ",
+          "ଦତ୍ତ"
+        ],
+        "ne": [
+          "दत्त गायत्री",
+          "अवधूत",
+          "दत्तात्रेय",
+          "दत्त"
+        ],
+        "fr": [
+          "datta gayatri",
+          "avadhuta",
+          "dattatreya",
+          "datta",
+          "om dram dattatreyaya"
+        ],
+        "de": [
+          "datta gayatri",
+          "avadhuta",
+          "dattatreya",
+          "datta",
+          "om dram dattatreyaya"
+        ],
+        "es": [
+          "datta gayatri",
+          "avadhuta",
+          "dattatreya",
+          "datta",
+          "om dram dattatreyaya"
+        ],
+        "pt": [
+          "datta gayatri",
+          "avadhuta",
+          "dattatreya",
+          "datta",
+          "om dram dattatreyaya"
+        ],
+        "id": [
+          "datta gayatri",
+          "avadhuta",
+          "dattatreya",
+          "datta",
+          "om dram dattatreyaya"
+        ],
+        "th": [
+          "คายตรีพระทัตตะ",
+          "อวธูต",
+          "พระทัตตาเตรยะ",
+          "ทัตตะ"
         ]
       },
       "audio": ""

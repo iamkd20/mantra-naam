@@ -4,26 +4,116 @@
   "category": "mahavir",
   "title": {
     "hi": "णमो अरिहंताणं। णमो सिद्धाणं। णमो आयरियाणं। णमो उवज्झायाणं। णमो लोए सव्वसाहूणं॥",
-    "en": "Namokar Mantra"
+    "en": "Namokar Mantra",
+    "sa": "णमोकारमन्त्रः",
+    "pa": "ਨਮੋਕਾਰ ਮੰਤਰ",
+    "gu": "ણમોકાર મંત્ર",
+    "mr": "णमोकार मंत्र",
+    "bn": "ণমোকার মন্ত্র",
+    "as": "ণমোকাৰ মন্ত্ৰ",
+    "ta": "ணமோகார மந்திரம்",
+    "te": "ణమోకార మంత్రం",
+    "kn": "ಣಮೋಕಾರ ಮಂತ್ರ",
+    "ml": "ണമോകാര മന്ത്രം",
+    "or": "ଣମୋକାର ମନ୍ତ୍ର",
+    "ne": "णमोकार मन्त्र",
+    "fr": "Mantra Namokar",
+    "de": "Namokar-Mantra",
+    "es": "Mantra Namokar",
+    "pt": "Mantra Namokar",
+    "id": "Mantra Namokar",
+    "th": "นะโมการมันตรา (Namokar Mantra)"
   },
   "mantras": [
     {
       "id": "namokar_mantra",
       "title": {
         "hi": "णमो अरिहंताणं। णमो सिद्धाणं। णमो आयरियाणं। णमो उवज्झायाणं। णमो लोए सव्वसाहूणं॥",
-        "en": "Namokar Mantra"
+        "en": "Namokar Mantra",
+        "sa": "णमोकारमन्त्रः",
+        "pa": "ਨਮੋਕਾਰ ਮੰਤਰ",
+        "gu": "ણમોકાર મંત્ર",
+        "mr": "णमोकार मंत्र",
+        "bn": "ণমোকার মন্ত্র",
+        "as": "ণমোকাৰ মন্ত্ৰ",
+        "ta": "ணமோகார மந்திரம்",
+        "te": "ణమోకార మంత్రం",
+        "kn": "ಣಮೋಕಾರ ಮಂತ್ರ",
+        "ml": "ണമോകാര മന്ത്രം",
+        "or": "ଣମୋକାର ମନ୍ତ୍ର",
+        "ne": "णमोकार मन्त्र",
+        "fr": "Mantra Namokar",
+        "de": "Namokar-Mantra",
+        "es": "Mantra Namokar",
+        "pt": "Mantra Namokar",
+        "id": "Mantra Namokar",
+        "th": "นะโมการมันตรา (Namokar Mantra)"
       },
       "mantra": {
         "hi": "णमो अरिहंताणं। णमो सिद्धाणं। णमो आयरियाणं। णमो उवज्झायाणं। णमो लोए सव्वसाहूणं॥",
-        "en": "Namo Arihantanam Namo Siddhanam Namo Ayariyanam Namo Uvajjhayanam Namo Loe Savva Sahunam"
+        "en": "Namo Arihantanam Namo Siddhanam Namo Ayariyanam Namo Uvajjhayanam Namo Loe Savva Sahunam",
+        "sa": "णमो अरिहंताणं। णमो सिद्धाणं। णमो आयरियाणं। णमो उवज्झायाणं। णमो लोए सव्वसाहूणं॥",
+        "pa": "ਣਮੋ ਅਰਿਹਂਤਾਣਂ। ਣਮੋ ਸਿਦ੍ਧਾਣਂ। ਣਮੋ ਆਯਰਿਯਾਣਂ। ਣਮੋ ਉਵਜ੍ਝਾਯਾਣਂ। ਣਮੋ ਲੋਏ ਸਵ੍ਵਸਾਹੂਣਂ॥",
+        "gu": "ણમો અરિહંતાણં। ણમો સિદ્ધાણં। ણમો આયરિયાણં। ણમો ઉવજ્ઝાયાણં। ણમો લોએ સવ્વસાહૂણં॥",
+        "mr": "णमो अरिहंताणं। णमो सिद्धाणं। णमो आयरियाणं। णमो उवज्झायाणं। णमो लोए सव्वसाहूणं॥",
+        "bn": "ণমো অরিহংতাণং। ণমো সিদ্ধাণং। ণমো আযরিযাণং। ণমো উবজ্ঝাযাণং। ণমো লোএ সব্বসাহূণং॥",
+        "as": "ণমো অৰিহংতাণং। ণমো সিদ্ধাণং। ণমো আযৰিযাণং। ণমো উৱজ্ঝাযাণং। ণমো লোএ সৱ্ৱসাহূণং॥",
+        "ta": "ணமோ அரிஹம்தாணம். ணமோ ஸித்தாணம். ணமோ ஆயரியாணம். ணமோ உவஜ்ஜாயாணம். ணமோ லோஏ ஸவ்வஸாஹூணம்..",
+        "te": "ణమో అరిహంతాణం। ణమో సిద్ధాణం। ణమో ఆయరియాణం। ణమో ఉవజ్ఝాయాణం। ణమో లోఏ సవ్వసాహూణం॥",
+        "kn": "ಣಮೋ ಅರಿಹಂತಾಣಂ। ಣಮೋ ಸಿದ್ಧಾಣಂ। ಣಮೋ ಆಯರಿಯಾಣಂ। ಣಮೋ ಉವಜ್ಝಾಯಾಣಂ। ಣಮೋ ಲೋಏ ಸವ್ವಸಾಹೂಣಂ॥",
+        "ml": "ണമോ അരിഹംതാണം। ണമോ സിദ്ധാണം। ണമോ ആയരിയാണം। ണമോ ഉവജ്ഝായാണം। ണമോ ലോഏ സവ്വസാഹൂണം॥",
+        "or": "ଣମୋ ଅରିହଂତାଣଂ। ଣମୋ ସିଦ୍ଧାଣଂ। ଣମୋ ଆଯରିଯାଣଂ। ଣମୋ ଉବଜ୍ଝାଯାଣଂ। ଣମୋ ଲୋଏ ସବ୍ବସାହୂଣଂ॥",
+        "ne": "णमो अरिहंताणं। णमो सिद्धाणं। णमो आयरियाणं। णमो उवज्झायाणं। णमो लोए सव्वसाहूणं॥",
+        "fr": "Namo Arihantanam Namo Siddhanam Namo Ayariyanam Namo Uvajjhayanam Namo Loe Savva Sahunam",
+        "de": "Namo Arihantanam Namo Siddhanam Namo Ayariyanam Namo Uvajjhayanam Namo Loe Savva Sahunam",
+        "es": "Namo Arihantanam Namo Siddhanam Namo Ayariyanam Namo Uvajjhayanam Namo Loe Savva Sahunam",
+        "pt": "Namo Arihantanam Namo Siddhanam Namo Ayariyanam Namo Uvajjhayanam Namo Loe Savva Sahunam",
+        "id": "Namo Arihantanam Namo Siddhanam Namo Ayariyanam Namo Uvajjhayanam Namo Loe Savva Sahunam",
+        "th": "Namo Arihantanam Namo Siddhanam Namo Ayariyanam Namo Uvajjhayanam Namo Loe Savva Sahunam"
       },
       "description": {
         "hi": "जैन परंपरा का मूल और सर्वाधिक प्रतिष्ठित मंत्र।",
-        "en": "The fundamental and most revered mantra in the Jain tradition."
+        "en": "The fundamental and most revered mantra in the Jain tradition.",
+        "sa": "जैनपरम्परायाः मूलः सर्वाधिकप्रतिष्ठितश्च मन्त्रः।",
+        "pa": "ਜੈਨ ਪਰੰਪਰਾ ਦਾ ਮੂਲ ਅਤੇ ਸਭ ਤੋਂ ਵੱਧ ਸਤਿਕਾਰਿਆ ਜਾਣ ਵਾਲਾ ਮੰਤਰ।",
+        "gu": "જૈન પરંપરાનો મૂળ અને સૌથી વધુ પ્રતિષ્ઠિત મંત્ર.",
+        "mr": "जैन परंपरेतील मूळ आणि सर्वाधिक प्रतिष्ठित मंत्र.",
+        "bn": "জৈন ঐতিহ্যের মূল এবং সর্বাধিক শ্রদ্ধেয় মন্ত্র।",
+        "as": "জৈন পৰম্পৰাৰ মূল আৰু সৰ্বাধিক প্ৰতিষ্ঠিত মন্ত্ৰ।",
+        "ta": "சமண மரபின் அடிப்படையானதும் மிகவும் போற்றப்படுவதுமான மந்திரம்.",
+        "te": "జైన సంప్రదాయంలో మూలమైన మరియు అత్యంత గౌరవించబడే మంత్రం.",
+        "kn": "ಜೈನ ಪರಂಪರೆಯ ಮೂಲ ಮತ್ತು ಅತ್ಯಂತ ಪೂಜ್ಯನೀಯವಾದ ಮಂತ್ರ.",
+        "ml": "ജൈന പാരമ്പര്യത്തിലെ അടിസ്ഥാനപരവും ഏറ്റവും ആദരിക്കപ്പെടുന്നതുമായ മന്ത്രം.",
+        "or": "ଜୈନ ପରମ୍ପରାର ମୂଳ ଏବଂ ସର୍ବାଧିକ ପ୍ରତିଷ୍ଠିତ ମନ୍ତ୍ର।",
+        "ne": "जैन परम्पराको मूल र सर्वाधिक प्रतिष्ठित मन्त्र।",
+        "fr": "Le mantra fondamental et le plus vénéré de la tradition jaïne.",
+        "de": "Das grundlegende und am meisten verehrte Mantra der Jain-Tradition.",
+        "es": "El mantra fundamental y más venerado de la tradición jainista.",
+        "pt": "O mantra fundamental e mais reverenciado da tradição jainista.",
+        "id": "Mantra dasar yang paling dimuliakan dalam tradisi Jain.",
+        "th": "มนต์พื้นฐานอันทรงเกียรติและเป็นที่เคารพสูงสุดในศาสนาเชน"
       },
       "meaning": {
         "hi": "मैं भगवान महावीर को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Mahavira."
+        "en": "I bow to Lord Mahavira.",
+        "sa": "अहं भगवन्तं महावीरं प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਮਹਾਵੀਰ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન મહાવીરને પ્રણામ કરું છું.",
+        "mr": "मी भगवान महावीरांना प्रणाम करतो.",
+        "bn": "আমি ভগবান মহাবীরকে প্রণাম করি।",
+        "as": "মই ভগৱান মহাবীৰক প্ৰণাম জনাওঁ।",
+        "ta": "நான் பகவான் மகாவீரரை வணங்குகிறேன்.",
+        "te": "నేను భగవాన్ మహావీరునికి నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಭಗವಾನ್ ಮಹಾವೀರರಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഭഗവാൻ മഹാവീരനെ നമസ്കരിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ମହାବୀରଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् महावीरलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Mahavira.",
+        "de": "Ich verneige mich vor Herrn Mahavira.",
+        "es": "Me inclino ante el Señor Mahavira.",
+        "pt": "Eu me inclino diante do Senhor Mahavira.",
+        "id": "Saya bersujud kepada Dewa Mahavira.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระมหาวีระ"
       },
       "keywords": {
         "hi": [
@@ -37,6 +127,118 @@
           "mahavira",
           "vardhaman",
           "arihant"
+        ],
+        "sa": [
+          "महावीरः",
+          "जैनः",
+          "अरिहन्तः"
+        ],
+        "pa": [
+          "ਮਹਾਵੀਰ",
+          "ਜੈਨ",
+          "ਅਰਿਹੰਤ",
+          "ਨਮੋਕਾਰ"
+        ],
+        "gu": [
+          "મહાવીર",
+          "જૈન",
+          "અરિહંત",
+          "ણમોકાર"
+        ],
+        "mr": [
+          "महावीर",
+          "जैन",
+          "अरिहंत",
+          "णमोकार"
+        ],
+        "bn": [
+          "মহাবীর",
+          "জৈন",
+          "অরিহন্ত",
+          "ণমোকার"
+        ],
+        "as": [
+          "মহাবীৰ",
+          "জৈন",
+          "অৰিহন্ত",
+          "ণমোকাৰ"
+        ],
+        "ta": [
+          "மகாவீரர்",
+          "சமணம்",
+          "அருகர்",
+          "ணமோகார்"
+        ],
+        "te": [
+          "మహావీరుడు",
+          "జైన",
+          "అరిహంతుడు",
+          "ణమోకార్"
+        ],
+        "kn": [
+          "ಮಹಾವೀರ",
+          "ಜೈನ",
+          "ಅರಿಹಂತ",
+          "ಣಮೋಕಾರ"
+        ],
+        "ml": [
+          "മഹാവീരൻ",
+          "ജൈന",
+          "അരിഹന്തൻ",
+          "ണമോകാരം"
+        ],
+        "or": [
+          "ମହାବୀର",
+          "ଜୈନ",
+          "ଅରିହନ୍ତ",
+          "ଣମୋକାର"
+        ],
+        "ne": [
+          "महावीर",
+          "जैन",
+          "अरिहन्त",
+          "णमोकार"
+        ],
+        "fr": [
+          "mahavir",
+          "mahavira",
+          "jaïn",
+          "vardhaman",
+          "arihant"
+        ],
+        "de": [
+          "mahavir",
+          "mahavira",
+          "jain",
+          "vardhaman",
+          "arihant"
+        ],
+        "es": [
+          "mahavir",
+          "mahavira",
+          "jainista",
+          "vardhaman",
+          "arihant"
+        ],
+        "pt": [
+          "mahavir",
+          "mahavira",
+          "jainista",
+          "vardhaman",
+          "arihant"
+        ],
+        "id": [
+          "mahavir",
+          "mahavira",
+          "jain",
+          "vardhaman",
+          "arihant"
+        ],
+        "th": [
+          "พระมหาวีระ",
+          "เชน",
+          "อรหันต์",
+          "นะโมการ"
         ]
       },
       "audio": ""

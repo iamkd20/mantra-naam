@@ -4,26 +4,116 @@
   "category": "shiva_parvati",
   "title": {
     "hi": "पार्वती शिव मंत्र",
-    "en": "Parvati Shiva Mantra"
+    "en": "Parvati Shiva Mantra",
+    "sa": "पार्वतीशिवमन्त्रः",
+    "pa": "ਪਾਰਵਤੀ ਸ਼ਿਵ ਮੰਤਰ",
+    "gu": "પાર્વતી શિવ મંત્ર",
+    "mr": "पार्वती शिव मंत्र",
+    "bn": "পার্বতী শিব মন্ত্র",
+    "as": "পাৰ্বতী শিৱ মন্ত্ৰ",
+    "ta": "பார்வதி சிவ மந்திரம்",
+    "te": "పార్వతీ శివ మంత్రం",
+    "kn": "ಪಾರ್ವತಿ ಶಿವ ಮಂತ್ರ",
+    "ml": "പാർവ്വതി ശിവ മന്ത്രം",
+    "or": "ପାର୍ବତୀ ଶିବ ମନ୍ତ୍ର",
+    "ne": "पार्वती शिव मन्त्र",
+    "fr": "Mantra Parvati Shiva",
+    "de": "Parvati Shiva Mantra",
+    "es": "Mantra Parvati Shiva",
+    "pt": "Mantra Parvati Shiva",
+    "id": "Mantra Parvati Siwa",
+    "th": "ปารวตี ศิวะ มันตรา"
   },
   "mantras": [
     {
       "id": "parvati_shiva_namah",
       "title": {
         "hi": "पार्वती शिव मंत्र",
-        "en": "Parvati Shiva Mantra"
+        "en": "Parvati Shiva Mantra",
+        "sa": "पार्वतीशिवमन्त्रः",
+        "pa": "ਪਾਰਵਤੀ ਸ਼ਿਵ ਮੰਤਰ",
+        "gu": "પાર્વતી શિવ મંત્ર",
+        "mr": "पार्वती शिव मंत्र",
+        "bn": "পার্বতী শিব মন্ত্র",
+        "as": "পাৰ্বতী শিৱ মন্ত্ৰ",
+        "ta": "பார்வதி சிவ மந்திரம்",
+        "te": "పార్వతీ శివ మంత్రం",
+        "kn": "ಪಾರ್ವತಿ ಶಿವ ಮಂತ್ರ",
+        "ml": "പാർവ്വതി ശിവ മന്ത്രം",
+        "or": "ପାର୍ବତୀ ଶିବ ମନ୍ତ୍ର",
+        "ne": "पार्वती शिव मन्त्र",
+        "fr": "Mantra Parvati Shiva",
+        "de": "Parvati Shiva Mantra",
+        "es": "Mantra Parvati Shiva",
+        "pt": "Mantra Parvati Shiva",
+        "id": "Mantra Parvati Siwa",
+        "th": "ปารวตี ศิวะ มันตรา"
       },
       "mantra": {
         "hi": "ॐ पार्वत्यै नमः । ॐ शिवाय नमः ॥",
-        "en": "Om Parvatyai Namah. Om Shivaya Namah."
+        "en": "Om Parvatyai Namah. Om Shivaya Namah.",
+        "sa": "ॐ पार्वत्यै नमः । ॐ शिवाय नमः ॥",
+        "pa": "ॐ ਪਾਰ੍ਵਤ੍ਯੈ ਨਮਹ । ॐ ਸ਼ਿਵਾਯ ਨਮਹ ॥",
+        "gu": "ૐ પાર્વત્યૈ નમઃ । ૐ શિવાય નમઃ ॥",
+        "mr": "ॐ पार्वत्यै नमः । ॐ शिवाय नमः ॥",
+        "bn": "ॐ পার্বত্যৈ নমঃ । ॐ শিবায নমঃ ॥",
+        "as": "ॐ পাৰ্ৱত্যৈ নমঃ । ॐ শিৱায নমঃ ॥",
+        "ta": "ஓம் பார்வத்யை நமஃ . ஓம் ஶிவாய நமஃ ..",
+        "te": "ఓం పార్వత్యై నమః । ఓం శివాయ నమః ॥",
+        "kn": "ಓಂ ಪಾರ್ವತ್ಯೈ ನಮಃ । ಓಂ ಶಿವಾಯ ನಮಃ ॥",
+        "ml": "ഓം പാര്വത്യൈ നമഃ । ഓം ശിവായ നമഃ ॥",
+        "or": "ଓଁ ପାର୍ବତ୍ଯୈ ନମଃ । ଓଁ ଶିବାଯ ନମଃ ॥",
+        "ne": "ॐ पार्वत्यै नमः । ॐ शिवाय नमः ॥",
+        "fr": "Om Parvatyai Namah. Om Shivaya Namah.",
+        "de": "Om Parvatyai Namah. Om Shivaya Namah.",
+        "es": "Om Parvatyai Namah. Om Shivaya Namah.",
+        "pt": "Om Parvatyai Namah. Om Shivaya Namah.",
+        "id": "Om Parvatyai Namah. Om Shivaya Namah.",
+        "th": "Om Parvatyai Namah. Om Shivaya Namah."
       },
       "description": {
         "hi": "यह सरल युगल-जप देवी पार्वती और भगवान शिव को क्रमशः नमस्कार करता है।",
-        "en": "This simple paired japa offers salutations to Goddess Parvati and Lord Shiva."
+        "en": "This simple paired japa offers salutations to Goddess Parvati and Lord Shiva.",
+        "sa": "अयं सरलः युगलजपः देवीं पार्वतीं भगवन्तं शिवं च क्रमशः नमस्करोति।",
+        "pa": "ਇਹ ਸਰਲ ਯੁਗਲ-ਜਾਪ ਦੇਵੀ ਪਾਰਵਤੀ ਅਤੇ ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਕ੍ਰਮਵਾਰ ਨਮਸਕਾਰ ਕਰਦਾ ਹੈ।",
+        "gu": "આ સરળ યુગલ-જપ દેવી પાર્વતી અને ભગવાન શિવને ક્રમશઃ નમસ્કાર કરે છે.",
+        "mr": "हा सोपा युगल-जप देवी पार्वती आणि भगवान शिव यांना क्रमाने नमस्कार करतो.",
+        "bn": "এই সরল যুগল-জপ দেবী পার্বতী ও ভগবান শিবকে ক্রমানুসারে নমস্কার জানায়।",
+        "as": "এই সৰল যুগল-জপে দেৱী পাৰ্বতী আৰু ভগৱান শিৱক ক্ৰমে নমস্কাৰ জনায়।",
+        "ta": "அன்னை பார்வதிக்கும் சிவபெருமானுக்கும் வணக்கம் செலுத்தும் எளிய இணைந்த ஜப மந்திரம்.",
+        "te": "పార్వతీ దేవికి మరియు పరమశివునికి వరుసగా నమస్కరించే సరళమైన యుగళ జపం.",
+        "kn": "ದೇವಿ ಪಾರ್ವತಿ ಮತ್ತು ಭಗವಾನ್ ಶಿವನಿಗೆ ನಮಸ್ಕರಿಸುವ ಸರಳ ಯುಗಳ ಜಪ.",
+        "ml": "പാർവ്വതീദേവിക്കും പരമശിവനും നമസ്കാരം അർപ്പിക്കുന്ന ലളിതമായ യുഗളജപം.",
+        "or": "ଏହି ସରଳ ଯୁଗଳ-ଜପ ଦେବୀ ପାର୍ବତୀ ଏବଂ ଭଗବାନ ଶିବଙ୍କୁ କ୍ରମାନ୍ୱୟରେ ନମସ୍କାର କରେ।",
+        "ne": "यो सरल युगल-जप देवी पार्वती र भगवान् शिवलाई क्रमशः नमस्कार गर्दछ।",
+        "fr": "Cette récitation jumelée simple offre des salutations à la Déesse Parvati et au Seigneur Shiva.",
+        "de": "Dieses einfache paarweise Japa richtet Ehrerbietungen an Göttin Parvati und Gott Shiva.",
+        "es": "Este sencillo japa emparejado ofrece saludos a la Diosa Parvati y al Señor Shiva.",
+        "pt": "Este simples japa pareado oferece saudações à Deusa Parvati e ao Senhor Shiva.",
+        "id": "Japa berpasangan sederhana ini menghaturkan sembah sujud kepada Dewi Parvati dan Dewa Siwa.",
+        "th": "บทสวดคู่แฝดอันเรียบง่ายเพื่อถวายความนอบน้อมแด่พระแม่ปารวตีและพระศิวะ"
       },
       "meaning": {
         "hi": "मैं देवी पार्वती को प्रणाम करता हूँ और भगवान शिव को प्रणाम करता हूँ।",
-        "en": "I bow to Goddess Parvati and I bow to Lord Shiva."
+        "en": "I bow to Goddess Parvati and I bow to Lord Shiva.",
+        "sa": "देवीं पार्वतीं प्रणमामि, भगवन्तं शिवं च प्रणमामि।",
+        "pa": "ਮੈਂ ਦੇਵੀ ਪਾਰਵਤੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ ਅਤੇ ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું દેવી પાર્વતીને પ્રણામ કરું છું અને ભગવાન શિવને પ્રણામ કરું છું.",
+        "mr": "मी देवी पार्वतीला प्रणाम करतो आणि भगवान शिवाला प्रणाम करतो.",
+        "bn": "আমি দেবী পার্বতীকে প্রণাম করি এবং ভগবান শিবকে প্রণাম করি।",
+        "as": "মই দেৱী পাৰ্বতীক প্ৰণাম জনাওঁ আৰু ভগৱান শিৱক প্ৰণাম জনাওঁ।",
+        "ta": "அன்னை பார்வதியை வணங்குகிறேன், சிவபெருமானையும் வணங்குகிறேன்.",
+        "te": "పార్వతీ దేవికి నమస్కరిస్తున్నాను మరియు పరమశివునికి నమస్కరిస్తున్నాను.",
+        "kn": "ದೇವಿ ಪಾರ್ವತಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ ಮತ್ತು ಭಗವಾನ್ ಶಿವನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ പാർവ്വതീദേവിയെ നമിക്കുന്നു, പരമശിവനെയും നമിക്കുന്നു.",
+        "or": "ମୁଁ ଦେବୀ ପାର୍ବତୀଙ୍କୁ ପ୍ରଣାମ କରୁଛି ଏବଂ ଭଗବାନ ଶିବଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म देवी पार्वतीलाई प्रणाम गर्दछु र भगवान् शिवलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant la Déesse Parvati et je m'incline devant le Seigneur Shiva.",
+        "de": "Ich verneige mich vor Göttin Parvati und ich verneige mich vor Gott Shiva.",
+        "es": "Me inclino ante la Diosa Parvati y me inclino ante el Señor Shiva.",
+        "pt": "Eu me inclino diante da Deusa Parvati e me inclino diante do Senhor Shiva.",
+        "id": "Aku bersujud kepada Dewi Parvati dan aku bersujud kepada Dewa Siwa.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระแม่ปารวตี และขอนอบน้อมแด่พระศิวะ"
       },
       "keywords": {
         "hi": [
@@ -67,6 +157,114 @@
           "shiva parbati",
           "om namah shivay",
           "har har mahadev"
+        ],
+        "sa": [
+          "पार्वतीशिवमन्त्रः",
+          "ॐ पार्वत्यै नमः",
+          "ॐ शिवाय नमः",
+          "शिवपार्वती"
+        ],
+        "pa": [
+          "ਪਾਰਵਤੀ ਸ਼ਿਵ ਮੰਤਰ",
+          "ਓਮ ਪਾਰਵਤਯੈ ਨਮਹ",
+          "ਓਮ ਸ਼ਿਵਾਯ ਨਮਹ",
+          "ਸ਼ਿਵ ਪਾਰਵਤੀ"
+        ],
+        "gu": [
+          "પાર્વતી શિવ મંત્ર",
+          "ૐ પાર્વત્યૈ નમઃ",
+          "ૐ શિવાય નમઃ",
+          "શિવ પાર્વતી"
+        ],
+        "mr": [
+          "पार्वती शिव मंत्र",
+          "ॐ पार्वत्यै नमः",
+          "ॐ शिवाय नमः",
+          "शिव पार्वती"
+        ],
+        "bn": [
+          "পার্বতী শিব মন্ত্র",
+          "ওঁ পার্বত্যৈ নমঃ",
+          "ওঁ শিবায় নমঃ",
+          "শিব পার্বতী"
+        ],
+        "as": [
+          "পাৰ্বতী শিৱ মন্ত্ৰ",
+          "ওঁ পাৰ্বত্যৈ নমঃ",
+          "ওঁ শিৱায় নমঃ",
+          "শিৱ পাৰ্বতী"
+        ],
+        "ta": [
+          "பார்வதி சிவ மந்திரம்",
+          "ஓம் பார்வத்யை நமஃ",
+          "ஓம் சிவாய நமஃ",
+          "சிவன் பார்வதி"
+        ],
+        "te": [
+          "పార్వతీ శివ మంత్రం",
+          "ఓం పార్వత్యై నమః",
+          "ఓం శివాయ నమః",
+          "శివ పార్వతి"
+        ],
+        "kn": [
+          "ಪಾರ್ವತಿ ಶಿವ ಮಂತ್ರ",
+          "ಓಂ ಪಾರ್ವತ್ಯೈ ನಮಃ",
+          "ಓಂ ಶಿವಾಯ ನಮಃ",
+          "ಶಿವ ಪಾರ್ವತಿ"
+        ],
+        "ml": [
+          "പാർവ്വതി ശിവ മന്ത്രം",
+          "ഓം പാർവ്വത്യൈ നമഃ",
+          "ഓം ശിവായ നമഃ",
+          "ശിവ പാർവ്വതി"
+        ],
+        "or": [
+          "ପାର୍ବତୀ ଶିବ ମନ୍ତ୍ର",
+          "ଓଁ ପାର୍ବତ୍ୟୈ ନମଃ",
+          "ଓଁ ଶିବାୟ ନମଃ",
+          "ଶିବ ପାର୍ବତୀ"
+        ],
+        "ne": [
+          "पार्वती शिव मन्त्र",
+          "ॐ पार्वत्यै नमः",
+          "ॐ शिवाय नमः",
+          "शिव पार्वती"
+        ],
+        "fr": [
+          "parvati shiva mantra",
+          "om parvatyai namah",
+          "om shivaya namah",
+          "shiva parvati"
+        ],
+        "de": [
+          "parvati shiva mantra",
+          "om parvatyai namah",
+          "om shivaya namah",
+          "shiva parvati"
+        ],
+        "es": [
+          "parvati shiva mantra",
+          "om parvatyai namah",
+          "om shivaya namah",
+          "shiva parvati"
+        ],
+        "pt": [
+          "parvati shiva mantra",
+          "om parvatyai namah",
+          "om shivaya namah",
+          "shiva parvati"
+        ],
+        "id": [
+          "parvati shiva mantra",
+          "om parvatyai namah",
+          "om shivaya namah",
+          "siwa parvati"
+        ],
+        "th": [
+          "ปารวตี ศิวะ มันตรา",
+          "โอม ปารวัตไย นะมะห์",
+          "โอม ศิวายะ นะมะห์",
+          "พระศิวะ พระแม่ปารวตี"
         ]
       },
       "audio": "parvati_shiva_namah.mp3"

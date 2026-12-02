@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "श्री महादेव मंत्र",
-    "en": "Shri Mahadev Mantra"
+    "en": "Shri Mahadev Mantra",
+    "sa": "श्रीमहादेवमन्त्रः",
+    "pa": "ਸ੍ਰੀ ਮਹਾਦੇਵ ਮੰਤਰ",
+    "gu": "શ્રી મહાદેવ મંત્ર",
+    "mr": "श्री महादेव मंत्र",
+    "bn": "শ্রী মহাদেব মন্ত্র",
+    "as": "শ্ৰী মহাদেৱ মন্ত্ৰ",
+    "ta": "ஸ்ரீ மகாதேவ மந்திரம்",
+    "te": "శ్రీ మహాదేవ మంత్రం",
+    "kn": "ಶ್ರೀ ಮಹಾದೇವ ಮಂತ್ರ",
+    "ml": "ശ്രീ മഹാദേവ മന്ത്രം",
+    "or": "ଶ୍ରୀ ମହାଦେବ ମନ୍ତ୍ର",
+    "ne": "श्री महादेव मन्त्र",
+    "fr": "Mantra de Shri Mahadev",
+    "de": "Shri-Mahadev-Mantra",
+    "es": "Mantra de Shri Mahadev",
+    "pt": "Mantra de Shri Mahadev",
+    "id": "Mantra Shri Mahadev",
+    "th": "มนต์พระศรีมหาเทพ"
   },
   "mantras": [
     {
       "id": "shri_mahadev_mantra",
       "title": {
         "hi": "श्री महादेव मंत्र",
-        "en": "Shri Mahadev Mantra"
+        "en": "Shri Mahadev Mantra",
+        "sa": "श्रीमहादेवमन्त्रः",
+        "pa": "ਸ੍ਰੀ ਮਹਾਦੇਵ ਮੰਤਰ",
+        "gu": "શ્રી મહાદેવ મંત્ર",
+        "mr": "श्री महादेव मंत्र",
+        "bn": "শ্রী মহাদেব মন্ত্র",
+        "as": "শ্ৰী মহাদেৱ মন্ত্ৰ",
+        "ta": "ஸ்ரீ மகாதேவ மந்திரம்",
+        "te": "శ్రీ మహాదేవ మంత్రం",
+        "kn": "ಶ್ರೀ ಮಹಾದೇವ ಮಂತ್ರ",
+        "ml": "ശ്രീ മഹാദേവ മന്ത്രം",
+        "or": "ଶ୍ରୀ ମହାଦେବ ମନ୍ତ୍ର",
+        "ne": "श्री महादेव मन्त्र",
+        "fr": "Mantra de Shri Mahadev",
+        "de": "Shri-Mahadev-Mantra",
+        "es": "Mantra de Shri Mahadev",
+        "pt": "Mantra de Shri Mahadev",
+        "id": "Mantra Shri Mahadev",
+        "th": "มนต์พระศรีมหาเทพ"
       },
       "mantra": {
         "hi": "ॐ श्री महादेवाय नमः ॥",
-        "en": "Om Shri Mahadevaya Namah."
+        "en": "Om Shri Mahadevaya Namah.",
+        "sa": "ॐ श्री महादेवाय नमः ॥",
+        "pa": "ॐ ਸ਼੍ਰੀ ਮਹਾਦੇਵਾਯ ਨਮਹ ॥",
+        "gu": "ૐ શ્રી મહાદેવાય નમઃ ॥",
+        "mr": "ॐ श्री महादेवाय नमः ॥",
+        "bn": "ॐ শ্রী মহাদেবায নমঃ ॥",
+        "as": "ॐ শ্ৰী মহাদেৱায নমঃ ॥",
+        "ta": "ஓம் ஶ்ரீ மஹாதேவாய நமஃ ..",
+        "te": "ఓం శ్రీ మహాదేవాయ నమః ॥",
+        "kn": "ಓಂ ಶ್ರೀ ಮಹಾದೇವಾಯ ನಮಃ ॥",
+        "ml": "ഓം ശ്രീ മഹാദേവായ നമഃ ॥",
+        "or": "ଓଁ ଶ୍ରୀ ମହାଦେବାଯ ନମଃ ॥",
+        "ne": "ॐ श्री महादेवाय नमः ॥",
+        "fr": "Om Shri Mahadevaya Namah.",
+        "de": "Om Shri Mahadevaya Namah.",
+        "es": "Om Shri Mahadevaya Namah.",
+        "pt": "Om Shri Mahadevaya Namah.",
+        "id": "Om Shri Mahadevaya Namah.",
+        "th": "Om Shri Mahadevaya Namah."
       },
       "description": {
         "hi": "यह भगवान शिव के महादेव स्वरूप को समर्पित एक सरल और लोकप्रिय नमस्कार मंत्र है। इसका जप श्रद्धा, स्मरण और शिव-भक्ति की भावना से किया जाता है।",
-        "en": "This is a simple and popular salutation mantra dedicated to Lord Shiva in His form as Mahadeva. It is chanted with reverence, remembrance, and devotion to Shiva."
+        "en": "This is a simple and popular salutation mantra dedicated to Lord Shiva in His form as Mahadeva. It is chanted with reverence, remembrance, and devotion to Shiva.",
+        "sa": "अयं भगवतः शिवस्य महादेवस्वरूपाय समर्पितः सरलः लोकप्रियश्च नमस्कारमन्त्रः अस्ति। अस्य जपः श्रद्धया स्मरणेन शिवभक्तिभावनेन च क्रियते।",
+        "pa": "ਇਹ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਮਹਾਦੇਵ ਸਰੂਪ ਨੂੰ ਸਮਰਪਿਤ ਇੱਕ ਸਰਲ ਅਤੇ ਲੋਕਪ੍ਰਿਯ ਨਮਸਕਾਰ ਮੰਤਰ ਹੈ। ਇਸ ਦਾ ਜਾਪ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਸ਼ਿਵ-ਭਗਤੀ ਦੀ ਭਾਵਨਾ ਨਾਲ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
+        "gu": "આ ભગવાન શિવના મહાદેવ સ્વરૂપને સમર્પિત એક સરળ અને લોકપ્રિય નમસ્કાર મંત્ર છે. તેનો જાપ શ્રદ્ધા, સ્મરણ અને શિવ-ભક્તિની ભાવનાથી કરવામાં આવે છે.",
+        "mr": "हा भगवान शिवाच्या महादेव स्वरूपाला समर्पित एक सोपा आणि लोकप्रिय नमस्कार मंत्र आहे. याचा जप श्रद्धा, स्मरण आणि शिवभक्तीच्या भावनेने केला जातो.",
+        "bn": "এটি ভগবান শিবের মহাদেব রূপে নিবেদিত একটি সহজ ও জনপ্রিয় প্রণাম মন্ত্র। শ্রদ্ধা, স্মরণ ও শিবভক্তির ভাবনায় এটি জপ করা হয়।",
+        "as": "এইটো ভগৱান শিৱৰ মহাদেৱ স্বৰূপত উৎসৰ্গিত এটা সৰল আৰু জনপ্ৰিয় নমস্কাৰ মন্ত্ৰ। শ্ৰদ্ধা, স্মৰণ আৰু শিৱ-ভক্তিৰ ভাৱনাৰে ইয়াক জপ কৰা হয়।",
+        "ta": "மகாதேவ வடிவமான சிவபெருமானுக்கு அர்ப்பணிக்கப்பட்ட எளிமையான மற்றும் புகழ்பெற்ற வணக்க மந்திரம் இது. பக்தி, இறைநினைவு மற்றும் அன்புடன் இது ஜபிக்கப்படுகிறது.",
+        "te": "ఇది మహాదేవ రూపంలోని శివునికి అంకితమైన సరళమైన మరియు ప్రజాదరణ పొందిన నమస్కార మంత్రం. దీనిని భక్తి, స్మరణ మరియు శ్రద్ధతో జపిస్తారు.",
+        "kn": "ಇದು ಮಹಾದೇವ ರೂಪದ ಶಿವನಿಗೆ ಸಮರ್ಪಿತವಾದ ಸರಳ ಮತ್ತು ಜನಪ್ರಿಯ ನಮಸ್ಕಾರ ಮಂತ್ರವಾಗಿದೆ. ಭಕ್ತಿ, ಸ್ಮರಣೆ ಮತ್ತು ಶ್ರದ್ಧೆಯಿಂದ ಇದನ್ನು ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "മഹാദേവ രൂപത്തിലുള്ള ശിവന് സമർപ്പിച്ചിട്ടുള്ള ലളിതവും ജനപ്രിയവുമായ നമസ്കാര മന്ത്രമാണിത്. ഭക്തിയോടും ആദരവോടും സ്മരണയോടും കൂടി ഇത് ജപിക്കുന്നു.",
+        "or": "ଏହା ଭଗବାନ ଶିବଙ୍କ ମହାଦେବ ସ୍ୱରୂପଙ୍କୁ ସମର୍ପିତ ଏକ ସରଳ ଓ ଲୋକପ୍ରିୟ ନମସ୍କାର ମନ୍ତ୍ର। ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଓ ଶିବଭକ୍ତିର ଭାବନାରେ ଏହା ଜପ କରାଯାଏ।",
+        "ne": "यो भगवान् शिवको महादेव स्वरूपमा समर्पित एक सरल र लोकप्रिय नमस्कार मन्त्र हो। यसको जप श्रद्धा, स्मरण र शिव-भक्तिको भावनाले गरिन्छ।",
+        "fr": "Il s'agit d'un mantra de salutation simple et populaire dédié au Seigneur Shiva sous sa forme de Mahadeva. Il est récité avec révérence, souvenir et dévotion envers Shiva.",
+        "de": "Dies ist ein einfaches und beliebtes Verehrungsmantra für Shiva in seiner Gestalt als Mahadeva. Es wird voller Ehrfurcht, Besinnung und Hingabe an Shiva gechantet.",
+        "es": "Este es un mantra de saludo sencillo y popular dedicado al Señor Shiva en su forma de Mahadeva. Se recita con reverencia, recuerdo y devoción hacia Shiva.",
+        "pt": "Este é um mantra de saudação simples e popular dedicado ao Senhor Shiva em sua forma de Mahadeva. É entoado com reverência, lembrança e devoção a Shiva.",
+        "id": "Ini adalah mantra sembah hormat yang sederhana dan populer yang dipersembahkan kepada Dewa Siwa dalam wujud Mahadewa. Mantra ini dilantunkan dengan hormat, zikir, dan bakti kepada Siwa.",
+        "th": "นี่คือมนต์ถวายสักการะอันเรียบง่ายและเป็นที่นิยมซึ่งอุทิศแด่พระศิวะในพระนามพระมหาเทพ นิยมสวดด้วยความเคารพ การระลึกถึง และความภักดีต่อพระศิวะ"
       },
       "meaning": {
         "hi": "मैं श्री महादेव, भगवान शिव के महान और मंगलमय स्वरूप, को प्रणाम करता हूँ।",
-        "en": "I bow to Shri Mahadeva, the great and auspicious form of Lord Shiva."
+        "en": "I bow to Shri Mahadeva, the great and auspicious form of Lord Shiva.",
+        "sa": "अहं भगवतः शिवस्य महान्तं मङ्गलमयं च श्रीमहादेवस्वरूपं प्रणमामि।",
+        "pa": "ਮੈਂ ਸ੍ਰੀ ਮਹਾਦੇਵ, ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਮਹਾਨ ਅਤੇ ਮੰਗਲਮਈ ਸਰੂਪ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું શ્રી મહાદેવ, ભગવાન શિવના મહાન અને મંગળમય સ્વરૂપને પ્રણામ કરું છું.",
+        "mr": "मी भगवान शिवाच्या महान आणि मंगलमय श्री महादेव स्वरूपाला वंदन करतो.",
+        "bn": "আমি ভগবান শিবের মহান ও মঙ্গলময় শ্রী মহাদেব রূপকে প্রণাম করি।",
+        "as": "মই ভগৱান শিৱৰ মহান আৰু মঙ্গলময় শ্ৰী মহাদেৱ স্বৰূপক প্ৰণাম কৰোঁ।",
+        "ta": "சிவபெருமானின் மகத்தான மற்றும் மங்களகரமான ஸ்ரீ மகாதேவ வடிவத்தை வணங்குகிறேன்.",
+        "te": "శివుని మహా మరియు మంగళకరమైన శ్రీ మహాదేవ స్వరూపానికి నమస్కరిస్తున్నాను.",
+        "kn": "ಶಿವನ ಮಹಾನ್ ಮತ್ತು ಮಂಗಳಕರವಾದ ಶ್ರೀ ಮಹಾದೇವ ರೂಪಕ್ಕೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ശിവന്റെ മഹത്തായതും മംഗളകരവുമായ ശ്രീ മഹാദേവ രൂപത്തെ ഞാൻ വന്ദിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ଶିବଙ୍କ ମହାନ ଓ ମଙ୍ଗଳମୟ ଶ୍ରୀ ମହାଦେବ ସ୍ୱରୂପଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म श्री महादेव, भगवान् शिवको महान् र मङ्गलमय स्वरूपलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant Shri Mahadeva, la forme grande et auspicieuse du Seigneur Shiva.",
+        "de": "Ich verneige mich vor Shri Mahadeva, der großen und segensreichen Gestalt des Herrn Shiva.",
+        "es": "Me inclino ante Shri Mahadeva, la grande y auspiciosa forma del Señor Shiva.",
+        "pt": "Curvo-me diante de Shri Mahadeva, a grande e auspiciosa forma do Senhor Shiva.",
+        "id": "Aku bersujud kepada Shri Mahadewa, wujud agung dan penuh berkah dari Dewa Siwa.",
+        "th": "ข้าพเจ้าขอน้อมสักการะแด่พระศรีมหาเทพ พระรูปอันยิ่งใหญ่และเปี่ยมด้วยสิริมงคลแห่งพระศิวะ"
       },
       "keywords": {
         "hi": [
@@ -73,6 +163,131 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "श्रीमहादेवमन्त्रः",
+          "ॐ श्रीमहादेवाय नमः",
+          "महादेवः",
+          "शिवमन्त्रः",
+          "शिवजपः"
+        ],
+        "pa": [
+          "ਸ੍ਰੀ ਮਹਾਦੇਵ ਮੰਤਰ",
+          "ॐ ਸ੍ਰੀ ਮਹਾਦੇਵਾਯ ਨਮਃ",
+          "ਮਹਾਦੇਵ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਸ਼ਿਵ ਜਾਪ"
+        ],
+        "gu": [
+          "શ્રી મહાદેવ મંત્ર",
+          "ૐ શ્રી મહાદેવાય નમઃ",
+          "મહાદેવ",
+          "શિવ મંત્ર",
+          "શિવ જાપ"
+        ],
+        "mr": [
+          "श्री महादेव मंत्र",
+          "ॐ श्री महादेवाय नमः",
+          "महादेव",
+          "शिव मंत्र",
+          "शिव जप"
+        ],
+        "bn": [
+          "শ্রী মহাদেব মন্ত্র",
+          "ওম্ শ্রী মহাদেবায় নমঃ",
+          "মহাদেব",
+          "শিব মন্ত্র",
+          "শিব জপ"
+        ],
+        "as": [
+          "শ্ৰী মহাদেৱ মন্ত্ৰ",
+          "ওঁ শ্ৰী মহাদেৱায় নমঃ",
+          "মহাদেৱ",
+          "শিৱ মন্ত্ৰ",
+          "শিৱ জপ"
+        ],
+        "ta": [
+          "ஸ்ரீ மகாதேவ மந்திரம்",
+          "ஓம் ஸ்ரீ மகாதேவாய நமஹ",
+          "மகாதேவன்",
+          "சிவ மந்திரம்",
+          "சிவ ஜபம்"
+        ],
+        "te": [
+          "శ్రీ మహాదేవ మంత్రం",
+          "ఓం శ్రీ మహాదేవాయ నమః",
+          "మహాదేవ",
+          "శివ మంత్రం",
+          "శివ జపం"
+        ],
+        "kn": [
+          "ಶ್ರೀ ಮಹಾದೇವ ಮಂತ್ರ",
+          "ಓಂ ಶ್ರೀ ಮಹಾದೇವಾಯ ನಮಃ",
+          "ಮಹಾದೇವ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಶಿವ ಜಪ"
+        ],
+        "ml": [
+          "ശ്രീ മഹാദേവ മന്ത്രം",
+          "ഓം ശ്രീ മഹാദേവായ നമഃ",
+          "മഹാദേവൻ",
+          "ശിവ മന്ത്രം",
+          "ശിവ ജപം"
+        ],
+        "or": [
+          "ଶ୍ରୀ ମହାଦେବ ମନ୍ତ୍ର",
+          "ଓଁ ଶ୍ରୀ ମହାଦେବାୟ ନମଃ",
+          "ମହାଦେବ",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ଶିବ ଜପ"
+        ],
+        "ne": [
+          "श्री महादेव मन्त्र",
+          "ॐ श्री महादेवाय नमः",
+          "महादेव",
+          "शिव मन्त्र",
+          "शिव जप"
+        ],
+        "fr": [
+          "mantra shri mahadev",
+          "om shri mahadevaya namah",
+          "mahadev",
+          "mantra shiva",
+          "japa shiva"
+        ],
+        "de": [
+          "shri mahadev mantra",
+          "om shri mahadevaya namah",
+          "mahadev",
+          "shiva mantra",
+          "shiva japa"
+        ],
+        "es": [
+          "mantra shri mahadev",
+          "om shri mahadevaya namah",
+          "mahadev",
+          "mantra shiva",
+          "japa shiva"
+        ],
+        "pt": [
+          "mantra shri mahadev",
+          "om shri mahadevaya namah",
+          "mahadev",
+          "mantra shiva",
+          "japa shiva"
+        ],
+        "id": [
+          "mantra shri mahadev",
+          "om shri mahadevaya namah",
+          "mahadewa",
+          "mantra siwa",
+          "japa siwa"
+        ],
+        "th": [
+          "มนต์พระศรีมหาเทพ",
+          "โอม ศรี มหาเทวายะ นะมะห์",
+          "มหาเทพ",
+          "มนต์พระศิวะ"
         ]
       },
       "audio": "shri_mahadev_mantra.mp3"

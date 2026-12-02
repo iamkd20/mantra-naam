@@ -3,38 +3,119 @@
   "id": "ayyappa_moola_mantra",
   "category": "ayyappa",
   "title": {
+    "en": "Ayyappa Moola Mantra",
     "hi": "अय्यप्पा मूल मंत्र",
-    "en": "Ayyappa Moola Mantra"
+    "sa": "अय्यप्पा मूलमन्त्रः",
+    "pa": "ਅਯੱਪਾ ਮੂਲ ਮੰਤਰ",
+    "gu": "અય્યપ્પા મૂળ મંત્ર",
+    "mr": "अय्यप्पा मूळ मंत्र",
+    "bn": "অয়্যপ্পা মূল মন্ত্র",
+    "as": "অয়্যপ্পা মূল মন্ত্ৰ",
+    "ta": "ஐயப்பன் மூல மந்திரம்",
+    "te": "అయ్యప్ప మూల మంత్రం",
+    "kn": "ಅಯ್ಯಪ್ಪ ಮೂಲ ಮಂತ್ರ",
+    "ml": "അയ്യപ്പ മൂലമന്ത്രം",
+    "or": "ଅୟ୍ୟପ୍ପା ମୂଳ ମନ୍ତ୍ର",
+    "ne": "अय्यप्पा मूल मन्त्र",
+    "fr": "Moola Mantra d’Ayyappa",
+    "de": "Ayyappa-Moola-Mantra",
+    "es": "Mantra Moola de Ayyappa",
+    "pt": "Mantra Moola de Ayyappa",
+    "id": "Mantra Moola Ayyappa",
+    "th": "มูลมนตราพระอัยยัปปา"
   },
   "mantras": [
     {
       "id": "ayyappa_moola_mantra",
       "title": {
+        "en": "Ayyappa Moola Mantra",
         "hi": "अय्यप्पा मूल मंत्र",
-        "en": "Ayyappa Moola Mantra"
+        "sa": "अय्यप्पा मूलमन्त्रः",
+        "pa": "ਅਯੱਪਾ ਮੂਲ ਮੰਤਰ",
+        "gu": "અય્યપ્પા મૂળ મંત્ર",
+        "mr": "अय्यप्पा मूळ मंत्र",
+        "bn": "অয়্যপ্পা মূল মন্ত্র",
+        "as": "অয়্যপ্পা মূল মন্ত্ৰ",
+        "ta": "ஐயப்பன் மூல மந்திரம்",
+        "te": "అయ్యప్ప మూల మంత్రం",
+        "kn": "ಅಯ್ಯಪ್ಪ ಮೂಲ ಮಂತ್ರ",
+        "ml": "അയ്യപ്പ മൂലമന്ത്രം",
+        "or": "ଅୟ୍ୟପ୍ପା ମୂଳ ମନ୍ତ୍ର",
+        "ne": "अय्यप्पा मूल मन्त्र",
+        "fr": "Moola Mantra d’Ayyappa",
+        "de": "Ayyappa-Moola-Mantra",
+        "es": "Mantra Moola de Ayyappa",
+        "pt": "Mantra Moola de Ayyappa",
+        "id": "Mantra Moola Ayyappa",
+        "th": "มูลมนตราพระอัยยัปปา"
       },
       "mantra": {
         "hi": "ॐ श्री हरिहर पुत्राय पुत्रलाभाय शत्रु नाशाय मदगज वाहनाय ॐ श्री महा शास्त्यै नमः ॥",
-        "en": "Om Shri HariHara Puthraaya Puthra Laabhaaya Shatru Naashaya MadaGaja Vaahanaaya Om Shri Maha Shasthye Namah."
+        "en": "Om Shri HariHara Puthraaya Puthra Laabhaaya Shatru Naashaya MadaGaja Vaahanaaya Om Shri Maha Shasthye Namah.",
+        "sa": "ॐ श्री हरिहर पुत्राय पुत्रलाभाय शत्रु नाशाय मदगज वाहनाय ॐ श्री महा शास्त्यै नमः ॥",
+        "pa": "ॐ ਸ਼੍ਰੀ ਹਰਿਹਰ ਪੁਤ੍ਰਾਯ ਪੁਤ੍ਰਲਾਭਾਯ ਸ਼ਤ੍ਰੁ ਨਾਸ਼ਾਯ ਮਦਗਜ ਵਾਹਨਾਯ ॐ ਸ਼੍ਰੀ ਮਹਾ ਸ਼ਾਸ੍ਤ੍ਯੈ ਨਮਹ ॥",
+        "gu": "ૐ શ્રી હરિહર પુત્રાય પુત્રલાભાય શત્રુ નાશાય મદગજ વાહનાય ૐ શ્રી મહા શાસ્ત્યૈ નમઃ ॥",
+        "mr": "ॐ श्री हरिहर पुत्राय पुत्रलाभाय शत्रु नाशाय मदगज वाहनाय ॐ श्री महा शास्त्यै नमः ॥",
+        "bn": "ॐ শ্রী হরিহর পুত্রায পুত্রলাভায শত্রু নাশায মদগজ বাহনায ॐ শ্রী মহা শাস্ত্যৈ নমঃ ॥",
+        "as": "ॐ শ্ৰী হৰিহৰ পুত্ৰায পুত্ৰলাভায শত্ৰু নাশায মদগজ ৱাহনায ॐ শ্ৰী মহা শাস্ত্যৈ নমঃ ॥",
+        "ta": "ஓம் ஶ்ரீ ஹரிஹர புத்ராய புத்ரலாபாய ஶத்ரு நாஶாய மதகஜ வாஹநாய ஓம் ஶ்ரீ மஹா ஶாஸ்த்யை நமஃ ..",
+        "te": "ఓం శ్రీ హరిహర పుత్రాయ పుత్రలాభాయ శత్రు నాశాయ మదగజ వాహనాయ ఓం శ్రీ మహా శాస్త్యై నమః ॥",
+        "kn": "ಓಂ ಶ್ರೀ ಹರಿಹರ ಪುತ್ರಾಯ ಪುತ್ರಲಾಭಾಯ ಶತ್ರು ನಾಶಾಯ ಮದಗಜ ವಾಹನಾಯ ಓಂ ಶ್ರೀ ಮಹಾ ಶಾಸ್ತ್ಯೈ ನಮಃ ॥",
+        "ml": "ഓം ശ്രീ ഹരിഹര പുത്രായ പുത്രലാഭായ ശത്രു നാശായ മദഗജ വാഹനായ ഓം ശ്രീ മഹാ ശാസ്ത്യൈ നമഃ ॥",
+        "or": "ଓଁ ଶ୍ରୀ ହରିହର ପୁତ୍ରାଯ ପୁତ୍ରଲାଭାଯ ଶତ୍ରୁ ନାଶାଯ ମଦଗଜ ବାହନାଯ ଓଁ ଶ୍ରୀ ମହା ଶାସ୍ତ୍ଯୈ ନମଃ ॥",
+        "ne": "ॐ श्री हरिहर पुत्राय पुत्रलाभाय शत्रु नाशाय मदगज वाहनाय ॐ श्री महा शास्त्यै नमः ॥",
+        "fr": "Om Shri HariHara Puthraaya Puthra Laabhaaya Shatru Naashaya MadaGaja Vaahanaaya Om Shri Maha Shasthye Namah.",
+        "de": "Om Shri HariHara Puthraaya Puthra Laabhaaya Shatru Naashaya MadaGaja Vaahanaaya Om Shri Maha Shasthye Namah.",
+        "es": "Om Shri HariHara Puthraaya Puthra Laabhaaya Shatru Naashaya MadaGaja Vaahanaaya Om Shri Maha Shasthye Namah.",
+        "pt": "Om Shri HariHara Puthraaya Puthra Laabhaaya Shatru Naashaya MadaGaja Vaahanaaya Om Shri Maha Shasthye Namah.",
+        "id": "Om Shri HariHara Puthraaya Puthra Laabhaaya Shatru Naashaya MadaGaja Vaahanaaya Om Shri Maha Shasthye Namah.",
+        "th": "Om Shri HariHara Puthraaya Puthra Laabhaaya Shatru Naashaya MadaGaja Vaahanaaya Om Shri Maha Shasthye Namah."
       },
       "description": {
+        "en": "This is the highly powerful Moola Mantra of Lord Ayyappa, chanted to overcome hurdles and destroy negativities.",
         "hi": "यह भगवान अय्यप्पा का अत्यंत शक्तिशाली मूल मंत्र है, जिसका जप संकटों को दूर करने और शत्रुओं के नाश के लिए किया जाता है।",
-        "en": "This is the highly powerful Moola Mantra of Lord Ayyappa, chanted to overcome hurdles and destroy negativities."
+        "sa": "अयं भगवतः अय्यप्पायाः अत्यन्तं शक्तिशाली मूलमन्त्रः, यस्य जपः सङ्कटनिवारणाय शत्रुविनाशाय च क्रियते।",
+        "pa": "ਇਹ ਭਗਵਾਨ ਅਯੱਪਾ ਦਾ ਬਹੁਤ ਹੀ ਸ਼ਕਤੀਸ਼ਾਲੀ ਮੂਲ ਮੰਤਰ ਹੈ, ਜਿਸ ਦਾ ਜਾਪ ਸੰਕਟਾਂ ਨੂੰ ਦੂਰ ਕਰਨ ਅਤੇ ਨਕਾਰਾਤਮਕ ਸ਼ਕਤੀਆਂ ਦੇ ਨਾਸ਼ ਲਈ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
+        "gu": "આ ભગવાન અય્યપ્પાનો અત્યંત શક્તિશાળી મૂળ મંત્ર છે, જેનો જાપ સંકટો દૂર કરવા અને નકારાત્મક શક્તિઓના નાશ માટે કરવામાં આવે છે.",
+        "mr": "हा भगवान अय्यप्पा यांचा अत्यंत शक्तिशाली मूळ मंत्र आहे, ज्याचा जप संकटे दूर करण्यासाठी आणि नकारात्मक शक्तींच्या नाशासाठी केला जातो.",
+        "bn": "এটি ভগবান অয়্যপ্পার অত্যন্ত শক্তিশালী মূল মন্ত্র, যা সংকট দূর করতে এবং অশুভ শক্তি বিনাশের জন্য জপ করা হয়।",
+        "as": "এইটো ভগৱান অয়্যপ্পাৰ অত্যন্ত শক্তিশালী মূল মন্ত্ৰ, যাক সংকট দূৰ কৰিবলৈ আৰু অশুভ শক্তি নাশ কৰিবলৈ জপ কৰা হয়।",
+        "ta": "தடைகளை நீக்கவும், எதிர்மறை சக்திகளை அழிக்கவும் ஜபிக்கப்படும் ஐயப்பனின் மிகவும் சக்திவாய்ந்த மூல மந்திரம் இதுவாகும்.",
+        "te": "కష్టాలను తొలగించి, ప్రతికూల శక్తులను నాశనం చేయడానికి జపించే శ్రీ అయ్యప్ప స్వామి యొక్క అత్యంత శక్తివంతమైన మూల మంత్రం ఇది.",
+        "kn": "ಸಂಕಷ್ಟಗಳನ್ನು ನಿವಾರಿಸಲು ಮತ್ತು ನಕಾರಾತ್ಮಕ ಶಕ್ತಿಗಳನ್ನು ನಾಶಪಡಿಸಲು ಪಠಿಸುವ ಭಗವಾನ್ ಅಯ್ಯಪ್ಪನ ಅತ್ಯಂತ ಶಕ್ತಿಶಾಲಿ ಮೂಲ ಮಂತ್ರವಿದು.",
+        "ml": "തടസ്സങ്ങൾ നീക്കാനും ദുഷ്ടശക്തികളെ അകറ്റാനുമായി ജപിക്കുന്ന അയ്യപ്പസ്വാമിയുടെ അതീവ ശക്തമായ മൂലമന്ത്രമാണിത്.",
+        "or": "ଏହା ଭଗବାନ ଅୟ୍ୟପ୍ପାଙ୍କର ଅତ୍ୟନ୍ତ ଶକ୍ତିଶାଳୀ ମୂଳ ମନ୍ତ୍ର, ଯାହାର ଜପ ସଙ୍କଟ ଦୂର କରିବା ଏବଂ ଶତ୍ରୁ ବିନାଶ ପାଇଁ କରାଯାଏ।",
+        "ne": "यो भगवान् अय्यप्पाको अत्यन्त शक्तिशाली मूल मन्त्र हो, जसको जप सङ्कट निवारण र नकारात्मक शक्तिको नाशका लागि गरिन्छ।",
+        "fr": "C’est le très puissant Moola Mantra du Seigneur Ayyappa, récité pour surmonter les obstacles et détruire les négativités.",
+        "de": "Dies ist das äußerst kraftvolle Moola-Mantra von Lord Ayyappa, das zur Überwindung von Hindernissen und zur Beseitigung von Negativität gechantet wird.",
+        "es": "Este es el poderoso Mantra Moola del Señor Ayyappa, recitado para superar obstáculos y destruir las negatividades.",
+        "pt": "Este é o poderoso Mantra Moola do Senhor Ayyappa, recitado para superar obstáculos e destruir negatividades.",
+        "id": "Ini adalah Mantra Moola Dewa Ayyappa yang sangat kuat, dilantunkan untuk mengatasi rintangan dan menghancurkan hal-hal negatif.",
+        "th": "นี่คือมูลมนตราอันทรงพลังยิ่งของพระอัยยัปปา ใช้สวดเพื่อขจัดอุปสรรคและปัดเป่าพลังด้านลบ"
       },
       "meaning": {
+        "en": "I bow to the son of Hari and Hara, who destroys enemies and rides a magnificent elephant. Salutations to the great Lord Shasta.",
         "hi": "मैं श्री हरिहर पुत्र को प्रणाम करता हूँ, जो शत्रुओं का नाश करते हैं और मदमत्त हाथी पर सवार होते हैं। उन महान शास्ता को मेरा नमन।",
-        "en": "I bow to the son of Hari and Hara, who destroys enemies and rides a magnificent elephant. Salutations to the great Lord Shasta."
+        "sa": "अहं श्रीहरिहरपुत्रं प्रणमामि, यः शत्रून् नाशयति मत्तगजारूढश्च अस्ति। तस्मै महाशास्त्रे मम नमः।",
+        "pa": "ਮੈਂ ਸ਼੍ਰੀ ਹਰਿਹਰ ਪੁੱਤਰ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ, ਜੋ ਦੁਸ਼ਮਣਾਂ ਦਾ ਨਾਸ਼ ਕਰਦੇ ਹਨ ਅਤੇ ਮਦਮਸਤ ਹਾਥੀ ’ਤੇ ਸਵਾਰ ਹਨ। ਉਨ੍ਹਾਂ ਮਹਾਨ ਸ਼ਾਸਤਾ ਨੂੰ ਮੇਰਾ ਨਮਨ।",
+        "gu": "હું શ્રી હરિહર પુત્રને પ્રણામ કરું છું, જે શત્રુઓનો નાશ કરે છે અને મદમસ્ત હાથી પર સવાર છે. તે મહાન શાસ્તાને મારા વંદન.",
+        "mr": "मी श्री हरिहर पुत्राला प्रणाम करतो, जो शत्रूंचा नाश करतो आणि मदमस्त हत्तीवर आरूढ आहे. त्या महान शास्ताला माझा नमस्कार.",
+        "bn": "আমি শ্রী হরিহর পুত্রকে প্রণাম করি, যিনি শত্রুদের বিনাশ করেন এবং মত্ত গজে আরোহণ করেন। সেই মহান শাস্তাকে আমার নমস্কার।",
+        "as": "মই শ্ৰী হৰিহৰ পুত্ৰক প্ৰণাম জনাওঁ, যিয়ে শত্ৰু নাশ কৰে আৰু মত্ত হাতীত আৰোহণ কৰে। সেই মহান শাস্তালৈ মোৰ প্ৰণাম।",
+        "ta": "பகைவர்களை அழிப்பவரும், மதங்கொண்ட யானையின் மீது வீற்றிருப்பவருமான ஸ்ரீ ஹரிஹர புத்திரனை வணங்குகிறேன். அந்த மகான் சாஸ்தாவிற்கு என் நமஸ்காரம்.",
+        "te": "శత్రువులను సంహరించేవాడు, మదగజవాహనుడు అయిన శ్రీ హరిహర పుత్రుడికి నమస్కరిస్తున్నాను. ఆ మహా శాస్తాకు నా ప్రణామాలు.",
+        "kn": "ಶತ್ರುಗಳನ್ನು ನಾಶಮಾಡುವ ಮತ್ತು ಮದಿಸಿದ ಆನೆಯ ಮೇಲೆ ಸವಾರಿ ಮಾಡುವ ಶ್ರೀ ಹರಿಹರ ಪುತ್ರನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ. ಆ ಮಹಾನ್ ಶಾಸ್ತನಿಗೆ ನನ್ನ ನಮನಗಳು.",
+        "ml": "ശത്രുക്കളെ നശിപ്പിക്കുന്നവനും മദയാനയുടെ പുറത്ത് സഞ്ചരിക്കുന്നവനുമായ ശ്രീ ഹരിഹരപുത്രനെ ഞാൻ നമിക്കുന്നു. ആ മഹാശാസ്താവിന് എന്റെ പ്രണാമം.",
+        "or": "ମୁଁ ଶ୍ରୀ ହରିହର ପୁତ୍ରଙ୍କୁ ପ୍ରଣାମ କରୁଛି, ଯିଏ ଶତ୍ରୁମାନଙ୍କୁ ନାଶ କରନ୍ତି ଏବଂ ମଦମତ୍ତ ହସ୍ତୀ ଉପରେ ଆରୋହଣ କରନ୍ତି। ସେହି ମହାନ ଶାସ୍ତାଙ୍କୁ ମୋର ନମସ୍କାର।",
+        "ne": "म श्री हरिहर पुत्रलाई प्रणाम गर्दछु, जसले शत्रुहरूको नाश गर्नुहुन्छ र मदमत्त हात्तीमा सवार हुनुहुन्छ। ती महान् शास्तालाई मेरो नमन।",
+        "fr": "Je m’incline devant le fils de Hari et Hara, qui détruit les ennemis et chevauche un éléphant majestueux. Salutations au grand Seigneur Shasta.",
+        "de": "Ich verneige mich vor dem Sohn von Hari und Hara, der Feinde vernichtet und auf einem prächtigen Elefanten reitet. Grüße an den großen Lord Shasta.",
+        "es": "Me inclino ante el hijo de Hari y Hara, quien destruye a los enemigos y cabalga un majestuoso elefante. Saludos al gran Señor Shasta.",
+        "pt": "Eu me inclino diante do filho de Hari e Hara, que destrói os inimigos e cavalga um elefante majestoso. Saudações ao grande Senhor Shasta.",
+        "id": "Aku bersujud kepada putra Hari dan Hara, yang menghancurkan musuh dan menunggangi gajah yang agung. Salam hormat kepada Dewa Shasta yang agung.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระบุตรแห่งพระหริและพระหร ผู้ทรงปราบศัตรูและทรงช้างอันสง่างาม ขอน้อมวันทาแด่พระมหาศาสตาผู้ยิ่งใหญ่"
       },
       "keywords": {
-        "hi": [
-          "अय्यप्पा मूल मंत्र",
-          "मूल मंत्र",
-          "हरिहर पुत्राय",
-          "मंतर",
-          "मन्त्र",
-          "अय्यपा",
-          "अयप्पा"
-        ],
         "en": [
           "ayyappa moola mantra",
           "moola mantra",
@@ -59,6 +140,164 @@
           "moola matra",
           "swamiye sharanam ayyappa",
           "om swamiye"
+        ],
+        "hi": [
+          "अय्यप्पा मूल मंत्र",
+          "मूल मंत्र",
+          "हरिहर पुत्राय",
+          "मंतर",
+          "मन्त्र",
+          "अय्यपा",
+          "अयप्पा"
+        ],
+        "sa": [
+          "अय्यप्पा मूलमन्त्रः",
+          "मूलमन्त्रः",
+          "हरिहरपुत्राय",
+          "अय्यप्पा",
+          "शास्ता",
+          "मन्त्रः"
+        ],
+        "pa": [
+          "ਅਯੱਪਾ ਮੂਲ ਮੰਤਰ",
+          "ਮੂਲ ਮੰਤਰ",
+          "ਹਰਿਹਰ ਪੁੱਤਰਾਏ",
+          "ਅਯੱਪਾ",
+          "ਮੰਤਰ",
+          "ਸ਼ਾਸਤਾ"
+        ],
+        "gu": [
+          "અય્યપ્પા મૂળ મંત્ર",
+          "મૂળ મંત્ર",
+          "હરિહર પુત્રાય",
+          "અય્યપ્પા",
+          "મંત્ર",
+          "શાસ્તા"
+        ],
+        "mr": [
+          "अय्यप्पा मूळ मंत्र",
+          "मूळ मंत्र",
+          "हरिहर पुत्राय",
+          "अय्यप्पा",
+          "मंत्र",
+          "शास्ता"
+        ],
+        "bn": [
+          "অয়্যপ্পা মূল মন্ত্র",
+          "মূল মন্ত্র",
+          "হরিহর পুত্রায়",
+          "অয়্যপ্পা",
+          "মন্ত্র",
+          "শাস্তা"
+        ],
+        "as": [
+          "অয়্যপ্পা মূল মন্ত্ৰ",
+          "মূল মন্ত্ৰ",
+          "হৰিহৰ পুত্ৰায়",
+          "অয়্যপ্পা",
+          "মন্ত্ৰ",
+          "শাস্তা"
+        ],
+        "ta": [
+          "ஐயப்பன் மூல மந்திரம்",
+          "மூல மந்திரம்",
+          "ஹரிஹர புத்ராய",
+          "ஐயப்பன்",
+          "மந்திரம்",
+          "சாஸ்தா"
+        ],
+        "te": [
+          "అయ్యప్ప మూల మంత్రం",
+          "మూల మంత్రం",
+          "హరిహర పుత్రాయ",
+          "అయ్యప్ప",
+          "మంత్రం",
+          "శాస్తా"
+        ],
+        "kn": [
+          "ಅಯ್ಯಪ್ಪ ಮೂಲ ಮಂತ್ರ",
+          "ಮೂಲ ಮಂತ್ರ",
+          "ಹರಿಹರ ಪುತ್ರಾಯ",
+          "ಅಯ್ಯಪ್ಪ",
+          "ಮಂತ್ರ",
+          "ಶಾಸ್ತಾ"
+        ],
+        "ml": [
+          "അയ്യപ്പ മൂലമന്ത്രം",
+          "മൂലമന്ത്രം",
+          "ഹരിഹരപുത്രായ",
+          "അയ്യപ്പൻ",
+          "മന്ത്രം",
+          "ശാസ്താവ്"
+        ],
+        "or": [
+          "ଅୟ୍ୟପ୍ପା ମୂଳ ମନ୍ତ୍ର",
+          "ମୂଳ ମନ୍ତ୍ର",
+          "ହରିହର ପୁତ୍ରାୟ",
+          "ଅୟ୍ୟପ୍ପା",
+          "ମନ୍ତ୍ର",
+          "ଶାସ୍ତା"
+        ],
+        "ne": [
+          "अय्यप्पा मूल मन्त्र",
+          "मूल मन्त्र",
+          "हरिहर पुत्राय",
+          "अय्यप्पा",
+          "मन्त्र",
+          "शास्ता"
+        ],
+        "fr": [
+          "moola mantra ayyappa",
+          "moola mantra",
+          "harihara puthraya",
+          "ayyappa",
+          "mantra",
+          "shasta",
+          "swamiye sharanam ayyappa"
+        ],
+        "de": [
+          "ayyappa moola mantra",
+          "moola mantra",
+          "harihara puthraya",
+          "ayyappa",
+          "mantra",
+          "shasta",
+          "swamiye sharanam ayyappa"
+        ],
+        "es": [
+          "mantra moola ayyappa",
+          "moola mantra",
+          "harihara puthraya",
+          "ayyappa",
+          "mantra",
+          "shasta",
+          "swamiye sharanam ayyappa"
+        ],
+        "pt": [
+          "mantra moola ayyappa",
+          "moola mantra",
+          "harihara puthraya",
+          "ayyappa",
+          "mantra",
+          "shasta",
+          "swamiye sharanam ayyappa"
+        ],
+        "id": [
+          "mantra moola ayyappa",
+          "moola mantra",
+          "harihara puthraya",
+          "ayyappa",
+          "mantra",
+          "shasta",
+          "swamiye sharanam ayyappa"
+        ],
+        "th": [
+          "มูลมนตราพระอัยยัปปา",
+          "มูลมนตรา",
+          "พระอัยยัปปา",
+          "หริหรบุตร",
+          "ศาสตา",
+          "มนตรา"
         ]
       },
       "audio": "ayyappa_moola_mantra.mp3"

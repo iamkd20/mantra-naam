@@ -4,26 +4,116 @@
   "category": "ram",
   "title": {
     "hi": "आपदामपहर्तारं राम मंत्र",
-    "en": "Apadamapahartaram Rama Mantra"
+    "en": "Apadamapahartaram Rama Mantra",
+    "sa": "आपदामपहर्तारं राममन्त्रः",
+    "pa": "ਆਪਦਾਮਪਹਰਤਾਰੰ ਰਾਮ ਮੰਤਰ",
+    "gu": "આપદામપહર્તારં રામ મંત્ર",
+    "mr": "आपदामपहर्तारं राम मंत्र",
+    "bn": "আপদামপহর্তারং রাম মন্ত্র",
+    "as": "আপদামপহৰ্তাৰং ৰাম মন্ত্ৰ",
+    "ta": "ஆபதாமபஹர்தாரம் ராம மந்திரம்",
+    "te": "ఆపదామపహర్తారం రామ మంత్రం",
+    "kn": "ಆಪದಾಮಪಹರ್ತಾರಂ ರಾಮ ಮಂತ್ರ",
+    "ml": "ആപദാമപഹർത്താരം രാമ മന്ത്രം",
+    "or": "ଆପଦାମପହର୍ତ୍ତାରଂ ରାମ ମନ୍ତ୍ର",
+    "ne": "आपदामपहर्तारं राम मन्त्र",
+    "fr": "Mantra de Rama Apadamapahartaram",
+    "de": "Apadamapahartaram Rama-Mantra",
+    "es": "Mantra de Rama Apadamapahartaram",
+    "pt": "Mantra de Rama Apadamapahartaram",
+    "id": "Mantra Rama Apadamapahartaram",
+    "th": "มนต์พระราม อาปทามปหรตารัม"
   },
   "mantras": [
     {
       "id": "apadamapahartaram_rama_mantra",
       "title": {
         "hi": "आपदामपहर्तारं राम मंत्र",
-        "en": "Apadamapahartaram Rama Mantra"
+        "en": "Apadamapahartaram Rama Mantra",
+        "sa": "आपदामपहर्तारं राममन्त्रः",
+        "pa": "ਆਪਦਾਮਪਹਰਤਾਰੰ ਰਾਮ ਮੰਤਰ",
+        "gu": "આપદામપહર્તારં રામ મંત્ર",
+        "mr": "आपदामपहर्तारं राम मंत्र",
+        "bn": "আপদামপহর্তারং রাম মন্ত্র",
+        "as": "আপদামপহৰ্তাৰং ৰাম মন্ত্ৰ",
+        "ta": "ஆபதாமபஹர்தாரம் ராம மந்திரம்",
+        "te": "ఆపదామపహర్తారం రామ మంత్రం",
+        "kn": "ಆಪದಾಮಪಹರ್ತಾರಂ ರಾಮ ಮಂತ್ರ",
+        "ml": "ആപദാമപഹർത്താരം രാമ മന്ത്രം",
+        "or": "ଆପଦାମପହର୍ତ୍ତାରଂ ରାମ ମନ୍ତ୍ର",
+        "ne": "आपदामपहर्तारं राम मन्त्र",
+        "fr": "Mantra de Rama Apadamapahartaram",
+        "de": "Apadamapahartaram Rama-Mantra",
+        "es": "Mantra de Rama Apadamapahartaram",
+        "pt": "Mantra de Rama Apadamapahartaram",
+        "id": "Mantra Rama Apadamapahartaram",
+        "th": "มนต์พระราม อาปทามปหรตารัม"
       },
       "mantra": {
         "hi": "आपदामपहर्तारं दातारं सर्वसम्पदाम्। लोकाभिरामं श्रीरामं भूयो भूयो नमाम्यहम्॥",
-        "en": "Āpadāmapahartāraṁ Dātāraṁ Sarvasampadām Lokābhirāmaṁ Śrīrāmaṁ Bhūyo Bhūyo Namāmyaham"
+        "en": "Āpadāmapahartāraṁ Dātāraṁ Sarvasampadām Lokābhirāmaṁ Śrīrāmaṁ Bhūyo Bhūyo Namāmyaham",
+        "sa": "आपदामपहर्तारं दातारं सर्वसम्पदाम्। लोकाभिरामं श्रीरामं भूयो भूयो नमाम्यहम्॥",
+        "pa": "ਆਪਦਾਮਪਹਰ੍ਤਾਰਂ ਦਾਤਾਰਂ ਸਰ੍ਵਸਮ੍ਪਦਾਮ੍। ਲੋਕਾਭਿਰਾਮਂ ਸ਼੍ਰੀਰਾਮਂ ਭੂਯੋ ਭੂਯੋ ਨਮਾਮ੍ਯਹਮ੍॥",
+        "gu": "આપદામપહર્તારં દાતારં સર્વસમ્પદામ્। લોકાભિરામં શ્રીરામં ભૂયો ભૂયો નમામ્યહમ્॥",
+        "mr": "आपदामपहर्तारं दातारं सर्वसम्पदाम्। लोकाभिरामं श्रीरामं भूयो भूयो नमाम्यहम्॥",
+        "bn": "আপদামপহর্তারং দাতারং সর্বসম্পদাম্। লোকাভিরামং শ্রীরামং ভূযো ভূযো নমাম্যহম্॥",
+        "as": "আপদামপহৰ্তাৰং দাতাৰং সৰ্ৱসম্পদাম্। লোকাভিৰামং শ্ৰীৰামং ভূযো ভূযো নমাম্যহম্॥",
+        "ta": "ஆபதாமபஹர்தாரம் தாதாரம் ஸர்வஸம்பதாம். லோகாபிராமம் ஶ்ரீராமம் பூயோ பூயோ நமாம்யஹம்..",
+        "te": "ఆపదామపహర్తారం దాతారం సర్వసమ్పదామ్। లోకాభిరామం శ్రీరామం భూయో భూయో నమామ్యహమ్॥",
+        "kn": "ಆಪದಾಮಪಹರ್ತಾರಂ ದಾತಾರಂ ಸರ್ವಸಮ್ಪದಾಮ್। ಲೋಕಾಭಿರಾಮಂ ಶ್ರೀರಾಮಂ ಭೂಯೋ ಭೂಯೋ ನಮಾಮ್ಯಹಮ್॥",
+        "ml": "ആപദാമപഹര്താരം ദാതാരം സര്വസമ്പദാമ്। ലോകാഭിരാമം ശ്രീരാമം ഭൂയോ ഭൂയോ നമാമ്യഹമ്॥",
+        "or": "ଆପଦାମପହର୍ତାରଂ ଦାତାରଂ ସର୍ବସମ୍ପଦାମ୍। ଲୋକାଭିରାମଂ ଶ୍ରୀରାମଂ ଭୂଯୋ ଭୂଯୋ ନମାମ୍ଯହମ୍॥",
+        "ne": "आपदामपहर्तारं दातारं सर्वसम्पदाम्। लोकाभिरामं श्रीरामं भूयो भूयो नमाम्यहम्॥",
+        "fr": "Āpadāmapahartāraṁ Dātāraṁ Sarvasampadām Lokābhirāmaṁ Śrīrāmaṁ Bhūyo Bhūyo Namāmyaham",
+        "de": "Āpadāmapahartāraṁ Dātāraṁ Sarvasampadām Lokābhirāmaṁ Śrīrāmaṁ Bhūyo Bhūyo Namāmyaham",
+        "es": "Āpadāmapahartāraṁ Dātāraṁ Sarvasampadām Lokābhirāmaṁ Śrīrāmaṁ Bhūyo Bhūyo Namāmyaham",
+        "pt": "Āpadāmapahartāraṁ Dātāraṁ Sarvasampadām Lokābhirāmaṁ Śrīrāmaṁ Bhūyo Bhūyo Namāmyaham",
+        "id": "Āpadāmapahartāraṁ Dātāraṁ Sarvasampadām Lokābhirāmaṁ Śrīrāmaṁ Bhūyo Bhūyo Namāmyaham",
+        "th": "Āpadāmapahartāraṁ Dātāraṁ Sarvasampadām Lokābhirāmaṁ Śrīrāmaṁ Bhūyo Bhūyo Namāmyaham"
       },
       "description": {
         "hi": "भगवान श्रीराम की प्रसिद्ध स्तुति, जो संकटों से रक्षा, समृद्धि एवं दिव्य कृपा की प्राप्ति के लिए जपी जाती है।",
-        "en": "A celebrated prayer to Lord Rama seeking protection from difficulties, prosperity, and divine grace."
+        "en": "A celebrated prayer to Lord Rama seeking protection from difficulties, prosperity, and divine grace.",
+        "sa": "भगवतः श्रीरामस्य प्रसिद्धा स्तुतिः, या संकटभ्यः रक्षायै समृद्ध्यै दिव्यकृपाप्राप्तये च जप्यते।",
+        "pa": "ਭਗਵਾਨ ਸ੍ਰੀ ਰਾਮ ਦੀ ਪ੍ਰਸਿੱਧ ਉਸਤਤ, ਜੋ ਸੰਕਟਾਂ ਤੋਂ ਰੱਖਿਆ, ਖੁਸ਼ਹਾਲੀ ਅਤੇ ਦੈਵੀ ਕਿਰਪਾ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਜਪੀ ਜਾਂਦੀ ਹੈ।",
+        "gu": "ભગવાન શ્રીરામની પ્રસિદ્ધ સ્તુતિ, જે સંકટોથી રક્ષા, સમૃદ્ધિ અને દિવ્ય કૃપાની પ્રાપ્તિ માટે જપવામાં આવે છે.",
+        "mr": "भगवान श्रीरामांची प्रसिद्ध स्तुती, जी संकटांपासून संरक्षण, समृद्धी आणि दैवी कृपेसाठी जपली जाते.",
+        "bn": "ভগবান শ্রী রামের প্রসিদ্ধ স্তুতি, যা বিপদ থেকে রক্ষা, সমৃদ্ধি ও দিব্য কৃপা লাভের জন্য জপ করা হয়।",
+        "as": "ভগৱান শ্ৰীৰামৰ প্ৰসিদ্ধ স্তুতি, যি বিপদৰ পৰা ৰক্ষা, সমৃদ্ধি আৰু দৈৱিক কৃপা লাভৰ বাবে জপ কৰা হয়।",
+        "ta": "துன்பங்களிலிருந்து பாதுகாப்பு, வளம் மற்றும் தெய்வீக அருள் வேண்டி பாராயணம் செய்யப்படும் பகவான் ஸ்ரீ ராமரின் புகழ்பெற்ற துதி.",
+        "te": "ఆపదల నుండి రక్షణ, సమృద్ధి మరియు దైవానుగ్రహం కోసం పఠించే శ్రీరాముని ప్రసిద్ధ స్తుతి.",
+        "kn": "ಕಷ್ಟಗಳಿಂದ ರಕ್ಷಣೆ, ಸಮೃದ್ಧಿ ಮತ್ತು ದೈವಿಕ ಕೃಪೆಗಾಗಿ ಪಠಿಸುವ ಭಗವಾನ್ ಶ್ರೀರಾಮನ ಪ್ರಸಿದ್ಧ ಸ್ತುತಿ.",
+        "ml": "ആപത്തുകളിൽ നിന്നുള്ള സംരക്ഷണത്തിനും സമൃദ്ധിക്കും ദൈവാനുഗ്രഹത്തിനുമായി ജപിക്കുന്ന ശ്രീരാമന്റെ പ്രശസ്തമായ സ്തുതി.",
+        "or": "ବିପଦରୁ ରକ୍ଷା, ସମୃଦ୍ଧି ଏବଂ ଦିବ୍ୟ କୃପା ପ୍ରାପ୍ତି ପାଇଁ ଜପ କରାଯାଉଥିବା ଭଗବାନ ଶ୍ରୀରାମଙ୍କର ପ୍ରସିଦ୍ଧ ସ୍ତୁତି।",
+        "ne": "सङ्कटबाट रक्षा, समृद्धि र दिव्य कृपा प्राप्तिका लागि जपिने भगवान श्रीरामको प्रसिद्ध स्तुति।",
+        "fr": "Une prière célèbre adressée au Seigneur Rama pour demander la protection contre les épreuves, la prospérité et la grâce divine.",
+        "de": "Ein berühmtes Gebet an Gott Rama um Schutz vor Schwierigkeiten, Wohlstand und göttliche Gnade.",
+        "es": "Una célebre oración al Señor Rama para pedir protección ante las dificultades, prosperidad y gracia divina.",
+        "pt": "Uma célebre oração ao Senhor Rama pedindo proteção contra dificuldades, prosperidade e graça divina.",
+        "id": "Doa pujian terkenal kepada Dewa Rama untuk memohon perlindungan dari kesulitan, kemakmuran, dan rahmat ilahi.",
+        "th": "บทสวดสรรเสริญพระรามอันเลื่องชื่อ เพื่อขอความคุ้มครองจากภัยพิบัติ ความเจริญรุ่งเรือง และพระเมตตาอันศักดิ์สิทธิ์"
       },
       "meaning": {
         "hi": "मैं बार-बार भगवान श्रीराम को प्रणाम करता हूँ, जो सभी आपदाओं का नाश करने वाले एवं समस्त सम्पत्तियों के दाता हैं।",
-        "en": "I repeatedly bow to Lord Rama, the remover of all calamities and the bestower of every blessing."
+        "en": "I repeatedly bow to Lord Rama, the remover of all calamities and the bestower of every blessing.",
+        "sa": "सर्वापदां हर्तारं सर्वसम्पदां दातारं भगवान् श्रीरामं पुनः पुनः प्रणमामि।",
+        "pa": "ਮੈਂ ਵਾਰ-ਵਾਰ ਭਗਵਾਨ ਸ੍ਰੀ ਰਾਮ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ, ਜੋ ਸਾਰੀਆਂ ਮੁਸੀਬਤਾਂ ਦਾ ਨਾਸ਼ ਕਰਨ ਵਾਲੇ ਅਤੇ ਸਾਰੀਆਂ ਬਰਕਤਾਂ ਦੇ ਦਾਤਾ ਹਨ।",
+        "gu": "હું વારંવાર ભગવાન શ્રીરામને પ્રણામ કરું છું, જે સર્વ આપત્તિઓના હરનાર અને સર્વ સંપત્તિઓના દાતા છે.",
+        "mr": "सर्व आपत्ती दूर करणाऱ्या आणि सर्व ऐश्वर्य देणाऱ्या भगवान श्रीरामांना मी वारंवार वंदन करतो.",
+        "bn": "আমি বারবার ভগবান শ্রী রামকে প্রণাম করি, যিনি সকল বিপদের বিনাশকারী এবং সর্বসম্পদের দাতা।",
+        "as": "মই বাৰে বাৰে ভগৱান শ্ৰীৰামক প্ৰণাম জনাওঁ, যি সকলো বিপদ নাশকাৰী আৰু সকলো সম্পদৰ দাতা।",
+        "ta": "எல்லா துன்பங்களையும் நீக்குபவரும், சகல செல்வங்களையும் அருளுபவருமான பகவான் ஸ்ரீ ராமரை நான் மீண்டும் மீண்டும் வணங்குகிறேன்.",
+        "te": "సకల ఆపదలను హరించేవాడు, సర్వ సంపదలను ప్రసాదించేవాడైన శ్రీరామునికి నేను మళ్ళీ మళ్ళీ నమస్కరిస్తున్నాను.",
+        "kn": "ಎಲ್ಲಾ ಆಪತ್ತುಗಳನ್ನು ದೂರ ಮಾಡುವ ಮತ್ತು ಸಕಲ ಸಂಪತ್ತುಗಳನ್ನು ನೀಡುವ ಭಗವಾನ್ ಶ್ರೀರಾಮನಿಗೆ ನಾನು ಮತ್ತೆ ಮತ್ತೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "എല്ലാ ആപത്തുകളെയും അകറ്റുന്നവനും സർവ്വ ഐശ്വര്യങ്ങളും നൽകുന്നവനുമായ ഭഗവാൻ ശ്രീരാമനെ ഞാൻ വീണ്ടും വീണ്ടും വന്ദിക്കുന്നു.",
+        "or": "ସମସ୍ତ ବିପଦକୁ ଦୂର କରୁଥିବା ଏବଂ ସର୍ବ ସମ୍ପଦର ଦାତା ଭଗବାନ ଶ୍ରୀରାମଙ୍କୁ ମୁଁ ବାରମ୍ବାର ପ୍ରଣାମ କରୁଛି।",
+        "ne": "सम्पूर्ण आपदाहरू नाश गर्ने र समस्त सम्पत्ति प्रदान गर्ने भगवान श्रीरामलाई म बारम्बार प्रणाम गर्दछु।",
+        "fr": "Je m’incline sans cesse devant le Seigneur Rama, celui qui éloigne toutes les calamités et accorde tous les bienfaits.",
+        "de": "Ich verneige mich immer wieder vor Gott Rama, dem Beseitiger allen Unglücks und Spender jedes Segens.",
+        "es": "Me inclino repetidamente ante el Señor Rama, el destructor de todas las calamidades y otorgante de toda bendición.",
+        "pt": "Eu me curvo repetidamente diante do Senhor Rama, aquele que remove todas as calamidades e concede todas as bênçãos.",
+        "id": "Saya berulang kali bersujud kepada Dewa Rama, penghapus segala malapetaka dan pemberi segala berkah.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระรามครั้งแล้วครั้งเล่า ผู้ทรงขจัดเภทภัยทั้งปวงและประทานพรอันประเสริฐทุกประการ"
       },
       "keywords": {
         "hi": [
@@ -36,6 +126,114 @@
           "shri rama",
           "protection mantra",
           "ram"
+        ],
+        "sa": [
+          "आपदामपहर्तारम्",
+          "श्रीरामः",
+          "रक्षामन्त्रः",
+          "रामः"
+        ],
+        "pa": [
+          "ਆਪਦਾਮਪਹਰਤਾਰਮ",
+          "ਸ੍ਰੀ ਰਾਮ",
+          "ਰੱਖਿਆ ਮੰਤਰ",
+          "ਰਾਮ"
+        ],
+        "gu": [
+          "આપદામપહર્તારમ્",
+          "શ્રીરામ",
+          "સંકટ નાશ",
+          "રક્ષા મંત્ર"
+        ],
+        "mr": [
+          "आपदामपहर्तारम्",
+          "श्रीराम",
+          "संकट निवारण",
+          "रक्षा मंत्र"
+        ],
+        "bn": [
+          "আপদামপহর্তারম",
+          "শ্রী রাম",
+          "রক্ষামন্ত্র",
+          "রাম"
+        ],
+        "as": [
+          "আপদামপহৰ্তাৰম",
+          "শ্ৰীৰাম",
+          "ৰক্ষামন্ত্ৰ",
+          "ৰাম"
+        ],
+        "ta": [
+          "ஆபதாமபஹர்தாரம்",
+          "ஸ்ரீ ராமர்",
+          "பாதுகாப்பு மந்திரம்",
+          "ராமா"
+        ],
+        "te": [
+          "ఆపదామపహర్తారం",
+          "శ్రీరాముడు",
+          "రక్షా మంత్రం",
+          "రామ"
+        ],
+        "kn": [
+          "ಆಪದಾಮಪಹರ್ತಾರಂ",
+          "ಶ್ರೀರಾಮ",
+          "ರಕ್ಷಾ ಮಂತ್ರ",
+          "ರಾಮ"
+        ],
+        "ml": [
+          "ആപദാമപഹർത്താരം",
+          "ശ്രീരാമൻ",
+          "രക്ഷാ മന്ത്രം",
+          "രാമ"
+        ],
+        "or": [
+          "ଆପଦାମପହର୍ତ୍ତାରମ୍",
+          "ଶ୍ରୀରାମ",
+          "ସଙ୍କଟ ନାଶ",
+          "ରକ୍ଷା ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "आपदामपहर्तारम्",
+          "श्रीराम",
+          "रक्षा मन्त्र",
+          "राम"
+        ],
+        "fr": [
+          "apadamapahartaram",
+          "shri rama",
+          "mantra de protection",
+          "rama"
+        ],
+        "de": [
+          "apadamapahartaram",
+          "shri rama",
+          "schutzmantra",
+          "rama"
+        ],
+        "es": [
+          "apadamapahartaram",
+          "shri rama",
+          "mantra de protección",
+          "rama"
+        ],
+        "pt": [
+          "apadamapahartaram",
+          "shri rama",
+          "mantra de proteção",
+          "rama"
+        ],
+        "id": [
+          "apadamapahartaram",
+          "shri rama",
+          "mantra perlindungan",
+          "rama"
+        ],
+        "th": [
+          "อาปทามปหรตารัม",
+          "พระราม",
+          "มนต์คุ้มครอง",
+          "บทสวดพระราม"
         ]
       },
       "audio": ""

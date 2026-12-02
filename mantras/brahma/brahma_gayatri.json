@@ -3,45 +3,119 @@
   "id": "brahma_gayatri",
   "category": "brahma",
   "title": {
+    "en": "Brahma Gayatri Mantra",
     "hi": "ब्रह्मा गायत्री मंत्र",
-    "en": "Brahma Gayatri Mantra"
+    "sa": "ब्रह्मा गायत्रीमन्त्रः",
+    "pa": "ਬ੍ਰਹਮਾ ਗਾਇਤ੍ਰੀ ਮੰਤਰ",
+    "gu": "બ્રહ્મા ગાયત્રી મંત્ર",
+    "mr": "ब्रह्मा गायत्री मंत्र",
+    "bn": "ব্রহ্মা গায়ত্রী মন্ত্র",
+    "as": "ব্ৰহ্মা গায়ত্ৰী মন্ত্ৰ",
+    "ta": "பிரம்மா காயத்ரி மந்திரம்",
+    "te": "బ్రహ్మ గాయత్రీ మంత్రం",
+    "kn": "ಬ್ರಹ್ಮ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+    "ml": "ബ്രഹ്മ ഗായത്രീ മന്ത്രം",
+    "or": "ବ୍ରହ୍ମା ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+    "ne": "ब्रह्मा गायत्री मन्त्र",
+    "fr": "Mantra Gayatri de Brahma",
+    "de": "Brahma-Gayatri-Mantra",
+    "es": "Mantra Gayatri de Brahma",
+    "pt": "Mantra Gayatri de Brahma",
+    "id": "Mantra Gayatri Brahma",
+    "th": "มนตราคายตรีพระพรหม"
   },
   "mantras": [
     {
       "id": "brahma_gayatri",
       "title": {
+        "en": "Brahma Gayatri Mantra",
         "hi": "ब्रह्मा गायत्री मंत्र",
-        "en": "Brahma Gayatri Mantra"
+        "sa": "ब्रह्मा गायत्रीमन्त्रः",
+        "pa": "ਬ੍ਰਹਮਾ ਗਾਇਤ੍ਰੀ ਮੰਤਰ",
+        "gu": "બ્રહ્મા ગાયત્રી મંત્ર",
+        "mr": "ब्रह्मा गायत्री मंत्र",
+        "bn": "ব্রহ্মা গায়ত্রী মন্ত্র",
+        "as": "ব্ৰহ্মা গায়ত্ৰী মন্ত্ৰ",
+        "ta": "பிரம்மா காயத்ரி மந்திரம்",
+        "te": "బ్రహ్మ గాయత్రీ మంత్రం",
+        "kn": "ಬ್ರಹ್ಮ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+        "ml": "ബ്രഹ്മ ഗായത്രീ മന്ത്രം",
+        "or": "ବ୍ରହ୍ମା ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+        "ne": "ब्रह्मा गायत्री मन्त्र",
+        "fr": "Mantra Gayatri de Brahma",
+        "de": "Brahma-Gayatri-Mantra",
+        "es": "Mantra Gayatri de Brahma",
+        "pt": "Mantra Gayatri de Brahma",
+        "id": "Mantra Gayatri Brahma",
+        "th": "มนตราคายตรีพระพรหม"
       },
       "mantra": {
         "hi": "ॐ वेदात्मने च विद्महे हिरण्यगर्भाय धीमहि । तन्नो ब्रह्मा प्रचोदयात् ॥\n\nॐ चतुर्मुखाय विद्महे कमण्डलुधराय धीमहि । तन्नो ब्रह्मा प्रचोदयात् ॥",
-        "en": "Om Vedatmane Cha Vidmahe Hiranyagarbhaya Dhimahi Tanno Brahma Prachodayat. \n\nOm Chaturmukhaya Vidmahe Kamandaludharaya Dhimahi Tanno Brahma Prachodayat. "
+        "en": "Om Vedatmane Cha Vidmahe Hiranyagarbhaya Dhimahi Tanno Brahma Prachodayat. \n\nOm Chaturmukhaya Vidmahe Kamandaludharaya Dhimahi Tanno Brahma Prachodayat. ",
+        "sa": "ॐ वेदात्मने च विद्महे हिरण्यगर्भाय धीमहि । तन्नो ब्रह्मा प्रचोदयात् ॥\n\nॐ चतुर्मुखाय विद्महे कमण्डलुधराय धीमहि । तन्नो ब्रह्मा प्रचोदयात् ॥",
+        "pa": "ॐ ਵੇਦਾਤ੍ਮਨੇ ਚ ਵਿਦ੍ਮਹੇ ਹਿਰਣ੍ਯਗਰ੍ਭਾਯ ਧੀਮਹਿ । ਤਨ੍ਨੋ ਬ੍ਰਹ੍ਮਾ ਪ੍ਰਚੋਦਯਾਤ੍ ॥\n\nॐ ਚਤੁਰ੍ਮੁਖਾਯ ਵਿਦ੍ਮਹੇ ਕਮਣ੍ਡਲੁਧਰਾਯ ਧੀਮਹਿ । ਤਨ੍ਨੋ ਬ੍ਰਹ੍ਮਾ ਪ੍ਰਚੋਦਯਾਤ੍ ॥",
+        "gu": "ૐ વેદાત્મને ચ વિદ્મહે હિરણ્યગર્ભાય ધીમહિ । તન્નો બ્રહ્મા પ્રચોદયાત્ ॥\n\nૐ ચતુર્મુખાય વિદ્મહે કમણ્ડલુધરાય ધીમહિ । તન્નો બ્રહ્મા પ્રચોદયાત્ ॥",
+        "mr": "ॐ वेदात्मने च विद्महे हिरण्यगर्भाय धीमहि । तन्नो ब्रह्मा प्रचोदयात् ॥\n\nॐ चतुर्मुखाय विद्महे कमण्डलुधराय धीमहि । तन्नो ब्रह्मा प्रचोदयात् ॥",
+        "bn": "ॐ বেদাত্মনে চ বিদ্মহে হিরণ্যগর্ভায ধীমহি । তন্নো ব্রহ্মা প্রচোদযাত্ ॥\n\nॐ চতুর্মুখায বিদ্মহে কমণ্ডলুধরায ধীমহি । তন্নো ব্রহ্মা প্রচোদযাত্ ॥",
+        "as": "ॐ ৱেদাত্মনে চ ৱিদ্মহে হিৰণ্যগৰ্ভায ধীমহি । তন্নো ব্ৰহ্মা প্ৰচোদযাত্ ॥\n\nॐ চতুৰ্মুখায ৱিদ্মহে কমণ্ডলুধৰায ধীমহি । তন্নো ব্ৰহ্মা প্ৰচোদযাত্ ॥",
+        "ta": "ஓம் வேதாத்மநே ச வித்மஹே ஹிரண்யகர்பாய தீமஹி . தந்நோ ப்ரஹ்மா ப்ரசோதயாத் ..\n\nஓம் சதுர்முகாய வித்மஹே கமண்டலுதராய தீமஹி . தந்நோ ப்ரஹ்மா ப்ரசோதயாத் ..",
+        "te": "ఓం వేదాత్మనే చ విద్మహే హిరణ్యగర్భాయ ధీమహి । తన్నో బ్రహ్మా ప్రచోదయాత్ ॥\n\nఓం చతుర్ముఖాయ విద్మహే కమణ్డలుధరాయ ధీమహి । తన్నో బ్రహ్మా ప్రచోదయాత్ ॥",
+        "kn": "ಓಂ ವೇದಾತ್ಮನೇ ಚ ವಿದ್ಮಹೇ ಹಿರಣ್ಯಗರ್ಭಾಯ ಧೀಮಹಿ । ತನ್ನೋ ಬ್ರಹ್ಮಾ ಪ್ರಚೋದಯಾತ್ ॥\n\nಓಂ ಚತುರ್ಮುಖಾಯ ವಿದ್ಮಹೇ ಕಮಣ್ಡಲುಧರಾಯ ಧೀಮಹಿ । ತನ್ನೋ ಬ್ರಹ್ಮಾ ಪ್ರಚೋದಯಾತ್ ॥",
+        "ml": "ഓം വേദാത്മനേ ച വിദ്മഹേ ഹിരണ്യഗര്ഭായ ധീമഹി । തന്നോ ബ്രഹ്മാ പ്രചോദയാത് ॥\n\nഓം ചതുര്മുഖായ വിദ്മഹേ കമണ്ഡലുധരായ ധീമഹി । തന്നോ ബ്രഹ്മാ പ്രചോദയാത് ॥",
+        "or": "ଓଁ ବେଦାତ୍ମନେ ଚ ବିଦ୍ମହେ ହିରଣ୍ଯଗର୍ଭାଯ ଧୀମହି । ତନ୍ନୋ ବ୍ରହ୍ମା ପ୍ରଚୋଦଯାତ୍ ॥\n\nଓଁ ଚତୁର୍ମୁଖାଯ ବିଦ୍ମହେ କମଣ୍ଡଲୁଧରାଯ ଧୀମହି । ତନ୍ନୋ ବ୍ରହ୍ମା ପ୍ରଚୋଦଯାତ୍ ॥",
+        "ne": "ॐ वेदात्मने च विद्महे हिरण्यगर्भाय धीमहि । तन्नो ब्रह्मा प्रचोदयात् ॥\n\nॐ चतुर्मुखाय विद्महे कमण्डलुधराय धीमहि । तन्नो ब्रह्मा प्रचोदयात् ॥",
+        "fr": "Om Vedatmane Cha Vidmahe Hiranyagarbhaya Dhimahi Tanno Brahma Prachodayat. \n\nOm Chaturmukhaya Vidmahe Kamandaludharaya Dhimahi Tanno Brahma Prachodayat. ",
+        "de": "Om Vedatmane Cha Vidmahe Hiranyagarbhaya Dhimahi Tanno Brahma Prachodayat. \n\nOm Chaturmukhaya Vidmahe Kamandaludharaya Dhimahi Tanno Brahma Prachodayat. ",
+        "es": "Om Vedatmane Cha Vidmahe Hiranyagarbhaya Dhimahi Tanno Brahma Prachodayat. \n\nOm Chaturmukhaya Vidmahe Kamandaludharaya Dhimahi Tanno Brahma Prachodayat. ",
+        "pt": "Om Vedatmane Cha Vidmahe Hiranyagarbhaya Dhimahi Tanno Brahma Prachodayat. \n\nOm Chaturmukhaya Vidmahe Kamandaludharaya Dhimahi Tanno Brahma Prachodayat. ",
+        "id": "Om Vedatmane Cha Vidmahe Hiranyagarbhaya Dhimahi Tanno Brahma Prachodayat. \n\nOm Chaturmukhaya Vidmahe Kamandaludharaya Dhimahi Tanno Brahma Prachodayat. ",
+        "th": "Om Vedatmane Cha Vidmahe Hiranyagarbhaya Dhimahi Tanno Brahma Prachodayat. \n\nOm Chaturmukhaya Vidmahe Kamandaludharaya Dhimahi Tanno Brahma Prachodayat. "
       },
       "description": {
+        "en": "A devotional chant associated with Brahma Gayatri Mantra, traditionally used for remembrance, reflection, and focused spiritual practice.",
         "hi": "सृष्टिकर्ता ब्रह्मा के ज्ञान और सृजन के प्रतीकात्मक स्वरूप का ध्यान।",
-        "en": "A devotional chant associated with Brahma Gayatri Mantra, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "sa": "सृष्टिकर्तुः ब्रह्मणः ज्ञानस्य सृजनस्य च प्रतीकात्मकस्वरूपस्य ध्यानम्।",
+        "pa": "ਸ੍ਰਿਸ਼ਟੀਕਰਤਾ ਬ੍ਰਹਮਾ ਦੇ ਗਿਆਨ ਅਤੇ ਸਿਰਜਣਾ ਦੇ ਪ੍ਰਤੀਕਾਤਮਕ ਰੂਪ ਦਾ ਧਿਆਨ।",
+        "gu": "સૃષ્ટિકર્તા બ્રહ્માના જ્ઞાન અને સર્જનના પ્રતીકાત્મક સ્વરૂપનું ધ્યાન.",
+        "mr": "सृष्टिकर्ते ब्रह्मा यांच्या ज्ञान आणि सृजनाच्या प्रतीकात्मक स्वरूपाचे ध्यान.",
+        "bn": "সৃষ্টিকর্তা ব্রহ্মার জ্ঞান ও সৃষ্টির প্রতীকী স্বরূপের ধ্যান।",
+        "as": "সৃষ্টিকৰ্তা ব্ৰহ্মাৰ জ্ঞান আৰু সৃষ্টিৰ প্ৰতীকাত্মক স্বৰূপৰ ধ্যান।",
+        "ta": "படைப்புக் கடவுளான பிரம்ம தேவரின் ஞானம் மற்றும் படைப்புத் தத்துவத்தைத் தியானிக்கும் பக்தி மந்திரம்.",
+        "te": "సృష్టికర్త అయిన బ్రహ్మ దేవుని జ్ఞానం మరియు సృష్టి స్వరూపాన్ని ధ్యానించే పవిత్ర మంత్రం.",
+        "kn": "ಸೃಷ್ಟಿಕರ್ತನಾದ ಬ್ರಹ್ಮನ ಜ್ಞಾನ ಮತ್ತು ಸೃಷ್ಟಿಯ ಪ್ರತೀಕಾತ್ಮಕ ಸ್ವರೂಪದ ಧ್ಯಾನ.",
+        "ml": "സൃഷ്ടികർത്താവായ ബ്രഹ്മാവിന്റെ ജ്ഞാനത്തെയും സൃഷ്ടിഭാവത്തെയും ധ്യാനിക്കുന്ന ഭക്തിമന്ത്രം.",
+        "or": "ସୃଷ୍ଟିକର୍ତ୍ତା ବ୍ରହ୍ମାଙ୍କ ଜ୍ଞାନ ଏବଂ ସୃଷ୍ଟିର ପ୍ରତୀକାତ୍ମକ ସ୍ୱରୂପର ଧ୍ୟାନ।",
+        "ne": "सृष्टिकर्ता ब्रह्माको ज्ञान र सृजनाको प्रतीकात्मक स्वरूपको ध्यान।",
+        "fr": "Un chant dévotionnel associé au Mantra Gayatri de Brahma, utilisé pour le recueillement, la réflexion et la pratique spirituelle.",
+        "de": "Ein Andachtsgesang zum Brahma-Gayatri-Mantra, der traditionell zur Besinnung, Einkehr und spirituellen Praxis verwendet wird.",
+        "es": "Un canto devocional asociado con el Mantra Gayatri de Brahma, utilizado tradicionalmente para la reflexión y la práctica espiritual.",
+        "pt": "Um cântico devocional associado ao Mantra Gayatri de Brahma, usado tradicionalmente para reflexão e prática espiritual.",
+        "id": "Nyanyian devosi yang terkait dengan Mantra Gayatri Brahma, digunakan secara tradisional untuk perenungan dan praktik spiritual.",
+        "th": "บทสวดบูชาอันเกี่ยวเนื่องกับมนตราคายตรีพระพรหม ใช้เพื่อการรำลึก ภาวนา และการปฏิบัติธรรมอย่างมีสมาธิ"
       },
       "meaning": {
+        "en": "Om, let us seek to know the Soul of the Vedas, and meditate on the Golden Womb. May Lord Brahma illuminate our intellect. \nOm, let us seek to know the four-faced God, and meditate on the deity holding the Kamandalu. May Lord Brahma illuminate our intellect.",
         "hi": "ॐ, हम वेदों की आत्मा को जानने का प्रयास करें, और हिरण्यगर्भ का ध्यान करें। वह भगवान ब्रह्मा हमारी बुद्धि को प्रबुद्ध करें। \nॐ, हम चार मुखों वाले ईश्वर को जानने का प्रयास करें, और कमंडल धारण करने वाले देव का ध्यान करें। वह भगवान ब्रह्मा हमारी बुद्धि को प्रबुद्ध करें। ",
-        "en": "Om, let us seek to know the Soul of the Vedas, and meditate on the Golden Womb. May Lord Brahma illuminate our intellect. \nOm, let us seek to know the four-faced God, and meditate on the deity holding the Kamandalu. May Lord Brahma illuminate our intellect."
+        "sa": "ॐ, वयं वेदानाम् आत्मानं वेत्तुं प्रयतामहे, हिरण्यगर्भं च ध्यायामः। सः भगवान् ब्रह्मा अस्माकं बुद्धिं प्रबोधयतु।\nॐ, वयं चतुर्मुखं देवं वेत्तुं प्रयतामहे, कमण्डलुधरं देवं च ध्यायामः। सः भगवान् ब्रह्मा अस्माकं बुद्धिं प्रबोधयतु।",
+        "pa": "ਓਮ, ਅਸੀਂ ਵੇਦਾਂ ਦੀ ਆਤਮਾ ਨੂੰ ਜਾਣਨ ਦਾ ਯਤਨ ਕਰੀਏ ਅਤੇ ਹਿਰਣਯਗਰਭ ਦਾ ਧਿਆਨ ਕਰੀਏ। ਉਹ ਭਗਵਾਨ ਬ੍ਰਹਮਾ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਨ।\nਓਮ, ਅਸੀਂ ਚਾਰ ਮੁਖਾਂ ਵਾਲੇ ਈਸ਼ਵਰ ਨੂੰ ਜਾਣਨ ਦਾ ਯਤਨ ਕਰੀਏ ਅਤੇ ਕਮੰਡਲ ਧਾਰਨ ਕਰਨ ਵਾਲੇ ਦੇਵ ਦਾ ਧਿਆਨ ਕਰੀਏ। ਉਹ ਭਗਵਾਨ ਬ੍ਰਹਮਾ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਨ।",
+        "gu": "ઓમ, આપણે વેદોના આત્માને જાણવાનો પ્રયાસ કરીએ અને હિરણ્યગર્ભનું ધ્યાન ધરીએ. તે ભગવાન બ્રહ્મા આપણી બુદ્ધિને પ્રબુદ્ધ કરે.\nઓમ, આપણે ચાર મુખવાળા ઈશ્વરને જાણવાનો પ્રયાસ કરીએ અને કમંડળ ધારણ કરનાર દેવનું ધ્યાન ધરીએ. તે ભગવાન બ્રહ્મા આપણી બુદ્ધિને પ્રબુદ્ધ કરે.",
+        "mr": "ॐ, आपण वेदांच्या आत्म्याला जाणून घेण्याचा प्रयत्न करूया आणि हिरण्यगर्भाचे ध्यान करूया. ते भगवान ब्रह्मा आपली बुद्धी प्रबुद्ध करोत.\nॐ, आपण चार मुख असलेल्या ईश्वराला जाणून घेण्याचा प्रयत्न करूया आणि कमंडलू धारण करणाऱ्या देवाचे ध्यान करूया. ते भगवान ब्रह्मा आपली बुद्धी प्रबुद्ध करोत.",
+        "bn": "ওঁ, আমরা বেদের আত্মাকে জানার চেষ্টা করি এবং হিরণ্যগর্ভের ধ্যান করি। সেই ভগবান ব্রহ্মা আমাদের বুদ্ধিকে প্রবুদ্ধ করুন।\nওঁ, আমরা চতুর্মুখ ঈশ্বরকে জানার চেষ্টা করি এবং কমণ্ডলুধারী দেবের ধ্যান করি। সেই ভগবান ব্রহ্মা আমাদের বুদ্ধিকে প্রবুদ্ধ করুন।",
+        "as": "ওঁ, আমি বেদৰ আত্মাক জানিবলৈ চেষ্টা কৰোঁ আৰু হিৰণ্যগৰ্ভৰ ধ্যান কৰোঁ। সেই ভগৱান ব্ৰহ্মাই আমাৰ বুদ্ধিক প্ৰবুদ্ধ কৰক।\nওঁ, আমি চাৰি মুখৰ ঈশ্বৰক জানিবলৈ চেষ্টা কৰোঁ আৰু কমণ্ডলু ধাৰণ কৰা দেৱতাৰ ধ্যান কৰোঁ। সেই ভগৱান ব্ৰহ্মাই আমাৰ বুদ্ধিক প্ৰবুদ্ধ কৰক।",
+        "ta": "ஓம், வேதங்களின் ஆன்மாவை அறிந்துகொள்ள முயல்வோமாக, ஹிரண்யகர்ப்பனைத் தியானிப்போமாக. பகவான் பிரம்மா நம் அறிவை ஒளிரச் செய்வாராக.\nஓம், நான்முகக் கடவுளை அறிந்துகொள்ள முயல்வோமாக, கமண்டலம் ஏந்திய தேவனைத் தியானிப்போமாக. பகவான் பிரம்மா நம் அறிவை ஒளிரச் செய்வாராக.",
+        "te": "ఓం, వేదాల ఆత్మను తెలుసుకుందాం, హిరణ్యగర్భుని ధ్యానిద్దాం. ఆ బ్రహ్మ దేవుడు మన బుద్ధిని ప్రకాశింపజేయుగాక.\nఓం, చతుర్ముఖుడైన ఆ దేవుని తెలుసుకుందాం, కమండలధారి అయిన దేవుని ధ్యానిద్దాం. ఆ బ్రహ్మ దేవుడు మన బుద్ధిని ప్రకాశింపజేయుగాక.",
+        "kn": "ಓಂ, ವೇದಗಳ ಆತ್ಮವನ್ನು ಅರಿಯಲು ಪ್ರಯತ್ನಿಸೋಣ ಮತ್ತು ಹಿರಣ್ಯಗರ್ಭನನ್ನು ಧ್ಯಾನಿಸೋಣ. ಭಗವಾನ್ ಬ್ರಹ್ಮನು ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಬೆಳಗಿಸಲಿ.\nಓಂ, ನಾಲ್ಕು ಮುಖಗಳ ದೇವರನ್ನು ಅರಿಯಲು ಪ್ರಯತ್ನಿಸೋಣ ಮತ್ತು ಕಮಂಡಲಧಾರಿಯಾದ ದೇವರನ್ನು ಧ್ಯಾನಿಸೋಣ. ಭಗವಾನ್ ಬ್ರಹ್ಮನು ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಬೆಳಗಿಸಲಿ.",
+        "ml": "ഓം, വേദങ്ങളുടെ ആത്മാവിനെ നാം അറിയുക, ഹിരണ്യഗർഭനെ ധ്യാനിക്കുക. ഭഗവാൻ ബ്രഹ്മാവ് നമ്മുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.\nഓം, ചതുർമുഖനായ ദൈവത്തെ നാം അറിയുക, കമണ്ഡലു ധരിച്ച ദേവനെ ധ്യാനിക്കുക. ഭഗവാൻ ബ്രഹ്മാവ് നമ്മുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.",
+        "or": "ଓଁ, ଆମେ ବେଦର ଆତ୍ମାକୁ ଜାଣିବାକୁ ଚେଷ୍ଟା କରୁ ଏବଂ ହିରଣ୍ୟଗର୍ଭଙ୍କୁ ଧ୍ୟାନ କରୁ। ସେହି ଭଗବାନ ବ୍ରହ୍ମା ଆମ ବୁଦ୍ଧିକୁ ପ୍ରବୁଦ୍ଧ କରନ୍ତୁ।\nଓଁ, ଆମେ ଚାରି ମୁଖ ବିଶିଷ୍ଟ ଈଶ୍ୱରଙ୍କୁ ଜାଣିବାକୁ ଚେଷ୍ଟା କରୁ ଏବଂ କମଣ୍ଡଳୁ ଧାରଣ କରିଥିବା ଦେବଙ୍କୁ ଧ୍ୟାନ କରୁ। ସେହି ଭଗବାନ ବ୍ରହ୍ମା ଆମ ବୁଦ୍ଧିକୁ ପ୍ରବୁଦ୍ଧ କରନ୍ତୁ।",
+        "ne": "ॐ, हामी वेदहरूको आत्मालाई जान्ने प्रयास गरौँ र हिरण्यगर्भको ध्यान गरौँ। ती भगवान् ब्रह्माले हाम्रो बुद्धिलाई प्रबुद्ध गरून्।\nॐ, हामी चार मुख भएका ईश्वरलाई जान्ने प्रयास गरौँ र कमण्डलु धारण गर्ने देवको ध्यान गरौँ। ती भगवान् ब्रह्माले हाम्रो बुद्धिलाई प्रबुद्ध गरून्।",
+        "fr": "Om, cherchons à connaître l’Âme des Védas et méditons sur la Matrice d’Or. Puisse le Seigneur Brahma illuminer notre intellect.\nOm, cherchons à connaître le Dieu aux quatre visages et méditons sur la divinité tenant le Kamandalu. Puisse le Seigneur Brahma illuminer notre intellect.",
+        "de": "Om, lasst uns danach streben, die Seele der Veden zu erkennen, und über den Goldenen Schoß meditieren. Möge Lord Brahma unseren Geist erleuchten.\nOm, lasst uns den viergesichtigen Gott erkennen und über die Gottheit mit dem Kamandalu meditieren. Möge Lord Brahma unseren Geist erleuchten.",
+        "es": "Om, busquemos conocer el Alma de los Vedas y meditemos en el Útero Dorado. Que el Señor Brahma ilumine nuestro intelecto.\nOm, busquemos conocer al Dios de cuatro rostros y meditemos en la deidad que sostiene el Kamandalu. Que el Señor Brahma ilumine nuestro intelecto.",
+        "pt": "Om, busquemos conhecer a Alma dos Vedas e meditemos no Útero Dourado. Que o Senhor Brahma ilumine nosso intelecto.\nOm, busquemos conhecer o Deus de quatro faces e meditemos na divindade que segura o Kamandalu. Que o Senhor Brahma ilumine nosso intelecto.",
+        "id": "Om, marilah kita mengenal Jiwa Weda dan bermeditasi pada Rahim Emas. Semoga Dewa Brahma menerangi budi kita.\nOm, marilah kita mengenal Tuhan berwajah empat dan bermeditasi pada dewa pemegang Kamandalu. Semoga Dewa Brahma menerangi budi kita.",
+        "th": "โอม ขอให้เราได้รู้แจ้งถึงจิตวิญญาณแห่งพระเวท และทำสมาธิภาวนาถึงพระหิรัณยครรภ์ ขอพระพรหมโปรดประทานความสว่างไสวแก่ปัญญาของเรา\nโอม ขอให้เราได้รู้จักพระผู้เป็นเจ้าสี่พักตร์ และทำสมาธิภาวนาถึงเทพผู้ทรงถือคนโทกมัณฑลุ ขอพระพรหมโปรดประทานความสว่างไสวแก่ปัญญาของเรา"
       },
       "keywords": {
-        "hi": [
-          "ब्रह्मा गायत्री मंत्र",
-          "brahma gayatri",
-          "brahma",
-          "मंत्र",
-          "जप",
-          "ध्यान",
-          "भक्ति",
-          "संपूर्ण ब्रह्मा गायत्री",
-          "वेदात्मने",
-          "कमण्डलुधराय",
-          "मंतर",
-          "मन्त्र",
-          "बरम्हा",
-          "ब्रम्हा"
-        ],
         "en": [
           "brahma gayatri mantra",
           "brahma gayatri",
@@ -75,6 +149,154 @@
           "sampoorna brhma gayatri",
           "om vedatmane vidmahe",
           "gurur brahma"
+        ],
+        "hi": [
+          "ब्रह्मा गायत्री मंत्र",
+          "brahma gayatri",
+          "brahma",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ति",
+          "संपूर्ण ब्रह्मा गायत्री",
+          "वेदात्मने",
+          "कमण्डलुधराय",
+          "मंतर",
+          "मन्त्र",
+          "बरम्हा",
+          "ब्रम्हा"
+        ],
+        "sa": [
+          "ब्रह्मा गायत्रीमन्त्रः",
+          "ब्रह्मा गायत्री",
+          "ब्रह्मा",
+          "वेदात्मने",
+          "कमण्डलुधराय",
+          "मन्त्रः"
+        ],
+        "pa": [
+          "ਬ੍ਰਹਮਾ ਗਾਇਤ੍ਰੀ ਮੰਤਰ",
+          "ਬ੍ਰਹਮਾ ਗਾਇਤ੍ਰੀ",
+          "ਬ੍ਰਹਮਾ",
+          "ਵੇਦਾਤਮਨੇ",
+          "ਮੰਤਰ"
+        ],
+        "gu": [
+          "બ્રહ્મા ગાયત્રી મંત્ર",
+          "બ્રહ્મા ગાયત્રી",
+          "બ્રહ્મા",
+          "વેદાત્મને",
+          "મંત્ર"
+        ],
+        "mr": [
+          "ब्रह्मा गायत्री मंत्र",
+          "ब्रह्मा गायत्री",
+          "ब्रह्मा",
+          "वेदात्मने",
+          "मंत्र"
+        ],
+        "bn": [
+          "ব্রহ্মা গায়ত্রী মন্ত্র",
+          "ব্রহ্মা গায়ত্রী",
+          "ব্রহ্মা",
+          "বেদাত্মনে",
+          "মন্ত্র"
+        ],
+        "as": [
+          "ব্ৰহ্মা গায়ত্ৰী মন্ত্ৰ",
+          "ব্ৰহ্মা গায়ত্ৰী",
+          "ব্ৰহ্মা",
+          "বেদাত্মনে",
+          "মন্ত্ৰ"
+        ],
+        "ta": [
+          "பிரம்மா காயத்ரி மந்திரம்",
+          "பிரம்மா காயத்ரி",
+          "பிரம்மா",
+          "வேதாத்மனே",
+          "மந்திரம்"
+        ],
+        "te": [
+          "బ్రహ్మ గాయత్రీ మంత్రం",
+          "బ్రహ్మ గాయత్రి",
+          "బ్రహ్మ",
+          "వేదాత్మనే",
+          "మంత్రం"
+        ],
+        "kn": [
+          "ಬ್ರಹ್ಮ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+          "ಬ್ರಹ್ಮ ಗಾಯತ್ರಿ",
+          "ಬ್ರಹ್ಮ",
+          "ವೇದಾತ್ಮನೇ",
+          "ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ബ്രഹ്മ ഗായത്രീ മന്ത്രം",
+          "ബ്രഹ്മ ഗായത്രി",
+          "ബ്രഹ്മാവ്",
+          "വേദാത്മനേ",
+          "മന്ത്രം"
+        ],
+        "or": [
+          "ବ୍ରହ୍ମା ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+          "ବ୍ରହ୍ମା ଗାୟତ୍ରୀ",
+          "ବ୍ରହ୍ମା",
+          "ବେଦାତ୍ମନେ",
+          "ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "ब्रह्मा गायत्री मन्त्र",
+          "ब्रह्मा गायत्री",
+          "ब्रह्मा",
+          "वेदात्मने",
+          "मन्त्र"
+        ],
+        "fr": [
+          "mantra gayatri brahma",
+          "brahma gayatri",
+          "brahma",
+          "vedatmane",
+          "kamandaludharaya",
+          "mantra"
+        ],
+        "de": [
+          "brahma gayatri mantra",
+          "brahma gayatri",
+          "brahma",
+          "vedatmane",
+          "kamandaludharaya",
+          "mantra"
+        ],
+        "es": [
+          "mantra gayatri brahma",
+          "brahma gayatri",
+          "brahma",
+          "vedatmane",
+          "kamandaludharaya",
+          "mantra"
+        ],
+        "pt": [
+          "mantra gayatri brahma",
+          "brahma gayatri",
+          "brahma",
+          "vedatmane",
+          "kamandaludharaya",
+          "mantra"
+        ],
+        "id": [
+          "mantra gayatri brahma",
+          "brahma gayatri",
+          "brahma",
+          "vedatmane",
+          "kamandaludharaya",
+          "mantra"
+        ],
+        "th": [
+          "มนตราคายตรีพระพรหม",
+          "คายตรีพระพรหม",
+          "พระพรหม",
+          "เวทาตมเน",
+          "มนตรา"
         ]
       },
       "audio": "brahma_gayatri.mp3"

@@ -4,26 +4,116 @@
   "category": "nav_graha",
   "title": {
     "hi": "सूर्य द्वादश नामावली",
-    "en": "Surya Dwadasha Namavali"
+    "en": "Surya Dwadasha Namavali",
+    "sa": "सूर्य द्वादशनामावली",
+    "pa": "ਸੂਰਜ ਦ੍ਵਾਦਸ਼ ਨਾਮਾਵਲੀ",
+    "gu": "સૂર્ય દ્વાદશ નામાવલી",
+    "mr": "सूर्य द्वादश नामावली",
+    "bn": "সূর্য দ্বাদশ নামাবলী",
+    "as": "সূৰ্য দ্বাদশ নামাৱলী",
+    "ta": "சூரிய துவாதச நாமாவளி",
+    "te": "సూర్య ద్వాదశ నామావళి",
+    "kn": "ಸೂರ್ಯ ದ್ವಾದಶ ನಾಮಾವಳಿ",
+    "ml": "സൂര്യ ദ്വാദശ നാമാവലി",
+    "or": "ସୂର୍ଯ୍ୟ ଦ୍ୱାଦଶ ନାମାବଳୀ",
+    "ne": "सूर्य द्वादश नामावली",
+    "fr": "Surya Dwadasha Namavali",
+    "de": "Surya Dwadasha Namavali",
+    "es": "Surya Dwadasha Namavali",
+    "pt": "Surya Dwadasha Namavali",
+    "id": "Surya Dwadasha Namavali",
+    "th": "สุริยะ ทวาทศ นามาวลี"
   },
   "mantras": [
     {
       "id": "surya_dwadasha_namavali",
       "title": {
         "hi": "सूर्य द्वादश नामावली",
-        "en": "Surya Dwadasha Namavali"
+        "en": "Surya Dwadasha Namavali",
+        "sa": "सूर्य द्वादशनामावली",
+        "pa": "ਸੂਰਜ ਦ੍ਵਾਦਸ਼ ਨਾਮਾਵਲੀ",
+        "gu": "સૂર્ય દ્વાદશ નામાવલી",
+        "mr": "सूर्य द्वादश नामावली",
+        "bn": "সূর্য দ্বাদশ নামাবলী",
+        "as": "সূৰ্য দ্বাদশ নামাৱলী",
+        "ta": "சூரிய துவாதச நாமாவளி",
+        "te": "సూర్య ద్వాదశ నామావళి",
+        "kn": "ಸೂರ್ಯ ದ್ವಾದಶ ನಾಮಾವಳಿ",
+        "ml": "സൂര്യ ദ്വാദശ നാമാവലി",
+        "or": "ସୂର୍ଯ୍ୟ ଦ୍ୱାଦଶ ନାମାବଳୀ",
+        "ne": "सूर्य द्वादश नामावली",
+        "fr": "Surya Dwadasha Namavali",
+        "de": "Surya Dwadasha Namavali",
+        "es": "Surya Dwadasha Namavali",
+        "pt": "Surya Dwadasha Namavali",
+        "id": "Surya Dwadasha Namavali",
+        "th": "สุริยะ ทวาทศ นามาวลี"
       },
       "mantra": {
         "hi": "ॐ मित्राय नमः। ॐ रवये नमः। ॐ सूर्याय नमः। ॐ भानवे नमः। ॐ खगाय नमः। ॐ पूष्णे नमः। ॐ हिरण्यगर्भाय नमः। ॐ मरीचये नमः। ॐ आदित्याय नमः। ॐ सवित्रे नमः। ॐ अर्काय नमः। ॐ भास्कराय नमः॥",
-        "en": "Om Mitrāya Namaḥ, Om Ravaye Namaḥ, Om Sūryāya Namaḥ, Om Bhānave Namaḥ, Om Khagāya Namaḥ, Om Pūṣṇe Namaḥ, Om Hiraṇyagarbhāya Namaḥ, Om Marīcaye Namaḥ, Om Ādityāya Namaḥ, Om Savitre Namaḥ, Om Arkāya Namaḥ, Om Bhāskarāya Namaḥ"
+        "en": "Om Mitrāya Namaḥ, Om Ravaye Namaḥ, Om Sūryāya Namaḥ, Om Bhānave Namaḥ, Om Khagāya Namaḥ, Om Pūṣṇe Namaḥ, Om Hiraṇyagarbhāya Namaḥ, Om Marīcaye Namaḥ, Om Ādityāya Namaḥ, Om Savitre Namaḥ, Om Arkāya Namaḥ, Om Bhāskarāya Namaḥ",
+        "sa": "ॐ मित्राय नमः। ॐ रवये नमः। ॐ सूर्याय नमः। ॐ भानवे नमः। ॐ खगाय नमः। ॐ पूष्णे नमः। ॐ हिरण्यगर्भाय नमः। ॐ मरीचये नमः। ॐ आदित्याय नमः। ॐ सवित्रे नमः। ॐ अर्काय नमः। ॐ भास्कराय नमः॥",
+        "pa": "ॐ ਮਿਤ੍ਰਾਯ ਨਮਹ। ॐ ਰਵਯੇ ਨਮਹ। ॐ ਸੂਰ੍ਯਾਯ ਨਮਹ। ॐ ਭਾਨਵੇ ਨਮਹ। ॐ ਖਗਾਯ ਨਮਹ। ॐ ਪੂਸ਼੍ਣੇ ਨਮਹ। ॐ ਹਿਰਣ੍ਯਗਰ੍ਭਾਯ ਨਮਹ। ॐ ਮਰੀਚਯੇ ਨਮਹ। ॐ ਆਦਿਤ੍ਯਾਯ ਨਮਹ। ॐ ਸਵਿਤ੍ਰੇ ਨਮਹ। ॐ ਅਰ੍ਕਾਯ ਨਮਹ। ॐ ਭਾਸ੍ਕਰਾਯ ਨਮਹ॥",
+        "gu": "ૐ મિત્રાય નમઃ। ૐ રવયે નમઃ। ૐ સૂર્યાય નમઃ। ૐ ભાનવે નમઃ। ૐ ખગાય નમઃ। ૐ પૂષ્ણે નમઃ। ૐ હિરણ્યગર્ભાય નમઃ। ૐ મરીચયે નમઃ। ૐ આદિત્યાય નમઃ। ૐ સવિત્રે નમઃ। ૐ અર્કાય નમઃ। ૐ ભાસ્કરાય નમઃ॥",
+        "mr": "ॐ मित्राय नमः। ॐ रवये नमः। ॐ सूर्याय नमः। ॐ भानवे नमः। ॐ खगाय नमः। ॐ पूष्णे नमः। ॐ हिरण्यगर्भाय नमः। ॐ मरीचये नमः। ॐ आदित्याय नमः। ॐ सवित्रे नमः। ॐ अर्काय नमः। ॐ भास्कराय नमः॥",
+        "bn": "ॐ মিত্রায নমঃ। ॐ রবযে নমঃ। ॐ সূর্যায নমঃ। ॐ ভানবে নমঃ। ॐ খগায নমঃ। ॐ পূষ্ণে নমঃ। ॐ হিরণ্যগর্ভায নমঃ। ॐ মরীচযে নমঃ। ॐ আদিত্যায নমঃ। ॐ সবিত্রে নমঃ। ॐ অর্কায নমঃ। ॐ ভাস্করায নমঃ॥",
+        "as": "ॐ মিত্ৰায নমঃ। ॐ ৰৱযে নমঃ। ॐ সূৰ্যায নমঃ। ॐ ভানৱে নমঃ। ॐ খগায নমঃ। ॐ পূষ্ণে নমঃ। ॐ হিৰণ্যগৰ্ভায নমঃ। ॐ মৰীচযে নমঃ। ॐ আদিত্যায নমঃ। ॐ সৱিত্ৰে নমঃ। ॐ অৰ্কায নমঃ। ॐ ভাস্কৰায নমঃ॥",
+        "ta": "ஓம் மித்ராய நமஃ. ஓம் ரவயே நமஃ. ஓம் ஸூர்யாய நமஃ. ஓம் பாநவே நமஃ. ஓம் ககாய நமஃ. ஓம் பூஷ்ணே நமஃ. ஓம் ஹிரண்யகர்பாய நமஃ. ஓம் மரீசயே நமஃ. ஓம் ஆதித்யாய நமஃ. ஓம் ஸவித்ரே நமஃ. ஓம் அர்காய நமஃ. ஓம் பாஸ்கராய நமஃ..",
+        "te": "ఓం మిత్రాయ నమః। ఓం రవయే నమః। ఓం సూర్యాయ నమః। ఓం భానవే నమః। ఓం ఖగాయ నమః। ఓం పూష్ణే నమః। ఓం హిరణ్యగర్భాయ నమః। ఓం మరీచయే నమః। ఓం ఆదిత్యాయ నమః। ఓం సవిత్రే నమః। ఓం అర్కాయ నమః। ఓం భాస్కరాయ నమః॥",
+        "kn": "ಓಂ ಮಿತ್ರಾಯ ನಮಃ। ಓಂ ರವಯೇ ನಮಃ। ಓಂ ಸೂರ್ಯಾಯ ನಮಃ। ಓಂ ಭಾನವೇ ನಮಃ। ಓಂ ಖಗಾಯ ನಮಃ। ಓಂ ಪೂಷ್ಣೇ ನಮಃ। ಓಂ ಹಿರಣ್ಯಗರ್ಭಾಯ ನಮಃ। ಓಂ ಮರೀಚಯೇ ನಮಃ। ಓಂ ಆದಿತ್ಯಾಯ ನಮಃ। ಓಂ ಸವಿತ್ರೇ ನಮಃ। ಓಂ ಅರ್ಕಾಯ ನಮಃ। ಓಂ ಭಾಸ್ಕರಾಯ ನಮಃ॥",
+        "ml": "ഓം മിത്രായ നമഃ। ഓം രവയേ നമഃ। ഓം സൂര്യായ നമഃ। ഓം ഭാനവേ നമഃ। ഓം ഖഗായ നമഃ। ഓം പൂഷ്ണേ നമഃ। ഓം ഹിരണ്യഗര്ഭായ നമഃ। ഓം മരീചയേ നമഃ। ഓം ആദിത്യായ നമഃ। ഓം സവിത്രേ നമഃ। ഓം അര്കായ നമഃ। ഓം ഭാസ്കരായ നമഃ॥",
+        "or": "ଓଁ ମିତ୍ରାଯ ନମଃ। ଓଁ ରବଯେ ନମଃ। ଓଁ ସୂର୍ଯାଯ ନମଃ। ଓଁ ଭାନବେ ନମଃ। ଓଁ ଖଗାଯ ନମଃ। ଓଁ ପୂଷ୍ଣେ ନମଃ। ଓଁ ହିରଣ୍ଯଗର୍ଭାଯ ନମଃ। ଓଁ ମରୀଚଯେ ନମଃ। ଓଁ ଆଦିତ୍ଯାଯ ନମଃ। ଓଁ ସବିତ୍ରେ ନମଃ। ଓଁ ଅର୍କାଯ ନମଃ। ଓଁ ଭାସ୍କରାଯ ନମଃ॥",
+        "ne": "ॐ मित्राय नमः। ॐ रवये नमः। ॐ सूर्याय नमः। ॐ भानवे नमः। ॐ खगाय नमः। ॐ पूष्णे नमः। ॐ हिरण्यगर्भाय नमः। ॐ मरीचये नमः। ॐ आदित्याय नमः। ॐ सवित्रे नमः। ॐ अर्काय नमः। ॐ भास्कराय नमः॥",
+        "fr": "Om Mitrāya Namaḥ, Om Ravaye Namaḥ, Om Sūryāya Namaḥ, Om Bhānave Namaḥ, Om Khagāya Namaḥ, Om Pūṣṇe Namaḥ, Om Hiraṇyagarbhāya Namaḥ, Om Marīcaye Namaḥ, Om Ādityāya Namaḥ, Om Savitre Namaḥ, Om Arkāya Namaḥ, Om Bhāskarāya Namaḥ",
+        "de": "Om Mitrāya Namaḥ, Om Ravaye Namaḥ, Om Sūryāya Namaḥ, Om Bhānave Namaḥ, Om Khagāya Namaḥ, Om Pūṣṇe Namaḥ, Om Hiraṇyagarbhāya Namaḥ, Om Marīcaye Namaḥ, Om Ādityāya Namaḥ, Om Savitre Namaḥ, Om Arkāya Namaḥ, Om Bhāskarāya Namaḥ",
+        "es": "Om Mitrāya Namaḥ, Om Ravaye Namaḥ, Om Sūryāya Namaḥ, Om Bhānave Namaḥ, Om Khagāya Namaḥ, Om Pūṣṇe Namaḥ, Om Hiraṇyagarbhāya Namaḥ, Om Marīcaye Namaḥ, Om Ādityāya Namaḥ, Om Savitre Namaḥ, Om Arkāya Namaḥ, Om Bhāskarāya Namaḥ",
+        "pt": "Om Mitrāya Namaḥ, Om Ravaye Namaḥ, Om Sūryāya Namaḥ, Om Bhānave Namaḥ, Om Khagāya Namaḥ, Om Pūṣṇe Namaḥ, Om Hiraṇyagarbhāya Namaḥ, Om Marīcaye Namaḥ, Om Ādityāya Namaḥ, Om Savitre Namaḥ, Om Arkāya Namaḥ, Om Bhāskarāya Namaḥ",
+        "id": "Om Mitrāya Namaḥ, Om Ravaye Namaḥ, Om Sūryāya Namaḥ, Om Bhānave Namaḥ, Om Khagāya Namaḥ, Om Pūṣṇe Namaḥ, Om Hiraṇyagarbhāya Namaḥ, Om Marīcaye Namaḥ, Om Ādityāya Namaḥ, Om Savitre Namaḥ, Om Arkāya Namaḥ, Om Bhāskarāya Namaḥ",
+        "th": "Om Mitrāya Namaḥ, Om Ravaye Namaḥ, Om Sūryāya Namaḥ, Om Bhānave Namaḥ, Om Khagāya Namaḥ, Om Pūṣṇe Namaḥ, Om Hiraṇyagarbhāya Namaḥ, Om Marīcaye Namaḥ, Om Ādityāya Namaḥ, Om Savitre Namaḥ, Om Arkāya Namaḥ, Om Bhāskarāya Namaḥ"
       },
       "description": {
         "hi": "भगवान सूर्य के बारह पवित्र नामों का जप, जिसे विशेष रूप से सूर्य नमस्कार एवं दैनिक उपासना में किया जाता है।",
-        "en": "The twelve sacred names of Lord Surya, traditionally recited during Surya Namaskar and daily worship."
+        "en": "The twelve sacred names of Lord Surya, traditionally recited during Surya Namaskar and daily worship.",
+        "sa": "भगवतः सूर्यस्य द्वादश पवित्रनाम्नां जपः, यः विशेषतः सूर्यनमस्कारे नित्य-उपासनायां च क्रियते।",
+        "pa": "ਭਗਵਾਨ ਸੂਰਜ ਦੇ ਬਾਰਾਂ ਪਵਿੱਤਰ ਨਾਮ, ਜੋ ਰਵਾਇਤੀ ਤੌਰ 'ਤੇ ਸੂਰਜ ਨਮਸਕਾਰ ਅਤੇ ਰੋਜ਼ਾਨਾ ਪੂਜਾ ਦੌਰਾਨ ਜਪੇ ਜਾਂਦੇ ਹਨ।",
+        "gu": "ભગવાન સૂર્યના બાર પવિત્ર નામોનો જપ, જે વિશેષ કરીને સૂર્ય નમસ્કાર અને દૈનિક ઉપાસનામાં કરવામાં આવે છે.",
+        "mr": "भगवान सूर्यांच्या बारा पवित्र नामांचा जप, जो विशेषतः सूर्य नमस्कार आणि दैनंदिन उपासनेत केला जातो.",
+        "bn": "ভগবান সূর্যের বারোটি পবিত্র নাম, যা সাধারণত সূর্য নমস্কার ও নিত্য উপাসনার সময় পাঠ করা হয়।",
+        "as": "ভগৱান সূৰ্যৰ বাৰটা পৱিত্ৰ নাম, যি বিশেষকৈ সূৰ্য নমস্কাৰ আৰু দৈনিক উপাসনাত পাঠ কৰা হয়।",
+        "ta": "சூரிய நமஸ்காரம் மற்றும் அன்றாட வழிபாட்டின் போது ஓதப்படும் சூரிய பகவானின் பன்னிரண்டு புனித நாமங்கள்.",
+        "te": "సూర్య నమస్కారం మరియు నిత్య ఆరాధనలో పఠించే సూర్య భగవానుడి పన్నెండు పవిత్ర నామాలు.",
+        "kn": "ಸೂರ್ಯ ನಮಸ್ಕಾರ ಮತ್ತು ದೈನಂದಿನ ಆರಾಧನೆಯ ಸಮಯದಲ್ಲಿ ಪಠಿಸುವ ಸೂರ್ಯ ಭಗವಂತನ ಹನ್ನೆರಡು ಪವಿತ್ರ ನಾಮಗಳು.",
+        "ml": "സൂര്യനമസ്കാരത്തിലും നിത്യോപാസനയിലും ജപിക്കുന്ന സൂര്യഭഗവാന്റെ പന്ത്രണ്ട് പുണ്യനാമങ്ങൾ.",
+        "or": "ଭଗବାନ ସୂର୍ଯ୍ୟଙ୍କ ବାରଟି ପବିତ୍ର ନାମ, ଯାହା ବିଶେଷକରି ସୂର୍ଯ୍ୟ ନମସ୍କାର ଓ ଦୈନିକ ଉପାସନାରେ ପାଠ କରାଯାଏ।",
+        "ne": "भगवान् सूर्यका बाह्र पवित्र नामहरूको जप, जुन विशेष गरी सूर्य नमस्कार र दैनिक उपासनामा गरिन्छ।",
+        "fr": "Les douze noms sacrés du Seigneur Surya, traditionnellement récités pendant le Surya Namaskar et le culte quotidien.",
+        "de": "Die zwölf heiligen Namen von Gott Surya, die traditionell während des Surya Namaskar und der täglichen Verehrung rezitiert werden.",
+        "es": "Los doce nombres sagrados del Señor Surya, recitados tradicionalmente durante el Surya Namaskar y la adoración diaria.",
+        "pt": "Os doze nomes sagrados do Senhor Surya, tradicionalmente recitados durante o Surya Namaskar e a adoração diária.",
+        "id": "Dua belas nama suci Dewa Surya, yang secara tradisional dibacakan selama Surya Namaskar dan pemujaan harian.",
+        "th": "พระนามอันศักดิ์สิทธิ์สิบสองประการของพระอาทิตย์ ซึ่งนิยมสวดตามธรรมเนียมระหว่างการไหว้พระอาทิตย์ (สุริยะนมัสการ) และการบูชาประจำวัน"
       },
       "meaning": {
         "hi": "भगवान सूर्य के बारह दिव्य स्वरूपों का स्मरण एवं वंदन।",
-        "en": "A salutation to the twelve divine manifestations of Lord Surya."
+        "en": "A salutation to the twelve divine manifestations of Lord Surya.",
+        "sa": "भगवतः सूर्यस्य द्वादश दिव्यस्वरूपाणां स्मरणं वन्दनं च।",
+        "pa": "ਭਗਵਾਨ ਸੂਰਜ ਦੇ ਬਾਰਾਂ ਦਿਵਯ ਸਰੂਪਾਂ ਨੂੰ ਪ੍ਰਣਾਮ ਅਤੇ ਸਿਮਰਨ।",
+        "gu": "ભગવાન સૂર્યના બાર દિવ્ય સ્વરૂપોનું સ્મરણ અને વંદન.",
+        "mr": "भगवान सूर्यांच्या बारा दिव्य रूपांचे स्मरण आणि वंदन.",
+        "bn": "ভগবান সূর্যের বারোটি দিব্য রূপের স্মরণ ও বন্দনা।",
+        "as": "ভগৱান সূৰ্যৰ বাৰটা দিব্য স্বৰূপৰ স্মৰণ আৰু বন্দনা।",
+        "ta": "சூரிய பகவானின் பன்னிரண்டு தெய்வீக வடிவங்களுக்கு வணக்கம்.",
+        "te": "సూర్య భగవానుడి పన్నెండు దివ్య రూపాలకు నమస్కారం.",
+        "kn": "ಭಗವಾನ್ ಸೂರ್ಯನ ಹನ್ನೆರಡು ದಿವ್ಯ ಸ್ವರೂಪಗಳಿಗೆ ನಮನ.",
+        "ml": "സൂര്യഭഗവാന്റെ പന്ത്രണ്ട് ദിവ്യരൂപങ്ങൾക്കുള്ള പ്രണാമം.",
+        "or": "ଭଗବାନ ସୂର୍ଯ୍ୟଙ୍କ ବାରଟି ଦିବ୍ୟ ସ୍ୱରୂପର ସ୍ମରଣ ଓ ବନ୍ଦନା।",
+        "ne": "भगवान् सूर्यका बाह्र दिव्य स्वरूपहरूको स्मरण र वन्दन।",
+        "fr": "Une salutation aux douze manifestations divines du Seigneur Surya.",
+        "de": "Eine Ehrerbietung an die zwölf göttlichen Erscheinungsformen von Gott Surya.",
+        "es": "Un saludo a las doce manifestaciones divinas del Señor Surya.",
+        "pt": "Uma saudação às doze manifestações divinas do Senhor Surya.",
+        "id": "Penghormatan kepada dua belas perwujudan ilahi Dewa Surya.",
+        "th": "การน้อมสักการะพระสุริยะเทพทั้งสิบสองปางอันศักดิ์สิทธิ์"
       },
       "keywords": {
         "hi": [
@@ -37,6 +127,114 @@
           "aditya",
           "nav",
           "graha"
+        ],
+        "sa": [
+          "द्वादशनामावली",
+          "सूर्यनमस्कारः",
+          "आदित्यः",
+          "नवग्रह"
+        ],
+        "pa": [
+          "ਦ੍ਵਾਦਸ਼ ਨਾਮਾਵਲੀ",
+          "ਸੂਰਜ ਨਮਸਕਾਰ",
+          "ਆਦਿਤਿਆ",
+          "ਨਵਗ੍ਰਹਿ"
+        ],
+        "gu": [
+          "દ્વાદશ નામાવલી",
+          "સૂર્ય નમસ્કાર",
+          "આદિત્ય",
+          "નવગ્રહ"
+        ],
+        "mr": [
+          "द्वादश नामावली",
+          "सूर्य नमस्कार",
+          "आदित्य",
+          "नवग्रह"
+        ],
+        "bn": [
+          "দ্বাদশ নামাবলী",
+          "সূর্য নমস্কার",
+          "আদিত্য",
+          "নবগ্রহ"
+        ],
+        "as": [
+          "দ্বাদশ নামাৱলী",
+          "সূৰ্য নমস্কাৰ",
+          "আদিত্য",
+          "নৱগ্ৰহ"
+        ],
+        "ta": [
+          "துவாதச நாமாவளி",
+          "சூரிய நமஸ்காரம்",
+          "ஆதித்யன்",
+          "நவக்கிரகம்"
+        ],
+        "te": [
+          "ద్వాదశ నామావళి",
+          "సూర్య నమస్కారం",
+          "ఆదిత్యుడు",
+          "నవగ్రహాలు"
+        ],
+        "kn": [
+          "ದ್ವಾದಶ ನಾಮಾವಳಿ",
+          "ಸೂರ್ಯ ನಮಸ್ಕಾರ",
+          "ಆದಿತ್ಯ",
+          "ನವಗ್ರಹ"
+        ],
+        "ml": [
+          "ദ്വാദശ നാമാവലി",
+          "സൂര്യനമസ്കാരം",
+          "ആദിത്യൻ",
+          "നവഗ്രഹം"
+        ],
+        "or": [
+          "ଦ୍ୱାଦଶ ନାମାବଳୀ",
+          "ସୂର୍ଯ୍ୟ ନମସ୍କାର",
+          "ଆଦିତ୍ୟ",
+          "ନବଗ୍ରହ"
+        ],
+        "ne": [
+          "द्वादश नामावली",
+          "सूर्य नमस्कार",
+          "आदित्य",
+          "नवग्रह"
+        ],
+        "fr": [
+          "dwadasha namavali",
+          "surya namaskar",
+          "aditya",
+          "navagraha"
+        ],
+        "de": [
+          "dwadasha namavali",
+          "surya namaskar",
+          "aditya",
+          "navagraha"
+        ],
+        "es": [
+          "dwadasha namavali",
+          "surya namaskar",
+          "aditya",
+          "navagraha"
+        ],
+        "pt": [
+          "dwadasha namavali",
+          "surya namaskar",
+          "aditya",
+          "navagraha"
+        ],
+        "id": [
+          "dwadasha namavali",
+          "surya namaskar",
+          "aditya",
+          "nawagraha"
+        ],
+        "th": [
+          "ทวาทศ นามาวลี",
+          "สุริยะนมัสการ",
+          "อาทิตย์",
+          "นวเคราะห์"
         ]
       },
       "audio": ""

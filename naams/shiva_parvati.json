@@ -3,77 +3,275 @@
   "category": "shiva_parvati",
   "title": {
     "hi": "शिव पार्वती",
-    "en": "Shiva Parvati"
+    "en": "Shiva Parvati",
+    "sa": "शिव पार्वती",
+    "pa": "ਸ਼ਿਵ ਪਾਰਵਤੀ",
+    "gu": "શિવ પાર્વતી",
+    "mr": "शिव पार्वती",
+    "bn": "শিব পার্বতী",
+    "as": "শিৱ পাৰ্বতী",
+    "ta": "சிவ பார்வதி",
+    "te": "శివ పార్వతి",
+    "kn": "ಶಿವ ಪಾರ್ವತಿ",
+    "ml": "ശിവ പാർവതി",
+    "or": "ଶିବ ପାର୍ବତୀ",
+    "ne": "शिव पार्वती",
+    "fr": "Shiva Parvati",
+    "de": "Shiva Parvati",
+    "es": "Shiva Parvati",
+    "pt": "Shiva Parvati",
+    "id": "Shiva Parvati",
+    "th": "พระศิวะ พระแม่ปารวตี"
   },
   "names": [
     {
       "id": "shiva_parvati_shiva_parvati",
       "name": {
         "hi": "शिव पार्वती",
-        "en": "Shiva Parvati"
+        "en": "Shiva Parvati",
+        "sa": "शिव पार्वती",
+        "pa": "ਸ਼ਿਵ ਪਾਰ੍ਵਤੀ",
+        "gu": "શિવ પાર્વતી",
+        "mr": "शिव पार्वती",
+        "bn": "শিব পার্বতী",
+        "as": "শিৱ পাৰ্ৱতী",
+        "ta": "ஶிவ பார்வதீ",
+        "te": "శివ పార్వతీ",
+        "kn": "ಶಿವ ಪಾರ್ವತೀ",
+        "ml": "ശിവ പാര്വതീ",
+        "or": "ଶିବ ପାର୍ବତୀ",
+        "ne": "शिव पार्वती",
+        "fr": "Shiva Parvati",
+        "de": "Shiva Parvati",
+        "es": "Shiva Parvati",
+        "pt": "Shiva Parvati",
+        "id": "Shiva Parvati",
+        "th": "Shiva Parvati"
       }
     },
     {
       "id": "shiva_parvati_uma_maheshwara",
       "name": {
         "hi": "उमा महेश्वर",
-        "en": "Uma Maheshwara"
+        "en": "Uma Maheshwara",
+        "sa": "उमा महेश्वर",
+        "pa": "ਉਮਾ ਮਹੇਸ਼੍ਵਰ",
+        "gu": "ઉમા મહેશ્વર",
+        "mr": "उमा महेश्वर",
+        "bn": "উমা মহেশ্বর",
+        "as": "উমা মহেশ্ৱৰ",
+        "ta": "உமா மஹேஶ்வர",
+        "te": "ఉమా మహేశ్వర",
+        "kn": "ಉಮಾ ಮಹೇಶ್ವರ",
+        "ml": "ഉമാ മഹേശ്വര",
+        "or": "ଉମା ମହେଶ୍ବର",
+        "ne": "उमा महेश्वर",
+        "fr": "Uma Maheshwara",
+        "de": "Uma Maheshwara",
+        "es": "Uma Maheshwara",
+        "pt": "Uma Maheshwara",
+        "id": "Uma Maheshwara",
+        "th": "Uma Maheshwara"
       }
     },
     {
       "id": "shiva_parvati_gauri_shankara",
       "name": {
         "hi": "गौरी शंकर",
-        "en": "Gauri Shankara"
+        "en": "Gauri Shankara",
+        "sa": "गौरी शंकर",
+        "pa": "ਗੌਰੀ ਸ਼ਂਕਰ",
+        "gu": "ગૌરી શંકર",
+        "mr": "गौरी शंकर",
+        "bn": "গৌরী শংকর",
+        "as": "গৌৰী শংকৰ",
+        "ta": "கௌரீ ஶம்கர",
+        "te": "గౌరీ శంకర",
+        "kn": "ಗೌರೀ ಶಂಕರ",
+        "ml": "ഗൌരീ ശംകര",
+        "or": "ଗୌରୀ ଶଂକର",
+        "ne": "गौरी शंकर",
+        "fr": "Gauri Shankara",
+        "de": "Gauri Shankara",
+        "es": "Gauri Shankara",
+        "pt": "Gauri Shankara",
+        "id": "Gauri Shankara",
+        "th": "Gauri Shankara"
       }
     },
     {
       "id": "shiva_parvati_shiva_shakti",
       "name": {
         "hi": "शिव शक्ति",
-        "en": "Shiva Shakti"
+        "en": "Shiva Shakti",
+        "sa": "शिव शक्ति",
+        "pa": "ਸ਼ਿਵ ਸ਼ਕ੍ਤਿ",
+        "gu": "શિવ શક્તિ",
+        "mr": "शिव शक्ति",
+        "bn": "শিব শক্তি",
+        "as": "শিৱ শক্তি",
+        "ta": "ஶிவ ஶக்தி",
+        "te": "శివ శక్తి",
+        "kn": "ಶಿವ ಶಕ್ತಿ",
+        "ml": "ശിവ ശക്തി",
+        "or": "ଶିବ ଶକ୍ତି",
+        "ne": "शिव शक्ति",
+        "fr": "Shiva Shakti",
+        "de": "Shiva Shakti",
+        "es": "Shiva Shakti",
+        "pt": "Shiva Shakti",
+        "id": "Shiva Shakti",
+        "th": "Shiva Shakti"
       }
     },
     {
       "id": "shiva_parvati_har_gauri",
       "name": {
         "hi": "हर गौरी",
-        "en": "Har Gauri"
+        "en": "Har Gauri",
+        "sa": "हर गौरी",
+        "pa": "ਹਰ ਗੌਰੀ",
+        "gu": "હર ગૌરી",
+        "mr": "हर गौरी",
+        "bn": "হর গৌরী",
+        "as": "হৰ গৌৰী",
+        "ta": "ஹர கௌரீ",
+        "te": "హర గౌరీ",
+        "kn": "ಹರ ಗೌರೀ",
+        "ml": "ഹര ഗൌരീ",
+        "or": "ହର ଗୌରୀ",
+        "ne": "हर गौरी",
+        "fr": "Har Gauri",
+        "de": "Har Gauri",
+        "es": "Har Gauri",
+        "pt": "Har Gauri",
+        "id": "Har Gauri",
+        "th": "Har Gauri"
       }
     },
     {
       "id": "shiva_parvati_shankara_parvati",
       "name": {
         "hi": "शंकर पार्वती",
-        "en": "Shankara Parvati"
+        "en": "Shankara Parvati",
+        "sa": "शंकर पार्वती",
+        "pa": "ਸ਼ਂਕਰ ਪਾਰ੍ਵਤੀ",
+        "gu": "શંકર પાર્વતી",
+        "mr": "शंकर पार्वती",
+        "bn": "শংকর পার্বতী",
+        "as": "শংকৰ পাৰ্ৱতী",
+        "ta": "ஶம்கர பார்வதீ",
+        "te": "శంకర పార్వతీ",
+        "kn": "ಶಂಕರ ಪಾರ್ವತೀ",
+        "ml": "ശംകര പാര്വതീ",
+        "or": "ଶଂକର ପାର୍ବତୀ",
+        "ne": "शंकर पार्वती",
+        "fr": "Shankara Parvati",
+        "de": "Shankara Parvati",
+        "es": "Shankara Parvati",
+        "pt": "Shankara Parvati",
+        "id": "Shankara Parvati",
+        "th": "Shankara Parvati"
       }
     },
     {
       "id": "shiva_parvati_bhavani_shankara",
       "name": {
         "hi": "भवानी शंकर",
-        "en": "Bhavani Shankara"
+        "en": "Bhavani Shankara",
+        "sa": "भवानी शंकर",
+        "pa": "ਭਵਾਨੀ ਸ਼ਂਕਰ",
+        "gu": "ભવાની શંકર",
+        "mr": "भवानी शंकर",
+        "bn": "ভবানী শংকর",
+        "as": "ভৱানী শংকৰ",
+        "ta": "பவாநீ ஶம்கர",
+        "te": "భవానీ శంకర",
+        "kn": "ಭವಾನೀ ಶಂಕರ",
+        "ml": "ഭവാനീ ശംകര",
+        "or": "ଭବାନୀ ଶଂକର",
+        "ne": "भवानी शंकर",
+        "fr": "Bhavani Shankara",
+        "de": "Bhavani Shankara",
+        "es": "Bhavani Shankara",
+        "pt": "Bhavani Shankara",
+        "id": "Bhavani Shankara",
+        "th": "Bhavani Shankara"
       }
     },
     {
       "id": "shiva_parvati_ardhanarishvara",
       "name": {
         "hi": "अर्धनारीश्वर",
-        "en": "Ardhanarishvara"
+        "en": "Ardhanarishvara",
+        "sa": "अर्धनारीश्वर",
+        "pa": "ਅਰ੍ਧਨਾਰੀਸ਼੍ਵਰ",
+        "gu": "અર્ધનારીશ્વર",
+        "mr": "अर्धनारीश्वर",
+        "bn": "অর্ধনারীশ্বর",
+        "as": "অৰ্ধনাৰীশ্ৱৰ",
+        "ta": "அர்தநாரீஶ்வர",
+        "te": "అర్ధనారీశ్వర",
+        "kn": "ಅರ್ಧನಾರೀಶ್ವರ",
+        "ml": "അര്ധനാരീശ്വര",
+        "or": "ଅର୍ଧନାରୀଶ୍ବର",
+        "ne": "अर्धनारीश्वर",
+        "fr": "Ardhanarishvara",
+        "de": "Ardhanarishvara",
+        "es": "Ardhanarishvara",
+        "pt": "Ardhanarishvara",
+        "id": "Ardhanarishvara",
+        "th": "Ardhanarishvara"
       }
     },
     {
       "id": "sp_kameshwar",
       "name": {
         "hi": "कामेश्वर",
-        "en": "Kameshwar"
+        "en": "Kameshwar",
+        "sa": "कामेश्वर",
+        "pa": "ਕਾਮੇਸ਼੍ਵਰ",
+        "gu": "કામેશ્વર",
+        "mr": "कामेश्वर",
+        "bn": "কামেশ্বর",
+        "as": "কামেশ্ৱৰ",
+        "ta": "காமேஶ்வர",
+        "te": "కామేశ్వర",
+        "kn": "ಕಾಮೇಶ್ವರ",
+        "ml": "കാമേശ്വര",
+        "or": "କାମେଶ୍ବର",
+        "ne": "कामेश्वर",
+        "fr": "Kameshwar",
+        "de": "Kameshwar",
+        "es": "Kameshwar",
+        "pt": "Kameshwar",
+        "id": "Kameshwar",
+        "th": "Kameshwar"
       }
     },
     {
       "id": "sp_bholenath_parvati",
       "name": {
         "hi": "भोलेनाथ पार्वती",
-        "en": "Bholenath Parvati"
+        "en": "Bholenath Parvati",
+        "sa": "भोलेनाथ पार्वती",
+        "pa": "ਭੋਲੇਨਾਥ ਪਾਰ੍ਵਤੀ",
+        "gu": "ભોલેનાથ પાર્વતી",
+        "mr": "भोलेनाथ पार्वती",
+        "bn": "ভোলেনাথ পার্বতী",
+        "as": "ভোলেনাথ পাৰ্ৱতী",
+        "ta": "போலேநாத பார்வதீ",
+        "te": "భోలేనాథ పార్వతీ",
+        "kn": "ಭೋಲೇನಾಥ ಪಾರ್ವತೀ",
+        "ml": "ഭോലേനാഥ പാര്വതീ",
+        "or": "ଭୋଲେନାଥ ପାର୍ବତୀ",
+        "ne": "भोलेनाथ पार्वती",
+        "fr": "Bholenath Parvati",
+        "de": "Bholenath Parvati",
+        "es": "Bholenath Parvati",
+        "pt": "Bholenath Parvati",
+        "id": "Bholenath Parvati",
+        "th": "Bholenath Parvati"
       }
     }
   ]

@@ -4,26 +4,116 @@
   "category": "radha_krishna",
   "title": {
     "hi": "ॐ राधाकृष्णाभ्यां नमः॥",
-    "en": "Om Radha Krishnabhyam Namah"
+    "en": "Om Radha Krishnabhyam Namah",
+    "sa": "ॐ राधाकृष्णाभ्यां नमः॥",
+    "pa": "ਓਮ ਰਾਧਾਕ੍ਰਿਸ਼ਣਾਭਯਾਂ ਨਮਹ॥",
+    "gu": "ૐ રાધાકૃષ્ણાભ્યાં નમઃ॥",
+    "mr": "ॐ राधाकृष्णाभ्यां नमः॥",
+    "bn": "ওঁ রাধাকৃষ্ণাভ্যাং নমঃ॥",
+    "as": "ওঁ ৰাধাকৃষ্ণাভ্যাং নমঃ॥",
+    "ta": "ஓம் ராதாகிருஷ்ணாப்யாம் நமஹ॥",
+    "te": "ఓం రాధాకృష్ణాభ్యాం నమః॥",
+    "kn": "ಓಂ ರಾಧಾಕೃಷ್ಣಾಭ್ಯಾಂ ನಮಃ॥",
+    "ml": "ഓം രാധാകൃഷ്ണാഭ്യാം നമഃ॥",
+    "or": "ଓଁ ରାଧାକୃଷ୍ଣାଭ୍ୟାଂ ନମଃ॥",
+    "ne": "ॐ राधाकृष्णाभ्यां नमः॥",
+    "fr": "Om Radha Krishnabhyam Namah",
+    "de": "Om Radha Krishnabhyam Namah",
+    "es": "Om Radha Krishnabhyam Namah",
+    "pt": "Om Radha Krishnabhyam Namah",
+    "id": "Om Radha Krishnabhyam Namah",
+    "th": "โอม ราธากฤษณาภยัม นะมะห์"
   },
   "mantras": [
     {
       "id": "radha_krishna_mantra",
       "title": {
         "hi": "ॐ राधाकृष्णाभ्यां नमः॥",
-        "en": "Om Radha Krishnabhyam Namah"
+        "en": "Om Radha Krishnabhyam Namah",
+        "sa": "ॐ राधाकृष्णाभ्यां नमः॥",
+        "pa": "ਓਮ ਰਾਧਾਕ੍ਰਿਸ਼ਣਾਭਯਾਂ ਨਮਹ॥",
+        "gu": "ૐ રાધાકૃષ્ણાભ્યાં નમઃ॥",
+        "mr": "ॐ राधाकृष्णाभ्यां नमः॥",
+        "bn": "ওঁ রাধাকৃষ্ণাভ্যাং নমঃ॥",
+        "as": "ওঁ ৰাধাকৃষ্ণাভ্যাং নমঃ॥",
+        "ta": "ஓம் ராதாகிருஷ்ணாப்யாம் நமஹ॥",
+        "te": "ఓం రాధాకృష్ణాభ్యాం నమః॥",
+        "kn": "ಓಂ ರಾಧಾಕೃಷ್ಣಾಭ್ಯಾಂ ನಮಃ॥",
+        "ml": "ഓം രാധാകൃഷ്ണാഭ്യാം നമഃ॥",
+        "or": "ଓଁ ରାଧାକୃଷ୍ଣାଭ୍ୟାଂ ନମଃ॥",
+        "ne": "ॐ राधाकृष्णाभ्यां नमः॥",
+        "fr": "Om Radha Krishnabhyam Namah",
+        "de": "Om Radha Krishnabhyam Namah",
+        "es": "Om Radha Krishnabhyam Namah",
+        "pt": "Om Radha Krishnabhyam Namah",
+        "id": "Om Radha Krishnabhyam Namah",
+        "th": "โอม ราธากฤษณาภยัม นะมะห์"
       },
       "mantra": {
         "hi": "ॐ राधाकृष्णाभ्यां नमः॥",
-        "en": "Om Rādhā-Kṛṣṇābhyām Namah"
+        "en": "Om Rādhā-Kṛṣṇābhyām Namah",
+        "sa": "ॐ राधाकृष्णाभ्यां नमः॥",
+        "pa": "ॐ ਰਾਧਾਕ੍ਰਿਸ਼੍ਣਾਭ੍ਯਾਂ ਨਮਹ॥",
+        "gu": "ૐ રાધાકૃષ્ણાભ્યાં નમઃ॥",
+        "mr": "ॐ राधाकृष्णाभ्यां नमः॥",
+        "bn": "ॐ রাধাকৃষ্ণাভ্যাং নমঃ॥",
+        "as": "ॐ ৰাধাকৃষ্ণাভ্যাং নমঃ॥",
+        "ta": "ஓம் ராதாக்ரிஷ்ணாப்யாம் நமஃ..",
+        "te": "ఓం రాధాకృష్ణాభ్యాం నమః॥",
+        "kn": "ಓಂ ರಾಧಾಕೃಷ್ಣಾಭ್ಯಾಂ ನಮಃ॥",
+        "ml": "ഓം രാധാകൃഷ്ണാഭ്യാം നമഃ॥",
+        "or": "ଓଁ ରାଧାକୃଷ୍ଣାଭ୍ଯାଂ ନମଃ॥",
+        "ne": "ॐ राधाकृष्णाभ्यां नमः॥",
+        "fr": "Om Rādhā-Kṛṣṇābhyām Namah",
+        "de": "Om Rādhā-Kṛṣṇābhyām Namah",
+        "es": "Om Rādhā-Kṛṣṇābhyām Namah",
+        "pt": "Om Rādhā-Kṛṣṇābhyām Namah",
+        "id": "Om Rādhā-Kṛṣṇābhyām Namah",
+        "th": "Om Rādhā-Kṛṣṇābhyām Namah"
       },
       "description": {
         "hi": "राधा-कृष्ण के संयुक्त स्मरण का मंत्र।",
-        "en": "A devotional invocation of Radha and Krishna together."
+        "en": "A devotional invocation of Radha and Krishna together.",
+        "sa": "राधाकृष्णयोः संयुक्तस्मरणाय भक्तिमन्त्रः।",
+        "pa": "ਰਾਧਾ ਅਤੇ ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਦੇ ਸਾਂਝੇ ਸਿਮਰਨ ਦਾ ਭਗਤੀ ਮੰਤਰ।",
+        "gu": "રાધા અને કૃષ્ણના સંયુક્ત સ્મરણનો ભક્તિમંત્ર.",
+        "mr": "राधा आणि कृष्णाच्या संयुक्त स्मरणाचा भक्तिमंत्र.",
+        "bn": "রাধা ও কৃষ্ণের যুগল স্মরণের ভক্তিমূলক মন্ত্র।",
+        "as": "ৰাধা আৰু কৃষ্ণৰ যুগল স্মৰণৰ ভক্তিমূলক মন্ত্ৰ।",
+        "ta": "ராதை மற்றும் கிருஷ்ணரை ஒன்றாக நினைவுகூரும் பக்தி மந்திரம்.",
+        "te": "రాధాకృష్ణులను కలిపి స్మరించే భక్తి మంత్రం.",
+        "kn": "ರಾಧಾ ಮತ್ತು ಕೃಷ್ಣರನ್ನು ಒಟ್ಟಾಗಿ ಸ್ಮರಿಸುವ ಭಕ್ತಿ ಮಂತ್ರ.",
+        "ml": "രാധയെയും കൃഷ്ണനെയും ഒരുമിച്ച് സ്മരിക്കുന്ന ഭക്തിമന്ത്രം.",
+        "or": "ରାଧା ଓ କୃଷ୍ଣଙ୍କ ଯୁଗଳ ସ୍ମରଣର ଭକ୍ତିମନ୍ତ୍ର।",
+        "ne": "राधा र कृष्णको संयुक्त स्मरणको भक्ति मन्त्र।",
+        "fr": "Une invocation dévotionnelle dédiée à Radha et Krishna réunis.",
+        "de": "Eine hingebungsvolle Anrufung von Radha und Krishna gemeinsam.",
+        "es": "Una invocación devocional conjunta a Radha y Krishna.",
+        "pt": "Uma invocação devocional dedicada a Radha e Krishna juntos.",
+        "id": "Seruan bakti untuk mengenang Radha dan Krishna bersama-sama.",
+        "th": "บทสวดภักดีเพื่อระลึกถึงพระแม่ราธาและพระกฤษณะร่วมกัน"
       },
       "meaning": {
         "hi": "यह मंत्र श्रद्धापूर्वक संबंधित देवता के स्मरण और उपासना के लिए जपा जाता है।",
-        "en": "This mantra is traditionally chanted with devotion in remembrance and worship of the associated deity."
+        "en": "This mantra is traditionally chanted with devotion in remembrance and worship of the associated deity.",
+        "sa": "अयं मन्त्रः श्रद्धया भक्त्या च सम्बद्धदेवतायाः स्मरणार्थम् उपासनाय च जप्यते।",
+        "pa": "ਇਹ ਮੰਤਰ ਸ਼ਰਧਾ ਅਤੇ ਭਗਤੀ ਨਾਲ ਸਬੰਧਤ ਦੇਵਤਾ ਦੇ ਸਿਮਰਨ ਅਤੇ ਉਪਾਸਨਾ ਲਈ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "આ મંત્ર શ્રદ્ધાપૂર્વક સંબંધિત દેવતાના સ્મરણ અને ઉપાસના માટે જપવામાં આવે છે.",
+        "mr": "हा मंत्र श्रद्धापूर्वक संबंधित देवतेच्या स्मरण आणि उपासनेसाठी जपला जातो.",
+        "bn": "এই মন্ত্রটি শ্রদ্ধা ও ভক্তির সাথে সংশ্লিষ্ট দেবতার স্মরণ ও উপাসনার জন্য জপ করা হয়।",
+        "as": "এই মন্ত্ৰটি শ্ৰদ্ধা আৰু ভক্তিৰে সংশ্লিষ্ট দেৱতাৰ স্মৰণ আৰু উপাসনাৰ বাবে জপ কৰা হয়।",
+        "ta": "இந்த மந்திரம் பாரம்பரியமாக தொடர்புடைய தெய்வத்தை நினைவுகூர்ந்து வழிபடுவதற்காக பக்தியுடன் ஜபிக்கப்படுகிறது.",
+        "te": "ఈ మంత్రం సంబంధిత దేవతను భక్తితో స్మరించుకుంటూ ఆరాధించడానికి సంప్రదాయబద్ధంగా జపించబడుతుంది.",
+        "kn": "ಈ ಮಂತ್ರವನ್ನು ಸಂಬಂಧಿತ ದೇವತೆಯ ಸ್ಮರಣೆ ಮತ್ತು ಉಪಾಸನೆಗಾಗಿ ಭಕ್ತಿಯಿಂದ ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ബന്ധപ്പെട്ട ദേവതയെ ഭക്തിയോടെ സ്മരിക്കാനും ആരാധിക്കാനും ഈ മന്ത്രം പരമ്പരാഗതമായി ജപിക്കപ്പെടുന്നു.",
+        "or": "ଏହି ମନ୍ତ୍ର ଶ୍ରଦ୍ଧା ଓ ଭକ୍ତିର ସହିତ ସମ୍ବନ୍ଧିତ ଦେବତାଙ୍କ ସ୍ମରଣ ଏବଂ ଉପାସନା ପାଇଁ ଜପ କରାଯାଏ।",
+        "ne": "यो मन्त्र श्रद्धापूर्वक सम्बन्धित देवताको स्मरण र उपासनाका लागि जपिन्छ।",
+        "fr": "Ce mantra est traditionnellement récité avec dévotion pour se souvenir de la divinité associée et l’adorer.",
+        "de": "Dieses Mantra wird traditionell voller Hingabe zum Gedenken und zur Verehrung der jeweiligen Gottheit rezitiert.",
+        "es": "Este mantra se recita tradicionalmente con devoción para recordar y adorar a la deidad asociada.",
+        "pt": "Este mantra é tradicionalmente recitado com devoção em lembrança e adoração à divindade associada.",
+        "id": "Mantra ini secara tradisional dilantunkan dengan penuh bakti untuk mengenang dan memuja dewa atau dewi yang terkait.",
+        "th": "มนต์นี้สวดภาวนาด้วยความศรัทธาและภักดีเพื่อระลึกถึงและบูชาเทพเจ้าที่เกี่ยวข้อง"
       },
       "keywords": {
         "hi": [
@@ -56,6 +146,137 @@
           "radhe krishan",
           "radharani",
           "kishori"
+        ],
+        "sa": [
+          "राधाकृष्णः",
+          "राधा",
+          "कृष्णः",
+          "मन्त्रः",
+          "राधेराधे"
+        ],
+        "pa": [
+          "ਰਾਧਾ ਕ੍ਰਿਸ਼ਨ",
+          "ਰਾਧਾ",
+          "ਕ੍ਰਿਸ਼ਨ",
+          "ਮੰਤਰ",
+          "ਰਾਧੇ ਰਾਧੇ"
+        ],
+        "gu": [
+          "રાધા કૃષ્ણ",
+          "રાધા",
+          "કૃષ્ણ",
+          "મંત્ર",
+          "રાધે રાધે"
+        ],
+        "mr": [
+          "राधा कृष्ण",
+          "राधा",
+          "कृष्ण",
+          "मंत्र",
+          "राधे राधे"
+        ],
+        "bn": [
+          "রাধাকৃষ্ণ",
+          "রাধা",
+          "কৃষ্ণ",
+          "মন্ত্র",
+          "রাধে রাধে"
+        ],
+        "as": [
+          "ৰাধাকৃষ্ণ",
+          "ৰাধা",
+          "কৃষ্ণ",
+          "মন্ত্ৰ",
+          "ৰাধে ৰাধে"
+        ],
+        "ta": [
+          "ராதா கிருஷ்ணர்",
+          "ராதை",
+          "கிருஷ்ணர்",
+          "மந்திரம்",
+          "ராதே ராதே"
+        ],
+        "te": [
+          "రాధాకృష్ణ",
+          "రాధ",
+          "కృష్ణుడు",
+          "మంత్రం",
+          "రాధే రాధే"
+        ],
+        "kn": [
+          "ರಾಧಾಕೃಷ್ಣ",
+          "ರಾಧಾ",
+          "ಕೃಷ್ಣ",
+          "ಮಂತ್ರ",
+          "ರಾಧೆ ರಾಧೆ"
+        ],
+        "ml": [
+          "രാധാകൃഷ്ണൻ",
+          "രാധ",
+          "കൃഷ്ണൻ",
+          "മന്ത്രം",
+          "രാധേ രാധേ"
+        ],
+        "or": [
+          "ରାଧାକୃଷ୍ଣ",
+          "ରାଧା",
+          "କୃଷ୍ଣ",
+          "ମନ୍ତ୍ର",
+          "ରାଧେ ରାଧେ"
+        ],
+        "ne": [
+          "राधाकृष्ण",
+          "राधा",
+          "कृष्ण",
+          "मन्त्र",
+          "राधे राधे"
+        ],
+        "fr": [
+          "om radha krishnabhyam namah",
+          "radha",
+          "krishna",
+          "radha krishna",
+          "radhe radhe",
+          "mantra"
+        ],
+        "de": [
+          "om radha krishnabhyam namah",
+          "radha",
+          "krishna",
+          "radha krishna",
+          "radhe radhe",
+          "mantra"
+        ],
+        "es": [
+          "om radha krishnabhyam namah",
+          "radha",
+          "krishna",
+          "radha krishna",
+          "radhe radhe",
+          "mantra"
+        ],
+        "pt": [
+          "om radha krishnabhyam namah",
+          "radha",
+          "krishna",
+          "radha krishna",
+          "radhe radhe",
+          "mantra"
+        ],
+        "id": [
+          "om radha krishnabhyam namah",
+          "radha",
+          "krishna",
+          "radha krishna",
+          "radhe radhe",
+          "mantra"
+        ],
+        "th": [
+          "โอม ราธากฤษณาภยัม นะมะห์",
+          "พระแม่ราธา",
+          "พระกฤษณะ",
+          "ราธากฤษณะ",
+          "มนต์"
         ]
       },
       "audio": ""

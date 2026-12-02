@@ -4,26 +4,116 @@
   "category": "shiva_parvati",
   "title": {
     "hi": "नमस्त्यै शिवायै शर्वाण्यै मंत्र",
-    "en": "Namastyai Shivayai Sharvanyai Mantra"
+    "en": "Namastyai Shivayai Sharvanyai Mantra",
+    "sa": "नमस्त्यै शिवायै शर्वाण्यै मन्त्रः",
+    "pa": "ਨਮਸਤਯੈ ਸ਼ਿਵਾਯੈ ਸ਼ਰਵਾਣਯੈ ਮੰਤਰ",
+    "gu": "નમસ્ત્યૈ શિવાયૈ શર્વાણ્યૈ મંત્ર",
+    "mr": "नमस्त्यै शिवायै शर्वाण्यै मंत्र",
+    "bn": "নমস্ত্যৈ শিবায়ৈ শর্বাণ্যৈ মন্ত্র",
+    "as": "নমস্ত্যৈ শিৱায়ৈ শৰ্ৱাণ্যৈ মন্ত্ৰ",
+    "ta": "நமஸ்த்யை சிவாயை சர்வாண்யை மந்திரம்",
+    "te": "నమస్త్యై శివాయై శర్వాణ్యై మంత్రం",
+    "kn": "ನಮಸ್ತ್ಯೈ ಶಿವಾಯೈ ಶರ್ವಾಣ್ಯೈ ಮಂತ್ರ",
+    "ml": "നമസ്ത്യൈ ശിവായൈ ശർവ്വാണ്യൈ മന്ത്രം",
+    "or": "ନମସ୍ତ୍ୟୈ ଶିବାୟୈ ଶର୍ବାଣ୍ୟୈ ମନ୍ତ୍ର",
+    "ne": "नमस्त्यै शिवायै शर्वाण्यै मन्त्र",
+    "fr": "Mantra Namastyai Shivayai Sharvanyai",
+    "de": "Namastyai Shivayai Sharvanyai Mantra",
+    "es": "Mantra Namastyai Shivayai Sharvanyai",
+    "pt": "Mantra Namastyai Shivayai Sharvanyai",
+    "id": "Mantra Namastyai Shivayai Sharvanyai",
+    "th": "นะมัสตไย ศิวาไย ศรรวาณไย มันตรา"
   },
   "mantras": [
     {
       "id": "namastyai_shivayai_sharvanyai",
       "title": {
         "hi": "नमस्त्यै शिवायै शर्वाण्यै मंत्र",
-        "en": "Namastyai Shivayai Sharvanyai Mantra"
+        "en": "Namastyai Shivayai Sharvanyai Mantra",
+        "sa": "नमस्त्यै शिवायै शर्वाण्यै मन्त्रः",
+        "pa": "ਨਮਸਤਯੈ ਸ਼ਿਵਾਯੈ ਸ਼ਰਵਾਣਯੈ ਮੰਤਰ",
+        "gu": "નમસ્ત્યૈ શિવાયૈ શર્વાણ્યૈ મંત્ર",
+        "mr": "नमस्त्यै शिवायै शर्वाण्यै मंत्र",
+        "bn": "নমস্ত্যৈ শিবায়ৈ শর্বাণ্যৈ মন্ত্র",
+        "as": "নমস্ত্যৈ শিৱায়ৈ শৰ্ৱাণ্যৈ মন্ত্ৰ",
+        "ta": "நமஸ்த்யை சிவாயை சர்வாண்யை மந்திரம்",
+        "te": "నమస్త్యై శివాయై శర్వాణ్యై మంత్రం",
+        "kn": "ನಮಸ್ತ್ಯೈ ಶಿವಾಯೈ ಶರ್ವಾಣ್ಯೈ ಮಂತ್ರ",
+        "ml": "നമസ്ത്യൈ ശിവായൈ ശർവ്വാണ്യൈ മന്ത്രം",
+        "or": "ନମସ୍ତ୍ୟୈ ଶିବାୟୈ ଶର୍ବାଣ୍ୟୈ ମନ୍ତ୍ର",
+        "ne": "नमस्त्यै शिवायै शर्वाण्यै मन्त्र",
+        "fr": "Mantra Namastyai Shivayai Sharvanyai",
+        "de": "Namastyai Shivayai Sharvanyai Mantra",
+        "es": "Mantra Namastyai Shivayai Sharvanyai",
+        "pt": "Mantra Namastyai Shivayai Sharvanyai",
+        "id": "Mantra Namastyai Shivayai Sharvanyai",
+        "th": "นะมัสตไย ศิวาไย ศรรวาณไย มันตรา"
       },
       "mantra": {
         "hi": "नमस्त्यै शिवायै शर्वाण्यै सौभाग्यं संतति शुभा, प्रयच्छ भक्तियुक्तानां नारीणां हरवल्लभे॥",
-        "en": "Namastyai Shivayai Sharvanyai Saubhagyam Santati Shubha, Prayachchha Bhaktiyuktanam Narinam Haravallabhe."
+        "en": "Namastyai Shivayai Sharvanyai Saubhagyam Santati Shubha, Prayachchha Bhaktiyuktanam Narinam Haravallabhe.",
+        "sa": "नमस्त्यै शिवायै शर्वाण्यै सौभाग्यं संतति शुभा, प्रयच्छ भक्तियुक्तानां नारीणां हरवल्लभे॥",
+        "pa": "ਨਮਸ੍ਤ੍ਯੈ ਸ਼ਿਵਾਯੈ ਸ਼ਰ੍ਵਾਣ੍ਯੈ ਸੌਭਾਗ੍ਯਂ ਸਂਤਤਿ ਸ਼ੁਭਾ, ਪ੍ਰਯਚ੍ਛ ਭਕ੍ਤਿਯੁਕ੍ਤਾਨਾਂ ਨਾਰੀਣਾਂ ਹਰਵਲ੍ਲਭੇ॥",
+        "gu": "નમસ્ત્યૈ શિવાયૈ શર્વાણ્યૈ સૌભાગ્યં સંતતિ શુભા, પ્રયચ્છ ભક્તિયુક્તાનાં નારીણાં હરવલ્લભે॥",
+        "mr": "नमस्त्यै शिवायै शर्वाण्यै सौभाग्यं संतति शुभा, प्रयच्छ भक्तियुक्तानां नारीणां हरवल्लभे॥",
+        "bn": "নমস্ত্যৈ শিবাযৈ শর্বাণ্যৈ সৌভাগ্যং সংততি শুভা, প্রযচ্ছ ভক্তিযুক্তানাং নারীণাং হরবল্লভে॥",
+        "as": "নমস্ত্যৈ শিৱাযৈ শৰ্ৱাণ্যৈ সৌভাগ্যং সংততি শুভা, প্ৰযচ্ছ ভক্তিযুক্তানাং নাৰীণাং হৰৱল্লভে॥",
+        "ta": "நமஸ்த்யை ஶிவாயை ஶர்வாண்யை ஸௌபாக்யம் ஸம்ததி ஶுபா, ப்ரயச்ச பக்தியுக்தாநாம் நாரீணாம் ஹரவல்லபே..",
+        "te": "నమస్త్యై శివాయై శర్వాణ్యై సౌభాగ్యం సంతతి శుభా, ప్రయచ్ఛ భక్తియుక్తానాం నారీణాం హరవల్లభే॥",
+        "kn": "ನಮಸ್ತ್ಯೈ ಶಿವಾಯೈ ಶರ್ವಾಣ್ಯೈ ಸೌಭಾಗ್ಯಂ ಸಂತತಿ ಶುಭಾ, ಪ್ರಯಚ್ಛ ಭಕ್ತಿಯುಕ್ತಾನಾಂ ನಾರೀಣಾಂ ಹರವಲ್ಲಭೇ॥",
+        "ml": "നമസ്ത്യൈ ശിവായൈ ശര്വാണ്യൈ സൌഭാഗ്യം സംതതി ശുഭാ, പ്രയച്ഛ ഭക്തിയുക്താനാം നാരീണാം ഹരവല്ലഭേ॥",
+        "or": "ନମସ୍ତ୍ଯୈ ଶିବାଯୈ ଶର୍ବାଣ୍ଯୈ ସୌଭାଗ୍ଯଂ ସଂତତି ଶୁଭା, ପ୍ରଯଚ୍ଛ ଭକ୍ତିଯୁକ୍ତାନାଂ ନାରୀଣାଂ ହରବଲ୍ଲଭେ॥",
+        "ne": "नमस्त्यै शिवायै शर्वाण्यै सौभाग्यं संतति शुभा, प्रयच्छ भक्तियुक्तानां नारीणां हरवल्लभे॥",
+        "fr": "Namastyai Shivayai Sharvanyai Saubhagyam Santati Shubha, Prayachchha Bhaktiyuktanam Narinam Haravallabhe.",
+        "de": "Namastyai Shivayai Sharvanyai Saubhagyam Santati Shubha, Prayachchha Bhaktiyuktanam Narinam Haravallabhe.",
+        "es": "Namastyai Shivayai Sharvanyai Saubhagyam Santati Shubha, Prayachchha Bhaktiyuktanam Narinam Haravallabhe.",
+        "pt": "Namastyai Shivayai Sharvanyai Saubhagyam Santati Shubha, Prayachchha Bhaktiyuktanam Narinam Haravallabhe.",
+        "id": "Namastyai Shivayai Sharvanyai Saubhagyam Santati Shubha, Prayachchha Bhaktiyuktanam Narinam Haravallabhe.",
+        "th": "Namastyai Shivayai Sharvanyai Saubhagyam Santati Shubha, Prayachchha Bhaktiyuktanam Narinam Haravallabhe."
       },
       "description": {
         "hi": "यह मंत्र मुख्य रूप से पति की दीर्घायु, पारिवारिक सुख और उत्तम संतान प्राप्ति के लिए जपा जाता है।",
-        "en": "This mantra is primarily chanted for the longevity of the husband, family happiness, and to be blessed with good progeny."
+        "en": "This mantra is primarily chanted for the longevity of the husband, family happiness, and to be blessed with good progeny.",
+        "sa": "अयं मन्त्रः मुख्यतः पत्युः दीर्घायुषे पारिवारिकसुखाय उत्तमसन्तानप्राप्तये च जप्यते।",
+        "pa": "ਇਹ ਮੰਤਰ ਮੁੱਖ ਤੌਰ 'ਤੇ ਪਤੀ ਦੀ ਲੰਬੀ ਉਮਰ, ਪਰਿਵਾਰਕ ਸੁੱਖ ਅਤੇ ਉੱਤਮ ਸੰਤਾਨ ਦੀ ਪ੍ਰਾਪਤੀ ਲਈ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "આ મંત્ર મુખ્યત્વે પતિના દીર્ઘાયુ, પારિવારિક સુખ અને ઉત્તમ સંતાન પ્રાપ્તિ માટે જપવામાં આવે છે.",
+        "mr": "हा मंत्र मुख्यत्वे पतीच्या दीर्घायुष्यासाठी, कौटुंबिक सुखासाठी आणि उत्तम संतान प्राप्तीसाठी जपला जातो.",
+        "bn": "এই মন্ত্র মূলত স্বামীর দীর্ঘায়ু, পারিবারিক সুখ এবং উত্তম সন্তান লাভের জন্য জপ করা হয়।",
+        "as": "এই মন্ত্ৰ মূলতঃ স্বামীৰ দীৰ্ঘায়ু, পাৰিবাৰিক সুখ আৰু উত্তম সন্তান লাভৰ বাবে জপ কৰা হয়।",
+        "ta": "இந்த மந்திரம் முக்கியமாக கணவரின் நீண்ட ஆயுள், குடும்ப மகிழ்ச்சி மற்றும் நன்மக்கட்பேறு ஆகியவற்றிற்காக ஜபிக்கப்படுகிறது.",
+        "te": "ఈ మంత్రం ప్రధానంగా భర్త దీర్ఘాయుష్షు, కుటుంబ సౌఖ్యం మరియు సత్సంతాన ప్రాప్తి కోసం జపించబడుతుంది.",
+        "kn": "ಈ ಮಂತ್ರವನ್ನು ಮುಖ್ಯವಾಗಿ ಪತಿಯ ದೀರ್ಘಾಯುಷ್ಯ, ಕುಟುಂಬ ಸುಖ ಮತ್ತು ಉತ್ತಮ ಸಂತಾನ ಪ್ರಾಪ್ತಿಗಾಗಿ ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ഭർത്താവിന്റെ ദീർഘായുസ്സിനും കുടുംബസൗഖ്യത്തിനും സൽസന്താനലബ്ധിക്കുമായി ഈ മന്ത്രം പ്രധാനമായും ജപിക്കപ്പെടുന്നു.",
+        "or": "ଏହି ମନ୍ତ୍ର ମୁଖ୍ୟତଃ ପତିଙ୍କ ଦୀର୍ଘାୟୁ, ପାରିବାରିକ ସୁଖ ଏବଂ ଉତ୍ତମ ସନ୍ତାନ ପ୍ରାପ୍ତି ପାଇଁ ଜପ କରାଯାଏ।",
+        "ne": "यो मन्त्र मुख्य रूपमा पतिको दीर्घायु, पारिवारिक सुख र उत्तम सन्तान प्राप्तिका लागि जपिन्छ।",
+        "fr": "Ce mantra est principalement récité pour la longévité du mari, le bonheur familial et la bénédiction d'une noble descendance.",
+        "de": "Dieses Mantra wird vor allem für ein langes Leben des Ehemanns, familiäres Glück und den Segen guter Nachkommenschaft rezitiert.",
+        "es": "Este mantra se recita principalmente por la longevidad del esposo, la felicidad familiar y la bendición de una buena descendencia.",
+        "pt": "Este mantra é recitado principalmente pela longevidade do marido, felicidade familiar e bênção de boa descendência.",
+        "id": "Mantra ini terutama dilafalkan untuk memohon umur panjang suami, kebahagiaan keluarga, dan anugerah keturunan yang baik.",
+        "th": "มนตรานี้สวดเป็นหลักเพื่อขอให้สามีมีอายุยืนยาว ครอบครัวมีความสุข และได้รับพรให้มีบุตรหลานที่ดีงาม"
       },
       "meaning": {
         "hi": "भगवान शिव की प्रिया, माता पार्वती (शिवा, शर्वाणी) को नमस्कार है! हे हरवल्लभे, आप भक्तिपूर्वक आपकी शरण में आई स्त्रियों को अखण्ड सौभाग्य और उत्तम संतान का आशीर्वाद प्रदान करें।",
-        "en": "Salutations to Mother Parvati (Shiva, Sharvani), the beloved of Lord Shiva! O Haravallabhe, bless the women who seek refuge in you with devotion, with eternal marital bliss and auspicious progeny."
+        "en": "Salutations to Mother Parvati (Shiva, Sharvani), the beloved of Lord Shiva! O Haravallabhe, bless the women who seek refuge in you with devotion, with eternal marital bliss and auspicious progeny.",
+        "sa": "भगवतः शिवस्य प्रियायै मात्रे पार्वत्यै (शिवायै शर्वाण्यै) नमः! हे हरवल्लभे, भक्त्या तव शरणं गताभ्यः स्त्रीभ्यः अखण्डं सौभाग्यम् उत्तमां सन्ततिं च आशीर्वादरूपेण प्रयच्छ।",
+        "pa": "ਭਗਵਾਨ ਸ਼ਿਵ ਦੀ ਪ੍ਰਿਆ, ਮਾਤਾ ਪਾਰਵਤੀ (ਸ਼ਿਵਾ, ਸ਼ਰਵਾਣੀ) ਨੂੰ ਨਮਸਕਾਰ ਹੈ! ਹੇ ਹਰਵੱਲਭੇ, ਤੁਸੀਂ ਸ਼ਰਧਾ ਨਾਲ ਤੁਹਾਡੀ ਸ਼ਰਨ ਵਿੱਚ ਆਈਆਂ ਔਰਤਾਂ ਨੂੰ ਅਖੰਡ ਸੌਭਾਗਿਆ ਅਤੇ ਉੱਤਮ ਸੰਤਾਨ ਦਾ ਆਸ਼ੀਰਵਾਦ ਦਿਓ।",
+        "gu": "ભગવાન શિવનાં પ્રિયા, માતા પાર્વતી (શિવા, શર્વાણી) ને નમસ્કાર! હે હરવલ્લભે, આપ ભક્તિપૂર્વક આપના શરણે આવેલી સ્ત્રીઓને અખંડ સૌભાગ્ય અને ઉત્તમ સંતાનના આશીર્વાદ આપો.",
+        "mr": "भगवान शिवाची प्रिया माता पार्वती (शिवा, शर्वाणी) हिला नमस्कार! हे हरवल्लभे, भक्तिभावाने तुझ्या शरणात आलेल्या स्त्रियांना अखंड सौभाग्य आणि उत्तम संतान यांचा आशीर्वाद दे.",
+        "bn": "ভগবান শিবের প্রিয়া মাতা পার্বতী (শিবা, শর্বাণী)-কে নমস্কার! হে হরবল্লভে, ভক্তিভরে তোমার শরণাগত নারীদের অখণ্ড সৌভাগ্য ও উত্তম সন্তানের আশীর্বাদ দাও।",
+        "as": "ভগৱান শিৱৰ প্ৰিয়া মাতা পাৰ্বতী (শিৱা, শৰ্ৱাণী) ক নমস্কাৰ! হে হৰবল্লভে, ভক্তিভাৱে তোমাৰ শৰণ লোৱা নাৰীসকলক অখণ্ড সৌভাগ্য আৰু উত্তম সন্তানৰ আশীৰ্বাদ দিয়া।",
+        "ta": "சிவபெருமானின் பிரியமான அன்னை பார்வதிக்கு (சிவா, சர்வாணி) வணக்கம்! ஓ ஹரவல்லபையே, பக்தியுடன் உம்மைச் சரணடையும் பெண்களுக்கு நீங்காத மாங்கல்ய பாக்கியத்தையும் நன்மக்கட்பேற்றையும் அருளுங்கள்.",
+        "te": "పరమశివుని ప్రియురాలైన పార్వతీ మాతకు (శివ, శర్వాణి) నమస్కారము! ఓ హరవల్లభే, భక్తితో నీ శరణు వేడిన స్త్రీలకు అఖండ సౌభాగ్యాన్ని మరియు సత్సంతానాన్ని అనుగ్రహించు.",
+        "kn": "ಭಗವಾನ್ ಶಿವನ ಪ್ರಿಯಳಾದ ಮಾತೆ ಪಾರ್ವತಿಗೆ (ಶಿವಾ, ಶರ್ವಾಣಿ) ನಮಸ್ಕಾರ! ಓ ಹರವಲ್ಲಭೆ, ಭಕ್ತಿಯಿಂದ ನಿನ್ನ ಶರಣು ಬಂದ ಸ್ತ್ರೀಯರಿಗೆ ಅಖಂಡ ಸೌಭಾಗ್ಯ ಮತ್ತು ಸತ್ಸಂತಾನವನ್ನು ಅನುಗ್ರಹಿಸು.",
+        "ml": "ഭഗവാൻ ശിവന്റെ പ്രിയതമയായ പാർവ്വതീ മാതാവിന് (ശിവാ, ശർവ്വാണി) നമസ്കാരം! ഹേ ഹരവല്ലഭേ, ഭക്തിയോടെ അങ്ങയെ ശരണം പ്രാപിക്കുന്ന സ്ത്രീകൾക്ക് അഖണ്ഡ സൗഭാഗ്യവും സൽസന്താനങ്ങളും അനുഗ്രഹിക്കേണമേ.",
+        "or": "ଭଗବାନ ଶିବଙ୍କ ପ୍ରିୟା ମାତା ପାର୍ବତୀ (ଶିବା, ଶର୍ବାଣୀ) ଙ୍କୁ ନମସ୍କାର! ହେ ହରବଲ୍ଲଭେ, ଭକ୍ତିପୂର୍ବକ ଆପଣଙ୍କ ଶରଣରେ ଆସିଥିବା ନାରୀମାନଙ୍କୁ ଅଖଣ୍ଡ ସୌଭାଗ୍ୟ ଏବଂ ଉତ୍ତମ ସନ୍ତାନର ଆଶୀର୍ବାଦ ଦିଅନ୍ତୁ।",
+        "ne": "भगवान् शिवकी प्रिया, माता पार्वती (शिवा, शर्वाणी) लाई नमस्कार छ! हे हरवल्लभे, हजुरले भक्तिपूर्वक हजुरको शरणमा आएका स्त्रीहरूलाई अखण्ड सौभाग्य र उत्तम सन्तानको आशीर्वाद प्रदान गर्नुहोस्।",
+        "fr": "Salutations à la Mère Parvati (Shiva, Sharvani), la bien-aimée du Seigneur Shiva ! Ô Haravallabhe, bénis les femmes qui cherchent refuge auprès de toi avec dévotion d'un bonheur conjugal éternel et d'une descendance bénie.",
+        "de": "Ehrerbietung an Mutter Parvati (Shiva, Sharvani), die Geliebte von Gott Shiva! O Haravallabhe, segne die Frauen, die voller Hingabe bei dir Zuflucht suchen, mit ewigem Eheglück und glückverheißender Nachkommenschaft.",
+        "es": "¡Saludos a la Madre Parvati (Shiva, Sharvani), la amada del Señor Shiva! Oh Haravallabhe, bendice a las mujeres que buscan refugio en ti con devoción con dicha conyugal eterna y auspiciosa descendencia.",
+        "pt": "Saudações à Mãe Parvati (Shiva, Sharvani), a amada do Senhor Shiva! Ó Haravallabhe, abençoa as mulheres que buscam refúgio em ti com devoção com eterna felicidade conjugal e auspiciosa descendência.",
+        "id": "Sembah sujud kepada Ibu Parvati (Shiva, Sharvani), kekasih Dewa Siwa! Wahai Haravallabhe, berkatilah para wanita yang berlindung kepada-Mu dengan penuh bakti berupa kebahagiaan rumah tangga yang abadi dan keturunan yang mulia.",
+        "th": "ขอนอบน้อมแด่พระแม่ปารวตี (พระศิวา พระศรรวาณี) ผู้เป็นที่รักยิ่งแห่งพระศิวะ โอ้พระแม่หรวัลลภา ขอทรงประทานพรแก่สตรีผู้มาพึ่งพิงพระองค์ด้วยความศรัทธา ให้มีความสุขในชีวิตคู่ชั่วนิรันดร์และมีบุตรหลานอันเป็นมงคล"
       },
       "keywords": {
         "hi": [
@@ -57,6 +147,114 @@
           "progeny matra",
           "om namah shivay",
           "har har mahadev"
+        ],
+        "sa": [
+          "सौभाग्यमन्त्रः",
+          "दीर्घायुपतिमन्त्रः",
+          "सन्तानप्राप्तिः",
+          "पार्वती"
+        ],
+        "pa": [
+          "ਸੌਭਾਗਿਆ ਮੰਤਰ",
+          "ਪਤੀ ਦੀ ਲੰਬੀ ਉਮਰ",
+          "ਸੰਤਾਨ ਪ੍ਰਾਪਤੀ",
+          "ਪਾਰਵਤੀ"
+        ],
+        "gu": [
+          "સૌભાગ્ય મંત્ર",
+          "દીર્ઘાયુ પતિ મંત્ર",
+          "સંતાન પ્રાપ્તિ",
+          "પાર્વતી"
+        ],
+        "mr": [
+          "सौभाग्य मंत्र",
+          "दीर्घायुषी पती मंत्र",
+          "संतान प्राप्ती",
+          "पार्वती"
+        ],
+        "bn": [
+          "সৌভাগ্য মন্ত্র",
+          "স্বামীর দীর্ঘায়ু মন্ত্র",
+          "সন্তান লাভ",
+          "পার্বতী"
+        ],
+        "as": [
+          "সৌভাগ্য মন্ত্ৰ",
+          "স্বামীৰ দীৰ্ঘায়ু মন্ত্ৰ",
+          "সন্তান প্ৰাপ্তি",
+          "পাৰ্বতী"
+        ],
+        "ta": [
+          "சௌபாக்ய மந்திரம்",
+          "மாங்கல்ய பாக்கியம்",
+          "மக்கட்பேறு",
+          "பார்வதி"
+        ],
+        "te": [
+          "సౌభాగ్య మంత్రం",
+          "భర్త దీర్ఘాయుష్షు",
+          "సంతాన ప్రాప్తి",
+          "పార్వతి"
+        ],
+        "kn": [
+          "ಸೌಭಾಗ್ಯ ಮಂತ್ರ",
+          "ಪತಿ ದೀರ್ಘಾಯುಷ್ಯ",
+          "ಸಂತಾನ ಪ್ರಾಪ್ತಿ",
+          "ಪಾರ್ವತಿ"
+        ],
+        "ml": [
+          "സൗഭാഗ്യ മന്ത്രം",
+          "ഭർത്താവിന്റെ ദീർഘായുസ്സ്",
+          "സന്താനലബ്ധി",
+          "പാർവ്വതി"
+        ],
+        "or": [
+          "ସୌଭାଗ୍ୟ ମନ୍ତ୍ର",
+          "ଦୀର୍ଘାୟୁ ପତି ମନ୍ତ୍ର",
+          "ସନ୍ତାନ ପ୍ରାପ୍ତି",
+          "ପାର୍ବତୀ"
+        ],
+        "ne": [
+          "सौभाग्य मन्त्र",
+          "दीर्घायु पति मन्त्र",
+          "सन्तान प्राप्ति",
+          "पार्वती"
+        ],
+        "fr": [
+          "mantra saubhagya",
+          "longévité du mari",
+          "mantra fertilité",
+          "parvati"
+        ],
+        "de": [
+          "saubhagya mantra",
+          "langlebigkeit ehemann",
+          "kindersegen mantra",
+          "parvati"
+        ],
+        "es": [
+          "mantra saubhagya",
+          "longevidad del esposo",
+          "mantra descendencia",
+          "parvati"
+        ],
+        "pt": [
+          "mantra saubhagya",
+          "longevidade do marido",
+          "mantra descendência",
+          "parvati"
+        ],
+        "id": [
+          "mantra saubhagya",
+          "umur panjang suami",
+          "mantra keturunan",
+          "parvati"
+        ],
+        "th": [
+          "เสาภาคยะ มันตรา",
+          "ขอพรสามีอายุยืน",
+          "ขอพรบุตร",
+          "พระแม่ปารวตี"
         ]
       },
       "audio": "namastyai_shivayai_sharvanyai.mp3"

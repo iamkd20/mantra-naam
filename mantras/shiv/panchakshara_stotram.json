@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "पंचाक्षर स्तोत्र",
-    "en": "Panchakshara Stotram"
+    "en": "Panchakshara Stotram",
+    "sa": "पञ्चाक्षरस्तोत्रम्",
+    "pa": "ਪੰਚਾਕਸ਼ਰ ਸਤੋਤਰਮ੍",
+    "gu": "પંચાક્ષર સ્તોત્રમ્",
+    "mr": "पंचाक्षर स्तोत्र",
+    "bn": "পঞ্চাক্ষর স্তোত্রম্",
+    "as": "পঞ্চাক্ষৰ স্তোত্ৰম্",
+    "ta": "பஞ்சாட்சர ஸ்தோத்திரம்",
+    "te": "పంచాక్షర స్తోత్రం",
+    "kn": "ಪಂಚಾಕ್ಷರ ಸ್ತೋತ್ರ",
+    "ml": "പഞ്ചാക്ഷര സ്തോത്രം",
+    "or": "ପଞ୍ଚାକ୍ଷର ସ୍ତୋତ୍ରମ୍",
+    "ne": "पञ्चाक्षर स्तोत्र",
+    "fr": "Panchakshara Stotram",
+    "de": "Panchakshara-Stotram",
+    "es": "Panchakshara Stotram",
+    "pt": "Panchakshara Stotram",
+    "id": "Panchakshara Stotram",
+    "th": "ปัญจักษร สโตตรัม"
   },
   "mantras": [
     {
       "id": "panchakshara_stotram",
       "title": {
         "hi": "पंचाक्षर स्तोत्र",
-        "en": "Panchakshara Stotram"
+        "en": "Panchakshara Stotram",
+        "sa": "पञ्चाक्षरस्तोत्रम्",
+        "pa": "ਪੰਚਾਕਸ਼ਰ ਸਤੋਤਰਮ੍",
+        "gu": "પંચાક્ષર સ્તોત્રમ્",
+        "mr": "पंचाक्षर स्तोत्र",
+        "bn": "পঞ্চাক্ষর স্তোত্রম্",
+        "as": "পঞ্চাক্ষৰ স্তোত্ৰম্",
+        "ta": "பஞ்சாட்சர ஸ்தோத்திரம்",
+        "te": "పంచాక్షర స్తోత్రం",
+        "kn": "ಪಂಚಾಕ್ಷರ ಸ್ತೋತ್ರ",
+        "ml": "പഞ്ചാക്ഷര സ്തോത്രം",
+        "or": "ପଞ୍ଚାକ୍ଷର ସ୍ତୋତ୍ରମ୍",
+        "ne": "पञ्चाक्षर स्तोत्र",
+        "fr": "Panchakshara Stotram",
+        "de": "Panchakshara-Stotram",
+        "es": "Panchakshara Stotram",
+        "pt": "Panchakshara Stotram",
+        "id": "Panchakshara Stotram",
+        "th": "ปัญจักษร สโตตรัม"
       },
       "mantra": {
         "hi": "नागेन्द्रहाराय त्रिलोचनाय भस्माङ्गरागाय महेश्वराय । नित्याय शुद्धाय दिगम्बराय तस्मै नकाराय नमः शिवाय ॥",
-        "en": "Nagendraharaya Trilochanaya Bhasmangaragaya Maheshvaraya. Nityaya Shuddhaya Digambaraya Tasmai Nakaraya Namah Shivaya."
+        "en": "Nagendraharaya Trilochanaya Bhasmangaragaya Maheshvaraya. Nityaya Shuddhaya Digambaraya Tasmai Nakaraya Namah Shivaya.",
+        "sa": "नागेन्द्रहाराय त्रिलोचनाय भस्माङ्गरागाय महेश्वराय । नित्याय शुद्धाय दिगम्बराय तस्मै नकाराय नमः शिवाय ॥",
+        "pa": "ਨਾਗੇਨ੍ਦ੍ਰਹਾਰਾਯ ਤ੍ਰਿਲੋਚਨਾਯ ਭਸ੍ਮਾਙ੍ਗਰਾਗਾਯ ਮਹੇਸ਼੍ਵਰਾਯ । ਨਿਤ੍ਯਾਯ ਸ਼ੁਦ੍ਧਾਯ ਦਿਗਮ੍ਬਰਾਯ ਤਸ੍ਮੈ ਨਕਾਰਾਯ ਨਮਹ ਸ਼ਿਵਾਯ ॥",
+        "gu": "નાગેન્દ્રહારાય ત્રિલોચનાય ભસ્માઙ્ગરાગાય મહેશ્વરાય । નિત્યાય શુદ્ધાય દિગમ્બરાય તસ્મૈ નકારાય નમઃ શિવાય ॥",
+        "mr": "नागेन्द्रहाराय त्रिलोचनाय भस्माङ्गरागाय महेश्वराय । नित्याय शुद्धाय दिगम्बराय तस्मै नकाराय नमः शिवाय ॥",
+        "bn": "নাগেন্দ্রহারায ত্রিলোচনায ভস্মাঙ্গরাগায মহেশ্বরায । নিত্যায শুদ্ধায দিগম্বরায তস্মৈ নকারায নমঃ শিবায ॥",
+        "as": "নাগেন্দ্ৰহাৰায ত্ৰিলোচনায ভস্মাঙ্গৰাগায মহেশ্ৱৰায । নিত্যায শুদ্ধায দিগম্বৰায তস্মৈ নকাৰায নমঃ শিৱায ॥",
+        "ta": "நாகேந்த்ரஹாராய த்ரிலோசநாய பஸ்மாங்கராகாய மஹேஶ்வராய . நித்யாய ஶுத்தாய திகம்பராய தஸ்மை நகாராய நமஃ ஶிவாய ..",
+        "te": "నాగేన్ద్రహారాయ త్రిలోచనాయ భస్మాఙ్గరాగాయ మహేశ్వరాయ । నిత్యాయ శుద్ధాయ దిగమ్బరాయ తస్మై నకారాయ నమః శివాయ ॥",
+        "kn": "ನಾಗೇನ್ದ್ರಹಾರಾಯ ತ್ರಿಲೋಚನಾಯ ಭಸ್ಮಾಙ್ಗರಾಗಾಯ ಮಹೇಶ್ವರಾಯ । ನಿತ್ಯಾಯ ಶುದ್ಧಾಯ ದಿಗಮ್ಬರಾಯ ತಸ್ಮೈ ನಕಾರಾಯ ನಮಃ ಶಿವಾಯ ॥",
+        "ml": "നാഗേന്ദ്രഹാരായ ത്രിലോചനായ ഭസ്മാങ്ഗരാഗായ മഹേശ്വരായ । നിത്യായ ശുദ്ധായ ദിഗമ്ബരായ തസ്മൈ നകാരായ നമഃ ശിവായ ॥",
+        "or": "ନାଗେନ୍ଦ୍ରହାରାଯ ତ୍ରିଲୋଚନାଯ ଭସ୍ମାଙ୍ଗରାଗାଯ ମହେଶ୍ବରାଯ । ନିତ୍ଯାଯ ଶୁଦ୍ଧାଯ ଦିଗମ୍ବରାଯ ତସ୍ମୈ ନକାରାଯ ନମଃ ଶିବାଯ ॥",
+        "ne": "नागेन्द्रहाराय त्रिलोचनाय भस्माङ्गरागाय महेश्वराय । नित्याय शुद्धाय दिगम्बराय तस्मै नकाराय नमः शिवाय ॥",
+        "fr": "Nagendraharaya Trilochanaya Bhasmangaragaya Maheshvaraya. Nityaya Shuddhaya Digambaraya Tasmai Nakaraya Namah Shivaya.",
+        "de": "Nagendraharaya Trilochanaya Bhasmangaragaya Maheshvaraya. Nityaya Shuddhaya Digambaraya Tasmai Nakaraya Namah Shivaya.",
+        "es": "Nagendraharaya Trilochanaya Bhasmangaragaya Maheshvaraya. Nityaya Shuddhaya Digambaraya Tasmai Nakaraya Namah Shivaya.",
+        "pt": "Nagendraharaya Trilochanaya Bhasmangaragaya Maheshvaraya. Nityaya Shuddhaya Digambaraya Tasmai Nakaraya Namah Shivaya.",
+        "id": "Nagendraharaya Trilochanaya Bhasmangaragaya Maheshvaraya. Nityaya Shuddhaya Digambaraya Tasmai Nakaraya Namah Shivaya.",
+        "th": "Nagendraharaya Trilochanaya Bhasmangaragaya Maheshvaraya. Nityaya Shuddhaya Digambaraya Tasmai Nakaraya Namah Shivaya."
       },
       "description": {
         "hi": "पंचाक्षर स्तोत्र भगवान शिव की स्तुति है, जिसमें ‘नमः शिवाय’ पंचाक्षर मंत्र के अक्षरों के माध्यम से शिव के विभिन्न दिव्य स्वरूपों का वर्णन किया जाता है।",
-        "en": "The Panchakshara Stotram is a hymn in praise of Lord Shiva that contemplates His divine attributes through the syllables of the sacred five-syllable mantra, ‘Namah Shivaya.’"
+        "en": "The Panchakshara Stotram is a hymn in praise of Lord Shiva that contemplates His divine attributes through the syllables of the sacred five-syllable mantra, ‘Namah Shivaya.’",
+        "sa": "पञ्चाक्षरस्तोत्रं भगवतः शिवस्य स्तुतिः अस्ति यस्यां 'नमः शिवाय' इति पञ्चाक्षरमन्त्रस्य अक्षरैः शिवस्य विविधदिव्यरूपाणां वर्णनं क्रियते।",
+        "pa": "ਪੰਚਾਕਸ਼ਰ ਸਤੋਤਰਮ੍ ਭਗਵਾਨ ਸ਼ਿਵ ਦੀ ਉਸਤਤ ਹੈ, ਜਿਸ ਵਿੱਚ 'ਨਮਃ ਸ਼ਿਵਾਯ' ਪੰਚਾਕਸ਼ਰ ਮੰਤਰ ਦੇ ਅੱਖਰਾਂ ਰਾਹੀਂ ਸ਼ਿਵ ਦੇ ਵੱਖ-ਵੱਖ ਦਿਵਯ ਗੁਣਾਂ ਦਾ ਵਰਣਨ ਕੀਤਾ ਗਿਆ ਹੈ।",
+        "gu": "પંચાક્ષર સ્તોત્ર ભગવાન શિવની સ્તુતિ છે, જેમાં 'નમઃ શિવાય' પંચાક્ષર મંત્રના અક્ષરો દ્વારા શિવના વિવિધ દિવ્ય ગુણો અને સ્વરૂપોનું વર્ણન કરવામાં આવ્યું છે.",
+        "mr": "पंचाक्षर स्तोत्र ही भगवान शिवाची स्तुती आहे, ज्यामध्ये 'नमः शिवाय' या पवित्र पंचाक्षर मंत्राच्या अक्षरांमधून शिवाच्या विविध दिव्य स्वरूपांचे वर्णन केले आहे.",
+        "bn": "পঞ্চাক্ষর স্তোত্র ভগবান শিবের স্তুতি, যেখানে 'নমঃ শিবায়' এই পবিত্র পাঁচ অক্ষরের মন্ত্রের প্রতিটি অক্ষরের মাধ্যমে শিবের দিব্য গুণাবলীর বর্ণনা করা হয়েছে।",
+        "as": "পঞ্চাক্ষৰ স্তোত্ৰ ভগৱান শিৱৰ স্তুতি, য'ত 'নমঃ শিৱায়' এই পৱিত্ৰ পঞ্চাক্ষৰ মন্ত্ৰৰ অক্ষৰসমূহৰ জৰিয়তে শিৱৰ বিভিন্ন দিব্য স্বৰূপৰ বৰ্ণনা কৰা হৈছে।",
+        "ta": "பஞ்சாட்சர ஸ்தோத்திரம் என்பது 'நமஹ சிவாய' என்ற புனித ஐந்தெழுத்து மந்திரத்தின் எழுத்துக்கள் வழியாகச் சிவபெருமானின் தெய்வீக குணங்களைப் போற்றும் துதியாகும்.",
+        "te": "పంచాక్షర స్తోత్రం అనేది పవిత్రమైన 'నమః శివాయ' అనే పంచాక్షరీ మంత్రంలోని అక్షరాల ద్వారా శివుని దివ్య గుణాలను కీర్తించే స్తోత్రం.",
+        "kn": "ಪಂಚಾಕ್ಷರ ಸ್ತೋತ್ರವು ಪವಿತ್ರವಾದ 'ನಮಃ ಶಿವಾಯ' ಪಂಚಾಕ್ಷರಿ ಮಂತ್ರದ ಅಕ್ಷರಗಳ ಮೂಲಕ ಶಿವನ ದಿವ್ಯ ಗುಣಗಳನ್ನು ಸ್ತುತಿಸುವ ಸ್ತೋತ್ರವಾಗಿದೆ.",
+        "ml": "പഞ്ചാക്ഷര സ്തോത്രം എന്നത് 'നമഃ ശിവായ' എന്ന പുണ്യ പഞ്ചാക്ഷരി മന്ത്രത്തിലെ അക്ഷരങ്ങളിലൂടെ ശിവന്റെ ദിവ്യഗുണങ്ങളെ പ്രകീർത്തിക്കുന്ന സ്തുതിഗീതമാണ്.",
+        "or": "ପଞ୍ଚାକ୍ଷର ସ୍ତୋତ୍ର ଭଗବାନ ଶିବଙ୍କର ସ୍ତୁତି ଅଟେ, ଯେଉଁଥିରେ 'ନମଃ ଶିବାୟ' ପଞ୍ଚାକ୍ଷର ମନ୍ତ୍ରର ଅକ୍ଷରଗୁଡ଼ିକ ମାଧ୍ୟମରେ ଶିବଙ୍କ ଦିବ୍ୟ ସ୍ୱରୂପର ବର୍ଣ୍ଣନା କରାଯାଇଛି।",
+        "ne": "पञ्चाक्षर स्तोत्र भगवान् शिवको स्तुति हो, जसमा 'नमः शिवाय' पञ्चाक्षर मन्त्रका अक्षरहरूका माध्यमबाट शिवका विभिन्न दिव्य स्वरूपहरूको वर्णन गरिन्छ।",
+        "fr": "Le Panchakshara Stotram est un hymne à la louange du Seigneur Shiva qui contemple ses attributs divins à travers les syllabes du mantra sacré à cinq syllabes « Namah Shivaya ».",
+        "de": "Das Panchakshara-Stotram ist ein Lobgesang auf Shiva, der seine göttlichen Eigenschaften anhand der fünf Silben des heiligen Mantras ‚Namah Shivaya‘ betrachtet.",
+        "es": "El Panchakshara Stotram es un himno en alabanza al Señor Shiva que contempla sus atributos divinos a través de las sílabas del sagrado mantra de cinco sílabas «Namah Shivaya».",
+        "pt": "O Panchakshara Stotram é um hino em louvor ao Senhor Shiva que contempla seus atributos divinos por meio das sílabas do sagrado mantra de cinco sílabas «Namah Shivaya».",
+        "id": "Panchakshara Stotram adalah kidung pujian kepada Dewa Siwa yang merenungkan sifat-sifat ilahi-Nya melalui suku kata mantra suci lima aksara, 'Namah Shivaya'.",
+        "th": "ปัญจักษร สโตตรัม เป็นบทสวดสรรเสริญพระศิวะที่พรรณนาถึงพระคุณอันศักดิ์สิทธิ์ของพระองค์ผ่านอักขระทั้งห้าของมนต์ 'นะมะห์ ศิวายะ'"
       },
       "meaning": {
         "hi": "मैं उन भगवान शिव को प्रणाम करता हूँ जो सर्पों की माला धारण करते हैं, त्रिनेत्रधारी हैं, भस्म से विभूषित हैं, महेश्वर हैं, नित्य, शुद्ध और दिगम्बर हैं।",
-        "en": "I bow to Lord Shiva, who wears a garland of serpents, is three-eyed, adorned with sacred ash, the great Lord, eternal, pure, and clad in the directions."
+        "en": "I bow to Lord Shiva, who wears a garland of serpents, is three-eyed, adorned with sacred ash, the great Lord, eternal, pure, and clad in the directions.",
+        "sa": "अहं तं भगवन्तं शिवं प्रणमामि यः नागहारधारी त्रिलोचनः भस्माङ्गरागः महेश्वरः नित्यः शुद्धः दिगम्बरश्च अस्ति।",
+        "pa": "ਮੈਂ ਉਨ੍ਹਾਂ ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ ਜੋ ਸੱਪਾਂ ਦੀ ਮਾਲਾ ਧਾਰਨ ਕਰਦੇ ਹਨ, ਤਿੰਨ ਨੇਤਰਾਂ ਵਾਲੇ ਹਨ, ਭਸਮ ਨਾਲ ਸ਼ੋਭਿਤ ਹਨ, ਮਹੇਸ਼ਵਰ ਹਨ, ਨਿੱਤ, ਸ਼ੁੱਧ ਅਤੇ ਦਿਗੰਬਰ ਹਨ।",
+        "gu": "હું તે ભગવાન શિવને પ્રણામ કરું છું જેઓ સર્પોની માળા ધારણ કરે છે, ત્રિનેત્રધારી છે, ભસ્મથી વિભૂષિત છે, મહેશ્વર છે, નિત્ય, શુદ્ધ અને દિગંબર છે.",
+        "mr": "मी त्या भगवान शिवाला वंदन करतो जे सर्पांची माला धारण करतात, त्रिनेत्र आहेत, भस्माने विभूषित आहेत, महेश्वर आहेत, नित्य, शुद्ध आणि दिगंबर आहेत.",
+        "bn": "আমি সেই ভগবান শিবকে প্রণাম করি যিনি সর্পের মালা ধারণ করেন, ত্রিনয়ন, পবিত্র ভস্মে ভূষিত, মহেশ্বর, নিত্য, শুদ্ধ ও দিগম্বর।",
+        "as": "মই সেই ভগৱান শিৱক প্ৰণাম কৰোঁ যি সৰ্পৰ মালা ধাৰণ কৰে, ত্ৰিলোচন, ভস্মেৰে বিভূষিত, মহেশ্বৰ, নিত্য, শুদ্ধ আৰু দিগম্বৰ।",
+        "ta": "நாகங்களை மாலையாக அணிந்தவரும், முக்கண்ணனும், திருநீறு பூசியவரும், மகேஸ்வரனும், நித்தியனும், தூயவரும், திசைகளை ஆடையாகக் கொண்டவருமான சிவபெருமானை வணங்குகிறேன்.",
+        "te": "సర్పహారాన్ని ధరించినవాడు, త్రినేత్రుడు, విభూతితో అలంకరింపబడినవాడు, మహేశ్వరుడు, నిత్యుడు, శుద్ధుడు మరియు దిగంబరుడైన శివునికి నమస్కరిస్తున్నాను.",
+        "kn": "ಸರ್ಪಗಳ ಮಾಲೆಯನ್ನು ಧರಿಸಿದ, ತ್ರಿನೇತ್ರನಾದ, ಭಸ್ಮಭೂಷಿತನಾದ, ಮಹೇಶ್ವರನಾದ, ನಿತ್ಯ, ಶುದ್ಧ ಹಾಗೂ ದಿಗಂಬರನಾದ ಶಿವನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "സർപ്പഹാരം ധരിച്ചവനും മുക്കണ്ണനും ഭസ്മവിഭൂഷിതനും മഹേശ്വരനും നിത്യനും ശുദ്ധനും ദിഗംബരനുമായ ഭഗവാൻ ശിവനെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ସେହି ଭଗବାନ ଶିବଙ୍କୁ ପ୍ରଣାମ କରୁଛି ଯିଏ ସର୍ପମାଳା ଧାରଣ କରିଛନ୍ତି, ତ୍ରିନେତ୍ର, ଭସ୍ମବିଭୂଷିତ, ମହେଶ୍ୱର, ନିତ୍ୟ, ଶୁଦ୍ଧ ଓ ଦିଗମ୍ବର।",
+        "ne": "म ती भगवान् शिवलाई प्रणाम गर्दछु जो सर्पहरूको माला धारण गर्नुहुन्छ, त्रिनेत्रधारी हुनुहुन्छ, भस्मले विभूषित हुनुहुन्छ, महेश्वर हुनुहुन्छ, नित्य, शुद्ध र दिगम्बर हुनुहुन्छ।",
+        "fr": "Je m'incline devant le Seigneur Shiva, qui porte une guirlande de serpents, possède trois yeux, est paré de cendres sacrées, le grand Seigneur, éternel, pur et vêtu des directions de l'espace.",
+        "de": "Ich verneige mich vor dem Herrn Shiva, der eine Schlangengirlande trägt, dreiäugig ist, mit heiliger Asche geschmückt, der große Herr, ewig, rein und in die Himmelsrichtungen gekleidet.",
+        "es": "Me inclino ante el Señor Shiva, quien lleva una guirnalda de serpientes, tiene tres ojos, está adornado con ceniza sagrada, el gran Señor, eterno, puro y vestido con las direcciones.",
+        "pt": "Curvo-me diante do Senhor Shiva, que usa uma guirlanda de serpentes, tem três olhos, é adornado com cinzas sagradas, o grande Senhor, eterno, puro e vestido com as direções.",
+        "id": "Aku bersujud kepada Dewa Siwa, yang berkalung ular, bermata tiga, berhiaskan abu suci, Tuhan yang agung, abadi, murni, dan berbusana penjuru mata angin.",
+        "th": "ข้าพเจ้าขอน้อมสักการะแด่พระศิวะ พระผู้ทรงคล้องมาลัยแห่งพญานาค ทรงมีสามพระเนตร ทรงประดับด้วยเถ้าธุลีอันศักดิ์สิทธิ์ ทรงเป็นพระมเหศวรผู้เป็นนิรันดร์ บริสุทธิ์ และทรงอาภรณ์แห่งทิศทั้งปวง"
       },
       "keywords": {
         "hi": [
@@ -71,6 +161,132 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "पञ्चाक्षरस्तोत्रम्",
+          "नागेन्द्रहाराय त्रिलोचनाय",
+          "नमः शिवाय",
+          "शिवस्तोत्रम्",
+          "शिवमन्त्रः"
+        ],
+        "pa": [
+          "ਪੰਚਾਕਸ਼ਰ ਸਤੋਤਰਮ੍",
+          "ਨਾਗੇਂਦਰਹਾਰਾਯ ਤ੍ਰਿਲੋਚਨਾਯ",
+          "ਨਮਃ ਸ਼ਿਵਾਯ",
+          "ਸ਼ਿਵ ਸਤੋਤਰ",
+          "ਸ਼ਿਵ ਮੰਤਰ"
+        ],
+        "gu": [
+          "પંચાક્ષર સ્તોત્ર",
+          "નાગેન્દ્રહારાય ત્રિલોચનાય",
+          "નમઃ શિવાય",
+          "શિવ સ્તોત્ર",
+          "શિવ મંત્ર"
+        ],
+        "mr": [
+          "पंचाक्षर स्तोत्र",
+          "नागेंद्रहाराय त्रिलोचनाय",
+          "नमः शिवाय",
+          "शिव स्तोत्र",
+          "शिव मंत्र"
+        ],
+        "bn": [
+          "পঞ্চাক্ষর স্তোত্র",
+          "নাগেন্দ্রহারায় ত্রিলোচনায়",
+          "নমঃ শিবায়",
+          "শিব স্তোত্র",
+          "শিব মন্ত্র"
+        ],
+        "as": [
+          "পঞ্চাক্ষৰ স্তোত্ৰ",
+          "নাগেন্দ্ৰহাৰায় ত্ৰিলোচনায়",
+          "নমঃ শিৱায়",
+          "শিৱ স্তোত্ৰ",
+          "শিৱ মন্ত্ৰ"
+        ],
+        "ta": [
+          "பஞ்சாட்சர ஸ்தோத்திரம்",
+          "நாகேந்திரஹாராய திரிலோசனாய",
+          "நமஹ சிவாய",
+          "சிவ ஸ்தோத்திரம்",
+          "சிவ மந்திரம்"
+        ],
+        "te": [
+          "పంచాక్షర స్తోత్రం",
+          "నాగేంద్రహారాయ త్రిలోచనాయ",
+          "నమః శివాయ",
+          "శివ స్తోత్రం",
+          "శివ మంత్రం"
+        ],
+        "kn": [
+          "ಪಂಚಾಕ್ಷರ ಸ್ತೋತ್ರ",
+          "ನಾಗೇಂದ್ರಹಾರಾಯ ತ್ರಿಲೋಚನಾಯ",
+          "ನಮಃ ಶಿವಾಯ",
+          "ಶಿವ ಸ್ತೋತ್ರ",
+          "ಶಿವ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "പഞ്ചാക്ഷര സ്തോത്രം",
+          "നാഗേന്ദ്രഹാരായ ത്രിലോചനായ",
+          "നമഃ ശിവായ",
+          "ശിവ സ്തോത്രം",
+          "ശിവ മന്ത്രം"
+        ],
+        "or": [
+          "ପଞ୍ଚାକ୍ଷର ସ୍ତୋତ୍ର",
+          "ନାଗେନ୍ଦ୍ରହାରାୟ ତ୍ରିଲୋଚନାୟ",
+          "ନମଃ ଶିବାୟ",
+          "ଶିବ ସ୍ତୋତ୍ର",
+          "ଶିବ ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "पञ्चाक्षर स्तोत्र",
+          "नागेन्द्रहाराय त्रिलोचनाय",
+          "नमः शिवाय",
+          "शिव स्तोत्र",
+          "शिव मन्त्र"
+        ],
+        "fr": [
+          "panchakshara stotram",
+          "nagendraharaya trilochanaya",
+          "namah shivaya",
+          "hymne shiva",
+          "mantra shiva"
+        ],
+        "de": [
+          "panchakshara stotram",
+          "nagendraharaya trilochanaya",
+          "namah shivaya",
+          "shiva stotram",
+          "shiva mantra"
+        ],
+        "es": [
+          "panchakshara stotram",
+          "nagendraharaya trilochanaya",
+          "namah shivaya",
+          "himno shiva",
+          "mantra shiva"
+        ],
+        "pt": [
+          "panchakshara stotram",
+          "nagendraharaya trilochanaya",
+          "namah shivaya",
+          "hino shiva",
+          "mantra shiva"
+        ],
+        "id": [
+          "panchakshara stotram",
+          "nagendraharaya trilochanaya",
+          "namah shivaya",
+          "kidung siwa",
+          "mantra siwa"
+        ],
+        "th": [
+          "ปัญจักษร สโตตรัม",
+          "นาเคนทรหารายะ ตริโลจนายะ",
+          "นะมะห์ ศิวายะ",
+          "บทสวดพระศิวะ",
+          "มนต์พระศิวะ"
         ]
       },
       "audio": "panchakshara_stotram.mp3"

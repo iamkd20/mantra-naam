@@ -4,26 +4,116 @@
   "category": "jagannath",
   "title": {
     "hi": "जय जगन्नाथ",
-    "en": "Jai Jagannath"
+    "en": "Jai Jagannath",
+    "sa": "जय जगन्नाथ",
+    "pa": "ਜੈ ਜਗਨਨਾਥ",
+    "gu": "જય જગન્નાથ",
+    "mr": "जय जगन्नाथ",
+    "bn": "জয় জগন্নাথ",
+    "as": "জয় জগন্নাথ",
+    "ta": "ஜெய் ஜகந்நாத்",
+    "te": "జై జగన్నాథ్",
+    "kn": "ಜೈ ಜಗನ್ನಾಥ್",
+    "ml": "ജയ് ജഗന്നാഥ്",
+    "or": "ଜୟ ଜଗନ୍ନାଥ",
+    "ne": "जय जगन्नाथ",
+    "fr": "Jai Jagannath",
+    "de": "Jai Jagannath",
+    "es": "Jai Jagannath",
+    "pt": "Jai Jagannath",
+    "id": "Jai Jagannath",
+    "th": "ชัยชคันนาถ (Jai Jagannath)"
   },
   "mantras": [
     {
       "id": "jai_jagannath",
       "title": {
         "hi": "जय जगन्नाथ",
-        "en": "Jai Jagannath"
+        "en": "Jai Jagannath",
+        "sa": "जय जगन्नाथ",
+        "pa": "ਜੈ ਜਗਨਨਾਥ",
+        "gu": "જય જગન્નાથ",
+        "mr": "जय जगन्नाथ",
+        "bn": "জয় জগন্নাথ",
+        "as": "জয় জগন্নাথ",
+        "ta": "ஜெய் ஜகந்நாத்",
+        "te": "జై జగన్నాథ్",
+        "kn": "ಜೈ ಜಗನ್ನಾಥ್",
+        "ml": "ജയ് ജഗന്നാഥ്",
+        "or": "ଜୟ ଜଗନ୍ନାଥ",
+        "ne": "जय जगन्नाथ",
+        "fr": "Jai Jagannath",
+        "de": "Jai Jagannath",
+        "es": "Jai Jagannath",
+        "pt": "Jai Jagannath",
+        "id": "Jai Jagannath",
+        "th": "ชัยชคันนาถ (Jai Jagannath)"
       },
       "mantra": {
         "hi": "जय जगन्नाथ॥",
-        "en": "Jaya Jagannātha"
+        "en": "Jaya Jagannātha",
+        "sa": "जय जगन्नाथ॥",
+        "pa": "ਜਯ ਜਗਨ੍ਨਾਥ॥",
+        "gu": "જય જગન્નાથ॥",
+        "mr": "जय जगन्नाथ॥",
+        "bn": "জয জগন্নাথ॥",
+        "as": "জয জগন্নাথ॥",
+        "ta": "ஜய ஜகந்நாத..",
+        "te": "జయ జగన్నాథ॥",
+        "kn": "ಜಯ ಜಗನ್ನಾಥ॥",
+        "ml": "ജയ ജഗന്നാഥ॥",
+        "or": "ଜଯ ଜଗନ୍ନାଥ॥",
+        "ne": "जय जगन्नाथ॥",
+        "fr": "Jaya Jagannātha",
+        "de": "Jaya Jagannātha",
+        "es": "Jaya Jagannātha",
+        "pt": "Jaya Jagannātha",
+        "id": "Jaya Jagannātha",
+        "th": "Jaya Jagannātha"
       },
       "description": {
         "hi": "भगवान जगन्नाथ के जयघोष के रूप में बोला जाने वाला अत्यंत लोकप्रिय नाम-जप।",
-        "en": "A popular devotional chant glorifying Lord Jagannath."
+        "en": "A popular devotional chant glorifying Lord Jagannath.",
+        "sa": "भगवतः जगन्नाथस्य जयघोषरूपेण उच्यमानः अत्यंतलोकप्रियः नामजपः।",
+        "pa": "ਭਗਵਾਨ ਜਗਨਨਾਥ ਦੇ ਜੈਕਾਰੇ ਵਜੋਂ ਬੋਲਿਆ ਜਾਣ ਵਾਲਾ ਬਹੁਤ ਹੀ ਪ੍ਰਸਿੱਧ ਨਾਮ-ਜਪ।",
+        "gu": "ભગવાન જગન્નાથના જયઘોષ તરીકે બોલાતો અત્યંત લોકપ્રિય નામ-જપ.",
+        "mr": "भगवान जगन्नाथांच्या जयघोषाच्या रूपात म्हटला जाणारा अत्यंत लोकप्रिय नामजप.",
+        "bn": "ভগবান জগন্নাথের জয়ধ্বনি রূপে উচ্চারিত অত্যন্ত জনপ্রিয় নামজপ।",
+        "as": "ভগৱান জগন্নাথৰ জয়ধ্বনি হিচাপে উচ্চাৰিত অতি জনপ্ৰিয় নামজপ।",
+        "ta": "பகவான் ஜகந்நாதரைப் போற்றி உச்சரிக்கப்படும் மிகவும் பிரபலமான நாம ஜபம்.",
+        "te": "భగవాన్ జగన్నాథుని కీర్తిస్తూ చేసే అత్యంత ప్రజాదరణ పొందిన నామ జపం.",
+        "kn": "ಭಗವಾನ್ ಜಗನ್ನಾಥರನ್ನು ಮಹಿಮೆಪಡಿಸುವ ಅತ್ಯಂತ ಜನಪ್ರಿಯ ಭಕ್ತಿ ಜಪ.",
+        "ml": "ഭഗവാൻ ജഗന്നാഥനെ മഹത്വപ്പെടുത്തുന്ന വളരെ ജനപ്രിയമായ ഭക്തി ജപം.",
+        "or": "ମହାପ୍ରଭୁ ଶ୍ରୀଜଗନ୍ନାଥଙ୍କ ଜୟଘୋଷ ଭାବେ ଉଚ୍ଚାରିତ ଅତ୍ୟନ୍ତ ଲୋକପ୍ରିୟ ନାମଜପ।",
+        "ne": "भगवान् जगन्नाथको जयघोषका रूपमा बोलिने अत्यन्त लोकप्रिय नाम-जप।",
+        "fr": "Chant dévotionnel populaire glorifiant le Seigneur Jagannath.",
+        "de": "Ein beliebter Andachtsgesang zur Verherrlichung von Herrn Jagannath.",
+        "es": "Canto devocional popular que glorifica al Señor Jagannath.",
+        "pt": "Canto devocional popular que glorifica o Senhor Jagannath.",
+        "id": "Nyanyian devosi populer yang memuliakan Dewa Jagannath.",
+        "th": "บทสวดสรรเสริญพระเกียรติคุณแห่งองค์พระชคันนาถอันเป็นที่นิยม"
       },
       "meaning": {
         "hi": "हे समस्त जगत के स्वामी! आपकी जय हो।",
-        "en": "Victory to Lord Jagannath, the Lord of the Universe."
+        "en": "Victory to Lord Jagannath, the Lord of the Universe.",
+        "sa": "हे समस्तजगतः स्वामिन्! तव जयः भवतु।",
+        "pa": "ਹੇ ਸਮੁੱਚੇ ਜਗਤ ਦੇ ਸਵਾਮੀ! ਤੁਹਾਡੀ ਜੈ ਹੋਵੇ।",
+        "gu": "હે સમસ્ત જગતના સ્વામી! આપનો જય હો.",
+        "mr": "हे समस्त जगाचे स्वामी! तुमचा जयजयकार असो.",
+        "bn": "হে সমস্ত জগতের স্বামী! আপনার জয় হোক।",
+        "as": "হে সমগ্ৰ জগতৰ স্বামী! আপোনাৰ জয় হওক।",
+        "ta": "அகில உலகின் நாயகனான பகவான் ஜகந்நாதருக்கு வெற்றி உண்டாகட்டும்.",
+        "te": "సమస్త లోకాలకు అధినాథుడైన జగన్నాథునికి జయము కలుగుగాక.",
+        "kn": "ಸಮಸ್ತ ಜಗತ್ತಿನ ಒಡೆಯನಾದ ಜಗನ್ನಾಥನಿಗೆ ಜಯವಾಗಲಿ.",
+        "ml": "സമസ്ത ലോകത്തിന്റെയും നാഥനായ ഭഗവാൻ ജഗന്നാഥന് വിജയം.",
+        "or": "ହେ ସମଗ୍ର ଜଗତର ନାଥ ଶ୍ରୀଜଗନ୍ନାଥ! ଆପଣଙ୍କର ଜୟ ହେଉ।",
+        "ne": "हे समस्त जगत्का स्वामी! हजुरको जय होस्।",
+        "fr": "Victoire au Seigneur Jagannath, le Maître de l'Univers.",
+        "de": "Sieg dem Herrn Jagannath, dem Herrn des Universums.",
+        "es": "Victoria al Señor Jagannath, el Señor del Universo.",
+        "pt": "Vitória ao Senhor Jagannath, o Senhor do Universo.",
+        "id": "Kejayaan bagi Dewa Jagannath, Penguasa Alam Semesta.",
+        "th": "ชัยชนะจงมีแด่พระชคันนาถ พระผู้เป็นเจ้าแห่งสากลจักรวาล"
       },
       "keywords": {
         "hi": [
@@ -38,6 +128,102 @@
           "puri",
           "krishna",
           "jugganath"
+        ],
+        "sa": [
+          "जय जगन्नाथ",
+          "जगन्नाथः"
+        ],
+        "pa": [
+          "ਜੈ ਜਗਨਨਾਥ",
+          "ਜਗਨਨਾਥ",
+          "ਪੁਰੀ",
+          "ਕ੍ਰਿਸ਼ਨ"
+        ],
+        "gu": [
+          "જય જગન્નાથ",
+          "જગન્નાથ",
+          "પુરી"
+        ],
+        "mr": [
+          "जय जगन्नाथ",
+          "जगन्नाथ",
+          "पुरी"
+        ],
+        "bn": [
+          "জয় জগন্নাথ",
+          "জগন্নাথ",
+          "পুরী"
+        ],
+        "as": [
+          "জয় জগন্নাথ",
+          "জগন্নাথ",
+          "পুৰী"
+        ],
+        "ta": [
+          "ஜெய் ஜகந்நாத்",
+          "ஜகந்நாதர்",
+          "புரி"
+        ],
+        "te": [
+          "జై జగన్నాథ్",
+          "జగన్నాథుడు",
+          "పురి"
+        ],
+        "kn": [
+          "ಜೈ ಜಗನ್ನಾಥ್",
+          "ಜಗನ್ನಾಥ",
+          "ಪುರಿ"
+        ],
+        "ml": [
+          "ജയ് ജഗന്നാഥ്",
+          "ജഗന്നാഥൻ",
+          "പുരി"
+        ],
+        "or": [
+          "ଜୟ ଜଗନ୍ନାଥ",
+          "ଜଗନ୍ନାଥ",
+          "ପୁରୀ"
+        ],
+        "ne": [
+          "जय जगन्नाथ",
+          "जगन्नाथ",
+          "पुरी"
+        ],
+        "fr": [
+          "jai jagannath",
+          "jagannath",
+          "puri",
+          "krishna"
+        ],
+        "de": [
+          "jai jagannath",
+          "jagannath",
+          "puri",
+          "krishna"
+        ],
+        "es": [
+          "jai jagannath",
+          "jagannath",
+          "puri",
+          "krishna"
+        ],
+        "pt": [
+          "jai jagannath",
+          "jagannath",
+          "puri",
+          "krishna"
+        ],
+        "id": [
+          "jai jagannath",
+          "jagannath",
+          "puri",
+          "krishna"
+        ],
+        "th": [
+          "ชัยชคันนาถ",
+          "ชคันนาถ",
+          "ปุรี",
+          "กฤษณะ"
         ]
       },
       "audio": ""

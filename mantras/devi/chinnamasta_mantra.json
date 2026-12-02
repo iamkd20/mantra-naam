@@ -4,26 +4,116 @@
   "category": "devi",
   "title": {
     "hi": "छिन्नमस्ता मंत्र",
-    "en": "Chinnamasta Mantra"
+    "en": "Chinnamasta Mantra",
+    "sa": "छिन्नमस्तामन्त्रः",
+    "pa": "ਛਿੰਨਮਸਤਾ ਮੰਤਰ",
+    "gu": "છિન્નમસ્તા મંત્ર",
+    "mr": "छिन्नमस्ता मंत्र",
+    "bn": "ছিন্নমস্তা মন্ত্র",
+    "as": "ছিন্নমস্তা মন্ত্ৰ",
+    "ta": "சின்னமஸ்தா மந்திரம்",
+    "te": "ఛిన్నమస్తా మంత్రం",
+    "kn": "ಛಿನ್ನಮಸ್ತಾ ಮಂತ್ರ",
+    "ml": "ഛിന്നമസ്താ മന്ത്രം",
+    "or": "ଛିନ୍ନମସ୍ତା ମନ୍ତ୍ର",
+    "ne": "छिन्नमस्ता मन्त्र",
+    "fr": "Mantra de Chinnamasta",
+    "de": "Chinnamasta-Mantra",
+    "es": "Mantra de Chinnamasta",
+    "pt": "Mantra de Chinnamasta",
+    "id": "Mantra Chinnamasta",
+    "th": "มนต์พระแม่ฉินนมัสตา"
   },
   "mantras": [
     {
       "id": "chinnamasta_mantra",
       "title": {
         "hi": "छिन्नमस्ता मंत्र",
-        "en": "Chinnamasta Mantra"
+        "en": "Chinnamasta Mantra",
+        "sa": "छिन्नमस्तामन्त्रः",
+        "pa": "ਛਿੰਨਮਸਤਾ ਮੰਤਰ",
+        "gu": "છિન્નમસ્તા મંત્ર",
+        "mr": "छिन्नमस्ता मंत्र",
+        "bn": "ছিন্নমস্তা মন্ত্র",
+        "as": "ছিন্নমস্তা মন্ত্ৰ",
+        "ta": "சின்னமஸ்தா மந்திரம்",
+        "te": "ఛిన్నమస్తా మంత్రం",
+        "kn": "ಛಿನ್ನಮಸ್ತಾ ಮಂತ್ರ",
+        "ml": "ഛിന്നമസ്താ മന്ത്രം",
+        "or": "ଛିନ୍ନମସ୍ତା ମନ୍ତ୍ର",
+        "ne": "छिन्नमस्ता मन्त्र",
+        "fr": "Mantra de Chinnamasta",
+        "de": "Chinnamasta-Mantra",
+        "es": "Mantra de Chinnamasta",
+        "pt": "Mantra de Chinnamasta",
+        "id": "Mantra Chinnamasta",
+        "th": "มนต์พระแม่ฉินนมัสตา"
       },
       "mantra": {
         "hi": "श्रीं ह्रीं क्लीं ऐं वज्र वैरोचनीये हुं हुं फट् स्वाहा॥",
-        "en": "Shreem Hreem Kleem Aim Vajra Vairochaniye Hum Hum Phat Swaha"
+        "en": "Shreem Hreem Kleem Aim Vajra Vairochaniye Hum Hum Phat Swaha",
+        "sa": "श्रीं ह्रीं क्लीं ऐं वज्र वैरोचनीये हुं हुं फट् स्वाहा॥",
+        "pa": "ਸ਼੍ਰੀਂ ਹ੍ਰੀਂ ਕ੍ਲੀਂ ਐਂ ਵਜ੍ਰ ਵੈਰੋਚਨੀਯੇ ਹੁਂ ਹੁਂ ਫਟ੍ ਸ੍ਵਾਹਾ॥",
+        "gu": "શ્રીં હ્રીં ક્લીં ઐં વજ્ર વૈરોચનીયે હું હું ફટ્ સ્વાહા॥",
+        "mr": "श्रीं ह्रीं क्लीं ऐं वज्र वैरोचनीये हुं हुं फट् स्वाहा॥",
+        "bn": "শ্রীং হ্রীং ক্লীং ঐং বজ্র বৈরোচনীযে হুং হুং ফট্ স্বাহা॥",
+        "as": "শ্ৰীং হ্ৰীং ক্লীং ঐং ৱজ্ৰ ৱৈৰোচনীযে হুং হুং ফট্ স্ৱাহা॥",
+        "ta": "ஶ்ரீம் ஹ்ரீம் க்லீம் ஐம் வஜ்ர வைரோசநீயே ஹும் ஹும் பட் ஸ்வாஹா..",
+        "te": "శ్రీం హ్రీం క్లీం ఐం వజ్ర వైరోచనీయే హుం హుం ఫట్ స్వాహా॥",
+        "kn": "ಶ್ರೀಂ ಹ್ರೀಂ ಕ್ಲೀಂ ಐಂ ವಜ್ರ ವೈರೋಚನೀಯೇ ಹುಂ ಹುಂ ಫಟ್ ಸ್ವಾಹಾ॥",
+        "ml": "ശ്രീം ഹ്രീം ക്ലീം ഐം വജ്ര വൈരോചനീയേ ഹും ഹും ഫട് സ്വാഹാ॥",
+        "or": "ଶ୍ରୀଂ ହ୍ରୀଂ କ୍ଲୀଂ ଐଂ ବଜ୍ର ବୈରୋଚନୀଯେ ହୁଂ ହୁଂ ଫଟ୍ ସ୍ବାହା॥",
+        "ne": "श्रीं ह्रीं क्लीं ऐं वज्र वैरोचनीये हुं हुं फट् स्वाहा॥",
+        "fr": "Shreem Hreem Kleem Aim Vajra Vairochaniye Hum Hum Phat Swaha",
+        "de": "Shreem Hreem Kleem Aim Vajra Vairochaniye Hum Hum Phat Swaha",
+        "es": "Shreem Hreem Kleem Aim Vajra Vairochaniye Hum Hum Phat Swaha",
+        "pt": "Shreem Hreem Kleem Aim Vajra Vairochaniye Hum Hum Phat Swaha",
+        "id": "Shreem Hreem Kleem Aim Vajra Vairochaniye Hum Hum Phat Swaha",
+        "th": "Shreem Hreem Kleem Aim Vajra Vairochaniye Hum Hum Phat Swaha"
       },
       "description": {
         "hi": "माता छिन्नमस्ता का उग्र मंत्र।",
-        "en": "Fierce mantra of Mother Chinnamasta."
+        "en": "Fierce mantra of Mother Chinnamasta.",
+        "sa": "मातुः छिन्नमस्तायाः उग्रमन्त्रः।",
+        "pa": "ਮਾਤਾ ਛਿੰਨਮਸਤਾ ਦਾ ਉਗਰ ਮੰਤਰ।",
+        "gu": "માતા છિન્નમસ્તાનો ઉગ્ર મંત્ર.",
+        "mr": "माता छिन्नमस्तेचा उग्र मंत्र.",
+        "bn": "মাতা ছিন্নমস্তার উগ্র মন্ত্র।",
+        "as": "মাতা ছিন্নমস্তাৰ উগ্ৰ মন্ত্ৰ।",
+        "ta": "அன்னை சின்னமஸ்தாவின் உக்கிர மந்திரம்.",
+        "te": "ఛిన్నమస్తా మాత ఉగ్ర మంత్రం.",
+        "kn": "ಮಾತೆ ಛಿನ್ನಮಸ್ತಾಳ ಉಗ್ರ ಮಂತ್ರ.",
+        "ml": "മാതാ ഛിന്നമസ്തയുടെ ഉഗ്ര മന്ത്രം.",
+        "or": "ମାତା ଛିନ୍ନମସ୍ତାଙ୍କ ଉଗ୍ର ମନ୍ତ୍ର।",
+        "ne": "माता छिन्नमस्ताको उग्र मन्त्र।",
+        "fr": "Mantra ardent et puissant de la Mère Chinnamasta.",
+        "de": "Kraftvolles, ungestümes Mantra der Mutter Chinnamasta.",
+        "es": "Mantra intenso y poderoso de la Madre Chinnamasta.",
+        "pt": "Mantra intenso e poderoso da Mãe Chinnamasta.",
+        "id": "Mantra penuh daya dahsyat dari Dewi Chinnamasta.",
+        "th": "อุคระมนต์อันทรงพลังของพระแม่ฉินนมัสตา"
       },
       "meaning": {
         "hi": "माता छिन्नमस्ता को प्रणाम।",
-        "en": "Salutations to Mother Chinnamasta."
+        "en": "Salutations to Mother Chinnamasta.",
+        "sa": "मातुः छिन्नमस्तायै नमः।",
+        "pa": "ਮਾਤਾ ਛਿੰਨਮਸਤਾ ਨੂੰ ਪ੍ਰਣਾਮ।",
+        "gu": "માતા છિન્નમસ્તાને પ્રણામ.",
+        "mr": "माता छिन्नमस्तेला नमस्कार.",
+        "bn": "মাতা ছিন্নমস্তাকে প্রণাম।",
+        "as": "মাতা ছিন্নমস্তাক প্ৰণাম।",
+        "ta": "அன்னை சின்னமஸ்தாவிற்கு வணக்கம்.",
+        "te": "ఛిన్నమస్తా మాతకు నమస్కారములు.",
+        "kn": "ಮಾತೆ ಛಿನ್ನಮಸ್ತಾಳಿಗೆ ನಮಸ್ಕಾರಗಳು.",
+        "ml": "മാതാ ഛിന്നമസ്തയ്ക്ക് നമസ്കാരം.",
+        "or": "ମାତା ଛିନ୍ନମସ୍ତାଙ୍କୁ ପ୍ରଣାମ।",
+        "ne": "माता छिन्नमस्तालाई प्रणाम।",
+        "fr": "Salutations à la Mère Chinnamasta.",
+        "de": "Ehrerbietung an Mutter Chinnamasta.",
+        "es": "Saludos a la Madre Chinnamasta.",
+        "pt": "Saudações à Mãe Chinnamasta.",
+        "id": "Sembah sujud kepada Ibu Chinnamasta.",
+        "th": "ขอนอบน้อมแด่พระแม่ฉินนมัสตา"
       },
       "keywords": {
         "hi": [
@@ -33,6 +123,96 @@
         "en": [
           "chinnamasta",
           "mahavidya"
+        ],
+        "sa": [
+          "छिन्नमस्ता",
+          "महाविद्या",
+          "छिन्नमस्तामन्त्रः"
+        ],
+        "pa": [
+          "ਛਿੰਨਮਸਤਾ",
+          "ਮਹਾਵਿਦਿਆ",
+          "ਛਿੰਨਮਸਤਾ ਮੰਤਰ"
+        ],
+        "gu": [
+          "છિન્નમસ્તા",
+          "મહાવિદ્યા",
+          "છિન્નમસ્તા મંત્ર"
+        ],
+        "mr": [
+          "छिन्नमस्ता",
+          "महाविद्या",
+          "छिन्नमस्ता मंत्र"
+        ],
+        "bn": [
+          "ছিন্নমস্তা",
+          "মহাবিদ্যা",
+          "ছিন্নমস্তা মন্ত্র"
+        ],
+        "as": [
+          "ছিন্নমস্তা",
+          "মহাবিদ্যা",
+          "ছিন্নমস্তা মন্ত্ৰ"
+        ],
+        "ta": [
+          "சின்னமஸ்தா",
+          "மகாவித்யா",
+          "சின்னமஸ்தா மந்திரம்"
+        ],
+        "te": [
+          "ఛిన్నమస్త",
+          "మహావిద్య",
+          "ఛిన్నమస్తా మంత్రం"
+        ],
+        "kn": [
+          "ಛಿನ್ನಮಸ್ತಾ",
+          "ಮಹಾವಿದ್ಯಾ",
+          "ಛಿನ್ನಮಸ್ತಾ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ഛിന്നമസ്ത",
+          "മഹാവിദ്യ",
+          "ഛിന്നമസ്താ മന്ത്രം"
+        ],
+        "or": [
+          "ଛିନ୍ନମସ୍ତା",
+          "ମହାବିଦ୍ୟା",
+          "ଛିନ୍ନମସ୍ତା ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "छिन्नमस्ता",
+          "महाविद्या",
+          "छिन्नमस्ता मन्त्र"
+        ],
+        "fr": [
+          "chinnamasta",
+          "mahavidya",
+          "mantra chinnamasta"
+        ],
+        "de": [
+          "chinnamasta",
+          "mahavidya",
+          "chinnamasta mantra"
+        ],
+        "es": [
+          "chinnamasta",
+          "mahavidya",
+          "mantra chinnamasta"
+        ],
+        "pt": [
+          "chinnamasta",
+          "mahavidya",
+          "mantra chinnamasta"
+        ],
+        "id": [
+          "chinnamasta",
+          "mahavidya",
+          "mantra chinnamasta"
+        ],
+        "th": [
+          "ฉินนมัสตา",
+          "มหาวิทยา",
+          "มนต์ฉินนมัสตา"
         ]
       },
       "audio": ""

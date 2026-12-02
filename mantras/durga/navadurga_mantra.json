@@ -4,26 +4,116 @@
   "category": "durga",
   "title": {
     "hi": "या देवी सर्वभूतेषु श्लोक",
-    "en": "Ya Devi Sarvabhuteshu"
+    "en": "Ya Devi Sarvabhuteshu",
+    "sa": "या देवी सर्वभूतेषु श्लोकः",
+    "pa": "ਯਾ ਦੇਵੀ ਸਰਵਭੂਤੇਸ਼ੁ ਸ਼ਲੋਕ",
+    "gu": "યા દેવી સર્વભૂતેષુ શ્લોક",
+    "mr": "या देवी सर्वभूतेषु श्लोक",
+    "bn": "যা দেবী সর্বভূতেষু শ্লোক",
+    "as": "যা দেৱী সৰ্বভূতেষু শ্লোক",
+    "ta": "யா தேவி சர்வபூதேஷு ஸ்லோகம்",
+    "te": "యా దేవీ సర్వభూతేషు శ్లోకం",
+    "kn": "ಯಾ ದೇವಿ ಸರ್ವಭೂತೇಷು ಶ್ಲೋಕ",
+    "ml": "യാ ദേവി സർവ്വഭൂതേഷു ശ്ലോകം",
+    "or": "ଯା ଦେବୀ ସର୍ବଭୂତେଷୁ ଶ୍ଲୋକ",
+    "ne": "या देवी सर्वभूतेषु श्लोक",
+    "fr": "Ya Devi Sarvabhuteshu",
+    "de": "Ya Devi Sarvabhuteshu",
+    "es": "Ya Devi Sarvabhuteshu",
+    "pt": "Ya Devi Sarvabhuteshu",
+    "id": "Ya Devi Sarvabhuteshu",
+    "th": "โศลก ยา เทวี สรวภูเตษุ"
   },
   "mantras": [
     {
       "id": "navadurga_mantra",
       "title": {
         "hi": "या देवी सर्वभूतेषु श्लोक",
-        "en": "Ya Devi Sarvabhuteshu"
+        "en": "Ya Devi Sarvabhuteshu",
+        "sa": "या देवी सर्वभूतेषु श्लोकः",
+        "pa": "ਯਾ ਦੇਵੀ ਸਰਵਭੂਤੇਸ਼ੁ ਸ਼ਲੋਕ",
+        "gu": "યા દેવી સર્વભૂતેષુ શ્લોક",
+        "mr": "या देवी सर्वभूतेषु श्लोक",
+        "bn": "যা দেবী সর্বভূতেষু শ্লোক",
+        "as": "যা দেৱী সৰ্বভূতেষু শ্লোক",
+        "ta": "யா தேவி சர்வபூதேஷு ஸ்லோகம்",
+        "te": "యా దేవీ సర్వభూతేషు శ్లోకం",
+        "kn": "ಯಾ ದೇವಿ ಸರ್ವಭೂತೇಷು ಶ್ಲೋಕ",
+        "ml": "യാ ദേവി സർവ്വഭൂതേഷു ശ്ലോകം",
+        "or": "ଯା ଦେବୀ ସର୍ବଭୂତେଷୁ ଶ୍ଲୋକ",
+        "ne": "या देवी सर्वभूतेषु श्लोक",
+        "fr": "Ya Devi Sarvabhuteshu",
+        "de": "Ya Devi Sarvabhuteshu",
+        "es": "Ya Devi Sarvabhuteshu",
+        "pt": "Ya Devi Sarvabhuteshu",
+        "id": "Ya Devi Sarvabhuteshu",
+        "th": "โศลก ยา เทวี สรวภูเตษุ"
       },
       "mantra": {
         "hi": "या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता। नमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥",
-        "en": "Ya Devi Sarva Bhuteshu Shakti Rupena Samsthita Namastasyai Namastasyai Namastasyai Namo Namah"
+        "en": "Ya Devi Sarva Bhuteshu Shakti Rupena Samsthita Namastasyai Namastasyai Namastasyai Namo Namah",
+        "sa": "या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता। नमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥",
+        "pa": "ਯਾ ਦੇਵੀ ਸਰ੍ਵਭੂਤੇਸ਼ੁ ਸ਼ਕ੍ਤਿਰੂਪੇਣ ਸਂਸ੍ਥਿਤਾ। ਨਮਸ੍ਤਸ੍ਯੈ ਨਮਸ੍ਤਸ੍ਯੈ ਨਮਸ੍ਤਸ੍ਯੈ ਨਮੋ ਨਮਹ॥",
+        "gu": "યા દેવી સર્વભૂતેષુ શક્તિરૂપેણ સંસ્થિતા। નમસ્તસ્યૈ નમસ્તસ્યૈ નમસ્તસ્યૈ નમો નમઃ॥",
+        "mr": "या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता। नमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥",
+        "bn": "যা দেবী সর্বভূতেষু শক্তিরূপেণ সংস্থিতা। নমস্তস্যৈ নমস্তস্যৈ নমস্তস্যৈ নমো নমঃ॥",
+        "as": "যা দেৱী সৰ্ৱভূতেষু শক্তিৰূপেণ সংস্থিতা। নমস্তস্যৈ নমস্তস্যৈ নমস্তস্যৈ নমো নমঃ॥",
+        "ta": "யா தேவீ ஸர்வபூதேஷு ஶக்திரூபேண ஸம்ஸ்திதா. நமஸ்தஸ்யை நமஸ்தஸ்யை நமஸ்தஸ்யை நமோ நமஃ..",
+        "te": "యా దేవీ సర్వభూతేషు శక్తిరూపేణ సంస్థితా। నమస్తస్యై నమస్తస్యై నమస్తస్యై నమో నమః॥",
+        "kn": "ಯಾ ದೇವೀ ಸರ್ವಭೂತೇಷು ಶಕ್ತಿರೂಪೇಣ ಸಂಸ್ಥಿತಾ। ನಮಸ್ತಸ್ಯೈ ನಮಸ್ತಸ್ಯೈ ನಮಸ್ತಸ್ಯೈ ನಮೋ ನಮಃ॥",
+        "ml": "യാ ദേവീ സര്വഭൂതേഷു ശക്തിരൂപേണ സംസ്ഥിതാ। നമസ്തസ്യൈ നമസ്തസ്യൈ നമസ്തസ്യൈ നമോ നമഃ॥",
+        "or": "ଯା ଦେବୀ ସର୍ବଭୂତେଷୁ ଶକ୍ତିରୂପେଣ ସଂସ୍ଥିତା। ନମସ୍ତସ୍ଯୈ ନମସ୍ତସ୍ଯୈ ନମସ୍ତସ୍ଯୈ ନମୋ ନମଃ॥",
+        "ne": "या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता। नमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥",
+        "fr": "Ya Devi Sarva Bhuteshu Shakti Rupena Samsthita Namastasyai Namastasyai Namastasyai Namo Namah",
+        "de": "Ya Devi Sarva Bhuteshu Shakti Rupena Samsthita Namastasyai Namastasyai Namastasyai Namo Namah",
+        "es": "Ya Devi Sarva Bhuteshu Shakti Rupena Samsthita Namastasyai Namastasyai Namastasyai Namo Namah",
+        "pt": "Ya Devi Sarva Bhuteshu Shakti Rupena Samsthita Namastasyai Namastasyai Namastasyai Namo Namah",
+        "id": "Ya Devi Sarva Bhuteshu Shakti Rupena Samsthita Namastasyai Namastasyai Namastasyai Namo Namah",
+        "th": "Ya Devi Sarva Bhuteshu Shakti Rupena Samsthita Namastasyai Namastasyai Namastasyai Namo Namah"
       },
       "description": {
         "hi": "देवी माहात्म्य का प्रसिद्ध श्लोक, जिसमें देवी को सभी प्राणियों में शक्ति के रूप में नमन किया जाता है।",
-        "en": "A well-known verse from the Devi Mahatmya honoring the Goddess as Shakti present in all beings."
+        "en": "A well-known verse from the Devi Mahatmya honoring the Goddess as Shakti present in all beings.",
+        "sa": "देवीमाहात्म्यस्य प्रसिद्धः श्लोकः, यस्मिन् देवी सर्वप्राणिषु शक्तिरूपेण वन्द्यते।",
+        "pa": "ਦੇਵੀ ਮਾਹਾਤਮਯ ਦਾ ਪ੍ਰਸਿੱਧ ਸ਼ਲੋਕ, ਜਿਸ ਵਿੱਚ ਦੇਵੀ ਨੂੰ ਸਾਰੇ ਪ੍ਰਾਣੀਆਂ ਵਿੱਚ ਸ਼ਕਤੀ ਦੇ ਰੂਪ ਵਿੱਚ ਨਮਨ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
+        "gu": "દેવી માહાત્મ્યનો પ્રસિદ્ધ શ્લોક, જેમાં દેવીને સર્વ પ્રાણીઓમાં શક્તિના રૂપમાં વંદન કરવામાં આવે છે.",
+        "mr": "देवी माहात्म्यातील प्रसिद्ध श्लोक, ज्यामध्ये देवीला सर्व प्राण्यांमध्ये शक्तीच्या रूपात वंदन केले जाते.",
+        "bn": "দেবী মাহাত্ম্যের প্রসিদ্ধ শ্লোক, যেখানে দেবীকে সর্বভূতে শক্তিরূপে বন্দনা করা হয়।",
+        "as": "দেৱী মাহাত্ম্যৰ প্ৰসিদ্ধ শ্লোক, য’ত দেৱীক সকলো প্ৰাণীৰ মাজত শক্তিৰূপে নমস্কাৰ জনোৱা হয়।",
+        "ta": "தேவி மகாத்மியத்தில் உள்ள புகழ்பெற்ற ஸ்லோகம்; இதில் அனைத்து உயிர்களிலும் சக்தியாக உறைந்துள்ள தேவி போற்றப்படுகிறார்.",
+        "te": "దేవీ మాహాత్మ్యంలోని ప్రసిద్ధ శ్లోకం; దీనిలో సకల ప్రాణులలో శక్తి రూపంలో ఉన్న దేవిని వందిస్తారు.",
+        "kn": "ದೇವೀ ಮಾಹಾತ್ಮ್ಯದ ಪ್ರಸಿದ್ಧ ಶ್ಲೋಕ; ಇದರಲ್ಲಿ ಸಕಲ ಪ್ರಾಣಿಗಳಲ್ಲಿಯೂ ಶಕ್ತಿರೂಪದಲ್ಲಿರುವ ದೇವಿಯನ್ನು ವಂದಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ദേവീ മാഹാത്മ്യത്തിലെ പ്രസിദ്ധമായ ശ്ലോകം; എല്ലാ ജീവജാലങ്ങളിലും ശക്തിയായി വസിക്കുന്ന ദേവിയെ ഇതിൽ വന്ദിക്കുന്നു.",
+        "or": "ଦେବୀ ମାହାତ୍ମ୍ୟର ପ୍ରସିଦ୍ଧ ଶ୍ଲୋକ, ଯେଉଁଥିରେ ଦେବୀଙ୍କୁ ସମସ୍ତ ପ୍ରାଣୀଙ୍କ ମଧ୍ୟରେ ଶକ୍ତି ରୂପରେ ନମସ୍କାର କରାଯାଏ।",
+        "ne": "देवी माहात्म्यको प्रसिद्ध श्लोक, जसमा देवीलाई सबै प्राणीहरूमा शक्तिको रूपमा नमन गरिन्छ।",
+        "fr": "Un verset célèbre du Devi Mahatmya honorant la Déesse en tant que Shakti présente en tous les êtres.",
+        "de": "Ein bekannter Vers aus dem Devi Mahatmya, der die Göttin als die in allen Wesen gegenwärtige Shakti preist.",
+        "es": "Un célebre verso del Devi Mahatmya que honra a la Diosa como Shakti presente en todos los seres.",
+        "pt": "Um famoso verso do Devi Mahatmya que reverencia a Deusa como Shakti presente em todos os seres.",
+        "id": "Bait terkenal dari Devi Mahatmya yang memuliakan Dewi sebagai Shakti yang bersemayam di dalam seluruh makhluk.",
+        "th": "โศลกอันเลื่องชื่อจากคัมภีร์เทวีมหาตมยะ เพื่อสักการะพระแม่เทวีในฐานะพลังศักติที่สถิตอยู่ในสรรพชีวิตทั้งปวง"
       },
       "meaning": {
         "hi": "जो देवी सभी प्राणियों में शक्ति के रूप में स्थित हैं, उन्हें बार-बार नमस्कार है।",
-        "en": "Salutations again and again to the Goddess who abides in all beings in the form of Shakti."
+        "en": "Salutations again and again to the Goddess who abides in all beings in the form of Shakti.",
+        "sa": "या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता, तस्यै बारम्बारं नमः।",
+        "pa": "ਜੋ ਦੇਵੀ ਸਾਰੇ ਪ੍ਰਾਣੀਆਂ ਵਿੱਚ ਸ਼ਕਤੀ ਦੇ ਰੂਪ ਵਿੱਚ ਸਥਿਤ ਹਨ, ਉਨ੍ਹਾਂ ਨੂੰ ਵਾਰ-ਵਾਰ ਨਮਸਕਾਰ ਹੈ।",
+        "gu": "જે દેવી સર્વ પ્રાણીઓમાં શક્તિના રૂપમાં સ્થિત છે, તેમને વારંવાર નમસ્કાર છે.",
+        "mr": "जी देवी सर्व प्राण्यांमध्ये शक्तीच्या रूपात स्थित आहे, तिला वारंवार नमस्कार असो.",
+        "bn": "যে দেবী সর্বভূতে শক্তিরূপে অবস্থান করেন, তাঁকে বারংবার নমস্কার।",
+        "as": "যি দেৱী সকলো প্ৰাণীৰ মাজত শক্তিৰূপে অৱস্থিত, তেওঁক বাৰম্বাৰ নমস্কাৰ।",
+        "ta": "அனைத்து உயிர்களிலும் சக்தியின் வடிவில் உறைந்துள்ள தேவிக்கு மீண்டும் மீண்டும் வணக்கங்கள்.",
+        "te": "సకల ప్రాణులలో శక్తి రూపంలో కొలువై ఉన్న దేవికి మళ్ళీ మళ్ళీ నమస్కారములు.",
+        "kn": "ಸಕಲ ಪ್ರಾಣಿಗಳಲ್ಲಿಯೂ ಶಕ್ತಿರೂಪದಲ್ಲಿ ನೆಲೆಸಿರುವ ದೇವಿಗೆ ಮತ್ತೆ ಮತ್ತೆ ನಮಸ್ಕಾರಗಳು.",
+        "ml": "എല്ലാ ജീവജാലങ്ങളിലും ശക്തിസ്വരൂപിണിയായി കുടികൊള്ളുന്ന ദേവിക്ക് വീണ്ടും വീണ്ടും നമസ്കാരം.",
+        "or": "ଯେଉଁ ଦେବୀ ସମସ୍ତ ପ୍ରାଣୀଙ୍କ ମଧ୍ୟରେ ଶକ୍ତି ରୂପରେ ସ୍ଥିତ ଅଛନ୍ତି, ତାଙ୍କୁ ବାରମ୍ବାର ନମସ୍କାର।",
+        "ne": "जो देवी सबै प्राणीहरूमा शक्तिको रूपमा स्थित छिन्, उनलाई बारम्बार नमस्कार छ।",
+        "fr": "Salutations sans cesse renouvelées à la Déesse qui demeure en tous les êtres sous la forme de Shakti.",
+        "de": "Immer wieder Verehrung der Göttin, die in allen Wesen in Gestalt von Shakti wohnt.",
+        "es": "Saludos una y otra vez a la Diosa que reside en todos los seres bajo la forma de Shakti.",
+        "pt": "Saudações repetidas à Deusa que habita em todos os seres na forma de Shakti.",
+        "id": "Sembah sujud berulang kali kepada Dewi yang bersemayam di dalam seluruh makhluk dalam wujud Shakti.",
+        "th": "ขอนอบน้อมซ้ำแล้วซ้ำเล่าแด่พระแม่เทวี ผู้สถิตอยู่ในสรรพสัตว์ทั้งปวงในรูปแห่งพลังศักติ"
       },
       "keywords": {
         "hi": [
@@ -49,6 +139,132 @@
           "ya devi sarva bhuteshu",
           "sarva mangal mangalye",
           "om aing hring kling"
+        ],
+        "sa": [
+          "या देवी सर्वभूतेषु",
+          "नवदुर्गा",
+          "दुर्गा",
+          "मन्त्रः",
+          "देवीमाहात्म्यम्"
+        ],
+        "pa": [
+          "ਯਾ ਦੇਵੀ ਸਰਵਭੂਤੇਸ਼ੁ",
+          "ਨਵਦੁਰਗਾ",
+          "ਦੁਰਗਾ",
+          "ਮੰਤਰ",
+          "ਦੇਵੀ ਮੰਤਰ"
+        ],
+        "gu": [
+          "યા દેવી સર્વભૂતેષુ",
+          "નવદુર્ગા",
+          "દુર્ગા",
+          "મંત્ર",
+          "દેવી મંત્ર"
+        ],
+        "mr": [
+          "या देवी सर्वभूतेषु",
+          "नवदुर्गा",
+          "दुर्गा",
+          "मंत्र",
+          "देवी मंत्र"
+        ],
+        "bn": [
+          "যা দেবী সর্বভূতেষু",
+          "নবদুর্গা",
+          "দুর্গা",
+          "মন্ত্র",
+          "দেবী মন্ত্র"
+        ],
+        "as": [
+          "যা দেৱী সৰ্বভূতেষু",
+          "নৱদুৰ্গা",
+          "দুৰ্গা",
+          "মন্ত্ৰ",
+          "দেৱী মন্ত্ৰ"
+        ],
+        "ta": [
+          "யா தேவி சர்வபூதேஷு",
+          "நவதுர்கா",
+          "துர்கா",
+          "மந்திரம்",
+          "தேவி மந்திரம்"
+        ],
+        "te": [
+          "యా దేవీ సర్వభూతేషు",
+          "నవదుర్గ",
+          "దుర్గా",
+          "మంత్రం",
+          "దేవీ మంత్రం"
+        ],
+        "kn": [
+          "ಯಾ ದೇವಿ ಸರ್ವಭೂತೇಷು",
+          "ನವದುರ್ಗಾ",
+          "ದುರ್ಗಾ",
+          "ಮಂತ್ರ",
+          "ದೇವಿ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "യാ ദേവി സർവ്വഭൂതേഷു",
+          "നവദുർഗ്ഗ",
+          "ദുർഗ്ഗ",
+          "മന്ത്രം",
+          "ദേവീ മന്ത്രം"
+        ],
+        "or": [
+          "ଯା ଦେବୀ ସର୍ବଭୂତେଷୁ",
+          "ନବଦୁର୍ଗା",
+          "ଦୁର୍ଗା",
+          "ମନ୍ତ୍ର",
+          "ଦେବୀ ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "या देवी सर्वभूतेषु",
+          "नवदुर्गा",
+          "दुर्गा",
+          "मन्त्र",
+          "देवी मन्त्र"
+        ],
+        "fr": [
+          "ya devi sarvabhuteshu",
+          "navadurga",
+          "durga",
+          "mantra",
+          "devi mahatmya"
+        ],
+        "de": [
+          "ya devi sarvabhuteshu",
+          "navadurga",
+          "durga",
+          "mantra",
+          "devi mahatmya"
+        ],
+        "es": [
+          "ya devi sarvabhuteshu",
+          "navadurga",
+          "durga",
+          "mantra",
+          "devi mahatmya"
+        ],
+        "pt": [
+          "ya devi sarvabhuteshu",
+          "navadurga",
+          "durga",
+          "mantra",
+          "devi mahatmya"
+        ],
+        "id": [
+          "ya devi sarvabhuteshu",
+          "navadurga",
+          "durga",
+          "mantra",
+          "devi mahatmya"
+        ],
+        "th": [
+          "ยา เทวี สรวภูเตษุ",
+          "นวทุรคา",
+          "พระแม่ทุรคา",
+          "มนต์",
+          "เทวีมหาตมยะ"
         ]
       },
       "audio": "",

@@ -4,26 +4,116 @@
   "category": "krishna",
   "title": {
     "hi": "कृष्ण नमस्कार मंत्र",
-    "en": "Krishna Namaskara Mantra"
+    "en": "Krishna Namaskara Mantra",
+    "sa": "कृष्णनमस्कारमन्त्रः",
+    "pa": "ਕ੍ਰਿਸ਼ਨ ਨਮਸਕਾਰ ਮੰਤਰ",
+    "gu": "કૃષ્ણ નમસ્કાર મંત્ર",
+    "mr": "कृष्ण नमस्कार मंत्र",
+    "bn": "কৃষ্ণ নমস্কার মন্ত্র",
+    "as": "কৃষ্ণ নমস্কাৰ মন্ত্ৰ",
+    "ta": "கிருஷ்ண நமஸ்கார மந்திரம்",
+    "te": "కృష్ణ నమస్కార మంత్రం",
+    "kn": "ಕೃಷ್ಣ ನಮಸ್ಕಾರ ಮಂತ್ರ",
+    "ml": "കൃഷ്ണ നമസ്കാര മന്ത്രം",
+    "or": "କୃଷ୍ଣ ନମସ୍କାର ମନ୍ତ୍ର",
+    "ne": "कृष्ण नमस्कार मन्त्र",
+    "fr": "Mantra Krishna Namaskara",
+    "de": "Krishna-Namaskara-Mantra",
+    "es": "Mantra Krishna Namaskara",
+    "pt": "Mantra Krishna Namaskara",
+    "id": "Mantra Krishna Namaskara",
+    "th": "มนต์กฤษณะนมัสการ"
   },
   "mantras": [
     {
       "id": "krishna_namaskara_mantra",
       "title": {
         "hi": "कृष्ण नमस्कार मंत्र",
-        "en": "Krishna Namaskara Mantra"
+        "en": "Krishna Namaskara Mantra",
+        "sa": "कृष्णनमस्कारमन्त्रः",
+        "pa": "ਕ੍ਰਿਸ਼ਨ ਨਮਸਕਾਰ ਮੰਤਰ",
+        "gu": "કૃષ્ણ નમસ્કાર મંત્ર",
+        "mr": "कृष्ण नमस्कार मंत्र",
+        "bn": "কৃষ্ণ নমস্কার মন্ত্র",
+        "as": "কৃষ্ণ নমস্কাৰ মন্ত্ৰ",
+        "ta": "கிருஷ்ண நமஸ்கார மந்திரம்",
+        "te": "కృష్ణ నమస్కార మంత్రం",
+        "kn": "ಕೃಷ್ಣ ನಮಸ್ಕಾರ ಮಂತ್ರ",
+        "ml": "കൃഷ്ണ നമസ്കാര മന്ത്രം",
+        "or": "କୃଷ୍ଣ ନମସ୍କାର ମନ୍ତ୍ର",
+        "ne": "कृष्ण नमस्कार मन्त्र",
+        "fr": "Mantra Krishna Namaskara",
+        "de": "Krishna-Namaskara-Mantra",
+        "es": "Mantra Krishna Namaskara",
+        "pt": "Mantra Krishna Namaskara",
+        "id": "Mantra Krishna Namaskara",
+        "th": "มนต์กฤษณะนมัสการ"
       },
       "mantra": {
         "hi": "हे कृष्ण करुणासिन्धो दीनबन्धो जगत्पते। गोपेश गोपिकाकान्त राधाकान्त नमोऽस्तु ते॥",
-        "en": "He Kṛṣṇa Karuṇāsindho Dīnabandho Jagatpate Gopeśa Gopikākānta Rādhākānta Namo'stu Te"
+        "en": "He Kṛṣṇa Karuṇāsindho Dīnabandho Jagatpate Gopeśa Gopikākānta Rādhākānta Namo'stu Te",
+        "sa": "हे कृष्ण करुणासिन्धो दीनबन्धो जगत्पते। गोपेश गोपिकाकान्त राधाकान्त नमोऽस्तु ते॥",
+        "pa": "ਹੇ ਕ੍ਰਿਸ਼੍ਣ ਕਰੁਣਾਸਿਨ੍ਧੋ ਦੀਨਬਨ੍ਧੋ ਜਗਤ੍ਪਤੇ। ਗੋਪੇਸ਼ ਗੋਪਿਕਾਕਾਨ੍ਤ ਰਾਧਾਕਾਨ੍ਤ ਨਮੋਸ੍ਤੁ ਤੇ॥",
+        "gu": "હે કૃષ્ણ કરુણાસિન્ધો દીનબન્ધો જગત્પતે। ગોપેશ ગોપિકાકાન્ત રાધાકાન્ત નમોઽસ્તુ તે॥",
+        "mr": "हे कृष्ण करुणासिन्धो दीनबन्धो जगत्पते। गोपेश गोपिकाकान्त राधाकान्त नमोऽस्तु ते॥",
+        "bn": "হে কৃষ্ণ করুণাসিন্ধো দীনবন্ধো জগত্পতে। গোপেশ গোপিকাকান্ত রাধাকান্ত নমোস্তু তে॥",
+        "as": "হে কৃষ্ণ কৰুণাসিন্ধো দীনবন্ধো জগত্পতে। গোপেশ গোপিকাকান্ত ৰাধাকান্ত নমোস্তু তে॥",
+        "ta": "ஹே க்ரிஷ்ண கருணாஸிந்தோ தீநபந்தோ ஜகத்பதே. கோபேஶ கோபிகாகாந்த ராதாகாந்த நமோஸ்து தே..",
+        "te": "హే కృష్ణ కరుణాసిన్ధో దీనబన్ధో జగత్పతే। గోపేశ గోపికాకాన్త రాధాకాన్త నమోఽస్తు తే॥",
+        "kn": "ಹೇ ಕೃಷ್ಣ ಕರುಣಾಸಿನ್ಧೋ ದೀನಬನ್ಧೋ ಜಗತ್ಪತೇ। ಗೋಪೇಶ ಗೋಪಿಕಾಕಾನ್ತ ರಾಧಾಕಾನ್ತ ನಮೋಽಸ್ತು ತೇ॥",
+        "ml": "ഹേ കൃഷ്ണ കരുണാസിന്ധോ ദീനബന്ധോ ജഗത്പതേ। ഗോപേശ ഗോപികാകാന്ത രാധാകാന്ത നമോഽസ്തു തേ॥",
+        "or": "ହେ କୃଷ୍ଣ କରୁଣାସିନ୍ଧୋ ଦୀନବନ୍ଧୋ ଜଗତ୍ପତେ। ଗୋପେଶ ଗୋପିକାକାନ୍ତ ରାଧାକାନ୍ତ ନମୋଽସ୍ତୁ ତେ॥",
+        "ne": "हे कृष्ण करुणासिन्धो दीनबन्धो जगत्पते। गोपेश गोपिकाकान्त राधाकान्त नमोऽस्तु ते॥",
+        "fr": "He Kṛṣṇa Karuṇāsindho Dīnabandho Jagatpate Gopeśa Gopikākānta Rādhākānta Namo'stu Te",
+        "de": "He Kṛṣṇa Karuṇāsindho Dīnabandho Jagatpate Gopeśa Gopikākānta Rādhākānta Namo'stu Te",
+        "es": "He Kṛṣṇa Karuṇāsindho Dīnabandho Jagatpate Gopeśa Gopikākānta Rādhākānta Namo'stu Te",
+        "pt": "He Kṛṣṇa Karuṇāsindho Dīnabandho Jagatpate Gopeśa Gopikākānta Rādhākānta Namo'stu Te",
+        "id": "He Kṛṣṇa Karuṇāsindho Dīnabandho Jagatpate Gopeśa Gopikākānta Rādhākānta Namo'stu Te",
+        "th": "He Kṛṣṇa Karuṇāsindho Dīnabandho Jagatpate Gopeśa Gopikākānta Rādhākānta Namo'stu Te"
       },
       "description": {
         "hi": "भगवान श्रीकृष्ण को करुणामय एवं जगत्पति स्वरूप में प्रणाम करने का प्रसिद्ध स्तुति मंत्र।",
-        "en": "A devotional salutation to Lord Krishna as the ocean of compassion and Lord of the universe."
+        "en": "A devotional salutation to Lord Krishna as the ocean of compassion and Lord of the universe.",
+        "sa": "भगवन्तं श्रीकृष्णं करुणामयं जगत्पतिं च प्रणन्तुं प्रसिद्धः स्तुतिमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਨੂੰ ਕਰੁਣਾਮਈ ਅਤੇ ਜਗਤਪਤੀ ਸਰੂਪ ਵਿੱਚ ਪ੍ਰਣਾਮ ਕਰਨ ਦਾ ਪ੍ਰਸਿੱਧ ਉਸਤਤ ਮੰਤਰ।",
+        "gu": "ભગવાન શ્રીકૃષ્ણને કરુણામય અને જગતપતિ સ્વરૂપમાં પ્રણામ કરવાનો પ્રસિદ્ધ સ્તુતિ મંત્ર.",
+        "mr": "भगवान श्रीकृष्णांना करुणामय आणि जगत्पती स्वरूपात प्रणाम करण्याचा प्रसिद्ध स्तुती मंत्र.",
+        "bn": "ভগবান শ্রীকৃষ্ণকে করুণাময় ও জগৎপতি রূপে প্রণাম জানানোর প্রসিদ্ধ স্তুতি মন্ত্র।",
+        "as": "ভগৱান শ্ৰীকৃষ্ণক কৰুণাময় আৰু জগতপতি ৰূপত প্ৰণাম জনোৱাৰ প্ৰসিদ্ধ স্তুতি মন্ত্ৰ।",
+        "ta": "கருணைக்கடலும் உலக நாயகனுமான பகவான் கிருஷ்ணருக்குச் செலுத்தும் பக்திப் பிரணாம மந்திரம்.",
+        "te": "కరుణాసముద్రుడు మరియు జగత్పతి అయిన భగవాన్ కృష్ణునికి భక్తితో నమస్కరించే ప్రసిద్ధ స్తుతి మంత్రం.",
+        "kn": "ಕರುಣಾಸಾಗರನೂ ಜಗತ್ಪತಿಯೂ ಆದ ಭಗವಾನ್ ಕೃಷ್ಣನಿಗೆ ಭಕ್ತಿಯಿಂದ ನಮಸ್ಕರಿಸುವ ಸ್ತುತಿ ಮಂತ್ರ.",
+        "ml": "കരുണാസാഗരനും ജഗത്പതിയുമായ ഭഗവാൻ കൃഷ്ണനെ ഭക്തിയോടെ വന്ദിക്കുന്ന പ്രശസ്തമായ സ്തുതി മന്ത്രം.",
+        "or": "ଭଗବାନ ଶ୍ରୀକୃଷ୍ଣଙ୍କୁ କରୁଣାମୟ ଓ ଜଗତ୍‌ପତି ସ୍ୱରୂପରେ ପ୍ରଣାମ କରିବାର ପ୍ରସିଦ୍ଧ ସ୍ତୁତି ମନ୍ତ୍ର।",
+        "ne": "भगवान् श्रीकृष्णलाई करुणामय र जगत्पति स्वरूपमा प्रणाम गर्ने प्रसिद्ध स्तुति मन्त्र।",
+        "fr": "Une salutation dévotionnelle au Seigneur Krishna en tant qu'océan de compassion et Seigneur de l'univers.",
+        "de": "Eine hingebungsvolle Begrüßung des Herrn Krishna als Ozean des Mitgefühls und Herrn des Universums.",
+        "es": "Una salutación devocional al Señor Krishna como océano de compasión y Señor del universo.",
+        "pt": "Uma saudação devocional ao Senhor Krishna como oceano de compaixão e Senhor do universo.",
+        "id": "Penghormatan penuh bakti kepada Dewa Krishna sebagai samudra kasih sayang dan Penguasa alam semesta.",
+        "th": "บทมนต์นอบน้อมแด่พระกฤษณะผู้ทรงเป็นมหาสมุทรแห่งความกรุณาและพระผู้เป็นเจ้าแห่งสากลโลก"
       },
       "meaning": {
         "hi": "हे करुणामय कृष्ण! हे राधाकान्त! आपको मेरा बार-बार प्रणाम।",
-        "en": "O compassionate Krishna, beloved of Radha, I offer my repeated salutations."
+        "en": "O compassionate Krishna, beloved of Radha, I offer my repeated salutations.",
+        "sa": "हे करुणामय कृष्ण! हे राधाकान्त! तुभ्यं मम वारंवारं नमः।",
+        "pa": "ਹੇ ਕਰੁਣਾਮਈ ਕ੍ਰਿਸ਼ਨ! ਹੇ ਰਾਧਾਕਾਂਤ! ਤੁਹਾਨੂੰ ਮੇਰਾ ਵਾਰ-ਵਾਰ ਪ੍ਰਣਾਮ।",
+        "gu": "હે કરુણામય કૃષ્ણ! હે રાધાકાન્ત! આપને મારા વારંવાર પ્રણામ.",
+        "mr": "हे करुणामय कृष्णा! हे राधाकांता! तुला माझा वारंवार प्रणाम.",
+        "bn": "হে করুণাময় কৃষ্ণ! হে রাধাকান্ত! তোমাকে আমার বারবার প্রণাম।",
+        "as": "হে কৰুণাময় কৃষ্ণ! হে ৰাধাকান্ত! তোমাক মোৰ বাৰম্বাৰ প্ৰণাম।",
+        "ta": "கருணைமிகு கிருஷ்ணா! ராதையின் பிரியமானவரே! உமக்கு எனது மீண்டும் மீண்டும் வணக்கங்கள்.",
+        "te": "ఓ కరుణామయ కృష్ణా! రాధాకాంతా! నీకు నా శతకోటి నమస్కారాలు.",
+        "kn": "ಓ ಕರುಣಾಮಯಿ ಕೃಷ್ಣಾ! ರಾಧಾಕಾಂತ! ನಿನಗೆ ನನ್ನ ಪದೇ ಪದೇ ನಮಸ್ಕಾರಗಳು.",
+        "ml": "ഹേ കരുണാമയനായ കൃഷ്ണാ! രാധാകാന്താ! അങ്ങേയ്ക്ക് എന്റെ വീണ്ടും വീണ്ടുമുള്ള പ്രണാമം.",
+        "or": "ହେ କରୁଣାମୟ କୃଷ୍ଣ! ହେ ରାଧାକାନ୍ତ! ଆପଣଙ୍କୁ ମୋର ବାରମ୍ବାର ପ୍ରଣାମ।",
+        "ne": "हे करुणामय कृष्ण! हे राधाकान्त! हजुरलाई मेरो बारम्बार प्रणाम।",
+        "fr": "Ô compatissant Krishna, bien-aimé de Radha, je T'offre mes salutations répétées.",
+        "de": "O mitfühlender Krishna, Geliebter von Radha, ich bringe Dir meine wiederholten Grüße dar.",
+        "es": "Oh compasivo Krishna, amado de Radha, Te ofrezco mis repetidos saludos.",
+        "pt": "Ó compassivo Krishna, amado de Radha, ofereço-Te minhas repetidas saudações.",
+        "id": "Wahai Krishna yang penuh kasih, kekasih Radha, kupersembahkan sujudku berulang kali kepada-Mu.",
+        "th": "ข้าแต่พระกฤษณะผู้เปี่ยมเมตตา ผู้เป็นที่รักแห่งพระแม่ราธา ข้าพระองค์ขอนอบน้อมซ้ำแล้วซ้ำเล่า"
       },
       "keywords": {
         "hi": [
@@ -49,6 +139,114 @@
           "radhe",
           "radharani",
           "kishori"
+        ],
+        "sa": [
+          "हे कृष्ण",
+          "राधाकान्तः",
+          "कृष्णनमस्कारः",
+          "राधे"
+        ],
+        "pa": [
+          "ਹੇ ਕ੍ਰਿਸ਼ਨ",
+          "ਰਾਧਾਕਾਂਤ",
+          "ਕ੍ਰਿਸ਼ਨ ਨਮਸਕਾਰ",
+          "ਰਾਧੇ"
+        ],
+        "gu": [
+          "હે કૃષ્ણ",
+          "રાધાકાન્ત",
+          "કૃષ્ણ નમસ્કાર",
+          "રાધે"
+        ],
+        "mr": [
+          "हे कृष्ण",
+          "राधाकांता",
+          "कृष्ण नमस्कार",
+          "राधे"
+        ],
+        "bn": [
+          "হে কৃষ্ণ",
+          "রাধাকান্ত",
+          "কৃষ্ণ নমস্কার",
+          "রাধে"
+        ],
+        "as": [
+          "হে কৃষ্ণ",
+          "ৰাধাকান্ত",
+          "কৃষ্ণ নমস্কাৰ",
+          "ৰাধে"
+        ],
+        "ta": [
+          "ஹே கிருஷ்ண",
+          "ராதாகாந்த",
+          "கிருஷ்ண நமஸ்காரம்",
+          "ராதே"
+        ],
+        "te": [
+          "హే కృష్ణ",
+          "రాధాకాంత",
+          "కృష్ణ నమస్కారం",
+          "రాధే"
+        ],
+        "kn": [
+          "ಹೇ ಕೃಷ್ಣ",
+          "ರಾಧಾಕಾಂತ",
+          "ಕೃಷ್ಣ ನಮಸ್ಕಾರ",
+          "ರಾಧೇ"
+        ],
+        "ml": [
+          "ഹേ കൃഷ്ണ",
+          "രാധാകാന്ത",
+          "കൃഷ്ണ നമസ്കാരം",
+          "രാധേ"
+        ],
+        "or": [
+          "ହେ କୃଷ୍ଣ",
+          "ରାଧାକାନ୍ତ",
+          "କୃଷ୍ଣ ନମସ୍କାର",
+          "ରାଧେ"
+        ],
+        "ne": [
+          "हे कृष्ण",
+          "राधाकान्त",
+          "कृष्ण नमस्कार",
+          "राधे"
+        ],
+        "fr": [
+          "he krishna",
+          "radhakanta",
+          "krishna namaskara",
+          "radhe"
+        ],
+        "de": [
+          "he krishna",
+          "radhakanta",
+          "krishna namaskara",
+          "radhe"
+        ],
+        "es": [
+          "he krishna",
+          "radhakanta",
+          "krishna namaskara",
+          "radhe"
+        ],
+        "pt": [
+          "he krishna",
+          "radhakanta",
+          "krishna namaskara",
+          "radhe"
+        ],
+        "id": [
+          "he krishna",
+          "radhakanta",
+          "krishna namaskara",
+          "radhe"
+        ],
+        "th": [
+          "เฮ กฤษณะ",
+          "ราธากานตะ",
+          "กฤษณะนมัสการ",
+          "ราเธ"
         ]
       },
       "audio": ""

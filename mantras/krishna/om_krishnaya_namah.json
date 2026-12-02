@@ -4,26 +4,116 @@
   "category": "krishna",
   "title": {
     "hi": "ॐ कृष्णाय नमः",
-    "en": "Om Krishnaya Namah"
+    "en": "Om Krishnaya Namah",
+    "sa": "ॐ कृष्णाय नमः",
+    "pa": "ॐ ਕ੍ਰਿਸ਼ਨਾਯ ਨਮਹ",
+    "gu": "ૐ કૃષ્ણાય નમઃ",
+    "mr": "ॐ कृष्णाय नमः",
+    "bn": "ॐ কৃষ্ণায় নমঃ",
+    "as": "ॐ কৃষ্ণায় নমঃ",
+    "ta": "ஓம் கிருஷ்ணாய நமஃ",
+    "te": "ఓం కృష్ణాయ నమః",
+    "kn": "ಓಂ ಕೃಷ್ಣಾಯ ನಮಃ",
+    "ml": "ഓം കൃഷ്ണായ നമഃ",
+    "or": "ଓଁ କୃଷ୍ଣାୟ ନମଃ",
+    "ne": "ॐ कृष्णाय नमः",
+    "fr": "Om Krishnaya Namah",
+    "de": "Om Krishnaya Namah",
+    "es": "Om Krishnaya Namah",
+    "pt": "Om Krishnaya Namah",
+    "id": "Om Krishnaya Namah",
+    "th": "โอม กฤษณายะ นะมะห์"
   },
   "mantras": [
     {
       "id": "om_krishnaya_namah",
       "title": {
         "hi": "ॐ कृष्णाय नमः",
-        "en": "Om Krishnaya Namah"
+        "en": "Om Krishnaya Namah",
+        "sa": "ॐ कृष्णाय नमः",
+        "pa": "ॐ ਕ੍ਰਿਸ਼ਨਾਯ ਨਮਹ",
+        "gu": "ૐ કૃષ્ણાય નમઃ",
+        "mr": "ॐ कृष्णाय नमः",
+        "bn": "ॐ কৃষ্ণায় নমঃ",
+        "as": "ॐ কৃষ্ণায় নমঃ",
+        "ta": "ஓம் கிருஷ்ணாய நமஃ",
+        "te": "ఓం కృష్ణాయ నమః",
+        "kn": "ಓಂ ಕೃಷ್ಣಾಯ ನಮಃ",
+        "ml": "ഓം കൃഷ്ണായ നമഃ",
+        "or": "ଓଁ କୃଷ୍ଣାୟ ନମଃ",
+        "ne": "ॐ कृष्णाय नमः",
+        "fr": "Om Krishnaya Namah",
+        "de": "Om Krishnaya Namah",
+        "es": "Om Krishnaya Namah",
+        "pt": "Om Krishnaya Namah",
+        "id": "Om Krishnaya Namah",
+        "th": "โอม กฤษณายะ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ कृष्णाय नमः ॥",
-        "en": "Om Krishnaya Namah."
+        "en": "Om Krishnaya Namah.",
+        "sa": "ॐ कृष्णाय नमः ॥",
+        "pa": "ॐ ਕ੍ਰਿਸ਼੍ਣਾਯ ਨਮਹ ॥",
+        "gu": "ૐ કૃષ્ણાય નમઃ ॥",
+        "mr": "ॐ कृष्णाय नमः ॥",
+        "bn": "ॐ কৃষ্ণায নমঃ ॥",
+        "as": "ॐ কৃষ্ণায নমঃ ॥",
+        "ta": "ஓம் க்ரிஷ்ணாய நமஃ ..",
+        "te": "ఓం కృష్ణాయ నమః ॥",
+        "kn": "ಓಂ ಕೃಷ್ಣಾಯ ನಮಃ ॥",
+        "ml": "ഓം കൃഷ്ണായ നമഃ ॥",
+        "or": "ଓଁ କୃଷ୍ଣାଯ ନମଃ ॥",
+        "ne": "ॐ कृष्णाय नमः ॥",
+        "fr": "Om Krishnaya Namah.",
+        "de": "Om Krishnaya Namah.",
+        "es": "Om Krishnaya Namah.",
+        "pt": "Om Krishnaya Namah.",
+        "id": "Om Krishnaya Namah.",
+        "th": "Om Krishnaya Namah."
       },
       "description": {
         "hi": "भगवान कृष्ण के नाम का सरल और एकाग्र भक्तिमय जप।",
-        "en": "A devotional chant associated with Om Krishnaya Namah, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "en": "A devotional chant associated with Om Krishnaya Namah, traditionally used for remembrance, reflection, and focused spiritual practice.",
+        "sa": "भगवतः कृष्णस्य नाम्नः सरलः एकाग्रभक्तिमयः जपः।",
+        "pa": "ਭਗਵਾਨ ਕ੍ਰਿਸ਼ਨ ਦੇ ਨਾਮ ਦਾ ਸਰਲ ਅਤੇ ਇਕਾਗਰ ਭਗਤੀਮਈ ਜਪ।",
+        "gu": "ભગવાન કૃષ્ણના નામનો સરળ અને એકાગ્ર ભક્તિમય જપ.",
+        "mr": "भगवान कृष्णांच्या नामाचा सोपा आणि एकाग्र भक्तिमय जप.",
+        "bn": "ভগবান কৃষ্ণের নামের সরল ও একাগ্র ভক্তিময় জপ।",
+        "as": "ভগৱান কৃষ্ণৰ নামৰ সৰল আৰু একাগ্ৰ ভক্তিময় জপ।",
+        "ta": "நினைவுகூரல், சிந்தனை மற்றும் ஆன்மிகப் பயிற்சிக்காக ஓதப்படும் ஓம் கிருஷ்ணாய நமஃ பக்தி மந்திரம்.",
+        "te": "స్మరణ, ధ్యానం మరియు ఆధ్యాత్మిక సాధన కోసం జపించే ఓం కృష్ణాయ నమః భక్తి మంత్రం.",
+        "kn": "ಸ್ಮರಣೆ, ಚಿಂತನೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಅಭ್ಯಾಸಕ್ಕಾಗಿ ಜಪಿಸುವ ಓಂ ಕೃಷ್ಣಾಯ ನಮಃ ಭಕ್ತಿ ಮಂತ್ರ.",
+        "ml": "സ്മരണയ്ക്കും ധ്യാനത്തിനും ആത്മീയ സാധനയ്ക്കുമായി ജപിക്കുന്ന ഓം കൃഷ്ണായ നമഃ ഭക്തിമന്ത്രം.",
+        "or": "ଭଗବାନ କୃଷ୍ଣଙ୍କ ନାମର ସରଳ ଓ ଏକାଗ୍ର ଭକ୍ତିମୟ ଜପ।",
+        "ne": "भगवान् कृष्णको नामको सरल र एकाग्र भक्तिमय जप।",
+        "fr": "Un chant dévotionnel associé à Om Krishnaya Namah, traditionnellement utilisé pour le recueillement, la réflexion et la pratique spirituelle.",
+        "de": "Ein mit Om Krishnaya Namah verbundener Andachtsgesang, der traditionell für Besinnung, Einkehr und spirituelle Praxis verwendet wird.",
+        "es": "Un canto devocional asociado con Om Krishnaya Namah, utilizado tradicionalmente para el recogimiento, la reflexión y la práctica espiritual.",
+        "pt": "Um cântico devocional associado a Om Krishnaya Namah, tradicionalmente usado para lembrança, reflexão e prática espiritual concentrada.",
+        "id": "Lantunan bakti yang terkait dengan Om Krishnaya Namah, secara tradisional digunakan untuk perenungan dan latihan spiritual yang terpusat.",
+        "th": "บทสวดมนต์แห่งความศรัทธา โอม กฤษณายะ นะมะห์ ใช้เพื่อการรำลึก การใคร่ครวญ และการปฏิบัติธรรมอย่างมีสมาธิ"
       },
       "meaning": {
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
+        "sa": "एषः जपः संबद्धायाः आध्यात्मिकपरम्परायाः आराध्यदेवस्य वा प्रति श्रद्धां स्मरणं प्रेरणां च व्यञ्जयति।",
+        "pa": "ਇਹ ਜਪ ਸਬੰਧਤ ਆਰਾਧਿਆ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਨਾ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જપ સંબંધિત આરાધ્ય અથવા આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप संबंधित आराध्य किंवा आध्यात्मिक परंपरेबद्दल श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ সংশ্লিষ্ট আরাধ্য বা আধ্যাত্মিক ঐতিহ্যের প্রতি শ্রদ্ধা, স্মরণ ও আধ্যাত্মিক প্রেরণার ভাব প্রকাশ করে।",
+        "as": "এই জপে সংশ্লিষ্ট আৰাধ্য বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱ প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம் தொடர்புடைய இறைவன் அல்லது ஆன்மிக மரபின் மீதான பக்தி, நினைவுகூரல் மற்றும் ஆன்மிக உத்வேக உணர்வை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం సంబంధిత ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణ భావాన్ని వ్యక్తపరుస్తుంది.",
+        "kn": "ಈ ಜಪವು ಸಂಬಂಧಿತ ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಬಗ್ಗೆ ಭಕ್ತಿ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ബന്ധപ്പെട്ട ആരാധ്യദൈവത്തോടോ ആത്മീയ പാരമ്പര്യത്തോടോ ഉള്ള ഭക്തിയും സ്മരണയും ആത്മീയ പ്രചോദനവും പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ସମ୍ବନ୍ଧିତ ଆରାଧ୍ୟ ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଓ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବନା ବ୍ୟକ୍ତ କରେ।",
+        "ne": "यो जप सम्बन्धित आराध्य वा आध्यात्मिक परम्पराप्रतिको श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime le respect, le recueillement et une intention dévotionnelle visant à trouver l'inspiration auprès de la divinité ou tradition spirituelle associée.",
+        "de": "Dieser Gesang drückt Ehrfurcht, Erinnerung und die hingebungsvolle Absicht aus, Inspiration durch die jeweilige spirituelle Tradition oder Gottheit zu erlangen.",
+        "es": "Este canto expresa reverencia, recuerdo y una intención devocional de buscar inspiración a través de la deidad o tradición espiritual asociada.",
+        "pt": "Este cântico expressa reverência, lembrança e uma intenção devocional de buscar inspiração por meio da divindade ou tradição espiritual associada.",
+        "id": "Lantunan ini mengungkapkan rasa hormat, pengingatan, dan niat bakti untuk memohon inspirasi melalui dewa atau tradisi spiritual terkait.",
+        "th": "บทสวดนี้แสดงถึงความเคารพ การรำลึก และความตั้งใจอันเปี่ยมศรัทธาเพื่อแสวงหาแรงบันดาลใจจากเทพเจ้าหรือธรรมเนียมปฏิบัติทางจิตวิญญาณ"
       },
       "keywords": {
         "hi": [
@@ -59,6 +149,150 @@
           "kishen",
           "krsna",
           "radhe krishan"
+        ],
+        "sa": [
+          "ॐ कृष्णाय नमः",
+          "कृष्णः",
+          "मन्त्रः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः"
+        ],
+        "pa": [
+          "ॐ ਕ੍ਰਿਸ਼ਨਾਯ ਨਮਹ",
+          "ਕ੍ਰਿਸ਼ਨ",
+          "ਮੰਤਰ",
+          "ਜਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ"
+        ],
+        "gu": [
+          "ૐ કૃષ્ણાય નમઃ",
+          "કૃષ્ણ",
+          "મંત્ર",
+          "જપ",
+          "ધ્યાન",
+          "ભક્તિ"
+        ],
+        "mr": [
+          "ॐ कृष्णाय नमः",
+          "कृष्ण",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ती"
+        ],
+        "bn": [
+          "ॐ কৃষ্ণায় নমঃ",
+          "কৃষ্ণ",
+          "মন্ত্র",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "as": [
+          "ॐ কৃষ্ণায় নমঃ",
+          "কৃষ্ণ",
+          "মন্ত্ৰ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "ta": [
+          "ஓம் கிருஷ்ணாய நமஃ",
+          "கிருஷ்ணர்",
+          "மந்திரம்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி"
+        ],
+        "te": [
+          "ఓం కృష్ణాయ నమః",
+          "కృష్ణ",
+          "మంత్రం",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి"
+        ],
+        "kn": [
+          "ಓಂ ಕೃಷ್ಣಾಯ ನಮಃ",
+          "ಕೃಷ್ಣ",
+          "ಮಂತ್ರ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ"
+        ],
+        "ml": [
+          "ഓം കൃഷ്ണായ നമഃ",
+          "കൃഷ്ണൻ",
+          "മന്ത്രം",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി"
+        ],
+        "or": [
+          "ଓଁ କୃଷ୍ଣାୟ ନମଃ",
+          "କୃଷ୍ଣ",
+          "ମନ୍ତ୍ର",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି"
+        ],
+        "ne": [
+          "ॐ कृष्णाय नमः",
+          "कृष्ण",
+          "मन्त्र",
+          "जप",
+          "ध्यान",
+          "भक्ति"
+        ],
+        "fr": [
+          "om krishnaya namah",
+          "krishna",
+          "mantra",
+          "japa",
+          "méditation",
+          "dévotion"
+        ],
+        "de": [
+          "om krishnaya namah",
+          "krishna",
+          "mantra",
+          "japa",
+          "meditation",
+          "hingabe"
+        ],
+        "es": [
+          "om krishnaya namah",
+          "krishna",
+          "mantra",
+          "japa",
+          "meditación",
+          "devoción"
+        ],
+        "pt": [
+          "om krishnaya namah",
+          "krishna",
+          "mantra",
+          "japa",
+          "meditação",
+          "devoção"
+        ],
+        "id": [
+          "om krishnaya namah",
+          "krishna",
+          "mantra",
+          "japa",
+          "meditasi",
+          "bakti"
+        ],
+        "th": [
+          "โอม กฤษณายะ นะมะห์",
+          "พระกฤษณะ",
+          "มนต์",
+          "สวดมนต์",
+          "สมาธิ",
+          "ภักติ"
         ]
       },
       "audio": "om_krishnaya_namah.mp3"

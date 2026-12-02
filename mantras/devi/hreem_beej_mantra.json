@@ -4,26 +4,116 @@
   "category": "devi",
   "title": {
     "hi": "ह्रीं एकाक्षर बीज मंत्र (माया बीज)",
-    "en": "Hreem Ekakshar Beej Mantra (Maya Beej)"
+    "en": "Hreem Ekakshar Beej Mantra (Maya Beej)",
+    "sa": "ह्रीं एकाक्षरबीजमन्त्रः (मायाबीजम्)",
+    "pa": "ਹ੍ਰੀਂ ਏਕਾਕਸ਼ਰ ਬੀਜ ਮੰਤਰ (ਮਾਇਆ ਬੀਜ)",
+    "gu": "હ્રીં એકાક્ષર બીજ મંત્ર (માયા બીજ)",
+    "mr": "ह्रीं एकाक्षर बीज मंत्र (माया बीज)",
+    "bn": "হ্রীং একাক্ষর বীজ মন্ত্র (মায়া বীজ)",
+    "as": "হ্ৰীং একাক্ষৰ বীজ মন্ত্ৰ (মায়া বীজ)",
+    "ta": "ஹ்ரீம் ஏகாக்ஷர பீஜ மந்திரம் (மாயா பீஜம்)",
+    "te": "హ్రీం ఏకాక్షర బీజ మంత్రం (మాయా బీజం)",
+    "kn": "ಹ್ರೀಂ ಏಕಾಕ್ಷರ ಬೀಜ ಮಂತ್ರ (ಮಾಯಾ ಬೀಜ)",
+    "ml": "ഹ്രീം ഏകാക്ഷര ബീജ മന്ത്രം (മായാ ബീജം)",
+    "or": "ହ୍ରୀଂ ଏକାକ୍ଷର ବୀଜ ମନ୍ତ୍ର (ମାୟା ବୀଜ)",
+    "ne": "ह्रीं एकाक्षर बीज मन्त्र (माया बीज)",
+    "fr": "Mantra Bija monosyllabique Hreem (Maya Bija)",
+    "de": "Einsilbiges Hreem-Bija-Mantra (Maya-Bija)",
+    "es": "Mantra Bija monosilábico Hreem (Maya Bija)",
+    "pt": "Mantra Bija monossilábico Hreem (Maya Bija)",
+    "id": "Mantra Bija Ekasuku Kata Hreem (Maya Bija)",
+    "th": "เอกักษรพีชมนต์ หฺรีม (มายาพีช)"
   },
   "mantras": [
     {
       "id": "hreem_beej",
       "title": {
         "hi": "ह्रीं बीज मंत्र",
-        "en": "Hreem Beej Mantra"
+        "en": "Hreem Beej Mantra",
+        "sa": "ह्रीं बीजमन्त्रः",
+        "pa": "ਹ੍ਰੀਂ ਬੀਜ ਮੰਤਰ",
+        "gu": "હ્રીં બીજ મંત્ર",
+        "mr": "ह्रीं बीज मंत्र",
+        "bn": "হ্রীং বীজ মন্ত্র",
+        "as": "হ্ৰীং বীজ মন্ত্ৰ",
+        "ta": "ஹ்ரீம் பீஜ மந்திரம்",
+        "te": "హ్రీం బీజ మంత్రం",
+        "kn": "ಹ್ರೀಂ ಬೀಜ ಮಂತ್ರ",
+        "ml": "ഹ്രീം ബീജ മന്ത്രം",
+        "or": "ହ୍ରୀଂ ବୀଜ ମନ୍ତ୍ର",
+        "ne": "ह्रीं बीज मन्त्र",
+        "fr": "Mantra Bija Hreem",
+        "de": "Hreem-Bija-Mantra",
+        "es": "Mantra Bija Hreem",
+        "pt": "Mantra Bija Hreem",
+        "id": "Mantra Bija Hreem",
+        "th": "พีชมนต์ หฺรีม"
       },
       "mantra": {
         "hi": "ह्रीं॥",
-        "en": "Hreem."
+        "en": "Hreem.",
+        "sa": "ह्रीं॥",
+        "pa": "ਹ੍ਰੀਂ॥",
+        "gu": "હ્રીં॥",
+        "mr": "ह्रीं॥",
+        "bn": "হ্রীং॥",
+        "as": "হ্ৰীং॥",
+        "ta": "ஹ்ரீம்..",
+        "te": "హ్రీం॥",
+        "kn": "ಹ್ರೀಂ॥",
+        "ml": "ഹ്രീം॥",
+        "or": "ହ୍ରୀଂ॥",
+        "ne": "ह्रीं॥",
+        "fr": "Hreem.",
+        "de": "Hreem.",
+        "es": "Hreem.",
+        "pt": "Hreem.",
+        "id": "Hreem.",
+        "th": "Hreem."
       },
       "description": {
         "hi": "भगवती भुवनेश्वरी, महामाया और पराशक्ति का परम शक्तिशाली एकाक्षर माया बीज मंत्र।",
-        "en": "The supreme single-syllable Maya Beej mantra of Goddess Bhuvaneshwari, Mahamaya, and Supreme Shakti."
+        "en": "The supreme single-syllable Maya Beej mantra of Goddess Bhuvaneshwari, Mahamaya, and Supreme Shakti.",
+        "sa": "भगवत्याः भुवनेश्वर्याः, महामायायाः, पराशक्तेश्च परमशक्तिशाली एकाक्षरमायाबीजमन्त्रः।",
+        "pa": "ਭਗਵਤੀ ਭੁਵਨੇਸ਼ਵਰੀ, ਮਹਾਮਾਇਆ ਅਤੇ ਪਰਾਸ਼ਕਤੀ ਦਾ ਪਰਮ ਸ਼ਕਤੀਸ਼ਾਲੀ ਏਕਾਕਸ਼ਰ ਮਾਇਆ ਬੀਜ ਮੰਤਰ।",
+        "gu": "ભગવતી ભુવનેશ્વરી, મહામાયા અને પરાશક્તિનો પરમ શક્તિશાળી એકાક્ષર માયા બીજ મંત્ર.",
+        "mr": "भगवती भुवनेश्वरी, महामाया आणि पराशक्तीचा परम शक्तिशाली एकाक्षर माया बीज मंत्र.",
+        "bn": "ভগবতী ভুবনেশ্বরী, মহামায়া ও পরাশক্তির পরম শক্তিশালী একাক্ষর মায়া বীজ মন্ত্র।",
+        "as": "ভগৱতী ভুৱনেশ্বৰী, মহামায়া আৰু পৰাশক্তিৰ পৰম শক্তিশালী একাক্ষৰ মায়া বীজ মন্ত্ৰ।",
+        "ta": "பகவதி புவனேஸ்வரி, மகாமாயா மற்றும் பராசக்தியின் மிகவும் சக்திவாய்ந்த ஓரெழுத்து மாயா பீஜ மந்திரம்.",
+        "te": "భగవతి భువనేశ్వరి, మహామాయ మరియు పరాశక్తి యొక్క అత్యంత శక్తివంతమైన ఏకాక్షర మాయా బీజ మంత్రం.",
+        "kn": "ಭಗವತಿ ಭುವನೇಶ್ವರಿ, ಮಹಾಮಾಯಾ ಮತ್ತು ಪರಾಶಕ್ತಿಯ ಪರಮ ಶಕ್ತಿಶಾಲಿಯಾದ ಏಕಾಕ್ಷರ ಮಾಯಾ ಬೀಜ ಮಂತ್ರ.",
+        "ml": "ഭഗവതി ഭുവനേശ്വരി, മഹാമായ, പരാശക്തി എന്നിവരുടെ പരമശക്തമായ ഏകാക്ഷര മായാ ബീജ മന്ത്രം.",
+        "or": "ଭଗବତୀ ଭୁବନେଶ୍ୱରୀ, ମହାମାୟା ଏବଂ ପରାଶକ୍ତିଙ୍କ ପରମ ଶକ୍ତିଶାଳୀ ଏକାକ୍ଷର ମାୟା ବୀଜ ମନ୍ତ୍ର।",
+        "ne": "भगवती भुवनेश्वरी, महामाया र पराशक्तिको परम शक्तिशाली एकाक्षर माया बीज मन्त्र।",
+        "fr": "Le suprême mantra Maya Bija à une syllabe de la Déesse Bhuvaneshwari, Mahamaya et Parashakti.",
+        "de": "Das höchste einsilbige Maya-Bija-Mantra der Göttin Bhuvaneshwari, Mahamaya und höchsten Shakti.",
+        "es": "El supremo mantra Maya Bija de una sola sílaba de la Diosa Bhuvaneshwari, Mahamaya y Shakti Suprema.",
+        "pt": "O supremo mantra Maya Bija de uma única sílaba da Deusa Bhuvaneshwari, Mahamaya e Shakti Suprema.",
+        "id": "Mantra Maya Bija satu suku kata yang mahasakti milik Dewi Bhuvaneshwari, Mahamaya, dan Parashakti.",
+        "th": "มายาพีชมนต์พยางค์เดียวอันทรงอานุภาพสูงสุดของพระแม่ภุวเนศวรี มหามายา และปราศักติ"
       },
       "meaning": {
         "hi": "'ह्रीं' शिव, शक्ति और नाद-बिंदु का संयुक्त स्वरूप है जो समस्त सृष्टि की शक्ति, चेतना, आकर्षण और आत्म-साक्षात्कार का प्रतीक है।",
-        "en": "'Hreem' combines Shiva (H), Shakti (R), Nada-Bindu (EEM), representing cosmic creative energy, spiritual illumination, and purification."
+        "en": "'Hreem' combines Shiva (H), Shakti (R), Nada-Bindu (EEM), representing cosmic creative energy, spiritual illumination, and purification.",
+        "sa": "'ह्रीं' शिव-शक्ति-नाद-बिन्दूनां संयुक्तस्वरूपम् अस्ति, यत् समस्तसृष्टेः शक्तिं, चेतनाम्, आकर्षणं, आत्मसाक्षात्कारं च द्योतयति।",
+        "pa": "'ਹ੍ਰੀਂ' ਸ਼ਿਵ, ਸ਼ਕਤੀ ਅਤੇ ਨਾਦ-ਬਿੰਦੂ ਦਾ ਸੰਯੁਕਤ ਸਰੂਪ ਹੈ ਜੋ ਸਮੁੱਚੀ ਸ੍ਰਿਸ਼ਟੀ ਦੀ ਸ਼ਕਤੀ, ਚੇਤਨਾ, ਆਕਰਸ਼ਣ ਅਤੇ ਆਤਮ-ਸਾਖਿਆਤਕਾਰ ਦਾ ਪ੍ਰਤੀਕ ਹੈ।",
+        "gu": "'હ્રીં' શિવ, શક્તિ અને નાદ-બિંદુનું સંયુક્ત સ્વરૂપ છે જે સમગ્ર સૃષ્ટિની શક્તિ, ચેતના, આકર્ષણ અને આત્મ-સાક્ષાત્કારનું પ્રતીક છે.",
+        "mr": "'ह्रीं' हे शिव, शक्ती आणि नाद-बिंदू यांचे संयुक्त रूप असून समस्त सृष्टीची शक्ती, चेतना, आकर्षण आणि आत्म-साक्षात्काराचे प्रतीक आहे.",
+        "bn": "'হ্রীং' শিব, শক্তি ও নাদ-বিন্দুর সম্মিলিত রূপ, যা সমগ্র সৃষ্টির শক্তি, চেতনা, আকর্ষণ ও আত্ম-উপলব্ধির প্রতীক।",
+        "as": "'হ্ৰীং' শিৱ, শক্তি আৰু নাদ-বিন্দুৰ সংযুক্ত স্বৰূপ, যি সমগ্ৰ সৃষ্টিৰ শক্তি, চেতনা, আকৰ্ষণ আৰু আত্ম-উপলব্ধিৰ প্ৰতীক।",
+        "ta": "'ஹ்ரீம்' என்பது சிவம், சக்தி மற்றும் நாத-பிந்து ஆகியவற்றின் ஒருங்கிணைந்த வடிவம்; இது பிரபஞ்சப் படைப்பாற்றல், ஆன்மீக விழிப்புணர்வு மற்றும் தூய்மையைக் குறிக்கிறது.",
+        "te": "'హ్రీం' శివ, శక్తి మరియు నాద-బిందువుల సమ్మేళన స్వరూపం; ఇది సృష్టి శక్తి, చైతన్యం, ఆధ్యాత్మిక ప్రకాశం మరియు ఆత్మసాక్షాత్కారానికి ప్రతీక.",
+        "kn": "'ಹ್ರೀಂ' ಶಿವ, ಶಕ್ತಿ ಮತ್ತು ನಾದ-ಬಿಂದುವಿನ ಸಂಯುಕ್ತ ಸ್ವರೂಪವಾಗಿದ್ದು, ಸೃಷ್ಟಿಯ ಶಕ್ತಿ, ಚೇತನ, ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರಕಾಶ ಮತ್ತು ಶುದ್ಧೀಕರಣವನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತದೆ.",
+        "ml": "'ഹ്രീം' ശിവൻ, ശക്തി, നാദ-ബിന്ദു എന്നിവയുടെ സംയുക്ത രൂപമാണ്; ഇത് പ്രപഞ്ചശക്തി, ചൈതന്യം, ആത്മീയ പ്രകാശം, ശുദ്ധീകരണം എന്നിവയെ പ്രതിനിധീകരിക്കുന്നു.",
+        "or": "'ହ୍ରୀଂ' ଶିବ, ଶକ୍ତି ଏବଂ ନାଦ-ବିନ୍ଦୁର ମିଳିତ ସ୍ୱରୂପ, ଯାହା ସମଗ୍ର ସୃଷ୍ଟିର ଶକ୍ତି, ଚେତନା, ଆକର୍ଷଣ ଏବଂ ଆତ୍ମ-ସାକ୍ଷାତ୍କାରର ପ୍ରତୀକ।",
+        "ne": "'ह्रीं' शिव, शक्ति र नाद-बिन्दुको संयुक्त स्वरूप हो जसले समस्त सृष्टिको शक्ति, चेतना, आकर्षण र आत्म-साक्षात्कारको प्रतीक गर्दछ।",
+        "fr": "« Hreem » unit Shiva (H), Shakti (R) et Nada-Bindu (EEM), symbolisant l’énergie créatrice cosmique, l’illumination spirituelle et la purification.",
+        "de": "„Hreem“ vereint Shiva (H), Shakti (R) und Nada-Bindu (EEM) und steht für kosmische Schöpfungskraft, spirituelle Erleuchtung und Reinigung.",
+        "es": "«Hreem» combina a Shiva (H), Shakti (R) y Nada-Bindu (EEM), representando la energía creadora cósmica, la iluminación espiritual y la purificación.",
+        "pt": "“Hreem” combina Shiva (H), Shakti (R) e Nada-Bindu (EEM), representando a energia criativa cósmica, a iluminação espiritual e a purificação.",
+        "id": "“Hreem” memadukan Shiva (H), Shakti (R), dan Nada-Bindu (EEM), melambangkan energi penciptaan semesta, pencerahan spiritual, dan penyucian.",
+        "th": "“หฺรีม” ผสานพระศิวะ (ห) พระศักติ (ร) และนาทะ-พินทุ (อีม) อันหมายถึงพลังแห่งการสร้างสรรค์จักรวาล แสงสว่างทางจิตวิญญาณ และความบริสุทธิ์"
       },
       "keywords": {
         "hi": [
@@ -45,6 +135,168 @@
           "devi",
           "bhuvaneshwari",
           "durga"
+        ],
+        "sa": [
+          "ह्रीं",
+          "मायाबीजम्",
+          "एकाक्षरमन्त्रः",
+          "बीजमन्त्रः",
+          "देवी",
+          "भुवनेश्वरी",
+          "दुर्गा"
+        ],
+        "pa": [
+          "ਹ੍ਰੀਂ",
+          "ਮਾਇਆ ਬੀਜ",
+          "ਏਕਾਕਸ਼ਰ",
+          "ਬੀਜ ਮੰਤਰ",
+          "ਦੇਵੀ",
+          "ਭੁਵਨੇਸ਼ਵਰੀ",
+          "ਦੁਰਗਾ"
+        ],
+        "gu": [
+          "હ્રીં",
+          "માયા બીજ",
+          "એકાક્ષર",
+          "બીજ મંત્ર",
+          "દેવી",
+          "ભુવનેશ્વરી",
+          "દુર્ગા"
+        ],
+        "mr": [
+          "ह्रीं",
+          "माया बीज",
+          "एकाक्षर",
+          "बीज मंत्र",
+          "देवी",
+          "भुवनेश्वरी",
+          "दुर्गा"
+        ],
+        "bn": [
+          "হ্রীং",
+          "মায়া বীজ",
+          "একাক্ষর",
+          "বীজ মন্ত্র",
+          "দেবী",
+          "ভুবনেশ্বরী",
+          "দুর্গা"
+        ],
+        "as": [
+          "হ্ৰীং",
+          "মায়া বীজ",
+          "একাক্ষৰ",
+          "বীজ মন্ত্ৰ",
+          "দেৱী",
+          "ভুৱনেশ্বৰী",
+          "দুৰ্গা"
+        ],
+        "ta": [
+          "ஹ்ரீம்",
+          "மாயா பீஜம்",
+          "ஏகாக்ஷரம்",
+          "பீஜ மந்திரம்",
+          "தேவி",
+          "புவனேஸ்வரி",
+          "துர்கா"
+        ],
+        "te": [
+          "హ్రీం",
+          "మాయా బీజం",
+          "ఏకాక్షరం",
+          "బీజ మంత్రం",
+          "దేవి",
+          "భువనేశ్వరి",
+          "దుర్గా"
+        ],
+        "kn": [
+          "ಹ್ರೀಂ",
+          "ಮಾಯಾ ಬೀಜ",
+          "ಏಕಾಕ್ಷರ",
+          "ಬೀಜ ಮಂತ್ರ",
+          "ದೇವಿ",
+          "ಭುವನೇಶ್ವರಿ",
+          "ದುರ್ಗಾ"
+        ],
+        "ml": [
+          "ഹ്രീം",
+          "മായാ ബീജം",
+          "ഏകാക്ഷരം",
+          "ബീജ മന്ത്രം",
+          "ദേവി",
+          "ഭുവനേശ്വരി",
+          "ദുർഗ്ഗ"
+        ],
+        "or": [
+          "ହ୍ରୀଂ",
+          "ମାୟା ବୀଜ",
+          "ଏକାକ୍ଷର",
+          "ବୀଜ ମନ୍ତ୍ର",
+          "ଦେବୀ",
+          "ଭୁବନେଶ୍ୱରୀ",
+          "ଦୁର୍ଗା"
+        ],
+        "ne": [
+          "ह्रीं",
+          "माया बीज",
+          "एकाक्षर",
+          "बीज मन्त्र",
+          "देवी",
+          "भुवनेश्वरी",
+          "दुर्गा"
+        ],
+        "fr": [
+          "hreem",
+          "maya bija",
+          "ekakshar",
+          "bija mantra",
+          "devi",
+          "bhuvaneshwari",
+          "durga"
+        ],
+        "de": [
+          "hreem",
+          "maya bija",
+          "ekakshar",
+          "bija mantra",
+          "devi",
+          "bhuvaneshwari",
+          "durga"
+        ],
+        "es": [
+          "hreem",
+          "maya bija",
+          "ekakshar",
+          "bija mantra",
+          "devi",
+          "bhuvaneshwari",
+          "durga"
+        ],
+        "pt": [
+          "hreem",
+          "maya bija",
+          "ekakshar",
+          "bija mantra",
+          "devi",
+          "bhuvaneshwari",
+          "durga"
+        ],
+        "id": [
+          "hreem",
+          "maya bija",
+          "ekakshar",
+          "bija mantra",
+          "devi",
+          "bhuvaneshwari",
+          "durga"
+        ],
+        "th": [
+          "หฺรีม",
+          "มายาพีช",
+          "เอกักษร",
+          "พีชมนต์",
+          "เทวี",
+          "ภุวเนศวรี",
+          "พระแม่ทุรคา"
         ]
       },
       "audio": ""
@@ -53,19 +305,91 @@
       "id": "om_hreem_namah",
       "title": {
         "hi": "ॐ ह्रीं नमः",
-        "en": "Om Hreem Namah"
+        "en": "Om Hreem Namah",
+        "sa": "ॐ ह्रीं नमः",
+        "pa": "ॐ ਹ੍ਰੀਂ ਨਮਹ",
+        "gu": "ૐ હ્રીં નમઃ",
+        "mr": "ॐ ह्रीं नमः",
+        "bn": "ॐ হ্রীং নমঃ",
+        "as": "ॐ হ্ৰীং নমঃ",
+        "ta": "ஓம் ஹ்ரீம் நமஹ",
+        "te": "ఓం హ్రీం నమః",
+        "kn": "ಓಂ ಹ್ರೀಂ ನಮಃ",
+        "ml": "ഓം ഹ്രീം നമഃ",
+        "or": "ଓଁ ହ୍ରୀଂ ନମଃ",
+        "ne": "ॐ ह्रीं नमः",
+        "fr": "Om Hreem Namah",
+        "de": "Om Hreem Namah",
+        "es": "Om Hreem Namah",
+        "pt": "Om Hreem Namah",
+        "id": "Om Hreem Namah",
+        "th": "โอม หฺรีม นะมะห์"
       },
       "mantra": {
         "hi": "ॐ ह्रीं नमः॥",
-        "en": "Om Hreem Namah."
+        "en": "Om Hreem Namah.",
+        "sa": "ॐ ह्रीं नमः॥",
+        "pa": "ॐ ਹ੍ਰੀਂ ਨਮਹ॥",
+        "gu": "ૐ હ્રીં નમઃ॥",
+        "mr": "ॐ ह्रीं नमः॥",
+        "bn": "ॐ হ্রীং নমঃ॥",
+        "as": "ॐ হ্ৰীং নমঃ॥",
+        "ta": "ஓம் ஹ்ரீம் நமஃ..",
+        "te": "ఓం హ్రీం నమః॥",
+        "kn": "ಓಂ ಹ್ರೀಂ ನಮಃ॥",
+        "ml": "ഓം ഹ്രീം നമഃ॥",
+        "or": "ଓଁ ହ୍ରୀଂ ନମଃ॥",
+        "ne": "ॐ ह्रीं नमः॥",
+        "fr": "Om Hreem Namah.",
+        "de": "Om Hreem Namah.",
+        "es": "Om Hreem Namah.",
+        "pt": "Om Hreem Namah.",
+        "id": "Om Hreem Namah.",
+        "th": "Om Hreem Namah."
       },
       "description": {
         "hi": "ह्रीं बीज युक्त देवी वंदना और जप मंत्र।",
-        "en": "Devotional chanting mantra infused with the divine Hreem Beej."
+        "en": "Devotional chanting mantra infused with the divine Hreem Beej.",
+        "sa": "ह्रीं-बीज-युक्तः देवीवन्दना-जपमन्त्रः।",
+        "pa": "ਹ੍ਰੀਂ ਬੀਜ ਯੁਕਤ ਦੇਵੀ ਵੰਦਨਾ ਅਤੇ ਜਪ ਮੰਤਰ।",
+        "gu": "હ્રીં બીજ યુક્ત દેવી વંદના અને જપ મંત્ર.",
+        "mr": "ह्रीं बीज युक्त देवी वंदना आणि जप मंत्र.",
+        "bn": "হ্রীং বীজ যুক্ত দেবী বন্দনা ও জপ মন্ত্র।",
+        "as": "হ্ৰীং বীজ যুক্ত দেৱী বন্দনা আৰু জপ মন্ত্ৰ।",
+        "ta": "ஹ்ரீம் பீஜத்துடன் கூடிய தேவி வந்தனை மற்றும் ஜப மந்திரம்.",
+        "te": "హ్రీం బీజంతో కూడిన దేవీ వందన మరియు జప మంత్రం.",
+        "kn": "ಹ್ರೀಂ ಬೀಜದಿಂದ ಕೂಡಿದ ದೇವಿ ವಂದನೆ ಮತ್ತು ಜಪ ಮಂತ್ರ.",
+        "ml": "ഹ്രീം ബീജം ചേർന്ന ദേവീ വന്ദനവും ജപമന്ത്രവും.",
+        "or": "ହ୍ରୀଂ ବୀଜ ଯୁକ୍ତ ଦେବୀ ବନ୍ଦନା ଏବଂ ଜପ ମନ୍ତ୍ର।",
+        "ne": "ह्रीं बीज युक्त देवी वन्दना र जप मन्त्र।",
+        "fr": "Mantra de louange et de récitation à la Déesse imprégné du Bija sacré Hreem.",
+        "de": "Hingebungsvolles Lob- und Rezitationsmantra mit der heiligen Silbe Hreem.",
+        "es": "Mantra devocional de alabanza y recitación infundido con la sílaba sagrada Hreem.",
+        "pt": "Mantra devocional de louvor e recitação imbuído da sílaba sagrada Hreem.",
+        "id": "Mantra pujaan dan japa kepada Dewi yang dipadukan dengan suku kata suci Hreem.",
+        "th": "มนต์สักการะและภาวนาแด่พระแม่เทวีอันเปี่ยมด้วยพีชอักษร หฺรีม"
       },
       "meaning": {
         "hi": "मैं पराशक्ति भगवती और उनके पावन ह्रीं स्वरूप को सादर नमन करता हूँ।",
-        "en": "I bow with deep reverence to the Supreme Divine Mother embodied in the sacred syllable Hreem."
+        "en": "I bow with deep reverence to the Supreme Divine Mother embodied in the sacred syllable Hreem.",
+        "sa": "अहं पराशक्तिं भगवतीं तस्याः पावनं ह्रीं-स्वरूपं च सादरं नमामि।",
+        "pa": "ਮੈਂ ਪਰਾਸ਼ਕਤੀ ਭਗਵਤੀ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਪਾਵਨ ਹ੍ਰੀਂ ਸਰੂਪ ਨੂੰ ਸਾਦਰ ਨਮਨ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું પરાશક્તિ ભગવતી અને તેમના પાવન હ્રીં સ્વરૂપને સાદર નમન કરું છું.",
+        "mr": "मी पराशक्ती भगवती आणि त्यांच्या पावन ह्रीं स्वरूपाला सादर वंदन करतो.",
+        "bn": "আমি পরাশক্তি ভগবতী এবং তাঁর পবিত্র হ্রীং স্বরূপকে সাদর প্রণাম জানাই।",
+        "as": "মই পৰাশক্তি ভগৱতী আৰু তেওঁৰ পৱিত্ৰ হ্ৰীং স্বৰূপক সাদৰে নমস্কাৰ জনাইছোঁ।",
+        "ta": "புனித ஹ்ரீம் எழுத்தில் உறைந்துள்ள பராசக்தி அன்னையை ஆழ்ந்த பக்தியுடன் வணங்குகிறேன்.",
+        "te": "పవిత్రమైన హ్రీం బీజాక్షర రూపంలో ఉన్న పరాశక్తి భగవతికి భక్తితో నమస్కరిస్తున్నాను.",
+        "kn": "ಪವಿತ್ರ ಹ್ರೀಂ ಬೀಜಾಕ್ಷರ ರೂಪದಲ್ಲಿರುವ ಪರಾಶಕ್ತಿ ಭಗವತಿಗೆ ಭಕ್ತಿಯಿಂದ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "പവിത്രമായ ഹ്രീം ബീജരൂപത്തിൽ കുടികൊള്ളുന്ന പരാശക്തി ഭഗവതിയെ ഞാൻ ഭക്തിയോടെ നമിക്കുന്നു.",
+        "or": "ମୁଁ ପରାଶକ୍ତି ଭଗବତୀ ଏବଂ ତାଙ୍କର ପବିତ୍ର ହ୍ରୀଂ ସ୍ୱରୂପଙ୍କୁ ସାଦର ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म पराशक्ति भगवती र उहाँको पावन ह्रीं स्वरूपलाई सादर नमन गर्दछु।",
+        "fr": "Je m’incline avec une profonde révérence devant la Mère Divine Suprême incarnée dans la syllabe sacrée Hreem.",
+        "de": "Ich verneige mich in tiefer Ehrfurcht vor der höchsten göttlichen Mutter, die in der heiligen Silbe Hreem verkörpert ist.",
+        "es": "Me inclino con profunda reverencia ante la Madre Divina Suprema encarnada en la sílaba sagrada Hreem.",
+        "pt": "Inclino-me com profunda reverência diante da Mãe Divina Suprema incorporada na sílaba sagrada Hreem.",
+        "id": "Aku bersujud dengan penuh hormat kepada Ibu Ilahi Tertinggi yang bersemayam dalam suku kata suci Hreem.",
+        "th": "ข้าพเจ้าขอน้อมสักการะด้วยความเคารพอย่างสูงแด่พระแม่ปราศักติผู้สถิตในอักขระศักดิ์สิทธิ์ หฺรีม"
       },
       "keywords": {
         "hi": [
@@ -78,6 +402,96 @@
           "om hreem namah",
           "hreem",
           "devi mantra"
+        ],
+        "sa": [
+          "ॐ ह्रीं नमः",
+          "ह्रीं",
+          "देवीमन्त्रः"
+        ],
+        "pa": [
+          "ॐ ਹ੍ਰੀਂ ਨਮਹ",
+          "ਹ੍ਰੀਂ",
+          "ਦੇਵੀ ਮੰਤਰ"
+        ],
+        "gu": [
+          "ૐ હ્રીં નમઃ",
+          "હ્રીં",
+          "દેવી મંત્ર"
+        ],
+        "mr": [
+          "ॐ ह्रीं नमः",
+          "ह्रीं",
+          "देवी मंत्र"
+        ],
+        "bn": [
+          "ॐ হ্রীং নমঃ",
+          "হ্রীং",
+          "দেবী মন্ত্র"
+        ],
+        "as": [
+          "ॐ হ্ৰীং নমঃ",
+          "হ্ৰীং",
+          "দেৱী মন্ত্ৰ"
+        ],
+        "ta": [
+          "ஓம் ஹ்ரீம் நமஹ",
+          "ஹ்ரீம்",
+          "தேவி மந்திரம்"
+        ],
+        "te": [
+          "ఓం హ్రీం నమః",
+          "హ్రీం",
+          "దేవీ మంత్రం"
+        ],
+        "kn": [
+          "ಓಂ ಹ್ರೀಂ ನಮಃ",
+          "ಹ್ರೀಂ",
+          "ದೇವಿ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ഓം ഹ്രീം നമഃ",
+          "ഹ്രീം",
+          "ദേവീ മന്ത്രം"
+        ],
+        "or": [
+          "ଓଁ ହ୍ରୀଂ ନମଃ",
+          "ହ୍ରୀଂ",
+          "ଦେବୀ ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "ॐ ह्रीं नमः",
+          "ह्रीं",
+          "देवी मन्त्र"
+        ],
+        "fr": [
+          "om hreem namah",
+          "hreem",
+          "mantra devi"
+        ],
+        "de": [
+          "om hreem namah",
+          "hreem",
+          "devi mantra"
+        ],
+        "es": [
+          "om hreem namah",
+          "hreem",
+          "mantra devi"
+        ],
+        "pt": [
+          "om hreem namah",
+          "hreem",
+          "mantra devi"
+        ],
+        "id": [
+          "om hreem namah",
+          "hreem",
+          "mantra devi"
+        ],
+        "th": [
+          "โอม หฺรีม นะมะห์",
+          "หฺรีม",
+          "มนต์พระแม่เทวี"
         ]
       },
       "audio": ""

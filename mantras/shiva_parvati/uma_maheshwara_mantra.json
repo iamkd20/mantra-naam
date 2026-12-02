@@ -4,26 +4,116 @@
   "category": "shiva_parvati",
   "title": {
     "hi": "उमा महेश्वर मंत्र",
-    "en": "Uma Maheshwara Mantra"
+    "en": "Uma Maheshwara Mantra",
+    "sa": "उमामहेश्वरमन्त्रः",
+    "pa": "ਉਮਾ ਮਹੇਸ਼ਵਰ ਮੰਤਰ",
+    "gu": "ઉમા મહેશ્વર મંત્ર",
+    "mr": "उमा महेश्वर मंत्र",
+    "bn": "উমা মহেশ্বর মন্ত্র",
+    "as": "উমা মহেশ্বৰ মন্ত্ৰ",
+    "ta": "உமா மஹேஸ்வர மந்திரம்",
+    "te": "ఉమా మహేశ్వర మంత్రం",
+    "kn": "ಉಮಾ ಮಹೇಶ್ವರ ಮಂತ್ರ",
+    "ml": "ഉമാ മഹേശ്വര മന്ത്രം",
+    "or": "ଉମା ମହେଶ୍ୱର ମନ୍ତ୍ର",
+    "ne": "उमा महेश्वर मन्त्र",
+    "fr": "Mantra Uma Maheshwara",
+    "de": "Uma Maheshwara Mantra",
+    "es": "Mantra Uma Maheshwara",
+    "pt": "Mantra Uma Maheshwara",
+    "id": "Mantra Uma Maheshwara",
+    "th": "อุมา มเหศวร มันตรา"
   },
   "mantras": [
     {
       "id": "uma_maheshwara_mantra",
       "title": {
         "hi": "उमा महेश्वर मंत्र",
-        "en": "Uma Maheshwara Mantra"
+        "en": "Uma Maheshwara Mantra",
+        "sa": "उमामहेश्वरमन्त्रः",
+        "pa": "ਉਮਾ ਮਹੇਸ਼ਵਰ ਮੰਤਰ",
+        "gu": "ઉમા મહેશ્વર મંત્ર",
+        "mr": "उमा महेश्वर मंत्र",
+        "bn": "উমা মহেশ্বর মন্ত্র",
+        "as": "উমা মহেশ্বৰ মন্ত্ৰ",
+        "ta": "உமா மஹேஸ்வர மந்திரம்",
+        "te": "ఉమా మహేశ్వర మంత్రం",
+        "kn": "ಉಮಾ ಮಹೇಶ್ವರ ಮಂತ್ರ",
+        "ml": "ഉമാ മഹേശ്വര മന്ത്രം",
+        "or": "ଉମା ମହେଶ୍ୱର ମନ୍ତ୍ର",
+        "ne": "उमा महेश्वर मन्त्र",
+        "fr": "Mantra Uma Maheshwara",
+        "de": "Uma Maheshwara Mantra",
+        "es": "Mantra Uma Maheshwara",
+        "pt": "Mantra Uma Maheshwara",
+        "id": "Mantra Uma Maheshwara",
+        "th": "อุมา มเหศวร มันตรา"
       },
       "mantra": {
         "hi": "ॐ उमामहेश्वराभ्यां नमः ॥",
-        "en": "Om Uma Maheshwarabhyam Namah."
+        "en": "Om Uma Maheshwarabhyam Namah.",
+        "sa": "ॐ उमामहेश्वराभ्यां नमः ॥",
+        "pa": "ॐ ਉਮਾਮਹੇਸ਼੍ਵਰਾਭ੍ਯਾਂ ਨਮਹ ॥",
+        "gu": "ૐ ઉમામહેશ્વરાભ્યાં નમઃ ॥",
+        "mr": "ॐ उमामहेश्वराभ्यां नमः ॥",
+        "bn": "ॐ উমামহেশ্বরাভ্যাং নমঃ ॥",
+        "as": "ॐ উমামহেশ্ৱৰাভ্যাং নমঃ ॥",
+        "ta": "ஓம் உமாமஹேஶ்வராப்யாம் நமஃ ..",
+        "te": "ఓం ఉమామహేశ్వరాభ్యాం నమః ॥",
+        "kn": "ಓಂ ಉಮಾಮಹೇಶ್ವರಾಭ್ಯಾಂ ನಮಃ ॥",
+        "ml": "ഓം ഉമാമഹേശ്വരാഭ്യാം നമഃ ॥",
+        "or": "ଓଁ ଉମାମହେଶ୍ବରାଭ୍ଯାଂ ନମଃ ॥",
+        "ne": "ॐ उमामहेश्वराभ्यां नमः ॥",
+        "fr": "Om Uma Maheshwarabhyam Namah.",
+        "de": "Om Uma Maheshwarabhyam Namah.",
+        "es": "Om Uma Maheshwarabhyam Namah.",
+        "pt": "Om Uma Maheshwarabhyam Namah.",
+        "id": "Om Uma Maheshwarabhyam Namah.",
+        "th": "Om Uma Maheshwarabhyam Namah."
       },
       "description": {
         "hi": "यह मंत्र देवी उमा और भगवान महेश्वर के संयुक्त दिव्य स्वरूप को समर्पित एक पारंपरिक नमस्कार मंत्र है।",
-        "en": "This is a traditional salutation mantra dedicated to the united divine form of Goddess Uma and Lord Maheshwara."
+        "en": "This is a traditional salutation mantra dedicated to the united divine form of Goddess Uma and Lord Maheshwara.",
+        "sa": "अयं मन्त्रः देव्याः उमायाः भगवतः महेश्वरस्य च संयुक्तदिव्यस्वरूपं प्रति समर्पितः पारम्परिकः नमस्कारमन्त्रः अस्ति।",
+        "pa": "ਇਹ ਮੰਤਰ ਦੇਵੀ ਉਮਾ ਅਤੇ ਭਗਵਾਨ ਮਹੇਸ਼ਵਰ ਦੇ ਸੰਯੁਕਤ ਦਿਵਿਆ ਸਰੂਪ ਨੂੰ ਸਮਰਪਿਤ ਇੱਕ ਪਰੰਪਰਾਗਤ ਨਮਸਕਾਰ ਮੰਤਰ ਹੈ।",
+        "gu": "આ મંત્ર દેવી ઉમા અને ભગવાન મહેશ્વરના સંયુક્ત દિવ્ય સ્વરૂપને સમર્પિત એક પરંપરાગત નમસ્કાર મંત્ર છે.",
+        "mr": "हा मंत्र देवी उमा आणि भगवान महेश्वर यांच्या संयुक्त दिव्य स्वरूपाला समर्पित एक पारंपरिक नमस्कार मंत्र आहे.",
+        "bn": "এই মন্ত্রটি দেবী উমা ও ভগবান মহেশ্বরের যুগল দিব্য রূপে নিবেদিত একটি প্রচলিত নমস্কার মন্ত্র।",
+        "as": "এই মন্ত্ৰ দেৱী উমা আৰু ভগৱান মহেশ্বৰৰ যুটীয়া দিব্য স্বৰূপত সমৰ্পিত এটা পৰম্পৰাগত নমস্কাৰ মন্ত্ৰ।",
+        "ta": "அன்னை உமா மற்றும் பகவான் மஹேஸ்வரனின் இணைந்த தெய்வீக வடிவத்திற்கு அர்ப்பணிக்கப்பட்ட பாரம்பரிய வணக்க மந்திரம்.",
+        "te": "ఉమా దేవి మరియు మహేశ్వరుని సంయుక్త దివ్య స్వరూపానికి అంకితమైన సంప్రదాయ నమస్కార మంత్రం.",
+        "kn": "ದೇವಿ ಉಮಾ ಮತ್ತು ಭಗವಾನ್ ಮಹೇಶ್ವರನ ಸಂಯುಕ್ತ ದಿವ್ಯ ಸ್ವರೂಪಕ್ಕೆ ಸಮರ್ಪಿತವಾದ ಸಾಂಪ್ರದಾಯಿಕ ನಮಸ್ಕಾರ ಮಂತ್ರ.",
+        "ml": "ഉമാദേവിയുടെയും മഹേശ്വരന്റെയും സംയുക്തമായ ദിവ്യരൂപത്തിന് സമർപ്പിച്ച പരമ്പരാഗത നമസ്കാര മന്ത്രം.",
+        "or": "ଏହି ମନ୍ତ୍ର ଦେବୀ ଉମା ଏବଂ ଭଗବାନ ମହେଶ୍ୱରଙ୍କ ଯୁଗଳ ଦିବ୍ୟ ସ୍ୱରୂପକୁ ସମର୍ପିତ ଏକ ପାରମ୍ପରିକ ନମସ୍କାର ମନ୍ତ୍ର।",
+        "ne": "यो मन्त्र देवी उमा र भगवान् महेश्वरको संयुक्त दिव्य स्वरूपमा समर्पित एक पारम्परिक नमस्कार मन्त्र हो।",
+        "fr": "Un mantra traditionnel de salutation dédié à la forme divine unie de la Déesse Uma et du Seigneur Maheshwara.",
+        "de": "Ein traditionelles Grußmantra, das der vereinten göttlichen Gestalt von Göttin Uma und Gott Maheshwara gewidmet ist.",
+        "es": "Un mantra tradicional de salutación dedicado a la forma divina unida de la Diosa Uma y el Señor Maheshwara.",
+        "pt": "Um mantra tradicional de saudação dedicado à forma divina unida da Deusa Uma e do Senhor Maheshwara.",
+        "id": "Mantra penghormatan tradisional yang dipersembahkan kepada wujud ilahi yang menyatu dari Dewi Uma dan Dewa Maheshwara.",
+        "th": "มนตรานอบน้อมแบบดั้งเดิมซึ่งอุทิศแด่พระรูปอันเป็นหนึ่งเดียวของพระแม่อุมาและพระมเหศวร"
       },
       "meaning": {
         "hi": "मैं देवी उमा और भगवान महेश्वर को प्रणाम करता हूँ।",
-        "en": "I bow to Goddess Uma and Lord Maheshwara."
+        "en": "I bow to Goddess Uma and Lord Maheshwara.",
+        "sa": "देवीं उमां भगवन्तं महेश्वरं च प्रणमामि।",
+        "pa": "ਮੈਂ ਦੇਵੀ ਉਮਾ ਅਤੇ ਭਗਵਾਨ ਮਹੇਸ਼ਵਰ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું દેવી ઉમા અને ભગવાન મહેશ્વરને પ્રણામ કરું છું.",
+        "mr": "मी देवी उमा आणि भगवान महेश्वर यांना प्रणाम करतो.",
+        "bn": "আমি দেবী উমা ও ভগবান মহেশ্বরকে প্রণাম করি।",
+        "as": "মই দেৱী উমা আৰু ভগৱান মহেশ্বৰক প্ৰণাম জনাওঁ।",
+        "ta": "அன்னை உமாவையும் பகவான் மஹேஸ்வரனையும் வணங்குகிறேன்.",
+        "te": "ఉమా దేవికి మరియు భగవాన్ మహేశ్వరునికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ದೇವಿ ಉಮಾ ಮತ್ತು ಭಗವಾನ್ ಮಹೇಶ್ವರನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഉമാദേവിയെയും ഭഗവാൻ മഹേശ്വരനെയും നമിക്കുന്നു.",
+        "or": "ମୁଁ ଦେବୀ ଉମା ଏବଂ ଭଗବାନ ମହେଶ୍ୱରଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म देवी उमा र भगवान् महेश्वरलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant la Déesse Uma et le Seigneur Maheshwara.",
+        "de": "Ich verneige mich vor Göttin Uma und Gott Maheshwara.",
+        "es": "Me inclino ante la Diosa Uma y el Señor Maheshwara.",
+        "pt": "Eu me inclino diante da Deusa Uma e do Senhor Maheshwara.",
+        "id": "Aku bersujud kepada Dewi Uma dan Dewa Maheshwara.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระแม่อุมาและพระมเหศวร"
       },
       "keywords": {
         "hi": [
@@ -64,6 +154,126 @@
           "parbati",
           "om namah shivay",
           "har har mahadev"
+        ],
+        "sa": [
+          "उमामहेश्वरमन्त्रः",
+          "ॐ उमामहेश्वराभ्यां नमः",
+          "शिवपार्वती",
+          "उमामहेश्वरः",
+          "गौरीशङ्करः"
+        ],
+        "pa": [
+          "ਉਮਾ ਮਹੇਸ਼ਵਰ ਮੰਤਰ",
+          "ਓਮ ਉਮਾਮਹੇਸ਼ਵਰਾਭਿਆਮ ਨਮਹ",
+          "ਸ਼ਿਵ ਪਾਰਵਤੀ",
+          "ਉਮਾ ਮਹੇਸ਼ਵਰ",
+          "ਗੌਰੀ ਸ਼ੰਕਰ"
+        ],
+        "gu": [
+          "ઉમા મહેશ્વર મંત્ર",
+          "ૐ ઉમામહેશ્વરાભ્યાં નમઃ",
+          "શિવ પાર્વતી",
+          "ઉમા મહેશ્વર",
+          "ગૌરી શંકર"
+        ],
+        "mr": [
+          "उमा महेश्वर मंत्र",
+          "ॐ उमामहेश्वराभ्यां नमः",
+          "शिव पार्वती",
+          "उमा महेश्वर",
+          "गौरी शंकर"
+        ],
+        "bn": [
+          "উমা মহেশ্বর মন্ত্র",
+          "ওঁ উমামহেশ্বরাভ্যাং নমঃ",
+          "শিব পার্বতী",
+          "উমা মহেশ্বর",
+          "গৌরী শঙ্কর"
+        ],
+        "as": [
+          "উমা মহেশ্বৰ মন্ত্ৰ",
+          "ওঁ উমামহেশ্বৰাভ্যাং নমঃ",
+          "শিৱ পাৰ্বতী",
+          "উমা মহেশ্বৰ",
+          "গৌৰী শংকৰ"
+        ],
+        "ta": [
+          "உமா மஹேஸ்வர மந்திரம்",
+          "சிவன் பார்வதி",
+          "உமா மஹேஸ்வரர்",
+          "கௌரி சங்கரர்"
+        ],
+        "te": [
+          "ఉమా మహేశ్వర మంత్రం",
+          "శివ పార్వతి",
+          "ఉమా మహేశ్వర",
+          "గౌరీ శంకర"
+        ],
+        "kn": [
+          "ಉಮಾ ಮಹೇಶ್ವರ ಮಂತ್ರ",
+          "ಶಿವ ಪಾರ್ವತಿ",
+          "ಉಮಾ ಮಹೇಶ್ವರ",
+          "ಗೌರಿ ಶಂಕರ"
+        ],
+        "ml": [
+          "ഉമാ മഹേശ്വര മന്ത്രം",
+          "ശിവ പാർവ്വതി",
+          "ഉമാ മഹേശ്വരൻ",
+          "ഗൗരി ശങ്കരൻ"
+        ],
+        "or": [
+          "ଉମା ମହେଶ୍ୱର ମନ୍ତ୍ର",
+          "ଶିବ ପାର୍ବତୀ",
+          "ଉମା ମହେଶ୍ୱର",
+          "ଗୌରୀ ଶଙ୍କର"
+        ],
+        "ne": [
+          "उमा महेश्वर मन्त्र",
+          "ॐ उमामहेश्वराभ्यां नमः",
+          "शिव पार्वती",
+          "उमा महेश्वर",
+          "गौरी शङ्कर"
+        ],
+        "fr": [
+          "uma maheshwara mantra",
+          "om uma maheshwarabhyam namah",
+          "shiva parvati",
+          "uma maheshwara",
+          "gauri shankar"
+        ],
+        "de": [
+          "uma maheshwara mantra",
+          "om uma maheshwarabhyam namah",
+          "shiva parvati",
+          "uma maheshwara",
+          "gauri shankar"
+        ],
+        "es": [
+          "uma maheshwara mantra",
+          "om uma maheshwarabhyam namah",
+          "shiva parvati",
+          "uma maheshwara",
+          "gauri shankar"
+        ],
+        "pt": [
+          "uma maheshwara mantra",
+          "om uma maheshwarabhyam namah",
+          "shiva parvati",
+          "uma maheshwara",
+          "gauri shankar"
+        ],
+        "id": [
+          "uma maheshwara mantra",
+          "om uma maheshwarabhyam namah",
+          "siwa parvati",
+          "uma maheshwara",
+          "gauri shankar"
+        ],
+        "th": [
+          "อุมา มเหศวร มันตรา",
+          "โอม อุมามเหศวราภยาม นะมะห์",
+          "พระศิวะ พระแม่ปารวตี",
+          "เคารี ศังกร"
         ]
       },
       "audio": "uma_maheshwara_mantra.mp3"

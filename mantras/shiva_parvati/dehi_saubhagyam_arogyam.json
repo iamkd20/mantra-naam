@@ -4,26 +4,116 @@
   "category": "shiva_parvati",
   "title": {
     "hi": "सौभाग्य प्राप्ति मंत्र (देहि सौभाग्यं)",
-    "en": "Saubhagya Prapti Mantra"
+    "en": "Saubhagya Prapti Mantra",
+    "sa": "सौभाग्यप्राप्तिमन्त्रः (देहि सौभाग्यम्)",
+    "pa": "ਸੌਭਾਗਿਆ ਪ੍ਰਾਪਤੀ ਮੰਤਰ (ਦੇਹਿ ਸੌਭਾਗਿਅਮ)",
+    "gu": "સૌભાગ્ય પ્રાપ્તિ મંત્ર (દેહિ સૌભાગ્યમ્)",
+    "mr": "सौभाग्य प्राप्ती मंत्र (देहि सौभाग्यम्)",
+    "bn": "সৌভাগ্য প্রাপ্তি মন্ত্র (দেহি সৌভাগ্যম্)",
+    "as": "সৌভাগ্য প্ৰাপ্তি মন্ত্ৰ (দেহি সৌভাগ্যম্)",
+    "ta": "சௌபாக்ய பிராப்தி மந்திரம் (தேஹி சௌபாக்யம்)",
+    "te": "సౌభాగ్య ప్రాప్తి మంత్రం (దేహి సౌభాగ్యం)",
+    "kn": "ಸೌಭಾಗ್ಯ ಪ್ರಾಪ್ತಿ ಮಂತ್ರ (ದೇಹಿ ಸೌಭಾಗ್ಯಂ)",
+    "ml": "സൗഭാഗ്യ പ്രാപ്തി മന്ത്രം (ദേഹി സൗഭാഗ്യം)",
+    "or": "ସୌଭାଗ୍ୟ ପ୍ରାପ୍ତି ମନ୍ତ୍ର (ଦେହି ସୌଭାଗ୍ୟମ୍)",
+    "ne": "सौभाग्य प्राप्ति मन्त्र (देहि सौभाग्यम्)",
+    "fr": "Mantra Saubhagya Prapti",
+    "de": "Saubhagya Prapti Mantra",
+    "es": "Mantra Saubhagya Prapti",
+    "pt": "Mantra Saubhagya Prapti",
+    "id": "Mantra Saubhagya Prapti",
+    "th": "เสาภาคยะ ปราปติ มันตรา"
   },
   "mantras": [
     {
       "id": "dehi_saubhagyam_arogyam",
       "title": {
         "hi": "सौभाग्य प्राप्ति मंत्र (देहि सौभाग्यं)",
-        "en": "Saubhagya Prapti Mantra"
+        "en": "Saubhagya Prapti Mantra",
+        "sa": "सौभाग्यप्राप्तिमन्त्रः (देहि सौभाग्यम्)",
+        "pa": "ਸੌਭਾਗਿਆ ਪ੍ਰਾਪਤੀ ਮੰਤਰ (ਦੇਹਿ ਸੌਭਾਗਿਅਮ)",
+        "gu": "સૌભાગ્ય પ્રાપ્તિ મંત્ર (દેહિ સૌભાગ્યમ્)",
+        "mr": "सौभाग्य प्राप्ती मंत्र (देहि सौभाग्यम्)",
+        "bn": "সৌভাগ্য প্রাপ্তি মন্ত্র (দেহি সৌভাগ্যম্)",
+        "as": "সৌভাগ্য প্ৰাপ্তি মন্ত্ৰ (দেহি সৌভাগ্যম্)",
+        "ta": "சௌபாக்ய பிராப்தி மந்திரம் (தேஹி சௌபாக்யம்)",
+        "te": "సౌభాగ్య ప్రాప్తి మంత్రం (దేహి సౌభాగ్యం)",
+        "kn": "ಸೌಭಾಗ್ಯ ಪ್ರಾಪ್ತಿ ಮಂತ್ರ (ದೇಹಿ ಸೌಭಾಗ್ಯಂ)",
+        "ml": "സൗഭാഗ്യ പ്രാപ്തി മന്ത്രം (ദേഹി സൗഭാഗ്യം)",
+        "or": "ସୌଭାଗ୍ୟ ପ୍ରାପ୍ତି ମନ୍ତ୍ର (ଦେହି ସୌଭାଗ୍ୟମ୍)",
+        "ne": "सौभाग्य प्राप्ति मन्त्र (देहि सौभाग्यम्)",
+        "fr": "Mantra Saubhagya Prapti",
+        "de": "Saubhagya Prapti Mantra",
+        "es": "Mantra Saubhagya Prapti",
+        "pt": "Mantra Saubhagya Prapti",
+        "id": "Mantra Saubhagya Prapti",
+        "th": "เสาภาคยะ ปราปติ มันตรา"
       },
       "mantra": {
         "hi": "देहि सौभाग्यं आरोग्यं देहि मे परमं सुखम्, पुत्र-पौत्रादि समृद्धि देहि में परमेश्वरी॥",
-        "en": "Dehi Saubhagyam Arogyam Dehi Me Paramam Sukham, Putra-Pautradi Samriddhi Dehi Me Parameshwari."
+        "en": "Dehi Saubhagyam Arogyam Dehi Me Paramam Sukham, Putra-Pautradi Samriddhi Dehi Me Parameshwari.",
+        "sa": "देहि सौभाग्यं आरोग्यं देहि मे परमं सुखम्, पुत्र-पौत्रादि समृद्धि देहि में परमेश्वरी॥",
+        "pa": "ਦੇਹਿ ਸੌਭਾਗ੍ਯਂ ਆਰੋਗ੍ਯਂ ਦੇਹਿ ਮੇ ਪਰਮਂ ਸੁਖਮ੍, ਪੁਤ੍ਰ-ਪੌਤ੍ਰਾਦਿ ਸਮ੍ਰਿਦ੍ਧਿ ਦੇਹਿ ਮੇਂ ਪਰਮੇਸ਼੍ਵਰੀ॥",
+        "gu": "દેહિ સૌભાગ્યં આરોગ્યં દેહિ મે પરમં સુખમ્, પુત્ર-પૌત્રાદિ સમૃદ્ધિ દેહિ મેં પરમેશ્વરી॥",
+        "mr": "देहि सौभाग्यं आरोग्यं देहि मे परमं सुखम्, पुत्र-पौत्रादि समृद्धि देहि में परमेश्वरी॥",
+        "bn": "দেহি সৌভাগ্যং আরোগ্যং দেহি মে পরমং সুখম্, পুত্র-পৌত্রাদি সমৃদ্ধি দেহি মেং পরমেশ্বরী॥",
+        "as": "দেহি সৌভাগ্যং আৰোগ্যং দেহি মে পৰমং সুখম্, পুত্ৰ-পৌত্ৰাদি সমৃদ্ধি দেহি মেং পৰমেশ্ৱৰী॥",
+        "ta": "தேஹி ஸௌபாக்யம் ஆரோக்யம் தேஹி மே பரமம் ஸுகம், புத்ர-பௌத்ராதி ஸம்ரித்தி தேஹி மேம் பரமேஶ்வரீ..",
+        "te": "దేహి సౌభాగ్యం ఆరోగ్యం దేహి మే పరమం సుఖమ్, పుత్ర-పౌత్రాది సమృద్ధి దేహి మేం పరమేశ్వరీ॥",
+        "kn": "ದೇಹಿ ಸೌಭಾಗ್ಯಂ ಆರೋಗ್ಯಂ ದೇಹಿ ಮೇ ಪರಮಂ ಸುಖಮ್, ಪುತ್ರ-ಪೌತ್ರಾದಿ ಸಮೃದ್ಧಿ ದೇಹಿ ಮೇಂ ಪರಮೇಶ್ವರೀ॥",
+        "ml": "ദേഹി സൌഭാഗ്യം ആരോഗ്യം ദേഹി മേ പരമം സുഖമ്, പുത്ര-പൌത്രാദി സമൃദ്ധി ദേഹി മേം പരമേശ്വരീ॥",
+        "or": "ଦେହି ସୌଭାଗ୍ଯଂ ଆରୋଗ୍ଯଂ ଦେହି ମେ ପରମଂ ସୁଖମ୍, ପୁତ୍ର-ପୌତ୍ରାଦି ସମୃଦ୍ଧି ଦେହି ମେଂ ପରମେଶ୍ବରୀ॥",
+        "ne": "देहि सौभाग्यं आरोग्यं देहि मे परमं सुखम्, पुत्र-पौत्रादि समृद्धि देहि में परमेश्वरी॥",
+        "fr": "Dehi Saubhagyam Arogyam Dehi Me Paramam Sukham, Putra-Pautradi Samriddhi Dehi Me Parameshwari.",
+        "de": "Dehi Saubhagyam Arogyam Dehi Me Paramam Sukham, Putra-Pautradi Samriddhi Dehi Me Parameshwari.",
+        "es": "Dehi Saubhagyam Arogyam Dehi Me Paramam Sukham, Putra-Pautradi Samriddhi Dehi Me Parameshwari.",
+        "pt": "Dehi Saubhagyam Arogyam Dehi Me Paramam Sukham, Putra-Pautradi Samriddhi Dehi Me Parameshwari.",
+        "id": "Dehi Saubhagyam Arogyam Dehi Me Paramam Sukham, Putra-Pautradi Samriddhi Dehi Me Parameshwari.",
+        "th": "Dehi Saubhagyam Arogyam Dehi Me Paramam Sukham, Putra-Pautradi Samriddhi Dehi Me Parameshwari."
       },
       "description": {
         "hi": "सुख, सौभाग्य, आरोग्य और सम्पूर्ण पारिवारिक समृद्धि की प्राप्ति के लिए माता पार्वती और शिव का प्रार्थना मंत्र।",
-        "en": "A prayer mantra addressed to Mother Parvati and Shiva for the attainment of happiness, good fortune, health, and complete family prosperity."
+        "en": "A prayer mantra addressed to Mother Parvati and Shiva for the attainment of happiness, good fortune, health, and complete family prosperity.",
+        "sa": "सुखस्य सौभाग्यस्य आरोग्यस्य सम्पूर्णपारिवारिकसमृद्धेश्च प्राप्तये मातुः पार्वत्याः शिवस्य च प्रार्थनामन्त्रः।",
+        "pa": "ਸੁੱਖ, ਸੌਭਾਗਿਆ, ਆਰੋਗਿਆ ਅਤੇ ਸੰਪੂਰਨ ਪਰਿਵਾਰਕ ਖੁਸ਼ਹਾਲੀ ਦੀ ਪ੍ਰਾਪਤੀ ਲਈ ਮਾਤਾ ਪਾਰਵਤੀ ਅਤੇ ਸ਼ਿਵ ਜੀ ਦਾ ਪ੍ਰਾਰਥਨਾ ਮੰਤਰ।",
+        "gu": "સુખ, સૌભાગ્ય, આરોગ્ય અને સંપૂર્ણ પારિવારિક સમૃદ્ધિની પ્રાપ્તિ માટે માતા પાર્વતી અને શિવનો પ્રાર્થના મંત્ર.",
+        "mr": "सुख, सौभाग्य, आरोग्य आणि संपूर्ण कौटुंबिक समृद्धीच्या प्राप्तीसाठी माता पार्वती आणि शिवाचा प्रार्थना मंत्र.",
+        "bn": "সুখ, সৌভাগ্য, আরোগ্য এবং সম্পূর্ণ পারিবারিক সমৃদ্ধি লাভের জন্য মাতা পার্বতী ও শিবের প্রার্থনা মন্ত্র।",
+        "as": "সুখ, সৌভাগ্য, আৰোগ্য আৰু সম্পূৰ্ণ পাৰিবাৰিক সমৃদ্ধি লাভৰ বাবে মাতা পাৰ্বতী আৰু শিৱৰ প্ৰাৰ্থনা মন্ত্ৰ।",
+        "ta": "மகிழ்ச்சி, நல்வாழ்வு, ஆரோக்கியம் மற்றும் முழுமையான குடும்ப செழிப்பைப் பெற அன்னை பார்வதி மற்றும் சிவபெருமானிடம் வேண்டும் பிரார்த்தனை மந்திரம்.",
+        "te": "సుఖం, సౌభాగ్యం, ఆరోగ్యం మరియు సంపూర్ణ కుటుంబ శ్రేయస్సును పొందడానికి పార్వతీ మాత మరియు శివుని ప్రార్థించే మంత్రం.",
+        "kn": "ಸುಖ, ಸೌಭಾಗ್ಯ, ಆರೋಗ್ಯ ಮತ್ತು ಸಂಪೂರ್ಣ ಕುಟುಂಬ ಸಮೃದ್ಧಿಗಾಗಿ ಮಾತೆ ಪಾರ್ವತಿ ಮತ್ತು ಶಿವನನ್ನು ಪ್ರಾರ್ಥಿಸುವ ಮಂತ್ರ.",
+        "ml": "സുഖവും സൗഭാഗ്യവും ആരോഗ്യവും സമ്പൂർണ്ണ കുടുംബ ഐശ്വര്യവും ലഭിക്കുന്നതിനായി പാർവ്വതീദേവിയോടും ശിവനോടുമുള്ള പ്രാർത്ഥനാ മന്ത്രം.",
+        "or": "ସୁଖ, ସୌଭାଗ୍ୟ, ଆରୋଗ୍ୟ ଏବଂ ସମ୍ପୂର୍ଣ୍ଣ ପାରିବାରିକ ସମୃଦ୍ଧି ପ୍ରାପ୍ତି ପାଇଁ ମାତା ପାର୍ବତୀ ଏବଂ ଶିବଙ୍କ ପ୍ରାର୍ଥନା ମନ୍ତ୍ର।",
+        "ne": "सुख, सौभाग्य, आरोग्य र सम्पूर्ण पारिवारिक समृद्धिको प्राप्तिका लागि माता पार्वती र शिवको प्रार्थना मन्त्र।",
+        "fr": "Un mantra de prière adressé à la Mère Parvati et à Shiva pour obtenir le bonheur, la bonne fortune, la santé et la prospérité familiale.",
+        "de": "Ein Gebetsmantra an Mutter Parvati und Shiva zur Erlangung von Glück, Segen, Gesundheit und vollkommenem familiärem Wohlstand.",
+        "es": "Un mantra de oración dirigido a la Madre Parvati y a Shiva para alcanzar la felicidad, la buena fortuna, la salud y la prosperidad familiar.",
+        "pt": "Um mantra de oração dirigido à Mãe Parvati e a Shiva para alcançar felicidade, boa fortuna, saúde e prosperidade familiar.",
+        "id": "Mantra doa yang ditujukan kepada Ibu Parvati dan Dewa Siwa untuk memperoleh kebahagiaan, keberuntungan, kesehatan, dan kemakmuran keluarga.",
+        "th": "มนตราคำอธิษฐานแด่พระแม่ปารวตีและพระศิวะ เพื่อขอความสุข โชคลาภ สุขภาพพลานามัย และความเจริญรุ่งเรืองของครอบครัว"
       },
       "meaning": {
         "hi": "हे परमेश्वरी माता पार्वती! मुझे उत्तम सौभाग्य, आरोग्य और परम सुख प्रदान करें, तथा मुझे पुत्र-पौत्रादि से समृद्ध करें।",
-        "en": "O Supreme Goddess Parvati! Grant me good fortune, health, and supreme happiness, and bless me with the prosperity of children and grandchildren."
+        "en": "O Supreme Goddess Parvati! Grant me good fortune, health, and supreme happiness, and bless me with the prosperity of children and grandchildren.",
+        "sa": "हे परमेश्वरि मातः पार्वति! मह्यम् उत्तमं सौभाग्यम् आरोग्यं परमं सुखं च देहि, तथा मां पुत्रपौत्रादिभिः समृद्धं कुरु।",
+        "pa": "ਹੇ ਪਰਮੇਸ਼ਵਰੀ ਮਾਤਾ ਪਾਰਵਤੀ! ਮੈਨੂੰ ਉੱਤਮ ਸੌਭਾਗਿਆ, ਆਰੋਗਿਆ ਅਤੇ ਪਰਮ ਸੁੱਖ ਪ੍ਰਦਾਨ ਕਰੋ, ਅਤੇ ਮੈਨੂੰ ਪੁੱਤਰ-ਪੋਤਿਆਂ ਆਦਿ ਦੀ ਖੁਸ਼ਹਾਲੀ ਨਾਲ ਨਿਵਾਜੋ।",
+        "gu": "હે પરમેશ્વરી માતા પાર્વતી! મને ઉત્તમ સૌભાગ્ય, આરોગ્ય અને પરમ સુખ પ્રદાન કરો, તથા મને પુત્ર-પૌત્રાદિની સમૃદ્ધિથી આશીર્વાદ આપો.",
+        "mr": "हे परमेश्वरी माता पार्वती! मला उत्तम सौभाग्य, आरोग्य आणि परम सुख प्रदान कर, तसेच मला पुत्र-पौत्रादिंनी समृद्ध कर.",
+        "bn": "হে পরমেশ্বরী মাতা পার্বতী! আমাকে উত্তম সৌভাগ্য, আরোগ্য ও পরম সুখ দান করুন এবং পুত্র-পৌত্রাদির সমৃদ্ধিতে আশীর্বাদ করুন।",
+        "as": "হে পৰমেশ্বৰী মাতা পাৰ্বতী! মোক উত্তম সৌভাগ্য, আৰোগ্য আৰু পৰম সুখ প্ৰদান কৰক, আৰু মোক পুত্ৰ-পৌত্ৰাদিৰ সমৃদ্ধিৰে আশীৰ্বাদ কৰক।",
+        "ta": "ஓ பரமேஸ்வரி அன்னை பார்வதியே! எனக்கு நல்வாய்ப்பு, ஆரோக்கியம் மற்றும் பேரின்பத்தை அருளுங்கள்; மக்கள் மற்றும் பேரக்குழந்தைகளின் செழிப்பால் ஆசீர்வதியுங்கள்.",
+        "te": "ఓ పరమేశ్వరీ పార్వతీ మాతా! నాకు ఉత్తమ సౌభాగ్యాన్ని, ఆరోగ్యాన్ని మరియు పరమ సుఖాన్ని ప్రసాదించు, అలాగే సంతాన-పౌత్రాది శ్రేయస్సుతో అనుగ్రహించు.",
+        "kn": "ಓ ಪರಮೇಶ್ವರಿ ಮಾತೆ ಪಾರ್ವತಿ! ನನಗೆ ಉತ್ತಮ ಸೌಭಾಗ್ಯ, ಆರೋಗ್ಯ ಮತ್ತು ಪರಮ ಸುಖವನ್ನು ಕರುಣಿಸು ಹಾಗೂ ಪುತ್ರ-ಪೌತ್ರಾದಿಗಳ ಸಮೃದ್ಧಿಯನ್ನು ಅನುಗ್ರಹಿಸು.",
+        "ml": "ഹേ പരമേശ്വരി പാർവ്വതീ മാതാവേ! എനിക്ക് ഉത്തമമായ സൗഭാഗ്യവും ആരോഗ്യവും പരമമായ സുഖവും നൽകേണമേ, പുത്രപൗത്രാദികളുടെ ഐശ്വര്യത്താൽ അനുഗ്രഹിക്കേണമേ.",
+        "or": "ହେ ପରମେଶ୍ୱରୀ ମାତା ପାର୍ବତୀ! ମୋତେ ଉତ୍ତମ ସୌଭାଗ୍ୟ, ଆରୋଗ୍ୟ ଏବଂ ପରମ ସୁଖ ପ୍ରଦାନ କରନ୍ତୁ, ଏବଂ ପୁତ୍ର-ପୌତ୍ରାଦିଙ୍କ ସମୃଦ୍ଧିରେ ଆଶୀର୍ବାଦ କରନ୍ତୁ।",
+        "ne": "हे परमेश्वरी माता पार्वती! मलाई उत्तम सौभाग्य, आरोग्य र परम सुख प्रदान गर्नुहोस्, तथा मलाई पुत्र-पौत्रादिले समृद्ध बनाउनुहोस्।",
+        "fr": "Ô Déesse Suprême Parvati ! Accorde-moi la bonne fortune, la santé et le bonheur suprême, et bénis-moi par la prospérité d'une belle descendance.",
+        "de": "O Höchste Göttin Parvati! Gewähre mir Glück, Gesundheit und höchstes Wohlergehen und segne mich mit dem Wohlstand von Kindern und Enkelkindern.",
+        "es": "¡Oh Suprema Diosa Parvati! Concédeme buena fortuna, salud y suprema felicidad, y bendíceme con la prosperidad de hijos y nietos.",
+        "pt": "Ó Suprema Deusa Parvati! Concede-me boa fortuna, saúde e suprema felicidade, e abençoa-me com a prosperidade de filhos e netos.",
+        "id": "Wahai Dewi Parvati Yang Maha Agung! Anugerahkanlah kepadaku keberuntungan, kesehatan, dan kebahagiaan tertinggi, serta berkahilah aku dengan keturunan yang sejahtera.",
+        "th": "ข้าแต่พระแม่ปารวตีผู้เป็นใหญ่สูงสุด ขอทรงประทานโชคลาภอันประเสริฐ สุขภาพแข็งแรง และความสุขสูงสุด พร้อมทั้งความเจริญรุ่งเรืองแห่งบุตรหลานแก่ข้าพเจ้า"
       },
       "keywords": {
         "hi": [
@@ -55,6 +145,132 @@
           "raam",
           "om namah shivay",
           "har har mahadev"
+        ],
+        "sa": [
+          "सौभाग्यप्राप्तिमन्त्रः",
+          "आरोग्यमन्त्रः",
+          "परमसुखम्",
+          "पार्वती",
+          "शिवः"
+        ],
+        "pa": [
+          "ਸੌਭਾਗਿਆ ਪ੍ਰਾਪਤੀ ਮੰਤਰ",
+          "ਆਰੋਗਿਆ ਮੰਤਰ",
+          "ਪਰਮ ਸੁੱਖ",
+          "ਪਾਰਵਤੀ",
+          "ਸ਼ਿਵ"
+        ],
+        "gu": [
+          "સૌભાગ્ય પ્રાપ્તિ મંત્ર",
+          "આરોગ્ય મંત્ર",
+          "પરમ સુખ",
+          "પાર્વતી",
+          "શિવ"
+        ],
+        "mr": [
+          "सौभाग्य प्राप्ती मंत्र",
+          "आरोग्य मंत्र",
+          "परम सुख",
+          "पार्वती",
+          "शिव"
+        ],
+        "bn": [
+          "সৌভাগ্য প্রাপ্তি মন্ত্র",
+          "আরোগ্য মন্ত্র",
+          "পরম সুখ",
+          "পার্বতী",
+          "শিব"
+        ],
+        "as": [
+          "সৌভাগ্য প্ৰাপ্তি মন্ত্ৰ",
+          "আৰোগ্য মন্ত্ৰ",
+          "পৰম সুখ",
+          "পাৰ্বতী",
+          "শিৱ"
+        ],
+        "ta": [
+          "சௌபாக்ய மந்திரம்",
+          "ஆரோக்கிய மந்திரம்",
+          "பேரின்பம்",
+          "பார்வதி",
+          "சிவன்"
+        ],
+        "te": [
+          "సౌభాగ్య ప్రాప్తి మంత్రం",
+          "ఆరోగ్య మంత్రం",
+          "పరమ సుఖం",
+          "పార్వతి",
+          "శివుడు"
+        ],
+        "kn": [
+          "ಸೌಭಾಗ್ಯ ಪ್ರಾಪ್ತಿ ಮಂತ್ರ",
+          "ಆರೋಗ್ಯ ಮಂತ್ರ",
+          "ಪರಮ ಸುಖ",
+          "ಪಾರ್ವತಿ",
+          "ಶಿವ"
+        ],
+        "ml": [
+          "സൗഭാഗ്യ പ്രാപ്തി മന്ത്രം",
+          "ആരോഗ്യ മന്ത്രം",
+          "പരമ സുഖം",
+          "പാർവ്വതി",
+          "ശിവൻ"
+        ],
+        "or": [
+          "ସୌଭାଗ୍ୟ ପ୍ରାପ୍ତି ମନ୍ତ୍ର",
+          "ଆରୋଗ୍ୟ ମନ୍ତ୍ର",
+          "ପରମ ସୁଖ",
+          "ପାର୍ବତୀ",
+          "ଶିବ"
+        ],
+        "ne": [
+          "सौभाग्य प्राप्ति मन्त्र",
+          "आरोग्य मन्त्र",
+          "परम सुख",
+          "पार्वती",
+          "शिव"
+        ],
+        "fr": [
+          "saubhagya prapti mantra",
+          "mantra santé",
+          "prospérité",
+          "parvati",
+          "shiva"
+        ],
+        "de": [
+          "saubhagya prapti mantra",
+          "gesundheitsmantra",
+          "wohlstand",
+          "parvati",
+          "shiva"
+        ],
+        "es": [
+          "saubhagya prapti mantra",
+          "mantra de salud",
+          "prosperidad",
+          "parvati",
+          "shiva"
+        ],
+        "pt": [
+          "saubhagya prapti mantra",
+          "mantra de saúde",
+          "prosperidade",
+          "parvati",
+          "shiva"
+        ],
+        "id": [
+          "mantra saubhagya prapti",
+          "mantra kesehatan",
+          "kemakmuran",
+          "parvati",
+          "siwa"
+        ],
+        "th": [
+          "เสาภาคยะ ปราปติ",
+          "มนตราสุขภาพ",
+          "ความสุข",
+          "พระแม่ปารวตี",
+          "พระศิวะ"
         ]
       },
       "audio": "dehi_saubhagyam_arogyam.mp3"

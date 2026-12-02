@@ -4,26 +4,116 @@
   "category": "durga",
   "title": {
     "hi": "सिद्धिदात्री मंत्र",
-    "en": "Siddhidatri Mantra"
+    "en": "Siddhidatri Mantra",
+    "sa": "सिद्धिदात्रीमन्त्रः",
+    "pa": "ਸਿੱਧੀਦਾਤਰੀ ਮੰਤਰ",
+    "gu": "સિદ્ધિદાત્રી મંત્ર",
+    "mr": "सिद्धिदात्री मंत्र",
+    "bn": "সিদ্ধিদাত্রী মন্ত্র",
+    "as": "সিদ্ধিদাত্ৰী মন্ত্ৰ",
+    "ta": "சித்திதாத்ரி மந்திரம்",
+    "te": "సిద్ధిదాత్రీ మంత్రం",
+    "kn": "ಸಿದ್ಧಿದಾತ್ರಿ ಮಂತ್ರ",
+    "ml": "സിദ്ധിദാത്രി മന്ത്രം",
+    "or": "ସିଦ୍ଧିଦାତ୍ରୀ ମନ୍ତ୍ର",
+    "ne": "सिद्धिदात्री मन्त्र",
+    "fr": "Mantra de Siddhidatri",
+    "de": "Siddhidatri-Mantra",
+    "es": "Mantra de Siddhidatri",
+    "pt": "Mantra de Siddhidatri",
+    "id": "Mantra Siddhidatri",
+    "th": "มนต์พระแม่สิทธิธาตรี"
   },
   "mantras": [
     {
       "id": "siddhidatri_mantra",
       "title": {
         "hi": "सिद्धिदात्री मंत्र",
-        "en": "Siddhidatri Mantra"
+        "en": "Siddhidatri Mantra",
+        "sa": "सिद्धिदात्रीमन्त्रः",
+        "pa": "ਸਿੱਧੀਦਾਤਰੀ ਮੰਤਰ",
+        "gu": "સિદ્ધિદાત્રી મંત્ર",
+        "mr": "सिद्धिदात्री मंत्र",
+        "bn": "সিদ্ধিদাত্রী মন্ত্র",
+        "as": "সিদ্ধিদাত্ৰী মন্ত্ৰ",
+        "ta": "சித்திதாத்ரி மந்திரம்",
+        "te": "సిద్ధిదాత్రీ మంత్రం",
+        "kn": "ಸಿದ್ಧಿದಾತ್ರಿ ಮಂತ್ರ",
+        "ml": "സിദ്ധിദാത്രി മന്ത്രം",
+        "or": "ସିଦ୍ଧିଦାତ୍ରୀ ମନ୍ତ୍ର",
+        "ne": "सिद्धिदात्री मन्त्र",
+        "fr": "Mantra de Siddhidatri",
+        "de": "Siddhidatri-Mantra",
+        "es": "Mantra de Siddhidatri",
+        "pt": "Mantra de Siddhidatri",
+        "id": "Mantra Siddhidatri",
+        "th": "มนต์พระแม่สิทธิธาตรี"
       },
       "mantra": {
         "hi": "ॐ देवी सिद्धिदात्र्यै नमः॥",
-        "en": "Om Devī Siddhidātryai Namaḥ"
+        "en": "Om Devī Siddhidātryai Namaḥ",
+        "sa": "ॐ देवी सिद्धिदात्र्यै नमः॥",
+        "pa": "ॐ ਦੇਵੀ ਸਿਦ੍ਧਿਦਾਤ੍ਰ੍ਯੈ ਨਮਹ॥",
+        "gu": "ૐ દેવી સિદ્ધિદાત્ર્યૈ નમઃ॥",
+        "mr": "ॐ देवी सिद्धिदात्र्यै नमः॥",
+        "bn": "ॐ দেবী সিদ্ধিদাত্র্যৈ নমঃ॥",
+        "as": "ॐ দেৱী সিদ্ধিদাত্ৰ্যৈ নমঃ॥",
+        "ta": "ஓம் தேவீ ஸித்திதாத்ர்யை நமஃ..",
+        "te": "ఓం దేవీ సిద్ధిదాత్ర్యై నమః॥",
+        "kn": "ಓಂ ದೇವೀ ಸಿದ್ಧಿದಾತ್ರ್ಯೈ ನಮಃ॥",
+        "ml": "ഓം ദേവീ സിദ്ധിദാത്ര്യൈ നമഃ॥",
+        "or": "ଓଁ ଦେବୀ ସିଦ୍ଧିଦାତ୍ର୍ଯୈ ନମଃ॥",
+        "ne": "ॐ देवी सिद्धिदात्र्यै नमः॥",
+        "fr": "Om Devī Siddhidātryai Namaḥ",
+        "de": "Om Devī Siddhidātryai Namaḥ",
+        "es": "Om Devī Siddhidātryai Namaḥ",
+        "pt": "Om Devī Siddhidātryai Namaḥ",
+        "id": "Om Devī Siddhidātryai Namaḥ",
+        "th": "Om Devī Siddhidātryai Namaḥ"
       },
       "description": {
         "hi": "माँ सिद्धिदात्री नवदुर्गा का नवम एवं अंतिम स्वरूप हैं। वे सिद्धि, ज्ञान, पूर्णता एवं दिव्य कृपा की अधिष्ठात्री हैं।",
-        "en": "Goddess Siddhidatri is the ninth and final form of Navadurga, bestowing spiritual attainments, wisdom, perfection, and divine grace."
+        "en": "Goddess Siddhidatri is the ninth and final form of Navadurga, bestowing spiritual attainments, wisdom, perfection, and divine grace.",
+        "sa": "माता सिद्धिदात्री नवदुर्गायाः नवमम् अन्तिमं च स्वरूपम् अस्ति। सा सिद्धि-ज्ञान-पूर्णता-दिव्यकृपाणाम् अधिष्ठात्री।",
+        "pa": "ਮਾਂ ਸਿੱਧੀਦਾਤਰੀ ਨਵਦੁਰਗਾ ਦਾ ਨੌਵਾਂ ਅਤੇ ਅੰਤਿਮ ਸਰੂਪ ਹਨ। ਉਹ ਸਿੱਧੀ, ਗਿਆਨ, ਸੰਪੂਰਨਤਾ ਅਤੇ ਦਿਵਯ ਕਿਰਪਾ ਦੀ ਅਧਿਸ਼ਠਾਤਰੀ ਹਨ।",
+        "gu": "માતા સિદ્ધિદાત્રી નવદુર્ગાનું નવમું અને અંતિમ સ્વરૂપ છે. તેઓ સિદ્ધિ, જ્ઞાન, પૂર્ણતા અને દિવ્ય કૃપાનાં અધિષ્ઠાત્રી છે.",
+        "mr": "माँ सिद्धिदात्री नवदुर्गाचे नववे आणि अंतिम रूप आहे. त्या सिद्धी, ज्ञान, पूर्णता आणि दिव्य कृपेच्या अधिष्ठात्री आहेत.",
+        "bn": "মা সিদ্ধিদাত্রী নবদুর্গার নবম ও অন্তিম স্বরূপ। তিনি সিদ্ধি, জ্ঞান, পূর্ণতা ও দিব্য কৃপার অধিষ্ঠাত্রী।",
+        "as": "মা সিদ্ধিদাত্ৰী নৱদুৰ্গাৰ নৱম আৰু অন্তিম স্বৰূপ। তেওঁ সিদ্ধি, জ্ঞান, পূৰ্ণতা আৰু দিব্য কৃপাৰ অধিষ্ঠাত্ৰী।",
+        "ta": "அன்னை சித்திதாத்ரி நவதுர்கையின் ஒன்பதாவது மற்றும் இறுதி வடிவம் ஆவார். அவர் சித்திகள், ஞானம், முழுமை மற்றும் தெய்வீக அருளை வழங்குகிறார்.",
+        "te": "సిద్ధిదాత్రీ మాత నవదుర్గలలో తొమ్మిదవ మరియు చివరి స్వరూపం. ఆమె సిద్ధులు, జ్ఞానం, పరిపూర్ణత మరియు దివ్య కృపను ప్రసాదించే తల్లి.",
+        "kn": "ಮಾತೆ ಸಿದ್ಧಿದಾತ್ರಿ ನವದುರ್ಗೆಯ ಒಂಬತ್ತನೆಯ ಮತ್ತು ಅಂತಿಮ ಸ್ವರೂಪ. ಆಕೆ ಸಿದ್ಧಿ, ಜ್ಞಾನ, ಪೂರ್ಣತೆ ಮತ್ತು ದಿವ್ಯ ಕೃಪೆಯನ್ನು ಅನುಗ್ರಹಿಸುತ್ತಾಳೆ.",
+        "ml": "മാതാ സിദ്ധിദാത്രി നവദുർഗ്ഗയുടെ ഒമ്പതാമത്തെയും അവസാനത്തെയും സ്വരൂപമാണ്. സിദ്ധികൾ, ജ്ഞാനം, പൂർണ്ണത, ദിവ്യാനുഗ്രഹം എന്നിവ അവിടുന്ന് പ്രദാനം ചെയ്യുന്നു.",
+        "or": "ମାଆ ସିଦ୍ଧିଦାତ୍ରୀ ନବଦୁର୍ଗାଙ୍କର ନବମ ଏବଂ ଅନ୍ତିମ ସ୍ୱରୂପ। ସେ ସିଦ୍ଧି, ଜ୍ଞାନ, ପୂର୍ଣ୍ଣତା ଏବଂ ଦିବ୍ୟ କୃପାର ଅଧିଷ୍ଠାତ୍ରୀ।",
+        "ne": "माँ सिद्धिदात्री नवदुर्गाको नवम एवं अन्तिम स्वरूप हुन्। उनी सिद्धि, ज्ञान, पूर्णता र दिव्य कृपाकी अधिष्ठात्री हुन्।",
+        "fr": "La Déesse Siddhidatri est la neuvième et dernière forme de Navadurga, accordant accomplissements spirituels, sagesse, perfection et grâce divine.",
+        "de": "Göttin Siddhidatri ist die neunte und letzte Form der Navadurga und verleiht spirituelle Vollendung, Weisheit, Vollkommenheit und göttliche Gnade.",
+        "es": "La Diosa Siddhidatri es la novena y última forma de Navadurga, otorgando logros espirituales, sabiduría, perfección y gracia divina.",
+        "pt": "A Deusa Siddhidatri é a nona e última forma de Navadurga, concedendo realizações espirituais, sabedoria, perfeição e graça divina.",
+        "id": "Dewi Siddhidatri adalah wujud kesembilan sekaligus terakhir dari Navadurga, yang menganugerahkan pencapaian spiritual, kebijaksanaan, kesempurnaan, dan rahmat ilahi.",
+        "th": "พระแม่สิทธิธาตรีทรงเป็นปางที่เก้าและปางสุดท้ายของนวทุรคา ผู้ประทานความสำเร็จทางจิตวิญญาณ ปัญญา ความสมบูรณ์พูนผล และพระเมตตาอันศักดิ์สิทธิ์"
       },
       "meaning": {
         "hi": "मैं माँ सिद्धिदात्री को प्रणाम करता हूँ जो समस्त सिद्धियाँ एवं दिव्य कृपा प्रदान करती हैं।",
-        "en": "I bow to Goddess Siddhidatri, who grants all spiritual attainments and divine blessings."
+        "en": "I bow to Goddess Siddhidatri, who grants all spiritual attainments and divine blessings.",
+        "sa": "अहं मातरं सिद्धिदात्रीं प्रणमामि या सर्वाः सिद्धीः दिव्यकृपां च ददाति।",
+        "pa": "ਮੈਂ ਮਾਂ ਸਿੱਧੀਦਾਤਰੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ ਜੋ ਸਾਰੀਆਂ ਸਿੱਧੀਆਂ ਅਤੇ ਦਿਵਯ ਕਿਰਪਾ ਪ੍ਰਦਾਨ ਕਰਦੇ ਹਨ।",
+        "gu": "હું માતા સિદ્ધિદાત્રીને પ્રણામ કરું છું જે સર્વ સિદ્ધિઓ અને દિવ્ય કૃપા પ્રદાન કરે છે.",
+        "mr": "मी माँ सिद्धिदात्रीला वंदन करतो जी सर्व सिद्धी आणि दिव्य कृपा प्रदान करते.",
+        "bn": "আমি মা সিদ্ধিদাত্রীকে প্রণাম করি যিনি সমস্ত সিদ্ধি ও দিব্য কৃপা প্রদান করেন।",
+        "as": "মই মা সিদ্ধিদাত্ৰীক প্ৰণাম জনাইছোঁ যিয়ে সকলো সিদ্ধি আৰু দিব্য কৃপা প্ৰদান কৰে।",
+        "ta": "எல்லா சித்திகளையும் தெய்வீக அருளையும் வழங்கும் அன்னை சித்திதாத்ரியை நான் வணங்குகிறேன்.",
+        "te": "సకల సిద్ధులను మరియు దివ్య ఆశీస్సులను ప్రసాదించే సిద్ధిదాత్రీ మాతకు నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಸಕಲ ಸಿದ್ಧಿಗಳನ್ನು ಮತ್ತು ದಿವ್ಯ ಅನುಗ್ರಹವನ್ನು ಕರುಣಿಸುವ ಮಾತೆ ಸಿದ್ಧಿದಾತ್ರಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "എല്ലാ സിദ്ധികളും ദിവ്യാനുഗ്രഹവും നൽകുന്ന മാതാ സിദ്ധിദാത്രിയെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ମାଆ ସିଦ୍ଧିଦାତ୍ରୀଙ୍କୁ ପ୍ରଣାମ କରୁଛି ଯିଏ ସମସ୍ତ ସିଦ୍ଧି ଏବଂ ଦିବ୍ୟ କୃପା ପ୍ରଦାନ କରନ୍ତି।",
+        "ne": "म माँ सिद्धिदात्रीलाई प्रणाम गर्दछु जसले समस्त सिद्धि र दिव्य कृपा प्रदान गर्छिन्।",
+        "fr": "Je m’incline devant la Déesse Siddhidatri, qui accorde tous les accomplissements spirituels et les bénédictions divines.",
+        "de": "Ich verneige mich vor Göttin Siddhidatri, die alle spirituellen Gaben und göttlichen Segen gewährt.",
+        "es": "Me inclino ante la Diosa Siddhidatri, quien concede todos los logros espirituales y bendiciones divinas.",
+        "pt": "Eu me inclino diante da Deusa Siddhidatri, que concede todas as realizações espirituais e bênçãos divinas.",
+        "id": "Aku bersujud kepada Dewi Siddhidatri, yang menganugerahkan segala pencapaian spiritual dan berkah ilahi.",
+        "th": "ข้าพเจ้าขอน้อมสักการะพระแม่สิทธิธาตรี ผู้ประทานความสำเร็จทางจิตวิญญาณและพระพรอันศักดิ์สิทธิ์ทั้งปวง"
       },
       "keywords": {
         "hi": [
@@ -45,6 +135,132 @@
           "ya devi sarva bhuteshu",
           "sarva mangal mangalye",
           "om aing hring kling"
+        ],
+        "sa": [
+          "सिद्धिदात्री",
+          "नवमनवरात्रः",
+          "देवीसिद्धिदात्री",
+          "मन्त्रः",
+          "दुर्गा"
+        ],
+        "pa": [
+          "ਸਿੱਧੀਦਾਤਰੀ",
+          "ਨੌਵਾਂ ਨਵਰਾਤਰਾ",
+          "ਦੇਵੀ ਸਿੱਧੀਦਾਤਰੀ",
+          "ਮੰਤਰ",
+          "ਦੁਰਗਾ"
+        ],
+        "gu": [
+          "સિદ્ધિદાત્રી",
+          "નવમ નવરાત્ર",
+          "દેવી સિદ્ધિદાત્રી",
+          "મંત્ર",
+          "દુર્ગા"
+        ],
+        "mr": [
+          "सिद्धिदात्री",
+          "नवम नवरात्र",
+          "देवी सिद्धिदात्री",
+          "मंत्र",
+          "दुर्गा"
+        ],
+        "bn": [
+          "সিদ্ধিদাত্রী",
+          "নবম নবরাত্র",
+          "দেবী সিদ্ধিদাত্রী",
+          "মন্ত্র",
+          "দুর্গা"
+        ],
+        "as": [
+          "সিদ্ধিদাত্ৰী",
+          "নৱম নৱৰাত্ৰ",
+          "দেৱী সিদ্ধিদাত্ৰী",
+          "মন্ত্ৰ",
+          "দুৰ্গা"
+        ],
+        "ta": [
+          "சித்திதாத்ரி",
+          "ஒன்பதாம் நவராத்திரி",
+          "தேவி சித்திதாத்ரி",
+          "மந்திரம்",
+          "துர்கா"
+        ],
+        "te": [
+          "సిద్ధిదాత్రి",
+          "తొమ్మిదవ నవదుర్గ",
+          "దేవి సిద్ధిదాత్రి",
+          "మంత్రం",
+          "దుర్గా"
+        ],
+        "kn": [
+          "ಸಿದ್ಧಿದಾತ್ರಿ",
+          "ಒಂಬತ್ತನೇ ನವರಾತ್ರಿ",
+          "ದೇವಿ ಸಿದ್ಧಿದಾತ್ರಿ",
+          "ಮಂತ್ರ",
+          "ದುರ್ಗಾ"
+        ],
+        "ml": [
+          "സിദ്ധിദാത്രി",
+          "ഒമ്പതാം നവദുർഗ്ഗ",
+          "ദേവി സിദ്ധിദാത്രി",
+          "മന്ത്രം",
+          "ദുർഗ്ഗ"
+        ],
+        "or": [
+          "ସିଦ୍ଧିଦାତ୍ରୀ",
+          "ନବମ ନବରାତ୍ର",
+          "ଦେବୀ ସିଦ୍ଧିଦାତ୍ରୀ",
+          "ମନ୍ତ୍ର",
+          "ଦୁର୍ଗା"
+        ],
+        "ne": [
+          "सिद्धिदात्री",
+          "नवम नवरात्र",
+          "देवी सिद्धिदात्री",
+          "मन्त्र",
+          "दुर्गा"
+        ],
+        "fr": [
+          "siddhidatri",
+          "neuvième navadurga",
+          "déesse siddhidatri",
+          "durga",
+          "mantra"
+        ],
+        "de": [
+          "siddhidatri",
+          "neunte navadurga",
+          "göttin siddhidatri",
+          "durga",
+          "mantra"
+        ],
+        "es": [
+          "siddhidatri",
+          "novena navadurga",
+          "diosa siddhidatri",
+          "durga",
+          "mantra"
+        ],
+        "pt": [
+          "siddhidatri",
+          "nona navadurga",
+          "deusa siddhidatri",
+          "durga",
+          "mantra"
+        ],
+        "id": [
+          "siddhidatri",
+          "navadurga kesembilan",
+          "dewi siddhidatri",
+          "durga",
+          "mantra"
+        ],
+        "th": [
+          "สิทธิธาตรี",
+          "นวทุรคา",
+          "นวราตรี",
+          "พระแม่ทุรคา",
+          "มนต์"
         ]
       },
       "audio": "",

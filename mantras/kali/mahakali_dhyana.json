@@ -4,26 +4,116 @@
   "category": "kali",
   "title": {
     "hi": "महाकाली ध्यान",
-    "en": "Mahakali Dhyana"
+    "en": "Mahakali Dhyana",
+    "sa": "महाकाली ध्यानम्",
+    "pa": "ਮਹਾਕਾਲੀ ਧਿਆਨ",
+    "gu": "મહાકાલી ધ્યાન",
+    "mr": "महाकाली ध्यान",
+    "bn": "মহাকালী ধ্যান",
+    "as": "মহাকালী ধ্যান",
+    "ta": "மகாகாளி தியானம்",
+    "te": "మహాకాళీ ధ్యానం",
+    "kn": "ಮಹಾಕಾಳೀ ಧ್ಯಾನ",
+    "ml": "മഹാകാളീ ധ്യാനം",
+    "or": "ମହାକାଳୀ ଧ୍ୟାନ",
+    "ne": "महाकाली ध्यान",
+    "fr": "Dhyana de Mahakali",
+    "de": "Mahakali-Dhyana",
+    "es": "Dhyana de Mahakali",
+    "pt": "Dhyana de Mahakali",
+    "id": "Dhyana Mahakali",
+    "th": "ธยานะบูชาพระมหากาลี (Mahakali Dhyana)"
   },
   "mantras": [
     {
       "id": "mahakali_dhyana",
       "title": {
         "hi": "महाकाली ध्यान",
-        "en": "Mahakali Dhyana"
+        "en": "Mahakali Dhyana",
+        "sa": "महाकाली ध्यानम्",
+        "pa": "ਮਹਾਕਾਲੀ ਧਿਆਨ",
+        "gu": "મહાકાલી ધ્યાન",
+        "mr": "महाकाली ध्यान",
+        "bn": "মহাকালী ধ্যান",
+        "as": "মহাকালী ধ্যান",
+        "ta": "மகாகாளி தியானம்",
+        "te": "మహాకాళీ ధ్యానం",
+        "kn": "ಮಹಾಕಾಳೀ ಧ್ಯಾನ",
+        "ml": "മഹാകാളീ ധ്യാനം",
+        "or": "ମହାକାଳୀ ଧ୍ୟାନ",
+        "ne": "महाकाली ध्यान",
+        "fr": "Dhyana de Mahakali",
+        "de": "Mahakali-Dhyana",
+        "es": "Dhyana de Mahakali",
+        "pt": "Dhyana de Mahakali",
+        "id": "Dhyana Mahakali",
+        "th": "ธยานะบูชาพระมหากาลี (Mahakali Dhyana)"
       },
       "mantra": {
         "hi": "ॐ करालवदनां घोरां मुक्तकेशीं चतुर्भुजाम्। कालिकां दक्षिणां दिव्यां मुण्डमालाविभूषिताम्॥",
-        "en": "Om Karālavadanāṁ Ghorāṁ Muktakeśīṁ Caturbhujām Kālikāṁ Dakṣiṇāṁ Divyāṁ Muṇḍamālāvibhūṣitām"
+        "en": "Om Karālavadanāṁ Ghorāṁ Muktakeśīṁ Caturbhujām Kālikāṁ Dakṣiṇāṁ Divyāṁ Muṇḍamālāvibhūṣitām",
+        "sa": "ॐ करालवदनां घोरां मुक्तकेशीं चतुर्भुजाम्। कालिकां दक्षिणां दिव्यां मुण्डमालाविभूषिताम्॥",
+        "pa": "ॐ ਕਰਾਲਵਦਨਾਂ ਘੋਰਾਂ ਮੁਕ੍ਤਕੇਸ਼ੀਂ ਚਤੁਰ੍ਭੁਜਾਮ੍। ਕਾਲਿਕਾਂ ਦਕ੍ਸ਼ਿਣਾਂ ਦਿਵ੍ਯਾਂ ਮੁਣ੍ਡਮਾਲਾਵਿਭੂਸ਼ਿਤਾਮ੍॥",
+        "gu": "ૐ કરાલવદનાં ઘોરાં મુક્તકેશીં ચતુર્ભુજામ્। કાલિકાં દક્ષિણાં દિવ્યાં મુણ્ડમાલાવિભૂષિતામ્॥",
+        "mr": "ॐ करालवदनां घोरां मुक्तकेशीं चतुर्भुजाम्। कालिकां दक्षिणां दिव्यां मुण्डमालाविभूषिताम्॥",
+        "bn": "ॐ করালবদনাং ঘোরাং মুক্তকেশীং চতুর্ভুজাম্। কালিকাং দক্ষিণাং দিব্যাং মুণ্ডমালাবিভূষিতাম্॥",
+        "as": "ॐ কৰালৱদনাং ঘোৰাং মুক্তকেশীং চতুৰ্ভুজাম্। কালিকাং দক্ষিণাং দিৱ্যাং মুণ্ডমালাৱিভূষিতাম্॥",
+        "ta": "ஓம் கராலவதநாம் கோராம் முக்தகேஶீம் சதுர்புஜாம். காலிகாம் தக்ஷிணாம் திவ்யாம் முண்டமாலாவிபூஷிதாம்..",
+        "te": "ఓం కరాలవదనాం ఘోరాం ముక్తకేశీం చతుర్భుజామ్। కాలికాం దక్షిణాం దివ్యాం ముణ్డమాలావిభూషితామ్॥",
+        "kn": "ಓಂ ಕರಾಲವದನಾಂ ಘೋರಾಂ ಮುಕ್ತಕೇಶೀಂ ಚತುರ್ಭುಜಾಮ್। ಕಾಲಿಕಾಂ ದಕ್ಷಿಣಾಂ ದಿವ್ಯಾಂ ಮುಣ್ಡಮಾಲಾವಿಭೂಷಿತಾಮ್॥",
+        "ml": "ഓം കരാലവദനാം ഘോരാം മുക്തകേശീം ചതുര്ഭുജാമ്। കാലികാം ദക്ഷിണാം ദിവ്യാം മുണ്ഡമാലാവിഭൂഷിതാമ്॥",
+        "or": "ଓଁ କରାଲବଦନାଂ ଘୋରାଂ ମୁକ୍ତକେଶୀଂ ଚତୁର୍ଭୁଜାମ୍। କାଲିକାଂ ଦକ୍ଷିଣାଂ ଦିବ୍ଯାଂ ମୁଣ୍ଡମାଲାବିଭୂଷିତାମ୍॥",
+        "ne": "ॐ करालवदनां घोरां मुक्तकेशीं चतुर्भुजाम्। कालिकां दक्षिणां दिव्यां मुण्डमालाविभूषिताम्॥",
+        "fr": "Om Karālavadanāṁ Ghorāṁ Muktakeśīṁ Caturbhujām Kālikāṁ Dakṣiṇāṁ Divyāṁ Muṇḍamālāvibhūṣitām",
+        "de": "Om Karālavadanāṁ Ghorāṁ Muktakeśīṁ Caturbhujām Kālikāṁ Dakṣiṇāṁ Divyāṁ Muṇḍamālāvibhūṣitām",
+        "es": "Om Karālavadanāṁ Ghorāṁ Muktakeśīṁ Caturbhujām Kālikāṁ Dakṣiṇāṁ Divyāṁ Muṇḍamālāvibhūṣitām",
+        "pt": "Om Karālavadanāṁ Ghorāṁ Muktakeśīṁ Caturbhujām Kālikāṁ Dakṣiṇāṁ Divyāṁ Muṇḍamālāvibhūṣitām",
+        "id": "Om Karālavadanāṁ Ghorāṁ Muktakeśīṁ Caturbhujām Kālikāṁ Dakṣiṇāṁ Divyāṁ Muṇḍamālāvibhūṣitām",
+        "th": "Om Karālavadanāṁ Ghorāṁ Muktakeśīṁ Caturbhujām Kālikāṁ Dakṣiṇāṁ Divyāṁ Muṇḍamālāvibhūṣitām"
       },
       "description": {
         "hi": "माता महाकाली के उग्र एवं करुणामय स्वरूप का ध्यान मंत्र।",
-        "en": "A meditation mantra describing the fierce yet compassionate form of Goddess Mahakali."
+        "en": "A meditation mantra describing the fierce yet compassionate form of Goddess Mahakali.",
+        "sa": "मातुः महाकाल्याः उग्रं करुणामयं च स्वरूपं वर्णयन् ध्यानमन्त्रः।",
+        "pa": "ਮਾਤਾ ਮਹਾਕਾਲੀ ਦੇ ਉਗਰ ਅਤੇ ਦਿਆਲੂ ਸਰੂਪ ਦਾ ਵਰਣਨ ਕਰਨ ਵਾਲਾ ਧਿਆਨ ਮੰਤਰ।",
+        "gu": "માતા મહાકાલીના ઉગ્ર અને કરુણામય સ્વરૂપનું વર્ણન કરતો ધ્યાન મંત્ર.",
+        "mr": "माता महाकालींच्या उग्र आणि करुणामय स्वरूपाचे वर्णन करणारा ध्यान मंत्र.",
+        "bn": "মা মহাকালীর উগ্র ও করুণাময় রূপের বর্ণনাকারী ধ্যান মন্ত্র।",
+        "as": "মা মহাকালীৰ উগ্ৰ আৰু কৰুণাময় স্বৰূপৰ বৰ্ণনা কৰা ধ্যান মন্ত্ৰ।",
+        "ta": "அன்னை மகாகாளியின் உக்கிரமான அதே சமயம் கருணை நிறைந்த வடிவத்தை விவரிக்கும் தியான மந்திரம்.",
+        "te": "మహాకాళీ మాత యొక్క ఉగ్రమైన మరియు కరుణామయమైన స్వరూపాన్ని వర్ణించే ధ్యాన మంత్రం.",
+        "kn": "ಮಹಾಕಾಳಿ ಮಾತೆಯ ಉಗ್ರ ಮತ್ತು ಕರುಣಾಮಯ ಸ್ವರೂಪವನ್ನು ವರ್ಣಿಸುವ ಧ್ಯಾನ ಮಂತ್ರ.",
+        "ml": "മഹാകാളി ദേവിയുടെ ഉഗ്രവും എന്നാൽ കരുണാമയവുമായ രൂപത്തെ വർണ്ണിക്കുന്ന ധ്യാന മന്ത്രം.",
+        "or": "ମାଆ ମହାକାଳୀଙ୍କ ଉଗ୍ର ଏବଂ କରୁଣାମୟ ସ୍ୱରୂପର ବର୍ଣ୍ଣନା କରୁଥିବା ଧ୍ୟାନ ମନ୍ତ୍ର।",
+        "ne": "माता महाकालीको उग्र र करुणामय स्वरूपको वर्णन गर्ने ध्यान मन्त्र।",
+        "fr": "Mantra de méditation décrivant la forme à la fois farouche et compatissante de la Déesse Mahakali.",
+        "de": "Ein Meditationsmantra, das die kraftvolle und zugleich mitfühlende Gestalt der Göttin Mahakali beschreibt.",
+        "es": "Mantra de meditación que describe la forma feroz pero compasiva de la Diosa Mahakali.",
+        "pt": "Mantra de meditação que descreve a forma feroz, porém compassiva, da Deusa Mahakali.",
+        "id": "Mantra meditasi yang menggambarkan wujud Dewi Mahakali yang perkasa namun penuh kasih sayang.",
+        "th": "มนต์ธยานะที่พรรณนาถึงพระรูปอันดุดันแต่เปี่ยมด้วยพระกรุณาแห่งพระแม่มหากาลี"
       },
       "meaning": {
         "hi": "हम मुक्तकेशी, मुण्डमालाधारिणी एवं दिव्य महाकाली का ध्यान करते हैं।",
-        "en": "We meditate upon the divine Mahakali, adorned with a garland of skulls and flowing hair."
+        "en": "We meditate upon the divine Mahakali, adorned with a garland of skulls and flowing hair.",
+        "sa": "वयं मुक्तकेशीं मुण्डमालाधारिणीं दिव्यां महाकालीं ध्यायामहे।",
+        "pa": "ਅਸੀਂ ਖੁੱਲ੍ਹੇ ਕੇਸਾਂ ਵਾਲੀ, ਮੁੰਡਮਾਲਾ ਧਾਰਨ ਕਰਨ ਵਾਲੀ ਬ੍ਰਹਮ ਮਹਾਕਾਲੀ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ।",
+        "gu": "અમે મુક્તકેશી, મુંડમાળાધારિણી અને દિવ્ય મહાકાલીનું ધ્યાન ધરીએ છીએ.",
+        "mr": "आम्ही मोकळे केस आणि मुंडमाळा धारण करणाऱ्या दिव्य महाकालींचे ध्यान करतो.",
+        "bn": "আমরা মুক্তকেশী, মুণ্ডমালাধারিণী দিব্য মহাকালীর ধ্যান করি।",
+        "as": "আমি মুক্তকেশী, মুণ্ডমালাধাৰিণী দিব্য মহাকালীৰ ধ্যান কৰোঁ।",
+        "ta": "விரிந்த கூந்தலும் கபால மாலையும் அணிந்த தெய்வீக மகாகாளியை நாம் தியானிக்கிறோம்.",
+        "te": "విరబోసిన కురులతో, ముండమాలను ధరించిన దివ్య మహాకాళిని మేము ధ్యానిస్తున్నాము.",
+        "kn": "ಬಿಚ್ಚಿದ ಕೂದಲು ಮತ್ತು ಮುಂಡಮಾಲೆಯನ್ನು ಧರಿಸಿರುವ ದಿವ್ಯ ಮಹಾಕಾಳಿಯನ್ನು ನಾವು ಧ್ಯಾನಿಸುತ್ತೇವೆ.",
+        "ml": "അഴിച്ചിട്ട മുടിയും തലയോട്ടിമാലയും അണിഞ്ഞ ദിവ്യയായ മഹാകാളിയെ ഞങ്ങൾ ധ്യാനിക്കുന്നു.",
+        "or": "ଆମେ ମୁକ୍ତକେଶୀ, ମୁଣ୍ଡମାଳାଧାରିଣୀ ଦିବ୍ୟ ମହାକାଳୀଙ୍କୁ ଧ୍ୟାନ କରୁଛୁ।",
+        "ne": "हामी मुक्तकेशी, मुण्डमालाधारिणी दिव्य महाकालीको ध्यान गर्दछौं।",
+        "fr": "Nous méditons sur la divine Mahakali, parée d'une guirlande de crânes et à la chevelure dénouée.",
+        "de": "Wir meditieren über die göttliche Mahakali, geschmückt mit einer Schädelgirlande und offenem Haar.",
+        "es": "Meditamos en la divina Mahakali, adornada con una guirnalda de cráneos y cabello suelto.",
+        "pt": "Meditamos na divina Mahakali, adornada com uma guirlanda de crânios e cabelos soltos.",
+        "id": "Kami bermeditasi kepada Mahakali yang suci, yang berhiaskan kalung tengkorak dan rambut terurai.",
+        "th": "เราทั้งหลายน้อมจิตทำสมาธิต่อพระมหากาลีผู้ทรงสังวาลประคำกะโหลกและพระเกศาสยาย"
       },
       "keywords": {
         "hi": [
@@ -45,6 +135,114 @@
           "dakshina kalli",
           "om krim kalyai",
           "om kreem kali"
+        ],
+        "sa": [
+          "महाकाली",
+          "ध्यानम्",
+          "दक्षिणाकाली",
+          "काली"
+        ],
+        "pa": [
+          "ਮਹਾਕਾਲੀ",
+          "ਧਿਆਨ",
+          "ਦਕਸ਼ਿਣਾਕਾਲੀ",
+          "ਕਾਲੀ"
+        ],
+        "gu": [
+          "મહાકાલી",
+          "ધ્યાન",
+          "દક્ષિણાકાલી",
+          "કાલી"
+        ],
+        "mr": [
+          "महाकाली",
+          "ध्यान",
+          "दक्षिणाकाली",
+          "काली"
+        ],
+        "bn": [
+          "মহাকালী",
+          "ধ্যান",
+          "দক্ষিণাকালী",
+          "কালী"
+        ],
+        "as": [
+          "মহাকালী",
+          "ধ্যান",
+          "দক্ষিণাকালী",
+          "কালী"
+        ],
+        "ta": [
+          "மகாகாளி",
+          "தியானம்",
+          "தக்ஷிணகாளி",
+          "காளி"
+        ],
+        "te": [
+          "మహాకాళి",
+          "ధ్యానం",
+          "దక్షిణకాళి",
+          "కాళి"
+        ],
+        "kn": [
+          "ಮಹಾಕಾಳಿ",
+          "ಧ್ಯಾನ",
+          "ದಕ್ಷಿಣಕಾಳಿ",
+          "ಕಾಳಿ"
+        ],
+        "ml": [
+          "മഹാകാളി",
+          "ധ്യാനം",
+          "ദക്ഷിണകാളി",
+          "കാളി"
+        ],
+        "or": [
+          "ମହାକାଳୀ",
+          "ଧ୍ୟାନ",
+          "ଦକ୍ଷିଣାକାଳୀ",
+          "କାଳୀ"
+        ],
+        "ne": [
+          "महाकाली",
+          "ध्यान",
+          "दक्षिणाकाली",
+          "काली"
+        ],
+        "fr": [
+          "mahakali",
+          "dhyana",
+          "dakshina kali",
+          "kali"
+        ],
+        "de": [
+          "mahakali",
+          "dhyana",
+          "dakshina kali",
+          "kali"
+        ],
+        "es": [
+          "mahakali",
+          "dhyana",
+          "dakshina kali",
+          "kali"
+        ],
+        "pt": [
+          "mahakali",
+          "dhyana",
+          "dakshina kali",
+          "kali"
+        ],
+        "id": [
+          "mahakali",
+          "dhyana",
+          "dakshina kali",
+          "kali"
+        ],
+        "th": [
+          "พระมหากาลี",
+          "ธยานะ",
+          "ทักษิณกาลี",
+          "กาลี"
         ]
       },
       "audio": ""

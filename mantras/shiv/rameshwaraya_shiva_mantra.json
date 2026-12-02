@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "रामेश्वर मंत्र",
-    "en": "Rameshwara Mantra"
+    "en": "Rameshwara Mantra",
+    "sa": "रामेश्वरमन्त्रः",
+    "pa": "ਰਾਮੇਸ਼ਵਰ ਮੰਤਰ",
+    "gu": "રામેશ્વર મંત્ર",
+    "mr": "रामेश्वर मंत्र",
+    "bn": "রামেশ্বর মন্ত্র",
+    "as": "ৰামেশ্বৰ মন্ত্ৰ",
+    "ta": "ராமேஸ்வரர் மந்திரம்",
+    "te": "రామేశ్వర మంత్రం",
+    "kn": "ರಾಮೇಶ್ವರ ಮಂತ್ರ",
+    "ml": "രാമേശ്വര മന്ത്രം",
+    "or": "ରାମେଶ୍ୱର ମନ୍ତ୍ର",
+    "ne": "रामेश्वर मन्त्र",
+    "fr": "Mantra de Rameshwara",
+    "de": "Rameshwara-Mantra",
+    "es": "Mantra de Rameshwara",
+    "pt": "Mantra de Rameshwara",
+    "id": "Mantra Rameshwara",
+    "th": "มนต์พระราเมศวร"
   },
   "mantras": [
     {
       "id": "rameshwaraya_shiva_mantra",
       "title": {
         "hi": "रामेश्वर मंत्र",
-        "en": "Rameshwara Mantra"
+        "en": "Rameshwara Mantra",
+        "sa": "रामेश्वरमन्त्रः",
+        "pa": "ਰਾਮੇਸ਼ਵਰ ਮੰਤਰ",
+        "gu": "રામેશ્વર મંત્ર",
+        "mr": "रामेश्वर मंत्र",
+        "bn": "রামেশ্বর মন্ত্র",
+        "as": "ৰামেশ্বৰ মন্ত্ৰ",
+        "ta": "ராமேஸ்வரர் மந்திரம்",
+        "te": "రామేశ్వర మంత్రం",
+        "kn": "ರಾಮೇಶ್ವರ ಮಂತ್ರ",
+        "ml": "രാമേശ്വര മന്ത്രം",
+        "or": "ରାମେଶ୍ୱର ମନ୍ତ୍ର",
+        "ne": "रामेश्वर मन्त्र",
+        "fr": "Mantra de Rameshwara",
+        "de": "Rameshwara-Mantra",
+        "es": "Mantra de Rameshwara",
+        "pt": "Mantra de Rameshwara",
+        "id": "Mantra Rameshwara",
+        "th": "มนต์พระราเมศวร"
       },
       "mantra": {
         "hi": "ॐ रामेश्वराय नमः ॥",
-        "en": "Om Rameshwaraya Namah."
+        "en": "Om Rameshwaraya Namah.",
+        "sa": "ॐ रामेश्वराय नमः ॥",
+        "pa": "ॐ ਰਾਮੇਸ਼੍ਵਰਾਯ ਨਮਹ ॥",
+        "gu": "ૐ રામેશ્વરાય નમઃ ॥",
+        "mr": "ॐ रामेश्वराय नमः ॥",
+        "bn": "ॐ রামেশ্বরায নমঃ ॥",
+        "as": "ॐ ৰামেশ্ৱৰায নমঃ ॥",
+        "ta": "ஓம் ராமேஶ்வராய நமஃ ..",
+        "te": "ఓం రామేశ్వరాయ నమః ॥",
+        "kn": "ಓಂ ರಾಮೇಶ್ವರಾಯ ನಮಃ ॥",
+        "ml": "ഓം രാമേശ്വരായ നമഃ ॥",
+        "or": "ଓଁ ରାମେଶ୍ବରାଯ ନମଃ ॥",
+        "ne": "ॐ रामेश्वराय नमः ॥",
+        "fr": "Om Rameshwaraya Namah.",
+        "de": "Om Rameshwaraya Namah.",
+        "es": "Om Rameshwaraya Namah.",
+        "pt": "Om Rameshwaraya Namah.",
+        "id": "Om Rameshwaraya Namah.",
+        "th": "Om Rameshwaraya Namah."
       },
       "description": {
         "hi": "ॐ रामेश्वराय नमः भगवान शिव के रामेश्वर स्वरूप को समर्पित पवित्र नाम-जप मंत्र है। रामेश्वर का संबंध रामेश्वरम् के प्रसिद्ध रामनाथस्वामी ज्योतिर्लिंग से है, जो भगवान शिव के बारह ज्योतिर्लिंगों में पूजनीय है। इस मंत्र का जप रामेश्वर शिव के स्मरण, शिव भक्ति और आध्यात्मिक साधना में किया जाता है।",
-        "en": "Om Rameshwaraya Namah is a sacred devotional name-mantra dedicated to Lord Shiva as Rameshwara. The name is associated with the renowned Ramanathaswamy Jyotirlinga at Rameshwaram, one of the twelve revered Jyotirlingas. The mantra is chanted in remembrance of Rameshwara, devotion to Shiva, and spiritual practice."
+        "en": "Om Rameshwaraya Namah is a sacred devotional name-mantra dedicated to Lord Shiva as Rameshwara. The name is associated with the renowned Ramanathaswamy Jyotirlinga at Rameshwaram, one of the twelve revered Jyotirlingas. The mantra is chanted in remembrance of Rameshwara, devotion to Shiva, and spiritual practice.",
+        "sa": "ॐ रामेश्वराय नमः इति भगवतः शिवस्य रामेश्वरस्वरूपाय समर्पितः पवित्रः नामजपमन्त्रः अस्ति। रामेश्वरस्य सम्बन्धः रामेश्वरम्-स्थेन प्रसिद्धेन रामनाथस्वामिज्योतिर्लिङ्गेन सह अस्ति यत् द्वादशज्योतिर्लिङ्गेषु पूजनीयम्। अस्य मन्त्रस्य जपः रामेश्वरशिवस्मरणे शिवभक्तौ आध्यात्मिकसाधनायां च क्रियते।",
+        "pa": "ॐ ਰਾਮੇਸ਼ਵਰਾਯ ਨਮਃ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਰਾਮੇਸ਼ਵਰ ਸਰੂਪ ਨੂੰ ਸਮਰਪਿਤ ਪਵਿੱਤਰ ਨਾਮ-ਜਾਪ ਮੰਤਰ ਹੈ। ਰਾਮੇਸ਼ਵਰ ਦਾ ਸਬੰਧ ਰਾਮੇਸ਼ਵਰਮ ਦੇ ਪ੍ਰਸਿੱਧ ਰਾਮਨਾਥਸੁਆਮੀ ਜੋਤਿਰਲਿੰਗ ਨਾਲ ਹੈ, ਜੋ ਬਾਰਾਂ ਜੋਤਿਰਲਿੰਗਾਂ ਵਿੱਚ ਪੂਜਨੀਕ ਹੈ। ਇਸ ਮੰਤਰ ਦਾ ਜਾਪ ਰਾਮੇਸ਼ਵਰ ਸ਼ਿਵ ਦੇ ਸਿਮਰਨ, ਸ਼ਿਵ ਭਗਤੀ ਅਤੇ ਅਧਿਆਤਮਿਕ ਸਾਧਨਾ ਵਿੱਚ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ૐ રામેશ્વરાય નમઃ ભગવાન શિવના રામેશ્વર સ્વરૂપને સમર્પિત પવિત્ર નામ-જાપ મંત્ર છે. રામેશ્વરનો સંબંધ રામેશ્વરમના પ્રસિદ્ધ રામનાથસ્વામી જ્યોતિર્લિંગ સાથે છે, જે બાર જ્યોતિર્લિંગોમાં પૂજનીય છે. આ મંત્રનો જાપ રામેશ્વર શિવના સ્મરણ, શિવભક્તિ અને આધ્યાત્મિક સાધનામાં કરવામાં આવે છે.",
+        "mr": "ॐ रामेश्वराय नमः हा भगवान शिवाच्या रामेश्वर स्वरूपाला समर्पित पवित्र नामजप मंत्र आहे. रामेश्वराचा संबंध रामेश्वरम येथील प्रसिद्ध रामनाथस्वामी ज्योतिर्लिंगाशी आहे, जे बारा ज्योतिर्लिंगांपैकी एक पूजनीय स्थान आहे. या मंत्राचा जप रामेश्वर शिवाचे स्मरण, शिवभक्ती आणि आध्यात्मिक साधनेत केला जातो.",
+        "bn": "ওম্ রামেশ্বরায় নমঃ ভগবান শিবের রামেশ্বর রূপে উৎসর্গীকৃত পবিত্র নাম-জপ মন্ত্র। এই নাম দ্বাদশ জ্যোতির্লিঙ্গের অন্যতম রামেশ্বরমের প্রসিদ্ধ রামনাথস্বামী জ্যোতির্লিঙ্গের সঙ্গে যুক্ত। রামেশ্বর শিবের স্মরণ, ভক্তি ও আধ্যাত্মিক সাধনায় এই মন্ত্র জপ করা হয়।",
+        "as": "ওঁ ৰামেশ্বৰায় নমঃ ভগৱান শিৱৰ ৰামেশ্বৰ স্বৰূপত উৎসৰ্গিত পৱিত্ৰ নাম-জপ মন্ত্ৰ। ৰামেশ্বৰৰ সম্বন্ধ দ্বাদশ জ্যোতিৰ্লিঙ্গৰ অন্যতম ৰামেশ্বৰমৰ প্ৰসিদ্ধ ৰামনাথস্বামী জ্যোতিৰ্লিঙ্গৰ সৈতে। ৰামেশ্বৰ শিৱৰ স্মৰণ, ভক্তি আৰু আধ্যাত্মিক সাধনাত এই মন্ত্ৰ জপ কৰা হয়।",
+        "ta": "ஓம் ராமேஸ்வராய நமஹ என்பது ராமேஸ்வர சிவபெருமானுக்கு அர்ப்பணிக்கப்பட்ட புனித நாம மந்திரமாகும். பன்னிரு ஜோதிர்லிங்கங்களில் ஒன்றான ராமேஸ்வரம் ஸ்ரீ ராமநாதசுவாமி திருத்தலத்துடன் இது தொடர்புடையது. பக்தி, வழிபாடு மற்றும் ஆன்மீக சாதனைக்காக இது ஜபிக்கப்படுகிறது.",
+        "te": "ఓం రామేశ్వరాయ నమః అనేది రామేశ్వర శివునికి అంకితమైన పవిత్ర నామ మంత్రం. ద్వాదశ జ్యోతిర్లింగాలలో ఒకటైన రామేశ్వరంలోని ప్రసిద్ధ రామనాథస్వామి జ్యోతిర్లింగంతో ఈ నామం ముడిపడి ఉంది. భక్తి మరియు ఆధ్యాత్మిక సాధనలో దీనిని జపిస్తారు.",
+        "kn": "ಓಂ ರಾಮೇಶ್ವರಾಯ ನಮಃ ಎಂಬುದು ರಾಮೇಶ್ವರ ರೂಪದ ಶಿವನಿಗೆ ಸಮರ್ಪಿತವಾದ ಪವಿತ್ರ ನಾಮಮಂತ್ರವಾಗಿದೆ. ದ್ವಾದಶ ಜ್ಯೋತಿರ್ಲಿಂಗಗಳಲ್ಲಿ ಒಂದಾದ ರಾಮೇಶ್ವರಂನ ಪ್ರಸಿದ್ಧ ರಾಮನಾಥಸ್ವಾಮಿ ಜ್ಯೋತಿರ್ಲಿಂಗಕ್ಕೆ ಈ ಹೆಸರು ಸಂಬಂಧಿಸಿದೆ. ಭಕ್ತಿ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಸಾಧನೆಗಾಗಿ ಇದನ್ನು ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ഓം രാമേശ്വരായ നമഃ എന്നത് രാമേശ്വരനായ ശിവന് സമർപ്പിച്ചിട്ടുള്ള പുണ്യ നാമമന്ത്രമാണ്. പന്ത്രണ്ട് ജ്യോതിർലിംഗങ്ങളിൽ ഒന്നായ രാമേശ്വരത്തെ പ്രസിദ്ധമായ രാമനാഥസ്വാമി ജ്യോതിർലിംഗവുമായി ഈ നാമം ബന്ധപ്പെട്ടിരിക്കുന്നു. ഭക്തിക്കും ആത്മീയ സാധനയ്ക്കുമായി ഇത് ജപിക്കുന്നു.",
+        "or": "ଓଁ ରାମେଶ୍ୱରାୟ ନମଃ ଭଗବାନ ଶିବଙ୍କ ରାମେଶ୍ୱର ସ୍ୱରୂପଙ୍କୁ ସମର୍ପିତ ପବିତ୍ର ନାମ-ଜପ ମନ୍ତ୍ର। ଏହି ନାମ ଦ୍ୱାଦଶ ଜ୍ୟୋତିର୍ଲିଙ୍ଗଙ୍କ ମଧ୍ୟରୁ ଅନ୍ୟତମ ରାମେଶ୍ୱରମ୍‌ର ପ୍ରସିଦ୍ଧ ରାମନାଥସ୍ୱାମୀ ଜ୍ୟୋତିର୍ଲିଙ୍ଗଙ୍କ ସହିତ ଜଡ଼ିତ। ଭକ୍ତି ଓ ଆଧ୍ୟାତ୍ମିକ ସାଧନାରେ ଏହା ଜପ କରାଯାଏ।",
+        "ne": "ॐ रामेश्वराय नमः भगवान् शिवको रामेश्वर स्वरूपमा समर्पित पवित्र नाम-जप मन्त्र हो। रामेश्वरको सम्बन्ध रामेश्वरम्‌को प्रसिद्ध रामनाथस्वामी ज्योतिर्लिङ्गसँग छ, जो बाह्र ज्योतिर्लिङ्गमध्ये पूजनीय छ। यस मन्त्रको जप रामेश्वर शिवको स्मरण, शिवभक्ति र आध्यात्मिक साधनामा गरिन्छ।",
+        "fr": "Om Rameshwaraya Namah est un mantra sacré dédié au Seigneur Shiva sous sa forme de Rameshwara. Ce nom est associé au célèbre Jyotirlinga de Ramanathaswamy à Rameshwaram, l'un des douze Jyotirlingas vénérés. Il est récité en souvenir de Rameshwara, par dévotion et pour la pratique spirituelle.",
+        "de": "Om Rameshwaraya Namah ist ein heiliges Namensmantra für Shiva als Rameshwara. Der Name ist mit dem berühmten Ramanathaswamy-Jyotirlinga in Rameshwaram, einem der zwölf verehrten Jyotirlingas, verbunden. Das Mantra wird in Erinnerung an Rameshwara, voller Hingabe und in der spirituellen Praxis gechantet.",
+        "es": "Om Rameshwaraya Namah es un mantra devocional sagrado dedicado al Señor Shiva como Rameshwara. El nombre está asociado con el célebre Jyotirlinga de Ramanathaswamy en Rameshwaram, uno de los doce Jyotirlingas venerados. Se recita en recuerdo de Rameshwara, con devoción y práctica espiritual.",
+        "pt": "Om Rameshwaraya Namah é um mantra devocional sagrado dedicado ao Senhor Shiva como Rameshwara. O nome está associado ao famoso Jyotirlinga de Ramanathaswamy em Rameshwaram, um dos doze Jyotirlingas reverenciados. É entoado em devoção e prática espiritual.",
+        "id": "Om Rameshwaraya Namah adalah mantra nama suci yang dipersembahkan kepada Dewa Siwa sebagai Rameshwara. Nama ini dikaitkan dengan Ramanathaswamy Jyotirlinga yang terkenal di Rameshwaram, salah satu dari dua belas Jyotirlinga suci. Mantra ini dilantunkan dalam bakti dan praktik spiritual.",
+        "th": "โอม ราเมศวรายะ นะมะห์ เป็นมนต์อันศักดิ์สิทธิ์ที่อุทิศแด่พระศิวะในพระนามราเมศวร ซึ่งเชื่อมโยงกับพระรามนาถสวามีชโยติรลึงค์แห่งเมืองราเมศวรัม หนึ่งในสิบสองชโยติรลึงค์อันเป็นที่เคารพ นิยมสวดเพื่อระลึกถึงพระราเมศวร ความภักดี และการปฏิบัติธรรม"
       },
       "meaning": {
         "hi": "रामेश्वर भगवान शिव को नमन। यह मंत्र रामेश्वरम् के पवित्र शिव स्वरूप का श्रद्धापूर्वक स्मरण कराता है।",
-        "en": "Salutations to Lord Shiva as Rameshwara. The mantra invokes the sacred Shiva form associated with Rameshwaram."
+        "en": "Salutations to Lord Shiva as Rameshwara. The mantra invokes the sacred Shiva form associated with Rameshwaram.",
+        "sa": "रामेश्वरस्वरूपाय भगवते शिवाय नमः। अयं मन्त्रः रामेश्वरम्-क्षेत्रस्य पवित्रशिवस्वरूपं श्रद्धया स्मारयति।",
+        "pa": "ਰਾਮੇਸ਼ਵਰ ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਨਮਨ। ਇਹ ਮੰਤਰ ਰਾਮੇਸ਼ਵਰਮ ਦੇ ਪਵਿੱਤਰ ਸ਼ਿਵ ਸਰੂਪ ਦੀ ਸ਼ਰਧਾ ਨਾਲ ਯਾਦ ਦਿਵਾਉਂਦਾ ਹੈ।",
+        "gu": "રામેશ્વર ભગવાન શિવને નમન. આ મંત્ર રામેશ્વરમના પવિત્ર શિવ સ્વરૂપનું શ્રદ્ધાપૂર્વક સ્મરણ કરાવે છે.",
+        "mr": "रामेश्वर भगवान शिवाला वंदन. हा मंत्र रामेश्वरम येथील पवित्र शिव स्वरूपाचे श्रद्धेने स्मरण करून देतो.",
+        "bn": "ভগবান শিবের রামেশ্বর রূপকে প্রণাম। এই মন্ত্র রামেশ্বরমের পবিত্র শিব স্বরূপের স্মরণ করায়।",
+        "as": "ৰামেশ্বৰ ভগৱান শিৱক প্ৰণাম। এই মন্ত্ৰই ৰামেশ্বৰমৰ পৱিত্ৰ শিৱ স্বৰূপক শ্ৰদ্ধাৰে স্মৰণ কৰায়।",
+        "ta": "ராமேஸ்வர சிவபெருமானுக்கு வணக்கம். இம்மந்திரம் ராமேஸ்வரத்துடன் தொடர்புடைய புனித சிவ வடிவத்தை நினைவூட்டுகிறது.",
+        "te": "రామేశ్వర శివునికి నమస్కారాలు. ఈ మంత్రం రామేశ్వరంతో ముడిపడి ఉన్న పవిత్ర శివ స్వరూపాన్ని స్మరిస్తుంది.",
+        "kn": "ರಾಮೇಶ್ವರ ರೂಪದ ಶಿವನಿಗೆ ನಮನಗಳು. ಈ ಮಂತ್ರವು ರಾಮೇಶ್ವರಂಗೆ ಸಂಬಂಧಿಸಿದ ಪವಿತ್ರ ಶಿವ ಸ್ವರೂಪವನ್ನು ಸ್ಮರಿಸುತ್ತದೆ.",
+        "ml": "രാമേശ്വരനായ ഭഗവാൻ ശിവന് നമസ്കാരം. രാമേശ്വരവുമായി ബന്ധപ്പെട്ട പവിത്രമായ ശിവരൂപത്തെ ഈ മന്ത്രം സ്മരിക്കുന്നു.",
+        "or": "ରାମେଶ୍ୱର ଭଗବାନ ଶିବଙ୍କୁ ନମସ୍କାର। ଏହି ମନ୍ତ୍ର ରାମେଶ୍ୱରମ୍‌ର ପବିତ୍ର ଶିବ ସ୍ୱରୂପଙ୍କୁ ସ୍ମରଣ କରାଏ।",
+        "ne": "रामेश्वर भगवान् शिवलाई नमन। यो मन्त्रले रामेश्वरम्‌को पवित्र शिव स्वरूपको श्रद्धापूर्वक स्मरण गराउँछ।",
+        "fr": "Salutations au Seigneur Shiva sous la forme de Rameshwara. Ce mantra évoque la forme sacrée de Shiva associée à Rameshwaram.",
+        "de": "Ehrerbietung an Shiva als Rameshwara. Das Mantra ruft die heilige Gestalt Shivas in Erinnerung, die mit Rameshwaram verbunden ist.",
+        "es": "Saludos al Señor Shiva como Rameshwara. El mantra invoca la forma sagrada de Shiva asociada con Rameshwaram.",
+        "pt": "Saudações ao Senhor Shiva como Rameshwara. O mantra invoca a forma sagrada de Shiva associada a Rameshwaram.",
+        "id": "Sembah sujud kepada Dewa Siwa sebagai Rameshwara. Mantra ini menyeru wujud suci Siwa yang berhubungan dengan Rameshwaram.",
+        "th": "ขอนอบน้อมแด่พระศิวะในพระนามราเมศวร มนต์นี้ระลึกถึงพระรูปอันศักดิ์สิทธิ์ของพระศิวะแห่งเมืองราเมศวรัม"
       },
       "keywords": {
         "hi": [
@@ -81,6 +171,157 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "रामेश्वरमन्त्रः",
+          "रामेश्वराय नमः",
+          "रामेश्वरः",
+          "रामेश्वरम्",
+          "ज्योतिर्लिङ्गम्",
+          "शिवमन्त्रः",
+          "महादेवः"
+        ],
+        "pa": [
+          "ਰਾਮੇਸ਼ਵਰ ਮੰਤਰ",
+          "ਰਾਮੇਸ਼ਵਰਾਯ ਨਮਃ",
+          "ਰਾਮੇਸ਼ਵਰ",
+          "ਰਾਮੇਸ਼ਵਰਮ",
+          "ਜੋਤਿਰਲਿੰਗ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ"
+        ],
+        "gu": [
+          "રામેશ્વર મંત્ર",
+          "રામેશ્વરાય નમઃ",
+          "રામેશ્વર",
+          "રામેશ્વરમ",
+          "જ્યોતિર્લિંગ",
+          "શિવ મંત્ર",
+          "મહાદેવ"
+        ],
+        "mr": [
+          "रामेश्वर मंत्र",
+          "रामेश्वराय नमः",
+          "रामेश्वर",
+          "रामेश्वरम",
+          "ज्योतिर्लिंग",
+          "शिव मंत्र",
+          "महादेव"
+        ],
+        "bn": [
+          "রামেশ্বর মন্ত্র",
+          "রামেশ্বরায় নমঃ",
+          "রামেশ্বর",
+          "রামেশ্বরম",
+          "জ্যোতির্লিঙ্গ",
+          "শিব মন্ত্র",
+          "মহাদেব"
+        ],
+        "as": [
+          "ৰামেশ্বৰ মন্ত্ৰ",
+          "ৰামেশ্বৰায় নমঃ",
+          "ৰামেশ্বৰ",
+          "ৰামেশ্বৰম",
+          "জ্যোতিৰ্লিঙ্গ",
+          "শিৱ মন্ত্ৰ",
+          "মহাদেৱ"
+        ],
+        "ta": [
+          "ராமேஸ்வரர் மந்திரம்",
+          "ராமேஸ்வராய நமஹ",
+          "ராமேஸ்வரம்",
+          "ஜோதிர்லிங்கம்",
+          "சிவ மந்திரம்",
+          "மகாதேவன்"
+        ],
+        "te": [
+          "రామేశ్వర మంత్రం",
+          "రామేశ్వరాయ నమః",
+          "రామేశ్వరం",
+          "జ్యోతిర్లింగం",
+          "శివ మంత్రం",
+          "మహాదేవ"
+        ],
+        "kn": [
+          "ರಾಮೇಶ್ವರ ಮಂತ್ರ",
+          "ರಾಮೇಶ್ವರಾಯ ನಮಃ",
+          "ರಾಮೇಶ್ವರಂ",
+          "ಜ್ಯೋತಿರ್ಲಿಂಗ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಮಹಾದೇವ"
+        ],
+        "ml": [
+          "രാമേശ്വര മന്ത്രം",
+          "രാമേശ്വരായ നമഃ",
+          "രാമേശ്വരം",
+          "ജ്യോതിർലിംഗം",
+          "ശിവ മന്ത്രം",
+          "മഹാദേവൻ"
+        ],
+        "or": [
+          "ରାମେଶ୍ୱର ମନ୍ତ୍ର",
+          "ରାମେଶ୍ୱରାୟ ନମଃ",
+          "ରାମେଶ୍ୱର",
+          "ରାମେଶ୍ୱରମ୍",
+          "ଜ୍ୟୋତିର୍ଲିଙ୍ଗ",
+          "ଶିବ ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "रामेश्वर मन्त्र",
+          "रामेश्वराय नमः",
+          "रामेश्वर",
+          "रामेश्वरम्",
+          "ज्योतिर्लिङ्ग",
+          "शिव मन्त्र",
+          "महादेव"
+        ],
+        "fr": [
+          "mantra rameshwara",
+          "rameshwaraya namah",
+          "rameshwara",
+          "rameshwaram",
+          "jyotirlinga",
+          "mantra shiva"
+        ],
+        "de": [
+          "rameshwara mantra",
+          "rameshwaraya namah",
+          "rameshwara",
+          "rameshwaram",
+          "jyotirlinga",
+          "shiva mantra"
+        ],
+        "es": [
+          "mantra rameshwara",
+          "rameshwaraya namah",
+          "rameshwara",
+          "rameshwaram",
+          "jyotirlinga",
+          "mantra shiva"
+        ],
+        "pt": [
+          "mantra rameshwara",
+          "rameshwaraya namah",
+          "rameshwara",
+          "rameshwaram",
+          "jyotirlinga",
+          "mantra shiva"
+        ],
+        "id": [
+          "mantra rameshwara",
+          "rameshwaraya namah",
+          "rameshwara",
+          "rameshwaram",
+          "jyotirlinga",
+          "mantra siwa"
+        ],
+        "th": [
+          "มนต์พระราเมศวร",
+          "ราเมศวรายะ นะมะห์",
+          "ราเมศวร",
+          "ราเมศวรัม",
+          "ชโยติรลึงค์",
+          "มนต์พระศิวะ"
         ]
       },
       "audio": "rameshwaraya_shiva_mantra.mp3"

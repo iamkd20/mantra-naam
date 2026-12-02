@@ -4,26 +4,116 @@
   "category": "shiva_parvati",
   "title": {
     "hi": "ॐ नमः पार्वती पतये हर हर महादेव",
-    "en": "Om Namah Parvati Pataye Har Har Mahadev"
+    "en": "Om Namah Parvati Pataye Har Har Mahadev",
+    "sa": "ॐ नमः पार्वतीपतये हर हर महादेव",
+    "pa": "ਓਮ ਨਮਹ ਪਾਰਵਤੀ ਪਤਯੇ ਹਰ ਹਰ ਮਹਾਦੇਵ",
+    "gu": "ૐ નમઃ પાર્વતી પતયે હર હર મહાદેવ",
+    "mr": "ॐ नमः पार्वती पतये हर हर महादेव",
+    "bn": "ওঁ নমঃ পার্বতী পতয়ে হর হর মহাদেব",
+    "as": "ওঁ নমঃ পাৰ্বতী পতয়ে হৰ হৰ মহাদেৱ",
+    "ta": "ஓம் நமஃ பார்வதி பதயே ஹர ஹர மஹாதேவ",
+    "te": "ఓం నమః పార్వతీ పతయే హర హర మహాదేవ",
+    "kn": "ಓಂ ನಮಃ ಪಾರ್ವತೀ ಪತಯೇ ಹರ ಹರ ಮಹಾದೇವ",
+    "ml": "ഓം നമഃ പാർവ്വതീ പതയേ ഹര ഹര മഹാദേവ",
+    "or": "ଓଁ ନମଃ ପାର୍ବତୀ ପତୟେ ହର ହର ମହାଦେବ",
+    "ne": "ॐ नमः पार्वती पतये हर हर महादेव",
+    "fr": "Om Namah Parvati Pataye Har Har Mahadev",
+    "de": "Om Namah Parvati Pataye Har Har Mahadev",
+    "es": "Om Namah Parvati Pataye Har Har Mahadev",
+    "pt": "Om Namah Parvati Pataye Har Har Mahadev",
+    "id": "Om Namah Parvati Pataye Har Har Mahadev",
+    "th": "โอม นะมะห์ ปารวตี ปะตะเย หระ หระ มหาเทวะ"
   },
   "mantras": [
     {
       "id": "om_namah_parvati_pataye_har_har_mahadev",
       "title": {
         "hi": "ॐ नमः पार्वती पतये हर हर महादेव",
-        "en": "Om Namah Parvati Pataye Har Har Mahadev"
+        "en": "Om Namah Parvati Pataye Har Har Mahadev",
+        "sa": "ॐ नमः पार्वतीपतये हर हर महादेव",
+        "pa": "ਓਮ ਨਮਹ ਪਾਰਵਤੀ ਪਤਯੇ ਹਰ ਹਰ ਮਹਾਦੇਵ",
+        "gu": "ૐ નમઃ પાર્વતી પતયે હર હર મહાદેવ",
+        "mr": "ॐ नमः पार्वती पतये हर हर महादेव",
+        "bn": "ওঁ নমঃ পার্বতী পতয়ে হর হর মহাদেব",
+        "as": "ওঁ নমঃ পাৰ্বতী পতয়ে হৰ হৰ মহাদেৱ",
+        "ta": "ஓம் நமஃ பார்வதி பதயே ஹர ஹர மஹாதேவ",
+        "te": "ఓం నమః పార్వతీ పతయే హర హర మహాదేవ",
+        "kn": "ಓಂ ನಮಃ ಪಾರ್ವತೀ ಪತಯೇ ಹರ ಹರ ಮಹಾದೇವ",
+        "ml": "ഓം നമഃ പാർവ്വതീ പതയേ ഹര ഹര മഹാദേവ",
+        "or": "ଓଁ ନମଃ ପାର୍ବତୀ ପତୟେ ହର ହର ମହାଦେବ",
+        "ne": "ॐ नमः पार्वती पतये हर हर महादेव",
+        "fr": "Om Namah Parvati Pataye Har Har Mahadev",
+        "de": "Om Namah Parvati Pataye Har Har Mahadev",
+        "es": "Om Namah Parvati Pataye Har Har Mahadev",
+        "pt": "Om Namah Parvati Pataye Har Har Mahadev",
+        "id": "Om Namah Parvati Pataye Har Har Mahadev",
+        "th": "โอม นะมะห์ ปารวตี ปะตะเย หระ หระ มหาเทวะ"
       },
       "mantra": {
         "hi": "ॐ नमः पार्वती पतये हर हर महादेव ॥",
-        "en": "Om Namah Parvati Pataye Har Har Mahadev."
+        "en": "Om Namah Parvati Pataye Har Har Mahadev.",
+        "sa": "ॐ नमः पार्वती पतये हर हर महादेव ॥",
+        "pa": "ॐ ਨਮਹ ਪਾਰ੍ਵਤੀ ਪਤਯੇ ਹਰ ਹਰ ਮਹਾਦੇਵ ॥",
+        "gu": "ૐ નમઃ પાર્વતી પતયે હર હર મહાદેવ ॥",
+        "mr": "ॐ नमः पार्वती पतये हर हर महादेव ॥",
+        "bn": "ॐ নমঃ পার্বতী পতযে হর হর মহাদেব ॥",
+        "as": "ॐ নমঃ পাৰ্ৱতী পতযে হৰ হৰ মহাদেৱ ॥",
+        "ta": "ஓம் நமஃ பார்வதீ பதயே ஹர ஹர மஹாதேவ ..",
+        "te": "ఓం నమః పార్వతీ పతయే హర హర మహాదేవ ॥",
+        "kn": "ಓಂ ನಮಃ ಪಾರ್ವತೀ ಪತಯೇ ಹರ ಹರ ಮಹಾದೇವ ॥",
+        "ml": "ഓം നമഃ പാര്വതീ പതയേ ഹര ഹര മഹാദേവ ॥",
+        "or": "ଓଁ ନମଃ ପାର୍ବତୀ ପତଯେ ହର ହର ମହାଦେବ ॥",
+        "ne": "ॐ नमः पार्वती पतये हर हर महादेव ॥",
+        "fr": "Om Namah Parvati Pataye Har Har Mahadev.",
+        "de": "Om Namah Parvati Pataye Har Har Mahadev.",
+        "es": "Om Namah Parvati Pataye Har Har Mahadev.",
+        "pt": "Om Namah Parvati Pataye Har Har Mahadev.",
+        "id": "Om Namah Parvati Pataye Har Har Mahadev.",
+        "th": "Om Namah Parvati Pataye Har Har Mahadev."
       },
       "description": {
         "hi": "शिव-पार्वती की सामूहिक स्तुति का यह एक अत्यंत ऊर्जावान और प्रसिद्ध उद्घोष (जयकारा) है।",
-        "en": "This is an extremely energetic and famous invocation (jaikara) celebrating the collective glory of Shiva and Parvati."
+        "en": "This is an extremely energetic and famous invocation (jaikara) celebrating the collective glory of Shiva and Parvati.",
+        "sa": "शिवपार्वत्योः सामूहिकस्तुतेः अयं एकः अत्यन्तं ऊर्जावान् प्रसिद्धः जयघोषः अस्ति।",
+        "pa": "ਸ਼ਿਵ-ਪਾਰਵਤੀ ਦੀ ਸਮੂਹਿਕ ਉਸਤਤ ਦਾ ਇਹ ਇੱਕ ਬਹੁਤ ਊਰਜਾਵਾਨ ਅਤੇ ਪ੍ਰਸਿੱਧ ਜੈਕਾਰਾ ਹੈ।",
+        "gu": "શિવ-પાર્વતીની સામૂહિક સ્તુતિનો આ એક અત્યંત ઊર્જાવાન અને પ્રસિદ્ધ જયઘોષ છે.",
+        "mr": "शिव-पार्वतीच्या सामूहिक स्तुतीचा हा एक अत्यंत ऊर्जावान आणि प्रसिद्ध जयघोष आहे.",
+        "bn": "শিব-পার্বতীর সম্মিলিত স্তুতির এটি একটি অত্যন্ত শক্তিশালী ও প্রসিদ্ধ জয়ধ্বনি।",
+        "as": "শিৱ-পাৰ্বতীৰ সমূহীয়া স্তুতিৰ এইটো এটা অতি শক্তিমান আৰু প্ৰসিদ্ধ জয়ধ্বনি।",
+        "ta": "சிவபெருமான் மற்றும் அன்னை பார்வதியின் கூட்டுப் பெருமையைப் போற்றும் மிகுந்த ஆற்றல் மிக்க புகழ்பெற்ற ஜெயகோஷம்.",
+        "te": "శివపార్వతుల సామూహిక మహిమను కీర్తించే అత్యంత శక్తివంతమైన మరియు ప్రసిద్ధ జయకార నాదం.",
+        "kn": "ಶಿವ-ಪಾರ್ವತಿಯರ ಸಾಮೂಹಿಕ ಮಹಿಮೆಯನ್ನು ಸಾರುವ ಅತ್ಯಂತ ಶಕ್ತಿಶಾಲಿ ಹಾಗೂ ಪ್ರಸಿದ್ಧ ಜಯಘೋಷ.",
+        "ml": "ശിവ-പാർവ്വതിമാരുടെ സംയുക്ത മഹത്വത്തെ പ്രകീർത്തിക്കുന്ന അത്യന്തം ഊർജ്ജസ്വലവും പ്രശസ്തവുമായ ജയഘോഷം.",
+        "or": "ଶିବ-ପାର୍ବତୀଙ୍କ ସାମୂହିକ ସ୍ତୁତିର ଏହା ଏକ ଅତ୍ୟନ୍ତ ଶକ୍ତିଶାଳୀ ଏବଂ ପ୍ରସିଦ୍ଧ ଜୟକାର।",
+        "ne": "शिव-पार्वतीको सामूहिक स्तुतिको यो एक अत्यन्त ऊर्जावान् र प्रसिद्ध उद्घोष हो।",
+        "fr": "Une invocation extrêmement énergique et célèbre célébrant la gloire conjointe de Shiva et Parvati.",
+        "de": "Ein äußerst kraftvoller und berühmter Jubelruf (Jaikara), der den gemeinsamen Ruhm von Shiva und Parvati feiert.",
+        "es": "Una invocación sumamente enérgica y célebre que exalta la gloria conjunta de Shiva y Parvati.",
+        "pt": "Uma invocação extremamente enérgica e célebre que exalta a glória conjunta de Shiva e Parvati.",
+        "id": "Seruan suci (jaikara) yang sangat penuh semangat dan terkenal untuk mengagungkan kemuliaan bersama Dewa Siwa dan Dewi Parvati.",
+        "th": "คำร้องสรรเสริญอันเปี่ยมด้วยพลังและความนิยมยิ่ง เพื่อประกาศพระเกียรติคุณร่วมกันแห่งพระศิวะและพระแม่ปารวตี"
       },
       "meaning": {
         "hi": "माता पार्वती के पति भगवान शिव को नमस्कार है। महादेव (जो सब कष्टों को हरने वाले हैं) की जय हो।",
-        "en": "Salutations to Lord Shiva, the husband of Mother Parvati. Victory to Mahadeva (the one who removes all sufferings)."
+        "en": "Salutations to Lord Shiva, the husband of Mother Parvati. Victory to Mahadeva (the one who removes all sufferings).",
+        "sa": "मातुः पार्वत्याः पतये भगवते शिवाय नमस्कारः। सर्वदुःखहारिणः महादेवस्य जयः भवतु।",
+        "pa": "ਮਾਤਾ ਪਾਰਵਤੀ ਦੇ ਪਤੀ ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਨਮਸਕਾਰ ਹੈ। ਮਹਾਦੇਵ (ਜੋ ਸਾਰੇ ਕਸ਼ਟਾਂ ਨੂੰ ਹਰਨ ਵਾਲੇ ਹਨ) ਦੀ ਜੈ ਹੋਵੇ।",
+        "gu": "માતા પાર્વતીના પતિ ભગવાન શિવને નમસ્કાર. મહાદેવ (જે સર્વ કષ્ટો હરનારા છે) ની જય હો.",
+        "mr": "माता पार्वतीचे पती भगवान शिव यांना नमस्कार असो. सर्व संकटे हरणाऱ्या महादेवाचा जयजयकार असो.",
+        "bn": "মাতা পার্বতীর পতি ভগবান শিবকে নমস্কার। সর্বদুঃখহারী মহাদেবের জয় হোক।",
+        "as": "মাতা পাৰ্বতীৰ পতি ভগৱান শিৱক নমস্কাৰ। সৰ্বদুঃখহাৰী মহাদেৱৰ জয় হওক।",
+        "ta": "அன்னை பார்வதியின் மணாளனான சிவபெருமானுக்கு நமஸ்காரம். அனைத்துத் துன்பங்களையும் நீக்கும் மஹாதேவருக்கு வெற்றி உண்டாகட்டும்.",
+        "te": "పార్వతీ మాత పతి అయిన పరమశివునికి నమస్కారము. సకల కష్టాలను హరించే మహాదేవునికి జయమగుగాక.",
+        "kn": "ಮಾತೆ ಪಾರ್ವತಿಯ ಪತಿಯಾದ ಭಗವಾನ್ ಶಿವನಿಗೆ ನಮಸ್ಕಾರ. ಸಕಲ ಕಷ್ಟಗಳನ್ನು ಹರಿಸುವ ಮಹಾದೇವನಿಗೆ ಜಯವಾಗಲಿ.",
+        "ml": "പാർവ്വതീ മാതാവിന്റെ പതിയായ ഭഗവാൻ ശിവന് നമസ്കാരം. സകല ദുഃഖങ്ങളെയും അകറ്റുന്ന മഹാദേവന് ജയമുണ്ടാകട്ടെ.",
+        "or": "ମାତା ପାର୍ବତୀଙ୍କ ପତି ଭଗବାନ ଶିବଙ୍କୁ ନମସ୍କାର। ସର୍ବକଷ୍ଟହାରୀ ମହାଦେବଙ୍କର ଜୟ ହେଉ।",
+        "ne": "माता पार्वतीका पति भगवान् शिवलाई नमस्कार छ। महादेव (जो सबै कष्ट हरण गर्ने हुनुहुन्छ) को जय होस्।",
+        "fr": "Salutations au Seigneur Shiva, époux de la Mère Parvati. Victoire à Mahadeva (celui qui dissipe toutes les souffrances).",
+        "de": "Ehrerbietung an Gott Shiva, den Gemahl von Mutter Parvati. Sieg sei Mahadeva (dem Beseitiger allen Leids).",
+        "es": "Saludos al Señor Shiva, esposo de la Madre Parvati. Victoria a Mahadeva (quien elimina todos los sufrimientos).",
+        "pt": "Saudações ao Senhor Shiva, marido da Mãe Parvati. Vitória a Mahadeva (aquele que remove todos os sofrimentos).",
+        "id": "Sembah sujud kepada Dewa Siwa, suami Ibu Parvati. Jayalah Mahadeva (Sang Penghapus segala penderitaan).",
+        "th": "ขอนอบน้อมแด่พระศิวะ พระสวามีแห่งพระแม่ปารวตี ชัยชนะจงมีแด่พระมหาเทพ ผู้ทรงขจัดทุกข์ทั้งปวง"
       },
       "keywords": {
         "hi": [
@@ -41,6 +131,114 @@
           "om namah parbati pataye har har mahadev",
           "parbati",
           "om namah shivay"
+        ],
+        "sa": [
+          "ॐ नमः पार्वतीपतये हर हर महादेव",
+          "हर हर महादेव",
+          "पार्वती",
+          "शिवः"
+        ],
+        "pa": [
+          "ਓਮ ਨਮਹ ਪਾਰਵਤੀ ਪਤਯੇ ਹਰ ਹਰ ਮਹਾਦੇਵ",
+          "ਹਰ ਹਰ ਮਹਾਦੇਵ",
+          "ਪਾਰਵਤੀ",
+          "ਸ਼ਿਵ"
+        ],
+        "gu": [
+          "ૐ નમઃ પાર્વતી પતયે હર હર મહાદેવ",
+          "હર હર મહાદેવ",
+          "પાર્વતી",
+          "શિવ"
+        ],
+        "mr": [
+          "ॐ नमः पार्वती पतये हर हर महादेव",
+          "हर हर महादेव",
+          "पार्वती",
+          "शिव"
+        ],
+        "bn": [
+          "ওঁ নমঃ পার্বতী পতয়ে হর হর মহাদেব",
+          "হর হর মহাদেব",
+          "পার্বতী",
+          "শিব"
+        ],
+        "as": [
+          "ওঁ নমঃ পাৰ্বতী পতয়ে হৰ হৰ মহাদেৱ",
+          "হৰ হৰ মহাদেৱ",
+          "পাৰ্বতী",
+          "শিৱ"
+        ],
+        "ta": [
+          "ஓம் நமஃ பார்வதி பதயே ஹர ஹர மஹாதேவ",
+          "ஹர ஹர மஹாதேவ",
+          "பார்வதி",
+          "சிவன்"
+        ],
+        "te": [
+          "ఓం నమః పార్వతీ పతయే హర హర మహాదేవ",
+          "హర హర మహాదేవ",
+          "పార్వతి",
+          "శివుడు"
+        ],
+        "kn": [
+          "ಓಂ ನಮಃ ಪಾರ್ವತೀ ಪತಯೇ ಹರ ಹರ ಮಹಾದೇವ",
+          "ಹರ ಹರ ಮಹಾದೇವ",
+          "ಪಾರ್ವತಿ",
+          "ಶಿವ"
+        ],
+        "ml": [
+          "ഓം നമഃ പാർവ്വതീ പതയേ ഹര ഹര മഹാദേവ",
+          "ഹര ഹര മഹാദേവ",
+          "പാർവ്വതി",
+          "ശിവൻ"
+        ],
+        "or": [
+          "ଓଁ ନମଃ ପାର୍ବତୀ ପତୟେ ହର ହର ମହାଦେବ",
+          "ହର ହର ମହାଦେବ",
+          "ପାର୍ବତୀ",
+          "ଶିବ"
+        ],
+        "ne": [
+          "ॐ नमः पार्वती पतये हर हर महादेव",
+          "हर हर महादेव",
+          "पार्वती",
+          "शिव"
+        ],
+        "fr": [
+          "om namah parvati pataye har har mahadev",
+          "har har mahadev",
+          "parvati",
+          "om namah shivay"
+        ],
+        "de": [
+          "om namah parvati pataye har har mahadev",
+          "har har mahadev",
+          "parvati",
+          "om namah shivay"
+        ],
+        "es": [
+          "om namah parvati pataye har har mahadev",
+          "har har mahadev",
+          "parvati",
+          "om namah shivay"
+        ],
+        "pt": [
+          "om namah parvati pataye har har mahadev",
+          "har har mahadev",
+          "parvati",
+          "om namah shivay"
+        ],
+        "id": [
+          "om namah parvati pataye har har mahadev",
+          "har har mahadev",
+          "parvati",
+          "om namah shivay"
+        ],
+        "th": [
+          "โอม นะมะห์ ปารวตี ปะตะเย หระ หระ มหาเทวะ",
+          "หระ หระ มหาเทวะ",
+          "พระแม่ปารวตี",
+          "พระศิวะ"
         ]
       },
       "audio": "om_namah_parvati_pataye_har_har_mahadev.mp3"

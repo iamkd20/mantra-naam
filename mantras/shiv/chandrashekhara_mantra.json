@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "चन्द्रशेखर मंत्र",
-    "en": "Chandrashekhara Mantra"
+    "en": "Chandrashekhara Mantra",
+    "sa": "चन्द्रशेखरमन्त्रः",
+    "pa": "ਚੰਦਰਸ਼ੇਖਰ ਮੰਤਰ",
+    "gu": "ચંદ્રશેખર મંત્ર",
+    "mr": "चन्द्रशेखर मंत्र",
+    "bn": "চন্দ্রশেখর মন্ত্র",
+    "as": "চন্দ্ৰশেখৰ মন্ত্ৰ",
+    "ta": "சந்திரசேகர மந்திரம்",
+    "te": "చంద్రశేఖర మంత్రం",
+    "kn": "ಚಂದ್ರಶೇಖರ ಮಂತ್ರ",
+    "ml": "ചന്ദ്രശേഖര മന്ത്രം",
+    "or": "ଚନ୍ଦ୍ରଶେଖର ମନ୍ତ୍ର",
+    "ne": "चन्द्रशेखर मन्त्र",
+    "fr": "Mantra de Chandrashekhara",
+    "de": "Chandrashekhara-Mantra",
+    "es": "Mantra de Chandrashekhara",
+    "pt": "Mantra de Chandrashekhara",
+    "id": "Mantra Chandrashekhara",
+    "th": "มนต์พระจันทรเศขร"
   },
   "mantras": [
     {
       "id": "chandrashekhara_mantra",
       "title": {
         "hi": "चन्द्रशेखर मंत्र",
-        "en": "Chandrashekhara Mantra"
+        "en": "Chandrashekhara Mantra",
+        "sa": "चन्द्रशेखरमन्त्रः",
+        "pa": "ਚੰਦਰਸ਼ੇਖਰ ਮੰਤਰ",
+        "gu": "ચંદ્રશેખર મંત્ર",
+        "mr": "चन्द्रशेखर मंत्र",
+        "bn": "চন্দ্রশেখর মন্ত্র",
+        "as": "চন্দ্ৰশেখৰ মন্ত্ৰ",
+        "ta": "சந்திரசேகர மந்திரம்",
+        "te": "చంద్రశేఖర మంత్రం",
+        "kn": "ಚಂದ್ರಶೇಖರ ಮಂತ್ರ",
+        "ml": "ചന്ദ്രശേഖര മന്ത്രം",
+        "or": "ଚନ୍ଦ୍ରଶେଖର ମନ୍ତ୍ର",
+        "ne": "चन्द्रशेखर मन्त्र",
+        "fr": "Mantra de Chandrashekhara",
+        "de": "Chandrashekhara-Mantra",
+        "es": "Mantra de Chandrashekhara",
+        "pt": "Mantra de Chandrashekhara",
+        "id": "Mantra Chandrashekhara",
+        "th": "มนต์พระจันทรเศขร"
       },
       "mantra": {
         "hi": "ॐ चन्द्रशेखराय नमः ॥",
-        "en": "Om Chandrashekharaya Namah."
+        "en": "Om Chandrashekharaya Namah.",
+        "sa": "ॐ चन्द्रशेखराय नमः ॥",
+        "pa": "ॐ ਚਨ੍ਦ੍ਰਸ਼ੇਖਰਾਯ ਨਮਹ ॥",
+        "gu": "ૐ ચન્દ્રશેખરાય નમઃ ॥",
+        "mr": "ॐ चन्द्रशेखराय नमः ॥",
+        "bn": "ॐ চন্দ্রশেখরায নমঃ ॥",
+        "as": "ॐ চন্দ্ৰশেখৰায নমঃ ॥",
+        "ta": "ஓம் சந்த்ரஶேகராய நமஃ ..",
+        "te": "ఓం చన్ద్రశేఖరాయ నమః ॥",
+        "kn": "ಓಂ ಚನ್ದ್ರಶೇಖರಾಯ ನಮಃ ॥",
+        "ml": "ഓം ചന്ദ്രശേഖരായ നമഃ ॥",
+        "or": "ଓଁ ଚନ୍ଦ୍ରଶେଖରାଯ ନମଃ ॥",
+        "ne": "ॐ चन्द्रशेखराय नमः ॥",
+        "fr": "Om Chandrashekharaya Namah.",
+        "de": "Om Chandrashekharaya Namah.",
+        "es": "Om Chandrashekharaya Namah.",
+        "pt": "Om Chandrashekharaya Namah.",
+        "id": "Om Chandrashekharaya Namah.",
+        "th": "Om Chandrashekharaya Namah."
       },
       "description": {
         "hi": "ॐ चन्द्रशेखराय नमः भगवान शिव के चन्द्रशेखर स्वरूप को समर्पित पवित्र नाम-जप मंत्र है। 'चन्द्रशेखर' का अर्थ है मस्तक पर चन्द्रमा धारण करने वाले भगवान। यह नाम शिव के शांत, सौम्य और चन्द्रधारी स्वरूप का स्मरण कराता है। इसका जप शिव भक्ति, मानसिक शांति, ध्यान और नाम-स्मरण में किया जाता है।",
-        "en": "Om Chandrashekharaya Namah is a sacred devotional name-mantra dedicated to Lord Shiva as Chandrashekhara. The name refers to the Lord who bears the moon upon his head and recalls Shiva's serene and moon-bearing form. It is chanted in devotion, meditation, remembrance, and prayer for inner peace."
+        "en": "Om Chandrashekharaya Namah is a sacred devotional name-mantra dedicated to Lord Shiva as Chandrashekhara. The name refers to the Lord who bears the moon upon his head and recalls Shiva's serene and moon-bearing form. It is chanted in devotion, meditation, remembrance, and prayer for inner peace.",
+        "sa": "ॐ चन्द्रशेखराय नमः इति भगवतः शिवस्य चन्द्रशेखरस्वरूपाय समर्पितः पवित्रः नामजपमन्त्रः अस्ति। 'चन्द्रशेखरः' इत्यस्य अर्थः मस्तके चन्द्रं धारयन् भगवान्। एतत् नाम शिवस्य शान्तं सौम्यं चन्द्रधारिस्वरूपं स्मारयति। अस्य जपः शिवभक्तौ मानसिकशान्तये ध्यानाय नामस्मरणाय च क्रियते।",
+        "pa": "ॐ ਚੰਦਰਸ਼ੇਖਰਾਯ ਨਮਃ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਚੰਦਰਸ਼ੇਖਰ ਸਰੂਪ ਨੂੰ ਸਮਰਪਿਤ ਪਵਿੱਤਰ ਨਾਮ-ਜਾਪ ਮੰਤਰ ਹੈ। 'ਚੰਦਰਸ਼ੇਖਰ' ਦਾ ਅਰਥ ਹੈ ਮੱਥੇ 'ਤੇ ਚੰਦਰਮਾ ਧਾਰਨ ਕਰਨ ਵਾਲੇ ਭਗਵਾਨ। ਇਹ ਨਾਮ ਸ਼ਿਵ ਦੇ ਸ਼ਾਂਤ, ਸੌਮਿਆ ਅਤੇ ਚੰਦਰਧਾਰੀ ਸਰੂਪ ਦੀ ਯਾਦ ਦਿਵਾਉਂਦਾ ਹੈ। ਇਸ ਦਾ ਜਾਪ ਸ਼ਿਵ ਭਗਤੀ, ਮਾਨਸਿਕ ਸ਼ਾਂਤੀ, ਧਿਆਨ ਅਤੇ ਨਾਮ-ਸਿਮਰਨ ਵਿੱਚ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ૐ ચંદ્રશેખરાય નમઃ ભગવાન શિવના ચંદ્રશેખર સ્વરૂપને સમર્પિત પવિત્ર નામ-જાપ મંત્ર છે. 'ચંદ્રશેખર' નો અર્થ મસ્તક પર ચંદ્ર ધારણ કરનાર ભગવાન થાય છે. આ નામ શિવના શાંત, સૌમ્ય અને ચંદ્રધારી સ્વરૂપનું સ્મરણ કરાવે છે. તેનો જાપ શિવભક્તિ, માનસિક શાંતિ, ધ્યાન અને નામ-સ્મરણ માટે કરવામાં આવે છે.",
+        "mr": "ॐ चन्द्रशेखराय नमः हा भगवान शिवाच्या चन्द्रशेखर स्वरूपाला समर्पित पवित्र नामजप मंत्र आहे. 'चन्द्रशेखर' म्हणजे मस्तकावर चंद्र धारण करणारे भगवान. हे नाव शिवाच्या शांत, सौम्य आणि चंद्रधारी रूपाचे स्मरण करून देते. याचा जप शिवभक्ती, मानसिक शांती, ध्यान आणि नामस्मरणासाठी केला जातो.",
+        "bn": "ওম্ চন্দ্রশেখরায় নমঃ ভগবান শিবের চন্দ্রশেখর রূপে উৎসর্গীকৃত পবিত্র নাম-জপ মন্ত্র। 'চন্দ্রশেখর' শব্দের অর্থ মস্তকে চন্দ্র ধারণকারী ভগবান। এই নাম শিবের শান্ত, সৌম্য ও চন্দ্রধারী রূপের স্মরণ করায়। শিবভক্তি, মানসিক শান্তি, ধ্যান ও নাম-স্মরণের জন্য এই মন্ত্র জপ করা হয়।",
+        "as": "ওঁ চন্দ্ৰশেখৰায় নমঃ ভগৱান শিৱৰ চন্দ্ৰশেখৰ স্বৰূপত উৎসৰ্গিত পৱিত্ৰ নাম-জপ মন্ত্ৰ। 'চন্দ্ৰশেখৰ'ৰ অৰ্থ হৈছে মূৰত চন্দ্ৰ ধাৰণ কৰা ভগৱান। এই নামে শিৱৰ শান্ত, সৌম্য আৰু চন্দ্ৰধাৰী ৰূপৰ স্মৰণ কৰায়। শিৱভক্তি, মানসিক শান্তি, ধ্যান আৰু নাম-স্মৰণৰ বাবে ইয়াক জপ কৰা হয়।",
+        "ta": "ஓம் சந்திரசேகராய நமஹ என்பது சிவபெருமானின் சந்திரசேகர வடிவத்திற்கு அர்ப்பணிக்கப்பட்ட புனித நாம மந்திரமாகும். சந்திரசேகரர் என்றால் தலையில் பிறை நிலவைத் தரித்த இறைவன் என்று பொருள். இது சிவனின் அமைதியான, சாந்தமான வடிவத்தை நினைவூட்டுகிறது. பக்தி, தியானம் மற்றும் மன அமைதிக்காக இது ஜபிக்கப்படுகிறது.",
+        "te": "ఓం చంద్రశేఖరాయ నమః అనేది చంద్రశేఖరుడిగా పిలువబడే శివునికి అంకితమైన పవిత్ర నామ మంత్రం. 'చంద్రశేఖర' అంటే శిరస్సుపై చంద్రుని ధరించిన స్వామి అని అర్థం. ఇది శివుని ప్రశాంతమైన, సౌమ్యమైన రూపాన్ని స్మరింపజేస్తుంది. భక్తి, ధ్యానం మరియు మనశ్శాంతి కోసం దీనిని జపిస్తారు.",
+        "kn": "ಓಂ ಚಂದ್ರಶೇಖರಾಯ ನಮಃ ಎಂಬುದು ಚಂದ್ರಶೇಖರ ರೂಪದ ಶಿವನಿಗೆ ಸಮರ್ಪಿತವಾದ ಪವಿತ್ರ ನಾಮಮಂತ್ರವಾಗಿದೆ. 'ಚಂದ್ರಶೇಖರ' ಎಂದರೆ ತಲೆಯ ಮೇಲೆ ಚಂದ್ರನನ್ನು ಧರಿಸಿದ ದೇವರು ಎಂದರ್ಥ. ಇದು ಶಿವನ ಶಾಂತ ಮತ್ತು ಸೌಮ್ಯ ರೂಪವನ್ನು ಸ್ಮರಿಸುತ್ತದೆ. ಭಕ್ತಿ, ಧ್ಯಾನ ಮತ್ತು ಮನಃಶಾಂತಿಗಾಗಿ ಇದನ್ನು ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ഓം ചന്ദ്രശേഖരായ നമഃ എന്നത് ചന്ദ്രശേഖര രൂപത്തിലുള്ള ശിവന് സമർപ്പിച്ചിട്ടുള്ള പുണ്യ നാമമന്ത്രമാണ്. ശിരസ്സിൽ ചന്ദ്രനെ ധരിക്കുന്ന ഭഗവാൻ എന്നാണ് 'ചന്ദ്രശേഖരൻ' എന്നതിന്റെ അർത്ഥം. ശിവന്റെ ശാന്തവും സൗമ്യവുമായ രൂപത്തെ ഇത് സ്മരിക്കുന്നു. ഭക്തി, ധ്യാനം, മനഃശാന്തി എന്നിവയ്ക്കായി ഇത് ജപിക്കുന്നു.",
+        "or": "ଓଁ ଚନ୍ଦ୍ରଶେଖରାୟ ନମଃ ଭଗବାନ ଶିବଙ୍କ ଚନ୍ଦ୍ରଶେଖର ସ୍ୱରୂପଙ୍କୁ ସମର୍ପିତ ପବିତ୍ର ନାମ-ଜପ ମନ୍ତ୍ର। 'ଚନ୍ଦ୍ରଶେଖର' ଅର୍ଥ ମସ୍ତକରେ ଚନ୍ଦ୍ର ଧାରଣ କରିଥିବା ଭଗବାନ। ଏହି ନାମ ଶିବଙ୍କ ଶାନ୍ତ, ସୌମ୍ୟ ଓ ଚନ୍ଦ୍ରଧାରୀ ସ୍ୱରୂପର ସ୍ମରଣ କରାଏ। ଶିବଭକ୍ତି, ମାନସିକ ଶାନ୍ତି, ଧ୍ୟାନ ଓ ନାମ-ସ୍ମରଣ ପାଇଁ ଏହା ଜପ କରାଯାଏ।",
+        "ne": "ॐ चन्द्रशेखराय नमः भगवान् शिवको चन्द्रशेखर स्वरूपमा समर्पित पवित्र नाम-जप मन्त्र हो। 'चन्द्रशेखर' को अर्थ मस्तकमा चन्द्रमा धारण गर्ने भगवान् हो। यो नामले शिवको शान्त, सौम्य र चन्द्रधारी स्वरूपको स्मरण गराउँछ। यसको जप शिवभक्ति, मानसिक शान्ति, ध्यान र नाम-स्मरणका लागि गरिन्छ।",
+        "fr": "Om Chandrashekharaya Namah est un mantra sacré dédié au Seigneur Shiva sous sa forme de Chandrashekhara. Ce nom désigne le Seigneur qui porte la lune sur sa tête et évoque la forme sereine de Shiva. Il est récité dans la dévotion, la méditation et la prière pour la paix intérieure.",
+        "de": "Om Chandrashekharaya Namah ist ein heiliges Namensmantra für Shiva als Chandrashekhara. Der Name bezeichnet den Herrn, der den Mond auf seinem Haupt trägt, und erinnert an Shivas friedvolle Gestalt. Es wird in Hingabe, Meditation und im Gebet um inneren Frieden gechantet.",
+        "es": "Om Chandrashekharaya Namah es un mantra devocional sagrado dedicado al Señor Shiva como Chandrashekhara. El nombre alude al Señor que lleva la luna en su cabeza y evoca la forma serena de Shiva. Se recita en devoción, meditación y oración por la paz interior.",
+        "pt": "Om Chandrashekharaya Namah é um mantra devocional sagrado dedicado ao Senhor Shiva como Chandrashekhara. O nome refere-se ao Senhor que traz a lua sobre a cabeça e evoca a forma serena de Shiva. É entoado em devoção, meditação e prece pela paz interior.",
+        "id": "Om Chandrashekharaya Namah adalah mantra nama suci yang dipersembahkan kepada Dewa Siwa sebagai Chandrashekhara. Nama ini merujuk pada Tuhan yang menyematkan bulan di kepala-Nya dan mengingatkan pada wujud Siwa yang tenang. Mantra ini dilantunkan dalam bakti, meditasi, dan doa untuk ketenangan batin.",
+        "th": "โอม จันทรเศขรายะ นะมะห์ เป็นมนต์อันศักดิ์สิทธิ์ที่อุทิศแด่พระศิวะในพระนามจันทรเศขร ซึ่งหมายถึงพระผู้ทรงประดับพระจันทร์เสี้ยวไว้บนพระเศียร อันสื่อถึงความสงบเยือกเย็นของพระศิวะ นิยมสวดเพื่อความภักดี การทำสมาธิ และความสงบภายในใจ"
       },
       "meaning": {
         "hi": "मस्तक पर चन्द्रमा धारण करने वाले भगवान चन्द्रशेखर शिव को नमन।",
-        "en": "Salutations to Lord Shiva as Chandrashekhara, the one who bears the moon upon his head."
+        "en": "Salutations to Lord Shiva as Chandrashekhara, the one who bears the moon upon his head.",
+        "sa": "मस्तके चन्द्रं धारयते भगवते चन्द्रशेखराय शिवाय नमः।",
+        "pa": "ਮੱਥੇ 'ਤੇ ਚੰਦਰਮਾ ਧਾਰਨ ਕਰਨ ਵਾਲੇ ਭਗਵਾਨ ਚੰਦਰਸ਼ੇਖਰ ਸ਼ਿਵ ਨੂੰ ਨਮਨ।",
+        "gu": "મસ્તક પર ચંદ્ર ધારણ કરનાર ભગવાન ચંદ્રશેખર શિવને નમન.",
+        "mr": "मस्तकावर चंद्र धारण करणाऱ्या भगवान चन्द्रशेखर शिवाला वंदन.",
+        "bn": "মস্তকে চন্দ্র ধারণকারী ভগবান চন্দ্রশেখর শিবকে প্রণাম।",
+        "as": "মূৰত চন্দ্ৰ ধাৰণ কৰা ভগৱান চন্দ্ৰশেখৰ শিৱক প্ৰণাম।",
+        "ta": "தலையில் சந்திரனைத் தரித்தருளும் சந்திரசேகர சிவபெருமானுக்கு வணக்கம்.",
+        "te": "శిరస్సుపై చంద్రుని ధరించిన చంద్రశేఖర శివునికి నమస్కారాలు.",
+        "kn": "ತಲೆಯ ಮೇಲೆ ಚಂದ್ರನನ್ನು ಧರಿಸಿರುವ ಭಗವಾನ್ ಚಂದ್ರಶೇಖರ ಶಿವನಿಗೆ ನಮನಗಳು.",
+        "ml": "ശിരസ്സിൽ ചന്ദ്രനെ ധരിക്കുന്ന ഭഗവാൻ ചന്ദ്രശേഖര ശിവന് നമസ്കാരം.",
+        "or": "ମସ୍ତକରେ ଚନ୍ଦ୍ର ଧାରଣ କରିଥିବା ଭଗବାନ ଚନ୍ଦ୍ରଶେଖର ଶିବଙ୍କୁ ନମସ୍କାର।",
+        "ne": "मस्तकमा चन्द्रमा धारण गर्नुहुने भगवान् चन्द्रशेखर शिवलाई नमन।",
+        "fr": "Salutations au Seigneur Shiva sous la forme de Chandrashekhara, celui qui porte la lune sur sa tête.",
+        "de": "Ehrerbietung an Shiva als Chandrashekhara, denjenigen, der den Mond auf seinem Haupt trägt.",
+        "es": "Saludos al Señor Shiva como Chandrashekhara, aquel que lleva la luna sobre su cabeza.",
+        "pt": "Saudações ao Senhor Shiva como Chandrashekhara, aquele que traz a lua sobre a cabeça.",
+        "id": "Sembah sujud kepada Dewa Siwa sebagai Chandrashekhara, yang menyematkan bulan di kepala-Nya.",
+        "th": "ขอนอบน้อมแด่พระศิวะในพระนามจันทรเศขร พระผู้ทรงประดับดวงจันทร์ไว้บนพระเศียร"
       },
       "keywords": {
         "hi": [
@@ -77,6 +167,150 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "चन्द्रशेखरमन्त्रः",
+          "चन्द्रशेखरः",
+          "शिवमन्त्रः",
+          "महादेवः",
+          "सोमः",
+          "चन्द्रधारी शिवः"
+        ],
+        "pa": [
+          "ਚੰਦਰਸ਼ੇਖਰ ਮੰਤਰ",
+          "ਚੰਦਰਸ਼ੇਖਰ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ",
+          "ਸੋਮ",
+          "ਚੰਦਰਧਾਰੀ ਸ਼ਿਵ"
+        ],
+        "gu": [
+          "ચંદ્રશેખર મંત્ર",
+          "ચંદ્રશેખર",
+          "શિવ મંત્ર",
+          "મહાદેવ",
+          "સોમ",
+          "ચંદ્રધારી શિવ"
+        ],
+        "mr": [
+          "चन्द्रशेखर मंत्र",
+          "चन्द्रशेखर",
+          "शिव मंत्र",
+          "महादेव",
+          "सोम",
+          "चन्द्रधारी शिव"
+        ],
+        "bn": [
+          "চন্দ্রশেখর মন্ত্র",
+          "চন্দ্রশেখর",
+          "শিব মন্ত্র",
+          "মহাদেব",
+          "সোম",
+          "চন্দ্রধারী শিব"
+        ],
+        "as": [
+          "চন্দ্ৰশেখৰ মন্ত্ৰ",
+          "চন্দ্ৰশেখৰ",
+          "শিৱ মন্ত্ৰ",
+          "মহাদেৱ",
+          "সোম",
+          "চন্দ্ৰধাৰী শিৱ"
+        ],
+        "ta": [
+          "சந்திரசேகர மந்திரம்",
+          "சந்திரசேகரர்",
+          "சிவ மந்திரம்",
+          "மகாதேவன்",
+          "சோமன்",
+          "சந்திரதாரி சிவன்"
+        ],
+        "te": [
+          "చంద్రశేఖర మంత్రం",
+          "చంద్రశేఖర",
+          "శివ మంత్రం",
+          "మహాదేవ",
+          "సోమ",
+          "చంద్రధారి శివుడు"
+        ],
+        "kn": [
+          "ಚಂದ್ರಶೇಖರ ಮಂತ್ರ",
+          "ಚಂದ್ರಶೇಖರ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಮಹಾದೇವ",
+          "ಸೋಮ",
+          "ಚಂದ್ರಧಾರಿ ಶಿವ"
+        ],
+        "ml": [
+          "ചന്ദ്രശേഖര മന്ത്രം",
+          "ചന്ദ്രശേഖരൻ",
+          "ശിവ മന്ത്രം",
+          "മഹാദേവൻ",
+          "സോമൻ",
+          "ചന്ദ്രധാരി ശിവൻ"
+        ],
+        "or": [
+          "ଚନ୍ଦ୍ରଶେଖର ମନ୍ତ୍ର",
+          "ଚନ୍ଦ୍ରଶେଖର",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ମହାଦେବ",
+          "ସୋମ",
+          "ଚନ୍ଦ୍ରଧାରୀ ଶିବ"
+        ],
+        "ne": [
+          "चन्द्रशेखर मन्त्र",
+          "चन्द्रशेखर",
+          "शिव मन्त्र",
+          "महादेव",
+          "सोम",
+          "चन्द्रधारी शिव"
+        ],
+        "fr": [
+          "mantra chandrashekhara",
+          "chandrashekhara",
+          "mantra shiva",
+          "mahadev",
+          "soma",
+          "shiva portant la lune"
+        ],
+        "de": [
+          "chandrashekhara mantra",
+          "chandrashekhara",
+          "shiva mantra",
+          "mahadev",
+          "soma",
+          "mondtragender shiva"
+        ],
+        "es": [
+          "mantra chandrashekhara",
+          "chandrashekhara",
+          "mantra shiva",
+          "mahadev",
+          "soma",
+          "shiva portador de la luna"
+        ],
+        "pt": [
+          "mantra chandrashekhara",
+          "chandrashekhara",
+          "mantra shiva",
+          "mahadev",
+          "soma",
+          "shiva portador da lua"
+        ],
+        "id": [
+          "mantra chandrashekhara",
+          "chandrashekhara",
+          "mantra siwa",
+          "mahadewa",
+          "soma",
+          "siwa pembawa bulan"
+        ],
+        "th": [
+          "มนต์พระจันทรเศขร",
+          "จันทรเศขร",
+          "มนต์พระศิวะ",
+          "มหาเทพ",
+          "โสมะ",
+          "พระศิวะ"
         ]
       },
       "audio": "chandrashekhara_mantra.mp3"

@@ -4,26 +4,116 @@
   "category": "venkatesh_srinivas",
   "title": {
     "hi": "ॐ श्रीनिवासाय विद्महे वेंकटेशाय धीमहि। तन्नो विष्णुः प्रचोदयात्॥",
-    "en": "Venkatesha Gayatri"
+    "en": "Venkatesha Gayatri",
+    "sa": "वेंकटेशगायत्री",
+    "pa": "ਵੇਂਕਟੇਸ਼ ਗਾਇਤਰੀ",
+    "gu": "વેંકટેશ ગાયત્રી",
+    "mr": "वेंकटेश गायत्री",
+    "bn": "বেঙ্কটেশ গায়ত্রী",
+    "as": "বেংকটেশ গায়ত্ৰী",
+    "ta": "வெங்கடேச காயத்ரி",
+    "te": "వేంకటేశ గాయత్రి",
+    "kn": "ವೆಂಕಟೇಶ ಗಾಯತ್ರಿ",
+    "ml": "വെങ്കിടേശ ഗായത്രി",
+    "or": "ଭେଙ୍କଟେଶ ଗାୟତ୍ରୀ",
+    "ne": "वेंकटेश गायत्री",
+    "fr": "Venkatesha Gayatri",
+    "de": "Venkatesha Gayatri",
+    "es": "Venkatesha Gayatri",
+    "pt": "Venkatesha Gayatri",
+    "id": "Venkatesha Gayatri",
+    "th": "เวงกเฏศะ คายตรี"
   },
   "mantras": [
     {
       "id": "venkatesha_gayatri",
       "title": {
         "hi": "ॐ श्रीनिवासाय विद्महे वेंकटेशाय धीमहि। तन्नो विष्णुः प्रचोदयात्॥",
-        "en": "Venkatesha Gayatri"
+        "en": "Venkatesha Gayatri",
+        "sa": "वेंकटेशगायत्री",
+        "pa": "ਵੇਂਕਟੇਸ਼ ਗਾਇਤਰੀ",
+        "gu": "વેંકટેશ ગાયત્રી",
+        "mr": "वेंकटेश गायत्री",
+        "bn": "বেঙ্কটেশ গায়ত্রী",
+        "as": "বেংকটেশ গায়ত্ৰী",
+        "ta": "வெங்கடேச காயத்ரி",
+        "te": "వేంకటేశ గాయత్రి",
+        "kn": "ವೆಂಕಟೇಶ ಗಾಯತ್ರಿ",
+        "ml": "വെങ്കിടേശ ഗായത്രി",
+        "or": "ଭେଙ୍କଟେଶ ଗାୟତ୍ରୀ",
+        "ne": "वेंकटेश गायत्री",
+        "fr": "Venkatesha Gayatri",
+        "de": "Venkatesha Gayatri",
+        "es": "Venkatesha Gayatri",
+        "pt": "Venkatesha Gayatri",
+        "id": "Venkatesha Gayatri",
+        "th": "เวงกเฏศะ คายตรี"
       },
       "mantra": {
         "hi": "ॐ श्रीनिवासाय विद्महे वेंकटेशाय धीमहि। तन्नो विष्णुः प्रचोदयात्॥",
-        "en": "Om Srinivasaya Vidmahe Venkateshaya Dhimahi Tanno Vishnuh Prachodayat"
+        "en": "Om Srinivasaya Vidmahe Venkateshaya Dhimahi Tanno Vishnuh Prachodayat",
+        "sa": "ॐ श्रीनिवासाय विद्महे वेंकटेशाय धीमहि। तन्नो विष्णुः प्रचोदयात्॥",
+        "pa": "ॐ ਸ਼੍ਰੀਨਿਵਾਸਾਯ ਵਿਦ੍ਮਹੇ ਵੇਂਕਟੇਸ਼ਾਯ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਵਿਸ਼੍ਣੁਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ શ્રીનિવાસાય વિદ્મહે વેંકટેશાય ધીમહિ। તન્નો વિષ્ણુઃ પ્રચોદયાત્॥",
+        "mr": "ॐ श्रीनिवासाय विद्महे वेंकटेशाय धीमहि। तन्नो विष्णुः प्रचोदयात्॥",
+        "bn": "ॐ শ্রীনিবাসায বিদ্মহে বেংকটেশায ধীমহি। তন্নো বিষ্ণুঃ প্রচোদযাত্॥",
+        "as": "ॐ শ্ৰীনিৱাসায ৱিদ্মহে ৱেংকটেশায ধীমহি। তন্নো ৱিষ্ণুঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் ஶ்ரீநிவாஸாய வித்மஹே வேம்கடேஶாய தீமஹி. தந்நோ விஷ்ணுஃ ப்ரசோதயாத்..",
+        "te": "ఓం శ్రీనివాసాయ విద్మహే వేంకటేశాయ ధీమహి। తన్నో విష్ణుః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಶ್ರೀನಿವಾಸಾಯ ವಿದ್ಮಹೇ ವೇಂಕಟೇಶಾಯ ಧೀಮಹಿ। ತನ್ನೋ ವಿಷ್ಣುಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം ശ്രീനിവാസായ വിദ്മഹേ വേംകടേശായ ധീമഹി। തന്നോ വിഷ്ണുഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ ଶ୍ରୀନିବାସାଯ ବିଦ୍ମହେ ବେଂକଟେଶାଯ ଧୀମହି। ତନ୍ନୋ ବିଷ୍ଣୁଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ श्रीनिवासाय विद्महे वेंकटेशाय धीमहि। तन्नो विष्णुः प्रचोदयात्॥",
+        "fr": "Om Srinivasaya Vidmahe Venkateshaya Dhimahi Tanno Vishnuh Prachodayat",
+        "de": "Om Srinivasaya Vidmahe Venkateshaya Dhimahi Tanno Vishnuh Prachodayat",
+        "es": "Om Srinivasaya Vidmahe Venkateshaya Dhimahi Tanno Vishnuh Prachodayat",
+        "pt": "Om Srinivasaya Vidmahe Venkateshaya Dhimahi Tanno Vishnuh Prachodayat",
+        "id": "Om Srinivasaya Vidmahe Venkateshaya Dhimahi Tanno Vishnuh Prachodayat",
+        "th": "Om Srinivasaya Vidmahe Venkateshaya Dhimahi Tanno Vishnuh Prachodayat"
       },
       "description": {
         "hi": "वेंकटेश/श्रीनिवास के स्मरण का गायत्री रूप।",
-        "en": "A Gayatri-style invocation of Venkatesha/Srinivasa."
+        "en": "A Gayatri-style invocation of Venkatesha/Srinivasa.",
+        "sa": "वेंकटेश-श्रीनिवासयोः स्मरणाय गायत्रीरूपमन्त्रः।",
+        "pa": "ਵੇਂਕਟੇਸ਼ / ਸ੍ਰੀਨਿਵਾਸ ਦੇ ਸਿਮਰਨ ਦਾ ਗਾਇਤਰੀ ਰੂਪ ਮੰਤਰ।",
+        "gu": "વેંકટેશ / શ્રીનિવાસના સ્મરણનું ગાયત્રી સ્વરૂપ.",
+        "mr": "वेंकटेश / श्रीनिवास यांच्या स्मरणाचे गायत्री रूप.",
+        "bn": "বেঙ্কটেশ / শ্রীনিবাসের স্মরণের গায়ত্রী রূপ।",
+        "as": "বেংকটেশ / শ্ৰীনিবাসৰ স্মৰণৰ গায়ত্ৰী ৰূপ।",
+        "ta": "வெங்கடேசர் / ஸ்ரீனிவாசரை நினைவுகூரும் காயத்ரி வடிவ மந்திரம்.",
+        "te": "వేంకటేశ్వర / శ్రీనివాసుని స్మరించే గాయత్రీ రూప మంత్రం.",
+        "kn": "ವೆಂಕಟೇಶ / ಶ್ರೀನಿವಾಸರ ಸ್ಮರಣೆಯ ಗಾಯತ್ರಿ ರೂಪ.",
+        "ml": "വെങ്കിടേശ / ശ്രീനിവാസ സ്മരണയ്ക്കുള്ള ഗായത്രി രൂപത്തിലുള്ള മന്ത്രം.",
+        "or": "ଭେଙ୍କଟେଶ / ଶ୍ରୀନିବାସଙ୍କ ସ୍ମରଣର ଗାୟତ୍ରୀ ରୂପ।",
+        "ne": "वेंकटेश / श्रीनिवासको स्मरणको गायत्री रूप।",
+        "fr": "Une invocation de style Gayatri dédiée à Venkatesha / Srinivasa.",
+        "de": "Eine Anrufung im Gayatri-Stil von Venkatesha / Srinivasa.",
+        "es": "Una invocación de estilo Gayatri dedicada a Venkatesha / Srinivasa.",
+        "pt": "Uma invocação em estilo Gayatri de Venkatesha / Srinivasa.",
+        "id": "Seruan bergaya Gayatri untuk mengenang Venkatesha / Srinivasa.",
+        "th": "บทสวดอัญเชิญแบบคายตรีเพื่อระลึกถึงพระเวงกเฏศวร (พระศรีนิวาส)"
       },
       "meaning": {
         "hi": "मैं भगवान Venkatesh Srinivas को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Venkatesh Srinivas."
+        "en": "I bow to Lord Venkatesh Srinivas.",
+        "sa": "अहं भगवते वेंकटेश-श्रीनिवासाय प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਵੇਂਕਟੇਸ਼ ਸ੍ਰੀਨਿਵਾਸ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન વેંકટેશ શ્રીનિવાસને પ્રણામ કરું છું.",
+        "mr": "मी भगवान वेंकटेश श्रीनिवास यांना वंदन करतो.",
+        "bn": "আমি ভগবান বেঙ্কটেশ শ্রীনিবাসকে প্রণাম করি।",
+        "as": "মই ভগৱান বেংকটেশ শ্ৰীনিবাসক প্ৰণাম জনাওঁ।",
+        "ta": "பகவான் வெங்கடேச ஸ்ரீனிவாசப் பெருமாளை நான் வணங்குகிறேன்.",
+        "te": "నేను శ్రీ వేంకటేశ్వర శ్రీనివాస స్వామికి నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಭಗವಾನ್ ವೆಂಕಟೇಶ ಶ್ರೀನಿವಾಸನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഭഗവാൻ വെങ്കിടേശ ശ്രീനിവാസനെ വന്ദിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ଭେଙ୍କଟେଶ ଶ୍ରୀନିବାସଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान वेंकटेश श्रीनिवासलाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant le Seigneur Venkatesh Srinivas.",
+        "de": "Ich verneige mich vor Gott Venkatesh Srinivas.",
+        "es": "Me inclino ante el Señor Venkatesh Srinivas.",
+        "pt": "Eu me curvo diante do Senhor Venkatesh Srinivas.",
+        "id": "Saya bersujud kepada Dewa Venkatesh Srinivas.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระเวงกเฏศวร ศรีนิวาส"
       },
       "keywords": {
         "hi": [
@@ -33,6 +123,101 @@
           "venkatesh srinivas",
           "venkatesh",
           "srinivas"
+        ],
+        "sa": [
+          "वेंकटेशः",
+          "श्रीनिवासः",
+          "वेंकटेशगायत्री"
+        ],
+        "pa": [
+          "ਵੇਂਕਟੇਸ਼",
+          "ਸ੍ਰੀਨਿਵਾਸ",
+          "ਵੇਂਕਟੇਸ਼ ਗਾਇਤਰੀ"
+        ],
+        "gu": [
+          "વેંકટેશ",
+          "શ્રીનિવાસ",
+          "વેંકટેશ ગાયત્રી"
+        ],
+        "mr": [
+          "वेंकटेश",
+          "श्रीनिवास",
+          "वेंकटेश गायत्री"
+        ],
+        "bn": [
+          "বেঙ্কটেশ",
+          "শ্রীনিবাস",
+          "বেঙ্কটেশ গায়ত্রী"
+        ],
+        "as": [
+          "বেংকটেশ",
+          "শ্ৰীনিবাস",
+          "বেংকটেশ গায়ত্ৰী"
+        ],
+        "ta": [
+          "வெங்கடேசன்",
+          "ஸ்ரீனிவாசன்",
+          "வெங்கடேச காயத்ரி"
+        ],
+        "te": [
+          "వేంకటేశ్వర",
+          "శ్రీనివాస",
+          "వేంకటేశ గాయత్రి"
+        ],
+        "kn": [
+          "ವೆಂಕಟೇಶ",
+          "ಶ್ರೀನಿವಾಸ",
+          "ವೆಂಕಟೇಶ ಗಾಯತ್ರಿ"
+        ],
+        "ml": [
+          "വെങ്കിടേശൻ",
+          "ശ്രീനിവാസൻ",
+          "വെങ്കിടേശ ഗായത്രി"
+        ],
+        "or": [
+          "ଭେଙ୍କଟେଶ",
+          "ଶ୍ରୀନିବାସ",
+          "ଭେଙ୍କଟେଶ ଗାୟତ୍ରୀ"
+        ],
+        "ne": [
+          "वेंकटेश",
+          "श्रीनिवास",
+          "वेंकटेश गायत्री"
+        ],
+        "fr": [
+          "venkatesh srinivas",
+          "venkatesh",
+          "srinivas",
+          "venkatesha gayatri"
+        ],
+        "de": [
+          "venkatesh srinivas",
+          "venkatesh",
+          "srinivas",
+          "venkatesha gayatri"
+        ],
+        "es": [
+          "venkatesh srinivas",
+          "venkatesh",
+          "srinivas",
+          "venkatesha gayatri"
+        ],
+        "pt": [
+          "venkatesh srinivas",
+          "venkatesh",
+          "srinivas",
+          "venkatesha gayatri"
+        ],
+        "id": [
+          "venkatesh srinivas",
+          "venkatesh",
+          "srinivas",
+          "venkatesha gayatri"
+        ],
+        "th": [
+          "พระเวงกเฏศวร",
+          "พระศรีนิวาส",
+          "เวงกเฏศะ คายตรี"
         ]
       },
       "audio": ""

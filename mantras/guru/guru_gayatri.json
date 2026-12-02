@@ -4,26 +4,116 @@
   "category": "guru",
   "title": {
     "hi": "गुरु गायत्री मंत्र",
-    "en": "Guru Gayatri Mantra"
+    "en": "Guru Gayatri Mantra",
+    "sa": "गुरुगायत्रीमन्त्रः",
+    "pa": "ਗੁਰੂ ਗਾਇਤਰੀ ਮੰਤਰ",
+    "gu": "ગુરુ ગાયત્રી મંત્ર",
+    "mr": "गुरु गायत्री मंत्र",
+    "bn": "গুরু গায়ত্রী মন্ত্র",
+    "as": "গুৰু গায়ত্ৰী মন্ত্ৰ",
+    "ta": "குரு காயத்ரி மந்திரம்",
+    "te": "గురు గాయత్రీ మంత్రం",
+    "kn": "ಗುರು ಗಾಯತ್ರಿ ಮಂತ್ರ",
+    "ml": "ഗുരു ഗായത്രി മന്ത്രം",
+    "or": "ଗୁରୁ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+    "ne": "गुरु गायत्री मन्त्र",
+    "fr": "Mantra Gayatri du Guru",
+    "de": "Guru-Gayatri-Mantra",
+    "es": "Mantra Gayatri del Gurú",
+    "pt": "Mantra Gayatri do Guru",
+    "id": "Mantra Gayatri Guru",
+    "th": "มนต์คุรุคายตรี (Guru Gayatri)"
   },
   "mantras": [
     {
       "id": "guru_gayatri",
       "title": {
         "hi": "गुरु गायत्री मंत्र",
-        "en": "Guru Gayatri Mantra"
+        "en": "Guru Gayatri Mantra",
+        "sa": "गुरुगायत्रीमन्त्रः",
+        "pa": "ਗੁਰੂ ਗਾਇਤਰੀ ਮੰਤਰ",
+        "gu": "ગુરુ ગાયત્રી મંત્ર",
+        "mr": "गुरु गायत्री मंत्र",
+        "bn": "গুরু গায়ত্রী মন্ত্র",
+        "as": "গুৰু গায়ত্ৰী মন্ত্ৰ",
+        "ta": "குரு காயத்ரி மந்திரம்",
+        "te": "గురు గాయత్రీ మంత్రం",
+        "kn": "ಗುರು ಗಾಯತ್ರಿ ಮಂತ್ರ",
+        "ml": "ഗുരു ഗായത്രി മന്ത്രം",
+        "or": "ଗୁରୁ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+        "ne": "गुरु गायत्री मन्त्र",
+        "fr": "Mantra Gayatri du Guru",
+        "de": "Guru-Gayatri-Mantra",
+        "es": "Mantra Gayatri del Gurú",
+        "pt": "Mantra Gayatri do Guru",
+        "id": "Mantra Gayatri Guru",
+        "th": "มนต์คุรุคายตรี (Guru Gayatri)"
       },
       "mantra": {
         "hi": "ॐ गुरुदेवाय विद्महे परब्रह्मणे धीमहि । तन्नो गुरुः प्रचोदयात् ॥",
-        "en": "Om Gurudevaya Vidmahe Parabrahmane Dhimahi. Tanno Guruh Prachodayat."
+        "en": "Om Gurudevaya Vidmahe Parabrahmane Dhimahi. Tanno Guruh Prachodayat.",
+        "sa": "ॐ गुरुदेवाय विद्महे परब्रह्मणे धीमहि । तन्नो गुरुः प्रचोदयात् ॥",
+        "pa": "ॐ ਗੁਰੁਦੇਵਾਯ ਵਿਦ੍ਮਹੇ ਪਰਬ੍ਰਹ੍ਮਣੇ ਧੀਮਹਿ । ਤਨ੍ਨੋ ਗੁਰੁਹ ਪ੍ਰਚੋਦਯਾਤ੍ ॥",
+        "gu": "ૐ ગુરુદેવાય વિદ્મહે પરબ્રહ્મણે ધીમહિ । તન્નો ગુરુઃ પ્રચોદયાત્ ॥",
+        "mr": "ॐ गुरुदेवाय विद्महे परब्रह्मणे धीमहि । तन्नो गुरुः प्रचोदयात् ॥",
+        "bn": "ॐ গুরুদেবায বিদ্মহে পরব্রহ্মণে ধীমহি । তন্নো গুরুঃ প্রচোদযাত্ ॥",
+        "as": "ॐ গুৰুদেৱায ৱিদ্মহে পৰব্ৰহ্মণে ধীমহি । তন্নো গুৰুঃ প্ৰচোদযাত্ ॥",
+        "ta": "ஓம் குருதேவாய வித்மஹே பரப்ரஹ்மணே தீமஹி . தந்நோ குருஃ ப்ரசோதயாத் ..",
+        "te": "ఓం గురుదేవాయ విద్మహే పరబ్రహ్మణే ధీమహి । తన్నో గురుః ప్రచోదయాత్ ॥",
+        "kn": "ಓಂ ಗುರುದೇವಾಯ ವಿದ್ಮಹೇ ಪರಬ್ರಹ್ಮಣೇ ಧೀಮಹಿ । ತನ್ನೋ ಗುರುಃ ಪ್ರಚೋದಯಾತ್ ॥",
+        "ml": "ഓം ഗുരുദേവായ വിദ്മഹേ പരബ്രഹ്മണേ ധീമഹി । തന്നോ ഗുരുഃ പ്രചോദയാത് ॥",
+        "or": "ଓଁ ଗୁରୁଦେବାଯ ବିଦ୍ମହେ ପରବ୍ରହ୍ମଣେ ଧୀମହି । ତନ୍ନୋ ଗୁରୁଃ ପ୍ରଚୋଦଯାତ୍ ॥",
+        "ne": "ॐ गुरुदेवाय विद्महे परब्रह्मणे धीमहि । तन्नो गुरुः प्रचोदयात् ॥",
+        "fr": "Om Gurudevaya Vidmahe Parabrahmane Dhimahi. Tanno Guruh Prachodayat.",
+        "de": "Om Gurudevaya Vidmahe Parabrahmane Dhimahi. Tanno Guruh Prachodayat.",
+        "es": "Om Gurudevaya Vidmahe Parabrahmane Dhimahi. Tanno Guruh Prachodayat.",
+        "pt": "Om Gurudevaya Vidmahe Parabrahmane Dhimahi. Tanno Guruh Prachodayat.",
+        "id": "Om Gurudevaya Vidmahe Parabrahmane Dhimahi. Tanno Guruh Prachodayat.",
+        "th": "Om Gurudevaya Vidmahe Parabrahmane Dhimahi. Tanno Guruh Prachodayat."
       },
       "description": {
         "hi": "गुरु-तत्त्व, ज्ञान और मार्गदर्शन के प्रति श्रद्धा के लिए प्रचलित गायत्री शैली का मंत्र।",
-        "en": "A devotional chant associated with Guru Gayatri Mantra, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "en": "A devotional chant associated with Guru Gayatri Mantra, traditionally used for remembrance, reflection, and focused spiritual practice.",
+        "sa": "गुरुतत्त्वं ज्ञानं मार्गदर्शनं च प्रति श्रद्धाभावार्थं प्रचलितः गायत्रीच्छन्दोमन्त्रः।",
+        "pa": "ਗੁਰੂ-ਤੱਤ, ਗਿਆਨ ਅਤੇ ਮਾਰਗਦਰਸ਼ਨ ਪ੍ਰਤੀ ਸ਼ਰਧਾ ਲਈ ਪ੍ਰਚਲਿਤ ਗਾਇਤਰੀ ਸ਼ੈਲੀ ਦਾ ਮੰਤਰ।",
+        "gu": "ગુરુ-તત્ત્વ, જ્ઞાન અને માર્ગદર્શન પ્રત્યે શ્રદ્ધા માટે પ્રચલિત ગાયત્રી શૈલીનો મંત્ર.",
+        "mr": "गुरु-तत्त्व, ज्ञान आणि मार्गदर्शनाबद्दल श्रद्धा व्यक्त करण्यासाठी प्रचलित गायत्री शैलीचा मंत्र.",
+        "bn": "গুরু-তত্ত্ব, জ্ঞান ও পথনির্দেশের প্রতি শ্রদ্ধা নিবেদনের জন্য প্রচলিত গায়ত্রী শৈলীর মন্ত্র।",
+        "as": "গুৰু-তত্ত্ব, জ্ঞান আৰু পথপ্ৰদৰ্শনৰ প্ৰতি শ্ৰদ্ধা জনোৱাৰ বাবে প্ৰচলিত গায়ত্ৰী শৈলীৰ মন্ত্ৰ।",
+        "ta": "குரு தத்துவம், ஞானம் மற்றும் வழிகாட்டுதலின் மீதான பக்திக்காகப் பாராயணம் செய்யப்படும் காயத்ரி பாணி மந்திரம்.",
+        "te": "గురు తత్త్వం, జ్ఞానం మరియు మార్గదర్శకత్వం పట్ల భక్తి కోసం ప్రసిద్ధమైన గాయత్రీ శైలి మంత్రం.",
+        "kn": "ಗುರು-ತತ್ತ್ವ, ಜ್ಞಾನ ಮತ್ತು ಮಾರ್ಗದರ್ಶನದ ಬಗ್ಗೆ ಭಕ್ತಿಗಾಗಿ ಪ್ರಚಲಿತವಿರುವ ಗಾಯತ್ರಿ ಶೈಲಿಯ ಮಂತ್ರ.",
+        "ml": "ഗുരുതത്ത്വം, ജ്ഞാനം, മാർഗ്ഗദർശനം എന്നിവയോടുള്ള ഭക്തിക്കായി ചൊല്ലുന്ന പ്രശസ്തമായ ഗായത്രി ശൈലിയിലുള്ള മന്ത്രം.",
+        "or": "ଗୁରୁ-ତତ୍ତ୍ୱ, ଜ୍ଞାନ ଏବଂ ମାର୍ଗଦର୍ଶନ ପ୍ରତି ଶ୍ରଦ୍ଧା ପାଇଁ ପ୍ରଚଳିତ ଗାୟତ୍ରୀ ଶୈଳୀର ମନ୍ତ୍ର।",
+        "ne": "गुरु-तत्त्व, ज्ञान र मार्गदर्शनप्रतिको श्रद्धाका लागि प्रचलित गायत्री शैलीको मन्त्र।",
+        "fr": "Mantra de style Gayatri dédié à la vénération du principe du Guru, de la sagesse et de la guidance spirituelle.",
+        "de": "Mantra im Gayatri-Stil zur Verehrung des Guru-Prinzips, der Weisheit und der spirituellen Führung.",
+        "es": "Mantra de estilo Gayatri dedicado a la reverencia hacia el principio del Gurú, la sabiduría y la guía espiritual.",
+        "pt": "Mantra no estilo Gayatri dedicado à reverência ao princípio do Guru, à sabedoria e à orientação espiritual.",
+        "id": "Mantra bergaya Gayatri yang dipanjatkan untuk menghormati prinsip Guru, kebijaksanaan, dan bimbingan spiritual.",
+        "th": "มนต์ทำนองคายตรีอันศักดิ์สิทธิ์เพื่อบูชาพระคุรุ ปัญญาญาณ และการนำทางแห่งธรรม"
       },
       "meaning": {
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
+        "sa": "अयं जपः सम्बद्धम् आराध्यम् आध्यात्मिकपरम्परां वा प्रति श्रद्धां स्मरणं दिव्यप्रेरणायाः भावं च प्रकाशयति।",
+        "pa": "ਇਹ ਜਪ ਸਬੰਧਤ ਇਸ਼ਟ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਨਾ ਦੀ ਭਾਵਨਾ ਨੂੰ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જપ સંબંધિત આરાધ્ય અથવા આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप संबंधित आराध्य दैवत किंवा आध्यात्मिक परंपरेबद्दल श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ সংশ্লিষ্ট আরাধ্য বা আধ্যাত্মিক পরম্পরার প্রতি শ্রদ্ধা, স্মরণ এবং আধ্যাত্মিক প্রেরণার ভাব প্রকাশ করে।",
+        "as": "এই জপে সংশ্লিষ্ট আৰাধ্য বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱ প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம் தொடர்புடைய இறைவன் அல்லது ஆன்மீக மரபின் மீதான பக்தி, நினைவுகூரல் மற்றும் ஆன்மீக உத்வேகத்தை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం సంబంధిత ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణ భావాన్ని వ్యక్తపరుస్తుంది.",
+        "kn": "ಈ ಜಪವು ಸಂಬಂಧಿತ ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಬಗ್ಗೆ ಭಕ್ತಿ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ബന്ധപ്പെട്ട ആരാധനാമൂർത്തിയോടോ ആത്മീയ പാരമ്പര്യത്തോടോ ഉള്ള ഭക്തി, സ്മരണ, ആത്മീയ പ്രചോദനം എന്നീ ഭാവങ്ങൾ പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ସମ୍ବନ୍ଧିତ ଆରାଧ୍ୟ କିମ୍ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବ ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप सम्बन्धित आराध्य वा आध्यात्मिक परम्पराप्रतिको श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime la révérence, le souvenir et l'aspiration spirituelle envers la tradition ou la divinité associée.",
+        "de": "Dieser Gesang drückt Ehrfurcht, Erinnerung und die innige Bitte um spirituelle Inspiration durch die jeweilige Tradition oder Gottheit aus.",
+        "es": "Este canto expresa reverencia, recuerdo y la intención devocional de buscar inspiración espiritual en la tradición o deidad asociada.",
+        "pt": "Este canto expressa reverência, lembrança e a intenção devocional de buscar inspiração espiritual na tradição ou divindade associada.",
+        "id": "Nyanyian suci ini mengungkapkan rasa hormat, pengingatan, dan niat tulus untuk memohon inspirasi spiritual melalui tradisi atau dewa terkait.",
+        "th": "บทสวดนี้แสดงถึงความเคารพ การระลึกถึง และความตั้งใจอันเปี่ยมศรัทธาในการน้อมรับแรงบันดาลใจทางจิตวิญญาณจากสายธรรมหรือองค์เทพ"
       },
       "keywords": {
         "hi": [
@@ -51,6 +141,170 @@
           "mantr",
           "guru gayatri matra",
           "matra"
+        ],
+        "sa": [
+          "गुरुगायत्रीमन्त्रः",
+          "गुरुगायत्री",
+          "गुरुः",
+          "मन्त्रः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः"
+        ],
+        "pa": [
+          "ਗੁਰੂ ਗਾਇਤਰੀ ਮੰਤਰ",
+          "ਗੁਰੂ ਗਾਇਤਰੀ",
+          "ਗੁਰੂ",
+          "ਮੰਤਰ",
+          "ਜਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ"
+        ],
+        "gu": [
+          "ગુરુ ગાયત્રી મંત્ર",
+          "ગુરુ ગાયત્રી",
+          "ગુરુ",
+          "મંત્ર",
+          "જપ",
+          "ધ્યાન",
+          "ભક્તિ"
+        ],
+        "mr": [
+          "गुरु गायत्री मंत्र",
+          "गुरु गायत्री",
+          "गुरु",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ती"
+        ],
+        "bn": [
+          "গুরু গায়ত্রী মন্ত্র",
+          "গুরু গায়ত্রী",
+          "গুরু",
+          "মন্ত্র",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "as": [
+          "গুৰু গায়ত্ৰী মন্ত্ৰ",
+          "গুৰু গায়ত্ৰী",
+          "গুৰু",
+          "মন্ত্ৰ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "ta": [
+          "குரு காயத்ரி மந்திரம்",
+          "குரு காயத்ரி",
+          "குரு",
+          "மந்திரம்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி"
+        ],
+        "te": [
+          "గురు గాయత్రీ మంత్రం",
+          "గురు గాయత్రి",
+          "గురువు",
+          "మంత్రం",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి"
+        ],
+        "kn": [
+          "ಗುರು ಗಾಯತ್ರಿ ಮಂತ್ರ",
+          "ಗುರು ಗಾಯತ್ರಿ",
+          "ಗುರು",
+          "ಮಂತ್ರ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ"
+        ],
+        "ml": [
+          "ഗുരു ഗായത്രി മന്ത്രം",
+          "ഗുരു ഗായത്രി",
+          "ഗുരു",
+          "മന്ത്രം",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി"
+        ],
+        "or": [
+          "ଗୁରୁ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+          "ଗୁରୁ ଗାୟତ୍ରୀ",
+          "ଗୁରୁ",
+          "ମନ୍ତ୍ର",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି"
+        ],
+        "ne": [
+          "गुरु गायत्री मन्त्र",
+          "गुरु गायत्री",
+          "गुरु",
+          "मन्त्र",
+          "जप",
+          "ध्यान",
+          "भक्ति"
+        ],
+        "fr": [
+          "mantra gayatri du guru",
+          "guru gayatri",
+          "gourou",
+          "guru",
+          "mantra",
+          "japa",
+          "méditation",
+          "dévotion"
+        ],
+        "de": [
+          "guru gayatri mantra",
+          "guru gayatri",
+          "guru",
+          "mantra",
+          "japa",
+          "meditation",
+          "hingabe"
+        ],
+        "es": [
+          "mantra gayatri del gurú",
+          "guru gayatri",
+          "gurú",
+          "guru",
+          "mantra",
+          "japa",
+          "meditación",
+          "devoción"
+        ],
+        "pt": [
+          "mantra gayatri do guru",
+          "guru gayatri",
+          "guru",
+          "mantra",
+          "japa",
+          "meditação",
+          "devoção"
+        ],
+        "id": [
+          "mantra gayatri guru",
+          "guru gayatri",
+          "guru",
+          "mantra",
+          "japa",
+          "meditasi",
+          "bakti"
+        ],
+        "th": [
+          "มนต์คุรุคายตรี",
+          "คุรุคายตรี",
+          "คุรุ",
+          "มนต์",
+          "ภาวนา",
+          "สมาธิ",
+          "ภักดี"
         ]
       },
       "audio": "guru_gayatri.mp3"

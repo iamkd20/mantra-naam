@@ -4,26 +4,116 @@
   "category": "shani_deva",
   "title": {
     "hi": "ॐ शं शनैश्चराय नमः",
-    "en": "Om Sham Shanaischaraya Namah"
+    "en": "Om Sham Shanaischaraya Namah",
+    "sa": "ॐ शं शनैश्चराय नमः",
+    "pa": "ਓਮ ਸ਼ੰ ਸ਼ਨੈਸ਼ਚਰਾਯ ਨਮਹ",
+    "gu": "ૐ શં શનૈશ્ચરાય નમઃ",
+    "mr": "ॐ शं शनैश्चराय नमः",
+    "bn": "ওঁ শং শনৈশ্চরায় নমঃ",
+    "as": "ওঁ শং শনৈশ্চৰায় নমঃ",
+    "ta": "ஓம் சம் சனைச்சராய நமஹ",
+    "te": "ఓం శం శనైశ్చరాయ నమః",
+    "kn": "ಓಂ ಶಂ ಶನೈಶ್ಚರಾಯ ನಮಃ",
+    "ml": "ഓം ശം ശനൈശ്ചരായ നമഃ",
+    "or": "ଓଁ ଶଂ ଶନୈଶ୍ଚରାୟ ନମଃ",
+    "ne": "ॐ शं शनैश्चराय नमः",
+    "fr": "Om Sham Shanaischaraya Namah",
+    "de": "Om Sham Shanaischaraya Namah",
+    "es": "Om Sham Shanaischaraya Namah",
+    "pt": "Om Sham Shanaischaraya Namah",
+    "id": "Om Sham Shanaischaraya Namah",
+    "th": "โอม ศัม ศไนศจรายะ นะมะห์"
   },
   "mantras": [
     {
       "id": "om_sham_shanaischaraya_namah",
       "title": {
         "hi": "ॐ शं शनैश्चराय नमः",
-        "en": "Om Sham Shanaischaraya Namah"
+        "en": "Om Sham Shanaischaraya Namah",
+        "sa": "ॐ शं शनैश्चराय नमः",
+        "pa": "ਓਮ ਸ਼ੰ ਸ਼ਨੈਸ਼ਚਰਾਯ ਨਮਹ",
+        "gu": "ૐ શં શનૈશ્ચરાય નમઃ",
+        "mr": "ॐ शं शनैश्चराय नमः",
+        "bn": "ওঁ শং শনৈশ্চরায় নমঃ",
+        "as": "ওঁ শং শনৈশ্চৰায় নমঃ",
+        "ta": "ஓம் சம் சனைச்சராய நமஹ",
+        "te": "ఓం శం శనైశ్చరాయ నమః",
+        "kn": "ಓಂ ಶಂ ಶನೈಶ್ಚರಾಯ ನಮಃ",
+        "ml": "ഓം ശം ശനൈശ്ചരായ നമഃ",
+        "or": "ଓଁ ଶଂ ଶନୈଶ୍ଚରାୟ ନମଃ",
+        "ne": "ॐ शं शनैश्चराय नमः",
+        "fr": "Om Sham Shanaischaraya Namah",
+        "de": "Om Sham Shanaischaraya Namah",
+        "es": "Om Sham Shanaischaraya Namah",
+        "pt": "Om Sham Shanaischaraya Namah",
+        "id": "Om Sham Shanaischaraya Namah",
+        "th": "โอม ศัม ศไนศจรายะ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ शं शनैश्चराय नमः ॥",
-        "en": "Om Sham Shanaischaraya Namah."
+        "en": "Om Sham Shanaischaraya Namah.",
+        "sa": "ॐ शं शनैश्चराय नमः ॥",
+        "pa": "ॐ ਸ਼ਂ ਸ਼ਨੈਸ਼੍ਚਰਾਯ ਨਮਹ ॥",
+        "gu": "ૐ શં શનૈશ્ચરાય નમઃ ॥",
+        "mr": "ॐ शं शनैश्चराय नमः ॥",
+        "bn": "ॐ শং শনৈশ্চরায নমঃ ॥",
+        "as": "ॐ শং শনৈশ্চৰায নমঃ ॥",
+        "ta": "ஓம் ஶம் ஶநைஶ்சராய நமஃ ..",
+        "te": "ఓం శం శనైశ్చరాయ నమః ॥",
+        "kn": "ಓಂ ಶಂ ಶನೈಶ್ಚರಾಯ ನಮಃ ॥",
+        "ml": "ഓം ശം ശനൈശ്ചരായ നമഃ ॥",
+        "or": "ଓଁ ଶଂ ଶନୈଶ୍ଚରାଯ ନମଃ ॥",
+        "ne": "ॐ शं शनैश्चराय नमः ॥",
+        "fr": "Om Sham Shanaischaraya Namah.",
+        "de": "Om Sham Shanaischaraya Namah.",
+        "es": "Om Sham Shanaischaraya Namah.",
+        "pt": "Om Sham Shanaischaraya Namah.",
+        "id": "Om Sham Shanaischaraya Namah.",
+        "th": "Om Sham Shanaischaraya Namah."
       },
       "description": {
         "hi": "शनि देव का लोकप्रिय बीज सहित नाम-मंत्र।",
-        "en": "A devotional chant associated with Om Sham Shanaischaraya Namah, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "en": "A devotional chant associated with Om Sham Shanaischaraya Namah, traditionally used for remembrance, reflection, and focused spiritual practice.",
+        "sa": "शनिदेवस्य लोकप्रियः बीजसहितः नाममन्त्रः।",
+        "pa": "ਸ਼ਨੀਦੇਵ ਦਾ ਹਰਮਨਪਿਆਰਾ ਬੀਜ ਸਹਿਤ ਨਾਮ ਮੰਤਰ।",
+        "gu": "શનિદેવનો લોકપ્રિય બીજ સહિત નામ મંત્ર.",
+        "mr": "शनिदेवांचा लोकप्रिय बीज सहित नाम मंत्र.",
+        "bn": "শনিদেবের জনপ্রিয় বীজযুক্ত নাম মন্ত্র।",
+        "as": "শনিদেৱৰ জনপ্ৰিয় বীজসহ নাম মন্ত্ৰ।",
+        "ta": "சனி பகவானுக்குரிய பீஜத்துடன் கூடிய மிகவும் பிரபலமான நாம மந்திரம்.",
+        "te": "శనీశ్వరుని బీజాక్షరంతో కూడిన ప్రజాదరణ పొందిన నామ మంత్రం.",
+        "kn": "ಶನಿದೇವರ ಜನಪ್ರಿಯ ಬೀಜ ಸಹಿತ ನಾಮ ಮಂತ್ರ.",
+        "ml": "ശനിദേവന്റെ ബീജാക്ഷരത്തോടുകൂടിയ ജനപ്രിയ നാമമന്ത്രം.",
+        "or": "ଶନିଦେବଙ୍କର ଲୋକପ୍ରିୟ ବୀଜ ସହିତ ନାମ ମନ୍ତ୍ର।",
+        "ne": "शनिदेवको लोकप्रिय बीज सहितको नाम मन्त्र।",
+        "fr": "Un mantra dévotionnel populaire incluant le Bija Sham, dédié au Seigneur Shani.",
+        "de": "Ein beliebtes Hingebungsmantra mit dem Sham-Bija, gewidmet Gott Shani.",
+        "es": "Un popular canto devocional con el mantra semilla Sham dedicado al Señor Shani.",
+        "pt": "Um cântico devocional popular com o Bija Sham dedicado ao Senhor Shani.",
+        "id": "Pelantunan bakti populer yang menyertakan Bija Sham untuk Dewa Shani.",
+        "th": "นามมนต์อันเป็นที่นิยมพร้อมพืชมนต์ ศัม เพื่อบูชาพระศนิเทวะ"
       },
       "meaning": {
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
+        "sa": "अयं जपः सम्बद्ध-आराध्यं वा आध्यात्मिकपरम्परां प्रति श्रद्धां स्मरणं च आध्यात्मिकप्रेरणायाः भावं च व्यनक्ति।",
+        "pa": "ਇਹ ਜਾਪ ਸਬੰਧਤ ਆਰਾਧਿਆ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਣਾ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જપ સંબંધિત આરાધ્ય અથવા આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप संबंधित आराध्य किंवा आध्यात्मिक परंपरेबद्दल श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ সংশ্লিষ্ট আরাধ্য বা আধ্যাত্মিক ঐতিহ্যের প্রতি শ্রদ্ধা, স্মরণ এবং আধ্যাত্মিক অনুপ্রেরণার অনুভূতি প্রকাশ করে।",
+        "as": "এই জপে সংশ্লিষ্ট আৰাধ্য বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱনা প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம் தொடர்புடைய இறைவன் அல்லது ஆன்மீக மரபின் மீதான பக்தி, நினைவுகூரல் மற்றும் ஆன்மீக உத்வேகம் பெறும் உணர்வை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం సంబంధిత ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణను పొందే భావనను వ్యక్తపరుస్తుంది.",
+        "kn": "ಈ ಜಪವು ಸಂಬಂಧಿತ ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಮೇಲಿನ ಶ್ರದ್ಧೆ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ബന്ധപ്പെട്ട ആരാധനാമൂർത്തിയോടും ആത്മീയ പാരമ്പര്യത്തോടുമുള്ള ഭക്തി, സ്മരണ, ആത്മീയ പ്രചോദനം എന്നിവയെ പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ସମ୍ବନ୍ଧିତ ଆରାଧ୍ୟ କିମ୍ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप सम्बन्धित आराध्य वा आध्यात्मिक परम्पराप्रतिको श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime le respect, le souvenir et l’intention dévotionnelle de puiser une inspiration spirituelle auprès de la divinité ou tradition associée.",
+        "de": "Dieser Gesang drückt Ehrfurcht, Gedenken und die hingebungsvolle Absicht aus, durch die jeweilige spirituelle Tradition oder Gottheit Inspiration zu finden.",
+        "es": "Este canto expresa reverencia, recuerdo y la intención devocional de buscar inspiración a través de la tradición espiritual o deidad asociada.",
+        "pt": "Este cântico expressa reverência, lembrança e a intenção devocional de buscar inspiração por meio da tradição espiritual ou divindade associada.",
+        "id": "Pelantunan ini mengungkapkan rasa hormat, ingatan, serta niat bakti untuk memohon inspirasi melalui tradisi spiritual atau dewa yang terkait.",
+        "th": "บทสวดนี้แสดงถึงความเคารพ การระลึกถึง และความตั้งใจอันเปี่ยมด้วยศรัทธาในการแสวงหาแรงบันดาลใจผ่านเทพเจ้าหรือสายธรรมที่เกี่ยวข้อง"
       },
       "keywords": {
         "hi": [
@@ -50,6 +140,150 @@
           "mntra",
           "mantr",
           "matra"
+        ],
+        "sa": [
+          "ॐ शं शनैश्चराय नमः",
+          "शनिदेवः",
+          "मन्त्रः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः"
+        ],
+        "pa": [
+          "ਓਮ ਸ਼ੰ ਸ਼ਨੈਸ਼ਚਰਾਯ ਨਮਹ",
+          "ਸ਼ਨੀਦੇਵ",
+          "ਮੰਤਰ",
+          "ਜਾਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ"
+        ],
+        "gu": [
+          "ૐ શં શનૈશ્ચરાય નમઃ",
+          "શનિદેવ",
+          "મંત્ર",
+          "જપ",
+          "ધ્યાન",
+          "ભક્તિ"
+        ],
+        "mr": [
+          "ॐ शं शनैश्चराय नमः",
+          "शनिदेव",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ती"
+        ],
+        "bn": [
+          "ওঁ শং শনৈশ্চরায় নমঃ",
+          "শনিদেব",
+          "মন্ত্র",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "as": [
+          "ওঁ শং শনৈশ্চৰায় নমঃ",
+          "শনিদেৱ",
+          "মন্ত্ৰ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "ta": [
+          "ஓம் சம் சனைச்சராய நமஹ",
+          "சனி பகவான்",
+          "மந்திரம்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி"
+        ],
+        "te": [
+          "ఓం శం శనైశ్చరాయ నమః",
+          "శనిదేవుడు",
+          "మంత్రం",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి"
+        ],
+        "kn": [
+          "ಓಂ ಶಂ ಶನೈಶ್ಚರಾಯ ನಮಃ",
+          "ಶನಿದೇವ",
+          "ಮಂತ್ರ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ"
+        ],
+        "ml": [
+          "ഓം ശം ശനൈശ്ചരായ നമഃ",
+          "ശനിദേവൻ",
+          "മന്ത്രം",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി"
+        ],
+        "or": [
+          "ଓଁ ଶଂ ଶନୈଶ୍ଚରାୟ ନମଃ",
+          "ଶନିଦେବ",
+          "ମନ୍ତ୍ର",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି"
+        ],
+        "ne": [
+          "ॐ शं शनैश्चराय नमः",
+          "शनिदेव",
+          "मन्त्र",
+          "जप",
+          "ध्यान",
+          "भक्ति"
+        ],
+        "fr": [
+          "om sham shanaischaraya namah",
+          "shani deva",
+          "mantra",
+          "japa",
+          "méditation",
+          "dévotion"
+        ],
+        "de": [
+          "om sham shanaischaraya namah",
+          "shani deva",
+          "mantra",
+          "japa",
+          "meditation",
+          "hingabe"
+        ],
+        "es": [
+          "om sham shanaischaraya namah",
+          "shani deva",
+          "mantra",
+          "japa",
+          "meditación",
+          "devoción"
+        ],
+        "pt": [
+          "om sham shanaischaraya namah",
+          "shani deva",
+          "mantra",
+          "japa",
+          "meditação",
+          "devoção"
+        ],
+        "id": [
+          "om sham shanaischaraya namah",
+          "shani deva",
+          "mantra",
+          "japa",
+          "meditasi",
+          "bakti"
+        ],
+        "th": [
+          "โอม ศัม ศไนศจรายะ นะมะห์",
+          "พระศนิเทวะ",
+          "มนต์",
+          "ภาวนา",
+          "สมาธิ",
+          "ศรัทธา"
         ]
       },
       "audio": "om_sham_shanaischaraya_namah.mp3"

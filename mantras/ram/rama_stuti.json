@@ -4,26 +4,116 @@
   "category": "ram",
   "title": {
     "hi": "राम स्तुति",
-    "en": "Rama Stuti"
+    "en": "Rama Stuti",
+    "sa": "रामस्तुतिः",
+    "pa": "ਰਾਮ ਉਸਤਤ",
+    "gu": "રામ સ્તુતિ",
+    "mr": "राम स्तुती",
+    "bn": "রাম স্তুতি",
+    "as": "ৰাম স্তুতি",
+    "ta": "ராம ஸ்துதி",
+    "te": "రామ స్తుతి",
+    "kn": "ರಾಮ ಸ್ತುತಿ",
+    "ml": "രാമ സ്തുതി",
+    "or": "ରାମ ସ୍ତୁତି",
+    "ne": "राम स्तुति",
+    "fr": "Rama Stuti",
+    "de": "Rama Stuti",
+    "es": "Rama Stuti",
+    "pt": "Rama Stuti",
+    "id": "Rama Stuti",
+    "th": "ราม สตุติ"
   },
   "mantras": [
     {
       "id": "rama_stuti",
       "title": {
         "hi": "राम स्तुति",
-        "en": "Rama Stuti"
+        "en": "Rama Stuti",
+        "sa": "रामस्तुतिः",
+        "pa": "ਰਾਮ ਉਸਤਤ",
+        "gu": "રામ સ્તુતિ",
+        "mr": "राम स्तुती",
+        "bn": "রাম স্তুতি",
+        "as": "ৰাম স্তুতি",
+        "ta": "ராம ஸ்துதி",
+        "te": "రామ స్తుతి",
+        "kn": "ರಾಮ ಸ್ತುತಿ",
+        "ml": "രാമ സ്തുതി",
+        "or": "ରାମ ସ୍ତୁତି",
+        "ne": "राम स्तुति",
+        "fr": "Rama Stuti",
+        "de": "Rama Stuti",
+        "es": "Rama Stuti",
+        "pt": "Rama Stuti",
+        "id": "Rama Stuti",
+        "th": "ราม สตุติ"
       },
       "mantra": {
         "hi": "रामाय रामभद्राय रामचन्द्राय वेधसे। रघुनाथाय नाथाय सीतायाः पतये नमः॥",
-        "en": "Rāmāya Rāmabhadrāya Rāmacandrāya Vedhase Raghunāthāya Nāthāya Sītāyāḥ Pataye Namaḥ"
+        "en": "Rāmāya Rāmabhadrāya Rāmacandrāya Vedhase Raghunāthāya Nāthāya Sītāyāḥ Pataye Namaḥ",
+        "sa": "रामाय रामभद्राय रामचन्द्राय वेधसे। रघुनाथाय नाथाय सीतायाः पतये नमः॥",
+        "pa": "ਰਾਮਾਯ ਰਾਮਭਦ੍ਰਾਯ ਰਾਮਚਨ੍ਦ੍ਰਾਯ ਵੇਧਸੇ। ਰਘੁਨਾਥਾਯ ਨਾਥਾਯ ਸੀਤਾਯਾਹ ਪਤਯੇ ਨਮਹ॥",
+        "gu": "રામાય રામભદ્રાય રામચન્દ્રાય વેધસે। રઘુનાથાય નાથાય સીતાયાઃ પતયે નમઃ॥",
+        "mr": "रामाय रामभद्राय रामचन्द्राय वेधसे। रघुनाथाय नाथाय सीतायाः पतये नमः॥",
+        "bn": "রামায রামভদ্রায রামচন্দ্রায বেধসে। রঘুনাথায নাথায সীতাযাঃ পতযে নমঃ॥",
+        "as": "ৰামায ৰামভদ্ৰায ৰামচন্দ্ৰায ৱেধসে। ৰঘুনাথায নাথায সীতাযাঃ পতযে নমঃ॥",
+        "ta": "ராமாய ராமபத்ராய ராமசந்த்ராய வேதஸே. ரகுநாதாய நாதாய ஸீதாயாஃ பதயே நமஃ..",
+        "te": "రామాయ రామభద్రాయ రామచన్ద్రాయ వేధసే। రఘునాథాయ నాథాయ సీతాయాః పతయే నమః॥",
+        "kn": "ರಾಮಾಯ ರಾಮಭದ್ರಾಯ ರಾಮಚನ್ದ್ರಾಯ ವೇಧಸೇ। ರಘುನಾಥಾಯ ನಾಥಾಯ ಸೀತಾಯಾಃ ಪತಯೇ ನಮಃ॥",
+        "ml": "രാമായ രാമഭദ്രായ രാമചന്ദ്രായ വേധസേ। രഘുനാഥായ നാഥായ സീതായാഃ പതയേ നമഃ॥",
+        "or": "ରାମାଯ ରାମଭଦ୍ରାଯ ରାମଚନ୍ଦ୍ରାଯ ବେଧସେ। ରଘୁନାଥାଯ ନାଥାଯ ସୀତାଯାଃ ପତଯେ ନମଃ॥",
+        "ne": "रामाय रामभद्राय रामचन्द्राय वेधसे। रघुनाथाय नाथाय सीतायाः पतये नमः॥",
+        "fr": "Rāmāya Rāmabhadrāya Rāmacandrāya Vedhase Raghunāthāya Nāthāya Sītāyāḥ Pataye Namaḥ",
+        "de": "Rāmāya Rāmabhadrāya Rāmacandrāya Vedhase Raghunāthāya Nāthāya Sītāyāḥ Pataye Namaḥ",
+        "es": "Rāmāya Rāmabhadrāya Rāmacandrāya Vedhase Raghunāthāya Nāthāya Sītāyāḥ Pataye Namaḥ",
+        "pt": "Rāmāya Rāmabhadrāya Rāmacandrāya Vedhase Raghunāthāya Nāthāya Sītāyāḥ Pataye Namaḥ",
+        "id": "Rāmāya Rāmabhadrāya Rāmacandrāya Vedhase Raghunāthāya Nāthāya Sītāyāḥ Pataye Namaḥ",
+        "th": "Rāmāya Rāmabhadrāya Rāmacandrāya Vedhase Raghunāthāya Nāthāya Sītāyāḥ Pataye Namaḥ"
       },
       "description": {
         "hi": "भगवान श्रीराम की अत्यंत प्रसिद्ध स्तुति, जिसमें उनके विभिन्न दिव्य स्वरूपों का वंदन किया जाता है।",
-        "en": "A celebrated hymn saluting Lord Rama through His various divine names."
+        "en": "A celebrated hymn saluting Lord Rama through His various divine names.",
+        "sa": "भगवतः श्रीरामस्य प्रसिद्धा स्तुतिः, यस्यां तस्य विविधदिव्यरूपाणां वन्दनं क्रियते।",
+        "pa": "ਭਗਵਾਨ ਸ੍ਰੀ ਰਾਮ ਦੀ ਪ੍ਰਸਿੱਧ ਉਸਤਤ, ਜਿਸ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੇ ਵੱਖ-ਵੱਖ ਦੈਵੀ ਨਾਵਾਂ ਅਤੇ ਸਰੂਪਾਂ ਦੀ ਵੰਦਨਾ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।",
+        "gu": "ભગવાન શ્રીરામની પ્રસિદ્ધ સ્તુતિ, જેમાં તેમના વિવિધ દિવ્ય નામો અને સ્વરૂપોનું વંદન કરવામાં આવે છે.",
+        "mr": "भगवान श्रीरामांची प्रसिद्ध स्तुती, ज्यामध्ये त्यांच्या विविध दिव्य नामांचे वंदन केले जाते.",
+        "bn": "ভগবান শ্রী রামের প্রসিদ্ধ স্তুতি, যেখানে তাঁর বিভিন্ন দিব্য নাম ও রূপের বন্দনা করা হয়।",
+        "as": "ভগৱান শ্ৰীৰামৰ প্ৰসিদ্ধ স্তুতি, য’ত তেওঁৰ বিভিন্ন দিব্য নাম আৰু ৰূপৰ বন্দনা কৰা হয়।",
+        "ta": "பகவான் ஸ்ரீ ராமரை அவரது பல்வேறு தெய்வீக திருநாமங்களால் போற்றி வணங்கும் புகழ்பெற்ற துதி.",
+        "te": "శ్రీరాముని వివిధ దివ్య నామాలతో స్తుతిస్తూ వందించే ప్రసిద్ధ ప్రార్థన.",
+        "kn": "ಭಗವಾನ್ ಶ್ರೀರಾಮನನ್ನು ಆತನ ವಿವಿಧ ದಿವ್ಯ ನಾಮಗಳಿಂದ ವಂದಿಸುವ ಪ್ರಸಿದ್ಧ ಸ್ತುತಿ.",
+        "ml": "ഭഗവാൻ ശ്രീരാമനെ വിവിധ ദിവ്യനാമങ്ങളിലൂടെ വന്ദിക്കുന്ന പ്രശസ്തമായ സ്തുതി.",
+        "or": "ଭଗବାନ ଶ୍ରୀରାମଙ୍କ ବିଭିନ୍ନ ଦିବ୍ୟ ନାମର ବନ୍ଦନା କରୁଥିବା ପ୍ରସିଦ୍ଧ ସ୍ତୁତି।",
+        "ne": "भगवान श्रीरामका विभिन्न दिव्य नामहरूको वन्दना गरिने प्रसिद्ध स्तुति।",
+        "fr": "Un hymne célèbre saluant le Seigneur Rama à travers ses différents noms divins.",
+        "de": "Ein berühmter Lobgesang, der Gott Rama durch seine verschiedenen göttlichen Namen preist.",
+        "es": "Un célebre himno que saluda al Señor Rama a través de sus diversos nombres divinos.",
+        "pt": "Um célebre hino que saúda o Senhor Rama por meio de seus vários nomes divinos.",
+        "id": "Nyanyian pujian terkenal yang menghormati Dewa Rama melalui berbagai nama suci-Nya.",
+        "th": "บทสวดสรรเสริญอันเลื่องชื่อที่นอบน้อมแด่พระรามผ่านพระนามอันศักดิ์สิทธิ์ต่างๆ"
       },
       "meaning": {
         "hi": "भगवान राम, रामभद्र, रामचन्द्र, रघुनाथ एवं माता सीता के स्वामी को मेरा प्रणाम।",
-        "en": "Salutations to Lord Rama, Ramabhadra, Ramachandra, Raghunatha, and the consort of Sita."
+        "en": "Salutations to Lord Rama, Ramabhadra, Ramachandra, Raghunatha, and the consort of Sita.",
+        "sa": "रामाय रामभद्राय रामचन्द्राय रघुनाथाय सीतायाः पतये नमः।",
+        "pa": "ਭਗਵਾਨ ਰਾਮ, ਰਾਮਭੱਦਰ, ਰਾਮਚੰਦਰ, ਰਘੁਨਾਥ ਅਤੇ ਮਾਤਾ ਸੀਤਾ ਦੇ ਸੁਆਮੀ ਨੂੰ ਪ੍ਰਣਾਮ।",
+        "gu": "ભગવાન રામ, રામભદ્ર, રામચંદ્ર, રઘુનાથ અને માતા સીતાના સ્વામીને પ્રણામ.",
+        "mr": "भगवान राम, रामभद्र, रामचंद्र, रघुनाथ आणि माता सीतेचे पती यांना वंदन.",
+        "bn": "ভগবান রাম, রামভদ্র, রামচন্দ্র, রঘুনাথ এবং মাতা সীতার পতিকে প্রণাম।",
+        "as": "ভগৱান ৰাম, ৰামভদ্ৰ, ৰামচন্দ্ৰ, ৰঘুনাথ আৰু মাতা সীতাৰ পতিলৈ প্ৰণাম।",
+        "ta": "ராமர், ராமபத்ரர், ராமச்சந்திரர், ரகுநாதர் மற்றும் சீதா பிராட்டியின் நாதருக்கு வணக்கம்.",
+        "te": "రాముడు, రామభద్రుడు, రామచంద్రుడు, రఘునాథుడు మరియు సీతాపతికి నమస్కారములు.",
+        "kn": "ರಾಮ, ರಾಮಭದ್ರ, ರಾಮಚಂದ್ರ, ರಘುನಾಥ ಹಾಗೂ ಸೀತಾಪತಿಗೆ ನಮಸ್ಕಾರಗಳು.",
+        "ml": "രാമനും രാമഭദ്രനും രാമചന്ദ്രനും രഘുനാഥനും സീതാപതിയുമായ ഭഗവാന് പ്രണാമം.",
+        "or": "ଭଗବାନ ରାମ, ରାମଭଦ୍ର, ରାମଚନ୍ଦ୍ର, ରଘୁନାଥ ଏବଂ ମାତା ସୀତାଙ୍କ ସ୍ୱାମୀଙ୍କୁ ପ୍ରଣାମ।",
+        "ne": "भगवान राम, रामभद्र, रामचन्द्र, रघुनाथ र माता सीताका स्वामीलाई प्रणाम।",
+        "fr": "Salutations au Seigneur Rama, Ramabhadra, Ramachandra, Raghunatha et époux de Sita.",
+        "de": "Grüße an Gott Rama, Ramabhadra, Ramachandra, Raghunatha und den Gemahl Sitas.",
+        "es": "Saludos al Señor Rama, Ramabhadra, Ramachandra, Raghunatha y esposo de Sita.",
+        "pt": "Saudações ao Senhor Rama, Ramabhadra, Ramachandra, Raghunatha e consorte de Sita.",
+        "id": "Sembah sujud kepada Dewa Rama, Ramabhadra, Ramachandra, Raghunatha, dan pasangan Dewi Sita.",
+        "th": "ขอนอบน้อมแด่พระราม พระรามภัทระ พระรามจันทร์ พระรฆุนาถ และพระสวามีแห่งพระแม่สีดา"
       },
       "keywords": {
         "hi": [
@@ -36,6 +126,119 @@
           "ramabhadra",
           "raghunatha",
           "ram"
+        ],
+        "sa": [
+          "रामस्तुतिः",
+          "रामभद्रः",
+          "रघुनाथः",
+          "रामचन्द्रः"
+        ],
+        "pa": [
+          "ਰਾਮ ਉਸਤਤ",
+          "ਰਾਮਭੱਦਰ",
+          "ਰਘੁਨਾਥ",
+          "ਰਾਮ"
+        ],
+        "gu": [
+          "રામ સ્તુતિ",
+          "રામભદ્ર",
+          "રઘુનાથ",
+          "રામ"
+        ],
+        "mr": [
+          "राम स्तुती",
+          "रामभद्र",
+          "रघुनाथ",
+          "राम"
+        ],
+        "bn": [
+          "রাম স্তুতি",
+          "রামভদ্র",
+          "রঘুনাথ",
+          "রাম"
+        ],
+        "as": [
+          "ৰাম স্তুতি",
+          "ৰামভদ্ৰ",
+          "ৰঘুনাথ",
+          "ৰাম"
+        ],
+        "ta": [
+          "ராம ஸ்துதி",
+          "ராமபத்ரர்",
+          "ரகுநாதர்",
+          "ராமர்"
+        ],
+        "te": [
+          "రామ స్తుతి",
+          "రామభద్ర",
+          "రఘునాథ",
+          "రామ"
+        ],
+        "kn": [
+          "ರಾಮ ಸ್ತುತಿ",
+          "ರಾಮಭದ್ರ",
+          "ರಘುನಾಥ",
+          "ರಾಮ"
+        ],
+        "ml": [
+          "രാമ സ്തുതി",
+          "രാമഭദ്ര",
+          "രഘുനാഥ",
+          "രാമ"
+        ],
+        "or": [
+          "ରାମ ସ୍ତୁତି",
+          "ରାମଭଦ୍ର",
+          "ରଘୁନାଥ",
+          "ରାମ"
+        ],
+        "ne": [
+          "राम स्तुति",
+          "रामभद्र",
+          "रघुनाथ",
+          "राम"
+        ],
+        "fr": [
+          "rama stuti",
+          "ramabhadra",
+          "raghunatha",
+          "ram",
+          "hymne"
+        ],
+        "de": [
+          "rama stuti",
+          "ramabhadra",
+          "raghunatha",
+          "ram",
+          "lobgesang"
+        ],
+        "es": [
+          "rama stuti",
+          "ramabhadra",
+          "raghunatha",
+          "ram",
+          "himno"
+        ],
+        "pt": [
+          "rama stuti",
+          "ramabhadra",
+          "raghunatha",
+          "ram",
+          "hino"
+        ],
+        "id": [
+          "rama stuti",
+          "ramabhadra",
+          "raghunatha",
+          "ram",
+          "pujian"
+        ],
+        "th": [
+          "ราม สตุติ",
+          "พระรามภัทระ",
+          "พระรฆุนาถ",
+          "พระราม"
         ]
       },
       "audio": ""

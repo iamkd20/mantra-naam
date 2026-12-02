@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "गंगाधर मंत्र",
-    "en": "Gangadhara Mantra"
+    "en": "Gangadhara Mantra",
+    "sa": "गङ्गाधरमन्त्रः",
+    "pa": "ਗੰਗਾਧਰ ਮੰਤਰ",
+    "gu": "ગંગાધર મંત્ર",
+    "mr": "गंगाधर मंत्र",
+    "bn": "গঙ্গাধর মন্ত্র",
+    "as": "গঙ্গাধৰ মন্ত্ৰ",
+    "ta": "கங்காதர மந்திரம்",
+    "te": "గంగాధర మంత్రం",
+    "kn": "ಗಂಗಾಧರ ಮಂತ್ರ",
+    "ml": "ഗംഗാധര മന്ത്രം",
+    "or": "ଗଙ୍ଗାଧର ମନ୍ତ୍ର",
+    "ne": "गङ्गाधर मन्त्र",
+    "fr": "Mantra de Gangadhara",
+    "de": "Gangadhara-Mantra",
+    "es": "Mantra de Gangadhara",
+    "pt": "Mantra de Gangadhara",
+    "id": "Mantra Gangadhara",
+    "th": "มนต์พระคงคาธร"
   },
   "mantras": [
     {
       "id": "gangadhara_mantra",
       "title": {
         "hi": "गंगाधर मंत्र",
-        "en": "Gangadhara Mantra"
+        "en": "Gangadhara Mantra",
+        "sa": "गङ्गाधरमन्त्रः",
+        "pa": "ਗੰਗਾਧਰ ਮੰਤਰ",
+        "gu": "ગંગાધર મંત્ર",
+        "mr": "गंगाधर मंत्र",
+        "bn": "গঙ্গাধর মন্ত্র",
+        "as": "গঙ্গাধৰ মন্ত্ৰ",
+        "ta": "கங்காதர மந்திரம்",
+        "te": "గంగాధర మంత్రం",
+        "kn": "ಗಂಗಾಧರ ಮಂತ್ರ",
+        "ml": "ഗംഗാധര മന്ത്രം",
+        "or": "ଗଙ୍ଗାଧର ମନ୍ତ୍ର",
+        "ne": "गङ्गाधर मन्त्र",
+        "fr": "Mantra de Gangadhara",
+        "de": "Gangadhara-Mantra",
+        "es": "Mantra de Gangadhara",
+        "pt": "Mantra de Gangadhara",
+        "id": "Mantra Gangadhara",
+        "th": "มนต์พระคงคาธร"
       },
       "mantra": {
         "hi": "ॐ गंगाधराय नमः ॥",
-        "en": "Om Gangadharaya Namah."
+        "en": "Om Gangadharaya Namah.",
+        "sa": "ॐ गंगाधराय नमः ॥",
+        "pa": "ॐ ਗਂਗਾਧਰਾਯ ਨਮਹ ॥",
+        "gu": "ૐ ગંગાધરાય નમઃ ॥",
+        "mr": "ॐ गंगाधराय नमः ॥",
+        "bn": "ॐ গংগাধরায নমঃ ॥",
+        "as": "ॐ গংগাধৰায নমঃ ॥",
+        "ta": "ஓம் கம்காதராய நமஃ ..",
+        "te": "ఓం గంగాధరాయ నమః ॥",
+        "kn": "ಓಂ ಗಂಗಾಧರಾಯ ನಮಃ ॥",
+        "ml": "ഓം ഗംഗാധരായ നമഃ ॥",
+        "or": "ଓଁ ଗଂଗାଧରାଯ ନମଃ ॥",
+        "ne": "ॐ गंगाधराय नमः ॥",
+        "fr": "Om Gangadharaya Namah.",
+        "de": "Om Gangadharaya Namah.",
+        "es": "Om Gangadharaya Namah.",
+        "pt": "Om Gangadharaya Namah.",
+        "id": "Om Gangadharaya Namah.",
+        "th": "Om Gangadharaya Namah."
       },
       "description": {
         "hi": "ॐ गंगाधराय नमः भगवान शिव के गंगाधर स्वरूप को समर्पित पवित्र नाम-जप मंत्र है। 'गंगाधर' का अर्थ है गंगा को धारण करने वाले भगवान। शिव की जटाओं में गंगा के अवतरण की कथा भारतीय शिव परंपरा में अत्यंत प्रसिद्ध है। इस मंत्र का जप गंगाधर शिव के स्मरण, शिव भक्ति और आध्यात्मिक साधना में किया जाता है।",
-        "en": "Om Gangadharaya Namah is a sacred devotional name-mantra dedicated to Lord Shiva as Gangadhara, the bearer of the Ganga. The descent of the Ganga onto Shiva's matted locks is one of the best-known narratives in the Shiva tradition. The mantra is chanted in remembrance of Gangadhara, devotion, and spiritual practice."
+        "en": "Om Gangadharaya Namah is a sacred devotional name-mantra dedicated to Lord Shiva as Gangadhara, the bearer of the Ganga. The descent of the Ganga onto Shiva's matted locks is one of the best-known narratives in the Shiva tradition. The mantra is chanted in remembrance of Gangadhara, devotion, and spiritual practice.",
+        "sa": "ॐ गङ्गाधराय नमः इति भगवतः शिवस्य गङ्गाधरस्वरूपाय समर्पितः पवित्रः नामजपमन्त्रः अस्ति। 'गङ्गाधरः' इत्यस्य अर्थः गङ्गां धारयन् भगवान्। शिवस्य जटासु गङ्गावतरणकथा भारतीयशिवपरम्परायाम् अत्यन्तं प्रसिद्धा अस्ति। अस्य मन्त्रस्य जपः गङ्गाधरशिवस्मरणे शिवभक्तौ आध्यात्मिकसाधनायां च क्रियते।",
+        "pa": "ॐ ਗੰਗਾਧਰਾਯ ਨਮਃ ਭਗਵਾਨ ਸ਼ਿਵ ਦੇ ਗੰਗਾਧਰ ਸਰੂਪ ਨੂੰ ਸਮਰਪਿਤ ਪਵਿੱਤਰ ਨਾਮ-ਜਾਪ ਮੰਤਰ ਹੈ। 'ਗੰਗਾਧਰ' ਦਾ ਅਰਥ ਹੈ ਗੰਗਾ ਨੂੰ ਧਾਰਨ ਕਰਨ ਵਾਲੇ ਭਗਵਾਨ। ਸ਼ਿਵ ਦੀਆਂ ਜਟਾਵਾਂ ਵਿੱਚ ਗੰਗਾ ਦੇ ਅਵਤਰਣ ਦੀ ਕਥਾ ਸ਼ਿਵ ਪਰੰਪਰਾ ਵਿੱਚ ਬਹੁਤ ਪ੍ਰਸਿੱਧ ਹੈ। ਇਸ ਮੰਤਰ ਦਾ ਜਾਪ ਗੰਗਾਧਰ ਸ਼ਿਵ ਦੇ ਸਿਮਰਨ, ਸ਼ਿਵ ਭਗਤੀ ਅਤੇ ਅਧਿਆਤਮਿਕ ਸਾਧਨਾ ਵਿੱਚ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ૐ ગંગાધરાય નમઃ ભગવાન શિવના ગંગાધર સ્વરૂપને સમર્પિત પવિત્ર નામ-જાપ મંત્ર છે. 'ગંગાધર' નો અર્થ ગંગાને ધારણ કરનાર ભગવાન થાય છે. શિવની જટામાં ગંગાના અવતરણની કથા ભારતીય શિવ પરંપરામાં અત્યંત પ્રસિદ્ધ છે. આ મંત્રનો જાપ ગંગાધર શિવના સ્મરણ, શિવભક્તિ અને આધ્યાત્મિક સાધનામાં કરવામાં આવે છે.",
+        "mr": "ॐ गंगाधराय नमः हा भगवान शिवाच्या गंगाधर स्वरूपाला समर्पित पवित्र नामजप मंत्र आहे. 'गंगाधर' म्हणजे गंगेला धारण करणारे भगवान. शिवाच्या जटांमध्ये गंगेच्या अवतरणाची कथा शिव परंपरेत अत्यंत प्रसिद्ध आहे. या मंत्राचा जप गंगाधर शिवाचे स्मरण, शिवभक्ती आणि आध्यात्मिक साधनेत केला जातो.",
+        "bn": "ওম্ গঙ্গাধরায় নমঃ ভগবান শিবের গঙ্গাধর রূপে উৎসর্গীকৃত পবিত্র নাম-জপ মন্ত্র। 'গঙ্গাধর' অর্থ গঙ্গাকে ধারণকারী ভগবান। শিবের জটায় গঙ্গার অবতরণের কাহিনী শৈব পরম্পরায় অত্যন্ত প্রসিদ্ধ। গঙ্গাধর শিবের স্মরণ, শিবভক্তি ও আধ্যাত্মিক সাধনায় এই মন্ত্র জপ করা হয়।",
+        "as": "ওঁ গঙ্গাধৰায় নমঃ ভগৱান শিৱৰ গঙ্গাধৰ স্বৰূপত উৎসৰ্গিত পৱিত্ৰ নাম-জপ মন্ত্ৰ। 'গঙ্গাধৰ' অৰ্থ হৈছে গঙ্গাক ধাৰণ কৰা ভগৱান। শিৱৰ জঁটাত গঙ্গাৰ অৱতৰণৰ কাহিনী শিৱ পৰম্পৰাত অতি প্ৰসিদ্ধ। গঙ্গাধৰ শিৱৰ স্মৰণ, শিৱভক্তি আৰু আধ্যাত্মিক সাধনাত এই মন্ত্ৰ জপ কৰা হয়।",
+        "ta": "ஓம் கங்காதராய நமஹ என்பது கங்கையைத் தரித்தருளும் கங்காதர சிவபெருமானுக்கு அர்ப்பணிக்கப்பட்ட புனித நாம மந்திரமாகும். சிவனின் சடாமுடியில் கங்கை இறங்கிய புராண வரலாறு சைவ மரபில் மிகவும் புகழ்பெற்றது. கங்காதர சிவனின் நினைவு, பக்தி மற்றும் ஆன்மீக சாதனைக்காக இது ஜபிக்கப்படுகிறது.",
+        "te": "ఓం గంగాధరాయ నమః అనేది గంగాధరుడైన శివునికి అంకితమైన పవిత్ర నామ మంత్రం. శివుని జటాజూటంలోకి గంగావతరణ కథ శైవ సంప్రదాయంలో అత్యంత ప్రసిద్ధమైనది. గంగాధర శివ స్మరణ, భక్తి మరియు ఆధ్యాత్మిక సాధనలో ఈ మంత్రాన్ని జపిస్తారు.",
+        "kn": "ಓಂ ಗಂಗಾಧರಾಯ ನಮಃ ಎಂಬುದು ಗಂಗಾಧರ ರೂಪದ ಶಿವನಿಗೆ ಸಮರ್ಪಿತವಾದ ಪವಿತ್ರ ನಾಮಮಂತ್ರವಾಗಿದೆ. ಶಿವನ ಜಟೆಯಲ್ಲಿ ಗಂಗೆಯ ಅವತರಣದ ಕಥೆಯು ಶಿವ ಸಂಪ್ರದಾಯದಲ್ಲಿ ಅತ್ಯಂತ ಪ್ರಸಿದ್ಧವಾಗಿದೆ. ಗಂಗಾಧರ ಶಿವನ ಸ್ಮರಣೆ, ಭಕ್ತಿ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಸಾಧನೆಗಾಗಿ ಇದನ್ನು ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ഓം ഗംഗാധരായ നമഃ എന്നത് ഗംഗാധരനായ ശിവന് സമർപ്പിച്ചിട്ടുള്ള പുണ്യ നാമമന്ത്രമാണ്. ശിവന്റെ ജടയിലേക്ക് ഗംഗ ഇറങ്ങിവന്ന കഥ ശൈവ പാരമ്പര്യത്തിൽ ഏറെ പ്രസിദ്ധമാണ്. ഗംഗാധര ശിവന്റെ സ്മരണയ്ക്കായും ഭക്തിക്കും ആത്മീയ സാധനയ്ക്കുമായി ഈ മന്ത്രം ജപിക്കുന്നു.",
+        "or": "ଓଁ ଗଙ୍ଗାଧରାୟ ନମଃ ଭଗବାନ ଶିବଙ୍କ ଗଙ୍ଗାଧର ସ୍ୱରୂପଙ୍କୁ ସମର୍ପିତ ପବିତ୍ର ନାମ-ଜପ ମନ୍ତ୍ର। 'ଗଙ୍ଗାଧର' ଅର୍ଥ ଗଙ୍ଗାଙ୍କୁ ଧାରଣ କରିଥିବା ଭଗବାନ। ଶିବଙ୍କ ଜଟାରେ ଗଙ୍ଗାଙ୍କ ଅବତରଣ କଥା ଶିବ ପରମ୍ପରାରେ ଅତ୍ୟନ୍ତ ପ୍ରସିଦ୍ଧ। ଗଙ୍ଗାଧର ଶିବଙ୍କ ସ୍ମରଣ, ଭକ୍ତି ଓ ଆଧ୍ୟାତ୍ମିକ ସାଧନାରେ ଏହା ଜପ କରାଯାଏ।",
+        "ne": "ॐ गङ्गाधराय नमः भगवान् शिवको गङ्गाधर स्वरूपमा समर्पित पवित्र नाम-जप मन्त्र हो। 'गङ्गाधर' को अर्थ गङ्गालाई धारण गर्ने भगवान् हो। शिवको जटामा गङ्गाको अवतरणको कथा शिव परम्परामा अत्यन्त प्रसिद्ध छ। यस मन्त्रको जप गङ्गाधर शिवको स्मरण, शिवभक्ति र आध्यात्मिक साधनामा गरिन्छ।",
+        "fr": "Om Gangadharaya Namah est un mantra sacré dédié au Seigneur Shiva sous sa forme de Gangadhara, celui qui porte le Gange. La descente du Gange sur les mèches emmêlées de Shiva est l'un des récits les plus célèbres de la tradition shivaïte. Il est récité en souvenir de Gangadhara, par dévotion et pour la pratique spirituelle.",
+        "de": "Om Gangadharaya Namah ist ein heiliges Namensmantra für Shiva als Gangadhara, den Träger der Ganga. Der Herabstieg der Ganga auf Shivas verfilztes Haar gehört zu den bekanntesten Überlieferungen der Shiva-Tradition. Das Mantra wird in Erinnerung an Gangadhara, voller Hingabe und in der spirituellen Praxis gechantet.",
+        "es": "Om Gangadharaya Namah es un mantra devocional sagrado dedicado al Señor Shiva como Gangadhara, el portador del Ganges. El descenso del Ganges sobre los mechones enmarañados de Shiva es uno de los relatos más conocidos de la tradición shivaíta. Se recita en recuerdo de Gangadhara, con devoción y en la práctica espiritual.",
+        "pt": "Om Gangadharaya Namah é um mantra devocional sagrado dedicado ao Senhor Shiva como Gangadhara, o portador do Ganges. A descida do Ganges sobre os cabelos emaranhados de Shiva é uma das narrativas mais conhecidas da tradição shivaíta. É entoado em lembrança de Gangadhara, devoção e prática espiritual.",
+        "id": "Om Gangadharaya Namah adalah mantra nama suci yang dipersembahkan kepada Dewa Siwa sebagai Gangadhara, pembawa Sungai Gangga. Turunnya Gangga ke rambut kusut Siwa merupakan kisah terkenal dalam tradisi Siwa. Mantra ini dilantunkan untuk mengenang Gangadhara, bakti, dan praktik spiritual.",
+        "th": "โอม คังคาธรายะ นะมะห์ เป็นมนต์อันศักดิ์สิทธิ์ที่อุทิศแด่พระศิวะในพระนามคงคาธร ผู้ทรงรองรับแม่น้ำคงคาบนพระเกศา ตำนานการเสด็จลงมาของพระแม่คงคาเป็นเรื่องเล่าอันเลื่องลือในสายศิวะ นิยมสวดเพื่อระลึกถึงพระคงคาธร ความภักดี และการปฏิบัติธรรม"
       },
       "meaning": {
         "hi": "अपनी जटाओं में पवित्र गंगा को धारण करने वाले भगवान गंगाधर शिव को नमन।",
-        "en": "Salutations to Lord Shiva as Gangadhara, the bearer of the sacred Ganga."
+        "en": "Salutations to Lord Shiva as Gangadhara, the bearer of the sacred Ganga.",
+        "sa": "स्वजटासु पवित्रां गङ्गां धारयते भगवते गङ्गाधराय शिवाय नमः।",
+        "pa": "ਆਪਣੀਆਂ ਜਟਾਵਾਂ ਵਿੱਚ ਪਵਿੱਤਰ ਗੰਗਾ ਨੂੰ ਧਾਰਨ ਕਰਨ ਵਾਲੇ ਭਗਵਾਨ ਗੰਗਾਧਰ ਸ਼ਿਵ ਨੂੰ ਨਮਨ।",
+        "gu": "પોતાની જટાઓમાં પવિત્ર ગંગાને ધારણ કરનાર ભગવાન ગંગાધર શિવને નમન.",
+        "mr": "आपल्या जटांमध्ये पवित्र गंगेला धारण करणाऱ्या भगवान गंगाधर शिवाला वंदन.",
+        "bn": "নিজ জটায় পবিত্র গঙ্গাকে ধারণকারী ভগবান গঙ্গাধর শিবকে প্রণাম।",
+        "as": "নিজৰ জঁটাত পৱিত্ৰ গঙ্গাক ধাৰণ কৰা ভগৱান গঙ্গাধৰ শিৱক প্ৰণাম।",
+        "ta": "புனித கங்கையைத் தரித்தருளும் கங்காதர சிவபெருமானுக்கு வணக்கம்.",
+        "te": "పవిత్ర గంగను జటాజూటంలో ధరించిన గంగాధర శివునికి నమస్కారాలు.",
+        "kn": "ಪವಿತ್ರ ಗಂಗೆಯನ್ನು ಜಟೆಯಲ್ಲಿ ಧರಿಸಿರುವ ಭಗವಾನ್ ಗಂಗಾಧರ ಶಿವನಿಗೆ ನಮನಗಳು.",
+        "ml": "പവിത്രമായ ഗംഗയെ ശിരസ്സിൽ ധരിക്കുന്ന ഭഗവാൻ ഗംഗാധര ശിവന് നമസ്കാരം.",
+        "or": "ନିଜ ଜଟାରେ ପବିତ୍ର ଗଙ୍ଗାଙ୍କୁ ଧାରଣ କରିଥିବା ଭଗବାନ ଗଙ୍ଗାଧର ଶିବଙ୍କୁ ନମସ୍କାର।",
+        "ne": "आफ्नो जटामा पवित्र गङ्गालाई धारण गर्नुहुने भगवान् गङ्गाधर शिवलाई नमन।",
+        "fr": "Salutations au Seigneur Shiva sous la forme de Gangadhara, le porteur du Gange sacré.",
+        "de": "Ehrerbietung an Shiva als Gangadhara, den Träger der heiligen Ganga.",
+        "es": "Saludos al Señor Shiva como Gangadhara, el portador del sagrado Ganges.",
+        "pt": "Saudações ao Senhor Shiva como Gangadhara, o portador do sagrado Ganges.",
+        "id": "Sembah sujud kepada Dewa Siwa sebagai Gangadhara, pembawa Sungai Gangga yang suci.",
+        "th": "ขอนอบน้อมแด่พระศิวะในพระนามคงคาธร พระผู้ทรงรองรับแม่น้ำคงคาอันศักดิ์สิทธิ์"
       },
       "keywords": {
         "hi": [
@@ -77,6 +167,156 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "गङ्गाधरमन्त्रः",
+          "गङ्गाधराय नमः",
+          "गङ्गा",
+          "शिवमन्त्रः",
+          "महादेवः",
+          "गङ्गाधरः",
+          "शिवजटा"
+        ],
+        "pa": [
+          "ਗੰਗਾਧਰ ਮੰਤਰ",
+          "ਗੰਗਾਧਰਾਯ ਨਮਃ",
+          "ਗੰਗਾ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ",
+          "ਗੰਗਾਧਰ",
+          "ਸ਼ਿਵ ਜਟਾ"
+        ],
+        "gu": [
+          "ગંગાધર મંત્ર",
+          "ગંગાધરાય નમઃ",
+          "ગંગા",
+          "શિવ મંત્ર",
+          "મહાદેવ",
+          "ગંગાધર",
+          "શિવ જટા"
+        ],
+        "mr": [
+          "गंगाधर मंत्र",
+          "गंगाधराय नमः",
+          "गंगा",
+          "शिव मंत्र",
+          "महादेव",
+          "गंगाधर",
+          "शिव जटा"
+        ],
+        "bn": [
+          "গঙ্গাধর মন্ত্র",
+          "গঙ্গাধরায় নমঃ",
+          "গঙ্গা",
+          "শিব মন্ত্র",
+          "মহাদেব",
+          "গঙ্গাধর",
+          "শিব জটা"
+        ],
+        "as": [
+          "গঙ্গাধৰ মন্ত্ৰ",
+          "গঙ্গাধৰায় নমঃ",
+          "গঙ্গা",
+          "শিৱ মন্ত্ৰ",
+          "মহাদেৱ",
+          "গঙ্গাধৰ",
+          "শিৱ জঁটা"
+        ],
+        "ta": [
+          "கங்காதர மந்திரம்",
+          "கங்காதராய நமஹ",
+          "கங்கை",
+          "சிவ மந்திரம்",
+          "மகாதேவன்",
+          "கங்காதரர்"
+        ],
+        "te": [
+          "గంగాధర మంత్రం",
+          "గంగాధరాయ నమః",
+          "గంగ",
+          "శివ మంత్రం",
+          "మహాదేవ",
+          "గంగాధర"
+        ],
+        "kn": [
+          "ಗಂಗಾಧರ ಮಂತ್ರ",
+          "ಗಂಗಾಧರಾಯ ನಮಃ",
+          "ಗಂಗೆ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಮಹಾದೇವ",
+          "ಗಂಗಾಧರ"
+        ],
+        "ml": [
+          "ഗംഗാധര മന്ത്രം",
+          "ഗംഗാധരായ നമഃ",
+          "ഗംഗ",
+          "ശിവ മന്ത്രം",
+          "മഹാദേവൻ",
+          "ഗംഗാധരൻ"
+        ],
+        "or": [
+          "ଗଙ୍ଗାଧର ମନ୍ତ୍ର",
+          "ଗଙ୍ଗାଧରାୟ ନମଃ",
+          "ଗଙ୍ଗା",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ମହାଦେବ",
+          "ଗଙ୍ଗାଧର"
+        ],
+        "ne": [
+          "गङ्गाधर मन्त्र",
+          "गङ्गाधराय नमः",
+          "गङ्गा",
+          "शिव मन्त्र",
+          "महादेव",
+          "गङ्गाधर"
+        ],
+        "fr": [
+          "mantra gangadhara",
+          "gangadharaya namah",
+          "gange",
+          "mantra shiva",
+          "mahadev",
+          "gangadhara"
+        ],
+        "de": [
+          "gangadhara mantra",
+          "gangadharaya namah",
+          "ganga",
+          "shiva mantra",
+          "mahadev",
+          "gangadhara"
+        ],
+        "es": [
+          "mantra gangadhara",
+          "gangadharaya namah",
+          "ganges",
+          "mantra shiva",
+          "mahadev",
+          "gangadhara"
+        ],
+        "pt": [
+          "mantra gangadhara",
+          "gangadharaya namah",
+          "ganges",
+          "mantra shiva",
+          "mahadev",
+          "gangadhara"
+        ],
+        "id": [
+          "mantra gangadhara",
+          "gangadharaya namah",
+          "gangga",
+          "mantra siwa",
+          "mahadewa",
+          "gangadhara"
+        ],
+        "th": [
+          "มนต์พระคงคาธร",
+          "คงคาธรายะ นะมะห์",
+          "แม่น้ำคงคา",
+          "มนต์พระศิวะ",
+          "มหาเทพ",
+          "คงคาธร"
         ]
       },
       "audio": "gangadhara_mantra.mp3"

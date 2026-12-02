@@ -4,26 +4,116 @@
   "category": "ganesh",
   "title": {
     "hi": "वक्रतुण्ड महाकाय",
-    "en": "Vakratunda Mahakaya"
+    "en": "Vakratunda Mahakaya",
+    "sa": "वक्रतुण्ड महाकाय",
+    "pa": "ਵਕਰਤੁੰਡ ਮਹਾਕਾਯ",
+    "gu": "વક્રતુંડ મહાકાય",
+    "mr": "वक्रतुंड महाकाय",
+    "bn": "বক্রতুণ্ড মহাকায়",
+    "as": "বক্ৰতুণ্ড মহাকায়",
+    "ta": "வக்ரதுண்ட மகாகாய",
+    "te": "వక్రతుండ మహాకాయ",
+    "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+    "ml": "വക്രതുണ്ഡ മഹാകായ",
+    "or": "ବକ୍ରତୁଣ୍ଡ ମହାକାୟ",
+    "ne": "वक्रतुण्ड महाकाय",
+    "fr": "Vakratunda Mahakaya",
+    "de": "Vakratunda Mahakaya",
+    "es": "Vakratunda Mahakaya",
+    "pt": "Vakratunda Mahakaya",
+    "id": "Vakratunda Mahakaya",
+    "th": "วักรตุณฑะ มหากายะ"
   },
   "mantras": [
     {
       "id": "vakratunda_mahakaya",
       "title": {
         "hi": "वक्रतुण्ड महाकाय",
-        "en": "Vakratunda Mahakaya"
+        "en": "Vakratunda Mahakaya",
+        "sa": "वक्रतुण्ड महाकाय",
+        "pa": "ਵਕਰਤੁੰਡ ਮਹਾਕਾਯ",
+        "gu": "વક્રતુંડ મહાકાય",
+        "mr": "वक्रतुंड महाकाय",
+        "bn": "বক্রতুণ্ড মহাকায়",
+        "as": "বক্ৰতুণ্ড মহাকায়",
+        "ta": "வக்ரதுண்ட மகாகாய",
+        "te": "వక్రతుండ మహాకాయ",
+        "kn": "ವಕ್ರತುಂಡ ಮಹಾಕಾಯ",
+        "ml": "വക്രതുണ്ഡ മഹാകായ",
+        "or": "ବକ୍ରତୁଣ୍ଡ ମହାକାୟ",
+        "ne": "वक्रतुण्ड महाकाय",
+        "fr": "Vakratunda Mahakaya",
+        "de": "Vakratunda Mahakaya",
+        "es": "Vakratunda Mahakaya",
+        "pt": "Vakratunda Mahakaya",
+        "id": "Vakratunda Mahakaya",
+        "th": "วักรตุณฑะ มหากายะ"
       },
       "mantra": {
         "hi": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
-        "en": "Vakratuṇḍa Mahākāya Sūryakoṭi Samaprabha Nirvighnaṁ Kuru Me Deva Sarvakāryeṣu Sarvadā"
+        "en": "Vakratuṇḍa Mahākāya Sūryakoṭi Samaprabha Nirvighnaṁ Kuru Me Deva Sarvakāryeṣu Sarvadā",
+        "sa": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+        "pa": "ਵਕ੍ਰਤੁਣ੍ਡ ਮਹਾਕਾਯ ਸੂਰ੍ਯਕੋਟਿ ਸਮਪ੍ਰਭ। ਨਿਰ੍ਵਿਘ੍ਨਂ ਕੁਰੁ ਮੇ ਦੇਵ ਸਰ੍ਵਕਾਰ੍ਯੇਸ਼ੁ ਸਰ੍ਵਦਾ॥",
+        "gu": "વક્રતુણ્ડ મહાકાય સૂર્યકોટિ સમપ્રભ। નિર્વિઘ્નં કુરુ મે દેવ સર્વકાર્યેષુ સર્વદા॥",
+        "mr": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+        "bn": "বক্রতুণ্ড মহাকায সূর্যকোটি সমপ্রভ। নির্বিঘ্নং কুরু মে দেব সর্বকার্যেষু সর্বদা॥",
+        "as": "ৱক্ৰতুণ্ড মহাকায সূৰ্যকোটি সমপ্ৰভ। নিৰ্ৱিঘ্নং কুৰু মে দেৱ সৰ্ৱকাৰ্যেষু সৰ্ৱদা॥",
+        "ta": "வக்ரதுண்ட மஹாகாய ஸூர்யகோடி ஸமப்ரப. நிர்விக்நம் குரு மே தேவ ஸர்வகார்யேஷு ஸர்வதா..",
+        "te": "వక్రతుణ్డ మహాకాయ సూర్యకోటి సమప్రభ। నిర్విఘ్నం కురు మే దేవ సర్వకార్యేషు సర్వదా॥",
+        "kn": "ವಕ್ರತುಣ್ಡ ಮಹಾಕಾಯ ಸೂರ್ಯಕೋಟಿ ಸಮಪ್ರಭ। ನಿರ್ವಿಘ್ನಂ ಕುರು ಮೇ ದೇವ ಸರ್ವಕಾರ್ಯೇಷು ಸರ್ವದಾ॥",
+        "ml": "വക്രതുണ്ഡ മഹാകായ സൂര്യകോടി സമപ്രഭ। നിര്വിഘ്നം കുരു മേ ദേവ സര്വകാര്യേഷു സര്വദാ॥",
+        "or": "ବକ୍ରତୁଣ୍ଡ ମହାକାଯ ସୂର୍ଯକୋଟି ସମପ୍ରଭ। ନିର୍ବିଘ୍ନଂ କୁରୁ ମେ ଦେବ ସର୍ବକାର୍ଯେଷୁ ସର୍ବଦା॥",
+        "ne": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+        "fr": "Vakratuṇḍa Mahākāya Sūryakoṭi Samaprabha Nirvighnaṁ Kuru Me Deva Sarvakāryeṣu Sarvadā",
+        "de": "Vakratuṇḍa Mahākāya Sūryakoṭi Samaprabha Nirvighnaṁ Kuru Me Deva Sarvakāryeṣu Sarvadā",
+        "es": "Vakratuṇḍa Mahākāya Sūryakoṭi Samaprabha Nirvighnaṁ Kuru Me Deva Sarvakāryeṣu Sarvadā",
+        "pt": "Vakratuṇḍa Mahākāya Sūryakoṭi Samaprabha Nirvighnaṁ Kuru Me Deva Sarvakāryeṣu Sarvadā",
+        "id": "Vakratuṇḍa Mahākāya Sūryakoṭi Samaprabha Nirvighnaṁ Kuru Me Deva Sarvakāryeṣu Sarvadā",
+        "th": "Vakratuṇḍa Mahākāya Sūryakoṭi Samaprabha Nirvighnaṁ Kuru Me Deva Sarvakāryeṣu Sarvadā"
       },
       "description": {
         "hi": "भगवान गणेश का सर्वाधिक प्रसिद्ध प्रार्थना मंत्र, जो प्रत्येक शुभ कार्य से पहले बोला जाता है।",
-        "en": "The most famous prayer to Lord Ganesha, recited before beginning any auspicious work."
+        "en": "The most famous prayer to Lord Ganesha, recited before beginning any auspicious work.",
+        "sa": "भगवतः गणेशस्य सर्वाधिकप्रसिद्धः प्रार्थनामन्त्रः, यः प्रत्येकशुभकार्यात् पूर्वं पठ्यते।",
+        "pa": "ਭਗਵਾਨ ਗਣੇਸ਼ ਦਾ ਸਭ ਤੋਂ ਵੱਧ ਪ੍ਰਸਿੱਧ ਪ੍ਰਾਰਥਨਾ ਮੰਤਰ, ਜੋ ਹਰ ਸ਼ੁਭ ਕਾਰਜ ਤੋਂ ਪਹਿਲਾਂ ਬੋਲਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ભગવાન ગણેશનો સૌથી વધુ પ્રસિદ્ધ પ્રાર્થના મંત્ર, જે દરેક શુભ કાર્ય પહેલાં બોલવામાં આવે છે.",
+        "mr": "भगवान गणेशाचा सर्वाधिक प्रसिद्ध प्रार्थना मंत्र, जो प्रत्येक शुभ कार्यापूर्वी म्हटला जातो.",
+        "bn": "ভগবান গণেশের সর্বাধিক প্রসিদ্ধ প্রার্থনা মন্ত্র, যা প্রতিটি শুভ কাজের পূর্বে পাঠ করা হয়।",
+        "as": "ভগৱান গণেশৰ সৰ্বাধিক প্ৰসিদ্ধ প্ৰাৰ্থনা মন্ত্ৰ, যাক প্ৰতিটো শুভ কামৰ আগতে পাঠ কৰা হয়।",
+        "ta": "எந்தவொரு மங்களகரமான செயலையும் தொடங்குவதற்கு முன்பு பாராயணம் செய்யப்படும் விநாயகப் பெருமானின் மிகவும் புகழ்பெற்ற பிரார்த்தனை மந்திரம்.",
+        "te": "ఏ శుభకార్యాన్ని ప్రారంభించే ముందు అయినా పఠించే గణేశుడి అత్యంత ప్రసిద్ధ ప్రార్థన మంత్రం.",
+        "kn": "ಯಾವುದೇ ಶುಭ ಕಾರ್ಯವನ್ನು ಪ್ರಾರಂಭಿಸುವ ಮೊದಲು ಪಠಿಸುವ ಭಗವಾನ್ ಗಣೇಶನ ಅತ್ಯಂತ ಪ್ರಸಿದ್ಧ ಪ್ರಾರ್ಥನಾ ಮಂತ್ರ.",
+        "ml": "ഏതൊരു ശുഭകർമ്മവും ആരംഭിക്കുന്നതിന് മുമ്പ് ജപിക്കുന്ന ഗണപതി ഭഗവാന്റെ ഏറ്റവും പ്രസിദ്ധമായ പ്രാർത്ഥനാ മന്ത്രം.",
+        "or": "ଭଗବାନ ଗଣେଶଙ୍କ ସର୍ବାଧିକ ପ୍ରସିଦ୍ଧ ପ୍ରାର୍ଥନା ମନ୍ତ୍ର, ଯାହା ପ୍ରତ୍ୟେକ ଶୁଭ କାର୍ଯ୍ୟ ପୂର୍ବରୁ ପାଠ କରାଯାଏ।",
+        "ne": "भगवान् गणेशको सर्वाधिक प्रसिद्ध प्रार्थना मन्त्र, जुन प्रत्येक शुभ कार्यभन्दा पहिले बोलिन्छ।",
+        "fr": "La prière la plus célèbre adressée au Seigneur Ganesh, récitée avant d’entreprendre toute œuvre auspicieuse.",
+        "de": "Das berühmteste Gebet an Herrn Ganesha, das vor dem Beginn jedes glückverheißenden Vorhabens rezitiert wird.",
+        "es": "La oración más famosa al Señor Ganesha, recitada antes de comenzar cualquier obra auspiciosa.",
+        "pt": "A oração mais famosa ao Senhor Ganesha, recitada antes de iniciar qualquer trabalho auspicioso.",
+        "id": "Doa paling terkenal kepada Dewa Ganesha yang dilantunkan sebelum memulai setiap pekerjaan baik.",
+        "th": "บทสวดภาวนาแด่พระพิฆเนศอันเลื่องชื่อที่สุด ซึ่งนิยมสวดก่อนเริ่มต้นการมงคลทั้งปวง"
       },
       "meaning": {
         "hi": "हे वक्रतुण्ड, महाकाय प्रभु! मेरे सभी कार्य सदैव निर्विघ्न पूर्ण हों।",
-        "en": "O mighty Lord with the curved trunk, remove obstacles from all my endeavors."
+        "en": "O mighty Lord with the curved trunk, remove obstacles from all my endeavors.",
+        "sa": "हे वक्रतुण्ड, महाकाय प्रभो! मम सर्वाणि कार्याणि सदैव निर्विघ्नं पूर्णानि भवन्तु।",
+        "pa": "ਹੇ ਵਕਰਤੁੰਡ, ਮਹਾਕਾਯ ਪ੍ਰਭੂ! ਮੇਰੇ ਸਾਰੇ ਕਾਰਜ ਸਦਾ ਨਿਰਵਿਘਨ ਪੂਰਨ ਹੋਣ।",
+        "gu": "હે વક્રતુંડ, મહાકાય પ્રભુ! મારાં સર્વ કાર્યો સદૈવ નિર્વિઘ્ન પૂર્ણ થાય.",
+        "mr": "हे वक्रतुंड, महाकाय प्रभू! माझी सर्व कामे सदैव निर्विघ्न पूर्ण होऊ देत.",
+        "bn": "হে বক্রতুণ্ড, মহাকায় প্রভু! আমার সমস্ত কর্ম সর্বদা নির্বিঘ্নে পূর্ণ হোক।",
+        "as": "হে বক্ৰতুণ্ড, মহাকায় প্ৰভু! মোৰ সকলো কাম সদায় নিৰ্বিঘ্নে পূৰ্ণ হওক।",
+        "ta": "வளைந்த தும்பிக்கையும் பேருருவமும் கொண்ட பெருமானே! என் அனைத்து முயற்சிகளிலும் உள்ள தடைகளை நீக்கியருள்வாயாக.",
+        "te": "వక్రతుండ, మహాకాయుడవైన ప్రభూ! నా అన్ని ప్రయత్నాలలోని విఘ్నాలను తొలగించి నిర్విఘ్నంగా పూర్తి చేయుము.",
+        "kn": "ವಕ್ರತುಂಡ, ಮಹಾಕಾಯನಾದ ಪ್ರಭುವೇ! ನನ್ನ ಎಲ್ಲಾ ಕಾರ್ಯಗಳಲ್ಲಿನ ವಿಘ್ನಗಳನ್ನು ದೂರ ಮಾಡಿ ನಿರ್ವಿಘ್ನವಾಗಿ ಪೂರ್ಣಗೊಳಿಸು.",
+        "ml": "വക്രതുണ്ഡനും മഹാകായനുമായ ഭഗവാനേ! എന്റെ എല്ലാ പ്രവൃത്തികളിലെയും തടസ്സങ്ങൾ നീക്കി നിർവിഘ്നമായി പൂർത്തിയാക്കേണമേ.",
+        "or": "ହେ ବକ୍ରତୁଣ୍ଡ, ମହାକାୟ ପ୍ରଭୁ! ମୋର ସମସ୍ତ କାର୍ଯ୍ୟ ସର୍ବଦା ନିର୍ବିଘ୍ନରେ ପୂର୍ଣ୍ଣ ହେଉ।",
+        "ne": "हे वक्रतुण्ड, महाकाय प्रभु! मेरा सबै कार्यहरू सधैं निर्विघ्न पूर्ण होऊन्।",
+        "fr": "Ô Seigneur puissant à la trompe courbée, écarte les obstacles de toutes mes entreprises.",
+        "de": "O mächtiger Herr mit dem gekrümmten Rüssel, räume die Hindernisse aus allen meinen Vorhaben.",
+        "es": "Oh poderoso Señor de trompa curvada, elimina los obstáculos de todos mis esfuerzos.",
+        "pt": "Ó poderoso Senhor de tromba curvada, remove os obstáculos de todos os meus empreendimentos.",
+        "id": "Wahai Tuhan yang agung berbelalai melengkung, singkirkanlah rintangan dari segala usahaku.",
+        "th": "ข้าแต่พระผู้ทรงมหิทธานุภาพผู้มีงวงอันโค้งงอ โปรดขจัดอุปสรรคทั้งปวงออกจากกิจการงานของข้าพเจ้าด้วยเถิด"
       },
       "keywords": {
         "hi": [
@@ -43,6 +133,114 @@
           "vakra tunda",
           "maha kaya",
           "mahakay"
+        ],
+        "sa": [
+          "वक्रतुण्डः",
+          "महाकाय",
+          "निर्विघ्नम्",
+          "गणेशः"
+        ],
+        "pa": [
+          "ਵਕਰਤੁੰਡ",
+          "ਮਹਾਕਾਯ",
+          "ਨਿਰਵਿਘਨ",
+          "ਗਣੇਸ਼"
+        ],
+        "gu": [
+          "વક્રતુંડ",
+          "મહાકાય",
+          "નિર્વિઘ્ન",
+          "ગણેશ"
+        ],
+        "mr": [
+          "वक्रतुंड",
+          "महाकाय",
+          "निर्विघ्न",
+          "गणेश"
+        ],
+        "bn": [
+          "বক্রতুণ্ড",
+          "মহাকায়",
+          "নির্বিঘ্ন",
+          "গণেশ"
+        ],
+        "as": [
+          "বক্ৰতুণ্ড",
+          "মহাকায়",
+          "নিৰ্বিঘ্ন",
+          "গণেশ"
+        ],
+        "ta": [
+          "வக்ரதுண்ட",
+          "மகாகாய",
+          "நிர்விக்னம்",
+          "விநாயகர்"
+        ],
+        "te": [
+          "వక్రతుండ",
+          "మహాకాయ",
+          "నిర్విఘ్నం",
+          "గణేశుడు"
+        ],
+        "kn": [
+          "ವಕ್ರತುಂಡ",
+          "ಮಹಾಕಾಯ",
+          "ನಿರ್ವಿಘ್ನಂ",
+          "ಗಣೇಶ"
+        ],
+        "ml": [
+          "വക്രതുണ്ഡ",
+          "മഹാകായ",
+          "നിർവിഘ്നം",
+          "ഗണേശൻ"
+        ],
+        "or": [
+          "ବକ୍ରତୁଣ୍ଡ",
+          "ମହାକାୟ",
+          "ନିର୍ବିଘ୍ନ",
+          "ଗଣେଶ"
+        ],
+        "ne": [
+          "वक्रतुण्ड",
+          "महाकाय",
+          "निर्विघ्न",
+          "गणेश"
+        ],
+        "fr": [
+          "vakratunda",
+          "mahakaya",
+          "nirvighnam",
+          "ganesh"
+        ],
+        "de": [
+          "vakratunda",
+          "mahakaya",
+          "nirvighnam",
+          "ganesha"
+        ],
+        "es": [
+          "vakratunda",
+          "mahakaya",
+          "nirvighnam",
+          "ganesha"
+        ],
+        "pt": [
+          "vakratunda",
+          "mahakaya",
+          "nirvighnam",
+          "ganesha"
+        ],
+        "id": [
+          "vakratunda",
+          "mahakaya",
+          "nirvighnam",
+          "ganesha"
+        ],
+        "th": [
+          "วักรตุณฑะ",
+          "มหากายะ",
+          "นิรวิฆนัม",
+          "พระพิฆเนศ"
         ]
       },
       "audio": ""

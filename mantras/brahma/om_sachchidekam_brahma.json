@@ -3,38 +3,119 @@
   "id": "om_sachchidekam_brahma",
   "category": "brahma",
   "title": {
+    "en": "Om Sachchidekam Brahma",
     "hi": "ॐ सच्चिदेकम ब्रह्म",
-    "en": "Om Sachchidekam Brahma"
+    "sa": "ॐ सच्चिदेकं ब्रह्म",
+    "pa": "ਓਮ ਸੱਚਿਦੇਕਮ੍ ਬ੍ਰਹਮ",
+    "gu": "ઓમ સચ્ચિદેકમ્ બ્રહ્મ",
+    "mr": "ॐ सच्चिदेकम् ब्रह्म",
+    "bn": "ওঁ সচ্চিদেকম্ ব্রহ্ম",
+    "as": "ওঁ সচ্চিদেকম্ ব্ৰহ্ম",
+    "ta": "ஓம் சச்சிதேகம் பிரம்ம",
+    "te": "ఓం సచ్చిదేకం బ్రహ్మ",
+    "kn": "ಓಂ ಸಚ್ಚಿದೇಕಂ ಬ್ರಹ್ಮ",
+    "ml": "ഓം സച്ചിദേകം ബ്രഹ്മ",
+    "or": "ଓଁ ସଚ୍ଚିଦେକମ୍ ବ୍ରହ୍ମ",
+    "ne": "ॐ सच्चिदेकम् ब्रह्म",
+    "fr": "Om Sachchidekam Brahma",
+    "de": "Om Sachchidekam Brahma",
+    "es": "Om Sachchidekam Brahma",
+    "pt": "Om Sachchidekam Brahma",
+    "id": "Om Sachchidekam Brahma",
+    "th": "โอม สัจจิเทกัม พรหม"
   },
   "mantras": [
     {
       "id": "om_sachchidekam_brahma",
       "title": {
+        "en": "Om Sachchidekam Brahma",
         "hi": "ॐ सच्चिदेकम ब्रह्म",
-        "en": "Om Sachchidekam Brahma"
+        "sa": "ॐ सच्चिदेकं ब्रह्म",
+        "pa": "ਓਮ ਸੱਚਿਦੇਕਮ੍ ਬ੍ਰਹਮ",
+        "gu": "ઓમ સચ્ચિદેકમ્ બ્રહ્મ",
+        "mr": "ॐ सच्चिदेकम् ब्रह्म",
+        "bn": "ওঁ সচ্চিদেকম্ ব্রহ্ম",
+        "as": "ওঁ সচ্চিদেকম্ ব্ৰহ্ম",
+        "ta": "ஓம் சச்சிதேகம் பிரம்ம",
+        "te": "ఓం సచ్చిదేకం బ్రహ్మ",
+        "kn": "ಓಂ ಸಚ್ಚಿದೇಕಂ ಬ್ರಹ್ಮ",
+        "ml": "ഓം സച്ചിദേകം ബ്രഹ്മ",
+        "or": "ଓଁ ସଚ୍ଚିଦେକମ୍ ବ୍ରହ୍ମ",
+        "ne": "ॐ सच्चिदेकम् ब्रह्म",
+        "fr": "Om Sachchidekam Brahma",
+        "de": "Om Sachchidekam Brahma",
+        "es": "Om Sachchidekam Brahma",
+        "pt": "Om Sachchidekam Brahma",
+        "id": "Om Sachchidekam Brahma",
+        "th": "โอม สัจจิเทกัม พรหม"
       },
       "mantra": {
         "hi": "ॐ सच्चिदेकं ब्रह्म ॥",
-        "en": "Om Sachchidekam Brahma."
+        "en": "Om Sachchidekam Brahma.",
+        "sa": "ॐ सच्चिदेकं ब्रह्म ॥",
+        "pa": "ॐ ਸਚ੍ਚਿਦੇਕਂ ਬ੍ਰਹ੍ਮ ॥",
+        "gu": "ૐ સચ્ચિદેકં બ્રહ્મ ॥",
+        "mr": "ॐ सच्चिदेकं ब्रह्म ॥",
+        "bn": "ॐ সচ্চিদেকং ব্রহ্ম ॥",
+        "as": "ॐ সচ্চিদেকং ব্ৰহ্ম ॥",
+        "ta": "ஓம் ஸச்சிதேகம் ப்ரஹ்ம ..",
+        "te": "ఓం సచ్చిదేకం బ్రహ్మ ॥",
+        "kn": "ಓಂ ಸಚ್ಚಿದೇಕಂ ಬ್ರಹ್ಮ ॥",
+        "ml": "ഓം സച്ചിദേകം ബ്രഹ്മ ॥",
+        "or": "ଓଁ ସଚ୍ଚିଦେକଂ ବ୍ରହ୍ମ ॥",
+        "ne": "ॐ सच्चिदेकं ब्रह्म ॥",
+        "fr": "Om Sachchidekam Brahma.",
+        "de": "Om Sachchidekam Brahma.",
+        "es": "Om Sachchidekam Brahma.",
+        "pt": "Om Sachchidekam Brahma.",
+        "id": "Om Sachchidekam Brahma.",
+        "th": "Om Sachchidekam Brahma."
       },
       "description": {
+        "en": "A powerful and simple mantra that invokes Brahman as the one and only supreme truth and consciousness.",
         "hi": "ब्रह्म (परमेश्वर) को एकमात्र सत्य और परम चेतना के रूप में स्मरण करने वाला अत्यंत शक्तिशाली और सरल मंत्र।",
-        "en": "A powerful and simple mantra that invokes Brahman as the one and only supreme truth and consciousness."
+        "sa": "ब्रह्म (परमेश्वरम्) एकमात्रं सत्यं परमां चेतनां च रूपेण स्मरन् अत्यन्तं शक्तिशाली सरलश्च मन्त्रः।",
+        "pa": "ਬ੍ਰਹਮ (ਪਰਮੇਸ਼ਵਰ) ਨੂੰ ਇੱਕੋ-ਇੱਕ ਸੱਚ ਅਤੇ ਪਰਮ ਚੇਤਨਾ ਦੇ ਰੂਪ ਵਿੱਚ ਯਾਦ ਕਰਨ ਵਾਲਾ ਬਹੁਤ ਹੀ ਸ਼ਕਤੀਸ਼ਾਲੀ ਅਤੇ ਸਰਲ ਮੰਤਰ।",
+        "gu": "બ્રહ્મ (પરમેશ્વર) ને એકમાત્ર સત્ય અને પરમ ચેતના રૂપે સ્મરણ કરતો અત્યંત શક્તિશાળી અને સરળ મંત્ર.",
+        "mr": "ब्रह्म (परमेश्वर) यांना एकमेव सत्य आणि परम चेतना म्हणून स्मरण करणारा अत्यंत शक्तिशाली आणि सोपा मंत्र.",
+        "bn": "ব্রহ্মকে (পরমেশ্বর) একমাত্র সত্য এবং পরম চেতনা রূপে স্মরণ করার অত্যন্ত শক্তিশালী ও সরল মন্ত্র।",
+        "as": "ব্ৰহ্মক (পৰমেশ্বৰ) একমাত্ৰ সত্য আৰু পৰম চেতনা ৰূপে স্মৰণ কৰা অত্যন্ত শক্তিশালী আৰু সৰল মন্ত্ৰ।",
+        "ta": "பிரம்மத்தை ஒரே பரம சத்தியமாகவும், உயர்ந்த உணர்வாகவும் போற்றித் தியானிக்கும் எளிய மற்றும் சக்திவாய்ந்த மந்திரம்.",
+        "te": "బ్రహ్మాన్ని ఏకైక సత్యంగా మరియు పరమ చైతన్యంగా స్మరించే అత్యంత శక్తివంతమైన మరియు సరళమైన మంత్రం.",
+        "kn": "ಬ್ರಹ್ಮನನ್ನು ಏಕೈಕ ಸತ್ಯ ಮತ್ತು ಪರಮ ಚೈತನ್ಯವಾಗಿ ಸ್ಮರಿಸುವ ಅತ್ಯಂತ ಶಕ್ತಿಶಾಲಿ ಮತ್ತು ಸರಳ ಮಂತ್ರ.",
+        "ml": "ബ്രഹ്മത്തെ ഏകസത്യവും പരമചൈതന്യവുമായി സ്മരിക്കുന്ന അതിശക്തവും ലളിതവുമായ മന്ത്രം.",
+        "or": "ବ୍ରହ୍ମ (ପରମେଶ୍ୱର)ଙ୍କୁ ଏକମାତ୍ର ସତ୍ୟ ଏବଂ ପରମ ଚେତନା ଭାବରେ ସ୍ମରଣ କରୁଥିବା ଅତ୍ୟନ୍ତ ଶକ୍ତିଶାଳୀ ଏବଂ ସରଳ ମନ୍ତ୍ର।",
+        "ne": "ब्रह्म (परमेश्वर) लाई एकमात्र सत्य र परम चेतनाका रूपमा स्मरण गर्ने अत्यन्त शक्तिशाली र सरल मन्त्र।",
+        "fr": "Un mantra puissant et simple qui invoque le Brahman comme l’unique vérité et conscience suprême.",
+        "de": "Ein kraftvolles und einfaches Mantra, das Brahman als die eine und einzige höchste Wahrheit und das höchste Bewusstsein anruft.",
+        "es": "Un mantra poderoso y sencillo que invoca a Brahman como la única verdad y conciencia suprema.",
+        "pt": "Um mantra poderoso e simples que invoca Brahman como a única verdade e consciência suprema.",
+        "id": "Mantra yang kuat dan sederhana yang memanggil Brahman sebagai satu-satunya kebenaran dan kesadaran tertinggi.",
+        "th": "มนตราอันทรงพลังและเรียบง่ายที่ระลึกถึงพระพรหมันในฐานะความจริงแท้หนึ่งเดียวและจิตสำนึกสูงสุด"
       },
       "meaning": {
+        "en": "Brahman is the one and only supreme and absolute consciousness.",
         "hi": "ब्रह्म ही एकमात्र सर्वोच्च और परम चेतना है।",
-        "en": "Brahman is the one and only supreme and absolute consciousness."
+        "sa": "ब्रह्म एव एकमात्रं सर्वोच्चं परमं च चैतन्यम् अस्ति।",
+        "pa": "ਬ੍ਰਹਮ ਹੀ ਇੱਕੋ-ਇੱਕ ਸਰਵਉੱਚ ਅਤੇ ਪਰਮ ਚੇਤਨਾ ਹੈ।",
+        "gu": "બ્રહ્મ જ એકમાત્ર સર્વોચ્ચ અને પરમ ચેતના છે.",
+        "mr": "ब्रह्म हीच एकमेव सर्वोच्च आणि परम चेतना आहे.",
+        "bn": "ব্রহ্মই একমাত্র সর্বোচ্চ এবং পরম চেতনা।",
+        "as": "ব্ৰহ্মই একমাত্ৰ সৰ্বোচ্চ আৰু পৰম চেতনা।",
+        "ta": "பிரம்மமே ஒரே உயர்ந்த மற்றும் பரம உணர்வாகும்.",
+        "te": "బ్రహ్మమే ఏకైక సర్వోన్నత మరియు పరమ చైతన్యం.",
+        "kn": "ಬ್ರಹ್ಮವೇ ಏಕೈಕ ಸರ್ವೋಚ್ಚ ಮತ್ತು ಪರಮ ಚೈತನ್ಯವಾಗಿದೆ.",
+        "ml": "ബ്രഹ്മം തന്നെയാണ് ഏകവും പരമവുമായ ചൈതന്യം.",
+        "or": "ବ୍ରହ୍ମ ହିଁ ଏକମାତ୍ର ସର୍ବୋଚ୍ଚ ଏବଂ ପରମ ଚେତନା ଅଟନ୍ତି।",
+        "ne": "ब्रह्म नै एकमात्र सर्वोच्च र परम चेतना हुनुहुन्छ।",
+        "fr": "Le Brahman est l’unique conscience suprême et absolue.",
+        "de": "Brahman ist das eine und einzige höchste und absolute Bewusstsein.",
+        "es": "Brahman es la única conciencia suprema y absoluta.",
+        "pt": "Brahman é a única consciência suprema e absoluta.",
+        "id": "Brahman adalah satu-satunya kesadaran tertinggi dan mutlak.",
+        "th": "พรหมันคือหนึ่งเดียวแห่งจิตสำนึกสูงสุดและสัมบูรณ์"
       },
       "keywords": {
-        "hi": [
-          "ॐ सच्चिदेकम ब्रह्म",
-          "सच्चिदानंद",
-          "ब्रह्म मंत्र",
-          "मंतर",
-          "मन्त्र",
-          "बरम्हा",
-          "ब्रम्हा"
-        ],
         "en": [
           "om sachchidekam brahma",
           "sachchidananda",
@@ -58,6 +139,122 @@
           "matra",
           "om vedatmane vidmahe",
           "gurur brahma"
+        ],
+        "hi": [
+          "ॐ सच्चिदेकम ब्रह्म",
+          "सच्चिदानंद",
+          "ब्रह्म मंत्र",
+          "मंतर",
+          "मन्त्र",
+          "बरम्हा",
+          "ब्रम्हा"
+        ],
+        "sa": [
+          "ॐ सच्चिदेकं ब्रह्म",
+          "सच्चिदानन्दः",
+          "ब्रह्ममन्त्रः",
+          "ब्रह्म"
+        ],
+        "pa": [
+          "ਓਮ ਸੱਚਿਦੇਕਮ੍ ਬ੍ਰਹਮ",
+          "ਸੱਚਿਦਾਨੰਦ",
+          "ਬ੍ਰਹਮ ਮੰਤਰ",
+          "ਬ੍ਰਹਮ"
+        ],
+        "gu": [
+          "ઓમ સચ્ચિદેકમ્ બ્રહ્મ",
+          "સચ્ચિદાનંદ",
+          "બ્રહ્મ મંત્ર",
+          "બ્રહ્મ"
+        ],
+        "mr": [
+          "ॐ सच्चिदेकम् ब्रह्म",
+          "सच्चिदानंद",
+          "ब्रह्म मंत्र",
+          "ब्रह्म"
+        ],
+        "bn": [
+          "ওঁ সচ্চিদেকম্ ব্রহ্ম",
+          "সচ্চিদানন্দ",
+          "ব্রহ্ম মন্ত্র",
+          "ব্রহ্ম"
+        ],
+        "as": [
+          "ওঁ সচ্চিদেকম্ ব্ৰহ্ম",
+          "সচ্চিদানন্দ",
+          "ব্ৰহ্ম মন্ত্ৰ",
+          "ব্ৰহ্ম"
+        ],
+        "ta": [
+          "ஓம் சச்சிதேகம் பிரம்ம",
+          "சச்சிதானந்தம்",
+          "பிரம்ம மந்திரம்",
+          "பிரம்மம்"
+        ],
+        "te": [
+          "ఓం సచ్చిదేకం బ్రహ్మ",
+          "సచ్చిదానంద",
+          "బ్రహ్మ మంత్రం",
+          "బ్రహ్మ"
+        ],
+        "kn": [
+          "ಓಂ ಸಚ್ಚಿದೇಕಂ ಬ್ರಹ್ಮ",
+          "ಸಚ್ಚಿದಾನಂದ",
+          "ಬ್ರಹ್ಮ ಮಂತ್ರ",
+          "ಬ್ರಹ್ಮ"
+        ],
+        "ml": [
+          "ഓം സച്ചിദേകം ബ്രഹ്മ",
+          "സച്ചിദാനന്ദം",
+          "ബ്രഹ്മ മന്ത്രം",
+          "ബ്രഹ്മം"
+        ],
+        "or": [
+          "ଓଁ ସଚ୍ଚିଦେକମ୍ ବ୍ରହ୍ମ",
+          "ସଚ୍ଚିଦାନନ୍ଦ",
+          "ବ୍ରହ୍ମ ମନ୍ତ୍ର",
+          "ବ୍ରହ୍ମ"
+        ],
+        "ne": [
+          "ॐ सच्चिदेकम् ब्रह्म",
+          "सच्चिदानन्द",
+          "ब्रह्म मन्त्र",
+          "ब्रह्म"
+        ],
+        "fr": [
+          "om sachchidekam brahma",
+          "sachchidananda",
+          "mantra brahma",
+          "brahman"
+        ],
+        "de": [
+          "om sachchidekam brahma",
+          "sachchidananda",
+          "brahma mantra",
+          "brahman"
+        ],
+        "es": [
+          "om sachchidekam brahma",
+          "sachchidananda",
+          "mantra brahma",
+          "brahman"
+        ],
+        "pt": [
+          "om sachchidekam brahma",
+          "sachchidananda",
+          "mantra brahma",
+          "brahman"
+        ],
+        "id": [
+          "om sachchidekam brahma",
+          "sachchidananda",
+          "mantra brahma",
+          "brahman"
+        ],
+        "th": [
+          "โอม สัจจิเทกัม พรหม",
+          "สัจจิดานันทะ",
+          "มนตราพระพรหม"
         ]
       },
       "audio": "om_sachchidekam_brahma.mp3"

@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "सांब सदाशिव मंत्र",
-    "en": "Samba Sadashiva Mantra"
+    "en": "Samba Sadashiva Mantra",
+    "sa": "साम्बसदाशिवमन्त्रः",
+    "pa": "ਸਾਂਬ ਸਦਾਸ਼ਿਵ ਮੰਤਰ",
+    "gu": "સાંબ સદાશિવ મંત્ર",
+    "mr": "सांब सदाशिव मंत्र",
+    "bn": "সাম্ব সদাশিব মন্ত্র",
+    "as": "সাম্ব সদাশিৱ মন্ত্ৰ",
+    "ta": "சாம்ப சதாசிவ மந்திரம்",
+    "te": "సాంబ సదాశివ మంత్రం",
+    "kn": "ಸಾಂಬ ಸದಾಶಿವ ಮಂತ್ರ",
+    "ml": "സാംബ സദാശിവ മന്ത്രം",
+    "or": "ସାମ୍ବ ସଦାଶିବ ମନ୍ତ୍ର",
+    "ne": "साम्ब सदाशिव मन्त्र",
+    "fr": "Mantra de Samba Sadashiva",
+    "de": "Samba-Sadashiva-Mantra",
+    "es": "Mantra de Samba Sadashiva",
+    "pt": "Mantra de Samba Sadashiva",
+    "id": "Mantra Samba Sadashiva",
+    "th": "มนต์พระสามพะ สทาศิวะ"
   },
   "mantras": [
     {
       "id": "samba_sadashiva_mantra",
       "title": {
         "hi": "सांब सदाशिव मंत्र",
-        "en": "Samba Sadashiva Mantra"
+        "en": "Samba Sadashiva Mantra",
+        "sa": "साम्बसदाशिवमन्त्रः",
+        "pa": "ਸਾਂਬ ਸਦਾਸ਼ਿਵ ਮੰਤਰ",
+        "gu": "સાંબ સદાશિવ મંત્ર",
+        "mr": "सांब सदाशिव मंत्र",
+        "bn": "সাম্ব সদাশিব মন্ত্র",
+        "as": "সাম্ব সদাশিৱ মন্ত্ৰ",
+        "ta": "சாம்ப சதாசிவ மந்திரம்",
+        "te": "సాంబ సదాశివ మంత్రం",
+        "kn": "ಸಾಂಬ ಸದಾಶಿವ ಮಂತ್ರ",
+        "ml": "സാംബ സദാശിവ മന്ത്രം",
+        "or": "ସାମ୍ବ ସଦାଶିବ ମନ୍ତ୍ର",
+        "ne": "साम्ब सदाशिव मन्त्र",
+        "fr": "Mantra de Samba Sadashiva",
+        "de": "Samba-Sadashiva-Mantra",
+        "es": "Mantra de Samba Sadashiva",
+        "pt": "Mantra de Samba Sadashiva",
+        "id": "Mantra Samba Sadashiva",
+        "th": "มนต์พระสามพะ สทาศิวะ"
       },
       "mantra": {
         "hi": "ॐ सांब सदाशिवाय नमः ॥",
-        "en": "Om Samba Sadashivaya Namah."
+        "en": "Om Samba Sadashivaya Namah.",
+        "sa": "ॐ सांब सदाशिवाय नमः ॥",
+        "pa": "ॐ ਸਾਂਬ ਸਦਾਸ਼ਿਵਾਯ ਨਮਹ ॥",
+        "gu": "ૐ સાંબ સદાશિવાય નમઃ ॥",
+        "mr": "ॐ सांब सदाशिवाय नमः ॥",
+        "bn": "ॐ সাংব সদাশিবায নমঃ ॥",
+        "as": "ॐ সাংব সদাশিৱায নমঃ ॥",
+        "ta": "ஓம் ஸாம்ப ஸதாஶிவாய நமஃ ..",
+        "te": "ఓం సాంబ సదాశివాయ నమః ॥",
+        "kn": "ಓಂ ಸಾಂಬ ಸದಾಶಿವಾಯ ನಮಃ ॥",
+        "ml": "ഓം സാംബ സദാശിവായ നമഃ ॥",
+        "or": "ଓଁ ସାଂବ ସଦାଶିବାଯ ନମଃ ॥",
+        "ne": "ॐ सांब सदाशिवाय नमः ॥",
+        "fr": "Om Samba Sadashivaya Namah.",
+        "de": "Om Samba Sadashivaya Namah.",
+        "es": "Om Samba Sadashivaya Namah.",
+        "pt": "Om Samba Sadashivaya Namah.",
+        "id": "Om Samba Sadashivaya Namah.",
+        "th": "Om Samba Sadashivaya Namah."
       },
       "description": {
         "hi": "यह माता अंबा सहित भगवान सदाशिव का मंत्र है।",
-        "en": "Mantra for Lord Sadashiva along with Mother Amba."
+        "en": "Mantra for Lord Sadashiva along with Mother Amba.",
+        "sa": "अयं माता अम्बासहितस्य भगवतः सदाशिवस्य मन्त्रः अस्ति।",
+        "pa": "ਇਹ ਮਾਤਾ ਅੰਬਾ ਸਮੇਤ ਭਗਵਾਨ ਸਦਾਸ਼ਿਵ ਦਾ ਮੰਤਰ ਹੈ।",
+        "gu": "આ માતા અંબા સહિત ભગવાન સદાશિવનો મંત્ર છે.",
+        "mr": "हा माता अंबासह भगवान सदाशिवांचा मंत्र आहे.",
+        "bn": "এটি মাতা অম্বাসহ ভগবান সদাশিবের মন্ত্র।",
+        "as": "এইটো মাতা অম্বাসহ ভগৱান সদাশিৱৰ মন্ত্ৰ।",
+        "ta": "அன்னை அம்பிகையுடன் கூடிய பகவான் சதாசிவனுக்கான மந்திரம்.",
+        "te": "అంబా సమేతుడైన భగవాన్ సదాశివుని మంత్రం.",
+        "kn": "ಮಾತೆ ಅಂಬೆಯ ಸಹಿತನಾದ ಭಗವಾನ್ ಸದಾಶಿವನ ಮಂತ್ರ.",
+        "ml": "അംബാദേവിയോടൊപ്പമുള്ള ഭഗവാൻ സദാശിവന്റെ മന്ത്രം.",
+        "or": "ଏହା ମାତା ଅମ୍ବାଙ୍କ ସହିତ ଭଗବାନ ସଦାଶିବଙ୍କର ମନ୍ତ୍ର।",
+        "ne": "यो माता अम्बासहित भगवान् सदाशिवको मन्त्र हो।",
+        "fr": "Mantra pour le Seigneur Sadashiva accompagné de Mère Amba.",
+        "de": "Mantra für Herrn Sadashiva zusammen mit Mutter Amba.",
+        "es": "Mantra para el Señor Sadashiva junto con la Madre Amba.",
+        "pt": "Mantra para o Senhor Sadashiva acompanhado da Mãe Amba.",
+        "id": "Mantra untuk Dewa Sadashiva bersama Bunda Amba.",
+        "th": "มนต์สำหรับพระสทาศิวะพร้อมด้วยพระแม่อัมพา"
       },
       "meaning": {
         "hi": "सदाशिव को नमन।",
-        "en": "Salutations to Sadashiva."
+        "en": "Salutations to Sadashiva.",
+        "sa": "सदाशिवाय नमः।",
+        "pa": "ਸਦਾਸ਼ਿਵ ਨੂੰ ਨਮਨ।",
+        "gu": "સદાશિવને નમન.",
+        "mr": "सदाशिवाला वंदन.",
+        "bn": "সদাশিবকে প্রণাম।",
+        "as": "সদাশিৱক প্ৰণাম।",
+        "ta": "சதாசிவனுக்கு வணக்கம்.",
+        "te": "సదాశివునికి నమస్కారాలు.",
+        "kn": "ಸದಾಶಿವನಿಗೆ ನಮನಗಳು.",
+        "ml": "സദാശിവന് നമസ്കാരം.",
+        "or": "ସଦାଶିବଙ୍କୁ ନମସ୍କାର।",
+        "ne": "सदाशिवलाई नमन।",
+        "fr": "Salutations à Sadashiva.",
+        "de": "Ehrerbietung an Sadashiva.",
+        "es": "Saludos a Sadashiva.",
+        "pt": "Saudações a Sadashiva.",
+        "id": "Sembah sujud kepada Sadashiva.",
+        "th": "ขอนอบน้อมแด่พระสทาศิวะ"
       },
       "keywords": {
         "hi": [
@@ -43,6 +133,132 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "साम्बसदाशिवः",
+          "ॐ साम्ब सदाशिवाय नमः",
+          "सदाशिवः",
+          "अम्बा",
+          "शिवमन्त्रः"
+        ],
+        "pa": [
+          "ਸਾਂਬ ਸਦਾਸ਼ਿਵ",
+          "ॐ ਸਾਂਬ ਸਦਾਸ਼ਿਵਾਯ ਨਮਃ",
+          "ਸਦਾਸ਼ਿਵ",
+          "ਸ਼ਿਵ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ"
+        ],
+        "gu": [
+          "સાંબ સદાશિવ",
+          "ૐ સાંબ સદાશિવાય નમઃ",
+          "સદાશિવ",
+          "શિવ મંત્ર",
+          "મહાદેવ"
+        ],
+        "mr": [
+          "सांब सदाशिव",
+          "ॐ सांब सदाशिवाय नमः",
+          "सदाशिव",
+          "शिव मंत्र",
+          "महादेव"
+        ],
+        "bn": [
+          "সাম্ব সদাশিব",
+          "ওম্ সাম্ব সদাশিবায় নমঃ",
+          "সদাশিব",
+          "শিব মন্ত্র",
+          "মহাদেব"
+        ],
+        "as": [
+          "সাম্ব সদাশিৱ",
+          "ওঁ সাম্ব সদাশিৱায় নমঃ",
+          "সদাশিৱ",
+          "শিৱ মন্ত্ৰ",
+          "মহাদেৱ"
+        ],
+        "ta": [
+          "சாம்ப சதாசிவன்",
+          "ஓம் சாம்ப சதாசிவாய நமஹ",
+          "சதாசிவன்",
+          "சிவ மந்திரம்",
+          "மகாதேவன்"
+        ],
+        "te": [
+          "సాంబ సదాశివ",
+          "ఓం సాంబ సదాశివాయ నమః",
+          "సదాశివ",
+          "శివ మంత్రం",
+          "మహాదేవ"
+        ],
+        "kn": [
+          "ಸಾಂಬ ಸದಾಶಿವ",
+          "ಓಂ ಸಾಂಬ ಸದಾಶಿವಾಯ ನಮಃ",
+          "ಸದಾಶಿವ",
+          "ಶಿವ ಮಂತ್ರ",
+          "ಮಹಾದೇವ"
+        ],
+        "ml": [
+          "സാംബ സദാശിവൻ",
+          "ഓം സാംബ സദാശിവായ നമഃ",
+          "സദാശിവൻ",
+          "ശിവ മന്ത്രം",
+          "മഹാദേവൻ"
+        ],
+        "or": [
+          "ସାମ୍ବ ସଦାଶିବ",
+          "ଓଁ ସାମ୍ବ ସଦାଶିବାୟ ନମଃ",
+          "ସଦାଶିବ",
+          "ଶିବ ମନ୍ତ୍ର",
+          "ମହାଦେବ"
+        ],
+        "ne": [
+          "साम्ब सदाशिव",
+          "ॐ साम्ब सदाशिवाय नमः",
+          "सदाशिव",
+          "शिव मन्त्र",
+          "महादेव"
+        ],
+        "fr": [
+          "samba sadashiva",
+          "om samba sadashivaya namah",
+          "sadashiva",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "de": [
+          "samba sadashiva",
+          "om samba sadashivaya namah",
+          "sadashiva",
+          "shiva mantra",
+          "mahadev"
+        ],
+        "es": [
+          "samba sadashiva",
+          "om samba sadashivaya namah",
+          "sadashiva",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "pt": [
+          "samba sadashiva",
+          "om samba sadashivaya namah",
+          "sadashiva",
+          "mantra shiva",
+          "mahadev"
+        ],
+        "id": [
+          "samba sadashiva",
+          "om samba sadashivaya namah",
+          "sadashiva",
+          "mantra siwa",
+          "mahadewa"
+        ],
+        "th": [
+          "สามพะ สทาศิวะ",
+          "โอม สามพะ สทาศิวายะ นะมะห์",
+          "สทาศิวะ",
+          "มนต์พระศิวะ",
+          "มหาเทพ"
         ]
       },
       "audio": "samba_sadashiva_mantra.mp3"

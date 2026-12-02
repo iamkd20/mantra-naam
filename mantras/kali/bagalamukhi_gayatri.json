@@ -4,26 +4,116 @@
   "category": "kali",
   "title": {
     "hi": "बगलामुखी गायत्री",
-    "en": "Bagalamukhi Gayatri"
+    "en": "Bagalamukhi Gayatri",
+    "sa": "बगलामुखी गायत्री",
+    "pa": "ਬਗਲਾਮੁਖੀ ਗਾਇਤਰੀ",
+    "gu": "બગલામુખી ગાયત્રી",
+    "mr": "बगलामुखी गायत्री",
+    "bn": "বগলামুখী গায়ত্রী",
+    "as": "বগলামুখী গায়ত্ৰী",
+    "ta": "பகளாமுகி காயத்ரி",
+    "te": "బగళాముఖి గాయత్రి",
+    "kn": "ಬಗಳಾಮುಖಿ ಗಾಯತ್ರಿ",
+    "ml": "ബഗളാമുഖി ഗായത്രി",
+    "or": "ବଗଳାମୁଖୀ ଗାୟତ୍ରୀ",
+    "ne": "बगलामुखी गायत्री",
+    "fr": "Gayatri de Bagalamukhi",
+    "de": "Bagalamukhi-Gayatri",
+    "es": "Gayatri de Bagalamukhi",
+    "pt": "Gayatri de Bagalamukhi",
+    "id": "Gayatri Bagalamukhi",
+    "th": "คายตรีพระแม่พคลามุขี (Bagalamukhi Gayatri)"
   },
   "mantras": [
     {
       "id": "bagalamukhi_gayatri",
       "title": {
         "hi": "बगलामुखी गायत्री",
-        "en": "Bagalamukhi Gayatri"
+        "en": "Bagalamukhi Gayatri",
+        "sa": "बगलामुखी गायत्री",
+        "pa": "ਬਗਲਾਮੁਖੀ ਗਾਇਤਰੀ",
+        "gu": "બગલામુખી ગાયત્રી",
+        "mr": "बगलामुखी गायत्री",
+        "bn": "বগলামুখী গায়ত্রী",
+        "as": "বগলামুখী গায়ত্ৰী",
+        "ta": "பகளாமுகி காயத்ரி",
+        "te": "బగళాముఖి గాయత్రి",
+        "kn": "ಬಗಳಾಮುಖಿ ಗಾಯತ್ರಿ",
+        "ml": "ബഗളാമുഖി ഗായത്രി",
+        "or": "ବଗଳାମୁଖୀ ଗାୟତ୍ରୀ",
+        "ne": "बगलामुखी गायत्री",
+        "fr": "Gayatri de Bagalamukhi",
+        "de": "Bagalamukhi-Gayatri",
+        "es": "Gayatri de Bagalamukhi",
+        "pt": "Gayatri de Bagalamukhi",
+        "id": "Gayatri Bagalamukhi",
+        "th": "คายตรีพระแม่พคลามุขี (Bagalamukhi Gayatri)"
       },
       "mantra": {
         "hi": "ॐ बगलामुख्यै विद्महे स्तम्भिन्यै धीमहि। तन्नो देवी प्रचोदयात्॥",
-        "en": "Om Bagalāmukhyai Vidmahe Stambhinyai Dhīmahi Tanno Devī Pracodayāt"
+        "en": "Om Bagalāmukhyai Vidmahe Stambhinyai Dhīmahi Tanno Devī Pracodayāt",
+        "sa": "ॐ बगलामुख्यै विद्महे स्तम्भिन्यै धीमहि। तन्नो देवी प्रचोदयात्॥",
+        "pa": "ॐ ਬਗਲਾਮੁਖ੍ਯੈ ਵਿਦ੍ਮਹੇ ਸ੍ਤਮ੍ਭਿਨ੍ਯੈ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਦੇਵੀ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ બગલામુખ્યૈ વિદ્મહે સ્તમ્ભિન્યૈ ધીમહિ। તન્નો દેવી પ્રચોદયાત્॥",
+        "mr": "ॐ बगलामुख्यै विद्महे स्तम्भिन्यै धीमहि। तन्नो देवी प्रचोदयात्॥",
+        "bn": "ॐ বগলামুখ্যৈ বিদ্মহে স্তম্ভিন্যৈ ধীমহি। তন্নো দেবী প্রচোদযাত্॥",
+        "as": "ॐ বগলামুখ্যৈ ৱিদ্মহে স্তম্ভিন্যৈ ধীমহি। তন্নো দেৱী প্ৰচোদযাত্॥",
+        "ta": "ஓம் பகலாமுக்யை வித்மஹே ஸ்தம்பிந்யை தீமஹி. தந்நோ தேவீ ப்ரசோதயாத்..",
+        "te": "ఓం బగలాముఖ్యై విద్మహే స్తమ్భిన్యై ధీమహి। తన్నో దేవీ ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಬಗಲಾಮುಖ್ಯೈ ವಿದ್ಮಹೇ ಸ್ತಮ್ಭಿನ್ಯೈ ಧೀಮಹಿ। ತನ್ನೋ ದೇವೀ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം ബഗലാമുഖ്യൈ വിദ്മഹേ സ്തമ്ഭിന്യൈ ധീമഹി। തന്നോ ദേവീ പ്രചോദയാത്॥",
+        "or": "ଓଁ ବଗଲାମୁଖ୍ଯୈ ବିଦ୍ମହେ ସ୍ତମ୍ଭିନ୍ଯୈ ଧୀମହି। ତନ୍ନୋ ଦେବୀ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ बगलामुख्यै विद्महे स्तम्भिन्यै धीमहि। तन्नो देवी प्रचोदयात्॥",
+        "fr": "Om Bagalāmukhyai Vidmahe Stambhinyai Dhīmahi Tanno Devī Pracodayāt",
+        "de": "Om Bagalāmukhyai Vidmahe Stambhinyai Dhīmahi Tanno Devī Pracodayāt",
+        "es": "Om Bagalāmukhyai Vidmahe Stambhinyai Dhīmahi Tanno Devī Pracodayāt",
+        "pt": "Om Bagalāmukhyai Vidmahe Stambhinyai Dhīmahi Tanno Devī Pracodayāt",
+        "id": "Om Bagalāmukhyai Vidmahe Stambhinyai Dhīmahi Tanno Devī Pracodayāt",
+        "th": "Om Bagalāmukhyai Vidmahe Stambhinyai Dhīmahi Tanno Devī Pracodayāt"
       },
       "description": {
         "hi": "देवी बगलामुखी का गायत्री मंत्र।",
-        "en": "The Gayatri mantra of Goddess Bagalamukhi."
+        "en": "The Gayatri mantra of Goddess Bagalamukhi.",
+        "sa": "देव्याः बगलामुख्याः गायत्रीमन्त्रः।",
+        "pa": "ਦੇਵੀ ਬਗਲਾਮੁਖੀ ਦਾ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "દેવી બગલામુખીનો ગાયત્રી મંત્ર.",
+        "mr": "देवी बगलामुखींचा गायत्री मंत्र.",
+        "bn": "দেবী বগলামুখীর গায়ত্রী মন্ত্র।",
+        "as": "দেৱী বগলামুখীৰ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "பகளாமுகி தேவியின் காயத்ரி மந்திரம்.",
+        "te": "బగళాముఖి దేవి యొక్క గాయత్రీ మంత్రం.",
+        "kn": "ಬಗಳಾಮುಖಿ ದೇವಿಯ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "ബഗളാമുഖി ദേവിയുടെ ഗായത്രി മന്ത്രം.",
+        "or": "ଦେବୀ ବଗଳାମୁଖୀଙ୍କ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "देवी बगलामुखीको गायत्री मन्त्र।",
+        "fr": "Le mantra Gayatri de la Déesse Bagalamukhi.",
+        "de": "Das Gayatri-Mantra der Göttin Bagalamukhi.",
+        "es": "El mantra Gayatri de la Diosa Bagalamukhi.",
+        "pt": "O mantra Gayatri da Deusa Bagalamukhi.",
+        "id": "Mantra Gayatri Dewi Bagalamukhi.",
+        "th": "มนต์คายตรีแห่งพระแม่พคลามุขี"
       },
       "meaning": {
         "hi": "हम देवी बगलामुखी का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon Goddess Bagalamukhi. May She inspire our intellect."
+        "en": "We meditate upon Goddess Bagalamukhi. May She inspire our intellect.",
+        "sa": "वयं देवीं बगलामुखीं ध्यायामहे। सा नो बुद्धिं प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਦੇਵੀ ਬਗਲਾਮੁਖੀ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "અમે દેવી બગલામુખીનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "आम्ही देवी बगलामुखींचे ध्यान करतो. त्या आमच्या बुद्धीला प्रेरित करोत.",
+        "bn": "আমরা দেবী বগলামুখীর ধ্যান করি। তিনি আমাদের বুদ্ধিকে প্রেরিত করুন।",
+        "as": "আমি দেৱী বগলামুখীৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক প্ৰেৰিত কৰক।",
+        "ta": "நாம் பகளாமுகி தேவியை தியானிக்கிறோம். அவர் நம் அறிவை ஊக்குவிப்பாராக.",
+        "te": "మేము బగళాముఖి దేవిని ధ్యానిస్తున్నాము. ఆమె మా బుద్ధిని ప్రేరేపించుగాక.",
+        "kn": "ನಾವು ಬಗಳಾಮುಖಿ ದೇವಿಯನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಆಕೆ ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಪ್ರೇರೇಪಿಸಲಿ.",
+        "ml": "ഞങ്ങൾ ബഗളാമുഖി ദേവിയെ ധ്യാനിക്കുന്നു. അവിടുന്ന് ഞങ്ങളുടെ ബുദ്ധിയെ പ്രചോദിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ଦେବୀ ବଗଳାମୁଖୀଙ୍କୁ ଧ୍ୟାନ କରୁଛୁ। ସେ ଆମର ବୁଦ୍ଧିକୁ ପ୍ରେରିତ କରନ୍ତୁ।",
+        "ne": "हामी देवी बगलामुखीको ध्यान गर्दछौं। उहाँले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous méditons sur la Déesse Bagalamukhi. Puisse-t-Elle inspirer notre intellect.",
+        "de": "Wir meditieren über die Göttin Bagalamukhi. Möge Sie unseren Intellekt inspirieren.",
+        "es": "Meditamos en la Diosa Bagalamukhi. Que Ella inspire nuestro intelecto.",
+        "pt": "Meditamos na Deusa Bagalamukhi. Que Ela inspire nosso intelecto.",
+        "id": "Kami bermeditasi kepada Dewi Bagalamukhi. Semoga Beliau mengilhami akal budi kami.",
+        "th": "เราทั้งหลายน้อมจิตทำสมาธิต่อพระแม่พคลามุขี ขอพระองค์ทรงประทานปัญญาญาณแก่เรา"
       },
       "keywords": {
         "hi": [
@@ -37,6 +127,96 @@
           "bagalamukhi gayatri",
           "om krim kalyai",
           "om kreem kali"
+        ],
+        "sa": [
+          "बगलामुखी गायत्री",
+          "मन्त्रः",
+          "काली"
+        ],
+        "pa": [
+          "ਬਗਲਾਮੁਖੀ ਗਾਇਤਰੀ",
+          "ਮੰਤਰ",
+          "ਕਾਲੀ"
+        ],
+        "gu": [
+          "બગલામુખી ગાયત્રી",
+          "મંત્ર",
+          "કાલી"
+        ],
+        "mr": [
+          "बगलामुखी गायत्री",
+          "मंत्र",
+          "काली"
+        ],
+        "bn": [
+          "বগলামুখী গায়ত্রী",
+          "মন্ত্র",
+          "কালী"
+        ],
+        "as": [
+          "বগলামুখী গায়ত্ৰী",
+          "মন্ত্ৰ",
+          "কালী"
+        ],
+        "ta": [
+          "பகளாமுகி காயத்ரி",
+          "மந்திரம்",
+          "காளி"
+        ],
+        "te": [
+          "బగళాముఖి గాయత్రి",
+          "మంత్రం",
+          "కాళి"
+        ],
+        "kn": [
+          "ಬಗಳಾಮುಖಿ ಗಾಯತ್ರಿ",
+          "ಮಂತ್ರ",
+          "ಕಾಳಿ"
+        ],
+        "ml": [
+          "ബഗളാമുഖി ഗായത്രി",
+          "മന്ത്രം",
+          "കാളി"
+        ],
+        "or": [
+          "ବଗଳାମୁଖୀ ଗାୟତ୍ରୀ",
+          "ମନ୍ତ୍ର",
+          "କାଳୀ"
+        ],
+        "ne": [
+          "बगलामुखी गायत्री",
+          "मन्त्र",
+          "काली"
+        ],
+        "fr": [
+          "bagalamukhi gayatri",
+          "kali",
+          "déesse"
+        ],
+        "de": [
+          "bagalamukhi gayatri",
+          "kali",
+          "göttin"
+        ],
+        "es": [
+          "bagalamukhi gayatri",
+          "kali",
+          "diosa"
+        ],
+        "pt": [
+          "bagalamukhi gayatri",
+          "kali",
+          "deusa"
+        ],
+        "id": [
+          "bagalamukhi gayatri",
+          "kali",
+          "dewi"
+        ],
+        "th": [
+          "พคลามุขีคายตรี",
+          "กาลี",
+          "พระแม่"
         ]
       },
       "audio": ""

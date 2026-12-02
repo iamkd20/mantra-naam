@@ -3,39 +3,119 @@
   "id": "guru_brahma_mantra",
   "category": "brahma",
   "title": {
+    "en": "Guru Brahma Gurur Vishnu Mantra",
     "hi": "गुरु ब्रह्मा गुरुर्विष्णु मंत्र",
-    "en": "Guru Brahma Gurur Vishnu Mantra"
+    "sa": "गुरुर्ब्रह्मा गुरुर्विष्णुः मन्त्रः",
+    "pa": "ਗੁਰੂ ਬ੍ਰਹਮਾ ਗੁਰੂ ਵਿਸ਼ਨੂੰ ਮੰਤਰ",
+    "gu": "ગુરુ બ્રહ્મા ગુરુર્વિષ્ણુ મંત્ર",
+    "mr": "गुरु ब्रह्मा गुरुर्विष्णू मंत्र",
+    "bn": "গুরু ব্রহ্মা গুরুরবিষ্ণু মন্ত্র",
+    "as": "গুৰু ব্ৰহ্মা গুৰুৰ্বিষ্ণু মন্ত্ৰ",
+    "ta": "குரு பிரம்மா குருர் விஷ்ணு மந்திரம்",
+    "te": "గురు బ్రహ్మ గురుర్విష్ణు మంత్రం",
+    "kn": "ಗುರು ಬ್ರಹ್ಮ ಗುರುರ್ವಿಷ್ಣು ಮಂತ್ರ",
+    "ml": "ഗുരു ബ്രഹ്മാ ഗുരുർവിഷ്ണു മന്ത്രം",
+    "or": "ଗୁରୁ ବ୍ରହ୍ମା ଗୁରୁର୍ବିଷ୍ଣୁ ମନ୍ତ୍ର",
+    "ne": "गुरु ब्रह्मा गुरुर्विष्णु मन्त्र",
+    "fr": "Mantra Guru Brahma Gurur Vishnu",
+    "de": "Guru-Brahma-Gurur-Vishnu-Mantra",
+    "es": "Mantra Guru Brahma Gurur Vishnu",
+    "pt": "Mantra Guru Brahma Gurur Vishnu",
+    "id": "Mantra Guru Brahma Gurur Vishnu",
+    "th": "มนตราคุรุพรหม คุรุรวิษณุ"
   },
   "mantras": [
     {
       "id": "guru_brahma_mantra",
       "title": {
+        "en": "Guru Brahma Gurur Vishnu Mantra",
         "hi": "गुरु ब्रह्मा गुरुर्विष्णु मंत्र",
-        "en": "Guru Brahma Gurur Vishnu Mantra"
+        "sa": "गुरुर्ब्रह्मा गुरुर्विष्णुः मन्त्रः",
+        "pa": "ਗੁਰੂ ਬ੍ਰਹਮਾ ਗੁਰੂ ਵਿਸ਼ਨੂੰ ਮੰਤਰ",
+        "gu": "ગુરુ બ્રહ્મા ગુરુર્વિષ્ણુ મંત્ર",
+        "mr": "गुरु ब्रह्मा गुरुर्विष्णू मंत्र",
+        "bn": "গুরু ব্রহ্মা গুরুরবিষ্ণু মন্ত্র",
+        "as": "গুৰু ব্ৰহ্মা গুৰুৰ্বিষ্ণু মন্ত্ৰ",
+        "ta": "குரு பிரம்மா குருர் விஷ்ணு மந்திரம்",
+        "te": "గురు బ్రహ్మ గురుర్విష్ణు మంత్రం",
+        "kn": "ಗುರು ಬ್ರಹ್ಮ ಗುರುರ್ವಿಷ್ಣು ಮಂತ್ರ",
+        "ml": "ഗുരു ബ്രഹ്മാ ഗുരുർവിഷ്ണു മന്ത്രം",
+        "or": "ଗୁରୁ ବ୍ରହ୍ମା ଗୁରୁର୍ବିଷ୍ଣୁ ମନ୍ତ୍ର",
+        "ne": "गुरु ब्रह्मा गुरुर्विष्णु मन्त्र",
+        "fr": "Mantra Guru Brahma Gurur Vishnu",
+        "de": "Guru-Brahma-Gurur-Vishnu-Mantra",
+        "es": "Mantra Guru Brahma Gurur Vishnu",
+        "pt": "Mantra Guru Brahma Gurur Vishnu",
+        "id": "Mantra Guru Brahma Gurur Vishnu",
+        "th": "มนตราคุรุพรหม คุรุรวิษณุ"
       },
       "mantra": {
         "hi": "गुरुर्ब्रह्मा गुरुर्विष्णु गुरुर्देवो महेश्वरः गुरु साक्षात् परब्रह्म तस्मै श्री गुरवे नमः ॥",
-        "en": "Gurur Brahma Gurur Vishnu Gurur Devo Maheshwarah Guru Sakshat Parabrahma Tasmai Shri Gurave Namah."
+        "en": "Gurur Brahma Gurur Vishnu Gurur Devo Maheshwarah Guru Sakshat Parabrahma Tasmai Shri Gurave Namah.",
+        "sa": "गुरुर्ब्रह्मा गुरुर्विष्णु गुरुर्देवो महेश्वरः गुरु साक्षात् परब्रह्म तस्मै श्री गुरवे नमः ॥",
+        "pa": "ਗੁਰੁਰ੍ਬ੍ਰਹ੍ਮਾ ਗੁਰੁਰ੍ਵਿਸ਼੍ਣੁ ਗੁਰੁਰ੍ਦੇਵੋ ਮਹੇਸ਼੍ਵਰਹ ਗੁਰੁ ਸਾਕ੍ਸ਼ਾਤ੍ ਪਰਬ੍ਰਹ੍ਮ ਤਸ੍ਮੈ ਸ਼੍ਰੀ ਗੁਰਵੇ ਨਮਹ ॥",
+        "gu": "ગુરુર્બ્રહ્મા ગુરુર્વિષ્ણુ ગુરુર્દેવો મહેશ્વરઃ ગુરુ સાક્ષાત્ પરબ્રહ્મ તસ્મૈ શ્રી ગુરવે નમઃ ॥",
+        "mr": "गुरुर्ब्रह्मा गुरुर्विष्णु गुरुर्देवो महेश्वरः गुरु साक्षात् परब्रह्म तस्मै श्री गुरवे नमः ॥",
+        "bn": "গুরুর্ব্রহ্মা গুরুর্বিষ্ণু গুরুর্দেবো মহেশ্বরঃ গুরু সাক্ষাত্ পরব্রহ্ম তস্মৈ শ্রী গুরবে নমঃ ॥",
+        "as": "গুৰুৰ্ব্ৰহ্মা গুৰুৰ্ৱিষ্ণু গুৰুৰ্দেৱো মহেশ্ৱৰঃ গুৰু সাক্ষাত্ পৰব্ৰহ্ম তস্মৈ শ্ৰী গুৰৱে নমঃ ॥",
+        "ta": "குருர்ப்ரஹ்மா குருர்விஷ்ணு குருர்தேவோ மஹேஶ்வரஃ குரு ஸாக்ஷாத் பரப்ரஹ்ம தஸ்மை ஶ்ரீ குரவே நமஃ ..",
+        "te": "గురుర్బ్రహ్మా గురుర్విష్ణు గురుర్దేవో మహేశ్వరః గురు సాక్షాత్ పరబ్రహ్మ తస్మై శ్రీ గురవే నమః ॥",
+        "kn": "ಗುರುರ್ಬ್ರಹ್ಮಾ ಗುರುರ್ವಿಷ್ಣು ಗುರುರ್ದೇವೋ ಮಹೇಶ್ವರಃ ಗುರು ಸಾಕ್ಷಾತ್ ಪರಬ್ರಹ್ಮ ತಸ್ಮೈ ಶ್ರೀ ಗುರವೇ ನಮಃ ॥",
+        "ml": "ഗുരുര്ബ്രഹ്മാ ഗുരുര്വിഷ്ണു ഗുരുര്ദേവോ മഹേശ്വരഃ ഗുരു സാക്ഷാത് പരബ്രഹ്മ തസ്മൈ ശ്രീ ഗുരവേ നമഃ ॥",
+        "or": "ଗୁରୁର୍ବ୍ରହ୍ମା ଗୁରୁର୍ବିଷ୍ଣୁ ଗୁରୁର୍ଦେବୋ ମହେଶ୍ବରଃ ଗୁରୁ ସାକ୍ଷାତ୍ ପରବ୍ରହ୍ମ ତସ୍ମୈ ଶ୍ରୀ ଗୁରବେ ନମଃ ॥",
+        "ne": "गुरुर्ब्रह्मा गुरुर्विष्णु गुरुर्देवो महेश्वरः गुरु साक्षात् परब्रह्म तस्मै श्री गुरवे नमः ॥",
+        "fr": "Gurur Brahma Gurur Vishnu Gurur Devo Maheshwarah Guru Sakshat Parabrahma Tasmai Shri Gurave Namah.",
+        "de": "Gurur Brahma Gurur Vishnu Gurur Devo Maheshwarah Guru Sakshat Parabrahma Tasmai Shri Gurave Namah.",
+        "es": "Gurur Brahma Gurur Vishnu Gurur Devo Maheshwarah Guru Sakshat Parabrahma Tasmai Shri Gurave Namah.",
+        "pt": "Gurur Brahma Gurur Vishnu Gurur Devo Maheshwarah Guru Sakshat Parabrahma Tasmai Shri Gurave Namah.",
+        "id": "Gurur Brahma Gurur Vishnu Gurur Devo Maheshwarah Guru Sakshat Parabrahma Tasmai Shri Gurave Namah.",
+        "th": "Gurur Brahma Gurur Vishnu Gurur Devo Maheshwarah Guru Sakshat Parabrahma Tasmai Shri Gurave Namah."
       },
       "description": {
+        "en": "This world-famous verse glorifies the Guru by identifying them as the direct embodiment of Brahma, Vishnu, Shiva, and the Supreme Brahman.",
         "hi": "गुरु की महिमा का वर्णन करने वाला यह विश्वप्रसिद्ध श्लोक गुरु को साक्षात् ब्रह्मा, विष्णु, शिव और परब्रह्म मानता है।",
-        "en": "This world-famous verse glorifies the Guru by identifying them as the direct embodiment of Brahma, Vishnu, Shiva, and the Supreme Brahman."
+        "sa": "गुरोः महिमानं वर्णयन् अयं विश्वप्रसिद्धः श्लोकः गुरुं साक्षात् ब्रह्माणं विष्णुं शिवं परब्रह्म च मन्यते।",
+        "pa": "ਗੁਰੂ ਦੀ ਮਹਿਮਾ ਦਾ ਵਰਣਨ ਕਰਨ ਵਾਲਾ ਇਹ ਵਿਸ਼ਵ-ਪ੍ਰਸਿੱਧ ਸ਼ਲੋਕ ਗੁਰੂ ਨੂੰ ਸਾਕਸ਼ਾਤ ਬ੍ਰਹਮਾ, ਵਿਸ਼ਨੂੰ, ਸ਼ਿਵ ਅਤੇ ਪਰਬ੍ਰਹਮ ਮੰਨਦਾ ਹੈ।",
+        "gu": "ગુરુની મહિમાનું વર્ણન કરતો આ વિશ્વપ્રસિદ્ધ શ્લોક ગુરુને સાક્ષાત્ બ્રહ્મા, વિષ્ણુ, શિવ અને પરબ્રહ્મ માને છે.",
+        "mr": "गुरूंच्या महिमेचे वर्णन करणारा हा जगप्रसिद्ध श्लोक गुरूंना साक्षात् ब्रह्मा, विष्णू, शिव आणि परब्रह्म मानतो.",
+        "bn": "গুরুর মহিমা বর্ণনাকারী এই বিশ্বপ্রসিদ্ধ শ্লোকটি গুরুকে সাক্ষাৎ ব্রহ্মা, বিষ্ণু, শিব এবং পরব্রহ্ম হিসেবে মান্য করে।",
+        "as": "গুৰুৰ মহিমা বৰ্ণনা কৰা এই বিশ্বপ্ৰসিদ্ধ শ্লোকটোৱে গুৰুক সাক্ষাৎ ব্ৰহ্মা, বিষ্ণু, শিৱ আৰু পৰব্ৰহ্ম বুলি গণ্য কৰে।",
+        "ta": "குருவின் பெருமையைப் போற்றும் உலகப் புகழ்பெற்ற இந்த ஸ்லோகம், குருவை பிரம்மா, விஷ்ணு, சிவன் மற்றும் பரபிரம்மத்தின் நேரடி வடிவமாகப் போற்றுகிறது.",
+        "te": "గురువు యొక్క మహిమను కీర్తించే ఈ విశ్వప్రసిద్ధ శ్లోకం గురువును సాక్షాత్తు బ్రహ్మ, విష్ణు, శివ మరియు పరబ్రహ్మ స్వరూపంగా భావిస్తుంది.",
+        "kn": "ಗುರುವಿನ ಮಹಿಮೆಯನ್ನು ವರ್ಣಿಸುವ ಈ ವಿಶ್ವಪ್ರಸಿದ್ಧ ಶ್ಲೋಕವು ಗುರುವನ್ನು ಸಾಕ್ಷಾತ್ ಬ್ರಹ್ಮ, ವಿಷ್ಣು, ಶಿವ ಮತ್ತು ಪರಬ್ರಹ್ಮನೆಂದು ಕೊಂಡಾಡುತ್ತದೆ.",
+        "ml": "ഗുരുവിന്റെ മഹത്വം വാഴ്ത്തുന്ന ഈ ലോകപ്രസിദ്ധമായ ശ്ലോകം ഗുരുവിനെ സാക്ഷാൽ ബ്രഹ്മാവ്, വിഷ്ണു, ശിവൻ, പരബ്രഹ്മം എന്നിവയായി കരുതുന്നു.",
+        "or": "ଗୁରୁଙ୍କ ମହିମା ବର୍ଣ୍ଣନା କରୁଥିବା ଏହି ବିଶ୍ୱପ୍ରସିଦ୍ଧ ଶ୍ଳୋକ ଗୁରୁଙ୍କୁ ସାକ୍ଷାତ୍ ବ୍ରହ୍ମା, ବିଷ୍ଣୁ, ଶିବ ଏବଂ ପରବ୍ରହ୍ମ ଭାବରେ ମାନ୍ୟ କରେ।",
+        "ne": "गुरुको महिमाको वर्णन गर्ने यो विश्वप्रसिद्ध श्लोकले गुरुलाई साक्षात् ब्रह्मा, विष्णु, शिव र परब्रह्म मान्दछ।",
+        "fr": "Ce verset mondialement célèbre glorifie le Gourou en l’identifiant à l’incarnation directe de Brahma, Vishnou, Shiva et du Brahman Suprême.",
+        "de": "Dieser weltberühmte Vers preist den Guru, indem er ihn als direkte Verkörperung von Brahma, Vishnu, Shiva und dem höchsten Brahman bezeichnet.",
+        "es": "Este verso mundialmente famoso glorifica al Gurú identificándolo como la encarnación directa de Brahma, Vishnu, Shiva y el Brahman Supremo.",
+        "pt": "Este verso mundialmente famoso glorifica o Guru, identificando-o como a encarnação direta de Brahma, Vishnu, Shiva e do Brahman Supremo.",
+        "id": "Bait terkenal di dunia ini memuliakan Guru dengan menyebutnya sebagai perwujudan langsung dari Brahma, Wisnu, Siwa, dan Brahman Yang Maha Tinggi.",
+        "th": "โศลกอันโด่งดังไปทั่วโลกนี้สรรเสริญพระคุรุ โดยยกย่องว่าทรงเป็นพระพรหม พระวิษณุ พระศิวะ และพระปรพรหมันอันสูงสุดโดยตรง"
       },
       "meaning": {
+        "en": "The Guru is Brahma, the Guru is Vishnu, the Guru is Shiva. The Guru is indeed the Supreme Brahman. Salutations to that Guru.",
         "hi": "गुरु ही ब्रह्मा हैं, गुरु ही विष्णु हैं, और गुरु ही शिव हैं। गुरु ही साक्षात् परब्रह्म हैं। ऐसे सद्गुरु को मेरा प्रणाम है।",
-        "en": "The Guru is Brahma, the Guru is Vishnu, the Guru is Shiva. The Guru is indeed the Supreme Brahman. Salutations to that Guru."
+        "sa": "गुरुः एव ब्रह्मा अस्ति, गुरुः एव विष्णुः अस्ति, गुरुः एव शिवः अस्ति। गुरुः एव साक्षात् परब्रह्म अस्ति। तस्मै सद्गुरवे मम नमः।",
+        "pa": "ਗੁਰੂ ਹੀ ਬ੍ਰਹਮਾ ਹਨ, ਗੁਰੂ ਹੀ ਵਿਸ਼ਨੂੰ ਹਨ, ਅਤੇ ਗੁਰੂ ਹੀ ਸ਼ਿਵ ਹਨ। ਗੁਰੂ ਹੀ ਸਾਕਸ਼ਾਤ ਪਰਬ੍ਰਹਮ ਹਨ। ਅਜਿਹੇ ਗੁਰੂ ਨੂੰ ਮੇਰਾ ਪ੍ਰਣਾਮ।",
+        "gu": "ગુરુ જ બ્રહ્મા છે, ગુરુ જ વિષ્ણુ છે, અને ગુરુ જ શિવ છે. ગુરુ જ સાક્ષાત્ પરબ્રહ્મ છે. તેવા સદ્ગુરુને મારા પ્રણામ.",
+        "mr": "गुरुच ब्रह्मा आहेत, गुरुच विष्णू आहेत, आणि गुरुच शिव आहेत. गुरुच साक्षात् परब्रह्म आहेत. अशा सद्गुरूंना माझा नमस्कार.",
+        "bn": "গুরুই ব্রহ্মা, গুরুই বিষ্ণু এবং গুরুই শিব। গুরুই সাক্ষাৎ পরব্রহ্ম। সেই গুরুকে আমার প্রণাম।",
+        "as": "গুৰুৱেই ব্ৰহ্মা, গুৰুৱেই বিষ্ণু, আৰু গুৰুৱেই শিৱ। গুৰুৱেই সাক্ষাৎ পৰব্ৰহ্ম। সেই গুৰুলৈ মোৰ প্ৰণাম।",
+        "ta": "குருவே பிரம்மா, குருவே விஷ்ணு, குருவே சிவன். குருவே சாட்சாத் பரபிரம்மம். அந்த குருவிற்கு என் நமஸ்காரங்கள்.",
+        "te": "గురువే బ్రహ్మ, గురువే విష్ణువు, గురువే శివుడు. గురువే సాక్షాత్తు పరబ్రహ్మం. ఆ గురువుకు నా నమస్కారాలు.",
+        "kn": "ಗುರುವೇ ಬ್ರಹ್ಮ, ಗುರುವೇ ವಿಷ್ಣು, ಗುರುವೇ ಶಿವ. ಗುರುವೇ ಸಾಕ್ಷಾತ್ ಪರಬ್ರಹ್ಮ. ಆ ಗುರುವಿಗೆ ನನ್ನ ನಮನಗಳು.",
+        "ml": "ഗുരുവാണ് ബ്രഹ്മാവ്, ഗുരുവാണ് വിഷ്ണു, ഗുരുവാണ് ശിവൻ. ഗുരുവാണ് സാക്ഷാൽ പരബ്രഹ്മം. ആ ഗുരുവിന് എന്റെ പ്രണാമം.",
+        "or": "ଗୁରୁ ହିଁ ବ୍ରହ୍ମା, ଗୁରୁ ହିଁ ବିଷ୍ଣୁ, ଏବଂ ଗୁରୁ ହିଁ ଶିବ। ଗୁରୁ ହିଁ ସାକ୍ଷାତ୍ ପରବ୍ରହ୍ମ। ସେହି ଗୁରୁଙ୍କୁ ମୋର ପ୍ରଣାମ।",
+        "ne": "गुरु नै ब्रह्मा हुनुहुन्छ, गुरु नै विष्णु हुनुहुन्छ, र गुरु नै शिव हुनुहुन्छ। गुरु नै साक्षात् परब्रह्म हुनुहुन्छ। त्यस्ता सद्गुरुलाई मेरो प्रणाम।",
+        "fr": "Le Gourou est Brahma, le Gourou est Vishnou, le Gourou est Shiva. Le Gourou est en vérité le Brahman Suprême. Salutations à ce Gourou.",
+        "de": "Der Guru ist Brahma, der Guru ist Vishnu, der Guru ist Shiva. Der Guru ist wahrlich das höchste Brahman. Grüße an diesen Guru.",
+        "es": "El Gurú es Brahma, el Gurú es Vishnu, el Gurú es Shiva. El Gurú es en verdad el Brahman Supremo. Saludos a ese Gurú.",
+        "pt": "O Guru é Brahma, o Guru é Vishnu, o Guru é Shiva. O Guru é de fato o Brahman Supremo. Saudações a esse Guru.",
+        "id": "Guru adalah Brahma, Guru adalah Wisnu, Guru adalah Siwa. Guru sesungguhnya adalah Brahman Yang Maha Tinggi. Salam hormat kepada Guru itu.",
+        "th": "พระคุรุคือพระพรหม พระคุรุคือพระวิษณุ พระคุรุคือพระศิวะ พระคุรุคือพระปรพรหมันอันแท้จริง ขอนอบน้อมแด่พระคุรุพระองค์นั้น"
       },
       "keywords": {
-        "hi": [
-          "गुरु ब्रह्मा",
-          "गुरुर्विष्णु",
-          "गुरु श्लोक",
-          "परब्रह्म",
-          "मंतर",
-          "मन्त्र",
-          "बरम्हा",
-          "ब्रम्हा"
-        ],
         "en": [
           "guru brahma",
           "gurur vishnu",
@@ -53,6 +133,141 @@
           "bishnu",
           "om vedatmane vidmahe",
           "gurur brahma"
+        ],
+        "hi": [
+          "गुरु ब्रह्मा",
+          "गुरुर्विष्णु",
+          "गुरु श्लोक",
+          "परब्रह्म",
+          "मंतर",
+          "मन्त्र",
+          "बरम्हा",
+          "ब्रम्हा"
+        ],
+        "sa": [
+          "गुरुर्ब्रह्मा",
+          "गुरुर्विष्णुः",
+          "गुरुश्लोकः",
+          "परब्रह्म",
+          "ब्रह्मा"
+        ],
+        "pa": [
+          "ਗੁਰੂ ਬ੍ਰਹਮਾ",
+          "ਗੁਰੂ ਵਿਸ਼ਨੂੰ",
+          "ਗੁਰੂ ਸ਼ਲੋਕ",
+          "ਪਰਬ੍ਰਹਮ",
+          "ਬ੍ਰਹਮਾ"
+        ],
+        "gu": [
+          "ગુરુ બ્રહ્મા",
+          "ગુરુર્વિષ્ણુ",
+          "ગુરુ શ્લોક",
+          "પરબ્રહ્મ",
+          "બ્રહ્મા"
+        ],
+        "mr": [
+          "गुरु ब्रह्मा",
+          "गुरुर्विष्णू",
+          "गुरु श्लोक",
+          "परब्रह्म",
+          "ब्रह्मा"
+        ],
+        "bn": [
+          "গুরু ব্রহ্মা",
+          "গুরুরবিষ্ণু",
+          "গুরু শ্লোক",
+          "পরব্রহ্ম",
+          "ব্রহ্মা"
+        ],
+        "as": [
+          "গুৰু ব্ৰহ্মা",
+          "গুৰুৰ্বিষ্ণু",
+          "গুৰু শ্লোক",
+          "পৰব্ৰহ্ম",
+          "ব্ৰহ্মা"
+        ],
+        "ta": [
+          "குரு பிரம்மா",
+          "குருர் விஷ்ணு",
+          "குரு ஸ்லோகம்",
+          "பரபிரம்மம்",
+          "பிரம்மா"
+        ],
+        "te": [
+          "గురు బ్రహ్మ",
+          "గురుర్విష్ణు",
+          "గురు శ్లోకం",
+          "పరబ్రహ్మ",
+          "బ్రహ్మ"
+        ],
+        "kn": [
+          "ಗುರು ಬ್ರಹ್ಮ",
+          "ಗುರುರ್ವಿಷ್ಣು",
+          "ಗುರು ಶ್ಲೋಕ",
+          "ಪರಬ್ರಹ್ಮ",
+          "ಬ್ರಹ್ಮ"
+        ],
+        "ml": [
+          "ഗുരു ബ്രഹ്മാ",
+          "ഗുരുർവിഷ്ണു",
+          "ഗുരു ശ്ലോകം",
+          "പരബ്രഹ്മം",
+          "ബ്രഹ്മാവ്"
+        ],
+        "or": [
+          "ଗୁରୁ ବ୍ରହ୍ମା",
+          "ଗୁରୁର୍ବିଷ୍ଣୁ",
+          "ଗୁରୁ ଶ୍ଳୋକ",
+          "ପରବ୍ରହ୍ମ",
+          "ବ୍ରହ୍ମା"
+        ],
+        "ne": [
+          "गुरु ब्रह्मा",
+          "गुरुर्विष्णु",
+          "गुरु श्लोक",
+          "परब्रह्म",
+          "ब्रह्मा"
+        ],
+        "fr": [
+          "guru brahma",
+          "gurur vishnu",
+          "shloka du gourou",
+          "parabrahma",
+          "mantra"
+        ],
+        "de": [
+          "guru brahma",
+          "gurur vishnu",
+          "guru shloka",
+          "parabrahma",
+          "mantra"
+        ],
+        "es": [
+          "guru brahma",
+          "gurur vishnu",
+          "guru shloka",
+          "parabrahma",
+          "mantra"
+        ],
+        "pt": [
+          "guru brahma",
+          "gurur vishnu",
+          "guru shloka",
+          "parabrahma",
+          "mantra"
+        ],
+        "id": [
+          "guru brahma",
+          "gurur vishnu",
+          "guru shloka",
+          "parabrahma",
+          "mantra"
+        ],
+        "th": [
+          "คุรุพรหม",
+          "คุรุรวิษณุ",
+          "โศลกพระคุรุ",
+          "ปรพรหมัน"
         ]
       },
       "audio": "guru_brahma_mantra.mp3"

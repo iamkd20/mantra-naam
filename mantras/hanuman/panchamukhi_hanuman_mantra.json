@@ -4,26 +4,116 @@
   "category": "hanuman",
   "title": {
     "hi": "पंचमुखी हनुमान मंत्र",
-    "en": "Panchamukhi Hanuman Mantra"
+    "en": "Panchamukhi Hanuman Mantra",
+    "sa": "पञ्चमुखी हनुमन्मन्त्रः",
+    "pa": "ਪੰਚਮੁਖੀ ਹਨੂੰਮਾਨ ਮੰਤਰ",
+    "gu": "પંચમુખી હનુમાન મંત્ર",
+    "mr": "पंचमुखी हनुमान मंत्र",
+    "bn": "পঞ্চমুখী হনুমান মন্ত্র",
+    "as": "পঞ্চমুখী হনুমান মন্ত্ৰ",
+    "ta": "பஞ்சமுகி ஹனுமான் மந்திரம்",
+    "te": "పంచముఖి హనుమాన్ మంత్రం",
+    "kn": "ಪಂಚಮುಖಿ ಹನುಮಾನ್ ಮಂತ್ರ",
+    "ml": "പഞ്ചമുഖി ഹനുമാൻ മന്ത്രം",
+    "or": "ପଞ୍ଚମୁଖୀ ହନୁମାନ ମନ୍ତ୍ର",
+    "ne": "पञ्चमुखी हनुमान् मन्त्र",
+    "fr": "Mantra de Panchamukhi Hanuman",
+    "de": "Panchamukhi-Hanuman-Mantra",
+    "es": "Mantra de Panchamukhi Hanuman",
+    "pt": "Mantra de Panchamukhi Hanuman",
+    "id": "Mantra Panchamukhi Hanuman",
+    "th": "มนต์ปัญจมุขีหนุมาน (Panchamukhi Hanuman Mantra)"
   },
   "mantras": [
     {
       "id": "panchamukhi_hanuman_mantra",
       "title": {
         "hi": "पंचमुखी हनुमान मंत्र",
-        "en": "Panchamukhi Hanuman Mantra"
+        "en": "Panchamukhi Hanuman Mantra",
+        "sa": "पञ्चमुखी हनुमन्मन्त्रः",
+        "pa": "ਪੰਚਮੁਖੀ ਹਨੂੰਮਾਨ ਮੰਤਰ",
+        "gu": "પંચમુખી હનુમાન મંત્ર",
+        "mr": "पंचमुखी हनुमान मंत्र",
+        "bn": "পঞ্চমুখী হনুমান মন্ত্র",
+        "as": "পঞ্চমুখী হনুমান মন্ত্ৰ",
+        "ta": "பஞ்சமுகி ஹனுமான் மந்திரம்",
+        "te": "పంచముఖి హనుమాన్ మంత్రం",
+        "kn": "ಪಂಚಮುಖಿ ಹನುಮಾನ್ ಮಂತ್ರ",
+        "ml": "പഞ്ചമുഖി ഹനുമാൻ മന്ത്രം",
+        "or": "ପଞ୍ଚମୁଖୀ ହନୁମାନ ମନ୍ତ୍ର",
+        "ne": "पञ्चमुखी हनुमान् मन्त्र",
+        "fr": "Mantra de Panchamukhi Hanuman",
+        "de": "Panchamukhi-Hanuman-Mantra",
+        "es": "Mantra de Panchamukhi Hanuman",
+        "pt": "Mantra de Panchamukhi Hanuman",
+        "id": "Mantra Panchamukhi Hanuman",
+        "th": "มนต์ปัญจมุขีหนุมาน (Panchamukhi Hanuman Mantra)"
       },
       "mantra": {
         "hi": "ॐ पंचमुखाय हनुमते रुद्रात्मकाय हुं फट्॥",
-        "en": "Om Pañcamukhāya Hanumate Rudrātmakāya Huṁ Phaṭ"
+        "en": "Om Pañcamukhāya Hanumate Rudrātmakāya Huṁ Phaṭ",
+        "sa": "ॐ पंचमुखाय हनुमते रुद्रात्मकाय हुं फट्॥",
+        "pa": "ॐ ਪਂਚਮੁਖਾਯ ਹਨੁਮਤੇ ਰੁਦ੍ਰਾਤ੍ਮਕਾਯ ਹੁਂ ਫਟ੍॥",
+        "gu": "ૐ પંચમુખાય હનુમતે રુદ્રાત્મકાય હું ફટ્॥",
+        "mr": "ॐ पंचमुखाय हनुमते रुद्रात्मकाय हुं फट्॥",
+        "bn": "ॐ পংচমুখায হনুমতে রুদ্রাত্মকায হুং ফট্॥",
+        "as": "ॐ পংচমুখায হনুমতে ৰুদ্ৰাত্মকায হুং ফট্॥",
+        "ta": "ஓம் பம்சமுகாய ஹநுமதே ருத்ராத்மகாய ஹும் பட்..",
+        "te": "ఓం పంచముఖాయ హనుమతే రుద్రాత్మకాయ హుం ఫట్॥",
+        "kn": "ಓಂ ಪಂಚಮುಖಾಯ ಹನುಮತೇ ರುದ್ರಾತ್ಮಕಾಯ ಹುಂ ಫಟ್॥",
+        "ml": "ഓം പംചമുഖായ ഹനുമതേ രുദ്രാത്മകായ ഹും ഫട്॥",
+        "or": "ଓଁ ପଂଚମୁଖାଯ ହନୁମତେ ରୁଦ୍ରାତ୍ମକାଯ ହୁଂ ଫଟ୍॥",
+        "ne": "ॐ पंचमुखाय हनुमते रुद्रात्मकाय हुं फट्॥",
+        "fr": "Om Pañcamukhāya Hanumate Rudrātmakāya Huṁ Phaṭ",
+        "de": "Om Pañcamukhāya Hanumate Rudrātmakāya Huṁ Phaṭ",
+        "es": "Om Pañcamukhāya Hanumate Rudrātmakāya Huṁ Phaṭ",
+        "pt": "Om Pañcamukhāya Hanumate Rudrātmakāya Huṁ Phaṭ",
+        "id": "Om Pañcamukhāya Hanumate Rudrātmakāya Huṁ Phaṭ",
+        "th": "Om Pañcamukhāya Hanumate Rudrātmakāya Huṁ Phaṭ"
       },
       "description": {
         "hi": "भगवान पंचमुखी हनुमान का शक्तिशाली रक्षा मंत्र, जो भय, नकारात्मक शक्तियों एवं बाधाओं से रक्षा के लिए जपा जाता है।",
-        "en": "A powerful protective mantra of Panchamukhi Hanuman for removing fear, negativity, and obstacles."
+        "en": "A powerful protective mantra of Panchamukhi Hanuman for removing fear, negativity, and obstacles.",
+        "sa": "भय-नकारात्मकशक्ति-विघ्ननिवारणाय जप्यमानः भगवतः पञ्चमुखीहनुमतः शक्तिशाली रक्षामन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਪੰਚਮੁਖੀ ਹਨੂੰਮਾਨ ਦਾ ਸ਼ਕਤੀਸ਼ਾਲੀ ਰੱਖਿਆ ਮੰਤਰ, ਜੋ ਡਰ, ਨਕਾਰਾਤਮਕ ਸ਼ਕਤੀਆਂ ਅਤੇ ਰੁਕਾਵਟਾਂ ਤੋਂ ਬਚਾਅ ਲਈ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ભગવાન પંચમુખી હનુમાનનો શક્તિશાળી રક્ષા મંત્ર, જે ભય, નકારાત્મક શક્તિઓ અને અવરોધો દૂર કરવા માટે જપાય છે.",
+        "mr": "भय, नकारात्मक शक्ती आणि अडथळ्यांपासून रक्षणासाठी जपला जाणारा भगवान पंचमुखी हनुमानांचा शक्तिशाली रक्षा मंत्र.",
+        "bn": "ভয়, নেতিবাচক শক্তি এবং বাধা দূর করার জন্য জপ করা ভগবান পঞ্চমুখী হনুমানের শক্তিশালী রক্ষা মন্ত্র।",
+        "as": "ভয়, নেতিবাচক শক্তি আৰু বাধা-বিঘিনি আঁতৰোৱাৰ বাবে জপ কৰা ভগৱান পঞ্চমুখী হনুমানৰ শক্তিশালী ৰক্ষা মন্ত্ৰ।",
+        "ta": "பயம், எதிர்மறை சக்திகள் மற்றும் தடைகளை நீக்க உச்சரிக்கப்படும் பஞ்சமுகி ஹனுமானின் சக்திவாய்ந்த பாதுகாப்பு மந்திரம்.",
+        "te": "భయం, ప్రతికూల శక్తులు మరియు అడ్డంకులను తొలగించడానికి జపించే పంచముఖి హనుమంతుని శక్తివంతమైన రక్షణ మంత్రం.",
+        "kn": "ಭಯ, ನಕಾರಾತ್ಮಕ ಶಕ್ತಿಗಳು ಮತ್ತು ಅಡೆತಡೆಗಳನ್ನು ನಿವಾರಿಸಲು ಜಪಿಸುವ ಪಂಚಮುಖಿ ಹನುಮಂತನ ಶಕ್ತಿಶಾಲಿ ರಕ್ಷಣಾ ಮಂತ್ರ.",
+        "ml": "ഭയം, നിഷേധാത്മക ശക്തികൾ, തടസ്സങ്ങൾ എന്നിവ അകറ്റുന്നതിനായി ജപിക്കുന്ന പഞ്ചമുഖി ഹനുമാന്റെ ശക്തമായ സംരക്ഷണ മന്ത്രം.",
+        "or": "ଭୟ, ନକାରାତ୍ମକ ଶକ୍ତି ଏବଂ ବାଧାବିଘ୍ନ ଦୂର କରିବା ପାଇଁ ଜପ କରାଯାଉଥିବା ପଞ୍ଚମୁଖୀ ହନୁମାନଙ୍କ ଶକ୍ତିଶାଳୀ ରକ୍ଷା ମନ୍ତ୍ର।",
+        "ne": "भय, नकारात्मक शक्ति र बाधाहरूबाट रक्षाका लागि जपिने भगवान् पञ्चमुखी हनुमान्‌को शक्तिशाली रक्षा मन्त्र।",
+        "fr": "Un puissant mantra de protection de Panchamukhi Hanuman pour dissiper la peur, la négativité et les obstacles.",
+        "de": "Ein kraftvolles Schutzmantra von Panchamukhi Hanuman zur Beseitigung von Angst, Negativität und Hindernissen.",
+        "es": "Un poderoso mantra de protección de Panchamukhi Hanuman para eliminar el miedo, la negatividad y los obstáculos.",
+        "pt": "Um poderoso mantra de proteção de Panchamukhi Hanuman para remover o medo, a negatividade e os obstáculos.",
+        "id": "Mantra perlindungan yang kuat dari Panchamukhi Hanuman untuk menyingkirkan rasa takut, energi negatif, dan rintangan.",
+        "th": "มนต์คุ้มครองอันทรงพลังแห่งพระปัญจมุขีหนุมาน เพื่อขจัดความกลัว พลังงานด้านลบ และอุปสรรคทั้งปวง"
       },
       "meaning": {
         "hi": "मैं रुद्रस्वरूप पंचमुखी हनुमान को प्रणाम करता हूँ।",
-        "en": "I bow to Panchamukhi Hanuman, the Rudra manifestation."
+        "en": "I bow to Panchamukhi Hanuman, the Rudra manifestation.",
+        "sa": "अहं रुद्रस्वरूपं पञ्चमुखीहनुमन्तं प्रणमामि।",
+        "pa": "ਮੈਂ ਰੁਦਰ ਸਰੂਪ ਪੰਚਮੁਖੀ ਹਨੂੰਮਾਨ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું રુદ્ર સ્વરૂપ પંચમુખી હનુમાનને પ્રણામ કરું છું.",
+        "mr": "मी रुद्रस्वरूप पंचमुखी हनुमानांना प्रणाम करतो.",
+        "bn": "আমি রুদ্রস্বরূপ পঞ্চমুখী হনুমানকে প্রণাম করি।",
+        "as": "মই ৰুদ্ৰস্বৰূপ পঞ্চমুখী হনুমানক প্ৰণাম জনাওঁ।",
+        "ta": "ருத்ர வடிவான பஞ்சமுகி ஹனுமானை நான் வணங்குகிறேன்.",
+        "te": "రుద్ర స్వరూపుడైన పంచముఖి హనుమంతునికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ರುದ್ರ ಸ್ವರೂಪಿಯಾದ ಪಂಚಮುಖಿ ಹನುಮಂತನಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "രുദ്രസ്വരൂപനായ പഞ്ചമുഖി ഹനുമാനെ ഞാൻ നമസ്കരിക്കുന്നു.",
+        "or": "ମୁଁ ରୁଦ୍ରସ୍ୱରୂପ ପଞ୍ଚମୁଖୀ ହନୁମାନଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म रुद्रस्वरूप पञ्चमुखी हनुमान्‌लाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant Panchamukhi Hanuman, la manifestation de Rudra.",
+        "de": "Ich verneige mich vor Panchamukhi Hanuman, der Manifestation Rudras.",
+        "es": "Me inclino ante Panchamukhi Hanuman, la manifestación de Rudra.",
+        "pt": "Eu me inclino diante de Panchamukhi Hanuman, a manifestação de Rudra.",
+        "id": "Saya bersujud kepada Panchamukhi Hanuman, perwujudan Rudra.",
+        "th": "ข้าพเจ้าขอนอบน้อมต่อพระปัญจมุขีหนุมาน ปางอวตารแห่งพระรุทร"
       },
       "keywords": {
         "hi": [
@@ -41,6 +131,99 @@
           "hanumana",
           "hanmant",
           "hanumant"
+        ],
+        "sa": [
+          "पञ्चमुखी",
+          "हनुमान्",
+          "रुद्रात्मकः"
+        ],
+        "pa": [
+          "ਪੰਚਮੁਖੀ",
+          "ਹਨੂੰਮਾਨ",
+          "ਰੁਦ੍ਰਾਤਮਕ",
+          "ਹਨੂੰਮਾਨ ਜੀ"
+        ],
+        "gu": [
+          "પંચમુખી",
+          "હનુમાન",
+          "રુદ્રાત્મક",
+          "હનુમાન જી"
+        ],
+        "mr": [
+          "पंचमुखी",
+          "हनुमान",
+          "रुद्रात्मक"
+        ],
+        "bn": [
+          "পঞ্চমুখী",
+          "হনুমান",
+          "রুদ্রাত্মক",
+          "হনুমানজি"
+        ],
+        "as": [
+          "পঞ্চমুখী",
+          "হনুমান",
+          "ৰুদ্ৰাত্মক"
+        ],
+        "ta": [
+          "பஞ்சமுகி",
+          "ஹனுமான்",
+          "ருத்ராத்மக"
+        ],
+        "te": [
+          "పంచముఖి",
+          "హనుమంతుడు",
+          "రుద్రాత్మక"
+        ],
+        "kn": [
+          "ಪಂಚಮುಖಿ",
+          "ಹನುಮಾನ್",
+          "ರುದ್ರಾತ್ಮಕ"
+        ],
+        "ml": [
+          "പഞ്ചമുഖി",
+          "ഹനുമാൻ",
+          "രുദ്രാത്മക"
+        ],
+        "or": [
+          "ପଞ୍ଚମୁଖୀ",
+          "ହନୁମାନ",
+          "ରୁଦ୍ରାତ୍ମକ"
+        ],
+        "ne": [
+          "पञ्चमुखी",
+          "हनुमान्",
+          "रुद्रात्मक"
+        ],
+        "fr": [
+          "panchamukhi",
+          "hanuman",
+          "rudratmaka"
+        ],
+        "de": [
+          "panchamukhi",
+          "hanuman",
+          "rudratmaka"
+        ],
+        "es": [
+          "panchamukhi",
+          "hanuman",
+          "rudratmaka"
+        ],
+        "pt": [
+          "panchamukhi",
+          "hanuman",
+          "rudratmaka"
+        ],
+        "id": [
+          "panchamukhi",
+          "hanuman",
+          "rudratmaka"
+        ],
+        "th": [
+          "ปัญจมุขี",
+          "หนุมาน",
+          "รุทราตมกะ"
         ]
       },
       "audio": ""

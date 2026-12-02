@@ -4,26 +4,116 @@
   "category": "narasimha",
   "title": {
     "hi": "नरसिंह गायत्री",
-    "en": "Narasimha Gayatri"
+    "en": "Narasimha Gayatri",
+    "sa": "नृसिंहगायत्री",
+    "pa": "ਨਰਸਿੰਘ ਗਾਇਤ੍ਰੀ",
+    "gu": "નરસિંહ ગાયત્રી",
+    "mr": "नरसिंह गायत्री",
+    "bn": "নৃসিংহ গায়ত্রী",
+    "as": "নৃসিংহ গায়ত্ৰী",
+    "ta": "நரசிம்ம காயத்ரி",
+    "te": "నరసింహ గాయత్రి",
+    "kn": "ನರಸಿಂಹ ಗಾಯತ್ರಿ",
+    "ml": "നരസിംഹ ഗായത്രി",
+    "or": "ନୃସିଂହ ଗାୟତ୍ରୀ",
+    "ne": "नरसिंह गायत्री",
+    "fr": "Gayatri de Narasimha",
+    "de": "Narasimha-Gayatri",
+    "es": "Gayatri de Narasimha",
+    "pt": "Gayatri de Narasimha",
+    "id": "Gayatri Narasimha",
+    "th": "คายตรีพระนรสิงห์"
   },
   "mantras": [
     {
       "id": "narasimha_gayatri",
       "title": {
         "hi": "नरसिंह गायत्री",
-        "en": "Narasimha Gayatri"
+        "en": "Narasimha Gayatri",
+        "sa": "नृसिंहगायत्री",
+        "pa": "ਨਰਸਿੰਘ ਗਾਇਤ੍ਰੀ",
+        "gu": "નરસિંહ ગાયત્રી",
+        "mr": "नरसिंह गायत्री",
+        "bn": "নৃসিংহ গায়ত্রী",
+        "as": "নৃসিংহ গায়ত্ৰী",
+        "ta": "நரசிம்ம காயத்ரி",
+        "te": "నరసింహ గాయత్రి",
+        "kn": "ನರಸಿಂಹ ಗಾಯತ್ರಿ",
+        "ml": "നരസിംഹ ഗായത്രി",
+        "or": "ନୃସିଂହ ଗାୟତ୍ରୀ",
+        "ne": "नरसिंह गायत्री",
+        "fr": "Gayatri de Narasimha",
+        "de": "Narasimha-Gayatri",
+        "es": "Gayatri de Narasimha",
+        "pt": "Gayatri de Narasimha",
+        "id": "Gayatri Narasimha",
+        "th": "คายตรีพระนรสิงห์"
       },
       "mantra": {
         "hi": "ॐ वज्रनखाय विद्महे तीक्ष्णदंष्ट्राय धीमहि। तन्नो नृसिंहः प्रचोदयात्॥",
-        "en": "Om Vajranakhāya Vidmahe Tīkṣṇadaṁṣṭrāya Dhīmahi Tanno Nṛsiṁhaḥ Pracodayāt"
+        "en": "Om Vajranakhāya Vidmahe Tīkṣṇadaṁṣṭrāya Dhīmahi Tanno Nṛsiṁhaḥ Pracodayāt",
+        "sa": "ॐ वज्रनखाय विद्महे तीक्ष्णदंष्ट्राय धीमहि। तन्नो नृसिंहः प्रचोदयात्॥",
+        "pa": "ॐ ਵਜ੍ਰਨਖਾਯ ਵਿਦ੍ਮਹੇ ਤੀਕ੍ਸ਼੍ਣਦਂਸ਼੍ਟ੍ਰਾਯ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਨ੍ਰਿਸਿਂਹਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ વજ્રનખાય વિદ્મહે તીક્ષ્ણદંષ્ટ્રાય ધીમહિ। તન્નો નૃસિંહઃ પ્રચોદયાત્॥",
+        "mr": "ॐ वज्रनखाय विद्महे तीक्ष्णदंष्ट्राय धीमहि। तन्नो नृसिंहः प्रचोदयात्॥",
+        "bn": "ॐ বজ্রনখায বিদ্মহে তীক্ষ্ণদংষ্ট্রায ধীমহি। তন্নো নৃসিংহঃ প্রচোদযাত্॥",
+        "as": "ॐ ৱজ্ৰনখায ৱিদ্মহে তীক্ষ্ণদংষ্ট্ৰায ধীমহি। তন্নো নৃসিংহঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் வஜ்ரநகாய வித்மஹே தீக்ஷ்ணதம்ஷ்ட்ராய தீமஹி. தந்நோ ந்ரிஸிம்ஹஃ ப்ரசோதயாத்..",
+        "te": "ఓం వజ్రనఖాయ విద్మహే తీక్ష్ణదంష్ట్రాయ ధీమహి। తన్నో నృసింహః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ವಜ್ರನಖಾಯ ವಿದ್ಮಹೇ ತೀಕ್ಷ್ಣದಂಷ್ಟ್ರಾಯ ಧೀಮಹಿ। ತನ್ನೋ ನೃಸಿಂಹಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം വജ്രനഖായ വിദ്മഹേ തീക്ഷ്ണദംഷ്ട്രായ ധീമഹി। തന്നോ നൃസിംഹഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ ବଜ୍ରନଖାଯ ବିଦ୍ମହେ ତୀକ୍ଷ୍ଣଦଂଷ୍ଟ୍ରାଯ ଧୀମହି। ତନ୍ନୋ ନୃସିଂହଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ वज्रनखाय विद्महे तीक्ष्णदंष्ट्राय धीमहि। तन्नो नृसिंहः प्रचोदयात्॥",
+        "fr": "Om Vajranakhāya Vidmahe Tīkṣṇadaṁṣṭrāya Dhīmahi Tanno Nṛsiṁhaḥ Pracodayāt",
+        "de": "Om Vajranakhāya Vidmahe Tīkṣṇadaṁṣṭrāya Dhīmahi Tanno Nṛsiṁhaḥ Pracodayāt",
+        "es": "Om Vajranakhāya Vidmahe Tīkṣṇadaṁṣṭrāya Dhīmahi Tanno Nṛsiṁhaḥ Pracodayāt",
+        "pt": "Om Vajranakhāya Vidmahe Tīkṣṇadaṁṣṭrāya Dhīmahi Tanno Nṛsiṁhaḥ Pracodayāt",
+        "id": "Om Vajranakhāya Vidmahe Tīkṣṇadaṁṣṭrāya Dhīmahi Tanno Nṛsiṁhaḥ Pracodayāt",
+        "th": "Om Vajranakhāya Vidmahe Tīkṣṇadaṁṣṭrāya Dhīmahi Tanno Nṛsiṁhaḥ Pracodayāt"
       },
       "description": {
         "hi": "भगवान नृसिंह की कृपा, साहस एवं दिव्य संरक्षण हेतु प्रसिद्ध गायत्री मंत्र।",
-        "en": "A revered Gayatri mantra invoking Lord Narasimha for courage, protection, and divine guidance."
+        "en": "A revered Gayatri mantra invoking Lord Narasimha for courage, protection, and divine guidance.",
+        "sa": "भगवतः नृसिंहस्य कृपां साहसं दिव्यसंरक्षणं च प्राप्तुं प्रसिद्धः गायत्रीमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਨਰਸਿੰਘ ਦੀ ਕਿਰਪਾ, ਸਾਹਸ ਅਤੇ ਦਿੱਵਿਆ ਸੁਰੱਖਿਆ ਲਈ ਪ੍ਰਸਿੱਧ ਗਾਇਤ੍ਰੀ ਮੰਤਰ।",
+        "gu": "ભગવાન નૃસિંહની કૃપા, સાહસ અને દિવ્ય રક્ષણ માટે પ્રસિદ્ધ ગાયત્રી મંત્ર.",
+        "mr": "भगवान नृसिंहांची कृपा, धैर्य आणि दिव्य संरक्षणासाठी प्रसिद्ध गायत्री मंत्र.",
+        "bn": "ভগবান নৃসিংহের কৃপা, সাহস ও দিব্য সুরক্ষার জন্য প্রসিদ্ধ গায়ত্রী মন্ত্র।",
+        "as": "ভগৱান নৃসিংহৰ কৃপা, সাহস আৰু দিব্য সুৰক্ষাৰ বাবে প্ৰসিদ্ধ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "துணிச்சல், பாதுகாப்பு மற்றும் தெய்வீக வழிகாட்டுதலுக்காக பகவான் நரசிம்மரைப் போற்றும் காயத்ரி மந்திரம்.",
+        "te": "ధైర్యం, రక్షణ మరియు దివ్య మార్గదర్శకత్వం కోసం భగవాన్ నరసింహుని ఆరాధించే పూజ్యమైన గాయత్రీ మంత్రం.",
+        "kn": "ಧೈರ್ಯ, ರಕ್ಷಣೆ ಮತ್ತು ದಿವ್ಯ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಭಗವಾನ್ ನರಸಿಂಹನನ್ನು ಆವಾಹಿಸುವ ಪೂಜ್ಯ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "ധൈര്യത്തിനും സംരക്ഷണത്തിനും ദിവ്യമായ മാർഗ്ഗനിർദ്ദേശത്തിനുമായി ഭഗവാൻ നരസിംഹത്തെ പ്രാർത്ഥിക്കുന്ന ഗായത്രി മന്ത്രം.",
+        "or": "ଭଗବାନ ନୃସିଂହଙ୍କ କୃପା, ସାହସ ଏବଂ ଦିବ୍ୟ ସୁରକ୍ଷା ପାଇଁ ପ୍ରସିଦ୍ଧ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "भगवान् नृसिंहको कृपा, साहस र दिव्य संरक्षणका लागि प्रसिद्ध गायत्री मन्त्र।",
+        "fr": "Un mantra Gayatri vénéré invoquant le Seigneur Narasimha pour le courage, la protection et la guidance divine.",
+        "de": "Ein verehrtes Gayatri-Mantra, das den Herrn Narasimha um Mut, Schutz und göttliche Führung anruft.",
+        "es": "Un venerado mantra Gayatri que invoca al Señor Narasimha para obtener valor, protección y guía divina.",
+        "pt": "Um venerado mantra Gayatri invocando o Senhor Narasimha para coragem, proteção e orientação divina.",
+        "id": "Mantra Gayatri yang dimuliakan untuk memohon keberanian, perlindungan, dan bimbingan ilahi dari Dewa Narasimha.",
+        "th": "มนต์คายตรีอันศักดิ์สิทธิ์เพื่อบูชาพระนรสิงห์ ขอความกล้าหาญ ความคุ้มครอง และการนำทางอันศักดิ์สิทธิ์"
       },
       "meaning": {
         "hi": "हम वज्रनखधारी भगवान नृसिंह का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon Lord Narasimha with thunderbolt-like claws. May He enlighten our intellect."
+        "en": "We meditate upon Lord Narasimha with thunderbolt-like claws. May He enlighten our intellect.",
+        "sa": "वयं वज्रनखधारिणं भगवन्तं नृसिंहं धीमहि। सः अस्माकं बुद्धिं प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਵਜਰਨਖਧਾਰੀ ਭਗਵਾਨ ਨਰਸਿੰਘ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰਕਾਸ਼ਮਾਨ ਕਰਨ।",
+        "gu": "અમે વજ્રનખધારી ભગવાન નૃસિંહનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "आम्ही वज्रनखधारी भगवान नृसिंहांचे ध्यान करतो. ते आमच्या बुद्धीला प्रेरित करोत.",
+        "bn": "আমরা বজ্রনখধারী ভগবান নৃসিংহের ধ্যান করি। তিনি আমাদের বুদ্ধিকে আলোকিত করুন।",
+        "as": "আমি বজ্ৰনখধাৰী ভগৱান নৃসিংহৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক আলোকিত কৰক।",
+        "ta": "வஜ்ரம் போன்ற நகங்களைக் கொண்ட பகவான் நரசிம்மரை நாம் தியானிக்கிறோம். அவர் நம் அறிவை ஒளிரச் செய்வாராக.",
+        "te": "వజ్రతుల్యమైన నఖములు కలిగిన భగవాన్ నరసింహుని మేము ధ్యానిస్తున్నాము. ఆయన మా బుద్ధిని ప్రకాశింపజేయుగాక.",
+        "kn": "ವಜ್ರದಂತಹ ಉಗುರುಗಳನ್ನು ಹೊಂದಿರುವ ಭಗವಾನ್ ನರಸಿಂಹನನ್ನು ನಾವು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಅವರು ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಬೆಳಗಲಿ.",
+        "ml": "വജ്രസമാനമായ നഖങ്ങളുള്ള ഭഗവാൻ നരസിംഹത്തെ നാം ധ്യാനിക്കുന്നു. അവിടുന്ന് നമ്മുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ବଜ୍ରନଖଧାରୀ ଭଗବାନ ନୃସିଂହଙ୍କୁ ଧ୍ଯାନ କରୁଛୁ। ସେ ଆମ ବୁଦ୍ଧିକୁ ଆଲୋକିତ କରନ୍ତୁ।",
+        "ne": "हामी वज्रनखधारी भगवान् नृसिंहको ध्यान गर्दछौँ। उहाँले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous méditons sur le Seigneur Narasimha aux griffes semblables à la foudre. Puisse-t-Il éclairer notre intellect.",
+        "de": "Wir meditieren über den Herrn Narasimha mit blitzgleichen Krallen. Möge Er unseren Verstand erleuchten.",
+        "es": "Meditamos en el Señor Narasimha de garras semejantes al rayo. Que Él ilumine nuestro intelecto.",
+        "pt": "Meditamos no Senhor Narasimha com garras semelhantes a raios. Que Ele ilumine nosso intelecto.",
+        "id": "Kami bermeditasi kepada Dewa Narasimha yang bercakar bagai halilintar. Semoga Beliau menerangi akal budi kami.",
+        "th": "เราทั้งหลายต่างทำสมาธิรำลึกถึงพระนรสิงห์ผู้มีกรงเล็บดุจสายฟ้า ขอพระองค์ทรงส่องสว่างปัญญาแก่เรา"
       },
       "keywords": {
         "hi": [
@@ -43,6 +133,114 @@
           "lakshmi narasimha",
           "prahlada",
           "ugra"
+        ],
+        "sa": [
+          "नृसिंहगायत्री",
+          "वज्रनखः",
+          "नृसिंहः",
+          "प्रह्लादः"
+        ],
+        "pa": [
+          "ਨਰਸਿੰਘ ਗਾਇਤ੍ਰੀ",
+          "ਵਜਰਨਖ",
+          "ਨਰਸਿੰਘ",
+          "ਪ੍ਰਹਿਲਾਦ"
+        ],
+        "gu": [
+          "નરસિંહ ગાયત્રી",
+          "વજ્રનખ",
+          "નૃસિંહ",
+          "પ્રહલાદ"
+        ],
+        "mr": [
+          "नरसिंह गायत्री",
+          "वज्रनख",
+          "नृसिंह",
+          "प्रल्हाद"
+        ],
+        "bn": [
+          "নৃসিংহ গায়ত্রী",
+          "বজ্রনখ",
+          "নৃসিংহ",
+          "প্রহ্লাদ"
+        ],
+        "as": [
+          "নৃসিংহ গায়ত্ৰী",
+          "বজ্ৰনখ",
+          "নৃসিংহ",
+          "প্ৰহ্লাদ"
+        ],
+        "ta": [
+          "நரசிம்ம காயத்ரி",
+          "வஜ்ரநகர்",
+          "நரசிம்மர்",
+          "பிரகலாதன்"
+        ],
+        "te": [
+          "నరసింహ గాయత్రి",
+          "వజ్రనఖ",
+          "నరసింహ",
+          "ప్రహ్లాద"
+        ],
+        "kn": [
+          "ನರಸಿಂಹ ಗಾಯತ್ರಿ",
+          "ವಜ್ರನಖ",
+          "ನರಸಿಂಹ",
+          "ಪ್ರಹ್ಲಾದ"
+        ],
+        "ml": [
+          "നരസിംഹ ഗായത്രി",
+          "വജ്രനഖൻ",
+          "നരസിംഹം",
+          "പ്രഹ്ലാദൻ"
+        ],
+        "or": [
+          "ନୃସିଂହ ଗାୟତ୍ରୀ",
+          "ବଜ୍ରନଖ",
+          "ନୃସିଂହ",
+          "ପ୍ରହ୍ଲାଦ"
+        ],
+        "ne": [
+          "नरसिंह गायत्री",
+          "वज्रनख",
+          "नृसिंह",
+          "प्रह्लाद"
+        ],
+        "fr": [
+          "narasimha gayatri",
+          "vajranakha",
+          "narasimha",
+          "prahlada"
+        ],
+        "de": [
+          "narasimha gayatri",
+          "vajranakha",
+          "narasimha",
+          "prahlada"
+        ],
+        "es": [
+          "narasimha gayatri",
+          "vajranakha",
+          "narasimha",
+          "prahlada"
+        ],
+        "pt": [
+          "narasimha gayatri",
+          "vajranakha",
+          "narasimha",
+          "prahlada"
+        ],
+        "id": [
+          "narasimha gayatri",
+          "vajranakha",
+          "narasimha",
+          "prahlada"
+        ],
+        "th": [
+          "คายตรีพระนรสิงห์",
+          "วัชรนขะ",
+          "พระนรสิงห์",
+          "ประหลาท"
         ]
       },
       "audio": ""

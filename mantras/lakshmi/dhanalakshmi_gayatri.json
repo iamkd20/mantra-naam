@@ -4,26 +4,116 @@
   "category": "lakshmi",
   "title": {
     "hi": "धनलक्ष्मी गायत्री",
-    "en": "Dhanalakshmi Gayatri"
+    "en": "Dhanalakshmi Gayatri",
+    "sa": "धनलक्ष्मीगायत्री",
+    "pa": "ਧਨਲਕਸ਼ਮੀ ਗਾਇਤ੍ਰੀ",
+    "gu": "ધનલક્ષ્મી ગાયત્રી",
+    "mr": "धनलक्ष्मी गायत्री",
+    "bn": "ধনলক্ষ্মী গায়ত্রী",
+    "as": "ধনলক্ষ্মী গায়ত্ৰী",
+    "ta": "தனலட்சுமி காயத்ரி",
+    "te": "ధనలక్ష్మీ గాయత్రి",
+    "kn": "ಧನಲಕ್ಷ್ಮೀ ಗಾಯತ್ರಿ",
+    "ml": "ധനലക്ഷ്മി ഗായത്രി",
+    "or": "ଧନଲକ୍ଷ୍ମୀ ଗାୟତ୍ରୀ",
+    "ne": "धनलक्ष्मी गायत्री",
+    "fr": "Gayatri de Dhanalakshmi",
+    "de": "Dhanalakshmi-Gayatri",
+    "es": "Gayatri de Dhanalakshmi",
+    "pt": "Gayatri de Dhanalakshmi",
+    "id": "Gayatri Dhanalakshmi",
+    "th": "คายตรีพระแม่ธนลักษมี"
   },
   "mantras": [
     {
       "id": "dhanalakshmi_gayatri",
       "title": {
         "hi": "धनलक्ष्मी गायत्री",
-        "en": "Dhanalakshmi Gayatri"
+        "en": "Dhanalakshmi Gayatri",
+        "sa": "धनलक्ष्मीगायत्री",
+        "pa": "ਧਨਲਕਸ਼ਮੀ ਗਾਇਤ੍ਰੀ",
+        "gu": "ધનલક્ષ્મી ગાયત્રી",
+        "mr": "धनलक्ष्मी गायत्री",
+        "bn": "ধনলক্ষ্মী গায়ত্রী",
+        "as": "ধনলক্ষ্মী গায়ত্ৰী",
+        "ta": "தனலட்சுமி காயத்ரி",
+        "te": "ధనలక్ష్మీ గాయత్రి",
+        "kn": "ಧನಲಕ್ಷ್ಮೀ ಗಾಯತ್ರಿ",
+        "ml": "ധനലക്ഷ്മി ഗായത്രി",
+        "or": "ଧନଲକ୍ଷ୍ମୀ ଗାୟତ୍ରୀ",
+        "ne": "धनलक्ष्मी गायत्री",
+        "fr": "Gayatri de Dhanalakshmi",
+        "de": "Dhanalakshmi-Gayatri",
+        "es": "Gayatri de Dhanalakshmi",
+        "pt": "Gayatri de Dhanalakshmi",
+        "id": "Gayatri Dhanalakshmi",
+        "th": "คายตรีพระแม่ธนลักษมี"
       },
       "mantra": {
         "hi": "ॐ धनलक्ष्म्यै च विद्महे महादेव्यै च धीमहि। तन्नो लक्ष्मीः प्रचोदयात्॥",
-        "en": "Om Dhanalakṣmyai Ca Vidmahe Mahādevyai Ca Dhīmahi Tanno Lakṣmīḥ Pracodayāt"
+        "en": "Om Dhanalakṣmyai Ca Vidmahe Mahādevyai Ca Dhīmahi Tanno Lakṣmīḥ Pracodayāt",
+        "sa": "ॐ धनलक्ष्म्यै च विद्महे महादेव्यै च धीमहि। तन्नो लक्ष्मीः प्रचोदयात्॥",
+        "pa": "ॐ ਧਨਲਕ੍ਸ਼੍ਮ੍ਯੈ ਚ ਵਿਦ੍ਮਹੇ ਮਹਾਦੇਵ੍ਯੈ ਚ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਲਕ੍ਸ਼੍ਮੀਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ ધનલક્ષ્મ્યૈ ચ વિદ્મહે મહાદેવ્યૈ ચ ધીમહિ। તન્નો લક્ષ્મીઃ પ્રચોદયાત્॥",
+        "mr": "ॐ धनलक्ष्म्यै च विद्महे महादेव्यै च धीमहि। तन्नो लक्ष्मीः प्रचोदयात्॥",
+        "bn": "ॐ ধনলক্ষ্ম্যৈ চ বিদ্মহে মহাদেব্যৈ চ ধীমহি। তন্নো লক্ষ্মীঃ প্রচোদযাত্॥",
+        "as": "ॐ ধনলক্ষ্ম্যৈ চ ৱিদ্মহে মহাদেৱ্যৈ চ ধীমহি। তন্নো লক্ষ্মীঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் தநலக்ஷ்ம்யை ச வித்மஹே மஹாதேவ்யை ச தீமஹி. தந்நோ லக்ஷ்மீஃ ப்ரசோதயாத்..",
+        "te": "ఓం ధనలక్ష్మ్యై చ విద్మహే మహాదేవ్యై చ ధీమహి। తన్నో లక్ష్మీః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಧನಲಕ್ಷ್ಮ್ಯೈ ಚ ವಿದ್ಮಹೇ ಮಹಾದೇವ್ಯೈ ಚ ಧೀಮಹಿ। ತನ್ನೋ ಲಕ್ಷ್ಮೀಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം ധനലക്ഷ്മ്യൈ ച വിദ്മഹേ മഹാദേവ്യൈ ച ധീമഹി। തന്നോ ലക്ഷ്മീഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ ଧନଲକ୍ଷ୍ମ୍ଯୈ ଚ ବିଦ୍ମହେ ମହାଦେବ୍ଯୈ ଚ ଧୀମହି। ତନ୍ନୋ ଲକ୍ଷ୍ମୀଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ धनलक्ष्म्यै च विद्महे महादेव्यै च धीमहि। तन्नो लक्ष्मीः प्रचोदयात्॥",
+        "fr": "Om Dhanalakṣmyai Ca Vidmahe Mahādevyai Ca Dhīmahi Tanno Lakṣmīḥ Pracodayāt",
+        "de": "Om Dhanalakṣmyai Ca Vidmahe Mahādevyai Ca Dhīmahi Tanno Lakṣmīḥ Pracodayāt",
+        "es": "Om Dhanalakṣmyai Ca Vidmahe Mahādevyai Ca Dhīmahi Tanno Lakṣmīḥ Pracodayāt",
+        "pt": "Om Dhanalakṣmyai Ca Vidmahe Mahādevyai Ca Dhīmahi Tanno Lakṣmīḥ Pracodayāt",
+        "id": "Om Dhanalakṣmyai Ca Vidmahe Mahādevyai Ca Dhīmahi Tanno Lakṣmīḥ Pracodayāt",
+        "th": "Om Dhanalakṣmyai Ca Vidmahe Mahādevyai Ca Dhīmahi Tanno Lakṣmīḥ Pracodayāt"
       },
       "description": {
         "hi": "माता धनलक्ष्मी की कृपा, समृद्धि एवं धन-धान्य की प्राप्ति के लिए जपा जाने वाला गायत्री मंत्र।",
-        "en": "A Gayatri mantra invoking Goddess Dhanalakshmi for prosperity, abundance, and divine blessings."
+        "en": "A Gayatri mantra invoking Goddess Dhanalakshmi for prosperity, abundance, and divine blessings.",
+        "sa": "मातुः धनलक्ष्म्याः कृपां समृद्धिं धनधान्यप्राप्तिं च हेतु जप्यमानः गायत्रीमन्त्रः।",
+        "pa": "ਮਾਤਾ ਧਨਲਕਸ਼ਮੀ ਦੀ ਕਿਰਪਾ, ਖੁਸ਼ਹਾਲੀ ਅਤੇ ਧਨ-ਧਾਨ ਦੀ ਪ੍ਰਾਪਤੀ ਲਈ ਜਪਿਆ ਜਾਣ ਵਾਲਾ ਗਾਇਤ੍ਰੀ ਮੰਤਰ।",
+        "gu": "માતા ધનલક્ષ્મીની કૃપા, સમૃદ્ધિ અને ધન-ધાન્યની પ્રાપ્તિ માટે જપવામાં આવતો ગાયત્રી મંત્ર.",
+        "mr": "माता धनलक्ष्मीची कृपा, समृद्धी आणि धनधान्य प्राप्तीसाठी जपला जाणारा गायत्री मंत्र.",
+        "bn": "মাতা ধনলক্ষ্মীর কৃপা, সমৃদ্ধি ও ধন-ধান্য লাভের জন্য জপ করা গায়ত্রী মন্ত্র।",
+        "as": "মাতা ধনলক্ষ্মীৰ কৃপা, সমৃদ্ধি আৰু ধন-ধান্য লাভৰ বাবে জপ কৰা গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "செல்வம், செழிப்பு மற்றும் தெய்வீக அருள் வேண்டி தேவி தனலட்சுமியைப் போற்றும் காயத்ரி மந்திரம்.",
+        "te": "సంపద, సమృద్ధి మరియు దివ్య ఆశీస్సుల కోసం ధనలక్ష్మీ దేవిని ఆరాధించే గాయత్రీ మంత్రం.",
+        "kn": "ಸಂಪತ್ತು, ಸಮೃದ್ಧಿ ಮತ್ತು ದಿವ್ಯ ಅನುಗ್ರಹಕ್ಕಾಗಿ ದೇವಿ ಧನಲಕ್ಷ್ಮಿಯನ್ನು ಸ್ತುತಿಸುವ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "സമ്പത്തും സമൃദ്ധിയും ദിവ്യാനുഗ്രഹവും നേടുന്നതിനായി ധനലക്ഷ്മി ദേവിയെ പ്രാർത്ഥിക്കുന്ന ഗായത്രി മന്ത്രം.",
+        "or": "ମାତା ଧନଲକ୍ଷ୍ମୀଙ୍କ କୃପା, ସମୃଦ୍ଧି ଓ ଧନଧାନ୍ୟ ପ୍ରାପ୍ତି ପାଇଁ ଜପ କରାଯାଉଥିବା ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "माता धनलक्ष्मीको कृपा, समृद्धि र धनधान्य प्राप्तिका लागि जपिने गायत्री मन्त्र।",
+        "fr": "Un mantra Gayatri invoquant la Déesse Dhanalakshmi pour la prospérité, l'abondance et les bénédictions divines.",
+        "de": "Ein Gayatri-Mantra, das die Göttin Dhanalakshmi um Wohlstand, Fülle und göttlichen Segen anruft.",
+        "es": "Un mantra Gayatri que invoca a la Diosa Dhanalakshmi para la prosperidad, la abundancia y las bendiciones divinas.",
+        "pt": "Um mantra Gayatri invocando a Deusa Dhanalakshmi para prosperidade, abundância e bênçãos divinas.",
+        "id": "Mantra Gayatri yang memohon kepada Dewi Dhanalakshmi demi kemakmuran, kelimpahan, dan berkah ilahi.",
+        "th": "มนต์คายตรีเพื่อบูชาพระแม่ธนลักษมี ขอความมั่งคั่ง ความอุดมสมบูรณ์ และพรอันศักดิ์สิทธิ์"
       },
       "meaning": {
         "hi": "हम धनलक्ष्मी देवी का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें एवं हमें समृद्धि प्रदान करें।",
-        "en": "We meditate upon Goddess Dhanalakshmi. May She illuminate our intellect and bless us with prosperity."
+        "en": "We meditate upon Goddess Dhanalakshmi. May She illuminate our intellect and bless us with prosperity.",
+        "sa": "वयं धनलक्ष्मीं देवीं धीमहि। सा अस्माकं बुद्धिं प्रचोदयात् अस्मभ्यं समृद्धिं च ददातु।",
+        "pa": "ਅਸੀਂ ਧਨਲਕਸ਼ਮੀ ਦੇਵੀ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰਕਾਸ਼ਮਾਨ ਕਰਨ ਅਤੇ ਸਾਨੂੰ ਖੁਸ਼ਹਾਲੀ ਬਖ਼ਸ਼ਣ।",
+        "gu": "અમે ધનલક્ષ્મી દેવીનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રકાશિત કરે અને અમને સમૃદ્ધિ પ્રદાન કરે.",
+        "mr": "आम्ही धनलक्ष्मी देवीचे ध्यान करतो. ती आमच्या बुद्धीला प्रेरित करो आणि आम्हाला समृद्धी देवो.",
+        "bn": "আমরা ধনলক্ষ্মী দেবীর ধ্যান করি। তিনি আমাদের বুদ্ধিকে আলোকিত করুন ও আমাদের সমৃদ্ধি দান করুন।",
+        "as": "আমি ধনলক্ষ্মী দেৱীৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক আলোকিত কৰক আৰু আমাক সমৃদ্ধি দান কৰক।",
+        "ta": "தேவி தனலட்சுமியை நாம் தியானிக்கிறோம். அவர் நம் அறிவை ஒளிரச் செய்து செழிப்பை அருள்வாராக.",
+        "te": "ధనలక్ష్మీ దేవిని మేము ధ్యానిస్తున్నాము. ఆమె మా బుద్ధిని ప్రకాశింపజేసి, మాకు సమృద్ధిని అనుగ్రహించుగాక.",
+        "kn": "ನಾವು ದೇವಿ ಧನಲಕ್ಷ್ಮಿಯನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಆಕೆ ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಬೆಳಗಿ ನಮಗೆ ಸಮೃದ್ಧಿಯನ್ನು ಅನುಗ್ರಹಿಸಲಿ.",
+        "ml": "നാം ധനലക്ഷ്മി ദേവിയെ ധ്യാനിക്കുന്നു. അവിടുന്ന് നമ്മുടെ ബുദ്ധിയെ പ്രകാശിപ്പിക്കുകയും സമൃദ്ധി നൽകി അനുഗ്രഹിക്കുകയും ചെയ്യട്ടെ.",
+        "or": "ଆମେ ଧନଲକ୍ଷ୍ମୀ ଦେବୀଙ୍କୁ ଧ୍ଯାନ କରୁଛୁ। ସେ ଆମ ବୁଦ୍ଧିକୁ ଆଲୋକିତ କରନ୍ତୁ ଏବଂ ଆମକୁ ସମୃଦ୍ଧି ପ୍ରଦାନ କରନ୍ତୁ।",
+        "ne": "हामी धनलक्ष्मी देवीको ध्यान गर्दछौँ। उहाँले हाम्रो बुद्धिलाई प्रेरित गरून् र हामीलाई समृद्धि प्रदान गरून्।",
+        "fr": "Nous méditons sur la Déesse Dhanalakshmi. Puisse-t-Elle illuminer notre intellect et nous bénir avec la prospérité.",
+        "de": "Wir meditieren über die Göttin Dhanalakshmi. Möge Sie unseren Verstand erleuchten und uns mit Wohlstand segnen.",
+        "es": "Meditamos en la Diosa Dhanalakshmi. Que Ella ilumine nuestro intelecto y nos bendiga con prosperidad.",
+        "pt": "Meditamos na Deusa Dhanalakshmi. Que Ela ilumine nosso intelecto e nos abençoe com prosperidade.",
+        "id": "Kami bermeditasi kepada Dewi Dhanalakshmi. Semoga Beliau menerangi akal budi kami dan memberkati kami dengan kemakmuran.",
+        "th": "เราทั้งหลายต่างทำสมาธิรำลึกถึงพระแม่ธนลักษมี ขอพระองค์ทรงส่องสว่างปัญญาและประทานความมั่งคั่งแก่เรา"
       },
       "keywords": {
         "hi": [
@@ -50,6 +140,114 @@
           "lakhsmi gayatri",
           "om shreem mahalakshmyai",
           "ya devi sarva bhuteshu lakshmi"
+        ],
+        "sa": [
+          "धनलक्ष्मी",
+          "लक्ष्मीगायत्री",
+          "समृद्धिः",
+          "लक्ष्मी"
+        ],
+        "pa": [
+          "ਧਨਲਕਸ਼ਮੀ",
+          "ਲਕਸ਼ਮੀ ਗਾਇਤ੍ਰੀ",
+          "ਖੁਸ਼ਹਾਲੀ",
+          "ਲਕਸ਼ਮੀ"
+        ],
+        "gu": [
+          "ધનલક્ષ્મી",
+          "લક્ષ્મી ગાયત્રી",
+          "સમૃદ્ધિ",
+          "લક્ષ્મી"
+        ],
+        "mr": [
+          "धनलक्ष्मी",
+          "लक्ष्मी गायत्री",
+          "समृद्धी",
+          "लक्ष्मी"
+        ],
+        "bn": [
+          "ধনলক্ষ্মী",
+          "লক্ষ্মী গায়ত্রী",
+          "সমৃদ্ধি",
+          "লক্ষ্মী"
+        ],
+        "as": [
+          "ধনলক্ষ্মী",
+          "লক্ষ্মী গায়ত্ৰী",
+          "সমৃদ্ধি",
+          "লক্ষ্মী"
+        ],
+        "ta": [
+          "தனலட்சுமி",
+          "லட்சுமி காயத்ரி",
+          "செழிப்பு",
+          "லட்சுமி"
+        ],
+        "te": [
+          "ధనలక్ష్మి",
+          "లక్ష్మీ గాయత్రి",
+          "సమృద్ధి",
+          "లక్ష్మి"
+        ],
+        "kn": [
+          "ಧನಲಕ್ಷ್ಮಿ",
+          "ಲಕ್ಷ್ಮಿ ಗಾಯತ್ರಿ",
+          "ಸಮೃದ್ಧಿ",
+          "ಲಕ್ಷ್ಮಿ"
+        ],
+        "ml": [
+          "ധനലക്ഷ്മി",
+          "ലക്ഷ്മി ഗായത്രി",
+          "സമൃദ്ധി",
+          "ലക്ഷ്മി"
+        ],
+        "or": [
+          "ଧନଲକ୍ଷ୍ମୀ",
+          "ଲକ୍ଷ୍ମୀ ଗାୟତ୍ରୀ",
+          "ସମୃଦ୍ଧି",
+          "ଲକ୍ଷ୍ମୀ"
+        ],
+        "ne": [
+          "धनलक्ष्मी",
+          "लक्ष्मी गायत्री",
+          "समृद्धि",
+          "लक्ष्मी"
+        ],
+        "fr": [
+          "dhanalakshmi",
+          "lakshmi gayatri",
+          "prospérité",
+          "lakshmi"
+        ],
+        "de": [
+          "dhanalakshmi",
+          "lakshmi gayatri",
+          "wohlstand",
+          "lakshmi"
+        ],
+        "es": [
+          "dhanalakshmi",
+          "lakshmi gayatri",
+          "prosperidad",
+          "lakshmi"
+        ],
+        "pt": [
+          "dhanalakshmi",
+          "lakshmi gayatri",
+          "prosperidade",
+          "lakshmi"
+        ],
+        "id": [
+          "dhanalakshmi",
+          "lakshmi gayatri",
+          "kemakmuran",
+          "lakshmi"
+        ],
+        "th": [
+          "พระแม่ธนลักษมี",
+          "ลักษมีคายตรี",
+          "ความมั่งคั่ง",
+          "พระแม่ลักษมี"
         ]
       },
       "audio": ""

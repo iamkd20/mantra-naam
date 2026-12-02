@@ -3,39 +3,119 @@
   "id": "dharma_shasta_sharanam_ayyappa",
   "category": "ayyappa",
   "title": {
+    "en": "Dharma Shasta Sharanam Ayyappa",
     "hi": "धर्मशास्ता शरणम् अय्यप्पा",
-    "en": "Dharma Shasta Sharanam Ayyappa"
+    "sa": "धर्मशास्ता शरणम् अय्यप्पा",
+    "pa": "ਧਰਮਸ਼ਾਸਤਾ ਸ਼ਰਣਮ੍ ਅਯੱਪਾ",
+    "gu": "ધર્મશાસ્તા શરણમ્ અય્યપ્પા",
+    "mr": "धर्मशास्ता शरणम् अय्यप्पा",
+    "bn": "ধর্মশাস্তা শরণম্ অয়্যপ্পা",
+    "as": "ধৰ্মশাস্তা শৰণম্ অয়্যপ্পা",
+    "ta": "தர்மசாஸ்தா சரணம் ஐயப்பா",
+    "te": "ధర్మశాస్తా శరణం అయ్యప్ప",
+    "kn": "ಧರ್ಮಶಾಸ್ತಾ ಶರಣಂ ಅಯ್ಯಪ್ಪ",
+    "ml": "ധർമ്മശാസ്താ ശരണം അയ്യപ്പാ",
+    "or": "ଧର୍ମଶାସ୍ତା ଶରଣମ୍ ଅୟ୍ୟପ୍ପା",
+    "ne": "धर्मशास्ता शरणम् अय्यप्पा",
+    "fr": "Dharma Shasta Sharanam Ayyappa",
+    "de": "Dharma Shasta Sharanam Ayyappa",
+    "es": "Dharma Shasta Sharanam Ayyappa",
+    "pt": "Dharma Shasta Sharanam Ayyappa",
+    "id": "Dharma Shasta Sharanam Ayyappa",
+    "th": "ธรรมศาสตา ศะระณัม อัยยัปปา"
   },
   "mantras": [
     {
       "id": "dharma_shasta_sharanam_ayyappa",
       "title": {
+        "en": "Dharma Shasta Sharanam Ayyappa",
         "hi": "धर्मशास्ता शरणम् अय्यप्पा",
-        "en": "Dharma Shasta Sharanam Ayyappa"
+        "sa": "धर्मशास्ता शरणम् अय्यप्पा",
+        "pa": "ਧਰਮਸ਼ਾਸਤਾ ਸ਼ਰਣਮ੍ ਅਯੱਪਾ",
+        "gu": "ધર્મશાસ્તા શરણમ્ અય્યપ્પા",
+        "mr": "धर्मशास्ता शरणम् अय्यप्पा",
+        "bn": "ধর্মশাস্তা শরণম্ অয়্যপ্পা",
+        "as": "ধৰ্মশাস্তা শৰণম্ অয়্যপ্পা",
+        "ta": "தர்மசாஸ்தா சரணம் ஐயப்பா",
+        "te": "ధర్మశాస్తా శరణం అయ్యప్ప",
+        "kn": "ಧರ್ಮಶಾಸ್ತಾ ಶರಣಂ ಅಯ್ಯಪ್ಪ",
+        "ml": "ധർമ്മശാസ്താ ശരണം അയ്യപ്പാ",
+        "or": "ଧର୍ମଶାସ୍ତା ଶରଣମ୍ ଅୟ୍ୟପ୍ପା",
+        "ne": "धर्मशास्ता शरणम् अय्यप्पा",
+        "fr": "Dharma Shasta Sharanam Ayyappa",
+        "de": "Dharma Shasta Sharanam Ayyappa",
+        "es": "Dharma Shasta Sharanam Ayyappa",
+        "pt": "Dharma Shasta Sharanam Ayyappa",
+        "id": "Dharma Shasta Sharanam Ayyappa",
+        "th": "ธรรมศาสตา ศะระณัม อัยยัปปา"
       },
       "mantra": {
         "hi": "धर्मशास्ता शरणम् अय्यप्पा ॥",
-        "en": "Dharma Shasta Sharanam Ayyappa."
+        "en": "Dharma Shasta Sharanam Ayyappa.",
+        "sa": "धर्मशास्ता शरणम् अय्यप्पा ॥",
+        "pa": "ਧਰ੍ਮਸ਼ਾਸ੍ਤਾ ਸ਼ਰਣਮ੍ ਅਯ੍ਯਪ੍ਪਾ ॥",
+        "gu": "ધર્મશાસ્તા શરણમ્ અય્યપ્પા ॥",
+        "mr": "धर्मशास्ता शरणम् अय्यप्पा ॥",
+        "bn": "ধর্মশাস্তা শরণম্ অয্যপ্পা ॥",
+        "as": "ধৰ্মশাস্তা শৰণম্ অয্যপ্পা ॥",
+        "ta": "தர்மஶாஸ்தா ஶரணம் அய்யப்பா ..",
+        "te": "ధర్మశాస్తా శరణమ్ అయ్యప్పా ॥",
+        "kn": "ಧರ್ಮಶಾಸ್ತಾ ಶರಣಮ್ ಅಯ್ಯಪ್ಪಾ ॥",
+        "ml": "ധര്മശാസ്താ ശരണമ് അയ്യപ്പാ ॥",
+        "or": "ଧର୍ମଶାସ୍ତା ଶରଣମ୍ ଅଯ୍ଯପ୍ପା ॥",
+        "ne": "धर्मशास्ता शरणम् अय्यप्पा ॥",
+        "fr": "Dharma Shasta Sharanam Ayyappa.",
+        "de": "Dharma Shasta Sharanam Ayyappa.",
+        "es": "Dharma Shasta Sharanam Ayyappa.",
+        "pt": "Dharma Shasta Sharanam Ayyappa.",
+        "id": "Dharma Shasta Sharanam Ayyappa.",
+        "th": "Dharma Shasta Sharanam Ayyappa."
       },
       "description": {
+        "en": "This devotional chant expresses reverence and surrender to Lord Ayyappa in His Dharma Shasta form.",
         "hi": "यह भगवान अय्यप्पा के धर्मशास्ता स्वरूप के प्रति श्रद्धा और शरणागति व्यक्त करने वाला भक्तिपूर्ण जप है।",
-        "en": "This devotional chant expresses reverence and surrender to Lord Ayyappa in His Dharma Shasta form."
+        "sa": "भगवतः अय्यप्पायाः धर्मशास्तृस्वरूपं प्रति श्रद्धां शरणागतिं च प्रकटयन् भक्तिमन्त्रः।",
+        "pa": "ਇਹ ਭਗਵਾਨ ਅਯੱਪਾ ਦੇ ਧਰਮਸ਼ਾਸਤਾ ਰੂਪ ਪ੍ਰਤੀ ਸ਼ਰਧਾ ਅਤੇ ਸ਼ਰਣਾਗਤੀ ਪ੍ਰਗਟ ਕਰਨ ਵਾਲਾ ਭਗਤੀਪੂਰਨ ਜਾਪ ਹੈ।",
+        "gu": "આ ભગવાન અય્યપ્પાના ધર્મશાસ્તા સ્વરૂપ પ્રત્યે શ્રદ્ધા અને શરણાગતિ વ્યક્ત કરતો ભક્તિપૂર્ણ જાપ છે.",
+        "mr": "हा भगवान अय्यप्पा यांच्या धर्मशास्ता स्वरूपाप्रती श्रद्धा आणि शरणागती व्यक्त करणारा भक्तिपूर्ण जप आहे.",
+        "bn": "এটি ভগবান অয়্যপ্পার ধর্মশাস্তা রূপের প্রতি শ্রদ্ধা ও শরণাগতি প্রকাশকারী ভক্তিমূলক জপ।",
+        "as": "এইটো ভগৱান অয়্যপ্পাৰ ধৰ্মশাস্তা ৰূপৰ প্ৰতি শ্ৰদ্ধা আৰু শৰণাগতি প্ৰকাশ কৰা ভক্তিপূৰ্ণ জপ।",
+        "ta": "பகவான் ஐயப்பனின் தர்மசாஸ்தா வடிவத்தின் மீதான பக்தியையும் சரணாகதியையும் வெளிப்படுத்தும் மந்திரம் இதுவாகும்.",
+        "te": "శ్రీ అయ్యప్ప స్వామి ధర్మశాస్తా స్వరూపం పట్ల భక్తి, శరణాగతిని వ్యక్తం చేసే పవిత్ర నామస్మరణ ఇది.",
+        "kn": "ಭಗವಾನ್ ಅಯ್ಯಪ್ಪನ ಧರ್ಮಶಾಸ್ತಾ ಸ್ವರೂಪದ ಬಗ್ಗೆ ಭಕ್ತಿ ಮತ್ತು ಶರಣಾಗತಿಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುವ ಭಕ್ತಿಪೂರ್ಣ ಜಪವಿದು.",
+        "ml": "ഭഗവാൻ അയ്യപ്പന്റെ ധർമ്മശാസ്താ ഭാവത്തോടുള്ള ഭക്തിയും ശരണാഗതിയും പ്രകടിപ്പിക്കുന്ന ഭക്തിമന്ത്രമാണിത്.",
+        "or": "ଏହା ଭଗବାନ ଅୟ୍ୟପ୍ପାଙ୍କ ଧର୍ମଶାସ୍ତା ସ୍ୱରୂପ ପ୍ରତି ଶ୍ରଦ୍ଧା ଏବଂ ଶରଣାଗତି ପ୍ରକାଶ କରୁଥିବା ଭକ୍ତିମୟ ଜପ।",
+        "ne": "यो भगवान् अय्यप्पाको धर्मशास्ता स्वरूपप्रति श्रद्धा र शरणागति व्यक्त गर्ने भक्तिपूर्ण जप हो।",
+        "fr": "Ce chant dévotionnel exprime la révérence et l’abandon total envers le Seigneur Ayyappa sous sa forme de Dharma Shasta.",
+        "de": "Dieser Andachtsgesang drückt Ehrfurcht und Hingabe an Lord Ayyappa in Seiner Form als Dharma Shasta aus.",
+        "es": "Este canto devocional expresa reverencia y entrega al Señor Ayyappa en Su forma de Dharma Shasta.",
+        "pt": "Este cântico devocional expressa reverência e entrega ao Senhor Ayyappa em Sua forma de Dharma Shasta.",
+        "id": "Nyanyian devosi ini mengungkapkan rasa hormat dan penyerahan diri kepada Dewa Ayyappa dalam wujud Dharma Shasta.",
+        "th": "บทสวดบูชานี้แสดงถึงความเคารพและความน้อมถวายตัวแด่พระอัยยัปปาในปางธรรมศาสตา"
       },
       "meaning": {
+        "en": "O Lord Ayyappa, revered as Dharma Shasta, I take refuge in You.",
         "hi": "हे धर्मशास्ता भगवान अय्यप्पा, मैं आपकी शरण में हूँ।",
-        "en": "O Lord Ayyappa, revered as Dharma Shasta, I take refuge in You."
+        "sa": "हे धर्मशास्तः भगवन् अय्यप्पा, अहं तव शरणं गच्छामि।",
+        "pa": "ਹੇ ਧਰਮਸ਼ਾਸਤਾ ਭਗਵਾਨ ਅਯੱਪਾ, ਮੈਂ ਤੁਹਾਡੀ ਸ਼ਰਣ ਵਿੱਚ ਹਾਂ।",
+        "gu": "હે ધર્મશાસ્તા ભગવાન અય્યપ્પા, હું તમારા શરણમાં છું.",
+        "mr": "हे धर्मशास्ता भगवान अय्यप्पा, मी तुमच्या चरणी शरण आलो आहे.",
+        "bn": "হে ধর্মশাস্তা ভগবান অয়্যপ্পা, আমি আপনার শরণাগত।",
+        "as": "হে ধৰ্মশাস্তা ভগৱান অয়্যপ্পা, মই আপোনাৰ শৰণত আছোঁ।",
+        "ta": "தர்மசாஸ்தாவான பகவான் ஐயப்பா, உம்மைச் சரணடைகிறேன்.",
+        "te": "ఓ ధర్మశాస్తా అయ్యప్ప స్వామీ, నేను నీ శరణు వేడుతున్నాను.",
+        "kn": "ಹೇ ಧರ್ಮಶಾಸ್ತಾ ಭಗವಾನ್ ಅಯ್ಯಪ್ಪ, ನಾನು ನಿನ್ನ ಶರಣಾಗಿದ್ದೇನೆ.",
+        "ml": "ധർമ്മശാസ്താവായ അയ്യപ്പ ഭഗവാനേ, ഞാൻ അങ്ങയെ ശരണം പ്രാപിക്കുന്നു.",
+        "or": "ହେ ଧର୍ମଶାସ୍ତା ଭଗବାନ ଅୟ୍ୟପ୍ପା, ମୁଁ ଆପଣଙ୍କ ଶରଣରେ ଅଛି।",
+        "ne": "हे धर्मशास्ता भगवान् अय्यप्पा, म तपाईंको शरणमा छु।",
+        "fr": "Ô Seigneur Ayyappa, vénéré comme Dharma Shasta, je prends refuge en Toi.",
+        "de": "O Lord Ayyappa, verehrt als Dharma Shasta, ich suche Zuflucht bei Dir.",
+        "es": "Oh Señor Ayyappa, venerado como Dharma Shasta, me refugio en Ti.",
+        "pt": "Ó Senhor Ayyappa, venerado como Dharma Shasta, busco refúgio em Ti.",
+        "id": "Ya Dewa Ayyappa, yang dipuja sebagai Dharma Shasta, aku berlindung kepada-Mu.",
+        "th": "ข้าแต่พระอัยยัปปา ผู้ทรงเป็นธรรมศาสตา ข้าพเจ้าขอพึ่งพาอาศัยในพระองค์"
       },
       "keywords": {
-        "hi": [
-          "धर्मशास्ता शरणम् अय्यप्पा",
-          "धर्मशास्ता",
-          "अय्यप्पा शरणम्",
-          "अय्यप्पा मंत्र",
-          "मंतर",
-          "मन्त्र",
-          "अय्यपा",
-          "अयप्पा"
-        ],
         "en": [
           "dharma shasta sharanam ayyappa",
           "dharma shasta",
@@ -63,6 +143,129 @@
           "aiyappa mantra",
           "swamiye sharanam ayyappa",
           "om swamiye"
+        ],
+        "hi": [
+          "धर्मशास्ता शरणम् अय्यप्पा",
+          "धर्मशास्ता",
+          "अय्यप्पा शरणम्",
+          "अय्यप्पा मंत्र",
+          "मंतर",
+          "मन्त्र",
+          "अय्यपा",
+          "अयप्पा"
+        ],
+        "sa": [
+          "धर्मशास्ता शरणम् अय्यप्पा",
+          "धर्मशास्ता",
+          "अय्यप्पा शरणम्",
+          "अय्यप्पा मन्त्रः"
+        ],
+        "pa": [
+          "ਧਰਮਸ਼ਾਸਤਾ ਸ਼ਰਣਮ੍ ਅਯੱਪਾ",
+          "ਧਰਮਸ਼ਾਸਤਾ",
+          "ਅਯੱਪਾ ਸ਼ਰਣਮ੍",
+          "ਅਯੱਪਾ ਮੰਤਰ"
+        ],
+        "gu": [
+          "ધર્મશાસ્તા શરણમ્ અય્યપ્પા",
+          "ધર્મશાસ્તા",
+          "અય્યપ્પા શરણમ્",
+          "અય્યપ્પા મંત્ર"
+        ],
+        "mr": [
+          "धर्मशास्ता शरणम् अय्यप्पा",
+          "धर्मशास्ता",
+          "अय्यप्पा शरणम्",
+          "अय्यप्पा मंत्र"
+        ],
+        "bn": [
+          "ধর্মশাস্তা শরণম্ অয়্যপ্পা",
+          "ধর্মশাস্তা",
+          "অয়্যপ্পা শরণম্",
+          "অয়্যপ্পা মন্ত্র"
+        ],
+        "as": [
+          "ধৰ্মশাস্তা শৰণম্ অয়্যপ্পা",
+          "ধৰ্মশাস্তা",
+          "অয়্যপ্পা শৰণম্",
+          "অয়্যপ্পা মন্ত্ৰ"
+        ],
+        "ta": [
+          "தர்மசாஸ்தா சரணம் ஐயப்பா",
+          "தர்மசாஸ்தா",
+          "ஐயப்பா சரணம்",
+          "ஐயப்பன் மந்திரம்"
+        ],
+        "te": [
+          "ధర్మశాస్తా శరణం అయ్యప్ప",
+          "ధర్మశాస్తా",
+          "అయ్యప్ప శరణం",
+          "అయ్యప్ప మంత్రం"
+        ],
+        "kn": [
+          "ಧರ್ಮಶಾಸ್ತಾ ಶರಣಂ ಅಯ್ಯಪ್ಪ",
+          "ಧರ್ಮಶಾಸ್ತಾ",
+          "ಅಯ್ಯಪ್ಪ ಶರಣಂ",
+          "ಅಯ್ಯಪ್ಪ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ധർമ്മശാസ്താ ശരണം അയ്യപ്പാ",
+          "ധർമ്മശാസ്താവ്",
+          "അയ്യപ്പാ ശരണം",
+          "അയ്യപ്പ മന്ത്രം"
+        ],
+        "or": [
+          "ଧର୍ମଶାସ୍ତା ଶରଣମ୍ ଅୟ୍ୟପ୍ପା",
+          "ଧର୍ମଶାସ୍ତା",
+          "ଅୟ୍ୟପ୍ପା ଶରଣମ୍",
+          "ଅୟ୍ୟପ୍ପା ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "धर्मशास्ता शरणम् अय्यप्पा",
+          "धर्मशास्ता",
+          "अय्यप्पा शरणम्",
+          "अय्यप्पा मन्त्र"
+        ],
+        "fr": [
+          "dharma shasta sharanam ayyappa",
+          "dharma shasta",
+          "ayyappa sharanam",
+          "mantra ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "de": [
+          "dharma shasta sharanam ayyappa",
+          "dharma shasta",
+          "ayyappa sharanam",
+          "ayyappa mantra",
+          "swamiye sharanam ayyappa"
+        ],
+        "es": [
+          "dharma shasta sharanam ayyappa",
+          "dharma shasta",
+          "ayyappa sharanam",
+          "mantra ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "pt": [
+          "dharma shasta sharanam ayyappa",
+          "dharma shasta",
+          "ayyappa sharanam",
+          "mantra ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "id": [
+          "dharma shasta sharanam ayyappa",
+          "dharma shasta",
+          "ayyappa sharanam",
+          "mantra ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "th": [
+          "ธรรมศาสตา ศะระณัม อัยยัปปา",
+          "ธรรมศาสตา",
+          "อัยยัปปา ศะระณัม",
+          "มนตราพระอัยยัปปา"
         ]
       },
       "audio": "dharma_shasta_sharanam_ayyappa.mp3"

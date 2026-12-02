@@ -4,26 +4,116 @@
   "category": "kuber",
   "title": {
     "hi": "कुबेर मंत्र",
-    "en": "Kuber Mantra"
+    "en": "Kuber Mantra",
+    "sa": "कुबेरमन्त्रः",
+    "pa": "ਕੁਬੇਰ ਮੰਤਰ",
+    "gu": "કુબેર મંત્ર",
+    "mr": "कुबेर मंत्र",
+    "bn": "কুবের মন্ত্র",
+    "as": "কুবেৰ মন্ত্ৰ",
+    "ta": "குபேர மந்திரம்",
+    "te": "కుబేర మంత్రం",
+    "kn": "ಕುಬೇರ ಮಂತ್ರ",
+    "ml": "കുബേര മന്ത്രം",
+    "or": "କୁବେର ମନ୍ତ୍ର",
+    "ne": "कुबेर मन्त्र",
+    "fr": "Mantra de Kubera",
+    "de": "Kubera-Mantra",
+    "es": "Mantra de Kubera",
+    "pt": "Mantra de Kubera",
+    "id": "Mantra Kubera",
+    "th": "มนต์ท้าวกุเวร (Kuber Mantra)"
   },
   "mantras": [
     {
       "id": "kuber_mantra",
       "title": {
         "hi": "कुबेर मंत्र",
-        "en": "Kuber Mantra"
+        "en": "Kuber Mantra",
+        "sa": "कुबेरमन्त्रः",
+        "pa": "ਕੁਬੇਰ ਮੰਤਰ",
+        "gu": "કુબેર મંત્ર",
+        "mr": "कुबेर मंत्र",
+        "bn": "কুবের মন্ত্র",
+        "as": "কুবেৰ মন্ত্ৰ",
+        "ta": "குபேர மந்திரம்",
+        "te": "కుబేర మంత్రం",
+        "kn": "ಕುಬೇರ ಮಂತ್ರ",
+        "ml": "കുബേര മന്ത്രം",
+        "or": "କୁବେର ମନ୍ତ୍ର",
+        "ne": "कुबेर मन्त्र",
+        "fr": "Mantra de Kubera",
+        "de": "Kubera-Mantra",
+        "es": "Mantra de Kubera",
+        "pt": "Mantra de Kubera",
+        "id": "Mantra Kubera",
+        "th": "มนต์ท้าวกุเวร (Kuber Mantra)"
       },
       "mantra": {
         "hi": "ॐ श्रीं ह्रीं क्लीं श्रीं क्लीं वित्तेश्वराय नमः॥",
-        "en": "Om Shreem Hreem Kleem Shreem Kleem Vitteshvaraya Namah"
+        "en": "Om Shreem Hreem Kleem Shreem Kleem Vitteshvaraya Namah",
+        "sa": "ॐ श्रीं ह्रीं क्लीं श्रीं क्लीं वित्तेश्वराय नमः॥",
+        "pa": "ॐ ਸ਼੍ਰੀਂ ਹ੍ਰੀਂ ਕ੍ਲੀਂ ਸ਼੍ਰੀਂ ਕ੍ਲੀਂ ਵਿਤ੍ਤੇਸ਼੍ਵਰਾਯ ਨਮਹ॥",
+        "gu": "ૐ શ્રીં હ્રીં ક્લીં શ્રીં ક્લીં વિત્તેશ્વરાય નમઃ॥",
+        "mr": "ॐ श्रीं ह्रीं क्लीं श्रीं क्लीं वित्तेश्वराय नमः॥",
+        "bn": "ॐ শ্রীং হ্রীং ক্লীং শ্রীং ক্লীং বিত্তেশ্বরায নমঃ॥",
+        "as": "ॐ শ্ৰীং হ্ৰীং ক্লীং শ্ৰীং ক্লীং ৱিত্তেশ্ৱৰায নমঃ॥",
+        "ta": "ஓம் ஶ்ரீம் ஹ்ரீம் க்லீம் ஶ்ரீம் க்லீம் வித்தேஶ்வராய நமஃ..",
+        "te": "ఓం శ్రీం హ్రీం క్లీం శ్రీం క్లీం విత్తేశ్వరాయ నమః॥",
+        "kn": "ಓಂ ಶ್ರೀಂ ಹ್ರೀಂ ಕ್ಲೀಂ ಶ್ರೀಂ ಕ್ಲೀಂ ವಿತ್ತೇಶ್ವರಾಯ ನಮಃ॥",
+        "ml": "ഓം ശ്രീം ഹ്രീം ക്ലീം ശ്രീം ക്ലീം വിത്തേശ്വരായ നമഃ॥",
+        "or": "ଓଁ ଶ୍ରୀଂ ହ୍ରୀଂ କ୍ଲୀଂ ଶ୍ରୀଂ କ୍ଲୀଂ ବିତ୍ତେଶ୍ବରାଯ ନମଃ॥",
+        "ne": "ॐ श्रीं ह्रीं क्लीं श्रीं क्लीं वित्तेश्वराय नमः॥",
+        "fr": "Om Shreem Hreem Kleem Shreem Kleem Vitteshvaraya Namah",
+        "de": "Om Shreem Hreem Kleem Shreem Kleem Vitteshvaraya Namah",
+        "es": "Om Shreem Hreem Kleem Shreem Kleem Vitteshvaraya Namah",
+        "pt": "Om Shreem Hreem Kleem Shreem Kleem Vitteshvaraya Namah",
+        "id": "Om Shreem Hreem Kleem Shreem Kleem Vitteshvaraya Namah",
+        "th": "Om Shreem Hreem Kleem Shreem Kleem Vitteshvaraya Namah"
       },
       "description": {
         "hi": "धन प्राप्ति के लिए कुबेर मंत्र।",
-        "en": "Kuber mantra for attracting wealth."
+        "en": "Kuber mantra for attracting wealth.",
+        "sa": "धनप्राप्तये कुबेरमन्त्रः।",
+        "pa": "ਧਨ ਅਤੇ ਸਮ੍ਰਿੱਧੀ ਦੀ ਪ੍ਰਾਪਤੀ ਲਈ ਕੁਬੇਰ ਮੰਤਰ।",
+        "gu": "ધન પ્રાપ્તિ માટે કુબેર મંત્ર.",
+        "mr": "धनप्राप्तीसाठी कुबेर मंत्र.",
+        "bn": "ধনলাভের জন্য কুবের মন্ত্র।",
+        "as": "ধন-সম্পত্তি লাভৰ বাবে কুবেৰ মন্ত্ৰ।",
+        "ta": "செல்வ வளம் பெறுவதற்கான குபேர மந்திரம்.",
+        "te": "ధన ప్రాప్తి కోసం కుబేర మంత్రం.",
+        "kn": "ಧನ ಪ್ರಾಪ್ತಿಗಾಗಿ ಕುಬೇರ ಮಂತ್ರ.",
+        "ml": "സമ്പത്ത് ലഭിക്കുന്നതിനുള്ള കുബേര മന്ത്രം.",
+        "or": "ଧନ ପ୍ରାପ୍ତି ପାଇଁ କୁବେର ମନ୍ତ୍ର।",
+        "ne": "धन प्राप्तिका लागि कुबेर मन्त्र।",
+        "fr": "Mantra de Kubera pour attirer la richesse et la prospérité.",
+        "de": "Kubera-Mantra zur Anziehung von Wohlstand und Reichtum.",
+        "es": "Mantra de Kubera para atraer riqueza y prosperidad.",
+        "pt": "Mantra de Kubera para atrair riqueza e prosperidade.",
+        "id": "Mantra Kubera untuk menarik kekayaan dan kemakmuran.",
+        "th": "มนต์บูชาท้าวกุเวรเพื่อดึงดูดโชคลาภและความมั่งคั่ง"
       },
       "meaning": {
         "hi": "मैं धन के स्वामी, भगवान कुबेर को प्रणाम करता हूँ।",
-        "en": "I bow to the Lord of Wealth, Lord Kuber."
+        "en": "I bow to the Lord of Wealth, Lord Kuber.",
+        "sa": "अहं धनपतिं भगवन्तं कुबेरं प्रणमामि।",
+        "pa": "ਮੈਂ ਧਨ ਦੇ ਸਵਾਮੀ ਭਗਵਾਨ ਕੁਬੇਰ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ધનના સ્વામી ભગવાન કુબેરને પ્રણામ કરું છું.",
+        "mr": "मी धनाचे स्वामी भगवान कुबेर यांना प्रणाम करतो.",
+        "bn": "আমি ধনের অধিপতি ভগবান কুবেরকে প্রণাম করি।",
+        "as": "মই ধনৰ অধিপতি ভগৱান কুবেৰক প্ৰণাম জনাওঁ।",
+        "ta": "செல்வத்தின் அதிபதியான குபேர பகவானை நான் வணங்குகிறேன்.",
+        "te": "ధనాధిపతి అయిన భగవాన్ కుబేరునికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಸಂಪತ್ತಿನ ಒಡೆಯನಾದ ಭಗವಾನ್ ಕುಬೇರನಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "സമ്പത്തിന്റെ നാഥനായ ഭഗവാൻ കുബേരനെ ഞാൻ നമസ്കരിക്കുന്നു.",
+        "or": "ମୁଁ ଧନର ସ୍ୱାମୀ ଭଗବାନ କୁବେରଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म धनका स्वामी भगवान् कुबेरलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur de la Richesse, le Seigneur Kubera.",
+        "de": "Ich verneige mich vor dem Herrn des Reichtums, Herrn Kubera.",
+        "es": "Me inclino ante el Señor de la Riqueza, el Señor Kubera.",
+        "pt": "Eu me inclino diante do Senhor da Riqueza, o Senhor Kubera.",
+        "id": "Saya bersujud kepada Penguasa Kekayaan, Dewa Kubera.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่ท้าวกุเวร เจ้าแห่งทรัพย์สมบัติ"
       },
       "keywords": {
         "hi": [
@@ -39,6 +129,107 @@
           "kubera",
           "kuberan",
           "dhanapati"
+        ],
+        "sa": [
+          "कुबेरः",
+          "धनम्",
+          "धनपतिः"
+        ],
+        "pa": [
+          "ਕੁਬੇਰ",
+          "ਧਨ",
+          "ਧਨਪਤੀ"
+        ],
+        "gu": [
+          "કુબેર",
+          "ધન",
+          "ધનપતિ"
+        ],
+        "mr": [
+          "कुबेर",
+          "धन",
+          "धनपती"
+        ],
+        "bn": [
+          "কুবের",
+          "ধন",
+          "ধনপতি"
+        ],
+        "as": [
+          "কুবেৰ",
+          "ধন",
+          "ধনপতি"
+        ],
+        "ta": [
+          "குபேரர்",
+          "செல்வம்",
+          "தனபதி"
+        ],
+        "te": [
+          "కుబేరుడు",
+          "ధనం",
+          "ధనపతి"
+        ],
+        "kn": [
+          "ಕುಬೇರ",
+          "ಧನ",
+          "ಧನಪತಿ"
+        ],
+        "ml": [
+          "കുബേരൻ",
+          "ധനം",
+          "ധനപതി"
+        ],
+        "or": [
+          "କୁବେର",
+          "ଧନ",
+          "ଧନପତି"
+        ],
+        "ne": [
+          "कुबेर",
+          "धन",
+          "धनपति"
+        ],
+        "fr": [
+          "kubera",
+          "kuber",
+          "richesse",
+          "dhana",
+          "dhanapati"
+        ],
+        "de": [
+          "kubera",
+          "kuber",
+          "reichtum",
+          "dhana",
+          "dhanapati"
+        ],
+        "es": [
+          "kubera",
+          "kuber",
+          "riqueza",
+          "dhana",
+          "dhanapati"
+        ],
+        "pt": [
+          "kubera",
+          "kuber",
+          "riqueza",
+          "dhana",
+          "dhanapati"
+        ],
+        "id": [
+          "kubera",
+          "kuber",
+          "kekayaan",
+          "dhana",
+          "dhanapati"
+        ],
+        "th": [
+          "ท้าวกุเวร",
+          "กุเบรา",
+          "ทรัพย์สมบัติ",
+          "ธนบดี"
         ]
       },
       "audio": ""

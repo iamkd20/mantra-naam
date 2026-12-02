@@ -4,26 +4,116 @@
   "category": "sita_ram",
   "title": {
     "hi": "ॐ जनकनन्दिन्यै विद्महे रामप्रियायै धीमहि। तन्नः सीता प्रचोदयात्॥",
-    "en": "Sita Gayatri"
+    "en": "Sita Gayatri",
+    "sa": "सीतागायत्री",
+    "pa": "ਸੀਤਾ ਗਾਇਤਰੀ",
+    "gu": "સીતા ગાયત્રી",
+    "mr": "सीता गायत्री",
+    "bn": "সীতা গায়ত্রী",
+    "as": "সীতা গায়ত্ৰী",
+    "ta": "சீதா காயத்ரி",
+    "te": "సీతా గాయత్రి",
+    "kn": "ಸೀತಾ ಗಾಯತ್ರಿ",
+    "ml": "സീതാ ഗായത്രി",
+    "or": "ସୀତା ଗାୟତ୍ରୀ",
+    "ne": "सीता गायत्री",
+    "fr": "Sita Gayatri",
+    "de": "Sita Gayatri",
+    "es": "Sita Gayatri",
+    "pt": "Sita Gayatri",
+    "id": "Sita Gayatri",
+    "th": "สีดา คายตรี"
   },
   "mantras": [
     {
       "id": "sita_ram_gayatri",
       "title": {
         "hi": "ॐ जनकनन्दिन्यै विद्महे रामप्रियायै धीमहि। तन्नः सीता प्रचोदयात्॥",
-        "en": "Sita Gayatri"
+        "en": "Sita Gayatri",
+        "sa": "सीतागायत्री",
+        "pa": "ਸੀਤਾ ਗਾਇਤਰੀ",
+        "gu": "સીતા ગાયત્રી",
+        "mr": "सीता गायत्री",
+        "bn": "সীতা গায়ত্রী",
+        "as": "সীতা গায়ত্ৰী",
+        "ta": "சீதா காயத்ரி",
+        "te": "సీతా గాయత్రి",
+        "kn": "ಸೀತಾ ಗಾಯತ್ರಿ",
+        "ml": "സീതാ ഗായത്രി",
+        "or": "ସୀତା ଗାୟତ୍ରୀ",
+        "ne": "सीता गायत्री",
+        "fr": "Sita Gayatri",
+        "de": "Sita Gayatri",
+        "es": "Sita Gayatri",
+        "pt": "Sita Gayatri",
+        "id": "Sita Gayatri",
+        "th": "สีดา คายตรี"
       },
       "mantra": {
         "hi": "ॐ जनकनन्दिन्यै विद्महे रामप्रियायै धीमहि। तन्नः सीता प्रचोदयात्॥",
-        "en": "Om Janakanandinyai Vidmahe Rama-priyāyai Dhimahi Tannah Sita Prachodayat"
+        "en": "Om Janakanandinyai Vidmahe Rama-priyāyai Dhimahi Tannah Sita Prachodayat",
+        "sa": "ॐ जनकनन्दिन्यै विद्महे रामप्रियायै धीमहि। तन्नः सीता प्रचोदयात्॥",
+        "pa": "ॐ ਜਨਕਨਨ੍ਦਿਨ੍ਯੈ ਵਿਦ੍ਮਹੇ ਰਾਮਪ੍ਰਿਯਾਯੈ ਧੀਮਹਿ। ਤਨ੍ਨਹ ਸੀਤਾ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ જનકનન્દિન્યૈ વિદ્મહે રામપ્રિયાયૈ ધીમહિ। તન્નઃ સીતા પ્રચોદયાત્॥",
+        "mr": "ॐ जनकनन्दिन्यै विद्महे रामप्रियायै धीमहि। तन्नः सीता प्रचोदयात्॥",
+        "bn": "ॐ জনকনন্দিন্যৈ বিদ্মহে রামপ্রিযাযৈ ধীমহি। তন্নঃ সীতা প্রচোদযাত্॥",
+        "as": "ॐ জনকনন্দিন্যৈ ৱিদ্মহে ৰামপ্ৰিযাযৈ ধীমহি। তন্নঃ সীতা প্ৰচোদযাত্॥",
+        "ta": "ஓம் ஜநகநந்திந்யை வித்மஹே ராமப்ரியாயை தீமஹி. தந்நஃ ஸீதா ப்ரசோதயாத்..",
+        "te": "ఓం జనకనన్దిన్యై విద్మహే రామప్రియాయై ధీమహి। తన్నః సీతా ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಜನಕನನ್ದಿನ್ಯೈ ವಿದ್ಮಹೇ ರಾಮಪ್ರಿಯಾಯೈ ಧೀಮಹಿ। ತನ್ನಃ ಸೀತಾ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം ജനകനന്ദിന്യൈ വിദ്മഹേ രാമപ്രിയായൈ ധീമഹി। തന്നഃ സീതാ പ്രചോദയാത്॥",
+        "or": "ଓଁ ଜନକନନ୍ଦିନ୍ଯୈ ବିଦ୍ମହେ ରାମପ୍ରିଯାଯୈ ଧୀମହି। ତନ୍ନଃ ସୀତା ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ जनकनन्दिन्यै विद्महे रामप्रियायै धीमहि। तन्नः सीता प्रचोदयात्॥",
+        "fr": "Om Janakanandinyai Vidmahe Rama-priyāyai Dhimahi Tannah Sita Prachodayat",
+        "de": "Om Janakanandinyai Vidmahe Rama-priyāyai Dhimahi Tannah Sita Prachodayat",
+        "es": "Om Janakanandinyai Vidmahe Rama-priyāyai Dhimahi Tannah Sita Prachodayat",
+        "pt": "Om Janakanandinyai Vidmahe Rama-priyāyai Dhimahi Tannah Sita Prachodayat",
+        "id": "Om Janakanandinyai Vidmahe Rama-priyāyai Dhimahi Tannah Sita Prachodayat",
+        "th": "Om Janakanandinyai Vidmahe Rama-priyāyai Dhimahi Tannah Sita Prachodayat"
       },
       "description": {
         "hi": "सीता जी के स्मरण का प्रचलित गायत्री रूप।",
-        "en": "A commonly used Gayatri-style invocation for Sita."
+        "en": "A commonly used Gayatri-style invocation for Sita.",
+        "sa": "मातुः सीतायाः स्मरणाय प्रचलितः गायत्रीरूपमन्त्रः।",
+        "pa": "ਮਾਤਾ ਸੀਤਾ ਦੇ ਸਿਮਰਨ ਲਈ ਪ੍ਰਚਲਿਤ ਗਾਇਤਰੀ ਰੂਪ ਮੰਤਰ।",
+        "gu": "માતા સીતાના સ્મરણ માટે પ્રચલિત ગાયત્રી સ્વરૂપ મંત્ર.",
+        "mr": "माता सीतेच्या स्मरणासाठी प्रचलित गायत्री रूप मंत्र.",
+        "bn": "মাতা সীতার স্মরণের জন্য প্রচলিত গায়ত্রী-রূপ মন্ত্র।",
+        "as": "মাতা সীতাৰ স্মৰণৰ বাবে প্ৰচলিত গায়ত্ৰী-ৰূপ মন্ত্ৰ।",
+        "ta": "அன்னை சீதையை நினைவுகூரும் வகையில் பொதுவாக உச்சரிக்கப்படும் காயத்ரி வடிவ மந்திரம்.",
+        "te": "సీతాదేవిని స్మరించడానికి సాధారణంగా పఠించే గాయత్రీ శైలి మంత్రం.",
+        "kn": "ಮಾತೆ ಸೀತಾದೇವಿಯನ್ನು ಸ್ಮರಿಸಲು ಪ್ರಚಲಿತವಾಗಿರುವ ಗಾಯತ್ರಿ ಶೈಲಿಯ ಮಂತ್ರ.",
+        "ml": "സീതാദേവിയെ സ്മരിക്കുന്നതിനായി സാധാരണയായി ചൊല്ലുന്ന ഗായത്രി ശൈലിയിലുള്ള മന്ത്രം.",
+        "or": "ମାତା ସୀତାଙ୍କ ସ୍ମରଣ ପାଇଁ ପ୍ରଚଳିତ ଗାୟତ୍ରୀ ରୂପ ମନ୍ତ୍ର।",
+        "ne": "माता सीताको स्मरणका लागि प्रचलित गायत्री रूप मन्त्र।",
+        "fr": "Une invocation de style Gayatri couramment récitée pour honorer Sita.",
+        "de": "Eine gebräuchliche Anrufung im Gayatri-Stil für Sita.",
+        "es": "Una invocación de estilo Gayatri de uso común dedicada a Sita.",
+        "pt": "Uma invocação em estilo Gayatri comumente usada para Sita.",
+        "id": "Seruan doa bergaya Gayatri yang umum dilantunkan untuk Dewi Sita.",
+        "th": "บทสวดอัญเชิญแบบคายตรีที่นิยมสวดเพื่อระลึกถึงพระแม่สีดา"
       },
       "meaning": {
         "hi": "यह मंत्र श्रद्धापूर्वक संबंधित देवता के स्मरण और उपासना के लिए जपा जाता है।",
-        "en": "This mantra is traditionally chanted with devotion in remembrance and worship of the associated deity."
+        "en": "This mantra is traditionally chanted with devotion in remembrance and worship of the associated deity.",
+        "sa": "अयं मन्त्रः श्रद्धया भक्त्या च सम्बद्धदेवतायाः स्मरणार्थम् उपासनाय च जप्यते।",
+        "pa": "ਇਹ ਮੰਤਰ ਸ਼ਰਧਾ ਅਤੇ ਭਗਤੀ ਨਾਲ ਸਬੰਧਤ ਦੇਵਤਾ ਦੇ ਸਿਮਰਨ ਅਤੇ ਉਪਾਸਨਾ ਲਈ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "આ મંત્ર શ્રદ્ધાપૂર્વક સંબંધિત દેવતાના સ્મરણ અને ઉપાસના માટે જપવામાં આવે છે.",
+        "mr": "हा मंत्र श्रद्धापूर्वक संबंधित देवतेच्या स्मरण आणि उपासनेसाठी जपला जातो.",
+        "bn": "এই মন্ত্রটি শ্রদ্ধা ও ভক্তির সাথে সংশ্লিষ্ট দেবতার স্মরণ ও উপাসনার জন্য জপ করা হয়।",
+        "as": "এই মন্ত্ৰটি শ্ৰদ্ধা আৰু ভক্তিৰে সংশ্লিষ্ট দেৱতাৰ স্মৰণ আৰু উপাসনাৰ বাবে জপ কৰা হয়।",
+        "ta": "இந்த மந்திரம் பாரம்பரியமாக தொடர்புடைய தெய்வத்தை நினைவுகூர்ந்து வழிபடுவதற்காக பக்தியுடன் ஜபிக்கப்படுகிறது.",
+        "te": "ఈ మంత్రం సంబంధిత దేవతను భక్తితో స్మరించుకుంటూ ఆరాధించడానికి సంప్రదాయబద్ధంగా జపించబడుతుంది.",
+        "kn": "ಈ ಮಂತ್ರವನ್ನು ಸಂಬಂಧಿತ ದೇವತೆಯ ಸ್ಮರಣೆ ಮತ್ತು ಉಪಾಸನೆಗಾಗಿ ಭಕ್ತಿಯಿಂದ ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ബന്ധപ്പെട്ട ദേവതയെ ഭക്തിയോടെ സ്മരിക്കാനും ആരാധിക്കാനും ഈ മന്ത്രം പരമ്പരാഗതമായി ജപിക്കപ്പെടുന്നു.",
+        "or": "ଏହି ମନ୍ତ୍ର ଶ୍ରଦ୍ଧା ଓ ଭକ୍ତିର ସହିତ ସମ୍ବନ୍ଧିତ ଦେବତାଙ୍କ ସ୍ମରଣ ଏବଂ ଉପାସନା ପାଇଁ ଜପ କରାଯାଏ।",
+        "ne": "यो मन्त्र श्रद्धापूर्वक सम्बन्धित देवताको स्मरण र उपासनाका लागि जपिन्छ।",
+        "fr": "Ce mantra est traditionnellement récité avec dévotion pour se souvenir de la divinité associée et l’adorer.",
+        "de": "Dieses Mantra wird traditionell voller Hingabe zum Gedenken und zur Verehrung der jeweiligen Gottheit rezitiert.",
+        "es": "Este mantra se recita tradicionalmente con devoción para recordar y adorar a la deidad asociada.",
+        "pt": "Este mantra é tradicionalmente recitado com devoção em lembrança e adoração à divindade associada.",
+        "id": "Mantra ini secara tradisional dilantunkan dengan penuh bakti untuk mengenang dan memuja dewa atau dewi yang terkait.",
+        "th": "มนต์นี้สวดภาวนาด้วยความศรัทธาและภักดีเพื่อระลึกถึงและบูชาเทพเจ้าที่เกี่ยวข้อง"
       },
       "keywords": {
         "hi": [
@@ -41,6 +131,119 @@
           "siya",
           "shri ram jai ram",
           "mangala bhavana"
+        ],
+        "sa": [
+          "सीतागायत्री",
+          "सीता",
+          "सीया",
+          "रामः"
+        ],
+        "pa": [
+          "ਸੀਤਾ ਗਾਇਤਰੀ",
+          "ਸੀਤਾ",
+          "ਸੀਆ",
+          "ਰਾਮ"
+        ],
+        "gu": [
+          "સીતા ગાયત્રી",
+          "સીતા",
+          "સિયા",
+          "રામ"
+        ],
+        "mr": [
+          "सीता गायत्री",
+          "सीता",
+          "सिया",
+          "राम"
+        ],
+        "bn": [
+          "সীতা গায়ত্রী",
+          "সীতা",
+          "সিয়া",
+          "রাম"
+        ],
+        "as": [
+          "সীতা গায়ত্ৰী",
+          "সীতা",
+          "চিয়া",
+          "ৰাম"
+        ],
+        "ta": [
+          "சீதா காயத்ரி",
+          "சீதை",
+          "சியா",
+          "ராமர்"
+        ],
+        "te": [
+          "సీతా గాయత్రి",
+          "సీత",
+          "సియా",
+          "రాముడు"
+        ],
+        "kn": [
+          "ಸೀತಾ ಗಾಯತ್ರಿ",
+          "ಸೀತಾ",
+          "ಸಿಯಾ",
+          "ರಾಮ"
+        ],
+        "ml": [
+          "സീതാ ഗായത്രി",
+          "സീത",
+          "സിയാ",
+          "രാമൻ"
+        ],
+        "or": [
+          "ସୀତା ଗାୟତ୍ରୀ",
+          "ସୀତା",
+          "ସିୟା",
+          "ରାମ"
+        ],
+        "ne": [
+          "सीता गायत्री",
+          "सीता",
+          "सिया",
+          "राम"
+        ],
+        "fr": [
+          "sita gayatri",
+          "sita",
+          "siya gayatri",
+          "siya",
+          "rama"
+        ],
+        "de": [
+          "sita gayatri",
+          "sita",
+          "siya gayatri",
+          "siya",
+          "rama"
+        ],
+        "es": [
+          "sita gayatri",
+          "sita",
+          "siya gayatri",
+          "siya",
+          "rama"
+        ],
+        "pt": [
+          "sita gayatri",
+          "sita",
+          "siya gayatri",
+          "siya",
+          "rama"
+        ],
+        "id": [
+          "sita gayatri",
+          "sita",
+          "siya gayatri",
+          "siya",
+          "rama"
+        ],
+        "th": [
+          "สีดา คายตรี",
+          "พระแม่สีดา",
+          "พระราม",
+          "มนต์"
         ]
       },
       "audio": ""

@@ -4,26 +4,116 @@
   "category": "saraswati",
   "title": {
     "hi": "ऐं एकाक्षर बीज मंत्र (वाग्भव बीज)",
-    "en": "Aim Ekakshar Beej Mantra (Vagbhav Beej)"
+    "en": "Aim Ekakshar Beej Mantra (Vagbhav Beej)",
+    "sa": "ऐं एकाक्षरबीजमन्त्रः (वाग्भवबीजम्)",
+    "pa": "ਐਂ ਏਕਾਖਰ ਬੀਜ ਮੰਤਰ (ਵਾਗਭਵ ਬੀਜ)",
+    "gu": "ઐં એકાક્ષર બીજ મંત્ર (વાગ્ભવ બીજ)",
+    "mr": "ऐं एकाक्षर बीज मंत्र (वाग्भव बीज)",
+    "bn": "ঐং একাক্ষর বীজ মন্ত্র (বাগ্‌ভব বীজ)",
+    "as": "ঐং একাক্ষৰ বীজ মন্ত্ৰ (বাগ্ভৱ বীজ)",
+    "ta": "ஐம் ஏகாட்சர பீஜ மந்திரம் (வாக்பவ பீஜம்)",
+    "te": "ఐం ఏకాక్షర బీజ మంత్రం (వాగ్భవ బీజం)",
+    "kn": "ಐಂ ಏಕಾಕ್ಷರ ಬೀಜ ಮಂತ್ರ (ವಾಗ್ಭವ ಬೀಜ)",
+    "ml": "ഐം ഏകാക്ഷര ബീജ മന്ത്രം (വാഗ്ഭവ ബീജം)",
+    "or": "ଐଂ ଏକାକ୍ଷର ବୀଜ ମନ୍ତ୍ର (ବାଗ୍ଭବ ବୀଜ)",
+    "ne": "ऐं एकाक्षर बीज मन्त्र (वाग्भव बीज)",
+    "fr": "Mantra germe d’une syllabe Aim (Vagbhava Bija)",
+    "de": "Einsilbiges Aim-Bija-Mantra (Vagbhava-Bija)",
+    "es": "Mantra semilla monosilábico Aim (Vagbhava Bija)",
+    "pt": "Mantra semente monossilábico Aim (Vagbhava Bija)",
+    "id": "Mantra benih satu suku kata Aim (Vagbhava Bija)",
+    "th": "พืชมนต์พยางค์เดียว ไอม์ (วาคภวะ พีชะ)"
   },
   "mantras": [
     {
       "id": "aim_beej",
       "title": {
         "hi": "ऐं बीज मंत्र",
-        "en": "Aim Beej Mantra"
+        "en": "Aim Beej Mantra",
+        "sa": "ऐं बीजमन्त्रः",
+        "pa": "ਐਂ ਬੀਜ ਮੰਤਰ",
+        "gu": "ઐં બીજ મંત્ર",
+        "mr": "ऐं बीज मंत्र",
+        "bn": "ঐং বীজ মন্ত্র",
+        "as": "ঐং বীজ মন্ত্ৰ",
+        "ta": "ஐம் பீஜ மந்திரம்",
+        "te": "ఐం బీజ మంత్రం",
+        "kn": "ಐಂ ಬೀಜ ಮಂತ್ರ",
+        "ml": "ഐം ബീജ മന്ത്രം",
+        "or": "ଐଂ ବୀଜ ମନ୍ତ୍ର",
+        "ne": "ऐं बीज मन्त्र",
+        "fr": "Mantra germe Aim",
+        "de": "Aim-Bija-Mantra",
+        "es": "Mantra semilla Aim",
+        "pt": "Mantra semente Aim",
+        "id": "Mantra benih Aim",
+        "th": "พืชมนต์ ไอม์"
       },
       "mantra": {
         "hi": "ऐं॥",
-        "en": "Aim."
+        "en": "Aim.",
+        "sa": "ऐं॥",
+        "pa": "ਐਂ॥",
+        "gu": "ઐં॥",
+        "mr": "ऐं॥",
+        "bn": "ঐং॥",
+        "as": "ঐং॥",
+        "ta": "ஐம்..",
+        "te": "ఐం॥",
+        "kn": "ಐಂ॥",
+        "ml": "ഐം॥",
+        "or": "ଐଂ॥",
+        "ne": "ऐं॥",
+        "fr": "Aim.",
+        "de": "Aim.",
+        "es": "Aim.",
+        "pt": "Aim.",
+        "id": "Aim.",
+        "th": "Aim."
       },
       "description": {
         "hi": "माता सरस्वती का दिव्य वाग्भव एकाक्षर बीज मंत्र।",
-        "en": "The sacred single-syllable Vagbhav seed mantra of Goddess Saraswati."
+        "en": "The sacred single-syllable Vagbhav seed mantra of Goddess Saraswati.",
+        "sa": "देव्याः सरस्वत्याः दिव्यः वाग्भव-एकाक्षर-बीजमन्त्रः।",
+        "pa": "ਮਾਤਾ ਸਰਸਵਤੀ ਦਾ ਦੈਵੀ ਵਾਗਭਵ ਏਕਾਖਰ ਬੀਜ ਮੰਤਰ।",
+        "gu": "માતા સરસ્વતીનો દિવ્ય વાગ્ભવ એકાક્ષર બીજ મંત્ર.",
+        "mr": "माता सरस्वतीचा दिव्य वाग्भव एकाक्षर बीज मंत्र.",
+        "bn": "দেবী সরস্বতীর দিব্য বাগ্‌ভব একাক্ষর বীজ মন্ত্র।",
+        "as": "দেৱী সৰস্বতীৰ দিব্য বাগ্ভৱ একাক্ষৰ বীজ মন্ত্ৰ।",
+        "ta": "சரஸ்வதி தேவியின் புனிதமான ஓரெழுத்து வாக்பவ பீஜ மந்திரம்.",
+        "te": "సరస్వతీ దేవి యొక్క పవిత్రమైన ఏకాక్షర వాగ్భవ బీజ మంత్రం.",
+        "kn": "ಸರಸ್ವತಿ ದೇವಿಯ ಪವಿತ್ರ ಏಕಾಕ್ಷರ ವಾಗ್ಭವ ಬೀಜ ಮಂತ್ರ.",
+        "ml": "സരസ്വതീ ദേവിയുടെ പവിത്രമായ ഏകാക്ഷര വാഗ്ഭവ ബീജ മന്ത്രം.",
+        "or": "ମାତା ସରସ୍ୱତୀଙ୍କର ଦିବ୍ୟ ବାଗ୍ଭବ ଏକାକ୍ଷର ବୀଜ ମନ୍ତ୍ର।",
+        "ne": "माता सरस्वतीको दिव्य वाग्भव एकाक्षर बीज मन्त्र।",
+        "fr": "Le mantra germe sacré d’une seule syllabe (Vagbhava Bija) de la Déesse Saraswati.",
+        "de": "Das heilige einsilbige Vagbhava-Samenmantra der Göttin Saraswati.",
+        "es": "El sagrado mantra semilla monosilábico Vagbhava de la Diosa Saraswati.",
+        "pt": "O sagrado mantra semente monossilábico Vagbhava da Deusa Saraswati.",
+        "id": "Mantra benih satu suku kata suci Vagbhava dari Dewi Saraswati.",
+        "th": "พืชมนต์พยางค์เดียวอันศักดิ์สิทธิ์ (วาคภวะ) แห่งพระแม่สุรัสวดี"
       },
       "meaning": {
         "hi": "'ऐं' विद्या, ज्ञान, प्रज्ञा, बुद्धि, संगीत, वाणी और आध्यात्मिक विवेक का परम बीज है।",
-        "en": "'Aim' embodies wisdom, supreme knowledge, eloquence, intellect, memory, and creative artistic expression."
+        "en": "'Aim' embodies wisdom, supreme knowledge, eloquence, intellect, memory, and creative artistic expression.",
+        "sa": "‘ऐं’ इति विद्यायाः ज्ञानस्य प्रज्ञायाः बुद्धेः संगीतस्य वाण्याः आध्यात्मिकविवेकस्य च परमं बीजम् अस्ति।",
+        "pa": "‘ਐਂ’ ਵਿੱਦਿਆ, ਗਿਆਨ, ਪ੍ਰੱਗਿਆ, ਬੁੱਧੀ, ਸੰਗੀਤ, ਬਾਣੀ ਅਤੇ ਅਧਿਆਤਮਿਕ ਵਿਵੇਕ ਦਾ ਪਰਮ ਬੀਜ ਹੈ।",
+        "gu": "‘ઐં’ વિદ્યા, જ્ઞાન, પ્રજ્ઞા, બુદ્ધિ, સંગીત, વાણી અને આધ્યાત્મિક વિવેકનું પરમ બીજ છે.",
+        "mr": "‘ऐं’ हे विद्या, ज्ञान, प्रज्ञा, बुद्धी, संगीत, वाणी आणि आध्यात्मिक विवेकाचे परम बीज आहे.",
+        "bn": "‘ঐং’ বিদ্যা, জ্ঞান, প্রজ্ঞা, বুদ্ধি, সংগীত, বাণী এবং আধ্যাত্মিক বিবেকের পরম বীজ।",
+        "as": "‘ঐং’ বিদ্যা, জ্ঞান, প্ৰজ্ঞা, বুদ্ধি, সংগীত, বাণী আৰু আধ্যাত্মিক বিবেকৰ পৰম বীজ।",
+        "ta": "‘ஐம்’ என்பது ஞானம், பேரறிவு, வாக்குவன்மை, அறிவுத்திறன், நினைவாற்றல் மற்றும் கலைப் படைப்பாற்றலின் உயரிய விதையாகும்.",
+        "te": "‘ఐం’ అనేది విజ్ఞానం, పరమ జ్ఞానం, వాక్చాతుర్యం, బుద్ధి, స్మృతి మరియు సృజనాత్మక కళా వ్యక్తీకరణకు పరమ బీజం.",
+        "kn": "‘ಐಂ’ ಎಂಬುದು ವಿದ್ಯೆ, ಪರಮ ಜ್ಞಾನ, ವಾಕ್ಚಾತುರ್ಯ, ಬುದ್ಧಿ, ಸ್ಮರಣಶಕ್ತಿ ಮತ್ತು ಸೃಜನಾತ್ಮಕ ಕಲಾಭಿವ್ಯಕ್ತಿಯ ಪರಮ ಬೀಜವಾಗಿದೆ.",
+        "ml": "‘ഐം’ എന്നത് വിദ്യ, പരമജ്ഞാനം, വാഗ്വിലാസം, ബുദ്ധി, ഓർമ്മശക്തി, സർഗ്ഗാത്മക കല എന്നിവയുടെ പരമമായ ബീജമാണ്.",
+        "or": "‘ଐଂ’ ବିଦ୍ୟା, ଜ୍ଞାନ, ପ୍ରଜ୍ଞା, ବୁଦ୍ଧି, ସଙ୍ଗୀତ, ବାଣୀ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ବିବେକର ପରମ ବୀଜ ଅଟେ।",
+        "ne": "‘ऐं’ विद्या, ज्ञान, प्रज्ञा, बुद्धि, सङ्गीत, वाणी र आध्यात्मिक विवेकको परम बीज हो।",
+        "fr": "« Aim » incarne la sagesse, la connaissance suprême, l’éloquence, l’intellect, la mémoire et l’expression artistique créatrice.",
+        "de": "„Aim“ verkörpert Weisheit, höchstes Wissen, Beredsamkeit, Intellekt, Gedächtnis und schöpferischen künstlerischen Ausdruck.",
+        "es": "«Aim» encarna la sabiduría, el conocimiento supremo, la elocuencia, el intelecto, la memoria y la expresión artística creativa.",
+        "pt": "“Aim” incorpora a sabedoria, o conhecimento supremo, a eloquência, o intelecto, a memória e a expressão artística criativa.",
+        "id": "‘Aim’ melambangkan kebijaksanaan, pengetahuan tertinggi, kefasihan berbicara, kecerdasan, daya ingat, dan ekspresi seni yang kreatif.",
+        "th": "‘ไอม์’ คือแก่นแท้แห่งปัญญา ความรู้สูงสุด วาทศิลป์ สติปัญญา ความทรงจำ และการสร้างสรรค์ทางศิลปวิทยา"
       },
       "keywords": {
         "hi": [
@@ -42,6 +132,149 @@
           "beej mantra",
           "saraswati",
           "wisdom"
+        ],
+        "sa": [
+          "ऐं",
+          "वाग्भवबीजम्",
+          "एकाक्षरमन्त्रः",
+          "बीजमन्त्रः",
+          "सरस्वती",
+          "विद्या"
+        ],
+        "pa": [
+          "ਐਂ",
+          "ਵਾਗਭਵ ਬੀਜ",
+          "ਏਕਾਖਰ",
+          "ਬੀਜ ਮੰਤਰ",
+          "ਸਰਸਵਤੀ",
+          "ਗਿਆਨ"
+        ],
+        "gu": [
+          "ઐં",
+          "વાગ્ભવ બીજ",
+          "એકાક્ષર",
+          "બીજ મંત્ર",
+          "સરસ્વતી",
+          "વિદ્યા"
+        ],
+        "mr": [
+          "ऐं",
+          "वाग्भव बीज",
+          "एकाक्षर",
+          "बीज मंत्र",
+          "सरस्वती",
+          "विद्या"
+        ],
+        "bn": [
+          "ঐং",
+          "বাগ্‌ভব বীজ",
+          "একাক্ষর",
+          "বীজ মন্ত্র",
+          "সরস্বতী",
+          "বিদ্যা"
+        ],
+        "as": [
+          "ঐং",
+          "বাগ্ভৱ বীজ",
+          "একাক্ষৰ",
+          "বীজ মন্ত্ৰ",
+          "সৰস্বতী",
+          "বিদ্যা"
+        ],
+        "ta": [
+          "ஐம்",
+          "வாக்பவ பீஜம்",
+          "ஏகாட்சரம்",
+          "பீஜ மந்திரம்",
+          "சரஸ்வதி",
+          "ஞானம்"
+        ],
+        "te": [
+          "ఐం",
+          "వాగ్భవ బీజం",
+          "ఏకాక్షర",
+          "బీజ మంత్రం",
+          "సరస్వతి",
+          "విజ్ఞానం"
+        ],
+        "kn": [
+          "ಐಂ",
+          "ವಾಗ್ಭವ ಬೀಜ",
+          "ಏಕಾಕ್ಷರ",
+          "ಬೀಜ ಮಂತ್ರ",
+          "ಸರಸ್ವತಿ",
+          "ವಿದ್ಯೆ"
+        ],
+        "ml": [
+          "ഐം",
+          "വാഗ്ഭവ ബീജം",
+          "ഏകാക്ഷര",
+          "ബീജ മന്ത്രം",
+          "സരസ്വതി",
+          "ജ്ഞാനം"
+        ],
+        "or": [
+          "ଐଂ",
+          "ବାଗ୍ଭବ ବୀଜ",
+          "ଏକାକ୍ଷର",
+          "ବୀଜ ମନ୍ତ୍ର",
+          "ସରସ୍ୱତୀ",
+          "ବିଦ୍ୟା"
+        ],
+        "ne": [
+          "ऐं",
+          "वाग्भव बीज",
+          "एकाक्षर",
+          "बीज मन्त्र",
+          "सरस्वती",
+          "विद्या"
+        ],
+        "fr": [
+          "aim",
+          "vagbhava beej",
+          "ekakshar",
+          "beej mantra",
+          "saraswati",
+          "sagesse"
+        ],
+        "de": [
+          "aim",
+          "vagbhava beej",
+          "ekakshar",
+          "beej mantra",
+          "saraswati",
+          "weisheit"
+        ],
+        "es": [
+          "aim",
+          "vagbhava beej",
+          "ekakshar",
+          "beej mantra",
+          "saraswati",
+          "sabiduría"
+        ],
+        "pt": [
+          "aim",
+          "vagbhava beej",
+          "ekakshar",
+          "beej mantra",
+          "saraswati",
+          "sabedoria"
+        ],
+        "id": [
+          "aim",
+          "vagbhava beej",
+          "ekakshar",
+          "beej mantra",
+          "saraswati",
+          "kebijaksanaan"
+        ],
+        "th": [
+          "ไอม์",
+          "วาคภวะ พีชะ",
+          "พืชมนต์",
+          "พระแม่สุรัสวดี",
+          "ปัญญา"
         ]
       },
       "audio": ""
@@ -50,19 +283,91 @@
       "id": "om_aim_namah",
       "title": {
         "hi": "ॐ ऐं नमः",
-        "en": "Om Aim Namah"
+        "en": "Om Aim Namah",
+        "sa": "ॐ ऐं नमः",
+        "pa": "ਓਮ ਐਂ ਨਮਹ",
+        "gu": "ૐ ઐં નમઃ",
+        "mr": "ॐ ऐं नमः",
+        "bn": "ওঁ ঐং নমঃ",
+        "as": "ওঁ ঐং নমঃ",
+        "ta": "ஓம் ஐம் நமஹ",
+        "te": "ఓం ఐం నమః",
+        "kn": "ಓಂ ಐಂ ನಮಃ",
+        "ml": "ഓം ഐം നമഃ",
+        "or": "ଓଁ ଐଂ ନମଃ",
+        "ne": "ॐ ऐं नमः",
+        "fr": "Om Aim Namah",
+        "de": "Om Aim Namah",
+        "es": "Om Aim Namah",
+        "pt": "Om Aim Namah",
+        "id": "Om Aim Namah",
+        "th": "โอม ไอม์ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ ऐं नमः॥",
-        "en": "Om Aim Namah."
+        "en": "Om Aim Namah.",
+        "sa": "ॐ ऐं नमः॥",
+        "pa": "ॐ ਐਂ ਨਮਹ॥",
+        "gu": "ૐ ઐં નમઃ॥",
+        "mr": "ॐ ऐं नमः॥",
+        "bn": "ॐ ঐং নমঃ॥",
+        "as": "ॐ ঐং নমঃ॥",
+        "ta": "ஓம் ஐம் நமஃ..",
+        "te": "ఓం ఐం నమః॥",
+        "kn": "ಓಂ ಐಂ ನಮಃ॥",
+        "ml": "ഓം ഐം നമഃ॥",
+        "or": "ଓଁ ଐଂ ନମଃ॥",
+        "ne": "ॐ ऐं नमः॥",
+        "fr": "Om Aim Namah.",
+        "de": "Om Aim Namah.",
+        "es": "Om Aim Namah.",
+        "pt": "Om Aim Namah.",
+        "id": "Om Aim Namah.",
+        "th": "Om Aim Namah."
       },
       "description": {
         "hi": "ऐं बीज युक्त ज्ञान और बुद्धि प्रदायक पावन जप मंत्र।",
-        "en": "Sacred chant infused with Aim Beej for intellect, concentration, and learning."
+        "en": "Sacred chant infused with Aim Beej for intellect, concentration, and learning.",
+        "sa": "ऐं-बीज-युक्तः ज्ञान-बुद्धि-प्रदायकः पावनः जपमन्त्रः।",
+        "pa": "ਐਂ ਬੀਜ ਨਾਲ ਜੁੜਿਆ ਗਿਆਨ ਅਤੇ ਬੁੱਧੀ ਪ੍ਰਦਾਨ ਕਰਨ ਵਾਲਾ ਪਵਿੱਤਰ ਜਾਪ ਮੰਤਰ।",
+        "gu": "ઐં બીજ યુક્ત જ્ઞાન અને બુદ્ધિ પ્રદાન કરનાર પાવન જપ મંત્ર.",
+        "mr": "ऐं बीज युक्त ज्ञान आणि बुद्धी देणारा पवित्र जप मंत्र.",
+        "bn": "ঐং বীজযুক্ত জ্ঞান ও বুদ্ধি প্রদানকারী পবিত্র জপ মন্ত্র।",
+        "as": "ঐং বীজযুক্ত জ্ঞান আৰু বুদ্ধি প্ৰদানকাৰী পৱিত্ৰ জপ মন্ত্ৰ।",
+        "ta": "அறிவாற்றல், ஒருமுகப்பாடு மற்றும் கல்விக்காக ஐம் பீஜத்துடன் உச்சரிக்கப்படும் புனித மந்திரம்.",
+        "te": "బుద్ధి, ఏకాగ్రత మరియు విద్యాభ్యాసం కోసం ఐం బీజంతో కూడిన పవిత్ర జప మంత్రం.",
+        "kn": "ಬುದ್ಧಿ, ಏಕಾಗ್ರತೆ ಮತ್ತು ವಿದ್ಯೆಗಾಗಿ ಐಂ ಬೀಜವನ್ನು ಒಳಗೊಂಡ ಪವಿತ್ರ ಜಪ ಮಂತ್ರ.",
+        "ml": "ബുദ്ധിക്കും ഏകാഗ്രതയ്ക്കും പഠനത്തിനുമായി ഐം ബീജത്തോടുകൂടിയ പവിത്ര ജപമന്ത്രം.",
+        "or": "ଐଂ ବୀଜଯୁକ୍ତ ଜ୍ଞାନ ଏବଂ ବୁଦ୍ଧି ପ୍ରଦାନକାରୀ ପବିତ୍ର ଜପ ମନ୍ତ୍ର।",
+        "ne": "ऐं बीज युक्त ज्ञान र बुद्धि प्रदान गर्ने पावन जप मन्त्र।",
+        "fr": "Un chant sacré imprégné du Bija Aim pour développer l’intellect, la concentration et le savoir.",
+        "de": "Ein heiliges Mantra mit dem Aim-Bija für Intellekt, Konzentration und Lernen.",
+        "es": "Un canto sagrado imbuido del Bija Aim para el intelecto, la concentración y el aprendizaje.",
+        "pt": "Um cântico sagrado infundido com o Bija Aim para intelecto, concentração e aprendizado.",
+        "id": "Pelantunan suci yang mengandung Aim Bija untuk kecerdasan, konsentrasi, dan pembelajaran.",
+        "th": "บทสวดอันศักดิ์สิทธิ์ที่ผสานพืชมนต์ ไอม์ เพื่อสติปัญญา สมาธิ และการเรียนรู้"
       },
       "meaning": {
         "hi": "मैं ज्ञान-दायिनी भगवती सरस्वती और उनके ऐं बीज स्वरूप को प्रणाम करता हूँ।",
-        "en": "I bow to Mother Saraswati, the embodiment of divine knowledge, wisdom, and speech."
+        "en": "I bow to Mother Saraswati, the embodiment of divine knowledge, wisdom, and speech.",
+        "sa": "ज्ञानदायिन्यै भगवत्यै सरस्वत्यै तस्याः ऐं-बीजस्वरूपाय च अहं प्रणमामि।",
+        "pa": "ਮੈਂ ਦੈਵੀ ਗਿਆਨ, ਬੁੱਧੀ ਅਤੇ ਬਾਣੀ ਦੀ ਮੂਰਤ ਮਾਤਾ ਸਰਸਵਤੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું દિવ્ય જ્ઞાન, બુદ્ધિ અને વાણીની મૂર્તિ માતા સરસ્વતીને પ્રણામ કરું છું.",
+        "mr": "दिव्य ज्ञान, बुद्धी आणि वाणीचे मूर्त रूप असलेल्या माता सरस्वतीला मी वंदन करतो.",
+        "bn": "আমি দিব্য জ্ঞান, প্রজ্ঞা ও বাণীর অধিষ্ঠাত্রী মাতা সরস্বতীকে প্রণাম করি।",
+        "as": "মই দিব্য জ্ঞান, প্ৰজ্ঞা আৰু বাণীৰ অধিষ্ঠাত্ৰী মাতা সৰস্বতীক প্ৰণাম জনাওঁ।",
+        "ta": "தெய்வீக ஞானம், அறிவு மற்றும் வாக்கின் வடிவமான அன்னை சரஸ்வதியை நான் வணங்குகிறேன்.",
+        "te": "దివ్య జ్ఞానం, వివేకం మరియు వాక్కుకు ప్రతీక అయిన సరస్వతీ మాతకు నేను నమస్కరిస్తున్నాను.",
+        "kn": "ದಿವ್ಯ ಜ್ಞಾನ, ವಿವೇಕ ಮತ್ತು ವಾಣಿಯ ಸ್ವರೂಪಳಾದ ಮಾತೆ ಸರಸ್ವತಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ദിവ്യജ്ഞാനത്തിന്റെയും വിവേകത്തിന്റെയും വാക്കിന്റെയും മൂർത്തിയായ സരസ്വതീ മാതാവിനെ ഞാൻ വന്ദിക്കുന്നു.",
+        "or": "ଦିବ୍ୟ ଜ୍ଞାନ, ପ୍ରଜ୍ଞା ଏବଂ ବାଣୀର ଅଧିଷ୍ଠାତ୍ରୀ ମାତା ସରସ୍ୱତୀଙ୍କୁ ମୁଁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म दिव्य ज्ञान, बुद्धि र वाणीकी प्रतिमूर्ति माता सरस्वतीलाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant Mère Saraswati, incarnation de la connaissance divine, de la sagesse et de la parole.",
+        "de": "Ich verneige mich vor Mutter Saraswati, der Verkörperung göttlichen Wissens, der Weisheit und der Rede.",
+        "es": "Me inclino ante la Madre Saraswati, encarnación del conocimiento divino, la sabiduría y la palabra.",
+        "pt": "Eu me curvo diante da Mãe Saraswati, a personificação do conhecimento divino, da sabedoria e da palavra.",
+        "id": "Saya bersujud kepada Ibu Saraswati, perwujudan pengetahuan ilahi, kebijaksanaan, dan tutur kata.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระแม่สุรัสวดี ผู้ทรงเป็นองค์แห่งความรู้อันศักดิ์สิทธิ์ ปัญญา และวาจา"
       },
       "keywords": {
         "hi": [
@@ -75,6 +380,96 @@
           "om aim namah",
           "aim",
           "saraswati mantra"
+        ],
+        "sa": [
+          "ॐ ऐं नमः",
+          "ऐं",
+          "सरस्वतीमन्त्रः"
+        ],
+        "pa": [
+          "ਓਮ ਐਂ ਨਮਹ",
+          "ਐਂ",
+          "ਸਰਸਵਤੀ ਮੰਤਰ"
+        ],
+        "gu": [
+          "ૐ ઐં નમઃ",
+          "ઐં",
+          "સરસ્વતી મંત્ર"
+        ],
+        "mr": [
+          "ॐ ऐं नमः",
+          "ऐं",
+          "सरस्वती मंत्र"
+        ],
+        "bn": [
+          "ওঁ ঐং নমঃ",
+          "ঐং",
+          "সরস্বতী মন্ত্র"
+        ],
+        "as": [
+          "ওঁ ঐং নমঃ",
+          "ঐং",
+          "সৰস্বতী মন্ত্ৰ"
+        ],
+        "ta": [
+          "ஓம் ஐம் நமஹ",
+          "ஐம்",
+          "சரஸ்வதி மந்திரம்"
+        ],
+        "te": [
+          "ఓం ఐం నమః",
+          "ఐం",
+          "సరస్వతి మంత్రం"
+        ],
+        "kn": [
+          "ಓಂ ಐಂ ನಮಃ",
+          "ಐಂ",
+          "ಸರಸ್ವತಿ ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ഓം ഐം നമഃ",
+          "ഐം",
+          "സരസ്വതി മന്ത്രം"
+        ],
+        "or": [
+          "ଓଁ ଐଂ ନମଃ",
+          "ଐଂ",
+          "ସରସ୍ୱତୀ ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "ॐ ऐं नमः",
+          "ऐं",
+          "सरस्वती मन्त्र"
+        ],
+        "fr": [
+          "om aim namah",
+          "aim",
+          "mantra de saraswati"
+        ],
+        "de": [
+          "om aim namah",
+          "aim",
+          "saraswati mantra"
+        ],
+        "es": [
+          "om aim namah",
+          "aim",
+          "mantra de saraswati"
+        ],
+        "pt": [
+          "om aim namah",
+          "aim",
+          "mantra de saraswati"
+        ],
+        "id": [
+          "om aim namah",
+          "aim",
+          "mantra saraswati"
+        ],
+        "th": [
+          "โอม ไอม์ นะมะห์",
+          "ไอม์",
+          "มนต์พระแม่สุรัสวดี"
         ]
       },
       "audio": ""

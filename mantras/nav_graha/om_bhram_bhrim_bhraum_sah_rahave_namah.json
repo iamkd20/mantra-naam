@@ -4,26 +4,116 @@
   "category": "nav_graha",
   "title": {
     "hi": "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः",
-    "en": "Om Bhram Bhrim Bhraum Sah Rahave Namah"
+    "en": "Om Bhram Bhrim Bhraum Sah Rahave Namah",
+    "sa": "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः",
+    "pa": "ਓਮ ਭ੍ਰਾਂ ਭ੍ਰੀਂ ਭ੍ਰੌਂ ਸਃ ਰਾਹਵੇ ਨਮਃ",
+    "gu": "ૐ ભ્રાં ભ્રીં ભ્રૌં સઃ રાહવે નમઃ",
+    "mr": "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः",
+    "bn": "ওম্ ভ্রাং ভ্রীং ভ্রৌং সঃ রাহবে নমঃ",
+    "as": "ওঁ ভ্ৰাং ভ্ৰীং ভ্ৰৌং সঃ ৰাহৱে নমঃ",
+    "ta": "ஓம் ப்ராம் ப்ரீம் ப்ரௌம் ஸஃ ராகவே நமஃ",
+    "te": "ఓం భ్రాం భ్రీం భ్రౌం సః రాహవే నమః",
+    "kn": "ಓಂ ಭ್ರಾಂ ಭ್ರೀಂ ಭ್ರೌಂ ಸಃ ರಾಹವೇ ನಮಃ",
+    "ml": "ഓം ഭ്രാം ഭ്രീം ഭ്രൗം സഃ രാഹവേ നമഃ",
+    "or": "ଓଁ ଭ୍ରାଂ ଭ୍ରୀଂ ଭ୍ରୌଂ ସଃ ରାହବେ ନମଃ",
+    "ne": "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः",
+    "fr": "Om Bhram Bhrim Bhraum Sah Rahave Namah",
+    "de": "Om Bhram Bhrim Bhraum Sah Rahave Namah",
+    "es": "Om Bhram Bhrim Bhraum Sah Rahave Namah",
+    "pt": "Om Bhram Bhrim Bhraum Sah Rahave Namah",
+    "id": "Om Bhram Bhrim Bhraum Sah Rahave Namah",
+    "th": "โอม ภราม ภรีม ภเราม สะหะ ราหเว นะมะฮา"
   },
   "mantras": [
     {
       "id": "om_bhram_bhrim_bhraum_sah_rahave_namah",
       "title": {
         "hi": "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः",
-        "en": "Om Bhram Bhrim Bhraum Sah Rahave Namah"
+        "en": "Om Bhram Bhrim Bhraum Sah Rahave Namah",
+        "sa": "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः",
+        "pa": "ਓਮ ਭ੍ਰਾਂ ਭ੍ਰੀਂ ਭ੍ਰੌਂ ਸਃ ਰਾਹਵੇ ਨਮਃ",
+        "gu": "ૐ ભ્રાં ભ્રીં ભ્રૌં સઃ રાહવે નમઃ",
+        "mr": "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः",
+        "bn": "ওম্ ভ্রাং ভ্রীং ভ্রৌং সঃ রাহবে নমঃ",
+        "as": "ওঁ ভ্ৰাং ভ্ৰীং ভ্ৰৌং সঃ ৰাহৱে নমঃ",
+        "ta": "ஓம் ப்ராம் ப்ரீம் ப்ரௌம் ஸஃ ராகவே நமஃ",
+        "te": "ఓం భ్రాం భ్రీం భ్రౌం సః రాహవే నమః",
+        "kn": "ಓಂ ಭ್ರಾಂ ಭ್ರೀಂ ಭ್ರೌಂ ಸಃ ರಾಹವೇ ನಮಃ",
+        "ml": "ഓം ഭ്രാം ഭ്രീം ഭ്രൗം സഃ രാഹവേ നമഃ",
+        "or": "ଓଁ ଭ୍ରାଂ ଭ୍ରୀଂ ଭ୍ରୌଂ ସଃ ରାହବେ ନମଃ",
+        "ne": "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः",
+        "fr": "Om Bhram Bhrim Bhraum Sah Rahave Namah",
+        "de": "Om Bhram Bhrim Bhraum Sah Rahave Namah",
+        "es": "Om Bhram Bhrim Bhraum Sah Rahave Namah",
+        "pt": "Om Bhram Bhrim Bhraum Sah Rahave Namah",
+        "id": "Om Bhram Bhrim Bhraum Sah Rahave Namah",
+        "th": "โอม ภราม ภรีม ภเราม สะหะ ราหเว นะมะฮา"
       },
       "mantra": {
         "hi": "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः॥",
-        "en": "Om Bhrāṁ Bhrīṁ Bhrauṁ Saḥ Rāhave Namaḥ"
+        "en": "Om Bhrāṁ Bhrīṁ Bhrauṁ Saḥ Rāhave Namaḥ",
+        "sa": "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः॥",
+        "pa": "ॐ ਭ੍ਰਾਂ ਭ੍ਰੀਂ ਭ੍ਰੌਂ ਸਹ ਰਾਹਵੇ ਨਮਹ॥",
+        "gu": "ૐ ભ્રાં ભ્રીં ભ્રૌં સઃ રાહવે નમઃ॥",
+        "mr": "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः॥",
+        "bn": "ॐ ভ্রাং ভ্রীং ভ্রৌং সঃ রাহবে নমঃ॥",
+        "as": "ॐ ভ্ৰাং ভ্ৰীং ভ্ৰৌং সঃ ৰাহৱে নমঃ॥",
+        "ta": "ஓம் ப்ராம் ப்ரீம் ப்ரௌம் ஸஃ ராஹவே நமஃ..",
+        "te": "ఓం భ్రాం భ్రీం భ్రౌం సః రాహవే నమః॥",
+        "kn": "ಓಂ ಭ್ರಾಂ ಭ್ರೀಂ ಭ್ರೌಂ ಸಃ ರಾಹವೇ ನಮಃ॥",
+        "ml": "ഓം ഭ്രാം ഭ്രീം ഭ്രൌം സഃ രാഹവേ നമഃ॥",
+        "or": "ଓଁ ଭ୍ରାଂ ଭ୍ରୀଂ ଭ୍ରୌଂ ସଃ ରାହବେ ନମଃ॥",
+        "ne": "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः॥",
+        "fr": "Om Bhrāṁ Bhrīṁ Bhrauṁ Saḥ Rāhave Namaḥ",
+        "de": "Om Bhrāṁ Bhrīṁ Bhrauṁ Saḥ Rāhave Namaḥ",
+        "es": "Om Bhrāṁ Bhrīṁ Bhrauṁ Saḥ Rāhave Namaḥ",
+        "pt": "Om Bhrāṁ Bhrīṁ Bhrauṁ Saḥ Rāhave Namaḥ",
+        "id": "Om Bhrāṁ Bhrīṁ Bhrauṁ Saḥ Rāhave Namaḥ",
+        "th": "Om Bhrāṁ Bhrīṁ Bhrauṁ Saḥ Rāhave Namaḥ"
       },
       "description": {
         "hi": "भगवान राहु का प्रसिद्ध बीज मंत्र, जो ग्रह शांति, बाधा निवारण एवं मानसिक स्थिरता के लिए जपा जाता है।",
-        "en": "A renowned bija mantra of Lord Rahu, chanted for planetary harmony, obstacle removal, and mental stability."
+        "en": "A renowned bija mantra of Lord Rahu, chanted for planetary harmony, obstacle removal, and mental stability.",
+        "sa": "भगवतः राहोः प्रसिद्धः बीजमन्त्रः, यः ग्रहशान्तये बाधानिवारणाय मानसिकस्थिरतायै च जप्यते।",
+        "pa": "ਭਗਵਾਨ ਰਾਹੂ ਦਾ ਪ੍ਰਸਿੱਧ ਬੀਜ ਮੰਤਰ, ਜੋ ਗ੍ਰਹਿ ਸ਼ਾਂਤੀ, ਰੁਕਾਵਟਾਂ ਦੂਰ ਕਰਨ ਅਤੇ ਮਾਨਸਿਕ ਸਥਿਰਤਾ ਲਈ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ભગવાન રાહુનો પ્રસિદ્ધ બીજ મંત્ર, જે ગ્રહ શાંતિ, વિઘ્ન નિવારણ અને માનસિક સ્થિરતા માટે જપવામાં આવે છે.",
+        "mr": "भगवान राहूंचा प्रसिद्ध बीज मंत्र, जो ग्रह शांती, अडथळे निवारण आणि मानसिक स्थैर्यासाठी जपला जातो.",
+        "bn": "ভগবান রাহুর প্রসিদ্ধ বীজ মন্ত্র, যা গ্রহ শান্তি, বাধা দূর করা ও মানসিক স্থিরতার জন্য জপ করা হয়।",
+        "as": "ভগৱান ৰাহুৰ প্ৰসিদ্ধ বীজ মন্ত্ৰ, যি গ্ৰহ শান্তি, বাধা নিবাৰণ আৰু মানসিক স্থিৰতাৰ বাবে জপ কৰা হয়।",
+        "ta": "கிரக அமைதி, தடை நீக்கம் மற்றும் மன நிலைத்தன்மைக்காக ஜபிக்கப்படும் ராகு பகவானின் புகழ்பெற்ற பீஜ மந்திரம்.",
+        "te": "గ్రహ శాంతి, ఆటంకాల నివారణ మరియు మానసిక స్థిరత్వం కోసం జపించే రాహు భగవానుడి ప్రసిద్ధ బీజ మంత్రం.",
+        "kn": "ಗ್ರಹ ಶಾಂತಿ, ಅಡೆತಡೆ ನಿವಾರಣೆ ಮತ್ತು ಮಾನಸಿಕ ಸ್ಥಿರತೆಗಾಗಿ ಜಪಿಸುವ ರಾಹು ಭಗವಂತನ ಪ್ರಸಿದ್ಧ ಬೀಜ ಮಂತ್ರ.",
+        "ml": "ഗ്രഹശാന്തിക്കും തടസ്സനിവാരണത്തിനും മാനസിക സ്ഥിരതയ്ക്കുമായി ജപിക്കുന്ന രാഹുഭഗവാന്റെ പ്രശസ്തമായ ബീജമന്ത്രം.",
+        "or": "ଭଗବାନ ରାହୁଙ୍କ ପ୍ରସିଦ୍ଧ ବୀଜ ମନ୍ତ୍ର, ଯାହା ଗ୍ରହ ଶାନ୍ତି, ବାଧା ନିବାରଣ ଓ ମାନସିକ ସ୍ଥିରତା ପାଇଁ ଜପ କରାଯାଏ।",
+        "ne": "भगवान् राहुको प्रसिद्ध बीज मन्त्र, जुन ग्रह शान्ति, बाधा निवारण र मानसिक स्थिरताका लागि जपिन्छ।",
+        "fr": "Un célèbre bija mantra du Seigneur Rahu, récité pour l'harmonie planétaire, la suppression des obstacles et la stabilité mentale.",
+        "de": "Ein bekanntes Bija-Mantra von Gott Rahu, das für planetare Harmonie, die Beseitigung von Hindernissen und geistige Stabilität rezitiert wird.",
+        "es": "Un reconocido bija mantra del Señor Rahu, recitado para la armonía planetaria, la eliminación de obstáculos y la estabilidad mental.",
+        "pt": "Um renomado bija mantra do Senhor Rahu, entoado para harmonia planetária, remoção de obstáculos e estabilidade mental.",
+        "id": "Bija mantra terkenal dari Dewa Rahu, yang dilantunkan untuk keharmonisan planet, penghapusan rintangan, dan ketenangan batin.",
+        "th": "พีชมนต์อันเลื่องชื่อของพระราหู นิยมสวดเพื่อความสมดุลแห่งดวงดาว ขจัดอุปสรรค และความมั่นคงทางจิตใจ"
       },
       "meaning": {
         "hi": "मैं भगवान राहु को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Rahu."
+        "en": "I bow to Lord Rahu.",
+        "sa": "भगवन्तं राहुं अहं प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਰਾਹੂ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન રાહુને પ્રણામ કરું છું.",
+        "mr": "मी भगवान राहूंना प्रणाम करतो.",
+        "bn": "আমি ভগবান রাহুকে প্রণাম করি।",
+        "as": "মই ভগৱান ৰাহুক প্ৰণাম কৰোঁ।",
+        "ta": "ராகு பகவானை வணங்குகிறேன்.",
+        "te": "రాహు భగవానుడికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ಭಗವಾನ್ ರಾಹುವಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ഭഗവാൻ രാഹുവിനെ പ്രണമിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ରାହୁଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् राहुलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Rahu.",
+        "de": "Ich verneige mich vor Gott Rahu.",
+        "es": "Me inclino ante el Señor Rahu.",
+        "pt": "Eu me inclino diante do Senhor Rahu.",
+        "id": "Aku bersujud kepada Dewa Rahu.",
+        "th": "ข้าพเจ้าขอน้อมสักการะพระราหู"
       },
       "keywords": {
         "hi": [
@@ -37,6 +127,114 @@
           "beej mantra",
           "nav",
           "graha"
+        ],
+        "sa": [
+          "राहुः",
+          "राहु ग्रहः",
+          "बीजमन्त्रः",
+          "नवग्रह"
+        ],
+        "pa": [
+          "ਰਾਹੂ",
+          "ਰਾਹੂ ਗ੍ਰਹਿ",
+          "ਬੀਜ ਮੰਤਰ",
+          "ਨਵਗ੍ਰਹਿ"
+        ],
+        "gu": [
+          "રાહુ",
+          "રાહુ ગ્રહ",
+          "બીજ મંત્ર",
+          "નવગ્રહ"
+        ],
+        "mr": [
+          "राहू",
+          "राहू ग्रह",
+          "बीज मंत्र",
+          "नवग्रह"
+        ],
+        "bn": [
+          "রাহু",
+          "রাহু গ্রহ",
+          "বীজ মন্ত্র",
+          "নবগ্রহ"
+        ],
+        "as": [
+          "ৰাহু",
+          "ৰাহু গ্ৰহ",
+          "বীজ মন্ত্ৰ",
+          "নৱগ্ৰহ"
+        ],
+        "ta": [
+          "ராகு",
+          "ராகு கிரகம்",
+          "பீஜ மந்திரம்",
+          "நவக்கிரகம்"
+        ],
+        "te": [
+          "రాహువు",
+          "రాహు గ్రహం",
+          "బీజ మంత్రం",
+          "నవగ్రహాలు"
+        ],
+        "kn": [
+          "ರಾಹು",
+          "ರಾಹು ಗ್ರಹ",
+          "ಬೀಜ ಮಂತ್ರ",
+          "ನವಗ್ರಹ"
+        ],
+        "ml": [
+          "രാഹു",
+          "രാഹു ഗ്രഹം",
+          "ബീജ മന്ത്രം",
+          "നവഗ്രഹം"
+        ],
+        "or": [
+          "ରାହୁ",
+          "ରାହୁ ଗ୍ରହ",
+          "ବୀଜ ମନ୍ତ୍ର",
+          "ନବଗ୍ରହ"
+        ],
+        "ne": [
+          "राहु",
+          "राहु ग्रह",
+          "बीज मन्त्र",
+          "नवग्रह"
+        ],
+        "fr": [
+          "rahu",
+          "rahu graha",
+          "bija mantra",
+          "navagraha"
+        ],
+        "de": [
+          "rahu",
+          "rahu graha",
+          "bija mantra",
+          "navagraha"
+        ],
+        "es": [
+          "rahu",
+          "rahu graha",
+          "bija mantra",
+          "navagraha"
+        ],
+        "pt": [
+          "rahu",
+          "rahu graha",
+          "bija mantra",
+          "navagraha"
+        ],
+        "id": [
+          "rahu",
+          "rahu graha",
+          "bija mantra",
+          "nawagraha"
+        ],
+        "th": [
+          "พระราหู",
+          "ดาวราหู",
+          "พีชมนต์",
+          "นวเคราะห์"
         ]
       },
       "audio": ""

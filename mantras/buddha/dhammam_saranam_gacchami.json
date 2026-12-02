@@ -3,29 +3,129 @@
   "id": "dhammam_saranam_gacchami",
   "category": "buddha",
   "title": {
+    "en": "Dhammam Saranam Gachchhami",
     "hi": "धम्मं शरणं गच्छामि",
-    "en": "Dhammam Saranam Gachchhami"
+    "sa": "धम्मं शरणं गच्छामि",
+    "pa": "ਧੰਮੰ ਸ਼ਰਣੰ ਗੱਛਾਮਿ",
+    "gu": "ધમ્મં શરણં ગચ્છામિ",
+    "mr": "धम्मं शरणं गच्छामि",
+    "bn": "ধম্মং শরণং গচ্ছামি",
+    "as": "ধম্মং শৰণং গচ্ছামি",
+    "ta": "தம்மம் சரணம் கச்சாமி",
+    "te": "ధమ్మం శరణం గచ్ఛామి",
+    "kn": "ಧಮ್ಮಂ ಶರಣಂ ಗಚ್ಛಾಮಿ",
+    "ml": "ധമ്മം ശരണം ഗച്ഛാമി",
+    "or": "ଧମ୍ମଂ ଶରଣଂ ଗଚ୍ଛାମି",
+    "ne": "धम्मं शरणं गच्छामि",
+    "fr": "Dhammam Saranam Gachchhami",
+    "de": "Dhammam Saranam Gachchhami",
+    "es": "Dhammam Saranam Gachchhami",
+    "pt": "Dhammam Saranam Gachchhami",
+    "id": "Dhammam Saranam Gachchhami",
+    "th": "ธัมมัง สะระณัง คัจฉามิ"
   },
   "mantras": [
     {
       "id": "dhammam_saranam_gacchami",
       "title": {
+        "en": "Dhammam Saranam Gachchhami",
         "hi": "धम्मं शरणं गच्छामि",
-        "en": "Dhammam Saranam Gachchhami"
+        "sa": "धम्मं शरणं गच्छामि",
+        "pa": "ਧੰਮੰ ਸ਼ਰਣੰ ਗੱਛਾਮਿ",
+        "gu": "ધમ્મં શરણં ગચ્છામિ",
+        "mr": "धम्मं शरणं गच्छामि",
+        "bn": "ধম্মং শরণং গচ্ছামি",
+        "as": "ধম্মং শৰণং গচ্ছামি",
+        "ta": "தம்மம் சரணம் கச்சாமி",
+        "te": "ధమ్మం శరణం గచ్ఛామి",
+        "kn": "ಧಮ್ಮಂ ಶರಣಂ ಗಚ್ಛಾಮಿ",
+        "ml": "ധമ്മം ശരണം ഗച്ഛാമി",
+        "or": "ଧମ୍ମଂ ଶରଣଂ ଗଚ୍ଛାମି",
+        "ne": "धम्मं शरणं गच्छामि",
+        "fr": "Dhammam Saranam Gachchhami",
+        "de": "Dhammam Saranam Gachchhami",
+        "es": "Dhammam Saranam Gachchhami",
+        "pt": "Dhammam Saranam Gachchhami",
+        "id": "Dhammam Saranam Gachchhami",
+        "th": "ธัมมัง สะระณัง คัจฉามิ"
       },
       "mantra": {
         "hi": "धम्मं शरणं गच्छामि॥",
-        "en": "Dhammam Saranam Gachchhami."
+        "en": "Dhammam Saranam Gachchhami.",
+        "sa": "धम्मं शरणं गच्छामि॥",
+        "pa": "ਧਮ੍ਮਂ ਸ਼ਰਣਂ ਗਚ੍ਛਾਮਿ॥",
+        "gu": "ધમ્મં શરણં ગચ્છામિ॥",
+        "mr": "धम्मं शरणं गच्छामि॥",
+        "bn": "ধম্মং শরণং গচ্ছামি॥",
+        "as": "ধম্মং শৰণং গচ্ছামি॥",
+        "ta": "தம்மம் ஶரணம் கச்சாமி..",
+        "te": "ధమ్మం శరణం గచ్ఛామి॥",
+        "kn": "ಧಮ್ಮಂ ಶರಣಂ ಗಚ್ಛಾಮಿ॥",
+        "ml": "ധമ്മം ശരണം ഗച്ഛാമി॥",
+        "or": "ଧମ୍ମଂ ଶରଣଂ ଗଚ୍ଛାମି॥",
+        "ne": "धम्मं शरणं गच्छामि॥",
+        "fr": "Dhammam Saranam Gachchhami.",
+        "de": "Dhammam Saranam Gachchhami.",
+        "es": "Dhammam Saranam Gachchhami.",
+        "pt": "Dhammam Saranam Gachchhami.",
+        "id": "Dhammam Saranam Gachchhami.",
+        "th": "Dhammam Saranam Gachchhami."
       },
       "description": {
+        "en": "The second of the Three Refuges, expressing the commitment to take refuge in the Dhamma, the teachings and path of the Buddha.",
         "hi": "त्रिशरण का द्वितीय सूत्र, जिसमें भगवान बुद्ध की शिक्षाओं और मुक्ति के मार्ग अर्थात धम्म की शरण ग्रहण करने की भावना व्यक्त की जाती है।",
-        "en": "The second of the Three Refuges, expressing the commitment to take refuge in the Dhamma, the teachings and path of the Buddha."
+        "sa": "त्रिशरणस्य द्वितीयं सूत्रम्, यस्मिन् भगवतः बुद्धस्य उपदेशानां मुक्तिमार्गस्य अर्थात् धम्मस्य शरणं ग्रहणस्य भावना प्रकाश्यते।",
+        "pa": "ਤ੍ਰਿਸ਼ਰਣ ਦਾ ਦੂਜਾ ਸੂਤਰ, ਜਿਸ ਵਿੱਚ ਭਗਵਾਨ ਬੁੱਧ ਦੀਆਂ ਸਿੱਖਿਆਵਾਂ ਅਤੇ ਮੁਕਤੀ ਦੇ ਮਾਰਗ ਅਰਥਾਤ ਧੰਮ ਦੀ ਸ਼ਰਣ ਲੈਣ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।",
+        "gu": "ત્રિશરણનું દ્વિતીય સૂત્ર, જેમાં ભગવાન બુદ્ધના ઉપદેશો અને મુક્તિના માર્ગ અર્થાત્ ધમ્મનું શરણ ગ્રહણ કરવાની ભાવના વ્યક્ત થાય છે.",
+        "mr": "त्रिशरणाचे दुसरे सूत्र, ज्यामध्ये भगवान बुद्धांच्या शिकवणी आणि मुक्तीचा मार्ग म्हणजेच धम्माचा शरण स्वीकारण्याची भावना व्यक्त केली जाते.",
+        "bn": "ত্রিশরণের দ্বিতীয় সূত্র, যেখানে ভগবান বুদ্ধের শিক্ষা ও মুক্তির পথ অর্থাৎ ধম্মের শরণ গ্রহণের ভাবনা প্রকাশ করা হয়।",
+        "as": "ত্ৰিশৰণৰ দ্বিতীয় সূত্ৰ, য’ত ভগৱান বুদ্ধৰ শিক্ষা আৰু মুক্তিৰ পথ অৰ্থাৎ ধম্মৰ শৰণ লোৱাৰ ভাৱনা প্ৰকাশ কৰা হয়।",
+        "ta": "மும்மணிகளில் சரணடைவதன் இரண்டாவது வாசகம்; புத்தரின் போதனைகளும் முக்தி வழியுமான தம்மத்தில் சரணடையும் உறுதியை வெளிப்படுத்துகிறது.",
+        "te": "త్రిశరణంలోని రెండవ సూత్రం, ఇందులో బుద్ధ భగవానుని బోధనలు మరియు విముక్తి మార్గమైన ధమ్మాన్ని శరణు వేడే భావం వ్యక్తమవుతుంది.",
+        "kn": "ತ್ರಿಶರಣದ ಎರಡನೆಯ ಸೂತ್ರ, ಇದರಲ್ಲಿ ಬುದ್ಧನ ಬೋಧನೆಗಳು ಮತ್ತು ಮುಕ್ತಿಯ ಮಾರ್ಗವಾದ ಧಮ್ಮದ ಶರಣು ಪಡೆಯುವ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ത്രിശരണത്തിലെ രണ്ടാമത്തെ സൂത്രം; ബുദ്ധന്റെ ഉപദേശങ്ങളും മോക്ഷമാർഗ്ഗവുമായ ധമ്മത്തിൽ ശരണം പ്രാപിക്കാനുള്ള ഭാവം ഇതിൽ പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ତ୍ରିଶରଣର ଦ୍ୱିତୀୟ ସୂତ୍ର, ଯେଉଁଥିରେ ଭଗବାନ ବୁଦ୍ଧଙ୍କ ଶିକ୍ଷା ଏବଂ ମୁକ୍ତିର ମାର୍ଗ ଅର୍ଥାତ୍ ଧମ୍ମର ଶରଣ ଗ୍ରହଣ କରିବାର ଭାବନା ପ୍ରକାଶ କରାଯାଏ।",
+        "ne": "त्रिशरणको द्वितीय सूत्र, जसमा भगवान् बुद्धका शिक्षाहरू र मुक्तिको मार्ग अर्थात् धम्मको शरण ग्रहण गर्ने भावना व्यक्त गरिन्छ।",
+        "fr": "Le deuxième des Trois Refuges, exprimant l’engagement de prendre refuge dans le Dhamma, les enseignements et la voie du Bouddha.",
+        "de": "Die zweite der Drei Zufluchten, die die Hingabe ausdrückt, Zuflucht zum Dhamma, den Lehren und dem Weg des Buddha, zu nehmen.",
+        "es": "El segundo de los Tres Refugios, que expresa el compromiso de refugiarse en el Dhamma, las enseñanzas y el camino del Buda.",
+        "pt": "O segundo dos Três Refúgios, expressando o compromisso de buscar refúgio no Dhamma, os ensinamentos e o caminho do Buda.",
+        "id": "Yang kedua dari Tiga Perlindungan, yang mengungkapkan tekad untuk berlindung kepada Dhamma, ajaran dan jalan Buddha.",
+        "th": "บทที่สองแห่งไตรสรณคมน์ แสดงถึงความตั้งมั่นในการขอถึงพระธรรม คำสั่งสอนและมรรคาแห่งการหลุดพ้นของพระพุทธเจ้า เป็นที่พึ่ง"
       },
       "meaning": {
+        "en": "I take refuge in the Dhamma.",
         "hi": "मैं धम्म की शरण में जाता हूँ।",
-        "en": "I take refuge in the Dhamma."
+        "sa": "अहं धम्मस्य शरणं गच्छामि।",
+        "pa": "ਮੈਂ ਧੰਮ ਦੀ ਸ਼ਰਣ ਵਿੱਚ ਜਾਂਦਾ ਹਾਂ।",
+        "gu": "હું ધમ્મના શરણમાં જાઉં છું.",
+        "mr": "मी धम्माच्या शरण जातो.",
+        "bn": "আমি ধম্মের শরণ গ্রহণ করি।",
+        "as": "মই ধম্মৰ শৰণ লওঁ।",
+        "ta": "நான் தம்மத்தைச் சரணடைகிறேன்.",
+        "te": "నేను ధమ్మాన్ని శరణు వేడుతున్నాను.",
+        "kn": "ನಾನು ಧಮ್ಮದ ಶರಣು ಹೋಗುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ധമ്മത്തെ ശരണം പ്രാപിക്കുന്നു.",
+        "or": "ମୁଁ ଧମ୍ମର ଶରଣରେ ଯାଉଛି।",
+        "ne": "म धम्मको शरणमा जान्छु।",
+        "fr": "Je prends refuge dans le Dhamma.",
+        "de": "Ich nehme Zuflucht zum Dhamma.",
+        "es": "Tomo refugio en el Dhamma.",
+        "pt": "Eu busco refúgio no Dhamma.",
+        "id": "Aku berlindung kepada Dhamma.",
+        "th": "ข้าพเจ้าขอถึงซึ่งพระธรรมเป็นที่พึ่ง"
       },
       "keywords": {
+        "en": [
+          "dhammam saranam gachchhami",
+          "refuge in dhamma",
+          "buddha dhamma",
+          "buddha teachings",
+          "dhamma mantra",
+          "three refuges",
+          "buddhist mantra",
+          "buddhism"
+        ],
         "hi": [
           "धम्मं शरणं गच्छामि",
           "धम्म की शरण",
@@ -36,15 +136,131 @@
           "बौद्ध मंत्र",
           "बौद्ध धर्म"
         ],
-        "en": [
+        "sa": [
+          "धम्मं शरणं गच्छामि",
+          "धम्मशरणम्",
+          "बुद्धोपदेशाः",
+          "त्रिशरणम्",
+          "बौद्धमन्त्रः"
+        ],
+        "pa": [
+          "ਧੰਮੰ ਸ਼ਰਣੰ ਗੱਛਾਮਿ",
+          "ਧੰਮ ਦੀ ਸ਼ਰਣ",
+          "ਬੁੱਧ ਦੀਆਂ ਸਿੱਖਿਆਵਾਂ",
+          "ਤ੍ਰਿਸ਼ਰਣ",
+          "ਬੁੱਧ ਧਰਮ"
+        ],
+        "gu": [
+          "ધમ્મં શરણં ગચ્છામિ",
+          "ધમ્મનું શરણ",
+          "બુદ્ધના ઉપદેશ",
+          "ત્રિશરણ",
+          "બૌદ્ધ ધર્મ"
+        ],
+        "mr": [
+          "धम्मं शरणं गच्छामि",
+          "धम्म शरण",
+          "बुद्धांची शिकवण",
+          "त्रिशरण",
+          "बौद्ध धर्म"
+        ],
+        "bn": [
+          "ধম্মং শরণং গচ্ছামি",
+          "ধম্মের শরণ",
+          "বুদ্ধের শিক্ষা",
+          "ত্রিশরণ",
+          "বৌদ্ধ ধর্ম"
+        ],
+        "as": [
+          "ধম্মং শৰণং গচ্ছামি",
+          "ধম্মৰ শৰণ",
+          "বুদ্ধৰ শিক্ষা",
+          "ত্ৰিশৰণ",
+          "বৌদ্ধ ধৰ্ম"
+        ],
+        "ta": [
+          "தம்மம் சரணம் கச்சாமி",
+          "தம்ம சரணம்",
+          "புத்தர் போதனைகள்",
+          "மும்மணிகள்",
+          "பௌத்தம்"
+        ],
+        "te": [
+          "ధమ్మం శరణం గచ్ఛామి",
+          "ధమ్మ శరణు",
+          "బుద్ధుని బోధనలు",
+          "త్రిశరణం",
+          "బౌద్ధ మతం"
+        ],
+        "kn": [
+          "ಧಮ್ಮಂ ಶರಣಂ ಗಚ್ಛಾಮಿ",
+          "ಧಮ್ಮದ ಶರಣು",
+          "ಬುದ್ಧನ ಬೋಧನೆಗಳು",
+          "ತ್ರಿಶರಣ",
+          "ಬೌದ್ಧ ಧರ್ಮ"
+        ],
+        "ml": [
+          "ധമ്മം ശരണം ഗച്ഛാമി",
+          "ധമ്മ ശരണം",
+          "ബുദ്ധോപദേശങ്ങൾ",
+          "ത്രിശരണം",
+          "ബുദ്ധമതം"
+        ],
+        "or": [
+          "ଧମ୍ମଂ ଶରଣଂ ଗଚ୍ଛାମି",
+          "ଧମ୍ମର ଶରଣ",
+          "ବୁଦ୍ଧଙ୍କ ଶିକ୍ଷା",
+          "ତ୍ରିଶରଣ",
+          "ବୌଦ୍ଧ ଧର୍ମ"
+        ],
+        "ne": [
+          "धम्मं शरणं गच्छामि",
+          "धम्मको शरण",
+          "बुद्धको शिक्षा",
+          "त्रिशरण",
+          "बौद्ध धर्म"
+        ],
+        "fr": [
           "dhammam saranam gachchhami",
-          "refuge in dhamma",
-          "buddha dhamma",
-          "buddha teachings",
-          "dhamma mantra",
-          "three refuges",
-          "buddhist mantra",
-          "buddhism"
+          "refuge dans le dhamma",
+          "enseignements du bouddha",
+          "trois refuges",
+          "bouddhisme"
+        ],
+        "de": [
+          "dhammam saranam gachchhami",
+          "zuflucht zum dhamma",
+          "lehren des buddha",
+          "drei zufluchten",
+          "buddhismus"
+        ],
+        "es": [
+          "dhammam saranam gachchhami",
+          "refugio en el dhamma",
+          "enseñanzas de buda",
+          "tres refugios",
+          "budismo"
+        ],
+        "pt": [
+          "dhammam saranam gachchhami",
+          "refúgio no dhamma",
+          "ensinamentos de buda",
+          "três refúgios",
+          "budismo"
+        ],
+        "id": [
+          "dhammam saranam gachchhami",
+          "berlindung pada dhamma",
+          "ajaran buddha",
+          "tiga perlindungan",
+          "buddhisme"
+        ],
+        "th": [
+          "ธัมมัง สะระณัง คัจฉามิ",
+          "ไตรสรณคมน์",
+          "พระธรรม",
+          "คำสอนพระพุทธเจ้า",
+          "พระพุทธศาสนา"
         ]
       },
       "audio": ""

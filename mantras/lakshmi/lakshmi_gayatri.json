@@ -4,26 +4,116 @@
   "category": "lakshmi",
   "title": {
     "hi": "लक्ष्मी गायत्री मंत्र",
-    "en": "Lakshmi Gayatri Mantra"
+    "en": "Lakshmi Gayatri Mantra",
+    "sa": "लक्ष्मीगायत्रीमन्त्रः",
+    "pa": "ਲਕਸ਼ਮੀ ਗਾਇਤ੍ਰੀ ਮੰਤਰ",
+    "gu": "લક્ષ્મી ગાયત્રી મંત્ર",
+    "mr": "लक्ष्मी गायत्री मंत्र",
+    "bn": "লক্ষ্মী গায়ত্রী মন্ত্র",
+    "as": "লক্ষ্মী গায়ত্ৰী মন্ত্ৰ",
+    "ta": "லட்சுமி காயத்ரி மந்திரம்",
+    "te": "లక్ష్మీ గాయత్రీ మంత్రం",
+    "kn": "ಲಕ್ಷ್ಮೀ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+    "ml": "ലക്ഷ്മി ഗായത്രി മന്ത്രം",
+    "or": "ଲକ୍ଷ୍ମୀ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+    "ne": "लक्ष्मी गायत्री मन्त्र",
+    "fr": "Mantra Gayatri de Lakshmi",
+    "de": "Lakshmi-Gayatri-Mantra",
+    "es": "Mantra Gayatri de Lakshmi",
+    "pt": "Mantra Gayatri de Lakshmi",
+    "id": "Mantra Gayatri Lakshmi",
+    "th": "มนต์คายตรีพระแม่ลักษมี"
   },
   "mantras": [
     {
       "id": "lakshmi_gayatri",
       "title": {
         "hi": "लक्ष्मी गायत्री मंत्र",
-        "en": "Lakshmi Gayatri Mantra"
+        "en": "Lakshmi Gayatri Mantra",
+        "sa": "लक्ष्मीगायत्रीमन्त्रः",
+        "pa": "ਲਕਸ਼ਮੀ ਗਾਇਤ੍ਰੀ ਮੰਤਰ",
+        "gu": "લક્ષ્મી ગાયત્રી મંત્ર",
+        "mr": "लक्ष्मी गायत्री मंत्र",
+        "bn": "লক্ষ্মী গায়ত্রী মন্ত্র",
+        "as": "লক্ষ্মী গায়ত্ৰী মন্ত্ৰ",
+        "ta": "லட்சுமி காயத்ரி மந்திரம்",
+        "te": "లక్ష్మీ గాయత్రీ మంత్రం",
+        "kn": "ಲಕ್ಷ್ಮೀ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+        "ml": "ലക്ഷ്മി ഗായത്രി മന്ത്രം",
+        "or": "ଲକ୍ଷ୍ମୀ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+        "ne": "लक्ष्मी गायत्री मन्त्र",
+        "fr": "Mantra Gayatri de Lakshmi",
+        "de": "Lakshmi-Gayatri-Mantra",
+        "es": "Mantra Gayatri de Lakshmi",
+        "pt": "Mantra Gayatri de Lakshmi",
+        "id": "Mantra Gayatri Lakshmi",
+        "th": "มนต์คายตรีพระแม่ลักษมี"
       },
       "mantra": {
         "hi": "ॐ महालक्ष्म्यै च विद्महे विष्णुपत्न्यै च धीमहि। तन्नो लक्ष्मीः प्रचोदयात्॥",
-        "en": "Om Mahalakshmyai Cha Vidmahe Vishnu Patnyai Cha Dhimahi Tanno Lakshmi Prachodayat"
+        "en": "Om Mahalakshmyai Cha Vidmahe Vishnu Patnyai Cha Dhimahi Tanno Lakshmi Prachodayat",
+        "sa": "ॐ महालक्ष्म्यै च विद्महे विष्णुपत्न्यै च धीमहि। तन्नो लक्ष्मीः प्रचोदयात्॥",
+        "pa": "ॐ ਮਹਾਲਕ੍ਸ਼੍ਮ੍ਯੈ ਚ ਵਿਦ੍ਮਹੇ ਵਿਸ਼੍ਣੁਪਤ੍ਨ੍ਯੈ ਚ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਲਕ੍ਸ਼੍ਮੀਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ મહાલક્ષ્મ્યૈ ચ વિદ્મહે વિષ્ણુપત્ન્યૈ ચ ધીમહિ। તન્નો લક્ષ્મીઃ પ્રચોદયાત્॥",
+        "mr": "ॐ महालक्ष्म्यै च विद्महे विष्णुपत्न्यै च धीमहि। तन्नो लक्ष्मीः प्रचोदयात्॥",
+        "bn": "ॐ মহালক্ষ্ম্যৈ চ বিদ্মহে বিষ্ণুপত্ন্যৈ চ ধীমহি। তন্নো লক্ষ্মীঃ প্রচোদযাত্॥",
+        "as": "ॐ মহালক্ষ্ম্যৈ চ ৱিদ্মহে ৱিষ্ণুপত্ন্যৈ চ ধীমহি। তন্নো লক্ষ্মীঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் மஹாலக்ஷ்ம்யை ச வித்மஹே விஷ்ணுபத்ந்யை ச தீமஹி. தந்நோ லக்ஷ்மீஃ ப்ரசோதயாத்..",
+        "te": "ఓం మహాలక్ష్మ్యై చ విద్మహే విష్ణుపత్న్యై చ ధీమహి। తన్నో లక్ష్మీః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಮಹಾಲಕ್ಷ್ಮ್ಯೈ ಚ ವಿದ್ಮಹೇ ವಿಷ್ಣುಪತ್ನ್ಯೈ ಚ ಧೀಮಹಿ। ತನ್ನೋ ಲಕ್ಷ್ಮೀಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം മഹാലക്ഷ്മ്യൈ ച വിദ്മഹേ വിഷ്ണുപത്ന്യൈ ച ധീമഹി। തന്നോ ലക്ഷ്മീഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ ମହାଲକ୍ଷ୍ମ୍ଯୈ ଚ ବିଦ୍ମହେ ବିଷ୍ଣୁପତ୍ନ୍ଯୈ ଚ ଧୀମହି। ତନ୍ନୋ ଲକ୍ଷ୍ମୀଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ महालक्ष्म्यै च विद्महे विष्णुपत्न्यै च धीमहि। तन्नो लक्ष्मीः प्रचोदयात्॥",
+        "fr": "Om Mahalakshmyai Cha Vidmahe Vishnu Patnyai Cha Dhimahi Tanno Lakshmi Prachodayat",
+        "de": "Om Mahalakshmyai Cha Vidmahe Vishnu Patnyai Cha Dhimahi Tanno Lakshmi Prachodayat",
+        "es": "Om Mahalakshmyai Cha Vidmahe Vishnu Patnyai Cha Dhimahi Tanno Lakshmi Prachodayat",
+        "pt": "Om Mahalakshmyai Cha Vidmahe Vishnu Patnyai Cha Dhimahi Tanno Lakshmi Prachodayat",
+        "id": "Om Mahalakshmyai Cha Vidmahe Vishnu Patnyai Cha Dhimahi Tanno Lakshmi Prachodayat",
+        "th": "Om Mahalakshmyai Cha Vidmahe Vishnu Patnyai Cha Dhimahi Tanno Lakshmi Prachodayat"
       },
       "description": {
         "hi": "माँ लक्ष्मी का गायत्री मंत्र।",
-        "en": "Gayatri mantra of Maa Lakshmi."
+        "en": "Gayatri mantra of Maa Lakshmi.",
+        "sa": "मातुः लक्ष्म्याः गायत्रीमन्त्रः।",
+        "pa": "ਮਾਂ ਲਕਸ਼ਮੀ ਦਾ ਗਾਇਤ੍ਰੀ ਮੰਤਰ।",
+        "gu": "માઁ લક્ષ્મીનો ગાયત્રી મંત્ર.",
+        "mr": "माँ लक्ष्मीचा गायत्री मंत्र.",
+        "bn": "মা লক্ষ্মীর গায়ত্রী মন্ত্র।",
+        "as": "মা লক্ষ্মীৰ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "அன்னை லட்சுமியின் காயத்ரி மந்திரம்.",
+        "te": "లక్ష్మీ మాత యొక్క గాయత్రీ మంత్రం.",
+        "kn": "ತಾಯಿ ಲಕ್ಷ್ಮಿಯ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "ലക്ഷ്മീദേവിയുടെ ഗായത്രി മന്ത്രം.",
+        "or": "ମାଆ ଲକ୍ଷ୍ମୀଙ୍କ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "माता लक्ष्मीको गायत्री मन्त्र।",
+        "fr": "Mantra Gayatri de Maa Lakshmi.",
+        "de": "Gayatri-Mantra von Maa Lakshmi.",
+        "es": "El mantra Gayatri de Maa Lakshmi.",
+        "pt": "O mantra Gayatri de Maa Lakshmi.",
+        "id": "Mantra Gayatri dari Maa Lakshmi.",
+        "th": "มนต์คายตรีแห่งพระแม่ลักษมี"
       },
       "meaning": {
         "hi": "हम महालक्ष्मी को जानते हैं, विष्णु पत्नी का ध्यान करते हैं, वह लक्ष्मी हमें प्रेरित करें।",
-        "en": "We know Mahalakshmi, meditate on Vishnu's wife, may Lakshmi inspire us."
+        "en": "We know Mahalakshmi, meditate on Vishnu's wife, may Lakshmi inspire us.",
+        "sa": "वयं महालक्ष्मीं विद्महे, विष्णुपत्नीं धीमहि, तन्नो लक्ष्मीः प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਮਹਾਲਕਸ਼ਮੀ ਨੂੰ ਜਾਣਦੇ ਹਾਂ, ਵਿਸ਼ਨੂੰ ਪਤਨੀ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ, ਉਹ ਲਕਸ਼ਮੀ ਸਾਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "અમે મહાલક્ષ્મીને જાણીએ છીએ, વિષ્ણુપત્નીનું ધ્યાન ધરીએ છીએ, તે લક્ષ્મી અમને પ્રેરિત કરે.",
+        "mr": "आम्ही महालक्ष्मीला जाणतो, विष्णुपत्नीचे ध्यान करतो, ती लक्ष्मी आम्हाला प्रेरित करो.",
+        "bn": "আমরা মহালক্ষ্মীকে জানি, বিষ্ণুপত্নীর ধ্যান করি, সেই লক্ষ্মী আমাদের প্রেরণা দিন।",
+        "as": "আমি মহালক্ষ্মীক জানো, বিষ্ণুপত্নীৰ ধ্যান কৰোঁ, সেই লক্ষ্মীয়ে আমাক অনুপ্ৰাণিত কৰক।",
+        "ta": "நாம் மகாலட்சுமியை அறிகிறோம், விஷ்ணு பத்தினியைத் தியானிக்கிறோம், அந்த லட்சுமி நம்மைத் தூண்டுவாராக.",
+        "te": "మేము మహాలక్ష్మిని ఎరుగుదుము, విష్ణుపత్నిని ధ్యానిస్తున్నాము, ఆ లక్ష్మి మమ్ములను ప్రేరేపించుగాక.",
+        "kn": "ನಾವು ಮಹಾಲಕ್ಷ್ಮಿಯನ್ನು ತಿಳಿದಿದ್ದೇವೆ, ವಿಷ್ಣುಪತ್ನಿಯನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ, ಆ ಲಕ್ಷ್ಮಿಯು ನಮ್ಮನ್ನು ಪ್ರೇರೇಪಿಸಲಿ.",
+        "ml": "നാം മഹാലക്ഷ്മിയെ അറിയുന്നു, വിഷ്ണുപത്നിയെ ധ്യാനിക്കുന്നു, ആ ലക്ഷ്മി നമ്മെ പ്രചോദിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ମହାଲକ୍ଷ୍ମୀଙ୍କୁ ଜାଣୁ, ବିଷ୍ଣୁପତ୍ନୀଙ୍କୁ ଧ୍ଯାନ କରୁ, ସେହି ଲକ୍ଷ୍ମୀ ଆମକୁ ପ୍ରେରିତ କରନ୍ତୁ।",
+        "ne": "हामी महालक्ष्मीलाई जान्दछौँ, विष्णुपत्नीको ध्यान गर्दछौँ, ती लक्ष्मीले हामीलाई प्रेरित गरून्।",
+        "fr": "Nous connaissons Mahalakshmi, méditons sur l'épouse de Vishnu, puisse Lakshmi nous inspirer.",
+        "de": "Wir kennen Mahalakshmi, meditieren über Vishnus Gemahlin, möge Lakshmi uns inspirieren.",
+        "es": "Conocemos a Mahalakshmi, meditamos en la esposa de Vishnu, que Lakshmi nos inspire.",
+        "pt": "Conhecemos Mahalakshmi, meditamos na esposa de Vishnu, que Lakshmi nos inspire.",
+        "id": "Kami mengenal Mahalakshmi, bermeditasi pada permaisuri Wisnu, semoga Lakshmi menginspirasi kami.",
+        "th": "เราทั้งหลายรู้จักพระแม่มหาลักษมี ทำสมาธิรำลึกถึงพระชายาแห่งพระวิษณุ ขอพระแม่ลักษมีทรงดลบันดาลใจแก่เรา"
       },
       "keywords": {
         "hi": [
@@ -33,6 +123,78 @@
         "en": [
           "gayatri",
           "lakshmi"
+        ],
+        "sa": [
+          "गायत्री",
+          "लक्ष्मीः"
+        ],
+        "pa": [
+          "ਗਾਇਤ੍ਰੀ",
+          "ਲਕਸ਼ਮੀ"
+        ],
+        "gu": [
+          "ગાયત્રી",
+          "લક્ષ્મી"
+        ],
+        "mr": [
+          "गायत्री",
+          "लक्ष्मी"
+        ],
+        "bn": [
+          "গায়ত্রী",
+          "লক্ষ্মী"
+        ],
+        "as": [
+          "গায়ত্ৰী",
+          "লক্ষ্মী"
+        ],
+        "ta": [
+          "காயத்ரி",
+          "லட்சுமி"
+        ],
+        "te": [
+          "గాయత్రి",
+          "లక్ష్మి"
+        ],
+        "kn": [
+          "ಗಾಯತ್ರಿ",
+          "ಲಕ್ಷ್ಮಿ"
+        ],
+        "ml": [
+          "ഗായത്രി",
+          "ലക്ഷ്മി"
+        ],
+        "or": [
+          "ଗାୟତ୍ରୀ",
+          "ଲକ୍ଷ୍ମୀ"
+        ],
+        "ne": [
+          "गायत्री",
+          "लक्ष्मी"
+        ],
+        "fr": [
+          "gayatri",
+          "lakshmi"
+        ],
+        "de": [
+          "gayatri",
+          "lakshmi"
+        ],
+        "es": [
+          "gayatri",
+          "lakshmi"
+        ],
+        "pt": [
+          "gayatri",
+          "lakshmi"
+        ],
+        "id": [
+          "gayatri",
+          "lakshmi"
+        ],
+        "th": [
+          "คายตรี",
+          "พระแม่ลักษมี"
         ]
       },
       "audio": ""

@@ -4,26 +4,116 @@
   "category": "vitthal",
   "title": {
     "hi": "पांडुरंग गायत्री",
-    "en": "Panduranga Gayatri"
+    "en": "Panduranga Gayatri",
+    "sa": "पाण्डुरङ्गगायत्री",
+    "pa": "ਪਾਂਡੁਰੰਗ ਗਾਇਤਰੀ",
+    "gu": "પાંડુરંગ ગાયત્રી",
+    "mr": "पांडुरंग गायत्री",
+    "bn": "পাণ্ডুরঙ্গ গায়ত্রী",
+    "as": "পাণ্ডুৰংগ গায়ত্ৰী",
+    "ta": "பாண்டுரங்க காயத்ரி",
+    "te": "పాండురంగ గాయత్రి",
+    "kn": "ಪಾಂಡುರಂಗ ಗಾಯತ್ರಿ",
+    "ml": "പാണ്ഡുരംഗ ഗായത്രി",
+    "or": "ପାଣ୍ଡୁରଙ୍ଗ ଗାୟତ୍ରୀ",
+    "ne": "पाण्डुरङ्ग गायत्री",
+    "fr": "Panduranga Gayatri",
+    "de": "Panduranga Gayatri",
+    "es": "Panduranga Gayatri",
+    "pt": "Panduranga Gayatri",
+    "id": "Panduranga Gayatri",
+    "th": "ปัณฑุรังคะ คายัตรี"
   },
   "mantras": [
     {
       "id": "panduranga_gayatri",
       "title": {
         "hi": "पांडुरंग गायत्री",
-        "en": "Panduranga Gayatri"
+        "en": "Panduranga Gayatri",
+        "sa": "पाण्डुरङ्गगायत्री",
+        "pa": "ਪਾਂਡੁਰੰਗ ਗਾਇਤਰੀ",
+        "gu": "પાંડુરંગ ગાયત્રી",
+        "mr": "पांडुरंग गायत्री",
+        "bn": "পাণ্ডুরঙ্গ গায়ত্রী",
+        "as": "পাণ্ডুৰংগ গায়ত্ৰী",
+        "ta": "பாண்டுரங்க காயத்ரி",
+        "te": "పాండురంగ గాయత్రి",
+        "kn": "ಪಾಂಡುರಂಗ ಗಾಯತ್ರಿ",
+        "ml": "പാണ്ഡുരംഗ ഗായത്രി",
+        "or": "ପାଣ୍ଡୁରଙ୍ଗ ଗାୟତ୍ରୀ",
+        "ne": "पाण्डुरङ्ग गायत्री",
+        "fr": "Panduranga Gayatri",
+        "de": "Panduranga Gayatri",
+        "es": "Panduranga Gayatri",
+        "pt": "Panduranga Gayatri",
+        "id": "Panduranga Gayatri",
+        "th": "ปัณฑุรังคะ คายัตรี"
       },
       "mantra": {
         "hi": "ॐ पाण्डुरंगाय विद्महे भक्तप्रियाय धीमहि। तन्नो विठ्ठलः प्रचोदयात्॥",
-        "en": "Om Pāṇḍuraṅgāya Vidmahe Bhaktapriyāya Dhīmahi Tanno Viṭṭhalaḥ Pracodayāt"
+        "en": "Om Pāṇḍuraṅgāya Vidmahe Bhaktapriyāya Dhīmahi Tanno Viṭṭhalaḥ Pracodayāt",
+        "sa": "ॐ पाण्डुरंगाय विद्महे भक्तप्रियाय धीमहि। तन्नो विठ्ठलः प्रचोदयात्॥",
+        "pa": "ॐ ਪਾਣ੍ਡੁਰਂਗਾਯ ਵਿਦ੍ਮਹੇ ਭਕ੍ਤਪ੍ਰਿਯਾਯ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਵਿਠ੍ਠਲਹ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ પાણ્ડુરંગાય વિદ્મહે ભક્તપ્રિયાય ધીમહિ। તન્નો વિઠ્ઠલઃ પ્રચોદયાત્॥",
+        "mr": "ॐ पाण्डुरंगाय विद्महे भक्तप्रियाय धीमहि। तन्नो विठ्ठलः प्रचोदयात्॥",
+        "bn": "ॐ পাণ্ডুরংগায বিদ্মহে ভক্তপ্রিযায ধীমহি। তন্নো বিঠ্ঠলঃ প্রচোদযাত্॥",
+        "as": "ॐ পাণ্ডুৰংগায ৱিদ্মহে ভক্তপ্ৰিযায ধীমহি। তন্নো ৱিঠ্ঠলঃ প্ৰচোদযাত্॥",
+        "ta": "ஓம் பாண்டுரம்காய வித்மஹே பக்தப்ரியாய தீமஹி. தந்நோ விட்டலஃ ப்ரசோதயாத்..",
+        "te": "ఓం పాణ్డురంగాయ విద్మహే భక్తప్రియాయ ధీమహి। తన్నో విఠ్ఠలః ప్రచోదయాత్॥",
+        "kn": "ಓಂ ಪಾಣ್ಡುರಂಗಾಯ ವಿದ್ಮಹೇ ಭಕ್ತಪ್ರಿಯಾಯ ಧೀಮಹಿ। ತನ್ನೋ ವಿಠ್ಠಲಃ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം പാണ്ഡുരംഗായ വിദ്മഹേ ഭക്തപ്രിയായ ധീമഹി। തന്നോ വിഠ്ഠലഃ പ്രചോദയാത്॥",
+        "or": "ଓଁ ପାଣ୍ଡୁରଂଗାଯ ବିଦ୍ମହେ ଭକ୍ତପ୍ରିଯାଯ ଧୀମହି। ତନ୍ନୋ ବିଠ୍ଠଲଃ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ पाण्डुरंगाय विद्महे भक्तप्रियाय धीमहि। तन्नो विठ्ठलः प्रचोदयात्॥",
+        "fr": "Om Pāṇḍuraṅgāya Vidmahe Bhaktapriyāya Dhīmahi Tanno Viṭṭhalaḥ Pracodayāt",
+        "de": "Om Pāṇḍuraṅgāya Vidmahe Bhaktapriyāya Dhīmahi Tanno Viṭṭhalaḥ Pracodayāt",
+        "es": "Om Pāṇḍuraṅgāya Vidmahe Bhaktapriyāya Dhīmahi Tanno Viṭṭhalaḥ Pracodayāt",
+        "pt": "Om Pāṇḍuraṅgāya Vidmahe Bhaktapriyāya Dhīmahi Tanno Viṭṭhalaḥ Pracodayāt",
+        "id": "Om Pāṇḍuraṅgāya Vidmahe Bhaktapriyāya Dhīmahi Tanno Viṭṭhalaḥ Pracodayāt",
+        "th": "Om Pāṇḍuraṅgāya Vidmahe Bhaktapriyāya Dhīmahi Tanno Viṭṭhalaḥ Pracodayāt"
       },
       "description": {
         "hi": "भगवान पांडुरंग की कृपा, भक्ति एवं सद्बुद्धि के लिए प्रसिद्ध गायत्री मंत्र।",
-        "en": "A Gayatri mantra invoking Lord Panduranga for devotion, wisdom, and divine grace."
+        "en": "A Gayatri mantra invoking Lord Panduranga for devotion, wisdom, and divine grace.",
+        "sa": "भगवतः पाण्डुरङ्गस्य कृपयाै भक्तये सद्बुद्धये च प्रसिद्धः गायत्रीमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਪਾਂਡੁਰੰਗ ਦੀ ਕਿਰਪਾ, ਭਗਤੀ ਅਤੇ ਸਦਬੁੱਧੀ ਲਈ ਪ੍ਰਸਿੱਧ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "ભગવાન પાંડુરંગની કૃપા, ભક્તિ અને સદ્બુદ્ધિ માટે પ્રસિદ્ધ ગાયત્રી મંત્ર.",
+        "mr": "भगवान पांडुरंगाची कृपा, भक्ती आणि सद्बुद्धी यासाठी प्रसिद्ध गायत्री मंत्र.",
+        "bn": "ভগবান পাণ্ডুরঙ্গের কৃপা, ভক্তি ও সদ্‌বুদ্ধির জন্য প্রসিদ্ধ গায়ত্রী মন্ত্র।",
+        "as": "ভগৱান পাণ্ডুৰংগৰ কৃপা, ভক্তি আৰু সদ্‌বুদ্ধিৰ বাবে প্ৰসিদ্ধ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "பகவான் பாண்டுரங்கனின் அருள், பக்தி மற்றும் நற்புத்திக்காக ஓதப்படும் புகழ்பெற்ற காயத்ரி மந்திரம்.",
+        "te": "భగవాన్ పాండురంగుని కృప, భక్తి మరియు సద్బుద్ధి కోసం పఠించే ప్రసిద్ధ గాయత్రీ మంత్రం.",
+        "kn": "ಭಗವಾನ್ ಪಾಂಡುರಂಗನ ಕೃಪೆ, ಭಕ್ತಿ ಮತ್ತು ಸದ್ಬುದ್ಧಿಗಾಗಿ ಪಠಿಸುವ ಪ್ರಸಿದ್ಧ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "ഭഗവാൻ പാണ്ഡുരംഗന്റെ കൃപയ്ക്കും ഭക്തിക്കും സദ്ബുദ്ധിക്കുമായി ജപിക്കുന്ന പ്രശസ്തമായ ഗായത്രി മന്ത്രം.",
+        "or": "ଭଗବାନ ପାଣ୍ଡୁରଙ୍ଗଙ୍କ କୃପା, ଭକ୍ତି ଏବଂ ସଦ୍‌ବୁଦ୍ଧି ପାଇଁ ପ୍ରସିଦ୍ଧ ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "भगवान् पाण्डुरङ्गको कृपा, भक्ति र सद्बुद्धिका लागि प्रसिद्ध गायत्री मन्त्र।",
+        "fr": "Un mantra Gayatri invoquant le Seigneur Panduranga pour la dévotion, la sagesse et la grâce divine.",
+        "de": "Ein Gayatri-Mantra, das Gott Panduranga um Hingabe, Weisheit und göttliche Gnade anruft.",
+        "es": "Un mantra Gayatri que invoca al Señor Panduranga para obtener devoción, sabiduría y gracia divina.",
+        "pt": "Um mantra Gayatri que invoca o Senhor Panduranga por devoção, sabedoria e graça divina.",
+        "id": "Mantra Gayatri yang memohon bhakti, kebijaksanaan, dan anugerah suci dari Dewa Panduranga.",
+        "th": "มนตราคายัตรีเพื่อวิงวอนขอความศรัทธา ปัญญา และพระกรุณาธิคุณจากพระปัณฑุรังคะ"
       },
       "meaning": {
         "hi": "हम भक्तप्रिय भगवान पांडुरंग का ध्यान करते हैं। वे हमारी बुद्धि को प्रेरित करें।",
-        "en": "We meditate upon Lord Panduranga, who is dearly loved by His devotees. May He enlighten our intellect."
+        "en": "We meditate upon Lord Panduranga, who is dearly loved by His devotees. May He enlighten our intellect.",
+        "sa": "वयं भक्तप्रियं भगवन्तं पाण्डुरङ्गं धीमहि। सः अस्माकं बुद्धिं प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਭਗਤ-ਪਿਆਰੇ ਭਗਵਾਨ ਪਾਂਡੁਰੰਗ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ। ਉਹ ਸਾਡੀ ਬੁੱਧੀ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "અમે ભક્તપ્રિય ભગવાન પાંડુરંગનું ધ્યાન ધરીએ છીએ. તેઓ અમારી બુદ્ધિને પ્રેરિત કરે.",
+        "mr": "आम्ही भक्तप्रिय भगवान पांडुरंगाचे ध्यान करतो. ते आमच्या बुद्धीला प्रेरित करोत.",
+        "bn": "আমরা ভক্তপ্রিয় ভগবান পাণ্ডুরঙ্গের ধ্যান করি। তিনি আমাদের বুদ্ধিকে অনুপ্রাণিত করুন।",
+        "as": "আমি ভক্তপ্ৰিয় ভগৱান পাণ্ডুৰংগৰ ধ্যান কৰোঁ। তেওঁ আমাৰ বুদ্ধিক অনুপ্ৰাণিত কৰক।",
+        "ta": "பக்தர்களுக்குப் பிரியமான பகவான் பாண்டுரங்கனை தியானிக்கிறோம். அவர் நம் அறிவை ஒளிரச் செய்யட்டும்.",
+        "te": "భక్తప్రియుడైన భగవాన్ పాండురంగుని మేము ధ్యానించుచున్నాము. ఆయన మా బుద్ధిని ప్రకాశింపజేయుగాక.",
+        "kn": "ಭಕ್ತಪ್ರಿಯನಾದ ಭಗವಾನ್ ಪಾಂಡುರಂಗನನ್ನು ನಾವು ಧ್ಯಾನಿಸುತ್ತೇವೆ. ಅವರು ನಮ್ಮ ಬುದ್ಧಿಯನ್ನು ಪ್ರೇರೇಪಿಸಲಿ.",
+        "ml": "ഭക്തപ്രിയനായ ഭഗവാൻ പാണ്ഡുരംഗനെ ഞങ്ങൾ ധ്യാനിക്കുന്നു. അവിടുന്ന് ഞങ്ങളുടെ ബുദ്ധിയെ പ്രചോദിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ଭକ୍ତପ୍ରିୟ ଭଗବାନ ପାଣ୍ଡୁରଙ୍ଗଙ୍କୁ ଧ୍ୟାନ କରୁ। ସେ ଆମ ବୁଦ୍ଧିକୁ ପ୍ରେରଣା ଦିଅନ୍ତୁ।",
+        "ne": "हामी भक्तप्रिय भगवान् पाण्डुरङ्गको ध्यान गर्दछौं। उहाँले हाम्रो बुद्धिलाई प्रेरित गरून्।",
+        "fr": "Nous méditons sur le Seigneur Panduranga, tendrement aimé de ses dévots. Puisse-t-Il éclairer notre intellect.",
+        "de": "Wir meditieren über Gott Panduranga, der von seinen Anhängern innig geliebt wird. Möge Er unseren Verstand erleuchten.",
+        "es": "Meditamos en el Señor Panduranga, amado por sus devotos. Que Él ilumine nuestro intelecto.",
+        "pt": "Meditamos no Senhor Panduranga, amado por seus devotos. Que Ele ilumine nosso intelecto.",
+        "id": "Kami bermeditasi kepada Dewa Panduranga yang dicintai para penyembah-Nya. Semoga Beliau menerangi akal budi kami.",
+        "th": "ข้าพเจ้าทั้งหลายขอเจริญสมาธิระลึกถึงพระปัณฑุรังคะผู้เป็นที่รักยิ่งของเหล่าผู้ศรัทธา ขอพระองค์ทรงประทานปัญญาอันสว่างไสว"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,96 @@
           "panduranga gayatri",
           "vitthal",
           "vitoba"
+        ],
+        "sa": [
+          "पाण्डुरङ्गगायत्री",
+          "विठ्ठलः",
+          "विठोबा"
+        ],
+        "pa": [
+          "ਪਾਂਡੁਰੰਗ ਗਾਇਤਰੀ",
+          "ਵਿਠਲ",
+          "ਵਿਠੋਬਾ"
+        ],
+        "gu": [
+          "પાંડુરંગ ગાયત્રી",
+          "વિઠ્ઠલ",
+          "વિઠોબા"
+        ],
+        "mr": [
+          "पांडुरंग गायत्री",
+          "विठ्ठल",
+          "विठोबा"
+        ],
+        "bn": [
+          "পাণ্ডুরঙ্গ গায়ত্রী",
+          "বিঠ্ঠল",
+          "বিঠোবা"
+        ],
+        "as": [
+          "পাণ্ডুৰংগ গায়ত্ৰী",
+          "বিঠ্ঠল",
+          "বিঠোবা"
+        ],
+        "ta": [
+          "பாண்டுரங்க காயத்ரி",
+          "விட்டலன்",
+          "விட்டோபா"
+        ],
+        "te": [
+          "పాండురంగ గాయత్రి",
+          "విఠ్ఠల",
+          "విఠోబా"
+        ],
+        "kn": [
+          "ಪಾಂಡುರಂಗ ಗಾಯತ್ರಿ",
+          "ವಿಠ್ಠಲ",
+          "ವಿಠೋಬಾ"
+        ],
+        "ml": [
+          "പാണ്ഡുരംഗ ഗായത്രി",
+          "വിഠ്ഠലൻ",
+          "വിഠോബ"
+        ],
+        "or": [
+          "ପାଣ୍ଡୁରଙ୍ଗ ଗାୟତ୍ରୀ",
+          "ବିଠ୍ଠଲ",
+          "ବିଠୋବା"
+        ],
+        "ne": [
+          "पाण्डुरङ्ग गायत्री",
+          "विठ्ठल",
+          "विठोबा"
+        ],
+        "fr": [
+          "panduranga gayatri",
+          "vitthal",
+          "vitoba"
+        ],
+        "de": [
+          "panduranga gayatri",
+          "vitthal",
+          "vitoba"
+        ],
+        "es": [
+          "panduranga gayatri",
+          "vitthal",
+          "vitoba"
+        ],
+        "pt": [
+          "panduranga gayatri",
+          "vitthal",
+          "vitoba"
+        ],
+        "id": [
+          "panduranga gayatri",
+          "vitthal",
+          "vitoba"
+        ],
+        "th": [
+          "ปัณฑุรังคะ คายัตรี",
+          "พระวิฏฐละ",
+          "วิโฐบา"
         ]
       },
       "audio": ""

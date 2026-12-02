@@ -3,42 +3,119 @@
   "id": "om_shri_gurudev_dattaya_namah",
   "category": "dattatreya",
   "title": {
+    "en": "Om Shri Gurudev Dattaya Namah",
     "hi": "ॐ श्री गुरुदेव दत्ताय नमः",
-    "en": "Om Shri Gurudev Dattaya Namah"
+    "sa": "ॐ श्रीगुरुदेवदत्ताय नमः",
+    "pa": "ਓਮ ਸ਼੍ਰੀ ਗੁਰੂਦੇਵ ਦੱਤਾਯ ਨਮਹ",
+    "gu": "ઓમ શ્રી ગુરુદેવ દત્તાય નમઃ",
+    "mr": "ॐ श्री गुरुदेव दत्ताय नमः",
+    "bn": "ওঁ শ্রী গুরুদেব দত্তায় নমঃ",
+    "as": "ওঁ শ্ৰী গুৰুদেৱ দত্তায় নমঃ",
+    "ta": "ஓம் ஸ்ரீ குருதேவ தத்தாய நமஹ",
+    "te": "ఓం శ్రీ గురుదేవ దత్తాయ నమః",
+    "kn": "ಓಂ ಶ್ರೀ ಗುರುದೇವ ದತ್ತಾಯ ನಮಃ",
+    "ml": "ഓം ശ്രീ ഗുരുദേവ ദത്തായ നമഃ",
+    "or": "ଓଁ ଶ୍ରୀ ଗୁରୁଦେବ ଦତ୍ତାୟ ନମଃ",
+    "ne": "ॐ श्री गुरुदेव दत्ताय नमः",
+    "fr": "Om Shri Gurudev Dattaya Namah",
+    "de": "Om Shri Gurudev Dattaya Namah",
+    "es": "Om Shri Gurudev Dattaya Namah",
+    "pt": "Om Shri Gurudev Dattaya Namah",
+    "id": "Om Shri Gurudev Dattaya Namah",
+    "th": "โอม ศรี คุรุเทว ทัตตายะ นะมะห์"
   },
   "mantras": [
     {
       "id": "om_shri_gurudev_dattaya_namah",
       "title": {
+        "en": "Om Shri Gurudev Dattaya Namah",
         "hi": "ॐ श्री गुरुदेव दत्ताय नमः",
-        "en": "Om Shri Gurudev Dattaya Namah"
+        "sa": "ॐ श्रीगुरुदेवदत्ताय नमः",
+        "pa": "ਓਮ ਸ਼੍ਰੀ ਗੁਰੂਦੇਵ ਦੱਤਾਯ ਨਮਹ",
+        "gu": "ઓમ શ્રી ગુરુદેવ દત્તાય નમઃ",
+        "mr": "ॐ श्री गुरुदेव दत्ताय नमः",
+        "bn": "ওঁ শ্রী গুরুদেব দত্তায় নমঃ",
+        "as": "ওঁ শ্ৰী গুৰুদেৱ দত্তায় নমঃ",
+        "ta": "ஓம் ஸ்ரீ குருதேவ தத்தாய நமஹ",
+        "te": "ఓం శ్రీ గురుదేవ దత్తాయ నమః",
+        "kn": "ಓಂ ಶ್ರೀ ಗುರುದೇವ ದತ್ತಾಯ ನಮಃ",
+        "ml": "ഓം ശ്രീ ഗുരുദേവ ദത്തായ നമഃ",
+        "or": "ଓଁ ଶ୍ରୀ ଗୁରୁଦେବ ଦତ୍ତାୟ ନମଃ",
+        "ne": "ॐ श्री गुरुदेव दत्ताय नमः",
+        "fr": "Om Shri Gurudev Dattaya Namah",
+        "de": "Om Shri Gurudev Dattaya Namah",
+        "es": "Om Shri Gurudev Dattaya Namah",
+        "pt": "Om Shri Gurudev Dattaya Namah",
+        "id": "Om Shri Gurudev Dattaya Namah",
+        "th": "โอม ศรี คุรุเทว ทัตตายะ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ श्री गुरुदेव दत्ताय नमः ॥",
-        "en": "Om Shri Gurudev Dattaya Namah."
+        "en": "Om Shri Gurudev Dattaya Namah.",
+        "sa": "ॐ श्री गुरुदेव दत्ताय नमः ॥",
+        "pa": "ॐ ਸ਼੍ਰੀ ਗੁਰੁਦੇਵ ਦਤ੍ਤਾਯ ਨਮਹ ॥",
+        "gu": "ૐ શ્રી ગુરુદેવ દત્તાય નમઃ ॥",
+        "mr": "ॐ श्री गुरुदेव दत्ताय नमः ॥",
+        "bn": "ॐ শ্রী গুরুদেব দত্তায নমঃ ॥",
+        "as": "ॐ শ্ৰী গুৰুদেৱ দত্তায নমঃ ॥",
+        "ta": "ஓம் ஶ்ரீ குருதேவ தத்தாய நமஃ ..",
+        "te": "ఓం శ్రీ గురుదేవ దత్తాయ నమః ॥",
+        "kn": "ಓಂ ಶ್ರೀ ಗುರುದೇವ ದತ್ತಾಯ ನಮಃ ॥",
+        "ml": "ഓം ശ്രീ ഗുരുദേവ ദത്തായ നമഃ ॥",
+        "or": "ଓଁ ଶ୍ରୀ ଗୁରୁଦେବ ଦତ୍ତାଯ ନମଃ ॥",
+        "ne": "ॐ श्री गुरुदेव दत्ताय नमः ॥",
+        "fr": "Om Shri Gurudev Dattaya Namah.",
+        "de": "Om Shri Gurudev Dattaya Namah.",
+        "es": "Om Shri Gurudev Dattaya Namah.",
+        "pt": "Om Shri Gurudev Dattaya Namah.",
+        "id": "Om Shri Gurudev Dattaya Namah.",
+        "th": "Om Shri Gurudev Dattaya Namah."
       },
       "description": {
+        "en": "A devotional chant associated with Om Shri Gurudev Dattaya Namah, traditionally used for remembrance, reflection, and focused spiritual practice.",
         "hi": "दत्त परंपरा का लोकप्रिय नाम-मंत्र।",
-        "en": "A devotional chant associated with Om Shri Gurudev Dattaya Namah, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "sa": "दत्तपरम्परायाः लोकप्रियः नाममन्त्रः।",
+        "pa": "ਦੱਤ ਪਰੰਪਰਾ ਦਾ ਹਰਮਨਪਿਆਰਾ ਨਾਮ-ਮੰਤਰ।",
+        "gu": "દત્ત પરંપરાનો લોકપ્રિય નામ-મંત્ર.",
+        "mr": "दत्त परंपरेतील लोकप्रिय नाम-मंत्र.",
+        "bn": "দত্ত পরম্পরার জনপ্রিয় নাম-মন্ত্র।",
+        "as": "দত্ত পৰম্পৰাৰ জনপ্ৰিয় নাম-মন্ত্ৰ।",
+        "ta": "தத்த மரபின் பிரபலமான நாம மந்திரம்; நினைவு மற்றும் ஆன்மீகப் பயிற்சிக்காகப் பாரம்பரியமாகப் பயன்படுத்தப்படுகிறது.",
+        "te": "దత్త సంప్రదాయంలో ప్రసిద్ధి చెందిన నామ మంత్రం; భక్తి మరియు ధ్యాన సాధన కోసం జపిస్తారు.",
+        "kn": "ದತ್ತ ಪರಂಪರೆಯ ಜನಪ್ರಿಯ ನಾಮ-ಮಂತ್ರ; ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಸಾಧನೆಗಾಗಿ ಪಠಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "ദത്ത പാരമ്പര്യത്തിലെ പ്രചാരത്തിലുള്ള നാമമന്ത്രം; സ്മരണയ്ക്കും ആത്മീയ സാധനയ്ക്കുമായി ജപിക്കുന്നു.",
+        "or": "ଦତ୍ତ ପରମ୍ପରାର ଲୋକପ୍ରିୟ ନାମ-ମନ୍ତ୍ର।",
+        "ne": "दत्त परम्पराको लोकप्रिय नाम-मन्त्र।",
+        "fr": "Un chant dévotionnel associé à Om Shri Gurudev Dattaya Namah, utilisé traditionnellement pour le recueillement, la réflexion et la pratique spirituelle.",
+        "de": "Ein Andachtsgesang zu Om Shri Gurudev Dattaya Namah, der traditionell zur Besinnung, Einkehr und spirituellen Praxis verwendet wird.",
+        "es": "Un canto devocional asociado con Om Shri Gurudev Dattaya Namah, utilizado tradicionalmente para la reflexión y la práctica espiritual.",
+        "pt": "Um cântico devocional associado a Om Shri Gurudev Dattaya Namah, usado tradicionalmente para reflexão e prática espiritual.",
+        "id": "Nyanyian devosi yang terkait dengan Om Shri Gurudev Dattaya Namah, digunakan secara tradisional untuk perenungan dan praktik spiritual.",
+        "th": "บทสวดบูชาอันเกี่ยวเนื่องกับ โอม ศรี คุรุเทว ทัตตายะ นะมะห์ ใช้เพื่อการรำลึก ภาวนา และการปฏิบัติธรรมอย่างมีสมาธิ"
       },
       "meaning": {
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "sa": "अयं जपः आराध्यं देवं परम्परां च प्रति श्रद्धां स्मरणम् आध्यात्मिकप्रेरणां च अभिव्यनक्ति।",
+        "pa": "ਇਹ ਜਾਪ ਸਬੰਧਿਤ ਆਰਾਧਿਆ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਣਾ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જાપ સંબંધિત આરાધ્ય અથવા આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप संबंधित आराध्य किंवा आध्यात्मिक परंपरेप्रती श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ সংশ্লিষ্ট আরাধ্য বা আধ্যাত্মিক ঐতিহ্যের প্রতি শ্রদ্ধা, স্মরণ এবং আধ্যাত্মিক প্রেরণার ভাব প্রকাশ করে।",
+        "as": "এই জপে সংশ্লিষ্ট আৰাধ্য বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱ প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம், தொடர்புடைய இறைவன் அல்லது ஆன்மீக மரபின் மீதான பக்தி, நினைவு மற்றும் ஆன்மீக உத்வேகத்தை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం సంబంధిత ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణను వ్యక్తం చేస్తుంది.",
+        "kn": "ಈ ಜಪವು ಸಂಬಂಧಿತ ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಬಗ್ಗೆ ಭಕ್ತಿ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ബന്ധപ്പെട്ട ആരാധ്യദേവനോടോ ആത്മീയ പാരമ്പര്യത്തോടോ ഉള്ള ഭക്തിയും സ്മരണയും ആത്മീയ പ്രചോദനവും പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ସମ୍ବନ୍ଧିତ ଆରାଧ୍ୟ କିମ୍ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप सम्बन्धित आराध्य वा आध्यात्मिक परम्पराप्रति श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime la révérence, le recueillement et une intention dévotionnelle de chercher l’inspiration à travers la divinité ou la tradition spirituelle associée.",
+        "de": "Dieser Gesang drückt Ehrfurcht, Erinnerung und die hingebungsvolle Absicht aus, Inspiration durch die jeweilige Gottheit oder spirituelle Tradition zu suchen.",
+        "es": "Este canto expresa reverencia, recuerdo y una intención devocional de buscar inspiración a través de la deidad o tradición espiritual asociada.",
+        "pt": "Este cântico expressa reverência, lembrança e uma intenção devocional de buscar inspiração por meio da divindade ou tradição espiritual associada.",
+        "id": "Nyanyian ini mengungkapkan rasa hormat, pengingatan, dan niat devosi untuk mencari inspirasi melalui dewa atau tradisi spiritual terkait.",
+        "th": "บทสวดนี้แสดงถึงความเคารพ การรำลึก และความตั้งใจอันเปี่ยมด้วยศรัทธาเพื่อแสวงหาแรงบันดาลใจผ่านเทพเจ้าหรือประเพณีทางจิตวิญญาณ"
       },
       "keywords": {
-        "hi": [
-          "ॐ श्री गुरुदेव दत्ताय नमः",
-          "om shri gurudev dattaya namah",
-          "dattatreya",
-          "मंत्र",
-          "जप",
-          "ध्यान",
-          "भक्ति",
-          "मंतर",
-          "मन्त्र",
-          "दतात्रेय",
-          "दत्तात्रे"
-        ],
         "en": [
           "om shri gurudev dattaya namah",
           "dattatreya",
@@ -55,6 +132,163 @@
           "matra",
           "om dram dattatreyaya",
           "digambara digambara"
+        ],
+        "hi": [
+          "ॐ श्री गुरुदेव दत्ताय नमः",
+          "om shri gurudev dattaya namah",
+          "dattatreya",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ति",
+          "मंतर",
+          "मन्त्र",
+          "दतात्रेय",
+          "दत्तात्रे"
+        ],
+        "sa": [
+          "ॐ श्रीगुरुदेवदत्ताय नमः",
+          "दत्तात्रेयः",
+          "मन्त्रः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः"
+        ],
+        "pa": [
+          "ਓਮ ਸ਼੍ਰੀ ਗੁਰੂਦੇਵ ਦੱਤਾਯ ਨਮਹ",
+          "ਦੱਤਾਤ੍ਰੇਯ",
+          "ਮੰਤਰ",
+          "ਜਾਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ"
+        ],
+        "gu": [
+          "ઓમ શ્રી ગુરુદેવ દત્તાય નમઃ",
+          "દત્તાત્રેય",
+          "મંત્ર",
+          "જાપ",
+          "ધ્યાન",
+          "ભક્તિ"
+        ],
+        "mr": [
+          "ॐ श्री गुरुदेव दत्ताय नमः",
+          "दत्तात्रेय",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ती"
+        ],
+        "bn": [
+          "ওঁ শ্রী গুরুদেব দত্তায় নমঃ",
+          "দত্তাত্রেয়",
+          "মন্ত্র",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "as": [
+          "ওঁ শ্ৰী গুৰুদেৱ দত্তায় নমঃ",
+          "দত্তাত্ৰেয়",
+          "মন্ত্ৰ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "ta": [
+          "ஓம் ஸ்ரீ குருதேவ தத்தாய நமஹ",
+          "தத்தாத்ரேயர்",
+          "மந்திரம்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி"
+        ],
+        "te": [
+          "ఓం శ్రీ గురుదేవ దత్తాయ నమః",
+          "దత్తాత్రేయ",
+          "మంత్రం",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి"
+        ],
+        "kn": [
+          "ಓಂ ಶ್ರೀ ಗುರುದೇವ ದತ್ತಾಯ ನಮಃ",
+          "ದತ್ತಾತ್ರೇಯ",
+          "ಮಂತ್ರ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ"
+        ],
+        "ml": [
+          "ഓം ശ്രീ ഗുരുദേവ ദത്തായ നമഃ",
+          "ദത്താത്രേയൻ",
+          "മന്ത്രം",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി"
+        ],
+        "or": [
+          "ଓଁ ଶ୍ରୀ ଗୁରୁଦେବ ଦତ୍ତାୟ ନମଃ",
+          "ଦତ୍ତାତ୍ରେୟ",
+          "ମନ୍ତ୍ର",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି"
+        ],
+        "ne": [
+          "ॐ श्री गुरुदेव दत्ताय नमः",
+          "दत्तात्रेय",
+          "मन्त्र",
+          "जप",
+          "ध्यान",
+          "भक्ति"
+        ],
+        "fr": [
+          "om shri gurudev dattaya namah",
+          "dattatreya",
+          "mantra",
+          "japa",
+          "méditation",
+          "dévotion"
+        ],
+        "de": [
+          "om shri gurudev dattaya namah",
+          "dattatreya",
+          "mantra",
+          "japa",
+          "meditation",
+          "hingabe"
+        ],
+        "es": [
+          "om shri gurudev dattaya namah",
+          "dattatreya",
+          "mantra",
+          "japa",
+          "meditación",
+          "devoción"
+        ],
+        "pt": [
+          "om shri gurudev dattaya namah",
+          "dattatreya",
+          "mantra",
+          "japa",
+          "meditação",
+          "devoção"
+        ],
+        "id": [
+          "om shri gurudev dattaya namah",
+          "dattatreya",
+          "mantra",
+          "japa",
+          "meditasi",
+          "bakti"
+        ],
+        "th": [
+          "โอม ศรี คุรุเทว ทัตตายะ นะมะห์",
+          "พระทัตตาเตรยะ",
+          "มนตรา",
+          "บทสวด",
+          "สมาธิ",
+          "ภักดี"
         ]
       },
       "audio": "om_shri_gurudev_dattaya_namah.mp3"

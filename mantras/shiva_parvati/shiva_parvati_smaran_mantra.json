@@ -4,26 +4,116 @@
   "category": "shiva_parvati",
   "title": {
     "hi": "शिव पार्वती स्मरण मंत्र",
-    "en": "Shiva Parvati Smaran Mantra"
+    "en": "Shiva Parvati Smaran Mantra",
+    "sa": "शिवपार्वतीस्मरणमन्त्रः",
+    "pa": "ਸ਼ਿਵ ਪਾਰਵਤੀ ਸਿਮਰਨ ਮੰਤਰ",
+    "gu": "શિવ પાર્વતી સ્મરણ મંત્ર",
+    "mr": "शिव पार्वती स्मरण मंत्र",
+    "bn": "শিব পার্বতী স্মরণ মন্ত্র",
+    "as": "শিৱ পাৰ্বতী স্মৰণ মন্ত্ৰ",
+    "ta": "சிவ பார்வதி ஸ்மரண மந்திரம்",
+    "te": "శివ పార్వతి స్మరణ మంత్రం",
+    "kn": "ಶಿವ ಪಾರ್ವತಿ ಸ್ಮರಣ ಮಂತ್ರ",
+    "ml": "ശിവ പാർവ്വതി സ്മരണ മന്ത്രം",
+    "or": "ଶିବ ପାର୍ବତୀ ସ୍ମରଣ ମନ୍ତ୍ର",
+    "ne": "शिव पार्वती स्मरण मन्त्र",
+    "fr": "Mantra Shiva Parvati Smaran",
+    "de": "Shiva Parvati Smaran Mantra",
+    "es": "Mantra Shiva Parvati Smaran",
+    "pt": "Mantra Shiva Parvati Smaran",
+    "id": "Mantra Siwa Parvati Smaran",
+    "th": "ศิวะ ปารวตี สมะระณะ มันตรา"
   },
   "mantras": [
     {
       "id": "shiva_parvati_smaran_mantra",
       "title": {
         "hi": "शिव पार्वती स्मरण मंत्र",
-        "en": "Shiva Parvati Smaran Mantra"
+        "en": "Shiva Parvati Smaran Mantra",
+        "sa": "शिवपार्वतीस्मरणमन्त्रः",
+        "pa": "ਸ਼ਿਵ ਪਾਰਵਤੀ ਸਿਮਰਨ ਮੰਤਰ",
+        "gu": "શિવ પાર્વતી સ્મરણ મંત્ર",
+        "mr": "शिव पार्वती स्मरण मंत्र",
+        "bn": "শিব পার্বতী স্মরণ মন্ত্র",
+        "as": "শিৱ পাৰ্বতী স্মৰণ মন্ত্ৰ",
+        "ta": "சிவ பார்வதி ஸ்மரண மந்திரம்",
+        "te": "శివ పార్వతి స్మరణ మంత్రం",
+        "kn": "ಶಿವ ಪಾರ್ವತಿ ಸ್ಮರಣ ಮಂತ್ರ",
+        "ml": "ശിവ പാർവ്വതി സ്മരണ മന്ത്രം",
+        "or": "ଶିବ ପାର୍ବତୀ ସ୍ମରଣ ମନ୍ତ୍ର",
+        "ne": "शिव पार्वती स्मरण मन्त्र",
+        "fr": "Mantra Shiva Parvati Smaran",
+        "de": "Shiva Parvati Smaran Mantra",
+        "es": "Mantra Shiva Parvati Smaran",
+        "pt": "Mantra Shiva Parvati Smaran",
+        "id": "Mantra Siwa Parvati Smaran",
+        "th": "ศิวะ ปารวตี สมะระณะ มันตรา"
       },
       "mantra": {
         "hi": "जय शिव शंकर, जय गौरी शंकर ॥",
-        "en": "Jai Shiva Shankar, Jai Gauri Shankar."
+        "en": "Jai Shiva Shankar, Jai Gauri Shankar.",
+        "sa": "जय शिव शंकर, जय गौरी शंकर ॥",
+        "pa": "ਜਯ ਸ਼ਿਵ ਸ਼ਂਕਰ, ਜਯ ਗੌਰੀ ਸ਼ਂਕਰ ॥",
+        "gu": "જય શિવ શંકર, જય ગૌરી શંકર ॥",
+        "mr": "जय शिव शंकर, जय गौरी शंकर ॥",
+        "bn": "জয শিব শংকর, জয গৌরী শংকর ॥",
+        "as": "জয শিৱ শংকৰ, জয গৌৰী শংকৰ ॥",
+        "ta": "ஜய ஶிவ ஶம்கர, ஜய கௌரீ ஶம்கர ..",
+        "te": "జయ శివ శంకర, జయ గౌరీ శంకర ॥",
+        "kn": "ಜಯ ಶಿವ ಶಂಕರ, ಜಯ ಗೌರೀ ಶಂಕರ ॥",
+        "ml": "ജയ ശിവ ശംകര, ജയ ഗൌരീ ശംകര ॥",
+        "or": "ଜଯ ଶିବ ଶଂକର, ଜଯ ଗୌରୀ ଶଂକର ॥",
+        "ne": "जय शिव शंकर, जय गौरी शंकर ॥",
+        "fr": "Jai Shiva Shankar, Jai Gauri Shankar.",
+        "de": "Jai Shiva Shankar, Jai Gauri Shankar.",
+        "es": "Jai Shiva Shankar, Jai Gauri Shankar.",
+        "pt": "Jai Shiva Shankar, Jai Gauri Shankar.",
+        "id": "Jai Shiva Shankar, Jai Gauri Shankar.",
+        "th": "Jai Shiva Shankar, Jai Gauri Shankar."
       },
       "description": {
         "hi": "यह सरल भक्तिपूर्ण स्मरण-जप भगवान शिव और देवी पार्वती के संयुक्त स्वरूप के प्रति प्रेम और श्रद्धा व्यक्त करता है।",
-        "en": "This simple devotional remembrance chant expresses love and reverence for the united divine form of Lord Shiva and Goddess Parvati."
+        "en": "This simple devotional remembrance chant expresses love and reverence for the united divine form of Lord Shiva and Goddess Parvati.",
+        "sa": "अयं सरलः भक्तिपूर्णः स्मरणजपः भगवतः शिवस्य देव्याः पार्वत्याश्च संयुक्तस्वरूपं प्रति प्रेम श्रद्धां च व्यञ्जयति।",
+        "pa": "ਇਹ ਸਰਲ ਭਗਤੀ ਭਰਪੂਰ ਸਿਮਰਨ-ਜਾਪ ਭਗਵਾਨ ਸ਼ਿਵ ਅਤੇ ਦੇਵੀ ਪਾਰਵਤੀ ਦੇ ਸੰਯੁਕਤ ਸਰੂਪ ਪ੍ਰਤੀ ਪ੍ਰੇਮ ਅਤੇ ਸ਼ਰਧਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ સરળ ભક્તિપૂર્ણ સ્મરણ-જપ ભગવાન શિવ અને દેવી પાર્વતીના સંયુક્ત સ્વરૂપ પ્રત્યે પ્રેમ અને શ્રદ્ધા વ્યક્ત કરે છે.",
+        "mr": "हा सोपा भक्तिपूर्ण स्मरण-जप भगवान शिव आणि देवी पार्वती यांच्या संयुक्त स्वरूपाबद्दल प्रेम आणि श्रद्धा व्यक्त करतो.",
+        "bn": "এই সরল ভক্তিপূর্ণ স্মরণ-জপ ভগবান শিব ও দেবী পার্বতীর যুগল রূপের প্রতি প্রেম ও শ্রদ্ধা প্রকাশ করে।",
+        "as": "এই সৰল ভক্তিপূৰ্ণ স্মৰণ-জপে ভগৱান শিৱ আৰু দেৱী পাৰ্বতীৰ যুটীয়া স্বৰূপৰ প্ৰতি প্ৰেম আৰু শ্ৰদ্ধা প্ৰকাশ কৰে।",
+        "ta": "சிவபெருமான் மற்றும் அன்னை பார்வதியின் இணைந்த திருவடிவத்தின் மீதுள்ள அன்பையும் பக்தியையும் வெளிப்படுத்தும் எளிய பக்தி ஸ்மரண மந்திரம்.",
+        "te": "పరమశివుడు మరియు పార్వతీ దేవి సంయుక్త దివ్య స్వరూపంపై ప్రేమను, భక్తిని వ్యక్తపరిచే సరళమైన స్మరణ జపం.",
+        "kn": "ಭಗವಾನ್ ಶಿವ ಮತ್ತು ದೇವಿ ಪಾರ್ವತಿಯ ಸಂಯುಕ್ತ ದಿವ್ಯ ಸ್ವರೂಪದ ಮೇಲಿನ ಪ್ರೇಮ ಮತ್ತು ಭಕ್ತಿಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುವ ಸರಳ ಸ್ಮರಣ ಜಪ.",
+        "ml": "ഭഗവാൻ ശിവന്റെയും പാർവ്വതീദേവിയുടെയും സംയുക്തമായ ദിവ്യരൂപത്തോടുള്ള സ്നേഹവും ഭക്തിയും പ്രകടിപ്പിക്കുന്ന ലളിതമായ സ്മരണജപം.",
+        "or": "ଏହି ସରଳ ଭକ୍ତିପୂର୍ଣ୍ଣ ସ୍ମରଣ-ଜପ ଭଗବାନ ଶିବ ଏବଂ ଦେବୀ ପାର୍ବତୀଙ୍କ ଯୁଗଳ ସ୍ୱରୂପ ପ୍ରତି ପ୍ରେମ ଓ ଶ୍ରଦ୍ଧା ପ୍ରକାଶ କରେ।",
+        "ne": "यो सरल भक्तिपूर्ण स्मरण-जप भगवान् शिव र देवी पार्वतीको संयुक्त स्वरूपप्रतिको प्रेम र श्रद्धा व्यक्त गर्दछ।",
+        "fr": "Ce simple chant dévotionnel de recueillement exprime amour et révérence pour la forme divine unie du Seigneur Shiva et de la Déesse Parvati.",
+        "de": "Dieser einfache hingebungsvolle Gedenkgesang drückt Liebe und Verehrung für die vereinte göttliche Gestalt von Gott Shiva und Göttin Parvati aus.",
+        "es": "Este sencillo canto devocional de recuerdo expresa amor y reverencia por la forma divina unida del Señor Shiva y la Diosa Parvati.",
+        "pt": "Este simples canto devocional de lembrança expressa amor e reverência pela forma divina unida do Senhor Shiva e da Deusa Parvati.",
+        "id": "Kidung zikir bakti yang sederhana ini mengungkapkan cinta dan penghormatan kepada wujud ilahi yang menyatu dari Dewa Siwa dan Dewi Parvati.",
+        "th": "บทสวดระลึกถึงอันเปี่ยมด้วยความศรัทธาและเรียบง่าย แสดงความรักและความเคารพแด่พระรูปอันเป็นหนึ่งเดียวของพระศิวะและพระแม่ปารวตี"
       },
       "meaning": {
         "hi": "शिव शंकर और गौरी शंकर की जय हो।",
-        "en": "Victory and praise to Shiva Shankar and Gauri Shankar."
+        "en": "Victory and praise to Shiva Shankar and Gauri Shankar.",
+        "sa": "शिवशङ्करस्य गौरीशङ्करस्य च जयः भवतु।",
+        "pa": "ਸ਼ਿਵ ਸ਼ੰਕਰ ਅਤੇ ਗੌਰੀ ਸ਼ੰਕਰ ਦੀ ਜੈ ਹੋਵੇ।",
+        "gu": "શિવ શંકર અને ગૌરી શંકરની જય હો.",
+        "mr": "शिवशंकर आणि गौरीशंकर यांचा जयजयकार असो.",
+        "bn": "শিব শঙ্কর ও গৌরী শঙ্করের জয় হোক।",
+        "as": "শিৱ শংকৰ আৰু গৌৰী শংকৰৰ জয় হওক।",
+        "ta": "சிவ சங்கரருக்கும் கௌரி சங்கரருக்கும் வெற்றி உண்டாகட்டும்.",
+        "te": "శివశంకరులకు మరియు గౌరీశంకరులకు జయమగుగాక.",
+        "kn": "ಶಿವ ಶಂಕರ ಮತ್ತು ಗೌರಿ ಶಂಕರರಿಗೆ ಜಯವಾಗಲಿ.",
+        "ml": "ശിവശങ്കരനും ഗൗരീശങ്കരനും ജയമുണ്ടാകട്ടെ.",
+        "or": "ଶିବ ଶଙ୍କର ଏବଂ ଗୌରୀ ଶଙ୍କରଙ୍କର ଜୟ ହେଉ।",
+        "ne": "शिव शङ्कर र गौरी शङ्करको जय होस्।",
+        "fr": "Victoire et louange à Shiva Shankar et Gauri Shankar.",
+        "de": "Sieg und Preis sei Shiva Shankar und Gauri Shankar.",
+        "es": "Victoria y alabanza a Shiva Shankar y Gauri Shankar.",
+        "pt": "Vitória e louvor a Shiva Shankar e Gauri Shankar.",
+        "id": "Kejayaan dan pujian bagi Siwa Shankar dan Gauri Shankar.",
+        "th": "ขอชัยชนะและการสรรเสริญจงมีแด่พระศิวะศังกรและพระเคารีศังกร"
       },
       "keywords": {
         "hi": [
@@ -58,6 +148,114 @@
           "parbati",
           "om namah shivay",
           "har har mahadev"
+        ],
+        "sa": [
+          "जय शिवशङ्कर",
+          "जय गौरीशङ्कर",
+          "शिवपार्वतीजपः",
+          "गौरीशङ्करः"
+        ],
+        "pa": [
+          "ਜੈ ਸ਼ਿਵ ਸ਼ੰਕਰ",
+          "ਜੈ ਗੌਰੀ ਸ਼ੰਕਰ",
+          "ਸ਼ਿਵ ਪਾਰਵਤੀ ਜਾਪ",
+          "ਗੌਰੀ ਸ਼ੰਕਰ"
+        ],
+        "gu": [
+          "જય શિવ શંકર",
+          "જય ગૌરી શંકર",
+          "શિવ પાર્વતી જપ",
+          "ગૌરી શંકર"
+        ],
+        "mr": [
+          "जय शिव शंकर",
+          "जय गौरी शंकर",
+          "शिव पार्वती जप",
+          "गौरी शंकर"
+        ],
+        "bn": [
+          "জয় শিব শঙ্কর",
+          "জয় গৌরী শঙ্কর",
+          "শিব পার্বতী জপ",
+          "গৌরী শঙ্কর"
+        ],
+        "as": [
+          "জয় শিৱ শংকৰ",
+          "জয় গৌৰী শংকৰ",
+          "শিৱ পাৰ্বতী জপ",
+          "গৌৰী শংকৰ"
+        ],
+        "ta": [
+          "ஜெய் சிவ சங்கர்",
+          "ஜெய் கௌரி சங்கர்",
+          "சிவன் பார்வதி ஜபம்",
+          "கௌரி சங்கரர்"
+        ],
+        "te": [
+          "జై శివ శంకర్",
+          "జై గౌరీ శంకర్",
+          "శివ పార్వతి జపం",
+          "గౌరీ శంకర"
+        ],
+        "kn": [
+          "ಜೈ ಶಿವ ಶಂಕರ್",
+          "ಜೈ ಗೌರಿ ಶಂಕರ್",
+          "ಶಿವ ಪಾರ್ವತಿ ಜಪ",
+          "ಗೌರಿ ಶಂಕರ"
+        ],
+        "ml": [
+          "ജയ് ശിവ ശങ്കർ",
+          "ജയ് ഗൗരി ശങ്കർ",
+          "ശിവ പാർവ്വതി ജപം",
+          "ഗൗരി ശങ്കരൻ"
+        ],
+        "or": [
+          "ଜୟ ଶିବ ଶଙ୍କର",
+          "ଜୟ ଗୌରୀ ଶଙ୍କର",
+          "ଶିବ ପାର୍ବତୀ ଜପ",
+          "ଗୌରୀ ଶଙ୍କର"
+        ],
+        "ne": [
+          "जय शिव शङ्कर",
+          "जय गौरी शङ्कर",
+          "शिव पार्वती जप",
+          "गौरी शङ्कर"
+        ],
+        "fr": [
+          "jai shiva shankar",
+          "jai gauri shankar",
+          "shiva parvati japa",
+          "gauri shankar"
+        ],
+        "de": [
+          "jai shiva shankar",
+          "jai gauri shankar",
+          "shiva parvati japa",
+          "gauri shankar"
+        ],
+        "es": [
+          "jai shiva shankar",
+          "jai gauri shankar",
+          "shiva parvati japa",
+          "gauri shankar"
+        ],
+        "pt": [
+          "jai shiva shankar",
+          "jai gauri shankar",
+          "shiva parvati japa",
+          "gauri shankar"
+        ],
+        "id": [
+          "jai shiva shankar",
+          "jai gauri shankar",
+          "siwa parvati japa",
+          "gauri shankar"
+        ],
+        "th": [
+          "ชัย ศิวะ ศังกร",
+          "ชัย เคารี ศังกร",
+          "พระศิวะ พระแม่ปารวตี",
+          "เคารี ศังกร"
         ]
       },
       "audio": "shiva_parvati_smaran_mantra.mp3"

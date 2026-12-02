@@ -3,29 +3,128 @@
   "id": "kartavirya_arjuna_mantra",
   "category": "dattatreya",
   "title": {
+    "en": "Kartavirya Arjuna Mantra (Lost Items Recovery Mantra)",
     "hi": "कार्तवीर्यार्जुन मंत्र (खोई हुई वस्तु प्राप्ति मंत्र)",
-    "en": "Kartavirya Arjuna Mantra (Lost Items Recovery Mantra)"
+    "sa": "कार्तवीर्यार्जुनमन्त्रः (नष्टवस्तुप्राप्तिमन्त्रः)",
+    "pa": "ਕਾਰਤਵੀਰਯਾਰਜੁਨ ਮੰਤਰ (ਗੁਆਚੀ ਵਸਤੂ ਪ੍ਰਾਪਤੀ ਮੰਤਰ)",
+    "gu": "કાર્તવીર્યાર્જુન મંત્ર (ખોવાયેલી વસ્તુ પ્રાપ્તિ મંત્ર)",
+    "mr": "कार्तवीर्यार्जुन मंत्र (हरवलेली वस्तू प्राप्ती मंत्र)",
+    "bn": "কার্তবীর্যার্জুন মন্ত্র (হারানো বস্তু প্রাপ্তি মন্ত্র)",
+    "as": "কাৰ্তবীৰ্যাৰ্জুন মন্ত্ৰ (হেৰোৱা বস্তু প্ৰাপ্তি মন্ত্ৰ)",
+    "ta": "கார்த்தவீர்யார்ஜுன மந்திரம் (தொலைந்த பொருள் மீட்பு மந்திரம்)",
+    "te": "కార్తవీర్యార్జున మంత్రం (పోగొట్టుకున్న వస్తువు ప్రాప్తి మంత్రం)",
+    "kn": "ಕಾರ್ತವೀರ್ಯಾರ್ಜುನ ಮಂತ್ರ (ಕಳೆದುಹೋದ ವಸ್ತು ಪ್ರಾಪ್ತಿ ಮಂತ್ರ)",
+    "ml": "കാർത്തവീര്യാർജ്ജുന മന്ത്രം (നഷ്ടപ്പെട്ട വസ്തുക്കൾ വീണ്ടെടുക്കാനുള്ള മന്ത്രം)",
+    "or": "କାର୍ତ୍ତବୀର୍ଯ୍ୟାର୍ଜୁନ ମନ୍ତ୍ର (ହଜିଯାଇଥିବା ବସ୍ତୁ ପ୍ରାପ୍ତି ମନ୍ତ୍ର)",
+    "ne": "कार्तवीर्यार्जुन मन्त्र (हराएको वस्तु प्राप्ति मन्त्र)",
+    "fr": "Mantra de Kartavirya Arjuna (pour retrouver les objets perdus)",
+    "de": "Kartavirya-Arjuna-Mantra (Mantra zum Wiederfinden verlorener Gegenstände)",
+    "es": "Mantra de Kartavirya Arjuna (para recuperar objetos perdidos)",
+    "pt": "Mantra de Kartavirya Arjuna (para recuperar itens perdidos)",
+    "id": "Mantra Kartavirya Arjuna (Mantra Pemulihan Barang Hilang)",
+    "th": "มนตรากรรตวีรยารชุน (มนตราเพื่อค้นหาของหาย)"
   },
   "mantras": [
     {
       "id": "kartavirya_arjuna_stotram_verse",
       "title": {
+        "en": "Kartavirya Arjuna Mantra",
         "hi": "कार्तवीर्यार्जुन मंत्र",
-        "en": "Kartavirya Arjuna Mantra"
+        "sa": "कार्तवीर्यार्जुनमन्त्रः",
+        "pa": "ਕਾਰਤਵੀਰਯਾਰਜੁਨ ਮੰਤਰ",
+        "gu": "કાર્તવીર્યાર્જુન મંત્ર",
+        "mr": "कार्तवीर्यार्जुन मंत्र",
+        "bn": "কার্তবীর্যার্জুন মন্ত্র",
+        "as": "কাৰ্তবীৰ্যাৰ্জুন মন্ত্ৰ",
+        "ta": "கார்த்தவீர்யார்ஜுன மந்திரம்",
+        "te": "కార్తవీర్యార్జున మంత్రం",
+        "kn": "ಕಾರ್ತವೀರ್ಯಾರ್ಜುನ ಮಂತ್ರ",
+        "ml": "കാർത്തവീര്യാർജ്ജുന മന്ത്രം",
+        "or": "କାର୍ତ୍ତବୀର୍ଯ୍ୟାର୍ଜୁନ ମନ୍ତ୍ର",
+        "ne": "कार्तवीर्यार्जुन मन्त्र",
+        "fr": "Mantra de Kartavirya Arjuna",
+        "de": "Kartavirya-Arjuna-Mantra",
+        "es": "Mantra de Kartavirya Arjuna",
+        "pt": "Mantra de Kartavirya Arjuna",
+        "id": "Mantra Kartavirya Arjuna",
+        "th": "มนตรากรรตวีรยารชุน"
       },
       "mantra": {
         "hi": "ॐ कार्तवीर्यार्जुनो नाम राजा बाहुसहस्रवान् ।\nतस्य स्मरण मात्रेण गतं नष्टं च लभ्यते ॥",
-        "en": "Om Kartaviryarijuno Nama Raja Bahusahasravan |\nTasya Smarana Matrena Gatam Nashtam Cha Labhyate ||"
+        "en": "Om Kartaviryarijuno Nama Raja Bahusahasravan |\nTasya Smarana Matrena Gatam Nashtam Cha Labhyate ||",
+        "sa": "ॐ कार्तवीर्यार्जुनो नाम राजा बाहुसहस्रवान् ।\nतस्य स्मरण मात्रेण गतं नष्टं च लभ्यते ॥",
+        "pa": "ॐ ਕਾਰ੍ਤਵੀਰ੍ਯਾਰ੍ਜੁਨੋ ਨਾਮ ਰਾਜਾ ਬਾਹੁਸਹਸ੍ਰਵਾਨ੍ ।\nਤਸ੍ਯ ਸ੍ਮਰਣ ਮਾਤ੍ਰੇਣ ਗਤਂ ਨਸ਼੍ਟਂ ਚ ਲਭ੍ਯਤੇ ॥",
+        "gu": "ૐ કાર્તવીર્યાર્જુનો નામ રાજા બાહુસહસ્રવાન્ ।\nતસ્ય સ્મરણ માત્રેણ ગતં નષ્ટં ચ લભ્યતે ॥",
+        "mr": "ॐ कार्तवीर्यार्जुनो नाम राजा बाहुसहस्रवान् ।\nतस्य स्मरण मात्रेण गतं नष्टं च लभ्यते ॥",
+        "bn": "ॐ কার্তবীর্যার্জুনো নাম রাজা বাহুসহস্রবান্ ।\nতস্য স্মরণ মাত্রেণ গতং নষ্টং চ লভ্যতে ॥",
+        "as": "ॐ কাৰ্তৱীৰ্যাৰ্জুনো নাম ৰাজা বাহুসহস্ৰৱান্ ।\nতস্য স্মৰণ মাত্ৰেণ গতং নষ্টং চ লভ্যতে ॥",
+        "ta": "ஓம் கார்தவீர்யார்ஜுநோ நாம ராஜா பாஹுஸஹஸ்ரவாந் .\nதஸ்ய ஸ்மரண மாத்ரேண கதம் நஷ்டம் ச லப்யதே ..",
+        "te": "ఓం కార్తవీర్యార్జునో నామ రాజా బాహుసహస్రవాన్ ।\nతస్య స్మరణ మాత్రేణ గతం నష్టం చ లభ్యతే ॥",
+        "kn": "ಓಂ ಕಾರ್ತವೀರ್ಯಾರ್ಜುನೋ ನಾಮ ರಾಜಾ ಬಾಹುಸಹಸ್ರವಾನ್ ।\nತಸ್ಯ ಸ್ಮರಣ ಮಾತ್ರೇಣ ಗತಂ ನಷ್ಟಂ ಚ ಲಭ್ಯತೇ ॥",
+        "ml": "ഓം കാര്തവീര്യാര്ജുനോ നാമ രാജാ ബാഹുസഹസ്രവാന് ।\nതസ്യ സ്മരണ മാത്രേണ ഗതം നഷ്ടം ച ലഭ്യതേ ॥",
+        "or": "ଓଁ କାର୍ତବୀର୍ଯାର୍ଜୁନୋ ନାମ ରାଜା ବାହୁସହସ୍ରବାନ୍ ।\nତସ୍ଯ ସ୍ମରଣ ମାତ୍ରେଣ ଗତଂ ନଷ୍ଟଂ ଚ ଲଭ୍ଯତେ ॥",
+        "ne": "ॐ कार्तवीर्यार्जुनो नाम राजा बाहुसहस्रवान् ।\nतस्य स्मरण मात्रेण गतं नष्टं च लभ्यते ॥",
+        "fr": "Om Kartaviryarijuno Nama Raja Bahusahasravan |\nTasya Smarana Matrena Gatam Nashtam Cha Labhyate ||",
+        "de": "Om Kartaviryarijuno Nama Raja Bahusahasravan |\nTasya Smarana Matrena Gatam Nashtam Cha Labhyate ||",
+        "es": "Om Kartaviryarijuno Nama Raja Bahusahasravan |\nTasya Smarana Matrena Gatam Nashtam Cha Labhyate ||",
+        "pt": "Om Kartaviryarijuno Nama Raja Bahusahasravan |\nTasya Smarana Matrena Gatam Nashtam Cha Labhyate ||",
+        "id": "Om Kartaviryarijuno Nama Raja Bahusahasravan |\nTasya Smarana Matrena Gatam Nashtam Cha Labhyate ||",
+        "th": "Om Kartaviryarijuno Nama Raja Bahusahasravan |\nTasya Smarana Matrena Gatam Nashtam Cha Labhyate ||"
       },
       "description": {
+        "en": "A powerful mantra dedicated to King Kartavirya Arjuna (incarnation of Lord Vishnu's Sudarshana Chakra and disciple of Lord Dattatreya), chanted for recovering lost items, protection, and overcoming obstacles.",
         "hi": "खोई हुई वस्तु प्राप्त करने, संकट निवारण और रक्षा के लिए भगवान दत्तात्रेय के परम शिष्य एवं सुदर्शन चक्रावतार राजा कार्तवीर्यार्जुन का अत्यंत प्रभावशाली मंत्र।",
-        "en": "A powerful mantra dedicated to King Kartavirya Arjuna (incarnation of Lord Vishnu's Sudarshana Chakra and disciple of Lord Dattatreya), chanted for recovering lost items, protection, and overcoming obstacles."
+        "sa": "नष्टवस्तुनः प्राप्तये, सङ्कटनिवारणाय रक्षणाय च भगवतः दत्तात्रेयस्य परमशिष्यस्य सुदर्शनचक्रावतारस्य नृपतेः कार्तवीर्यार्जुनस्य अत्यन्तं प्रभावशाली मन्त्रः।",
+        "pa": "ਗੁਆਚੀ ਹੋਈ ਵਸਤੂ ਪ੍ਰਾਪਤ ਕਰਨ, ਸੰਕਟ ਨਿਵਾਰਣ ਅਤੇ ਰੱਖਿਆ ਲਈ ਭਗਵਾਨ ਦੱਤਾਤ੍ਰੇਯ ਦੇ ਪਰਮ ਸ਼ਿਸ਼ ਅਤੇ ਸੁਦਰਸ਼ਨ ਚੱਕਰ ਅਵਤਾਰ ਰਾਜਾ ਕਾਰਤਵੀਰਯਾਰਜੁਨ ਦਾ ਬਹੁਤ ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਮੰਤਰ।",
+        "gu": "ખોવાયેલી વસ્તુ મેળવવા, સંકટ નિવારણ અને રક્ષા માટે ભગવાન દત્તાત્રેયના પરમ શિષ્ય અને સુદર્શન ચક્રાવતાર રાજા કાર્તવીર્યાર્જુનનો અત્યંત પ્રભાવશાળી મંત્ર.",
+        "mr": "हरवलेली वस्तू मिळवण्यासाठी, संकट निवारणासाठी आणि रक्षणासाठी भगवान दत्तात्रेयांचे परम शिष्य व सुदर्शन चक्रावतार राजा कार्तवीर्यार्जुन यांचा अत्यंत प्रभावशाली मंत्र.",
+        "bn": "হারানো বস্তু ফিরে পেতে, সংকট নিরসন ও রক্ষার জন্য ভগবান দত্তাত্রেয়ের পরম শিষ্য এবং সুদর্শন চক্র অবতার রাজা কার্তবীর্যার্জুনের অত্যন্ত প্রভাবশালী মন্ত্র।",
+        "as": "হেৰোৱা বস্তু ঘূৰাই পাবলৈ, সংকট নিবাৰণ আৰু সুৰক্ষাৰ বাবে ভগৱান দত্তাত্ৰেয়ৰ পৰম শিষ্য তথা সুদৰ্শন চক্ৰৰ অৱতাৰ ৰজা কাৰ্তবীৰ্যাৰ্জুনৰ অত্যন্ত প্ৰভাৱশালী মন্ত্ৰ।",
+        "ta": "தொலைந்த பொருட்களை மீட்கவும், பாதுகாப்பு பெறவும், தடைகளை நீக்கவும் பகவான் தத்தாத்ரேயரின் சீடரும் சுதர்சன சக்கரத்தின் அவதாரமுமான மன்னர் கார்த்தவீர்யார்ஜுனருக்கு அர்ப்பணிக்கப்பட்ட சக்திவாய்ந்த மந்திரம்.",
+        "te": "పోగొట్టుకున్న వస్తువులను తిరిగి పొందడానికి, రక్షణ మరియు ఆటంకాలను తొలగించడానికి శ్రీ దత్తాత్రేయుని శిష్యుడు, సుదర్శన చక్రావతారమైన కార్తవీర్యార్జున మహారాజుకు అంకితమైన శక్తివంతమైన మంత్రం.",
+        "kn": "ಕಳೆದುಹೋದ ವಸ್ತುಗಳನ್ನು ಮರಳಿ ಪಡೆಯಲು, ರಕ್ಷಣೆ ಮತ್ತು ವಿಘ್ನ ನಿವಾರಣೆಗಾಗಿ ಭಗವಾನ್ ದತ್ತಾತ್ರೇಯರ ಪರಮ ಶಿಷ್ಯ ಹಾಗೂ ಸುದರ್ಶನ ಚಕ್ರಾವತಾರಿಯಾದ ರಾಜ ಕಾರ್ತವೀರ್ಯಾರ್ಜುನನ ಅತ್ಯಂತ ಪ್ರಭಾವಶಾಲಿ ಮಂತ್ರ.",
+        "ml": "നഷ്ടപ്പെട്ട വസ്തുക്കൾ വീണ്ടെടുക്കാനും, സംരക്ഷണത്തിനും, തടസ്സങ്ങൾ നീക്കാനും ഭഗവാൻ ദത്താത്രേയന്റെ ശിഷ്യനും സുദർശന ചക്രാവതാരവുമായ കാർത്തവീര്യാർജ്ജുന രാജാവിന് സമർപ്പിച്ചിട്ടുള്ള ശക്തമായ മന്ത്രം.",
+        "or": "ହଜିଯାଇଥିବା ବସ୍ତୁ ପାଇବା, ସଙ୍କଟ ନିବାରଣ ଏବଂ ରକ୍ଷା ପାଇଁ ଭଗବାନ ଦତ୍ତାତ୍ରେୟଙ୍କ ପରମ ଶିଷ୍ୟ ଏବଂ ସୁଦର୍ଶନ ଚକ୍ରାବତାର ରାଜା କାର୍ତ୍ତବୀର୍ଯ୍ୟାର୍ଜୁନଙ୍କ ଅତ୍ୟନ୍ତ ପ୍ରଭାବଶାଳୀ ମନ୍ତ୍ର।",
+        "ne": "हराएको वस्तु प्राप्त गर्न, सङ्कट निवारण र रक्षाका लागि भगवान् दत्तात्रेयका परम शिष्य एवं सुदर्शन चक्रावतार राजा कार्तवीर्यार्जुनको अत्यन्त प्रभावशाली मन्त्र।",
+        "fr": "Un mantra puissant dédié au roi Kartavirya Arjuna (incarnation du Sudarshana Chakra de Vishnou et disciple de Dattatreya), récité pour retrouver les objets perdus, obtenir protection et surmonter les obstacles.",
+        "de": "Ein kraftvolles Mantra, das König Kartavirya Arjuna (Inkarnation von Vishnus Sudarshana Chakra und Schüler von Dattatreya) gewidmet ist und zum Wiederfinden verlorener Dinge, für Schutz und zur Überwindung von Hindernissen gechantet wird.",
+        "es": "Un poderoso mantra dedicado al rey Kartavirya Arjuna (encarnación del Sudarshana Chakra de Vishnu y discípulo de Dattatreya), recitado para recuperar objetos perdidos, obtener protección y superar obstáculos.",
+        "pt": "Um poderoso mantra dedicado ao rei Kartavirya Arjuna (encarnação do Sudarshana Chakra de Vishnu e discípulo de Dattatreya), recitado para recuperar itens perdidos, obter proteção e superar obstáculos.",
+        "id": "Mantra kuat yang dipersembahkan kepada Raja Kartavirya Arjuna (inkarnasi Sudarshana Chakra Wisnu dan murid Dattatreya), dilantunkan untuk menemukan barang hilang, perlindungan, dan mengatasi rintangan.",
+        "th": "มนตราอันทรงพลังที่อุทิศแด่พระเจ้ากรรตวีรยารชุน (อวตารแห่งสุทรรศนจักรของพระวิษณุและศิษย์แห่งพระทัตตาเตรยะ) ใช้สวดเพื่อค้นหาของหาย ขอความคุ้มครอง และขจัดอุปสรรค"
       },
       "meaning": {
+        "en": "By merely remembering King Kartavirya Arjuna, who possesses a thousand arms, whatever is lost, forgotten, or misplaced is regained.",
         "hi": "सहस्र भुजाओं वाले राजा कार्तवीर्यार्जुन का केवल स्मरण करने मात्र से खोई हुई, नष्ट हुई अथवा भूली हुई वस्तु पुनः प्राप्त हो जाती है।",
-        "en": "By merely remembering King Kartavirya Arjuna, who possesses a thousand arms, whatever is lost, forgotten, or misplaced is regained."
+        "sa": "सहस्रबाहोः राज्ञः कार्तवीर्यार्जुनस्य केवलं स्मरणमात्रेण नष्टा विनष्टा विस्मृता वा वस्तु पुनः प्राप्यते।",
+        "pa": "ਹਜ਼ਾਰਾਂ ਬਾਹਾਂ ਵਾਲੇ ਰਾਜਾ ਕਾਰਤਵੀਰਯਾਰਜੁਨ ਦਾ ਸਿਰਫ਼ ਸਿਮਰਨ ਕਰਨ ਨਾਲ ਹੀ ਗੁਆਚੀ, ਨਸ਼ਟ ਹੋਈ ਜਾਂ ਭੁੱਲੀ ਹੋਈ ਵਸਤੂ ਮੁੜ ਪ੍ਰਾਪਤ ਹੋ ਜਾਂਦੀ ਹੈ।",
+        "gu": "હજાર ભુજાઓવાળા રાજા કાર્તવીર્યાર્જુનનું માત્ર સ્મરણ કરવાથી જ ખોવાયેલી, નષ્ટ થયેલી કે ભુલાયેલી વસ્તુ ફરી પ્રાપ્ત થાય છે.",
+        "mr": "हजार बाहू असलेल्या राजा कार्तवीर्यार्जुनाचे केवळ स्मरण केल्याने हरवलेली, नष्ट झालेली किंवा विसरलेली वस्तू पुन्हा प्राप्त होते.",
+        "bn": "সহস্র বাহুধারী রাজা কার্তবীর্যার্জুনের কেবল স্মরণ করলেই হারানো, নষ্ট হওয়া বা ভুলে যাওয়া বস্তু পুনরায় ফিরে পাওয়া যায়।",
+        "as": "সহস্ৰ বাহুধাৰী ৰজা কাৰ্তবীৰ্যাৰ্জুনক কেৱল স্মৰণ কৰিলেই হেৰোৱা, নষ্ট হোৱা বা পাহৰি যোৱা বস্তু পুনৰ লাভ কৰা যায়।",
+        "ta": "ஆயிரம் கரங்களைக் கொண்ட மன்னர் கார்த்தவீர்யார்ஜுனரை நினைத்த மாத்திரத்திலேயே, தொலைந்த, மறந்த அல்லது இழந்த பொருட்கள் மீண்டும் கிடைக்கின்றன.",
+        "te": "వెయ్యి చేతులు గల కార్తవీర్యార్జున మహారాజును కేవలం స్మరించడం వల్లనే పోగొట్టుకున్న, మరచిపోయిన లేదా నష్టపోయిన వస్తువు తిరిగి లభిస్తుంది.",
+        "kn": "ಸಾವಿರ ತೋಳುಗಳನ್ನು ಹೊಂದಿರುವ ರಾಜ ಕಾರ್ತವೀರ್ಯಾರ್ಜುನನನ್ನು ಕೇವಲ ಸ್ಮರಿಸುವುದರಿಂದಲೇ ಕಳೆದುಹೋದ, ಮರೆತುಹೋದ ಅಥವಾ ತಪ್ಪಿಹೋದ ವಸ್ತುವು ಮರಳಿ ದೊರೆಯುತ್ತದೆ.",
+        "ml": "ആയിരം കൈകളുള്ള കാർത്തവീര്യാർജ്ജുന രാജാവിനെ സ്മരിക്കുന്ന മാത്രയിൽ തന്നെ നഷ്ടപ്പെട്ടതോ മറന്നുപോയതോ ആയ വസ്തുക്കൾ തിരികെ ലഭിക്കുന്നു.",
+        "or": "ସହସ୍ର ବାହୁ ବିଶିଷ୍ଟ ରାଜା କାର୍ତ୍ତବୀର୍ଯ୍ୟାର୍ଜୁନଙ୍କୁ କେବଳ ସ୍ମରଣ କରିବା ମାତ୍ରେ ହଜିଯାଇଥିବା, ନଷ୍ଟ ହୋଇଥିବା କିମ୍ବା ଭୁଲିଯାଇଥିବା ବସ୍ତୁ ପୁନଃ ପ୍ରାପ୍ତ ହୋଇଥାଏ।",
+        "ne": "हजार भुजा भएका राजा कार्तवीर्यार्जुनको केवल स्मरण गर्नाले नै हराएको, नष्ट भएको वा बिर्सिएको वस्तु पुनः प्राप्त हुन्छ।",
+        "fr": "En se souvenant simplement du roi Kartavirya Arjuna, qui possède mille bras, tout ce qui est perdu, oublié ou égaré est retrouvé.",
+        "de": "Allein durch das Erinnern an König Kartavirya Arjuna, der tausend Arme besitzt, wird alles Verlorene, Vergessene oder Verlegte wiedergefunden.",
+        "es": "Con solo recordar al rey Kartavirya Arjuna, quien posee mil brazos, todo lo perdido, olvidado o extraviado se recupera.",
+        "pt": "Apenas ao lembrar do rei Kartavirya Arjuna, que possui mil braços, tudo o que foi perdido, esquecido ou extraviado é recuperado.",
+        "id": "Hanya dengan mengingat Raja Kartavirya Arjuna yang memiliki seribu lengan, apa pun yang hilang, terlupakan, atau terselip akan ditemukan kembali.",
+        "th": "เพียงแค่ระลึกถึงพระเจ้ากรรตวีรยารชุน ผู้ทรงมีพันกร สิ่งของใดที่สูญหาย ลืมเลือน หรือพลัดหลงไป ก็จะได้กลับคืนมา"
       },
       "keywords": {
+        "en": [
+          "kartavirya arjuna",
+          "kartavirya",
+          "kartaveerya",
+          "lost item mantra",
+          "lost things",
+          "vishnu",
+          "dattatreya"
+        ],
         "hi": [
           "कार्तवीर्यार्जुन",
           "कार्तवीर्य",
@@ -35,14 +134,130 @@
           "विष्णु",
           "दत्तात्रेय"
         ],
-        "en": [
+        "sa": [
+          "कार्तवीर्यार्जुनः",
+          "कार्तवीर्यः",
+          "नष्टवस्तुप्राप्तिः",
+          "विष्णुः",
+          "दत्तात्रेयः"
+        ],
+        "pa": [
+          "ਕਾਰਤਵੀਰਯਾਰਜੁਨ",
+          "ਕਾਰਤਵੀਰ",
+          "ਗੁਆਚੀ ਵਸਤੂ",
+          "ਵਿਸ਼ਨੂੰ",
+          "ਦੱਤਾਤ੍ਰੇਯ"
+        ],
+        "gu": [
+          "કાર્તવીર્યાર્જુન",
+          "કાર્તવીર્ય",
+          "ખોવાયેલી વસ્તુ",
+          "વિષ્ણુ",
+          "દત્તાત્રેય"
+        ],
+        "mr": [
+          "कार्तवीर्यार्जुन",
+          "कार्तवीर्य",
+          "हरवलेली वस्तू",
+          "विष्णू",
+          "दत्तात्रेय"
+        ],
+        "bn": [
+          "কার্তবীর্যার্জুন",
+          "কার্তবীর্য",
+          "হারানো বস্তু",
+          "বিষ্ণু",
+          "দত্তাত্রেয়"
+        ],
+        "as": [
+          "কাৰ্তবীৰ্যাৰ্জুন",
+          "কাৰ্তবীৰ্য",
+          "হেৰোৱা বস্তু",
+          "বিষ্ণু",
+          "দত্তাত্ৰেয়"
+        ],
+        "ta": [
+          "கார்த்தவீர்யார்ஜுனன்",
+          "கார்த்தவீரியன்",
+          "தொலைந்த பொருள்",
+          "விஷ்ணு",
+          "தத்தாத்ரேயர்"
+        ],
+        "te": [
+          "కార్తవీర్యార్జున",
+          "కార్తవీర్య",
+          "పోగొట్టుకున్న వస్తువు",
+          "విష్ణు",
+          "దత్తాత్రేయ"
+        ],
+        "kn": [
+          "ಕಾರ್ತವೀರ್ಯಾರ್ಜುನ",
+          "ಕಾರ್ತವೀರ್ಯ",
+          "ಕಳೆದ ವಸ್ತು",
+          "ವಿಷ್ಣು",
+          "ದತ್ತಾತ್ರೇಯ"
+        ],
+        "ml": [
+          "കാർത്തവീര്യാർജ്ജുനൻ",
+          "കാർത്തവീര്യൻ",
+          "നഷ്ടപ്പെട്ട വസ്തു",
+          "വിഷ്ണു",
+          "ദത്താത്രേയൻ"
+        ],
+        "or": [
+          "କାର୍ତ୍ତବୀର୍ଯ୍ୟାର୍ଜୁନ",
+          "କାର୍ତ୍ତବୀର୍ଯ୍ୟ",
+          "ହଜିଥିବା ବସ୍ତୁ",
+          "ବିଷ୍ଣୁ",
+          "ଦତ୍ତାତ୍ରେୟ"
+        ],
+        "ne": [
+          "कार्तवीर्यार्जुन",
+          "कार्तवीर्य",
+          "हराएको वस्तु",
+          "विष्णु",
+          "दत्तात्रेय"
+        ],
+        "fr": [
           "kartavirya arjuna",
           "kartavirya",
-          "kartaveerya",
-          "lost item mantra",
-          "lost things",
+          "objet perdu",
           "vishnu",
           "dattatreya"
+        ],
+        "de": [
+          "kartavirya arjuna",
+          "kartavirya",
+          "verlorene gegenstände",
+          "vishnu",
+          "dattatreya"
+        ],
+        "es": [
+          "kartavirya arjuna",
+          "kartavirya",
+          "objetos perdidos",
+          "vishnu",
+          "dattatreya"
+        ],
+        "pt": [
+          "kartavirya arjuna",
+          "kartavirya",
+          "objetos perdidos",
+          "vishnu",
+          "dattatreya"
+        ],
+        "id": [
+          "kartavirya arjuna",
+          "kartavirya",
+          "barang hilang",
+          "wisnu",
+          "dattatreya"
+        ],
+        "th": [
+          "กรรตวีรยารชุน",
+          "ของหาย",
+          "พระวิษณุ",
+          "พระทัตตาเตรยะ"
         ]
       },
       "audio": ""
@@ -50,29 +265,191 @@
     {
       "id": "om_kartaviryarijunaya_namah",
       "title": {
+        "en": "Om Kartaviryarijunaya Namah",
         "hi": "ॐ कार्तवीर्यार्जुनाय नमः",
-        "en": "Om Kartaviryarijunaya Namah"
+        "sa": "ॐ कार्तवीर्यार्जुनाय नमः",
+        "pa": "ਓਮ ਕਾਰਤਵੀਰਯਾਰਜੁਨਾਯ ਨਮਹ",
+        "gu": "ઓમ કાર્તવીર્યાર્જુનાય નમઃ",
+        "mr": "ॐ कार्तवीर्यार्जुनाय नमः",
+        "bn": "ওঁ কার্তবীর্যার্জুনায় নমঃ",
+        "as": "ওঁ কাৰ্তবীৰ্যাৰ্জুনায় নমঃ",
+        "ta": "ஓம் கார்த்தவீர்யார்ஜுனாய நமஹ",
+        "te": "ఓం కార్తవీర్యార్జునాయ నమః",
+        "kn": "ಓಂ ಕಾರ್ತವೀರ್ಯಾರ್ಜುನಾಯ ನಮಃ",
+        "ml": "ഓം കാർത്തവീര്യാർജ്ജുനായ നമഃ",
+        "or": "ଓଁ କାର୍ତ୍ତବୀର୍ଯ୍ୟାର୍ଜୁନାୟ ନମଃ",
+        "ne": "ॐ कार्तवीर्यार्जुनाय नमः",
+        "fr": "Om Kartaviryarijunaya Namah",
+        "de": "Om Kartaviryarijunaya Namah",
+        "es": "Om Kartaviryarijunaya Namah",
+        "pt": "Om Kartaviryarijunaya Namah",
+        "id": "Om Kartaviryarijunaya Namah",
+        "th": "โอม กรรตวีรยารชุนายะ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ कार्तवीर्यार्जुनाय नमः॥",
-        "en": "Om Kartaviryarijunaya Namah."
+        "en": "Om Kartaviryarijunaya Namah.",
+        "sa": "ॐ कार्तवीर्यार्जुनाय नमः॥",
+        "pa": "ॐ ਕਾਰ੍ਤਵੀਰ੍ਯਾਰ੍ਜੁਨਾਯ ਨਮਹ॥",
+        "gu": "ૐ કાર્તવીર્યાર્જુનાય નમઃ॥",
+        "mr": "ॐ कार्तवीर्यार्जुनाय नमः॥",
+        "bn": "ॐ কার্তবীর্যার্জুনায নমঃ॥",
+        "as": "ॐ কাৰ্তৱীৰ্যাৰ্জুনায নমঃ॥",
+        "ta": "ஓம் கார்தவீர்யார்ஜுநாய நமஃ..",
+        "te": "ఓం కార్తవీర్యార్జునాయ నమః॥",
+        "kn": "ಓಂ ಕಾರ್ತವೀರ್ಯಾರ್ಜುನಾಯ ನಮಃ॥",
+        "ml": "ഓം കാര്തവീര്യാര്ജുനായ നമഃ॥",
+        "or": "ଓଁ କାର୍ତବୀର୍ଯାର୍ଜୁନାଯ ନମଃ॥",
+        "ne": "ॐ कार्तवीर्यार्जुनाय नमः॥",
+        "fr": "Om Kartaviryarijunaya Namah.",
+        "de": "Om Kartaviryarijunaya Namah.",
+        "es": "Om Kartaviryarijunaya Namah.",
+        "pt": "Om Kartaviryarijunaya Namah.",
+        "id": "Om Kartaviryarijunaya Namah.",
+        "th": "Om Kartaviryarijunaya Namah."
       },
       "description": {
+        "en": "Simple devotional chanting mantra of King Kartavirya Arjuna.",
         "hi": "राजा कार्तवीर्यार्जुन का सरल नाम-जप मंत्र।",
-        "en": "Simple devotional chanting mantra of King Kartavirya Arjuna."
+        "sa": "राज्ञः कार्तवीर्यार्जुनस्य सरलः नामजपमन्त्रः।",
+        "pa": "ਰਾਜਾ ਕਾਰਤਵੀਰਯਾਰਜੁਨ ਦਾ ਸਰਲ ਨਾਮ-ਜਾਪ ਭਗਤੀ ਮੰਤਰ।",
+        "gu": "રાજા કાર્તવીર્યાર્જુનનો સરળ નામ-જાપ ભક્તિ મંત્ર.",
+        "mr": "राजा कार्तवीर्यार्जुनाचा सोपा नामजप भक्ती मंत्र.",
+        "bn": "রাজা কার্তবীর্যার্জুনের সহজ নাম-জপ ভক্তিমন্ত্র।",
+        "as": "ৰজা কাৰ্তবীৰ্যাৰ্জুনৰ সৰল নাম-জপ ভক্তি মন্ত্ৰ।",
+        "ta": "மன்னர் கார்த்தவீர்யார்ஜுனரின் எளிய பக்தி நாம ஜப மந்திரம்.",
+        "te": "కార్తవీర్యార్జున మహారాజు యొక్క సరళమైన నామజప భక్తి మంత్రం.",
+        "kn": "ರಾಜ ಕಾರ್ತವೀರ್ಯಾರ್ಜುನನ ಸರಳ ನಾಮಜಪ ಭಕ್ತಿ ಮಂತ್ರ.",
+        "ml": "കാർത്തവീര്യാർജ്ജുന രാജാവിന്റെ ലളിതമായ നാമജപ ഭക്തിമന്ത്രം.",
+        "or": "ରାଜା କାର୍ତ୍ତବୀର୍ଯ୍ୟାର୍ଜୁନଙ୍କ ସରଳ ନାମ-ଜପ ଭକ୍ତି ମନ୍ତ୍ର।",
+        "ne": "राजा कार्तवीर्यार्जुनको सरल नाम-जप भक्ति मन्त्र।",
+        "fr": "Mantra de récitation dévotionnelle simple du roi Kartavirya Arjuna.",
+        "de": "Einfaches Andachts-Chanting-Mantra von König Kartavirya Arjuna.",
+        "es": "Mantra sencillo de canto devocional del rey Kartavirya Arjuna.",
+        "pt": "Mantra simples de canto devocional do rei Kartavirya Arjuna.",
+        "id": "Mantra pelafalan devosi sederhana dari Raja Kartavirya Arjuna.",
+        "th": "บทสวดเอ่ยพระนามอันเรียบง่ายและเปี่ยมด้วยความภักดีแด่พระเจ้ากรรตวีรยารชุน"
       },
       "meaning": {
+        "en": "I bow to the valiant and auspicious King Kartavirya Arjuna.",
         "hi": "मैं पराक्रमी और कल्याणकारी राजा कार्तवीर्यार्जुन को नमन करता हूँ।",
-        "en": "I bow to the valiant and auspicious King Kartavirya Arjuna."
+        "sa": "अहं पराक्रमिणं कल्याणकारिणं राजानं कार्तवीर्यार्जुनं प्रणमामि।",
+        "pa": "ਮੈਂ ਪਰਾਕਰਮੀ ਅਤੇ ਕਲਿਆਣਕਾਰੀ ਰਾਜਾ ਕਾਰਤਵੀਰਯਾਰਜੁਨ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું પરાક્રમી અને કલ્યાણકારી રાજા કાર્તવીર્યાર્જુનને પ્રણામ કરું છું.",
+        "mr": "मी पराक्रमी आणि कल्याणकारी राजा कार्तवीर्यार्जुनाला प्रणाम करतो.",
+        "bn": "আমি পরাক্রমী ও কল্যাণকারী রাজা কার্তবীর্যার্জুনকে প্রণাম করি।",
+        "as": "মই পৰাক্ৰমী আৰু কল্যাণকাৰী ৰজা কাৰ্তবীৰ্যাৰ্জুনক প্ৰণাম জনাওঁ।",
+        "ta": "வீரமும் மங்களமும் நிறைந்த மன்னர் கார்த்தவீர்யார்ஜுனரை வணங்குகிறேன்.",
+        "te": "పరాక్రమవంతుడు మరియు శుభకరుడైన కార్తవీర్యార్జున మహారాజుకు నమస్కరిస్తున్నాను.",
+        "kn": "ಪರಾಕ್ರಮಿಯೂ ಮಂಗಳಕರನೂ ಆದ ರಾಜ ಕಾರ್ತವೀರ್ಯಾರ್ಜುನನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "പരാക്രമിയും മംഗളകാരിയുമായ കാർത്തവീര്യാർജ്ജുന രാജാവിനെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ପରାକ୍ରମୀ ଏବଂ କଲ୍ୟାଣକାରୀ ରାଜା କାର୍ତ୍ତବୀର୍ଯ୍ୟାର୍ଜୁନଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म पराक्रमी र कल्याणकारी राजा कार्तवीर्यार्जुनलाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant le vaillant et propice roi Kartavirya Arjuna.",
+        "de": "Ich verneige mich vor dem tapferen und segensreichen König Kartavirya Arjuna.",
+        "es": "Me inclino ante el valiente y auspicioso rey Kartavirya Arjuna.",
+        "pt": "Eu me inclino diante do valente e auspicioso rei Kartavirya Arjuna.",
+        "id": "Aku bersujud kepada Raja Kartavirya Arjuna yang gagah berani dan membawa keberkahan.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระเจ้ากรรตวีรยารชุน ผู้ทรงอานุภาพและความเป็นสิริมงคล"
       },
       "keywords": {
+        "en": [
+          "om kartaviryarijunaya namah",
+          "kartavirya arjuna japa"
+        ],
         "hi": [
           "ॐ कार्तवीर्यार्जुनाय नमः",
           "कार्तवीर्यार्जुन जप"
         ],
-        "en": [
+        "sa": [
+          "ॐ कार्तवीर्यार्जुनाय नमः",
+          "कार्तवीर्यार्जुनजपः",
+          "कार्तवीर्यार्जुनः"
+        ],
+        "pa": [
+          "ਓਮ ਕਾਰਤਵੀਰਯਾਰਜੁਨਾਯ ਨਮਹ",
+          "ਕਾਰਤਵੀਰਯਾਰਜੁਨ ਜਾਪ",
+          "ਕਾਰਤਵੀਰਯਾਰਜੁਨ"
+        ],
+        "gu": [
+          "ઓમ કાર્તવીર્યાર્જુનાય નમઃ",
+          "કાર્તવીર્યાર્જુન જાપ",
+          "કાર્તવીર્યાર્જુન"
+        ],
+        "mr": [
+          "ॐ कार्तवीर्यार्जुनाय नमः",
+          "कार्तवीर्यार्जुन जप",
+          "कार्तवीर्यार्जुन"
+        ],
+        "bn": [
+          "ওঁ কার্তবীর্যার্জুনায় নমঃ",
+          "কার্তবীর্যার্জুন জপ",
+          "কার্তবীর্যার্জুন"
+        ],
+        "as": [
+          "ওঁ কাৰ্তবীৰ্যাৰ্জুনায় নমঃ",
+          "কাৰ্তবীৰ্যাৰ্জুন জপ",
+          "কাৰ্তবীৰ্যাৰ্জুন"
+        ],
+        "ta": [
+          "ஓம் கார்த்தவீர்யார்ஜுனாய நமஹ",
+          "கார்த்தவீர்யார்ஜுன ஜபம்",
+          "கார்த்தவீர்யார்ஜுனன்"
+        ],
+        "te": [
+          "ఓం కార్తవీర్యార్జునాయ నమః",
+          "కార్తవీర్యార్జున జపం",
+          "కార్తవీర్యార్జున"
+        ],
+        "kn": [
+          "ಓಂ ಕಾರ್ತವೀರ್ಯಾರ್ಜುನಾಯ ನಮಃ",
+          "ಕಾರ್ತವೀರ್ಯಾರ್ಜುನ ಜಪ",
+          "ಕಾರ್ತವೀರ್ಯಾರ್ಜುನ"
+        ],
+        "ml": [
+          "ഓം കാർത്തവീര്യാർജ്ജുനായ നമഃ",
+          "കാർത്തവീര്യാർജ്ജുന ജപം",
+          "കാർത്തവീര്യാർജ്ജുനൻ"
+        ],
+        "or": [
+          "ଓଁ କାର୍ତ୍ତବୀର୍ଯ୍ୟାର୍ଜୁନାୟ ନମଃ",
+          "କାର୍ତ୍ତବୀର୍ଯ୍ୟାର୍ଜୁନ ଜପ",
+          "କାର୍ତ୍ତବୀର୍ଯ୍ୟାର୍ଜୁନ"
+        ],
+        "ne": [
+          "ॐ कार्तवीर्यार्जुनाय नमः",
+          "कार्तवीर्यार्जुन जप",
+          "कार्तवीर्यार्जुन"
+        ],
+        "fr": [
           "om kartaviryarijunaya namah",
-          "kartavirya arjuna japa"
+          "japa kartavirya arjuna",
+          "kartavirya arjuna"
+        ],
+        "de": [
+          "om kartaviryarijunaya namah",
+          "kartavirya arjuna japa",
+          "kartavirya arjuna"
+        ],
+        "es": [
+          "om kartaviryarijunaya namah",
+          "japa kartavirya arjuna",
+          "kartavirya arjuna"
+        ],
+        "pt": [
+          "om kartaviryarijunaya namah",
+          "japa kartavirya arjuna",
+          "kartavirya arjuna"
+        ],
+        "id": [
+          "om kartaviryarijunaya namah",
+          "japa kartavirya arjuna",
+          "kartavirya arjuna"
+        ],
+        "th": [
+          "โอม กรรตวีรยารชุนายะ นะมะห์",
+          "สวดกรรตวีรยารชุน",
+          "กรรตวีรยารชุน"
         ]
       },
       "audio": ""

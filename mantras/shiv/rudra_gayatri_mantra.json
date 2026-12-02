@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "रुद्र गायत्री मंत्र",
-    "en": "Rudra Gayatri Mantra"
+    "en": "Rudra Gayatri Mantra",
+    "sa": "रुद्रगायत्रीमन्त्रः",
+    "pa": "ਰੁਦਰ ਗਾਇਤਰੀ ਮੰਤਰ",
+    "gu": "રુદ્ર ગાયત્રી મંત્ર",
+    "mr": "रुद्र गायत्री मंत्र",
+    "bn": "রুদ্র গায়ত্রী মন্ত্র",
+    "as": "ৰুদ্ৰ গায়ত্ৰী মন্ত্ৰ",
+    "ta": "ருத்ர காயத்ரி மந்திரம்",
+    "te": "రుద్ర గాయత్రీ మంత్రం",
+    "kn": "ರುದ್ರ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+    "ml": "രുദ്ര ഗായത്രി മന്ത്രം",
+    "or": "ରୁଦ୍ର ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+    "ne": "रुद्र गायत्री मन्त्र",
+    "fr": "Mantra Rudra Gayatri",
+    "de": "Rudra-Gayatri-Mantra",
+    "es": "Mantra Rudra Gayatri",
+    "pt": "Mantra Rudra Gayatri",
+    "id": "Mantra Rudra Gayatri",
+    "th": "มนต์รุทร คายตรี"
   },
   "mantras": [
     {
       "id": "rudra_gayatri_mantra",
       "title": {
         "hi": "रुद्र गायत्री मंत्र",
-        "en": "Rudra Gayatri Mantra"
+        "en": "Rudra Gayatri Mantra",
+        "sa": "रुद्रगायत्रीमन्त्रः",
+        "pa": "ਰੁਦਰ ਗਾਇਤਰੀ ਮੰਤਰ",
+        "gu": "રુદ્ર ગાયત્રી મંત્ર",
+        "mr": "रुद्र गायत्री मंत्र",
+        "bn": "রুদ্র গায়ত্রী মন্ত্র",
+        "as": "ৰুদ্ৰ গায়ত্ৰী মন্ত্ৰ",
+        "ta": "ருத்ர காயத்ரி மந்திரம்",
+        "te": "రుద్ర గాయత్రీ మంత్రం",
+        "kn": "ರುದ್ರ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+        "ml": "രുദ്ര ഗായത്രി മന്ത്രം",
+        "or": "ରୁଦ୍ର ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+        "ne": "रुद्र गायत्री मन्त्र",
+        "fr": "Mantra Rudra Gayatri",
+        "de": "Rudra-Gayatri-Mantra",
+        "es": "Mantra Rudra Gayatri",
+        "pt": "Mantra Rudra Gayatri",
+        "id": "Mantra Rudra Gayatri",
+        "th": "มนต์รุทร คายตรี"
       },
       "mantra": {
         "hi": "ॐ तत्पुरुषाय विद्महे महादेवाय धीमहि । तन्नो रुद्रः प्रचोदयात् ॥",
-        "en": "Om Tatpurushaya Vidmahe Mahadevaya Dhimahi, Tanno Rudrah Prachodayat."
+        "en": "Om Tatpurushaya Vidmahe Mahadevaya Dhimahi, Tanno Rudrah Prachodayat.",
+        "sa": "ॐ तत्पुरुषाय विद्महे महादेवाय धीमहि । तन्नो रुद्रः प्रचोदयात् ॥",
+        "pa": "ॐ ਤਤ੍ਪੁਰੁਸ਼ਾਯ ਵਿਦ੍ਮਹੇ ਮਹਾਦੇਵਾਯ ਧੀਮਹਿ । ਤਨ੍ਨੋ ਰੁਦ੍ਰਹ ਪ੍ਰਚੋਦਯਾਤ੍ ॥",
+        "gu": "ૐ તત્પુરુષાય વિદ્મહે મહાદેવાય ધીમહિ । તન્નો રુદ્રઃ પ્રચોદયાત્ ॥",
+        "mr": "ॐ तत्पुरुषाय विद्महे महादेवाय धीमहि । तन्नो रुद्रः प्रचोदयात् ॥",
+        "bn": "ॐ তত্পুরুষায বিদ্মহে মহাদেবায ধীমহি । তন্নো রুদ্রঃ প্রচোদযাত্ ॥",
+        "as": "ॐ তত্পুৰুষায ৱিদ্মহে মহাদেৱায ধীমহি । তন্নো ৰুদ্ৰঃ প্ৰচোদযাত্ ॥",
+        "ta": "ஓம் தத்புருஷாய வித்மஹே மஹாதேவாய தீமஹி . தந்நோ ருத்ரஃ ப்ரசோதயாத் ..",
+        "te": "ఓం తత్పురుషాయ విద్మహే మహాదేవాయ ధీమహి । తన్నో రుద్రః ప్రచోదయాత్ ॥",
+        "kn": "ಓಂ ತತ್ಪುರುಷಾಯ ವಿದ್ಮಹೇ ಮಹಾದೇವಾಯ ಧೀಮಹಿ । ತನ್ನೋ ರುದ್ರಃ ಪ್ರಚೋದಯಾತ್ ॥",
+        "ml": "ഓം തത്പുരുഷായ വിദ്മഹേ മഹാദേവായ ധീമഹി । തന്നോ രുദ്രഃ പ്രചോദയാത് ॥",
+        "or": "ଓଁ ତତ୍ପୁରୁଷାଯ ବିଦ୍ମହେ ମହାଦେବାଯ ଧୀମହି । ତନ୍ନୋ ରୁଦ୍ରଃ ପ୍ରଚୋଦଯାତ୍ ॥",
+        "ne": "ॐ तत्पुरुषाय विद्महे महादेवाय धीमहि । तन्नो रुद्रः प्रचोदयात् ॥",
+        "fr": "Om Tatpurushaya Vidmahe Mahadevaya Dhimahi, Tanno Rudrah Prachodayat.",
+        "de": "Om Tatpurushaya Vidmahe Mahadevaya Dhimahi, Tanno Rudrah Prachodayat.",
+        "es": "Om Tatpurushaya Vidmahe Mahadevaya Dhimahi, Tanno Rudrah Prachodayat.",
+        "pt": "Om Tatpurushaya Vidmahe Mahadevaya Dhimahi, Tanno Rudrah Prachodayat.",
+        "id": "Om Tatpurushaya Vidmahe Mahadevaya Dhimahi, Tanno Rudrah Prachodayat.",
+        "th": "Om Tatpurushaya Vidmahe Mahadevaya Dhimahi, Tanno Rudrah Prachodayat."
       },
       "description": {
         "hi": "रुद्र गायत्री मंत्र भगवान रुद्र और महादेव के ध्यान के लिए प्रचलित गायत्री-शैली का शिव मंत्र है। इसमें साधक रुद्र के दिव्य स्वरूप का ध्यान करते हुए अंतःकरण में प्रकाश, विवेक और आध्यात्मिक प्रेरणा की प्रार्थना करता है। यह मंत्र ध्यान, प्रातःकालीन उपासना और शिव साधना में जपा जाता है।",
-        "en": "The Rudra Gayatri Mantra is a traditional Gayatri-style Shiva prayer focused on Rudra and Mahadeva. It invokes Rudra while seeking inner illumination, discernment, and spiritual inspiration. It is used in meditation, morning worship, and Shiva spiritual practice."
+        "en": "The Rudra Gayatri Mantra is a traditional Gayatri-style Shiva prayer focused on Rudra and Mahadeva. It invokes Rudra while seeking inner illumination, discernment, and spiritual inspiration. It is used in meditation, morning worship, and Shiva spiritual practice.",
+        "sa": "रुद्रगायत्रीमन्त्रः भगवतः रुद्रस्य महादेवस्य च ध्यानाय प्रचलितः गायत्रीच्छन्दोबद्धः शिवमन्त्रः अस्ति। अस्मिन् साधकः रुद्रस्य दिव्यरूपं ध्यायन् अन्तःकरणे प्रकाशं विवेकम् आध्यात्मिकप्रेरणां च प्रार्थयति। अयं मन्त्रः ध्यानाय प्रातःकालीनायै उपासनायै शिवसाधनायै च जप्यते।",
+        "pa": "ਰੁਦਰ ਗਾਇਤਰੀ ਮੰਤਰ ਭਗਵਾਨ ਰੁਦਰ ਅਤੇ ਮਹਾਦੇਵ ਦੇ ਧਿਆਨ ਲਈ ਪ੍ਰਚਲਿਤ ਗਾਇਤਰੀ ਸ਼ੈਲੀ ਦਾ ਸ਼ਿਵ ਮੰਤਰ ਹੈ। ਇਸ ਵਿੱਚ ਸਾਧਕ ਰੁਦਰ ਦੇ ਦਿਵਯ ਸਰੂਪ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹੋਏ ਅੰਤਹਕਰਨ ਵਿੱਚ ਪ੍ਰਕਾਸ਼, ਵਿਵੇਕ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਨਾ ਦੀ ਪ੍ਰਾਰਥਨਾ ਕਰਦਾ ਹੈ। ਇਹ ਮੰਤਰ ਧਿਆਨ, ਸਵੇਰ ਦੀ ਪੂਜਾ ਅਤੇ ਸ਼ਿਵ ਸਾਧਨਾ ਵਿੱਚ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "રુદ્ર ગાયત્રી મંત્ર ભગવાન રુદ્ર અને મહાદેવના ધ્યાન માટે પ્રચલિત ગાયત્રી-શૈલીનો શિવ મંત્ર છે. તેમાં સાધક રુદ્રના દિવ્ય સ્વરૂપનું ધ્યાન કરતાં અંતઃકરણમાં પ્રકાશ, વિવેક અને આધ્યાત્મિક પ્રેરણાની પ્રાર્થના કરે છે. આ મંત્ર ધ્યાન, પ્રાતઃકાલીન ઉપાસના અને શિવ સાધનામાં જપવામાં આવે છે.",
+        "mr": "रुद्र गायत्री मंत्र हा भगवान रुद्र आणि महादेवाच्या ध्यानासाठी प्रचलित गायत्री-शैलीचा शिव मंत्र आहे. यामध्ये साधक रुद्राच्या दिव्य स्वरूपाचे ध्यान करत अंतःकरणात प्रकाश, विवेक आणि आध्यात्मिक प्रेरणेची प्रार्थना करतो. हा मंत्र ध्यान, प्रातःकालीन उपासना आणि शिव साधनेत जपला जातो.",
+        "bn": "রুদ্র গায়ত্রী মন্ত্র ভগবান রুদ্র ও মহাদেবের ধ্যানের জন্য প্রচলিত গায়ত্রী-ছন্দের শিব মন্ত্র। এতে সাধক রুদ্রের ধ্যান করে অন্তরের আলোক, বিবেক ও আধ্যাত্মিক প্রেরণার প্রার্থনা করেন। ধ্যান, প্রাতঃকালীন উপাসনা ও শিব সাধনায় এই মন্ত্র জপ করা হয়।",
+        "as": "ৰুদ্ৰ গায়ত্ৰী মন্ত্ৰ ভগৱান ৰুদ্ৰ আৰু মহাদেৱৰ ধ্যানৰ বাবে প্ৰচলিত গায়ত্ৰী-শৈলীৰ শিৱ মন্ত্ৰ। ইয়াত সাধকে ৰুদ্ৰৰ ধ্যান কৰি অন্তৰত পোহৰ, বিবেক আৰু আধ্যাত্মিক প্ৰেৰণাৰ প্ৰাৰ্থনা কৰে। ধ্যান, পুৱাৰ উপাসনা আৰু শিৱ সাধনাত এই মন্ত্ৰ জপ কৰা হয়।",
+        "ta": "ருத்ர காயத்ரி மந்திரம் ருத்ரனையும் மகாதேவனையும் தியானிக்கும் பாரம்பரிய காயத்ரி வடிவ சிவ மந்திரமாகும். அக ஒளி, பகுத்தறிவு மற்றும் ஆன்மீக உத்வேகத்தை வேண்டி தியானம், காலை வழிபாடு மற்றும் சிவ சாதனையில் இது ஜபிக்கப்படுகிறது.",
+        "te": "రుద్ర గాయత్రీ మంత్రం రుద్రుడు మరియు మహాదేవుని ధ్యానం కోసం ఉద్దేశించిన సంప్రదాయ గాయత్రీ శైలి శివ మంత్రం. అంతరంగిక జ్ఞానోదయం, వివేకం మరియు ఆధ్యాత్మిక ప్రేరణను కోరుతూ ధ్యానంలో మరియు ప్రాతఃకాల పూజలో దీనిని జపిస్తారు.",
+        "kn": "ರುದ್ರ ಗಾಯತ್ರಿ ಮಂತ್ರವು ರುದ್ರ ಮತ್ತು ಮಹಾದೇವನನ್ನು ಧ್ಯಾನಿಸುವ ಸಾಂಪ್ರದಾಯಿಕ ಗಾಯತ್ರಿ ಶೈಲಿಯ ಶಿವ ಮಂತ್ರವಾಗಿದೆ. ಆಂತರಿಕ ಜ್ಞಾನ, ವಿವೇಕ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಗಾಗಿ ಧ್ಯಾನ, ಪ್ರಾತಃಕಾಲದ ಪೂಜೆ ಮತ್ತು ಶಿವ ಸಾಧನೆಯಲ್ಲಿ ಇದನ್ನು ಜಪಿಸಲಾಗುತ್ತದೆ.",
+        "ml": "രുദ്ര ഗായത്രി മന്ത്രം രുദ്രനെയും മഹാദേവനെയും ധ്യാനിക്കുന്നതിനുള്ള പരമ്പരാഗത ഗായത്രി ശൈലിയിലുള്ള ശിവമന്ത്രമാണ്. ആന്തരിക പ്രകാശവും വിവേകവും ആത്മീയ പ്രചോദനവും തേടിക്കൊണ്ട് ധ്യാനത്തിലും പ്രഭാത പ്രാർത്ഥനയിലും ഇത് ജപിക്കുന്നു.",
+        "or": "ରୁଦ୍ର ଗାୟତ୍ରୀ ମନ୍ତ୍ର ଭଗବାନ ରୁଦ୍ର ଏବଂ ମହାଦେବଙ୍କ ଧ୍ୟାନ ପାଇଁ ପ୍ରଚଳିତ ଗାୟତ୍ରୀ-ଶୈଳୀର ଶିବ ମନ୍ତ୍ର। ଅନ୍ତଃକରଣରେ ଆଲୋକ, ବିବେକ ଓ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣା ପାଇଁ ଧ୍ୟାନ, ପ୍ରାତଃକାଳୀନ ଉପାସନା ଓ ଶିବ ସାଧନାରେ ଏହା ଜପ କରାଯାଏ।",
+        "ne": "रुद्र गायत्री मन्त्र भगवान् रुद्र र महादेवको ध्यानका लागि प्रचलित गायत्री-शैलीको शिव मन्त्र हो। यसमा साधकले रुद्रको दिव्य स्वरूपको ध्यान गर्दै अन्तःकरणमा प्रकाश, विवेक र आध्यात्मिक प्रेरणाको प्रार्थना गर्दछन्। यो मन्त्र ध्यान, प्रातःकालीन उपासना र शिव साधनामा जपिन्छ।",
+        "fr": "Le mantra Rudra Gayatri est une prière traditionnelle de style Gayatri dédiée à Rudra et Mahadeva. Il invoque Rudra tout en demandant l'illumination intérieure, le discernement et l'inspiration spirituelle. Il est utilisé dans la méditation et le culte matinal.",
+        "de": "Das Rudra-Gayatri-Mantra ist ein traditionelles Gebet im Gayatri-Stil, das sich an Rudra und Mahadeva richtet. Es ruft Rudra an und bittet um innere Erleuchtung, Urteilskraft und spirituelle Inspiration. Es wird in der Meditation und morgendlichen Verehrung gechantet.",
+        "es": "El mantra Rudra Gayatri es una oración tradicional al estilo Gayatri enfocada en Rudra y Mahadeva. Invoca a Rudra buscando iluminación interior, discernimiento e inspiración espiritual. Se utiliza en la meditación y el culto matutino.",
+        "pt": "O mantra Rudra Gayatri é uma prece tradicional no estilo Gayatri dedicada a Rudra e Mahadeva. Invoca Rudra em busca de iluminação interior, discernimento e inspiração espiritual, sendo usado na meditação e na adoração matinal.",
+        "id": "Mantra Rudra Gayatri adalah doa tradisional bergaya Gayatri yang berpusat pada Rudra dan Mahadewa. Mantra ini menyeru Rudra sembari memohon pencerahan batin, kebijaksanaan, dan inspirasi spiritual dalam meditasi serta pemujaan pagi.",
+        "th": "มนต์รุทร คายตรี เป็นบทสวดแบบคายตรีดั้งเดิมที่มุ่งเน้นพระรุทระและมหาเทพ เพื่ออัญเชิญแสงสว่างภายใน วิจารณญาณ และแรงบันดาลใจทางจิตวิญญาณ นิยมใช้ในการทำสมาธิ การบูชายามเช้า และการปฏิบัติธรรม"
       },
       "meaning": {
         "hi": "हम उस परम पुरुष और महादेव का ध्यान करते हैं; वे रुद्र हमारे अंतःकरण को प्रकाशित और प्रेरित करें।",
-        "en": "We meditate upon the Supreme Person and Mahadeva; may Rudra illuminate and inspire our inner understanding."
+        "en": "We meditate upon the Supreme Person and Mahadeva; may Rudra illuminate and inspire our inner understanding.",
+        "sa": "तं परमपुरुषं महादेवं धीमहि; सः रुद्रः अस्माकम् अन्तःकरणं प्रकाशयतु प्रेरयतु च।",
+        "pa": "ਅਸੀਂ ਉਸ ਪਰਮ ਪੁਰਸ਼ ਅਤੇ ਮਹਾਦੇਵ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ; ਉਹ ਰੁਦਰ ਸਾਡੇ ਅੰਤਹਕਰਨ ਨੂੰ ਪ੍ਰਕਾਸ਼ਿਤ ਅਤੇ ਪ੍ਰੇਰਿਤ ਕਰਨ।",
+        "gu": "અમે તે પરમ પુરુષ અને મહાદેવનું ધ્યાન ધરીએ છીએ; તે રુદ્ર અમારા અંતઃકરણને પ્રકાશિત અને પ્રેરિત કરે.",
+        "mr": "आम्ही त्या परम पुरुष आणि महादेवाचे ध्यान करतो; ते रुद्र आमच्या अंतःकरणाला प्रकाशित आणि प्रेरित करोत.",
+        "bn": "আমরা সেই পরম পুরুষ ও মহাদেবের ধ্যান করি; রুদ্র যেন আমাদের অন্তরের বোধকে আলোকিত ও অনুপ্রাণিত করেন।",
+        "as": "আমি সেই পৰম পুৰুষ আৰু মহাদেৱৰ ধ্যান কৰোঁ; ৰুদ্ৰই যেন আমাৰ অন্তঃকৰণক আলোকিত আৰু অনুপ্ৰাণিত কৰে।",
+        "ta": "அந்தப் பரம புருஷனையும் மகாதேவனையும் தியானிக்கிறோம்; ருத்ரர் நம் அக உணர்வை ஒளிரச் செய்து வழிகாட்டுவாராக.",
+        "te": "ఆ పరమ పురుషుని మరియు మహాదేవుని మేము ధ్యానిస్తున్నాము; ఆ రుద్రుడు మా అంతరంగాన్ని ప్రకాశింపజేసి ప్రేరేపించుగాక.",
+        "kn": "ಆ ಪರಮ ಪುರುಷ ಮತ್ತು ಮಹಾದೇವನನ್ನು ನಾವು ಧ್ಯಾನಿಸುತ್ತೇವೆ; ಆ ರುದ್ರನು ನಮ್ಮ ಅಂತರಂಗವನ್ನು ಬೆಳಗಿಸಿ ಪ್ರೇರೇಪಿಸಲಿ.",
+        "ml": "ആ പരമപുരുഷനെയും മഹാദേവനെയും നാം ധ്യാനിക്കുന്നു; ആ രുദ്രൻ നമ്മുടെ അന്തഃകരണത്തെ പ്രകാശിപ്പിക്കുകയും പ്രചോദിപ്പിക്കുകയും ചെയ്യട്ടെ.",
+        "or": "ଆମେ ସେହି ପରମ ପୁରୁଷ ଓ ମହାଦେବଙ୍କ ଧ୍ୟାନ କରୁଛୁ; ସେହି ରୁଦ୍ର ଆମ ଅନ୍ତଃକରଣକୁ ଆଲୋକିତ ଓ ପ୍ରେରିତ କରନ୍ତୁ।",
+        "ne": "हामी ती परम पुरुष र महादेवको ध्यान गर्दछौँ; ती रुद्रले हाम्रो अन्तःकरणलाई प्रकाशित र प्रेरित गरून्।",
+        "fr": "Nous méditons sur la Personne Suprême et Mahadeva ; puisse Rudra illuminer et inspirer notre compréhension intérieure.",
+        "de": "Wir meditieren über das höchste Wesen und Mahadeva; möge Rudra unsere innere Erkenntnis erleuchten und inspirieren.",
+        "es": "Meditamos en el Ser Supremo y Mahadeva; que Rudra ilumine e inspire nuestra comprensión interior.",
+        "pt": "Meditamos na Pessoa Suprema e em Mahadeva; que Rudra ilumine e inspire nossa compreensão interior.",
+        "id": "Kami bermeditasi kepada Pribadi Tertinggi dan Mahadewa; semoga Rudra menerangi dan mengilhami pemahaman batin kami.",
+        "th": "เราขอเพ่งพินิจถึงพระบรมบุรุษและมหาเทพ ขอพระรุทระทรงส่องสว่างและดลใจให้ความเข้าใจภายในของเราแจ่มแจ้งด้วยเทอญ"
       },
       "keywords": {
         "hi": [
@@ -73,6 +163,144 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "रुद्रगायत्री",
+          "शिवगायत्री",
+          "रुद्रमन्त्रः",
+          "महादेवः",
+          "शिवजपः",
+          "रुद्रध्यानम्"
+        ],
+        "pa": [
+          "ਰੁਦਰ ਗਾਇਤਰੀ",
+          "ਸ਼ਿਵ ਗਾਇਤਰੀ",
+          "ਰੁਦਰ ਮੰਤਰ",
+          "ਮਹਾਦੇਵ",
+          "ਸ਼ਿਵ ਜਾਪ",
+          "ਰੁਦਰ ਧਿਆਨ"
+        ],
+        "gu": [
+          "રુદ્ર ગાયત્રી",
+          "શિવ ગાયત્રી",
+          "રુદ્ર મંત્ર",
+          "મહાદેવ",
+          "શિવ જાપ",
+          "રુદ્ર ધ્યાન"
+        ],
+        "mr": [
+          "रुद्र गायत्री",
+          "शिव गायत्री",
+          "रुद्र मंत्र",
+          "महादेव",
+          "शिव जप",
+          "रुद्र ध्यान"
+        ],
+        "bn": [
+          "রুদ্র গায়ত্রী",
+          "শিব গায়ত্রী",
+          "রুদ্র মন্ত্র",
+          "মহাদেব",
+          "শিব জপ",
+          "রুদ্র ধ্যান"
+        ],
+        "as": [
+          "ৰুদ্ৰ গায়ত্ৰী",
+          "শিৱ গায়ত্ৰী",
+          "ৰুদ্ৰ মন্ত্ৰ",
+          "মহাদেৱ",
+          "শিৱ জপ",
+          "ৰুদ্ৰ ধ্যান"
+        ],
+        "ta": [
+          "ருத்ர காயத்ரி",
+          "சிவ காயத்ரி",
+          "ருத்ர மந்திரம்",
+          "மகாதேவன்",
+          "சிவ ஜபம்",
+          "ருத்ர தியானம்"
+        ],
+        "te": [
+          "రుద్ర గాయత్రి",
+          "శివ గాయత్రి",
+          "రుద్ర మంత్రం",
+          "మహాదేవ",
+          "శివ జపం",
+          "రుద్ర ధ్యానం"
+        ],
+        "kn": [
+          "ರುದ್ರ ಗಾಯತ್ರಿ",
+          "ಶಿವ ಗಾಯತ್ರಿ",
+          "ರುದ್ರ ಮಂತ್ರ",
+          "ಮಹಾದೇವ",
+          "ಶಿವ ಜಪ",
+          "ರುದ್ರ ಧ್ಯಾನ"
+        ],
+        "ml": [
+          "രുദ്ര ഗായത്രി",
+          "ശിവ ഗായത്രി",
+          "രുദ്ര മന്ത്രം",
+          "മഹാദേവൻ",
+          "ശിവ ജപം",
+          "രുദ്ര ധ്യാനം"
+        ],
+        "or": [
+          "ରୁଦ୍ର ଗାୟତ୍ରୀ",
+          "ଶିବ ଗାୟତ୍ରୀ",
+          "ରୁଦ୍ର ମନ୍ତ୍ର",
+          "ମହାଦେବ",
+          "ଶିବ ଜପ",
+          "ରୁଦ୍ର ଧ୍ୟାନ"
+        ],
+        "ne": [
+          "रुद्र गायत्री",
+          "शिव गायत्री",
+          "रुद्र मन्त्र",
+          "महादेव",
+          "शिव जप",
+          "रुद्र ध्यान"
+        ],
+        "fr": [
+          "rudra gayatri",
+          "shiva gayatri",
+          "mantra rudra",
+          "mahadev",
+          "méditation rudra"
+        ],
+        "de": [
+          "rudra gayatri",
+          "shiva gayatri",
+          "rudra mantra",
+          "mahadev",
+          "rudra meditation"
+        ],
+        "es": [
+          "rudra gayatri",
+          "shiva gayatri",
+          "mantra rudra",
+          "mahadev",
+          "meditación rudra"
+        ],
+        "pt": [
+          "rudra gayatri",
+          "shiva gayatri",
+          "mantra rudra",
+          "mahadev",
+          "meditação rudra"
+        ],
+        "id": [
+          "rudra gayatri",
+          "siwa gayatri",
+          "mantra rudra",
+          "mahadewa",
+          "meditasi rudra"
+        ],
+        "th": [
+          "รุทร คายตรี",
+          "ศิวะ คายตรี",
+          "มนต์รุทระ",
+          "มหาเทพ",
+          "สมาธิ"
         ]
       },
       "audio": "rudra_gayatri_mantra.mp3"

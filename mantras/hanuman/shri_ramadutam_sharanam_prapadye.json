@@ -4,26 +4,116 @@
   "category": "hanuman",
   "title": {
     "hi": "श्रीरामदूतं शरणं प्रपद्ये",
-    "en": "Shri Ramadutam Sharanam Prapadye"
+    "en": "Shri Ramadutam Sharanam Prapadye",
+    "sa": "श्रीरामदूतं शरणं प्रपद्ये",
+    "pa": "ਸ੍ਰੀ ਰਾਮਦੂਤਮ ਸ਼ਰਣਮ ਪ੍ਰਪਦਯੇ",
+    "gu": "શ્રીરામદૂતં શરણં પ્રપદ્યે",
+    "mr": "श्रीरामदूतं शरणं प्रपद्ये",
+    "bn": "শ্রীরামদূতং শরণং প্রপদ্যে",
+    "as": "শ্ৰীৰামদূতং শৰণং প্ৰপদ্যে",
+    "ta": "ஸ்ரீ ராமதூதம் சரணம் பிரபத்யே",
+    "te": "శ్రీరామదూతం శరణం ప్రపద్యే",
+    "kn": "ಶ್ರೀರಾಮದೂತಂ ಶರಣಂ ಪ್ರಪದ್ಯೇ",
+    "ml": "ശ്രീരാമദൂതം ശരണം പ്രപദ്യേ",
+    "or": "ଶ୍ରୀରାମଦୂତଂ ଶରଣଂ ପ୍ରପଦ୍ୟେ",
+    "ne": "श्रीरामदूतं शरणं प्रपद्ये",
+    "fr": "Shri Ramadutam Sharanam Prapadye",
+    "de": "Shri Ramadutam Sharanam Prapadye",
+    "es": "Shri Ramadutam Sharanam Prapadye",
+    "pt": "Shri Ramadutam Sharanam Prapadye",
+    "id": "Shri Ramadutam Sharanam Prapadye",
+    "th": "ศรีรามทูตัง ศะระณัง ประปัทเย (Shri Ramadutam Sharanam Prapadye)"
   },
   "mantras": [
     {
       "id": "shri_ramadutam_sharanam_prapadye",
       "title": {
         "hi": "श्रीरामदूतं शरणं प्रपद्ये",
-        "en": "Shri Ramadutam Sharanam Prapadye"
+        "en": "Shri Ramadutam Sharanam Prapadye",
+        "sa": "श्रीरामदूतं शरणं प्रपद्ये",
+        "pa": "ਸ੍ਰੀ ਰਾਮਦੂਤਮ ਸ਼ਰਣਮ ਪ੍ਰਪਦਯੇ",
+        "gu": "શ્રીરામદૂતં શરણં પ્રપદ્યે",
+        "mr": "श्रीरामदूतं शरणं प्रपद्ये",
+        "bn": "শ্রীরামদূতং শরণং প্রপদ্যে",
+        "as": "শ্ৰীৰামদূতং শৰণং প্ৰপদ্যে",
+        "ta": "ஸ்ரீ ராமதூதம் சரணம் பிரபத்யே",
+        "te": "శ్రీరామదూతం శరణం ప్రపద్యే",
+        "kn": "ಶ್ರೀರಾಮದೂತಂ ಶರಣಂ ಪ್ರಪದ್ಯೇ",
+        "ml": "ശ്രീരാമദൂതം ശരണം പ്രപദ്യേ",
+        "or": "ଶ୍ରୀରାମଦୂତଂ ଶରଣଂ ପ୍ରପଦ୍ୟେ",
+        "ne": "श्रीरामदूतं शरणं प्रपद्ये",
+        "fr": "Shri Ramadutam Sharanam Prapadye",
+        "de": "Shri Ramadutam Sharanam Prapadye",
+        "es": "Shri Ramadutam Sharanam Prapadye",
+        "pt": "Shri Ramadutam Sharanam Prapadye",
+        "id": "Shri Ramadutam Sharanam Prapadye",
+        "th": "ศรีรามทูตัง ศะระณัง ประปัทเย (Shri Ramadutam Sharanam Prapadye)"
       },
       "mantra": {
         "hi": "श्रीरामदूतं शरणं प्रपद्ये॥",
-        "en": "Śrī Rāmadūtaṁ Śaraṇaṁ Prapadye"
+        "en": "Śrī Rāmadūtaṁ Śaraṇaṁ Prapadye",
+        "sa": "श्रीरामदूतं शरणं प्रपद्ये॥",
+        "pa": "ਸ਼੍ਰੀਰਾਮਦੂਤਂ ਸ਼ਰਣਂ ਪ੍ਰਪਦ੍ਯੇ॥",
+        "gu": "શ્રીરામદૂતં શરણં પ્રપદ્યે॥",
+        "mr": "श्रीरामदूतं शरणं प्रपद्ये॥",
+        "bn": "শ্রীরামদূতং শরণং প্রপদ্যে॥",
+        "as": "শ্ৰীৰামদূতং শৰণং প্ৰপদ্যে॥",
+        "ta": "ஶ்ரீராமதூதம் ஶரணம் ப்ரபத்யே..",
+        "te": "శ్రీరామదూతం శరణం ప్రపద్యే॥",
+        "kn": "ಶ್ರೀರಾಮದೂತಂ ಶರಣಂ ಪ್ರಪದ್ಯೇ॥",
+        "ml": "ശ്രീരാമദൂതം ശരണം പ്രപദ്യേ॥",
+        "or": "ଶ୍ରୀରାମଦୂତଂ ଶରଣଂ ପ୍ରପଦ୍ଯେ॥",
+        "ne": "श्रीरामदूतं शरणं प्रपद्ये॥",
+        "fr": "Śrī Rāmadūtaṁ Śaraṇaṁ Prapadye",
+        "de": "Śrī Rāmadūtaṁ Śaraṇaṁ Prapadye",
+        "es": "Śrī Rāmadūtaṁ Śaraṇaṁ Prapadye",
+        "pt": "Śrī Rāmadūtaṁ Śaraṇaṁ Prapadye",
+        "id": "Śrī Rāmadūtaṁ Śaraṇaṁ Prapadye",
+        "th": "Śrī Rāmadūtaṁ Śaraṇaṁ Prapadye"
       },
       "description": {
         "hi": "भगवान हनुमान को श्रीराम के दिव्य दूत के रूप में पूर्ण समर्पण व्यक्त करने वाला मंत्र।",
-        "en": "A mantra expressing complete surrender to Lord Hanuman as the divine messenger of Lord Rama."
+        "en": "A mantra expressing complete surrender to Lord Hanuman as the divine messenger of Lord Rama.",
+        "sa": "श्रीरामस्य दिव्यदूतरूपेण भगवन्तं हनुमन्तं प्रति पूर्णसमर्पणं प्रकटयन् मन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਹਨੂੰਮਾਨ ਨੂੰ ਸ੍ਰੀ ਰਾਮ ਦੇ ਬ੍ਰਹਮ ਦੂਤ ਵਜੋਂ ਪੂਰਨ ਸਮਰਪਣ ਪ੍ਰਗਟ ਕਰਨ ਵਾਲਾ ਮੰਤਰ।",
+        "gu": "ભગવાન હનુમાનને શ્રીરામના દિવ્ય દૂત તરીકે પૂર્ણ સમર્પણ વ્યક્ત કરતો મંત્ર.",
+        "mr": "भगवान हनुमानांना श्रीरामांचे दिव्य दूत मानून पूर्ण शरणागती व्यक्त करणारा मंत्र.",
+        "bn": "শ্রীরামের দিব্য দূত হিসেবে ভগবান হনুমানের প্রতি সম্পূর্ণ সমর্পণ প্রকাশের মন্ত্র।",
+        "as": "শ্ৰীৰামৰ দিব্য দূত হিচাপে ভগৱান হনুমানৰ প্ৰতি পূৰ্ণ সমৰ্পণ প্ৰকাশ কৰা মন্ত্ৰ।",
+        "ta": "ஸ்ரீ ராமரின் தெய்வீகத் தூதரான பகவான் ஹனுமானிடம் முழுமையான சரணாகதியை வெளிப்படுத்தும் மந்திரம்.",
+        "te": "శ్రీరాముని దివ్య దూతగా భగవాన్ హనుమంతునికి సంపూర్ణ శరణాగతిని తెలిపే మంత్రం.",
+        "kn": "ಶ್ರೀರಾಮನ ದಿವ್ಯ ದೂತನಾದ ಭಗವಾನ್ ಹನುಮಂತನಿಗೆ ಸಂಪೂರ್ಣ ಶರಣಾಗತಿಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುವ ಮಂತ್ರ.",
+        "ml": "ശ്രീരാമന്റെ ദിവ്യദൂതനായ ഭഗവാൻ ഹനുമാന് പൂർണ്ണമായ സമർപ്പണം പ്രകടിപ്പിക്കുന്ന മന്ത്രം.",
+        "or": "ଶ୍ରୀରାମଙ୍କ ଦିବ୍ୟ ଦୂତ ଭାବେ ଭଗବାନ ହନୁମାନଙ୍କୁ ପୂର୍ଣ୍ଣ ସମର୍ପଣ ପ୍ରକାଶ କରୁଥିବା ମନ୍ତ୍ର।",
+        "ne": "भगवान् हनुमान्‌लाई श्रीरामका दिव्य दूतका रूपमा पूर्ण समर्पण व्यक्त गर्ने मन्त्र।",
+        "fr": "Mantra exprimant un abandon complet au Seigneur Hanuman, le messager divin du Seigneur Rama.",
+        "de": "Ein Mantra, das die völlige Hingabe an Herrn Hanuman als göttlichen Boten von Herrn Rama ausdrückt.",
+        "es": "Mantra que expresa entrega total al Señor Hanuman como mensajero divino del Señor Rama.",
+        "pt": "Mantra que expressa entrega total ao Senhor Hanuman como o mensageiro divino do Senhor Rama.",
+        "id": "Mantra yang mengungkapkan penyerahan diri sepenuhnya kepada Dewa Hanuman sebagai utusan suci Sri Rama.",
+        "th": "มนต์แสดงความศิโรราบและน้อมถวายตัวแด่องค์พระหนุมานในฐานะทูตสวรรค์แห่งพระราม"
       },
       "meaning": {
         "hi": "मैं श्रीराम के दूत हनुमान की शरण ग्रहण करता हूँ।",
-        "en": "I surrender to Hanuman, the divine messenger of Lord Rama."
+        "en": "I surrender to Hanuman, the divine messenger of Lord Rama.",
+        "sa": "अहं श्रीरामस्य दूतं हनुमन्तं शरणं गच्छामि।",
+        "pa": "ਮੈਂ ਸ੍ਰੀ ਰਾਮ ਦੇ ਬ੍ਰਹਮ ਦੂਤ ਹਨੂੰਮਾਨ ਦੀ ਸ਼ਰਨ ਗ੍ਰਹਿਣ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું શ્રીરામના દિવ્ય દૂત હનુમાનનું શરણ ગ્રહણ કરું છું.",
+        "mr": "मी श्रीरामांचे दिव्य दूत हनुमानांची शरण घेतो.",
+        "bn": "আমি শ্রীরামের দিব্য দূত হনুমানের শরণ গ্রহণ করি।",
+        "as": "মই শ্ৰীৰামৰ দিব্য দূত হনুমানৰ শৰণ লওঁ।",
+        "ta": "ஸ்ரீ ராமரின் தெய்வீகத் தூதரான ஹனுமானிடம் நான் சரணடைகிறேன்.",
+        "te": "శ్రీరాముని దివ్య దూత అయిన హనుమంతుని నేను శరణు వేడుతున్నాను.",
+        "kn": "ಶ್ರೀರಾಮನ ದಿವ್ಯ ದೂತನಾದ ಹನುಮಂತನಿಗೆ ನಾನು ಶರಣಾಗುತ್ತೇನೆ.",
+        "ml": "ശ്രീരാമന്റെ ദിവ്യദൂതനായ ഹനുമാനെ ഞാൻ ശരണം പ്രാപിക്കുന്നു.",
+        "or": "ମୁଁ ଶ୍ରୀରାମଙ୍କ ଦିବ୍ୟ ଦୂତ ହନୁମାନଙ୍କ ଶରଣ ଗ୍ରହଣ କରୁଛି।",
+        "ne": "म श्रीरामका दिव्य दूत हनुमान्‌को शरण ग्रहण गर्दछु।",
+        "fr": "Je m'abandonne à Hanuman, le messager divin du Seigneur Rama.",
+        "de": "Ich übergebe mich Hanuman, dem göttlichen Boten von Herrn Rama.",
+        "es": "Me rindo ante Hanuman, el mensajero divino del Señor Rama.",
+        "pt": "Eu me entrego a Hanuman, o mensageiro divino do Senhor Rama.",
+        "id": "Saya berserah diri kepada Hanuman, utusan suci Sri Rama.",
+        "th": "ข้าพเจ้าขอน้อมถวายตัวเข้าพึ่งพระหนุมาน ทูตสวรรค์แห่งองค์พระราม"
       },
       "keywords": {
         "hi": [
@@ -43,6 +133,104 @@
           "hanumant",
           "ram doot",
           "ramdoot"
+        ],
+        "sa": [
+          "रामदूतः",
+          "शरणं प्रपद्ये",
+          "हनुमान्"
+        ],
+        "pa": [
+          "ਰਾਮਦੂਤ",
+          "ਸ਼ਰਣਮ ਪ੍ਰਪਦਯੇ",
+          "ਹਨੂੰਮਾਨ",
+          "ਹਨੂੰਮਾਨ ਜੀ"
+        ],
+        "gu": [
+          "રામદૂત",
+          "શરણં પ્રપદ્યે",
+          "હનુમાન",
+          "હનુમાન જી"
+        ],
+        "mr": [
+          "रामदूत",
+          "शरणं प्रपद्ये",
+          "हनुमान"
+        ],
+        "bn": [
+          "রামদূত",
+          "শরণং প্রপদ্যে",
+          "হনুমান",
+          "হনুমানজি"
+        ],
+        "as": [
+          "ৰামদূত",
+          "শৰণং প্ৰপদ্যে",
+          "হনুমান"
+        ],
+        "ta": [
+          "ராமதூதன்",
+          "சரணம் பிரபத்யே",
+          "ஹனுமான்"
+        ],
+        "te": [
+          "రామదూత",
+          "శరణం ప్రపద్యే",
+          "హనుమంతుడు"
+        ],
+        "kn": [
+          "ರಾಮದೂತ",
+          "ಶರಣಂ ಪ್ರಪದ್ಯೇ",
+          "ಹನುಮಾನ್"
+        ],
+        "ml": [
+          "രാമദൂതൻ",
+          "ശരണം പ്രപദ്യേ",
+          "ഹനുമാൻ"
+        ],
+        "or": [
+          "ରାମଦୂତ",
+          "ଶରଣଂ ପ୍ରପଦ୍ୟେ",
+          "ହନୁମାନ"
+        ],
+        "ne": [
+          "रामदूत",
+          "शरणं प्रपद्ये",
+          "हनुमान्"
+        ],
+        "fr": [
+          "ramaduta",
+          "sharanam prapadye",
+          "hanuman",
+          "ramdoot"
+        ],
+        "de": [
+          "ramaduta",
+          "sharanam prapadye",
+          "hanuman",
+          "ramdoot"
+        ],
+        "es": [
+          "ramaduta",
+          "sharanam prapadye",
+          "hanuman",
+          "ramdoot"
+        ],
+        "pt": [
+          "ramaduta",
+          "sharanam prapadye",
+          "hanuman",
+          "ramdoot"
+        ],
+        "id": [
+          "ramaduta",
+          "sharanam prapadye",
+          "hanuman",
+          "ramdoot"
+        ],
+        "th": [
+          "รามทูต",
+          "ศะระณัง ประปัทเย",
+          "หนุมาน"
         ]
       },
       "audio": ""

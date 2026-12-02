@@ -4,26 +4,116 @@
   "category": "ganesh",
   "title": {
     "hi": "ॐ विघ्नेश्वराय नमः",
-    "en": "Om Vighneshwaraya Namah"
+    "en": "Om Vighneshwaraya Namah",
+    "sa": "ॐ विघ्नेश्वराय नमः",
+    "pa": "ॐ ਵਿਘਨੇਸ਼ਵਰਾਯ ਨਮਹ",
+    "gu": "ૐ વિઘ્નેશ્વરાય નમઃ",
+    "mr": "ॐ विघ्नेश्वराय नमः",
+    "bn": "ॐ বিঘ্নেশ্বরায় নমঃ",
+    "as": "ॐ বিঘ্নেশ্বৰায় নমঃ",
+    "ta": "ஓம் விக்னேஸ்வராய நமஹ",
+    "te": "ఓం విఘ్నేశ్వరాయ నమః",
+    "kn": "ಓಂ ವಿಘ್ನೇಶ್ವರಾಯ ನಮಃ",
+    "ml": "ഓം വിഘ്നേശ്വരായ നമഃ",
+    "or": "ଓଁ ବିଘ୍ନେଶ୍ୱରାୟ ନମଃ",
+    "ne": "ॐ विघ्नेश्वराय नमः",
+    "fr": "Om Vighneshwaraya Namah",
+    "de": "Om Vighneshwaraya Namah",
+    "es": "Om Vighneshwaraya Namah",
+    "pt": "Om Vighneshwaraya Namah",
+    "id": "Om Vighneshwaraya Namah",
+    "th": "โอม วิฆเนศวรายะ นะมะห์"
   },
   "mantras": [
     {
       "id": "om_vighneshwaraya_namah",
       "title": {
         "hi": "ॐ विघ्नेश्वराय नमः",
-        "en": "Om Vighneshwaraya Namah"
+        "en": "Om Vighneshwaraya Namah",
+        "sa": "ॐ विघ्नेश्वराय नमः",
+        "pa": "ॐ ਵਿਘਨੇਸ਼ਵਰਾਯ ਨਮਹ",
+        "gu": "ૐ વિઘ્નેશ્વરાય નમઃ",
+        "mr": "ॐ विघ्नेश्वराय नमः",
+        "bn": "ॐ বিঘ্নেশ্বরায় নমঃ",
+        "as": "ॐ বিঘ্নেশ্বৰায় নমঃ",
+        "ta": "ஓம் விக்னேஸ்வராய நமஹ",
+        "te": "ఓం విఘ్నేశ్వరాయ నమః",
+        "kn": "ಓಂ ವಿಘ್ನೇಶ್ವರಾಯ ನಮಃ",
+        "ml": "ഓം വിഘ്നേശ്വരായ നമഃ",
+        "or": "ଓଁ ବିଘ୍ନେଶ୍ୱରାୟ ନମଃ",
+        "ne": "ॐ विघ्नेश्वराय नमः",
+        "fr": "Om Vighneshwaraya Namah",
+        "de": "Om Vighneshwaraya Namah",
+        "es": "Om Vighneshwaraya Namah",
+        "pt": "Om Vighneshwaraya Namah",
+        "id": "Om Vighneshwaraya Namah",
+        "th": "โอม วิฆเนศวรายะ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ विघ्नेश्वराय नमः॥",
-        "en": "Om Vighneśvarāya Namaḥ"
+        "en": "Om Vighneśvarāya Namaḥ",
+        "sa": "ॐ विघ्नेश्वराय नमः॥",
+        "pa": "ॐ ਵਿਘ੍ਨੇਸ਼੍ਵਰਾਯ ਨਮਹ॥",
+        "gu": "ૐ વિઘ્નેશ્વરાય નમઃ॥",
+        "mr": "ॐ विघ्नेश्वराय नमः॥",
+        "bn": "ॐ বিঘ্নেশ্বরায নমঃ॥",
+        "as": "ॐ ৱিঘ্নেশ্ৱৰায নমঃ॥",
+        "ta": "ஓம் விக்நேஶ்வராய நமஃ..",
+        "te": "ఓం విఘ్నేశ్వరాయ నమః॥",
+        "kn": "ಓಂ ವಿಘ್ನೇಶ್ವರಾಯ ನಮಃ॥",
+        "ml": "ഓം വിഘ്നേശ്വരായ നമഃ॥",
+        "or": "ଓଁ ବିଘ୍ନେଶ୍ବରାଯ ନମଃ॥",
+        "ne": "ॐ विघ्नेश्वराय नमः॥",
+        "fr": "Om Vighneśvarāya Namaḥ",
+        "de": "Om Vighneśvarāya Namaḥ",
+        "es": "Om Vighneśvarāya Namaḥ",
+        "pt": "Om Vighneśvarāya Namaḥ",
+        "id": "Om Vighneśvarāya Namaḥ",
+        "th": "Om Vighneśvarāya Namaḥ"
       },
       "description": {
         "hi": "भगवान गणेश के विघ्नेश्वर स्वरूप का पवित्र नाम मंत्र, जो सभी बाधाओं को दूर करने के लिए जपा जाता है।",
-        "en": "A sacred mantra dedicated to Lord Ganesha as Vighneshwara, the remover of obstacles."
+        "en": "A sacred mantra dedicated to Lord Ganesha as Vighneshwara, the remover of obstacles.",
+        "sa": "भगवतः गणेशस्य विघ्नेश्वरस्वरूपस्य पवित्रः नाममन्त्रः, यः सर्वासां बाधानां निवारणाय जप्यते।",
+        "pa": "ਭਗਵਾਨ ਗਣੇਸ਼ ਦੇ ਵਿਘਨੇਸ਼ਵਰ ਸਰੂਪ ਦਾ ਪਵਿੱਤਰ ਨਾਮ ਮੰਤਰ, ਜੋ ਸਾਰੀਆਂ ਰੁਕਾਵਟਾਂ ਨੂੰ ਦੂਰ ਕਰਨ ਲਈ ਜਪਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "ભગવાન ગણેશના વિઘ્નેશ્વર સ્વરૂપનો પવિત્ર નામ મંત્ર, જે સર્વ અવરોધોને દૂર કરવા માટે જપવામાં આવે છે.",
+        "mr": "भगवान गणेशाच्या विघ्नेश्वर स्वरूपाचा पवित्र नाम मंत्र, जो सर्व अडथळे दूर करण्यासाठी जपला जातो.",
+        "bn": "ভগবান গণেশের বিঘ্নেশ্বর স্বরূপের পবিত্র নাম মন্ত্র, যা সমস্ত বাধা দূর করার জন্য জপ করা হয়।",
+        "as": "ভগৱান গণেশৰ বিঘ্নেশ্বৰ স্বৰূপৰ পৱিত্ৰ নাম মন্ত্ৰ, যাক সকলো বাধা দূৰ কৰিবলৈ জপ কৰা হয়।",
+        "ta": "தடைகளை நீக்கும் விக்னேஸ்வர வடிவில் உள்ள விநாயகப் பெருமானுக்கு அர்ப்பணிக்கப்பட்ட புனித மந்திரம்.",
+        "te": "సకల ఆటంకాలను తొలగించే విఘ్నేశ్వరునిగా గణేశునికి అంకితమైన పవిత్ర మంత్రం.",
+        "kn": "ಎಲ್ಲಾ ಅಡೆತಡೆಗಳನ್ನು ನಿವಾರಿಸುವ ವಿಘ್ನೇಶ್ವರ ರೂಪದ ಗಣೇಶನಿಗೆ ಸಮರ್ಪಿತವಾದ ಪವಿತ್ರ ಮಂತ್ರ.",
+        "ml": "എല്ലാ തടസ്സങ്ങളും നീക്കുന്ന വിഘ്നേശ്വരനായ ഗണപതി ഭഗവാന് സമർപ്പിച്ച പവിത്ര മന്ത്രം.",
+        "or": "ଭଗବାନ ଗଣେଶଙ୍କ ବିଘ୍ନେଶ୍ୱର ସ୍ୱରୂପର ପବିତ୍ର ନାମ ମନ୍ତ୍ର, ଯାହା ସମସ୍ତ ବାଧାବିଘ୍ନ ଦୂର କରିବା ପାଇଁ ଜପ କରାଯାଏ।",
+        "ne": "भगवान् गणेशको विघ्नेश्वर स्वरूपको पवित्र नाम मन्त्र, जुन सबै बाधाहरू हटाउन जपिन्छ।",
+        "fr": "Un mantra sacré dédié au Seigneur Ganesh sous la forme de Vighneshwara, celui qui lève les obstacles.",
+        "de": "Ein heiliges Mantra für Herrn Ganesha als Vighneshwara, den Beseitiger aller Hindernisse.",
+        "es": "Un mantra sagrado dedicado al Señor Ganesha como Vighneshwara, el removedor de obstáculos.",
+        "pt": "Um mantra sagrado dedicado ao Senhor Ganesha como Vighneshwara, o removedor de obstáculos.",
+        "id": "Mantra suci yang dipersembahkan kepada Dewa Ganesha sebagai Vighneshwara, sang penyingkir rintangan.",
+        "th": "มนต์ศักดิ์สิทธิ์แด่พระพิฆเนศในพระนามวิฆเนศวร ผู้ทรงขจัดอุปสรรคทั้งปวง"
       },
       "meaning": {
         "hi": "मैं विघ्नों के स्वामी भगवान गणेश को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Ganesha, the Lord of obstacles."
+        "en": "I bow to Lord Ganesha, the Lord of obstacles.",
+        "sa": "अहं विघ्नानां स्वामिनं भगवन्तं गणेशं प्रणमामि।",
+        "pa": "ਮੈਂ ਵਿਘਨਾਂ ਦੇ ਸੁਆਮੀ ਭਗਵਾਨ ਗਣੇਸ਼ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું વિઘ્નોના સ્વામી ભગવાન ગણેશને પ્રણામ કરું છું.",
+        "mr": "मी विघ्नांचा स्वामी भगवान गणेशाला वंदन करतो.",
+        "bn": "আমি বিঘ্নের অধিপতি ভগবান গণেশকে প্রণাম করি।",
+        "as": "মই বিঘ্নৰ স্বামী ভগৱান গণেশক প্ৰণাম জনাইছোঁ।",
+        "ta": "தடைகளின் நாயகனான விநாயகப் பெருமானை நான் வணங்குகிறேன்.",
+        "te": "విఘ్నాలకు అధిపతి అయిన గణేశునికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ವಿಘ್ನಗಳ ಒಡೆಯನಾದ ಭಗವಾನ್ ಗಣೇಶನಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "വിഘ്നങ്ങളുടെ നാഥനായ ഗണപതി ഭഗവാനെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ବିଘ୍ନର ସ୍ୱାମୀ ଭଗବାନ ଗଣେଶଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म विघ्नहरूका स्वामी भगवान् गणेशलाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant le Seigneur Ganesh, le Maître des obstacles.",
+        "de": "Ich verneige mich vor Herrn Ganesha, dem Herrn der Hindernisse.",
+        "es": "Me inclino ante el Señor Ganesha, el Señor de los obstáculos.",
+        "pt": "Eu me inclino diante do Senhor Ganesha, o Senhor dos obstáculos.",
+        "id": "Aku bersujud kepada Dewa Ganesha, Penguasa segala rintangan.",
+        "th": "ข้าพเจ้าขอน้อมสักการะแด่องค์พระพิฆเนศ พระผู้เป็นใหญ่เหนืออุปสรรคทั้งปวง"
       },
       "keywords": {
         "hi": [
@@ -45,6 +135,114 @@
           "ganpati",
           "ganapati",
           "ganeshji"
+        ],
+        "sa": [
+          "विघ्नेश्वरः",
+          "गणेशः",
+          "विघ्ननाशः",
+          "गणपतिः"
+        ],
+        "pa": [
+          "ਵਿਘਨੇਸ਼ਵਰ",
+          "ਗਣੇਸ਼",
+          "ਵਿਘਨ ਨਾਸ਼",
+          "ਗਣਪਤੀ"
+        ],
+        "gu": [
+          "વિઘ્નેશ્વર",
+          "ગણેશ",
+          "વિઘ્ન નાશ",
+          "ગણપતિ"
+        ],
+        "mr": [
+          "विघ्नेश्वर",
+          "गणेश",
+          "विघ्न नाश",
+          "गणपती"
+        ],
+        "bn": [
+          "বিঘ্নেশ্বর",
+          "গণেশ",
+          "বিঘ্ন নাশ",
+          "গণপতি"
+        ],
+        "as": [
+          "বিঘ্নেশ্বৰ",
+          "গণেশ",
+          "বিঘ্ন নাশ",
+          "গণপতি"
+        ],
+        "ta": [
+          "விக்னேஸ்வரர்",
+          "விநாயகர்",
+          "தடை நீக்குபவர்",
+          "கணபதி"
+        ],
+        "te": [
+          "విఘ్నేశ్వరుడు",
+          "గణేశుడు",
+          "విఘ్న నాశకుడు",
+          "గణపతి"
+        ],
+        "kn": [
+          "ವಿಘ್ನೇಶ್ವರ",
+          "ಗಣೇಶ",
+          "ವಿಘ್ನ ನಿವಾರಕ",
+          "ಗಣಪತಿ"
+        ],
+        "ml": [
+          "വിഘ്നേശ്വരൻ",
+          "ഗണേശൻ",
+          "വിഘ്ന വിനാശകൻ",
+          "ഗണപതി"
+        ],
+        "or": [
+          "ବିଘ୍ନେଶ୍ୱର",
+          "ଗଣେଶ",
+          "ବିଘ୍ନ ନାଶ",
+          "ଗଣପତି"
+        ],
+        "ne": [
+          "विघ्नेश्वर",
+          "गणेश",
+          "विघ्न नाश",
+          "गणपति"
+        ],
+        "fr": [
+          "vighneshwara",
+          "ganesh",
+          "destructeur d’obstacles",
+          "ganapati"
+        ],
+        "de": [
+          "vighneshwara",
+          "ganesha",
+          "hindernisbeseitiger",
+          "ganapati"
+        ],
+        "es": [
+          "vighneshwara",
+          "ganesha",
+          "removedor de obstáculos",
+          "ganapati"
+        ],
+        "pt": [
+          "vighneshwara",
+          "ganesha",
+          "removedor de obstáculos",
+          "ganapati"
+        ],
+        "id": [
+          "vighneshwara",
+          "ganesha",
+          "penyingkir rintangan",
+          "ganapati"
+        ],
+        "th": [
+          "วิฆเนศวร",
+          "พระพิฆเนศ",
+          "ผู้ขจัดอุปสรรค",
+          "คณปติ"
         ]
       },
       "audio": ""

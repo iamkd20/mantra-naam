@@ -4,26 +4,116 @@
   "category": "hanuman",
   "title": {
     "hi": "हनुमान स्तुति",
-    "en": "Hanuman Stuti"
+    "en": "Hanuman Stuti",
+    "sa": "हनुमत्स्तुतिः",
+    "pa": "ਹਨੂੰਮਾਨ ਸਤੁਤੀ",
+    "gu": "હનુમાન સ્તુતિ",
+    "mr": "हनुमान स्तुती",
+    "bn": "হনুমান স্তুতি",
+    "as": "হনুমান স্তুতি",
+    "ta": "ஹனுமான் ஸ்துதி",
+    "te": "హనుమాన్ స్తుతి",
+    "kn": "ಹನುಮಾನ್ ಸ್ತುತಿ",
+    "ml": "ഹനുമാൻ സ്തുതി",
+    "or": "ହନୁମାନ ସ୍ତୁତି",
+    "ne": "हनुमान् स्तुति",
+    "fr": "Stuti d'Hanuman",
+    "de": "Hanuman-Stuti",
+    "es": "Stuti de Hanuman",
+    "pt": "Stuti de Hanuman",
+    "id": "Stuti Hanuman",
+    "th": "บทสดุดีหนุมาน (Hanuman Stuti)"
   },
   "mantras": [
     {
       "id": "hanuman_stuti",
       "title": {
         "hi": "हनुमान स्तुति",
-        "en": "Hanuman Stuti"
+        "en": "Hanuman Stuti",
+        "sa": "हनुमत्स्तुतिः",
+        "pa": "ਹਨੂੰਮਾਨ ਸਤੁਤੀ",
+        "gu": "હનુમાન સ્તુતિ",
+        "mr": "हनुमान स्तुती",
+        "bn": "হনুমান স্তুতি",
+        "as": "হনুমান স্তুতি",
+        "ta": "ஹனுமான் ஸ்துதி",
+        "te": "హనుమాన్ స్తుతి",
+        "kn": "ಹನುಮಾನ್ ಸ್ತುತಿ",
+        "ml": "ഹനുമാൻ സ്തുതി",
+        "or": "ହନୁମାନ ସ୍ତୁତି",
+        "ne": "हनुमान् स्तुति",
+        "fr": "Stuti d'Hanuman",
+        "de": "Hanuman-Stuti",
+        "es": "Stuti de Hanuman",
+        "pt": "Stuti de Hanuman",
+        "id": "Stuti Hanuman",
+        "th": "บทสดุดีหนุมาน (Hanuman Stuti)"
       },
       "mantra": {
         "hi": "मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम्। वातात्मजं वानरयूथमुख्यं श्रीरामदूतं शरणं प्रपद्ये॥",
-        "en": "Manojavaṁ Mārutatulyavegaṁ Jitendriyaṁ Buddhimatāṁ Variṣṭham Vātātmajaṁ Vānarayūthamukhyaṁ Śrīrāmadūtaṁ Śaraṇaṁ Prapadye"
+        "en": "Manojavaṁ Mārutatulyavegaṁ Jitendriyaṁ Buddhimatāṁ Variṣṭham Vātātmajaṁ Vānarayūthamukhyaṁ Śrīrāmadūtaṁ Śaraṇaṁ Prapadye",
+        "sa": "मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम्। वातात्मजं वानरयूथमुख्यं श्रीरामदूतं शरणं प्रपद्ये॥",
+        "pa": "ਮਨੋਜਵਂ ਮਾਰੁਤਤੁਲ੍ਯਵੇਗਂ ਜਿਤੇਨ੍ਦ੍ਰਿਯਂ ਬੁਦ੍ਧਿਮਤਾਂ ਵਰਿਸ਼੍ਠਮ੍। ਵਾਤਾਤ੍ਮਜਂ ਵਾਨਰਯੂਥਮੁਖ੍ਯਂ ਸ਼੍ਰੀਰਾਮਦੂਤਂ ਸ਼ਰਣਂ ਪ੍ਰਪਦ੍ਯੇ॥",
+        "gu": "મનોજવં મારુતતુલ્યવેગં જિતેન્દ્રિયં બુદ્ધિમતાં વરિષ્ઠમ્। વાતાત્મજં વાનરયૂથમુખ્યં શ્રીરામદૂતં શરણં પ્રપદ્યે॥",
+        "mr": "मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम्। वातात्मजं वानरयूथमुख्यं श्रीरामदूतं शरणं प्रपद्ये॥",
+        "bn": "মনোজবং মারুততুল্যবেগং জিতেন্দ্রিযং বুদ্ধিমতাং বরিষ্ঠম্। বাতাত্মজং বানরযূথমুখ্যং শ্রীরামদূতং শরণং প্রপদ্যে॥",
+        "as": "মনোজৱং মাৰুততুল্যৱেগং জিতেন্দ্ৰিযং বুদ্ধিমতাং ৱৰিষ্ঠম্। ৱাতাত্মজং ৱানৰযূথমুখ্যং শ্ৰীৰামদূতং শৰণং প্ৰপদ্যে॥",
+        "ta": "மநோஜவம் மாருததுல்யவேகம் ஜிதேந்த்ரியம் புத்திமதாம் வரிஷ்டம். வாதாத்மஜம் வாநரயூதமுக்யம் ஶ்ரீராமதூதம் ஶரணம் ப்ரபத்யே..",
+        "te": "మనోజవం మారుతతుల్యవేగం జితేన్ద్రియం బుద్ధిమతాం వరిష్ఠమ్। వాతాత్మజం వానరయూథముఖ్యం శ్రీరామదూతం శరణం ప్రపద్యే॥",
+        "kn": "ಮನೋಜವಂ ಮಾರುತತುಲ್ಯವೇಗಂ ಜಿತೇನ್ದ್ರಿಯಂ ಬುದ್ಧಿಮತಾಂ ವರಿಷ್ಠಮ್। ವಾತಾತ್ಮಜಂ ವಾನರಯೂಥಮುಖ್ಯಂ ಶ್ರೀರಾಮದೂತಂ ಶರಣಂ ಪ್ರಪದ್ಯೇ॥",
+        "ml": "മനോജവം മാരുതതുല്യവേഗം ജിതേന്ദ്രിയം ബുദ്ധിമതാം വരിഷ്ഠമ്। വാതാത്മജം വാനരയൂഥമുഖ്യം ശ്രീരാമദൂതം ശരണം പ്രപദ്യേ॥",
+        "or": "ମନୋଜବଂ ମାରୁତତୁଲ୍ଯବେଗଂ ଜିତେନ୍ଦ୍ରିଯଂ ବୁଦ୍ଧିମତାଂ ବରିଷ୍ଠମ୍। ବାତାତ୍ମଜଂ ବାନରଯୂଥମୁଖ୍ଯଂ ଶ୍ରୀରାମଦୂତଂ ଶରଣଂ ପ୍ରପଦ୍ଯେ॥",
+        "ne": "मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम्। वातात्मजं वानरयूथमुख्यं श्रीरामदूतं शरणं प्रपद्ये॥",
+        "fr": "Manojavaṁ Mārutatulyavegaṁ Jitendriyaṁ Buddhimatāṁ Variṣṭham Vātātmajaṁ Vānarayūthamukhyaṁ Śrīrāmadūtaṁ Śaraṇaṁ Prapadye",
+        "de": "Manojavaṁ Mārutatulyavegaṁ Jitendriyaṁ Buddhimatāṁ Variṣṭham Vātātmajaṁ Vānarayūthamukhyaṁ Śrīrāmadūtaṁ Śaraṇaṁ Prapadye",
+        "es": "Manojavaṁ Mārutatulyavegaṁ Jitendriyaṁ Buddhimatāṁ Variṣṭham Vātātmajaṁ Vānarayūthamukhyaṁ Śrīrāmadūtaṁ Śaraṇaṁ Prapadye",
+        "pt": "Manojavaṁ Mārutatulyavegaṁ Jitendriyaṁ Buddhimatāṁ Variṣṭham Vātātmajaṁ Vānarayūthamukhyaṁ Śrīrāmadūtaṁ Śaraṇaṁ Prapadye",
+        "id": "Manojavaṁ Mārutatulyavegaṁ Jitendriyaṁ Buddhimatāṁ Variṣṭham Vātātmajaṁ Vānarayūthamukhyaṁ Śrīrāmadūtaṁ Śaraṇaṁ Prapadye",
+        "th": "Manojavaṁ Mārutatulyavegaṁ Jitendriyaṁ Buddhimatāṁ Variṣṭham Vātātmajaṁ Vānarayūthamukhyaṁ Śrīrāmadūtaṁ Śaraṇaṁ Prapadye"
       },
       "description": {
         "hi": "भगवान हनुमान की प्रसिद्ध स्तुति, जो उनकी गति, बुद्धि, बल एवं श्रीराम के प्रति अनन्य भक्ति का वर्णन करती है।",
-        "en": "A famous prayer praising Lord Hanuman's speed, wisdom, strength, and unwavering devotion to Lord Rama."
+        "en": "A famous prayer praising Lord Hanuman's speed, wisdom, strength, and unwavering devotion to Lord Rama.",
+        "sa": "भगवतः हनुमतः गतिं बुद्धिं बलं श्रीरामं प्रति अनन्यां भक्तिं च वर्णयन्ती प्रसिद्धा स्तुतिः।",
+        "pa": "ਭਗਵਾਨ ਹਨੂੰਮਾਨ ਦੀ ਪ੍ਰਸਿੱਧ ਸਤੁਤੀ, ਜੋ ਉਨ੍ਹਾਂ ਦੀ ਗਤੀ, ਬੁੱਧੀ, ਬਲ ਅਤੇ ਸ੍ਰੀ ਰਾਮ ਪ੍ਰਤੀ ਅਟੁੱਟ ਭਗਤੀ ਦਾ ਵਰਣਨ ਕਰਦੀ ਹੈ।",
+        "gu": "ભગવાન હનુમાનની પ્રસિદ્ધ સ્તુતિ, જે તેમની ગતિ, બુદ્ધિ, બળ અને શ્રીરામ પ્રત્યે અનન્ય ભક્તિનું વર્ણન કરે છે.",
+        "mr": "भगवान हनुमानांची प्रसिद्ध स्तुती, जी त्यांची गती, बुद्धी, बळ आणि श्रीरामांप्रती असलेल्या अनन्य भक्तीचे वर्णन करते.",
+        "bn": "ভগবান হনুমানের প্রসিদ্ধ স্তুতি, যা তাঁর গতি, বুদ্ধি, বল এবং শ্রীরামের প্রতি অনন্য ভক্তির বর্ণনা দেয়।",
+        "as": "ভগৱান হনুমানৰ প্ৰসিদ্ধ স্তুতি, যিয়ে তেওঁৰ গতি, বুদ্ধি, বল আৰু শ্ৰীৰামৰ প্ৰতি থকা অনন্য ভক্তিৰ বৰ্ণনা কৰে।",
+        "ta": "பகவான் ஹனுமானின் வேகம், அறிவு, வலிமை மற்றும் ஸ்ரீ ராமர் மீதான அசைக்க முடியாத பக்தியைப் போற்றும் புகழ்பெற்ற துதி.",
+        "te": "భగవాన్ హనుమంతుని వేగం, బుద్ధి, బలం మరియు శ్రీరాముని పట్ల అచంచలమైన భక్తిని కీర్తించే ప్రసిద్ధ స్తుతి.",
+        "kn": "ಭಗವಾನ್ ಹನುಮಂತನ ವೇಗ, ಬುದ್ಧಿ, ಶಕ್ತಿ ಮತ್ತು ಶ್ರೀರಾಮನ ಮೇಲಿನ ಅಚಲ ಭಕ್ತಿಯನ್ನು ವರ್ಣಿಸುವ ಪ್ರಸಿದ್ಧ ಸ್ತುತಿ.",
+        "ml": "ഭഗവാൻ ഹനുമാന്റെ വേഗത, ബുദ്ധി, ശക്തി, ശ്രീരാമനോടുള്ള അചഞ്ചലമായ ഭക്തി എന്നിവയെ വർണ്ണിക്കുന്ന പ്രശസ്തമായ സ്തുതി.",
+        "or": "ଭଗବାନ ହନୁମାନଙ୍କ ପ୍ରସିଦ୍ଧ ସ୍ତୁତି, ଯାହା ତାଙ୍କର ଗତି, ବୁଦ୍ଧି, ବଳ ଏବଂ ଶ୍ରୀରାମଙ୍କ ପ୍ରତି ଅନନ୍ୟ ଭକ୍ତିର ବର୍ଣ୍ଣନା କରେ।",
+        "ne": "भगवान् हनुमान्‌को गति, बुद्धि, बल र श्रीरामप्रतिको अनन्य भक्तिको वर्णन गर्ने प्रसिद्ध स्तुति।",
+        "fr": "Célèbre prière louant la rapidité, la sagesse, la force et la dévotion inébranlable du Seigneur Hanuman envers le Seigneur Rama.",
+        "de": "Ein berühmtes Lobgebet auf Herrn Hanumans Schnelligkeit, Weisheit, Kraft und unerschütterliche Hingabe an Herrn Rama.",
+        "es": "Famosa oración que alaba la rapidez, sabiduría, fuerza y devoción inquebrantable del Señor Hanuman hacia el Señor Rama.",
+        "pt": "Famosa oração louvando a velocidade, sabedoria, força e devoção inabalável do Senhor Hanuman ao Senhor Rama.",
+        "id": "Doa pujian terkenal yang memuliakan kecepatan, kebijaksanaan, kekuatan, dan bakti teguh Dewa Hanuman kepada Sri Rama.",
+        "th": "บทสวดสรรเสริญอันเลื่องชื่อที่กล่าวถึงความว่องไว ปัญญา พละกำลัง และความภักดีอันมั่นคงของพระหนุมานต่อพระราม"
       },
       "meaning": {
         "hi": "मैं श्रीराम के दूत, वायुपुत्र, महान बुद्धिमान एवं पराक्रमी हनुमान की शरण ग्रहण करता हूँ।",
-        "en": "I take refuge in Hanuman, the son of Vayu, the messenger of Lord Rama, and the greatest among the wise and mighty."
+        "en": "I take refuge in Hanuman, the son of Vayu, the messenger of Lord Rama, and the greatest among the wise and mighty.",
+        "sa": "अहं श्रीरामदूतं वायुपुत्रं महाबुद्धिमन्तं पराक्रमिणं हनुमन्तं शरणं प्रपद्ये।",
+        "pa": "ਮੈਂ ਸ੍ਰੀ ਰਾਮ ਦੇ ਦੂਤ, ਵਾਯੂਪੁੱਤਰ, ਮਹਾਨ ਬੁੱਧੀਮਾਨ ਅਤੇ ਪਰਾਕ੍ਰਮੀ ਹਨੂੰਮਾਨ ਦੀ ਸ਼ਰਨ ਲੈਂਦਾ ਹਾਂ।",
+        "gu": "હું શ્રીરામના દૂત, વાયુપુત્ર, મહાન બુદ્ધિમાન અને પરાક્રમી હનુમાનનું શરણ ગ્રહણ કરું છું.",
+        "mr": "मी श्रीरामांचे दूत, वायुपुत्र, महाबुद्धिमान आणि पराक्रमी हनुमानांची शरण घेतो.",
+        "bn": "আমি শ্রীরামের দূত, বায়ুপুত্র, মহাবুদ্ধিমান এবং পরাক্রমী হনুমানের শরণ গ্রহণ করি।",
+        "as": "মই শ্ৰীৰামৰ দূত, বায়ুপুত্ৰ, মহাবুদ্ধিমান আৰু পৰাক্ৰমী হনুমানৰ শৰণ লওঁ।",
+        "ta": "வாயு புத்திரனும், ஸ்ரீ ராமரின் தூதருமான, அறிவிலும் ஆற்றலிலும் சிறந்த ஹனுமானை நான் சரணடைகிறேன்.",
+        "te": "వాయుపుత్రుడు, శ్రీరామదూత మరియు మహా బుద్ధిశాలి, పరాక్రమవంతుడైన హనుమంతుని నేను శరణు వేడుతున్నాను.",
+        "kn": "ವಾಯುಪುತ್ರ, ಶ್ರೀರಾಮದೂತ ಹಾಗೂ ಜ್ಞಾನಿಗಳಲ್ಲಿ ಮತ್ತು ಶಕ್ತಿವಂತರಲ್ಲಿ ಶ್ರೇಷ್ಠನಾದ ಹನುಮಂತನಿಗೆ ನಾನು ಶರಣಾಗುತ್ತೇನೆ.",
+        "ml": "വായുപുത്രനും ശ്രീരാമദൂതനും ബുദ്ധിമാന്മാരിലും ശക്തിമാന്മാരിലും ശ്രേഷ്ഠനുമായ ഹനുമാനെ ഞാൻ ശരണം പ്രാപിക്കുന്നു.",
+        "or": "ମୁଁ ଶ୍ରୀରାମଙ୍କ ଦୂତ, ବାୟୁପୁତ୍ର, ମହାବୁଦ୍ଧିମାନ ଏବଂ ପରାକ୍ରମୀ ହନୁମାନଙ୍କ ଶରଣ ଗ୍ରହଣ କରୁଛି।",
+        "ne": "म श्रीरामका दूत, वायुपुत्र, महान् बुद्धिमान् र पराक्रमी हनुमान्‌को शरण लिन्छु।",
+        "fr": "Je prends refuge en Hanuman, le fils de Vayu, le messager du Seigneur Rama et le plus grand parmi les sages et les puissants.",
+        "de": "Ich nehme Zuflucht bei Hanuman, dem Sohn des Vayu, dem Boten von Herrn Rama und dem Größten unter den Weisen und Mächtigen.",
+        "es": "Me refugio en Hanuman, el hijo de Vayu, el mensajero del Señor Rama y el más grande entre los sabios y poderosos.",
+        "pt": "Eu tomo refúgio em Hanuman, o filho de Vayu, o mensageiro do Senhor Rama e o maior entre os sábios e poderosos.",
+        "id": "Saya berlindung kepada Hanuman, putra Vayu, utusan Sri Rama, dan yang teragung di antara para bijaksana serta perkasa.",
+        "th": "ข้าพเจ้าขอยึดเอาพระหนุมาน บุตรแห่งพระพาย ทูตแห่งองค์พระราม และผู้ประเสริฐสุดในหมู่ผู้มีปัญญาและพละกำลังเป็นที่พึ่ง"
       },
       "keywords": {
         "hi": [
@@ -43,6 +133,114 @@
           "hanumant",
           "ram doot",
           "ramdoot"
+        ],
+        "sa": [
+          "मनोजवम्",
+          "हनुमत्स्तुतिः",
+          "रामदूतः",
+          "हनुमान्"
+        ],
+        "pa": [
+          "ਮਨੋਜਵਮ",
+          "ਹਨੂੰਮਾਨ ਸਤੁਤੀ",
+          "ਰਾਮਦੂਤ",
+          "ਹਨੂੰਮਾਨ ਜੀ"
+        ],
+        "gu": [
+          "મનોજવમ્",
+          "હનુમાન સ્તુતિ",
+          "રામદૂત",
+          "હનુમાન જી"
+        ],
+        "mr": [
+          "मनोजवम्",
+          "हनुमान स्तुती",
+          "रामदूत",
+          "हनुमान"
+        ],
+        "bn": [
+          "মনোজবম্",
+          "হনুমান স্তুতি",
+          "রামদূত",
+          "হনুমানজি"
+        ],
+        "as": [
+          "মনোজৱম্",
+          "হনুমান স্তুতি",
+          "ৰামদূত",
+          "হনুমান"
+        ],
+        "ta": [
+          "மனோஜவம்",
+          "ஹனுமான் ஸ்துதி",
+          "ராமதூதன்",
+          "ஹனுமான்"
+        ],
+        "te": [
+          "మనోజవం",
+          "హనుమాన్ స్తుతి",
+          "రామదూత",
+          "హనుమంతుడు"
+        ],
+        "kn": [
+          "ಮನೋಜವಂ",
+          "ಹನುಮಾನ್ ಸ್ತುತಿ",
+          "ರಾಮದೂತ",
+          "ಹನುಮಾನ್"
+        ],
+        "ml": [
+          "മനോജവം",
+          "ഹനുമാൻ സ്തുതി",
+          "രാമദൂതൻ",
+          "ഹനുമാൻ"
+        ],
+        "or": [
+          "ମନୋଜବମ୍",
+          "ହନୁମାନ ସ୍ତୁତି",
+          "ରାମଦୂତ",
+          "ହନୁମାନ"
+        ],
+        "ne": [
+          "मनोजवम्",
+          "हनुमान् स्तुति",
+          "रामदूत",
+          "हनुमान्"
+        ],
+        "fr": [
+          "manojavam",
+          "hanuman stuti",
+          "ramaduta",
+          "hanuman"
+        ],
+        "de": [
+          "manojavam",
+          "hanuman stuti",
+          "ramaduta",
+          "hanuman"
+        ],
+        "es": [
+          "manojavam",
+          "hanuman stuti",
+          "ramaduta",
+          "hanuman"
+        ],
+        "pt": [
+          "manojavam",
+          "hanuman stuti",
+          "ramaduta",
+          "hanuman"
+        ],
+        "id": [
+          "manojavam",
+          "hanuman stuti",
+          "ramaduta",
+          "hanuman"
+        ],
+        "th": [
+          "มโนชวัม",
+          "บทสดุดีหนุมาน",
+          "รามทูต",
+          "หนุมาน"
         ]
       },
       "audio": ""

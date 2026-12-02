@@ -4,26 +4,116 @@
   "category": "ganesh",
   "title": {
     "hi": "हरिद्रा गणपति मंत्र",
-    "en": "Haridra Ganapati Mantra"
+    "en": "Haridra Ganapati Mantra",
+    "sa": "हरिद्रागणपतिमन्त्रः",
+    "pa": "ਹਰਿਦਰਾ ਗਣਪਤੀ ਮੰਤਰ",
+    "gu": "હરિદ્રા ગણપતિ મંત્ર",
+    "mr": "हरिद्रा गणपती मंत्र",
+    "bn": "হরিদ্রা গণপতি মন্ত্র",
+    "as": "হৰিদ্ৰা গণপতি মন্ত্ৰ",
+    "ta": "ஹரித்ரா கணபதி மந்திரம்",
+    "te": "హరిద్రా గణపతి మంత్రం",
+    "kn": "ಹರಿದ್ರಾ ಗಣಪತಿ ಮಂತ್ರ",
+    "ml": "ഹരിദ്രാ ഗണപതി മന്ത്രം",
+    "or": "ହରିଦ୍ରା ଗଣପତି ମନ୍ତ୍ର",
+    "ne": "हरिद्रा गणपति मन्त्र",
+    "fr": "Mantra de Haridra Ganapati",
+    "de": "Haridra-Ganapati-Mantra",
+    "es": "Mantra de Haridra Ganapati",
+    "pt": "Mantra de Haridra Ganapati",
+    "id": "Mantra Haridra Ganapati",
+    "th": "มนต์พระหริทราคณปติ"
   },
   "mantras": [
     {
       "id": "haridra_ganapati_mantra",
       "title": {
         "hi": "हरिद्रा गणपति मंत्र",
-        "en": "Haridra Ganapati Mantra"
+        "en": "Haridra Ganapati Mantra",
+        "sa": "हरिद्रागणपतिमन्त्रः",
+        "pa": "ਹਰਿਦਰਾ ਗਣਪਤੀ ਮੰਤਰ",
+        "gu": "હરિદ્રા ગણપતિ મંત્ર",
+        "mr": "हरिद्रा गणपती मंत्र",
+        "bn": "হরিদ্রা গণপতি মন্ত্র",
+        "as": "হৰিদ্ৰা গণপতি মন্ত্ৰ",
+        "ta": "ஹரித்ரா கணபதி மந்திரம்",
+        "te": "హరిద్రా గణపతి మంత్రం",
+        "kn": "ಹರಿದ್ರಾ ಗಣಪತಿ ಮಂತ್ರ",
+        "ml": "ഹരിദ്രാ ഗണപതി മന്ത്രം",
+        "or": "ହରିଦ୍ରା ଗଣପତି ମନ୍ତ୍ର",
+        "ne": "हरिद्रा गणपति मन्त्र",
+        "fr": "Mantra de Haridra Ganapati",
+        "de": "Haridra-Ganapati-Mantra",
+        "es": "Mantra de Haridra Ganapati",
+        "pt": "Mantra de Haridra Ganapati",
+        "id": "Mantra Haridra Ganapati",
+        "th": "มนต์พระหริทราคณปติ"
       },
       "mantra": {
         "hi": "ॐ हुं गं ग्लौं हरिद्रा गणपतये वर वरद सर्वजनहृदयं स्तम्भय स्तम्भय स्वाहा॥",
-        "en": "Om Huṁ Gaṁ Glauṁ Haridrā Gaṇapataye Vara Varada Sarvajanahṛdayaṁ Stambhaya Stambhaya Svāhā"
+        "en": "Om Huṁ Gaṁ Glauṁ Haridrā Gaṇapataye Vara Varada Sarvajanahṛdayaṁ Stambhaya Stambhaya Svāhā",
+        "sa": "ॐ हुं गं ग्लौं हरिद्रा गणपतये वर वरद सर्वजनहृदयं स्तम्भय स्तम्भय स्वाहा॥",
+        "pa": "ॐ ਹੁਂ ਗਂ ਗ੍ਲੌਂ ਹਰਿਦ੍ਰਾ ਗਣਪਤਯੇ ਵਰ ਵਰਦ ਸਰ੍ਵਜਨਹ੍ਰਿਦਯਂ ਸ੍ਤਮ੍ਭਯ ਸ੍ਤਮ੍ਭਯ ਸ੍ਵਾਹਾ॥",
+        "gu": "ૐ હું ગં ગ્લૌં હરિદ્રા ગણપતયે વર વરદ સર્વજનહૃદયં સ્તમ્ભય સ્તમ્ભય સ્વાહા॥",
+        "mr": "ॐ हुं गं ग्लौं हरिद्रा गणपतये वर वरद सर्वजनहृदयं स्तम्भय स्तम्भय स्वाहा॥",
+        "bn": "ॐ হুং গং গ্লৌং হরিদ্রা গণপতযে বর বরদ সর্বজনহৃদযং স্তম্ভয স্তম্ভয স্বাহা॥",
+        "as": "ॐ হুং গং গ্লৌং হৰিদ্ৰা গণপতযে ৱৰ ৱৰদ সৰ্ৱজনহৃদযং স্তম্ভয স্তম্ভয স্ৱাহা॥",
+        "ta": "ஓம் ஹும் கம் க்லௌம் ஹரித்ரா கணபதயே வர வரத ஸர்வஜநஹ்ரிதயம் ஸ்தம்பய ஸ்தம்பய ஸ்வாஹா..",
+        "te": "ఓం హుం గం గ్లౌం హరిద్రా గణపతయే వర వరద సర్వజనహృదయం స్తమ్భయ స్తమ్భయ స్వాహా॥",
+        "kn": "ಓಂ ಹುಂ ಗಂ ಗ್ಲೌಂ ಹರಿದ್ರಾ ಗಣಪತಯೇ ವರ ವರದ ಸರ್ವಜನಹೃದಯಂ ಸ್ತಮ್ಭಯ ಸ್ತಮ್ಭಯ ಸ್ವಾಹಾ॥",
+        "ml": "ഓം ഹും ഗം ഗ്ലൌം ഹരിദ്രാ ഗണപതയേ വര വരദ സര്വജനഹൃദയം സ്തമ്ഭയ സ്തമ്ഭയ സ്വാഹാ॥",
+        "or": "ଓଁ ହୁଂ ଗଂ ଗ୍ଲୌଂ ହରିଦ୍ରା ଗଣପତଯେ ବର ବରଦ ସର୍ବଜନହୃଦଯଂ ସ୍ତମ୍ଭଯ ସ୍ତମ୍ଭଯ ସ୍ବାହା॥",
+        "ne": "ॐ हुं गं ग्लौं हरिद्रा गणपतये वर वरद सर्वजनहृदयं स्तम्भय स्तम्भय स्वाहा॥",
+        "fr": "Om Huṁ Gaṁ Glauṁ Haridrā Gaṇapataye Vara Varada Sarvajanahṛdayaṁ Stambhaya Stambhaya Svāhā",
+        "de": "Om Huṁ Gaṁ Glauṁ Haridrā Gaṇapataye Vara Varada Sarvajanahṛdayaṁ Stambhaya Stambhaya Svāhā",
+        "es": "Om Huṁ Gaṁ Glauṁ Haridrā Gaṇapataye Vara Varada Sarvajanahṛdayaṁ Stambhaya Stambhaya Svāhā",
+        "pt": "Om Huṁ Gaṁ Glauṁ Haridrā Gaṇapataye Vara Varada Sarvajanahṛdayaṁ Stambhaya Stambhaya Svāhā",
+        "id": "Om Huṁ Gaṁ Glauṁ Haridrā Gaṇapataye Vara Varada Sarvajanahṛdayaṁ Stambhaya Stambhaya Svāhā",
+        "th": "Om Huṁ Gaṁ Glauṁ Haridrā Gaṇapataye Vara Varada Sarvajanahṛdayaṁ Stambhaya Stambhaya Svāhā"
       },
       "description": {
         "hi": "हरिद्रा (हल्दी) गणपति का तांत्रिक मंत्र, जो विशेष साधना एवं सिद्धि में प्रयुक्त होता है।",
-        "en": "A Tantric mantra of Haridra Ganapati used in specialized spiritual practices."
+        "en": "A Tantric mantra of Haridra Ganapati used in specialized spiritual practices.",
+        "sa": "हरिद्रागणपतेः तान्त्रिकमन्त्रः, यः विशेषसाधनायां सिद्धौ च प्रयुज्यते।",
+        "pa": "ਹਰਿਦਰਾ (ਹਲਦੀ) ਗਣਪਤੀ ਦਾ ਤਾਂਤਰਿਕ ਮੰਤਰ, ਜੋ ਵਿਸ਼ੇਸ਼ ਸਾਧਨਾ ਅਤੇ ਸਿੱਧੀ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।",
+        "gu": "હરિદ્રા (હળદર) ગણપતિનો તાંત્રિક મંત્ર, જે વિશેષ સાધના અને સિદ્ધિમાં પ્રયોજાય છે.",
+        "mr": "हरिद्रा (हळद) गणपतीचा तांत्रिक मंत्र, जो विशेष साधना आणि सिद्धीमध्ये वापरला जातो.",
+        "bn": "হরিদ্রা (হলুদ) গণপতির তান্ত্রিক মন্ত্র, যা বিশেষ সাধনা ও সিদ্ধিতে ব্যবহৃত হয়।",
+        "as": "হৰিদ্ৰা (হালধি) গণপতিৰ তান্ত্ৰিক মন্ত্ৰ, যাক বিশেষ সাধনা আৰু সিদ্ধিত ব্যৱহাৰ কৰা হয়।",
+        "ta": "சிறப்பு ஆன்மீக சாதனைகளில் பயன்படுத்தப்படும் ஹரித்ரா (மஞ்சள்) கணபதியின் தாந்திரீக மந்திரம்.",
+        "te": "ప్రత్యేక సాధన మరియు సిద్ధి కోసం ఉపయోగించే హరిద్రా (పసుపు) గణపతి యొక్క తాంత్రిక మంత్రం.",
+        "kn": "ವಿಶೇಷ ಸಾಧನೆ ಮತ್ತು ಸಿದ್ಧಿಗಾಗಿ ಬಳಸಲಾಗುವ ಹರಿದ್ರಾ (ಅರಿಶಿನ) ಗಣಪತಿಯ ತಾಂತ್ರಿಕ ಮಂತ್ರ.",
+        "ml": "പ്രത്യേക സാധനകളിലും സിദ്ധിക്കുമായി ഉപയോഗിക്കുന്ന ഹരിദ്രാ (മഞ്ഞൾ) ഗണപതിയുടെ താന്ത്രിക മന്ത്രം.",
+        "or": "ହରିଦ୍ରା (ହଳଦୀ) ଗଣପତିଙ୍କ ତାନ୍ତ୍ରିକ ମନ୍ତ୍ର, ଯାହା ବିଶେଷ ସାଧନା ଏବଂ ସିଦ୍ଧିରେ ବ୍ୟବହୃତ ହୁଏ।",
+        "ne": "हरिद्रा (बेसार) गणपतिको तान्त्रिक मन्त्र, जुन विशेष साधना र सिद्धिमा प्रयोग गरिन्छ।",
+        "fr": "Un mantra tantrique de Haridra Ganapati utilisé dans des pratiques spirituelles spécifiques.",
+        "de": "Ein tantrisches Mantra von Haridra Ganapati, das in besonderen spirituellen Praktiken verwendet wird.",
+        "es": "Un mantra tántrico de Haridra Ganapati utilizado en prácticas espirituales especializadas.",
+        "pt": "Um mantra tântrico de Haridra Ganapati usado em práticas espirituais especializadas.",
+        "id": "Mantra Tantrik Haridra Ganapati yang digunakan dalam laku spiritual khusus.",
+        "th": "มนต์ตันตระของพระหริทราคณปติ ที่ใช้ในการบำเพ็ญเพียรและการปฏิบัติทางจิตวิญญาณเฉพาะทาง"
       },
       "meaning": {
         "hi": "हे हरिद्रा गणपति! मुझे सफलता एवं अपनी कृपा प्रदान करें।",
-        "en": "O Haridra Ganapati, bless me with success and Your divine grace."
+        "en": "O Haridra Ganapati, bless me with success and Your divine grace.",
+        "sa": "हे हरिद्रागणपते! मह्यं साफल्यं स्वकीयां कृपां च देहि।",
+        "pa": "ਹੇ ਹਰਿਦਰਾ ਗਣਪਤੀ! ਮੈਨੂੰ ਸਫਲਤਾ ਅਤੇ ਆਪਣੀ ਕਿਰਪਾ ਪ੍ਰਦਾਨ ਕਰੋ।",
+        "gu": "હે હરિદ્રા ગણપતિ! મને સફળતા અને તમારી કૃપા પ્રદાન કરો.",
+        "mr": "हे हरिद्रा गणपती! मला यश आणि तुझी दिव्य कृपा प्रदान कर.",
+        "bn": "হে হরিদ্রা গণপতি! আমাকে সাফল্য এবং আপনার দিব্য কৃপা প্রদান করুন।",
+        "as": "হে হৰিদ্ৰা গণপতি! মোক সফলতা আৰু আপোনাৰ দিব্য কৃপা প্ৰদান কৰক।",
+        "ta": "ஹரித்ரா கணபதியே! எனக்கு வெற்றியையும் உமது தெய்வீக அருளையும் தந்தருள்வாயாக.",
+        "te": "ఓ హరిద్రా గణపతీ! నాకు విజయాన్ని మరియు నీ దివ్య కృపను ప్రసాదించు.",
+        "kn": "ಹೇ ಹರಿದ್ರಾ ಗಣಪತಿ! ನನಗೆ ಯಶಸ್ಸು ಮತ್ತು ನಿನ್ನ ದಿವ್ಯ ಕೃಪೆಯನ್ನು ಅನುಗ್ರಹಿಸು.",
+        "ml": "അല്ലയോ ഹരിദ്രാ ഗണപതി! എനിക്ക് വിജയവും അങ്ങയുടെ ദിവ്യാനുഗ്രഹവും നൽകണമേ.",
+        "or": "ହେ ହରିଦ୍ରା ଗଣପତି! ମୋତେ ସଫଳତା ଏବଂ ଆପଣଙ୍କ ଦିବ୍ୟ କୃପା ପ୍ରଦାନ କରନ୍ତୁ।",
+        "ne": "हे हरिद्रा गणपति! मलाई सफलता एवं आफ्नो दिव्य कृपा प्रदान गर्नुहोस्।",
+        "fr": "Ô Haridra Ganapati, accorde-moi le succès et ta grâce divine.",
+        "de": "O Haridra Ganapati, segne mich mit Erfolg und deiner göttlichen Gnade.",
+        "es": "Oh Haridra Ganapati, bendíceme con éxito y Tu gracia divina.",
+        "pt": "Ó Haridra Ganapati, abençoa-me com sucesso e Tua graça divina.",
+        "id": "Wahai Haridra Ganapati, berkahilah aku dengan kesuksesan dan anugerah suci-Mu.",
+        "th": "ข้าแต่พระหริทราคณปติ โปรดประทานความสำเร็จและพระเมตตาอันศักดิ์สิทธิ์แก่ข้าพเจ้าด้วยเถิด"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,114 @@
           "haridra ganapati",
           "glaum",
           "gam"
+        ],
+        "sa": [
+          "हरिद्रागणपतिः",
+          "ग्लौं",
+          "गं",
+          "गणपतिः"
+        ],
+        "pa": [
+          "ਹਰਿਦਰਾ ਗਣਪਤੀ",
+          "ਗਲੌਂ",
+          "ਗੰ",
+          "ਗਣਪਤੀ"
+        ],
+        "gu": [
+          "હરિદ્રા ગણપતિ",
+          "ગ્લૌં",
+          "ગં",
+          "ગણપતિ"
+        ],
+        "mr": [
+          "हरिद्रा गणपती",
+          "ग्लौं",
+          "गं",
+          "गणपती"
+        ],
+        "bn": [
+          "হরিদ্রা গণপতি",
+          "গ্লৌং",
+          "গং",
+          "গণপতি"
+        ],
+        "as": [
+          "হৰিদ্ৰা গণপতি",
+          "গ্লৌং",
+          "গং",
+          "গণপতি"
+        ],
+        "ta": [
+          "ஹரித்ரா கணபதி",
+          "க்லௌம்",
+          "கம்",
+          "கணபதி"
+        ],
+        "te": [
+          "హరిద్రా గణపతి",
+          "గ్లౌం",
+          "గం",
+          "గణపతి"
+        ],
+        "kn": [
+          "ಹರಿದ್ರಾ ಗಣಪತಿ",
+          "ಗ್ಲೌಂ",
+          "ಗಂ",
+          "ಗಣಪತಿ"
+        ],
+        "ml": [
+          "ഹരിദ്രാ ഗണപതി",
+          "ഗ്ലൗം",
+          "ഗം",
+          "ഗണപതി"
+        ],
+        "or": [
+          "ହରିଦ୍ରା ଗଣପତି",
+          "ଗ୍ଲୌଂ",
+          "ଗଂ",
+          "ଗଣପତି"
+        ],
+        "ne": [
+          "हरिद्रा गणपति",
+          "ग्लौं",
+          "गं",
+          "गणपति"
+        ],
+        "fr": [
+          "haridra ganapati",
+          "glaum",
+          "gam",
+          "ganesh"
+        ],
+        "de": [
+          "haridra ganapati",
+          "glaum",
+          "gam",
+          "ganesha"
+        ],
+        "es": [
+          "haridra ganapati",
+          "glaum",
+          "gam",
+          "ganesha"
+        ],
+        "pt": [
+          "haridra ganapati",
+          "glaum",
+          "gam",
+          "ganesha"
+        ],
+        "id": [
+          "haridra ganapati",
+          "glaum",
+          "gam",
+          "ganesha"
+        ],
+        "th": [
+          "หริทราคณปติ",
+          "เกลาม์",
+          "คัม",
+          "พระพิฆเนศ"
         ]
       },
       "audio": ""

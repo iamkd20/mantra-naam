@@ -4,26 +4,116 @@
   "category": "lakshmi",
   "title": {
     "hi": "वन्दे पद्मकरां लक्ष्मी",
-    "en": "Vande Padmakaram Lakshmi"
+    "en": "Vande Padmakaram Lakshmi",
+    "sa": "वन्दे पद्मकरां लक्ष्मीम्",
+    "pa": "ਵੰਦੇ ਪਦਮਕਰਾਮ ਲਕਸ਼ਮੀ",
+    "gu": "વન્દે પદ્મકરાં લક્ષ્મી",
+    "mr": "वन्दे पद्मकरां लक्ष्मी",
+    "bn": "বন্দে পদ্মকরাং লক্ষ্মী",
+    "as": "বন্দে পদ্মকৰাং লক্ষ্মী",
+    "ta": "வந்தே பத்மகராம் லக்ஷ்மி",
+    "te": "వందే పద్మకరాం లక్ష్మీ",
+    "kn": "ವಂದೇ ಪದ್ಮಕರಾಂ ಲಕ್ಷ್ಮೀ",
+    "ml": "വന്ദേ പദ്മകരാം ലക്ഷ്മി",
+    "or": "ବନ୍ଦେ ପଦ୍ମକରାଂ ଲକ୍ଷ୍ମୀ",
+    "ne": "वन्दे पद्मकरां लक्ष्मी",
+    "fr": "Vande Padmakaram Lakshmi",
+    "de": "Vande Padmakaram Lakshmi",
+    "es": "Vande Padmakaram Lakshmi",
+    "pt": "Vande Padmakaram Lakshmi",
+    "id": "Vande Padmakaram Lakshmi",
+    "th": "วันเท ปัทมะกะราม ลักษมี"
   },
   "mantras": [
     {
       "id": "vande_padmakaram_lakshmi",
       "title": {
         "hi": "वन्दे पद्मकरां लक्ष्मी",
-        "en": "Vande Padmakaram Lakshmi"
+        "en": "Vande Padmakaram Lakshmi",
+        "sa": "वन्दे पद्मकरां लक्ष्मीम्",
+        "pa": "ਵੰਦੇ ਪਦਮਕਰਾਮ ਲਕਸ਼ਮੀ",
+        "gu": "વન્દે પદ્મકરાં લક્ષ્મી",
+        "mr": "वन्दे पद्मकरां लक्ष्मी",
+        "bn": "বন্দে পদ্মকরাং লক্ষ্মী",
+        "as": "বন্দে পদ্মকৰাং লক্ষ্মী",
+        "ta": "வந்தே பத்மகராம் லக்ஷ்மி",
+        "te": "వందే పద్మకరాం లక్ష్మీ",
+        "kn": "ವಂದೇ ಪದ್ಮಕರಾಂ ಲಕ್ಷ್ಮೀ",
+        "ml": "വന്ദേ പദ്മകരാം ലക്ഷ്മി",
+        "or": "ବନ୍ଦେ ପଦ୍ମକରାଂ ଲକ୍ଷ୍ମୀ",
+        "ne": "वन्दे पद्मकरां लक्ष्मी",
+        "fr": "Vande Padmakaram Lakshmi",
+        "de": "Vande Padmakaram Lakshmi",
+        "es": "Vande Padmakaram Lakshmi",
+        "pt": "Vande Padmakaram Lakshmi",
+        "id": "Vande Padmakaram Lakshmi",
+        "th": "วันเท ปัทมะกะราม ลักษมี"
       },
       "mantra": {
         "hi": "वन्दे पद्मकरां प्रसन्नवदनां सौभाग्यदां भाग्यदाम्। हस्ताभ्यामभयप्रदां मणिगणैर्नानाविधैर्भूषिताम्॥",
-        "en": "Vande Padmakarāṁ Prasannavadanāṁ Saubhāgyadāṁ Bhāgyadām Hastābhyām Abhayapradāṁ Maṇigaṇair Nānāvidhair Bhūṣitām"
+        "en": "Vande Padmakarāṁ Prasannavadanāṁ Saubhāgyadāṁ Bhāgyadām Hastābhyām Abhayapradāṁ Maṇigaṇair Nānāvidhair Bhūṣitām",
+        "sa": "वन्दे पद्मकरां प्रसन्नवदनां सौभाग्यदां भाग्यदाम्। हस्ताभ्यामभयप्रदां मणिगणैर्नानाविधैर्भूषिताम्॥",
+        "pa": "ਵਨ੍ਦੇ ਪਦ੍ਮਕਰਾਂ ਪ੍ਰਸਨ੍ਨਵਦਨਾਂ ਸੌਭਾਗ੍ਯਦਾਂ ਭਾਗ੍ਯਦਾਮ੍। ਹਸ੍ਤਾਭ੍ਯਾਮਭਯਪ੍ਰਦਾਂ ਮਣਿਗਣੈਰ੍ਨਾਨਾਵਿਧੈਰ੍ਭੂਸ਼ਿਤਾਮ੍॥",
+        "gu": "વન્દે પદ્મકરાં પ્રસન્નવદનાં સૌભાગ્યદાં ભાગ્યદામ્। હસ્તાભ્યામભયપ્રદાં મણિગણૈર્નાનાવિધૈર્ભૂષિતામ્॥",
+        "mr": "वन्दे पद्मकरां प्रसन्नवदनां सौभाग्यदां भाग्यदाम्। हस्ताभ्यामभयप्रदां मणिगणैर्नानाविधैर्भूषिताम्॥",
+        "bn": "বন্দে পদ্মকরাং প্রসন্নবদনাং সৌভাগ্যদাং ভাগ্যদাম্। হস্তাভ্যামভযপ্রদাং মণিগণৈর্নানাবিধৈর্ভূষিতাম্॥",
+        "as": "ৱন্দে পদ্মকৰাং প্ৰসন্নৱদনাং সৌভাগ্যদাং ভাগ্যদাম্। হস্তাভ্যামভযপ্ৰদাং মণিগণৈৰ্নানাৱিধৈৰ্ভূষিতাম্॥",
+        "ta": "வந்தே பத்மகராம் ப்ரஸந்நவதநாம் ஸௌபாக்யதாம் பாக்யதாம். ஹஸ்தாப்யாமபயப்ரதாம் மணிகணைர்நாநாவிதைர்பூஷிதாம்..",
+        "te": "వన్దే పద్మకరాం ప్రసన్నవదనాం సౌభాగ్యదాం భాగ్యదామ్। హస్తాభ్యామభయప్రదాం మణిగణైర్నానావిధైర్భూషితామ్॥",
+        "kn": "ವನ್ದೇ ಪದ್ಮಕರಾಂ ಪ್ರಸನ್ನವದನಾಂ ಸೌಭಾಗ್ಯದಾಂ ಭಾಗ್ಯದಾಮ್। ಹಸ್ತಾಭ್ಯಾಮಭಯಪ್ರದಾಂ ಮಣಿಗಣೈರ್ನಾನಾವಿಧೈರ್ಭೂಷಿತಾಮ್॥",
+        "ml": "വന്ദേ പദ്മകരാം പ്രസന്നവദനാം സൌഭാഗ്യദാം ഭാഗ്യദാമ്। ഹസ്താഭ്യാമഭയപ്രദാം മണിഗണൈര്നാനാവിധൈര്ഭൂഷിതാമ്॥",
+        "or": "ବନ୍ଦେ ପଦ୍ମକରାଂ ପ୍ରସନ୍ନବଦନାଂ ସୌଭାଗ୍ଯଦାଂ ଭାଗ୍ଯଦାମ୍। ହସ୍ତାଭ୍ଯାମଭଯପ୍ରଦାଂ ମଣିଗଣୈର୍ନାନାବିଧୈର୍ଭୂଷିତାମ୍॥",
+        "ne": "वन्दे पद्मकरां प्रसन्नवदनां सौभाग्यदां भाग्यदाम्। हस्ताभ्यामभयप्रदां मणिगणैर्नानाविधैर्भूषिताम्॥",
+        "fr": "Vande Padmakarāṁ Prasannavadanāṁ Saubhāgyadāṁ Bhāgyadām Hastābhyām Abhayapradāṁ Maṇigaṇair Nānāvidhair Bhūṣitām",
+        "de": "Vande Padmakarāṁ Prasannavadanāṁ Saubhāgyadāṁ Bhāgyadām Hastābhyām Abhayapradāṁ Maṇigaṇair Nānāvidhair Bhūṣitām",
+        "es": "Vande Padmakarāṁ Prasannavadanāṁ Saubhāgyadāṁ Bhāgyadām Hastābhyām Abhayapradāṁ Maṇigaṇair Nānāvidhair Bhūṣitām",
+        "pt": "Vande Padmakarāṁ Prasannavadanāṁ Saubhāgyadāṁ Bhāgyadām Hastābhyām Abhayapradāṁ Maṇigaṇair Nānāvidhair Bhūṣitām",
+        "id": "Vande Padmakarāṁ Prasannavadanāṁ Saubhāgyadāṁ Bhāgyadām Hastābhyām Abhayapradāṁ Maṇigaṇair Nānāvidhair Bhūṣitām",
+        "th": "Vande Padmakarāṁ Prasannavadanāṁ Saubhāgyadāṁ Bhāgyadām Hastābhyām Abhayapradāṁ Maṇigaṇair Nānāvidhair Bhūṣitām"
       },
       "description": {
         "hi": "देवी महालक्ष्मी की प्रसिद्ध ध्यान-स्तुति, जिसमें उनके मंगलमय स्वरूप का वर्णन है।",
-        "en": "A celebrated meditation hymn describing the auspicious form of Goddess Mahalakshmi."
+        "en": "A celebrated meditation hymn describing the auspicious form of Goddess Mahalakshmi.",
+        "sa": "देव्याः महालक्ष्म्याः प्रसिद्धा ध्यानस्तुतिः, यस्यां तस्याः मङ्गलमयं स्वरूपं वर्णितम् अस्ति।",
+        "pa": "ਦੇਵੀ ਮਹਾਲਕਸ਼ਮੀ ਦੀ ਪ੍ਰਸਿੱਧ ਧਿਆਨ-ਉਸਤਤ, ਜਿਸ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੇ ਮੰਗਲਮਈ ਸਰੂਪ ਦਾ ਵਰਣਨ ਹੈ।",
+        "gu": "દેવી મહાલક્ષ્મીની પ્રસિદ્ધ ધ્યાન-સ્તુતિ, જેમાં તેમના મંગલમય સ્વરૂપનું વર્ણન છે.",
+        "mr": "देवी महालक्ष्मीची प्रसिद्ध ध्यान-स्तुती, ज्यामध्ये तिच्या मंगलमय स्वरूपाचे वर्णन आहे.",
+        "bn": "দেবী মহালক্ষ্মীর প্রসিদ্ধ ধ্যান-স্তুতি, যেখানে তাঁর মঙ্গলময় স্বরূপের বর্ণনা রয়েছে।",
+        "as": "দেৱী মহালক্ষ্মীৰ প্ৰসিদ্ধ ধ্যান-স্তুতি, য'ত তেওঁৰ মংগলময় স্বৰূপৰ বৰ্ণনা আছে।",
+        "ta": "தேவி மகாலட்சுமியின் மங்களகரமான வடிவத்தை விவரிக்கும் புகழ்பெற்ற தியானத் துதி.",
+        "te": "మహాలక్ష్మీ దేవి యొక్క మంగళకరమైన స్వరూపాన్ని వర్ణించే ప్రసిద్ధ ధ్యాన స్తుతి.",
+        "kn": "ದೇವಿ ಮಹಾಲಕ್ಷ್ಮಿಯ ಮಂಗಳಕರ ಸ್ವರೂಪವನ್ನು ವರ್ಣಿಸುವ ಪ್ರಸಿದ್ಧ ಧ್ಯಾನ ಸ್ತುತಿ.",
+        "ml": "മഹാലക്ഷ്മി ദേവിയുടെ മംഗളകരമായ രൂപത്തെ വർണ്ണിക്കുന്ന പ്രശസ്തമായ ധ്യാന സ്തുതി.",
+        "or": "ଦେବୀ ମହାଲକ୍ଷ୍ମୀଙ୍କ ପ୍ରସିଦ୍ଧ ଧ୍ୟାନ-ସ୍ତୁତି, ଯେଉଁଥିରେ ତାଙ୍କର ମଙ୍ଗଳମୟ ସ୍ୱରୂପର ବର୍ଣ୍ଣନା ଅଛି।",
+        "ne": "देवी महालक्ष्मीको प्रसिद्ध ध्यान-स्तुति, जसमा उहाँको मङ्गलमय स्वरूपको वर्णन छ।",
+        "fr": "Un hymne de méditation célèbre décrivant la forme auspicieuse de la Déesse Mahalakshmi.",
+        "de": "Eine berühmte Meditationshymne, die die glückverheißende Gestalt der Göttin Mahalakshmi beschreibt.",
+        "es": "Un célebre himno de meditación que describe la forma auspiciosa de la Diosa Mahalakshmi.",
+        "pt": "Um célebre hino de meditação descrevendo a forma auspiciosa da Deusa Mahalakshmi.",
+        "id": "Kidung meditasi terkenal yang menggambarkan wujud penuh berkah dari Dewi Mahalakshmi.",
+        "th": "บทสวดภาวนาอันเลื่องชื่อที่พรรณนาถึงพระรูปอันเป็นมงคลของพระแม่มหาลักษมี"
       },
       "meaning": {
         "hi": "मैं प्रसन्नमुखी, पद्मधारिणी एवं सौभाग्य प्रदान करने वाली माता लक्ष्मी को प्रणाम करता हूँ।",
-        "en": "I bow to Goddess Lakshmi, who holds the lotus and bestows fortune and fearlessness."
+        "en": "I bow to Goddess Lakshmi, who holds the lotus and bestows fortune and fearlessness.",
+        "sa": "प्रसन्नमुखीं पद्मधारिणीं सौभाग्यप्रदां अभयदां च मातरं लक्ष्मीम् अहं प्रणमामि।",
+        "pa": "ਮੈਂ ਪ੍ਰਸੰਨਮੁਖੀ, ਕਮਲਧਾਰਿਣੀ, ਸੌਭਾਗ ਅਤੇ ਅਭੈ ਪ੍ਰਦਾਨ ਕਰਨ ਵਾਲੀ ਮਾਤਾ ਲਕਸ਼ਮੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું પ્રસન્નમુખી, પદ્મધારિણી, સૌભાગ્ય અને અભય પ્રદાન કરનાર માતા લક્ષ્મીને પ્રણામ કરું છું.",
+        "mr": "मी प्रसन्नमुखी, पद्मधारिणी आणि सौभाग्य व अभय देणाऱ्या माता लक्ष्मीला प्रणाम करतो.",
+        "bn": "আমি প্রসন্নমুখী, পদ্মধারিণী এবং সৌভাগ্য ও অভয় প্রদানকারিণী মাতা লক্ষ্মীকে প্রণাম জানাই।",
+        "as": "মই প্ৰসন্নমুখী, পদ্মধাৰিণী আৰু সৌভাগ্য তথা অভয় প্ৰদানকাৰিণী মাতা লক্ষ্মীক প্ৰণাম জনাইছোঁ।",
+        "ta": "தாமரை ஏந்தி, நற்பேறும் அபயமும் அருளும் தேவி லட்சுமியை நான் வணங்குகிறேன்.",
+        "te": "పద్మాన్ని ధరించి, సౌభాగ్యాన్ని మరియు అభయాన్ని ప్రసాదించే లక్ష్మీ దేవికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಕಮಲವನ್ನು ಹಿಡಿದು, ಸೌಭಾಗ್ಯ ಮತ್ತು ಅಭಯವನ್ನು ನೀಡುವ ದೇವಿ ಲಕ್ಷ್ಮಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "താമര കൈയിലേന്തി സൗഭാഗ്യവും അഭയവും നൽകുന്ന ലക്ഷ്മി ദേവിയെ ഞാൻ നമസ്കരിക്കുന്നു.",
+        "or": "ମୁଁ ପ୍ରସନ୍ନମୁଖୀ, ପଦ୍ମଧାରିଣୀ ଏବଂ ସୌଭାଗ୍ୟ ଓ ଅଭୟ ପ୍ରଦାନକାରୀ ମାତା ଲକ୍ଷ୍ମୀଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म प्रसन्नमुखी, पद्मधारिणी र सौभाग्य तथा अभय प्रदान गर्ने माता लक्ष्मीलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant la Déesse Lakshmi, qui tient le lotus et accorde bonne fortune et intrépidité.",
+        "de": "Ich verneige mich vor der Göttin Lakshmi, die den Lotus hält und Glück sowie Furchtlosigkeit verleiht.",
+        "es": "Me inclino ante la Diosa Lakshmi, quien sostiene el loto y otorga buena fortuna e intrepidez.",
+        "pt": "Eu me curvo diante da Deusa Lakshmi, que segura o lótus e concede boa fortuna e destemor.",
+        "id": "Saya bersujud kepada Dewi Lakshmi, yang memegang bunga teratai serta menganugerahkan keberuntungan dan keberanian.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระแม่ลักษมี ผู้ทรงถือดอกบัว ประทานโชคลาภและความแกล้วกล้าปราศจากความกลัว"
       },
       "keywords": {
         "hi": [
@@ -48,6 +138,114 @@
           "lakhsmi",
           "om shreem mahalakshmyai",
           "ya devi sarva bhuteshu lakshmi"
+        ],
+        "sa": [
+          "वन्दे पद्मकराम्",
+          "महालक्ष्मीः",
+          "सौभाग्यम्",
+          "लक्ष्मीः"
+        ],
+        "pa": [
+          "ਵੰਦੇ ਪਦਮਕਰਾਮ",
+          "ਮਹਾਲਕਸ਼ਮੀ",
+          "ਸੌਭਾਗ",
+          "ਲਕਸ਼ਮੀ"
+        ],
+        "gu": [
+          "વન્દે પદ્મકરામ્",
+          "મહાલક્ષ્મી",
+          "સૌભાગ્ય",
+          "લક્ષ્મી"
+        ],
+        "mr": [
+          "वन्दे पद्मकराम्",
+          "महालक्ष्मी",
+          "सौभाग्य",
+          "लक्ष्मी"
+        ],
+        "bn": [
+          "বন্দে পদ্মকরাম্",
+          "মহালক্ষ্মী",
+          "সৌভাগ্য",
+          "লক্ষ্মী"
+        ],
+        "as": [
+          "বন্দে পদ্মকৰাম্",
+          "মহালক্ষ্মী",
+          "সৌভাগ্য",
+          "লক্ষ্মী"
+        ],
+        "ta": [
+          "வந்தே பத்மகராம்",
+          "மகாலட்சுமி",
+          "நற்பேறு",
+          "லட்சுமி"
+        ],
+        "te": [
+          "వందే పద్మకరాం",
+          "మహాలక్ష్మి",
+          "సౌభాగ్యం",
+          "లక్ష్మి"
+        ],
+        "kn": [
+          "ವಂದೇ ಪದ್ಮಕರಾಂ",
+          "ಮಹಾಲಕ್ಷ್ಮಿ",
+          "ಸೌಭಾಗ್ಯ",
+          "ಲಕ್ಷ್ಮಿ"
+        ],
+        "ml": [
+          "വന്ദേ പദ്മകരാം",
+          "മഹാലക്ഷ്മി",
+          "സൗഭാഗ്യം",
+          "ലക്ഷ്മി"
+        ],
+        "or": [
+          "ବନ୍ଦେ ପଦ୍ମକରାମ୍",
+          "ମହାଲକ୍ଷ୍ମୀ",
+          "ସୌଭାଗ୍ୟ",
+          "ଲକ୍ଷ୍ମୀ"
+        ],
+        "ne": [
+          "वन्दे पद्मकराम्",
+          "महालक्ष्मी",
+          "सौभाग्य",
+          "लक्ष्मी"
+        ],
+        "fr": [
+          "vande padmakaram",
+          "mahalakshmi",
+          "fortune",
+          "lakshmi"
+        ],
+        "de": [
+          "vande padmakaram",
+          "mahalakshmi",
+          "glück",
+          "lakshmi"
+        ],
+        "es": [
+          "vande padmakaram",
+          "mahalakshmi",
+          "fortuna",
+          "lakshmi"
+        ],
+        "pt": [
+          "vande padmakaram",
+          "mahalakshmi",
+          "fortuna",
+          "lakshmi"
+        ],
+        "id": [
+          "vande padmakaram",
+          "mahalakshmi",
+          "keberuntungan",
+          "lakshmi"
+        ],
+        "th": [
+          "วันเท ปัทมะกะราม",
+          "พระแม่มหาลักษมี",
+          "โชคลาภ",
+          "พระแม่ลักษมี"
         ]
       },
       "audio": ""

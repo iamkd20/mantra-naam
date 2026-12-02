@@ -3,34 +3,232 @@
   "id": "tulsi_gayatri",
   "category": "tulsi",
   "title": {
+    "en": "Tulsi Gayatri",
     "hi": "ॐ तुलस्यै विद्महे विष्णुप्रियायै धीमहि। तन्नो वृन्दा प्रचोदयात्॥",
-    "en": "Tulsi Gayatri"
+    "sa": "तुलसीगायत्री",
+    "pa": "ਤੁਲਸੀ ਗਾਇਤ੍ਰੀ",
+    "gu": "તુલસી ગાયત્રી",
+    "mr": "तुळशी गायत्री",
+    "bn": "তুলসী গায়ত্রী",
+    "as": "তুলসী গায়ত্ৰী",
+    "ta": "துளசி காயத்ரி",
+    "te": "తులసి గాయత్రి",
+    "kn": "ತುಳಸಿ ಗಾಯತ್ರಿ",
+    "ml": "തുളസി ഗായത്രി",
+    "or": "ତୁଳସୀ ଗାୟତ୍ରୀ",
+    "ne": "तुलसी गायत्री",
+    "fr": "Gayatri de Tulsi",
+    "de": "Tulsi-Gayatri",
+    "es": "Gayatri de Tulsi",
+    "pt": "Gayatri de Tulsi",
+    "id": "Gayatri Tulsi",
+    "th": "คายตรีพระแม่ตุลซี"
   },
   "mantras": [
     {
       "id": "tulsi_gayatri",
       "title": {
+        "en": "Tulsi Gayatri",
         "hi": "ॐ तुलस्यै विद्महे विष्णुप्रियायै धीमहि। तन्नो वृन्दा प्रचोदयात्॥",
-        "en": "Tulsi Gayatri"
+        "sa": "तुलसीगायत्री",
+        "pa": "ਤੁਲਸੀ ਗਾਇਤ੍ਰੀ",
+        "gu": "તુલસી ગાયત્રી",
+        "mr": "तुळशी गायत्री",
+        "bn": "তুলসী গায়ত্রী",
+        "as": "তুলসী গায়ত্ৰী",
+        "ta": "துளசி காயத்ரி",
+        "te": "తులసి గాయత్రి",
+        "kn": "ತುಳಸಿ ಗಾಯತ್ರಿ",
+        "ml": "തുളസി ഗായത്രി",
+        "or": "ତୁଳସୀ ଗାୟତ୍ରୀ",
+        "ne": "तुलसी गायत्री",
+        "fr": "Gayatri de Tulsi",
+        "de": "Tulsi-Gayatri",
+        "es": "Gayatri de Tulsi",
+        "pt": "Gayatri de Tulsi",
+        "id": "Gayatri Tulsi",
+        "th": "คายตรีพระแม่ตุลซี"
       },
       "mantra": {
         "hi": "ॐ तुलस्यै विद्महे विष्णुप्रियायै धीमहि। तन्नो वृन्दा प्रचोदयात्॥",
-        "en": "Om TulasyaI Vidmahe Vishnu-priyayai Dhimahi Tanno Vrinda Prachodayat"
+        "en": "Om TulasyaI Vidmahe Vishnu-priyayai Dhimahi Tanno Vrinda Prachodayat",
+        "sa": "ॐ तुलस्यै विद्महे विष्णुप्रियायै धीमहि। तन्नो वृन्दा प्रचोदयात्॥",
+        "pa": "ॐ ਤੁਲਸ੍ਯੈ ਵਿਦ੍ਮਹੇ ਵਿਸ਼੍ਣੁਪ੍ਰਿਯਾਯੈ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਵ੍ਰਿਨ੍ਦਾ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ તુલસ્યૈ વિદ્મહે વિષ્ણુપ્રિયાયૈ ધીમહિ। તન્નો વૃન્દા પ્રચોદયાત્॥",
+        "mr": "ॐ तुलस्यै विद्महे विष्णुप्रियायै धीमहि। तन्नो वृन्दा प्रचोदयात्॥",
+        "bn": "ॐ তুলস্যৈ বিদ্মহে বিষ্ণুপ্রিযাযৈ ধীমহি। তন্নো বৃন্দা প্রচোদযাত্॥",
+        "as": "ॐ তুলস্যৈ ৱিদ্মহে ৱিষ্ণুপ্ৰিযাযৈ ধীমহি। তন্নো ৱৃন্দা প্ৰচোদযাত্॥",
+        "ta": "ஓம் துலஸ்யை வித்மஹே விஷ்ணுப்ரியாயை தீமஹி. தந்நோ வ்ரிந்தா ப்ரசோதயாத்..",
+        "te": "ఓం తులస్యై విద్మహే విష్ణుప్రియాయై ధీమహి। తన్నో వృన్దా ప్రచోదయాత్॥",
+        "kn": "ಓಂ ತುಲಸ್ಯೈ ವಿದ್ಮಹೇ ವಿಷ್ಣುಪ್ರಿಯಾಯೈ ಧೀಮಹಿ। ತನ್ನೋ ವೃನ್ದಾ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം തുലസ്യൈ വിദ്മഹേ വിഷ്ണുപ്രിയായൈ ധീമഹി। തന്നോ വൃന്ദാ പ്രചോദയാത്॥",
+        "or": "ଓଁ ତୁଲସ୍ଯୈ ବିଦ୍ମହେ ବିଷ୍ଣୁପ୍ରିଯାଯୈ ଧୀମହି। ତନ୍ନୋ ବୃନ୍ଦା ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ तुलस्यै विद्महे विष्णुप्रियायै धीमहि। तन्नो वृन्दा प्रचोदयात्॥",
+        "fr": "Om TulasyaI Vidmahe Vishnu-priyayai Dhimahi Tanno Vrinda Prachodayat",
+        "de": "Om TulasyaI Vidmahe Vishnu-priyayai Dhimahi Tanno Vrinda Prachodayat",
+        "es": "Om TulasyaI Vidmahe Vishnu-priyayai Dhimahi Tanno Vrinda Prachodayat",
+        "pt": "Om TulasyaI Vidmahe Vishnu-priyayai Dhimahi Tanno Vrinda Prachodayat",
+        "id": "Om TulasyaI Vidmahe Vishnu-priyayai Dhimahi Tanno Vrinda Prachodayat",
+        "th": "Om TulasyaI Vidmahe Vishnu-priyayai Dhimahi Tanno Vrinda Prachodayat"
       },
       "description": {
+        "en": "A commonly used Gayatri-style invocation of Tulsi/Vrinda.",
         "hi": "तुलसी/वृंदा देवी के स्मरण का प्रचलित गायत्री रूप।",
-        "en": "A commonly used Gayatri-style invocation of Tulsi/Vrinda."
+        "sa": "तुलसीवृन्दादेव्याः स्मरणस्य प्रचलितं गायत्रीरूपम्।",
+        "pa": "ਤੁਲਸੀ/ਵ੍ਰਿੰਦਾ ਦੇਵੀ ਦੇ ਸਿਮਰਨ ਦਾ ਪ੍ਰਚਲਿਤ ਗਾਇਤ੍ਰੀ ਰੂਪ।",
+        "gu": "તુલસી/વૃંદા દેવીના સ્મરણનું પ્રચલિત ગાયત્રી સ્વરૂપ.",
+        "mr": "तुळशी/वृंदा देवीच्या स्मरणाचे प्रचलित गायत्री रूप.",
+        "bn": "তুলসী/বৃন্দা দেবীর স্মরণের প্রচলিত গায়ত্রী রূপ।",
+        "as": "তুলসী/বৃন্দা দেৱীৰ স্মৰণৰ প্ৰচলিত গায়ত্ৰী ৰূপ।",
+        "ta": "துளசி / பிருந்தா தேவியை நினைந்து போற்றும் பிரபலமான காயத்ரி வடிவ மந்திரம்.",
+        "te": "తులసి/బృందా దేవిని స్మరించే ప్రసిద్ధ గాయత్రీ మంత్ర రూపం.",
+        "kn": "ತುಳಸಿ/ವೃಂದಾ ದೇವಿಯನ್ನು ಸ್ಮರಿಸುವ ಪ್ರಚಲಿತ ಗಾಯತ್ರಿ ಸ್ವರೂಪ.",
+        "ml": "തുളസി/വൃന്ദാ ദേവിയെ സ്മരിക്കുന്നതിനുള്ള പ്രചാരത്തിലുള്ള ഗായത്രീ രൂപം.",
+        "or": "ତୁଳସୀ/ବୃନ୍ଦା ଦେବୀଙ୍କ ସ୍ମରଣର ପ୍ରଚଳିତ ଗାୟତ୍ରୀ ରୂପ।",
+        "ne": "तुलसी/वृन्दा देवीको स्मरणको प्रचलित गायत्री रूप।",
+        "fr": "Une invocation de style Gayatri couramment utilisée pour vénérer Tulsi/Vrinda.",
+        "de": "Eine gebräuchliche Anrufung im Gayatri-Stil zur Verehrung von Tulsi/Vrinda.",
+        "es": "Una invocación de estilo Gayatri comúnmente utilizada para venerar a Tulsi/Vrinda.",
+        "pt": "Uma invocação no estilo Gayatri comumente usada para venerar Tulsi/Vrinda.",
+        "id": "Seruan bergaya Gayatri yang umum digunakan untuk memuja Dewi Tulsi/Vrinda.",
+        "th": "บทอัญเชิญสไตล์คายตรีที่นิยมใช้สวดรำลึกถึงพระแม่ตุลซี/วรินทา"
       },
       "meaning": {
+        "en": "I bow to Lord Tulsi.",
         "hi": "मैं भगवान Tulsi को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Tulsi."
+        "sa": "अहं तुलसीं देवीं प्रणमामि।",
+        "pa": "ਮੈਂ ਤੁਲਸੀ ਦੇਵੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું તુલસી દેવીને પ્રણામ કરું છું.",
+        "mr": "मी तुळशी देवीला प्रणाम करतो.",
+        "bn": "আমি দেবী তুলসীকে প্রণাম করি।",
+        "as": "মই দেৱী তুলসীক প্ৰণাম জনাওঁ।",
+        "ta": "துளசி தேவியை வணங்குகிறேன்.",
+        "te": "నేను తులసి దేవికి నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ತುಳಸಿ ದೇವಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ തുളസി ദേവിയെ നമിക്കുന്നു.",
+        "or": "ମୁଁ ତୁଳସୀ ଦେବୀଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म तुलसी देवीलाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant la Déesse Tulsi.",
+        "de": "Ich verneige mich vor Göttin Tulsi.",
+        "es": "Me inclino ante la Diosa Tulsi.",
+        "pt": "Eu me inclino diante da Deusa Tulsi.",
+        "id": "Aku bersujud kepada Dewi Tulsi.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระแม่ตุลซี"
       },
       "keywords": {
+        "en": [
+          "tulsi"
+        ],
         "hi": [
           "tulsi"
         ],
-        "en": [
-          "tulsi"
+        "sa": [
+          "तुलसी",
+          "वृन्दा",
+          "तुलसीगायत्री",
+          "विष्णुप्रिया"
+        ],
+        "pa": [
+          "ਤੁਲਸੀ",
+          "ਵ੍ਰਿੰਦਾ",
+          "ਤੁਲਸੀ ਗਾਇਤ੍ਰੀ",
+          "ਵਿਸ਼ਨੂੰਪ੍ਰਿਆ"
+        ],
+        "gu": [
+          "તુલસી",
+          "વૃંદા",
+          "તુલસી ગાયત્રી",
+          "વિષ્ણુપ્રિયા"
+        ],
+        "mr": [
+          "तुळशी",
+          "वृंदा",
+          "तुळशी गायत्री",
+          "विष्णुप्रिया"
+        ],
+        "bn": [
+          "তুলসী",
+          "বৃন্দা",
+          "তুলসী গায়ত্রী",
+          "বিষ্ণুপ্রিয়া"
+        ],
+        "as": [
+          "তুলসী",
+          "বৃন্দা",
+          "তুলসী গায়ত্ৰী",
+          "বিষ্ণুপ্ৰিয়া"
+        ],
+        "ta": [
+          "துளசி",
+          "பிருந்தா",
+          "துளசி காயத்ரி",
+          "விஷ்ணுப்ரியா"
+        ],
+        "te": [
+          "తులసి",
+          "బృందా",
+          "తులసి గాయత్రి",
+          "విష్ణుప్రియ"
+        ],
+        "kn": [
+          "ತುಳಸಿ",
+          "ವೃಂದಾ",
+          "ತುಳಸಿ ಗಾಯತ್ರಿ",
+          "ವಿಷ್ಣುಪ್ರಿಯಾ"
+        ],
+        "ml": [
+          "തുളസി",
+          "വൃന്ദ",
+          "തുളസി ഗായത്രി",
+          "വിഷ്ണുപ്രിയ"
+        ],
+        "or": [
+          "ତୁଳସୀ",
+          "ବୃନ୍ଦା",
+          "ତୁଳସୀ ଗାୟତ୍ରୀ",
+          "ବିଷ୍ଣୁପ୍ରିୟା"
+        ],
+        "ne": [
+          "तुलसी",
+          "वृन्दा",
+          "तुलसी गायत्री",
+          "विष्णुप्रिया"
+        ],
+        "fr": [
+          "tulsi",
+          "vrinda",
+          "tulsi gayatri",
+          "vishnupriya"
+        ],
+        "de": [
+          "tulsi",
+          "vrinda",
+          "tulsi gayatri",
+          "vishnupriya"
+        ],
+        "es": [
+          "tulsi",
+          "vrinda",
+          "tulsi gayatri",
+          "vishnupriya"
+        ],
+        "pt": [
+          "tulsi",
+          "vrinda",
+          "tulsi gayatri",
+          "vishnupriya"
+        ],
+        "id": [
+          "tulsi",
+          "vrinda",
+          "tulsi gayatri",
+          "vishnupriya"
+        ],
+        "th": [
+          "พระแม่ตุลซี",
+          "วรินทา",
+          "คายตรีพระแม่ตุลซี",
+          "วิษณุปรียา"
         ]
       },
       "audio": ""

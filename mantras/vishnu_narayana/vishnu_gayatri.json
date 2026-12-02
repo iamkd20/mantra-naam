@@ -4,26 +4,116 @@
   "category": "vishnu_narayana",
   "title": {
     "hi": "विष्णु गायत्री मंत्र",
-    "en": "Vishnu Gayatri Mantra"
+    "en": "Vishnu Gayatri Mantra",
+    "sa": "विष्णुगायत्रीमन्त्रः",
+    "pa": "ਵਿਸ਼ਨੂੰ ਗਾਇਤਰੀ ਮੰਤਰ",
+    "gu": "વિષ્ણુ ગાયત્રી મંત્ર",
+    "mr": "विष्णू गायत्री मंत्र",
+    "bn": "বিষ্ণু গায়ত্রী মন্ত্র",
+    "as": "বিষ্ণু গায়ত্ৰী মন্ত্ৰ",
+    "ta": "விஷ்ணு காயத்ரி மந்திரம்",
+    "te": "విష్ణు గాయత్రీ మంత్రం",
+    "kn": "ವಿಷ್ಣು ಗಾಯತ್ರಿ ಮಂತ್ರ",
+    "ml": "വിഷ്ണു ഗായത്രി മന്ത്രം",
+    "or": "ବିଷ୍ଣୁ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+    "ne": "विष्णु गायत्री मन्त्र",
+    "fr": "Mantra Gayatri de Vishnou",
+    "de": "Vishnu Gayatri Mantra",
+    "es": "Mantra Gayatri de Vishnu",
+    "pt": "Mantra Gayatri de Vishnu",
+    "id": "Mantra Gayatri Wisnu",
+    "th": "วิษณุ คายัตรี มันตรา"
   },
   "mantras": [
     {
       "id": "vishnu_gayatri",
       "title": {
         "hi": "विष्णु गायत्री मंत्र",
-        "en": "Vishnu Gayatri Mantra"
+        "en": "Vishnu Gayatri Mantra",
+        "sa": "विष्णुगायत्रीमन्त्रः",
+        "pa": "ਵਿਸ਼ਨੂੰ ਗਾਇਤਰੀ ਮੰਤਰ",
+        "gu": "વિષ્ણુ ગાયત્રી મંત્ર",
+        "mr": "विष्णू गायत्री मंत्र",
+        "bn": "বিষ্ণু গায়ত্রী মন্ত্র",
+        "as": "বিষ্ণু গায়ত্ৰী মন্ত্ৰ",
+        "ta": "விஷ்ணு காயத்ரி மந்திரம்",
+        "te": "విష్ణు గాయత్రీ మంత్రం",
+        "kn": "ವಿಷ್ಣು ಗಾಯತ್ರಿ ಮಂತ್ರ",
+        "ml": "വിഷ്ണു ഗായത്രി മന്ത്രം",
+        "or": "ବିଷ୍ଣୁ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+        "ne": "विष्णु गायत्री मन्त्र",
+        "fr": "Mantra Gayatri de Vishnou",
+        "de": "Vishnu Gayatri Mantra",
+        "es": "Mantra Gayatri de Vishnu",
+        "pt": "Mantra Gayatri de Vishnu",
+        "id": "Mantra Gayatri Wisnu",
+        "th": "วิษณุ คายัตรี มันตรา"
       },
       "mantra": {
         "hi": "ॐ नारायणाय विद्महे वासुदेवाय धीमहि । तन्नो विष्णुः प्रचोदयात् ॥",
-        "en": "Om Narayanaya Vidmahe Vasudevaya Dhimahi. Tanno Vishnuh Prachodayat."
+        "en": "Om Narayanaya Vidmahe Vasudevaya Dhimahi. Tanno Vishnuh Prachodayat.",
+        "sa": "ॐ नारायणाय विद्महे वासुदेवाय धीमहि । तन्नो विष्णुः प्रचोदयात् ॥",
+        "pa": "ॐ ਨਾਰਾਯਣਾਯ ਵਿਦ੍ਮਹੇ ਵਾਸੁਦੇਵਾਯ ਧੀਮਹਿ । ਤਨ੍ਨੋ ਵਿਸ਼੍ਣੁਹ ਪ੍ਰਚੋਦਯਾਤ੍ ॥",
+        "gu": "ૐ નારાયણાય વિદ્મહે વાસુદેવાય ધીમહિ । તન્નો વિષ્ણુઃ પ્રચોદયાત્ ॥",
+        "mr": "ॐ नारायणाय विद्महे वासुदेवाय धीमहि । तन्नो विष्णुः प्रचोदयात् ॥",
+        "bn": "ॐ নারাযণায বিদ্মহে বাসুদেবায ধীমহি । তন্নো বিষ্ণুঃ প্রচোদযাত্ ॥",
+        "as": "ॐ নাৰাযণায ৱিদ্মহে ৱাসুদেৱায ধীমহি । তন্নো ৱিষ্ণুঃ প্ৰচোদযাত্ ॥",
+        "ta": "ஓம் நாராயணாய வித்மஹே வாஸுதேவாய தீமஹி . தந்நோ விஷ்ணுஃ ப்ரசோதயாத் ..",
+        "te": "ఓం నారాయణాయ విద్మహే వాసుదేవాయ ధీమహి । తన్నో విష్ణుః ప్రచోదయాత్ ॥",
+        "kn": "ಓಂ ನಾರಾಯಣಾಯ ವಿದ್ಮಹೇ ವಾಸುದೇವಾಯ ಧೀಮಹಿ । ತನ್ನೋ ವಿಷ್ಣುಃ ಪ್ರಚೋದಯಾತ್ ॥",
+        "ml": "ഓം നാരായണായ വിദ്മഹേ വാസുദേവായ ധീമഹി । തന്നോ വിഷ്ണുഃ പ്രചോദയാത് ॥",
+        "or": "ଓଁ ନାରାଯଣାଯ ବିଦ୍ମହେ ବାସୁଦେବାଯ ଧୀମହି । ତନ୍ନୋ ବିଷ୍ଣୁଃ ପ୍ରଚୋଦଯାତ୍ ॥",
+        "ne": "ॐ नारायणाय विद्महे वासुदेवाय धीमहि । तन्नो विष्णुः प्रचोदयात् ॥",
+        "fr": "Om Narayanaya Vidmahe Vasudevaya Dhimahi. Tanno Vishnuh Prachodayat.",
+        "de": "Om Narayanaya Vidmahe Vasudevaya Dhimahi. Tanno Vishnuh Prachodayat.",
+        "es": "Om Narayanaya Vidmahe Vasudevaya Dhimahi. Tanno Vishnuh Prachodayat.",
+        "pt": "Om Narayanaya Vidmahe Vasudevaya Dhimahi. Tanno Vishnuh Prachodayat.",
+        "id": "Om Narayanaya Vidmahe Vasudevaya Dhimahi. Tanno Vishnuh Prachodayat.",
+        "th": "Om Narayanaya Vidmahe Vasudevaya Dhimahi. Tanno Vishnuh Prachodayat."
       },
       "description": {
         "hi": "भगवान विष्णु के संरक्षणकारी और धर्मपालक स्वरूप के ध्यान के लिए प्रचलित गायत्री शैली का मंत्र।",
-        "en": "A devotional chant associated with Vishnu Gayatri Mantra, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "en": "A devotional chant associated with Vishnu Gayatri Mantra, traditionally used for remembrance, reflection, and focused spiritual practice.",
+        "sa": "भगवतः विष्णोः संरक्षणकारिणः धर्मपालकस्य च स्वरूपस्य ध्यानाय प्रचलितः गायत्रीशैल्याः मन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਵਿਸ਼ਨੂੰ ਦੇ ਰੱਖਿਅਕ ਅਤੇ ਧਰਮਪਾਲਕ ਸਰੂਪ ਦੇ ਧਿਆਨ ਲਈ ਪ੍ਰਚਲਿਤ ਗਾਇਤਰੀ ਸ਼ੈਲੀ ਦਾ ਮੰਤਰ।",
+        "gu": "ભગવાન વિષ્ણુના સંરક્ષણકારી અને ધર્મપાલક સ્વરૂપના ધ્યાન માટે પ્રચલિત ગાયત્રી શૈલીનો મંત્ર.",
+        "mr": "भगवान विष्णूच्या रक्षक आणि धर्मपालक स्वरूपाच्या ध्यानासाठी प्रचलित गायत्री शैलीचा मंत्र.",
+        "bn": "ভগবান বিষ্ণুর রক্ষক ও ধর্মপালক রূপের ধ্যানের জন্য প্রচলিত গায়ত্রী শৈলীর মন্ত্র।",
+        "as": "ভগৱান বিষ্ণুৰ ৰক্ষক আৰু ধৰ্মপালক স্বৰূপৰ ধ্যানৰ বাবে প্ৰচলিত গায়ত্ৰী শৈলীৰ মন্ত্ৰ।",
+        "ta": "பகவான் விஷ்ணுவை நினைவுகூர்ந்து, தியானிக்கவும் ஆழ்ந்த ஆன்மீக சாதனைக்காகவும் ஓதப்படும் காயத்ரி பாணி பக்தி மந்திரம்.",
+        "te": "శ్రీ మహావిష్ణువును స్మరించుకోవడానికి, ధ్యానించడానికి మరియు ఏకాగ్ర ఆధ్యాత్మిక సాధన కోసం పఠించే గాయత్రీ శైలి భక్తి మంత్రం.",
+        "kn": "ಭಗವಾನ್ ವಿಷ್ಣುವಿನ ಸ್ಮರಣೆ, ಧ್ಯಾನ ಮತ್ತು ಏಕಾಗ್ರ ಆಧ್ಯಾತ್ಮಿಕ ಸಾಧನೆಗಾಗಿ ಪಠಿಸುವ ಗಾಯತ್ರಿ ಶೈಲಿಯ ಭಕ್ತಿ ಮಂತ್ರ.",
+        "ml": "ഭഗവാൻ വിഷ്ണുവിനെ സ്മരിക്കാനും ധ്യാനിക്കാനും ഏകാഗ്രമായ ആത്മീയ സാധനയ്ക്കുമായി ജപിക്കുന്ന ഗായത്രി ശൈലിയിലുള്ള ഭക്തിമന്ത്രം.",
+        "or": "ଭଗବାନ ବିଷ୍ଣୁଙ୍କ ସଂରକ୍ଷଣକାରୀ ଏବଂ ଧର୍ମପାଳକ ସ୍ୱରୂପର ଧ୍ୟାନ ପାଇଁ ପ୍ରଚଳିତ ଗାୟତ୍ରୀ ଶୈଳୀର ମନ୍ତ୍ର।",
+        "ne": "भगवान् विष्णुको रक्षक र धर्मपालक स्वरूपको ध्यानका लागि प्रचलित गायत्री शैलीको मन्त्र।",
+        "fr": "Un chant dévotionnel de style Gayatri dédié au Seigneur Vishnou, traditionnellement récité pour le recueillement, la méditation et la pratique spirituelle.",
+        "de": "Ein Andachtsgesang im Gayatri-Stil zu Ehren von Gott Vishnu, traditionell zur Besinnung, inneren Sammlung und spirituellen Praxis rezitiert.",
+        "es": "Un canto devocional de estilo Gayatri dedicado al Señor Vishnu, utilizado tradicionalmente para el recuerdo, la reflexión y la práctica espiritual.",
+        "pt": "Um canto devocional no estilo Gayatri dedicado ao Senhor Vishnu, usado tradicionalmente para lembrança, reflexão e prática espiritual.",
+        "id": "Mantra bergaya Gayatri yang dipersembahkan kepada Dewa Wisnu sebagai pemelihara dharma, digunakan untuk perenungan dan meditasi.",
+        "th": "บทสวดคายัตรีเพื่อบูชาพระวิษณุผู้ทรงปกปักรักษาและธำรงธรรม ใช้สวดเพื่อเจริญสติและสมาธิ"
       },
       "meaning": {
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
+        "sa": "अयं जपः आराध्यं देवं आध्यात्मिकपरम्परां च प्रति श्रद्धां स्मरणम् आध्यात्मिकप्रेरणां च व्यञ्जयति।",
+        "pa": "ਇਹ ਜਾਪ ਸਤਿਕਾਰਯੋਗ ਦੇਵਤੇ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਣਾ ਦੀ ਭਾਵਨਾ ਨੂੰ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જપ આરાધ્ય દેવ અથવા આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप आराध्य देव किंवा आध्यात्मिक परंपरेबद्दलची श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ আরাধ্য দেবতা বা আধ্যাত্মিক ঐতিহ্যের প্রতি শ্রদ্ধা, স্মরণ এবং আধ্যাত্মিক প্রেরণার ভাব প্রকাশ করে।",
+        "as": "এই জপে আৰাধ্য দেৱতা বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱ প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம் வழிபடப்படும் தெய்வம் அல்லது ஆன்மீக மரபின் மீது உள்ள பக்தி, நினைவு மற்றும் ஆன்மீக உத்வேகத்தை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణను వ్యక్తపరుస్తుంది.",
+        "kn": "ಈ ಜಪವು ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಬಗೆಗಿನ ಶ್ರದ್ಧೆ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ആരാധ്യദേവനോടോ ആത്മീയ പാരമ്പര്യത്തോടോ ഉള്ള ഭക്തിയും സ്മരണയും ആത്മീയ പ്രചോദനവും പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ଆରାଧ୍ୟ ଦେବତା କିମ୍ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप आराध्य देव वा आध्यात्मिक परम्पराप्रतिको श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime la révérence, le souvenir et l'intention dévotionnelle de chercher l'inspiration auprès de la divinité ou de la tradition spirituelle.",
+        "de": "Dieser Gesang drückt Verehrung, Andacht und das Streben nach spiritueller Inspiration durch die göttliche Tradition aus.",
+        "es": "Este canto expresa reverencia, recuerdo y la intención devocional de buscar inspiración a través de la deidad o tradición espiritual.",
+        "pt": "Este canto expressa reverência, lembrança e a intenção devocional de buscar inspiração por meio da divindade ou tradição espiritual.",
+        "id": "Doa ini mengungkapkan rasa hormat, perenungan, dan niat suci untuk memohon inspirasi spiritual melalui tradisi ketuhanan.",
+        "th": "บทสวดนี้แสดงถึงความเคารพศรัทธา การระลึกถึง และความตั้งใจอันบริสุทธิ์ในการแสวงหาแรงบันดาลใจทางจิตวิญญาณ"
       },
       "keywords": {
         "hi": [
@@ -63,6 +153,149 @@
           "narayan",
           "vishnu narain",
           "narain"
+        ],
+        "sa": [
+          "विष्णुगायत्रीमन्त्रः",
+          "विष्णुः",
+          "नारायणः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः"
+        ],
+        "pa": [
+          "ਵਿਸ਼ਨੂੰ ਗਾਇਤਰੀ ਮੰਤਰ",
+          "ਵਿਸ਼ਨੂੰ",
+          "ਨਾਰਾਇਣ",
+          "ਜਾਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ"
+        ],
+        "gu": [
+          "વિષ્ણુ ગાયત્રી મંત્ર",
+          "વિષ્ણુ",
+          "નારાયણ",
+          "જપ",
+          "ધ્યાન",
+          "ભક્તિ"
+        ],
+        "mr": [
+          "विष्णू गायत्री मंत्र",
+          "विष्णू",
+          "नारायण",
+          "जप",
+          "ध्यान",
+          "भक्ती"
+        ],
+        "bn": [
+          "বিষ্ণু গায়ত্রী মন্ত্র",
+          "বিষ্ণু",
+          "নারায়ণ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "as": [
+          "বিষ্ণু গায়ত্ৰী মন্ত্ৰ",
+          "বিষ্ণু",
+          "নাৰায়ণ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "ta": [
+          "விஷ்ணு காயத்ரி மந்திரம்",
+          "விஷ்ணு",
+          "நாராயணன்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி"
+        ],
+        "te": [
+          "విష్ణు గాయత్రీ మంత్రం",
+          "విష్ణువు",
+          "నారాయణుడు",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి"
+        ],
+        "kn": [
+          "ವಿಷ್ಣು ಗಾಯತ್ರಿ ಮಂತ್ರ",
+          "ವಿಷ್ಣು",
+          "ನಾರಾಯಣ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ"
+        ],
+        "ml": [
+          "വിഷ്ണു ഗായത്രി മന്ത്രം",
+          "വിഷ്ണു",
+          "നാരായണൻ",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി"
+        ],
+        "or": [
+          "ବିଷ୍ଣୁ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+          "ବିଷ୍ଣୁ",
+          "ନାରାୟଣ",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି"
+        ],
+        "ne": [
+          "विष्णु गायत्री मन्त्र",
+          "विष्णु",
+          "नारायण",
+          "जप",
+          "ध्यान",
+          "भक्ति"
+        ],
+        "fr": [
+          "vishnu gayatri mantra",
+          "vishnou",
+          "narayana",
+          "japa",
+          "méditation",
+          "dévotion"
+        ],
+        "de": [
+          "vishnu gayatri mantra",
+          "vishnu",
+          "narayana",
+          "japa",
+          "meditation",
+          "hingabe"
+        ],
+        "es": [
+          "vishnu gayatri mantra",
+          "vishnu",
+          "narayana",
+          "japa",
+          "meditación",
+          "devoción"
+        ],
+        "pt": [
+          "vishnu gayatri mantra",
+          "vishnu",
+          "narayana",
+          "japa",
+          "meditação",
+          "devoção"
+        ],
+        "id": [
+          "vishnu gayatri mantra",
+          "wisnu",
+          "narayana",
+          "japa",
+          "meditasi",
+          "bakti"
+        ],
+        "th": [
+          "วิษณุ คายัตรี มันตรา",
+          "พระวิษณุ",
+          "พระนารายณ์",
+          "สมาธิ",
+          "ศรัทธา"
         ]
       },
       "audio": "vishnu_gayatri.mp3"

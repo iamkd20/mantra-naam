@@ -4,26 +4,116 @@
   "category": "guru_nanak",
   "title": {
     "hi": "मूल मंतर",
-    "en": "Mul Mantar"
+    "en": "Mul Mantar",
+    "sa": "मूलमन्त्रः",
+    "pa": "ਮੂਲ ਮੰਤਰ",
+    "gu": "મૂળ મંત્ર",
+    "mr": "मूळ मंत्र",
+    "bn": "মূল মন্ত্র",
+    "as": "মূল মন্ত্ৰ",
+    "ta": "மூல மந்திரம்",
+    "te": "మూల మంత్రం",
+    "kn": "ಮೂಲ ಮಂತ್ರ",
+    "ml": "മൂല മന്ത്രം",
+    "or": "ମୂଳ ମନ୍ତ୍ର",
+    "ne": "मूल मन्त्र",
+    "fr": "Mul Mantar",
+    "de": "Mul Mantar",
+    "es": "Mul Mantar",
+    "pt": "Mul Mantar",
+    "id": "Mul Mantar",
+    "th": "มูลมันตาร์ (Mul Mantar)"
   },
   "mantras": [
     {
       "id": "mul_mantar",
       "title": {
         "hi": "मूल मंतर",
-        "en": "Mul Mantar"
+        "en": "Mul Mantar",
+        "sa": "मूलमन्त्रः",
+        "pa": "ਮੂਲ ਮੰਤਰ",
+        "gu": "મૂળ મંત્ર",
+        "mr": "मूळ मंत्र",
+        "bn": "মূল মন্ত্র",
+        "as": "মূল মন্ত্ৰ",
+        "ta": "மூல மந்திரம்",
+        "te": "మూల మంత్రం",
+        "kn": "ಮೂಲ ಮಂತ್ರ",
+        "ml": "മൂല മന്ത്രം",
+        "or": "ମୂଳ ମନ୍ତ୍ର",
+        "ne": "मूल मन्त्र",
+        "fr": "Mul Mantar",
+        "de": "Mul Mantar",
+        "es": "Mul Mantar",
+        "pt": "Mul Mantar",
+        "id": "Mul Mantar",
+        "th": "มูลมันตาร์ (Mul Mantar)"
       },
       "mantra": {
         "hi": "ੴ सत नाम करता पुरख निरभउ निरवैर अकाल मूरत अजूनी सैभं गुर प्रसाद॥",
-        "en": "Ik Onkar Sat Nam Karta Purakh Nirbhau Nirvair Akal Murat Ajuni Saibhang Gur Prasad"
+        "en": "Ik Onkar Sat Nam Karta Purakh Nirbhau Nirvair Akal Murat Ajuni Saibhang Gur Prasad",
+        "sa": "ੴ सत नाम करता पुरख निरभउ निरवैर अकाल मूरत अजूनी सैभं गुर प्रसाद॥",
+        "pa": "ੴ ਸਤ ਨਾਮ ਕਰਤਾ ਪੁਰਖ ਨਿਰਭਉ ਨਿਰਵੈਰ ਅਕਾਲ ਮੂਰਤ ਅਜੂਨੀ ਸੈਭਂ ਗੁਰ ਪ੍ਰਸਾਦ॥",
+        "gu": "ੴ સત નામ કરતા પુરખ નિરભઉ નિરવૈર અકાલ મૂરત અજૂની સૈભં ગુર પ્રસાદ॥",
+        "mr": "ੴ सत नाम करता पुरख निरभउ निरवैर अकाल मूरत अजूनी सैभं गुर प्रसाद॥",
+        "bn": "ੴ সত নাম করতা পুরখ নিরভউ নিরবৈর অকাল মূরত অজূনী সৈভং গুর প্রসাদ॥",
+        "as": "ੴ সত নাম কৰতা পুৰখ নিৰভউ নিৰৱৈৰ অকাল মূৰত অজূনী সৈভং গুৰ প্ৰসাদ॥",
+        "ta": "ੴ ஸத நாம கரதா புரக நிரபஉ நிரவைர அகால மூரத அஜூநீ ஸைபம் குர ப்ரஸாத..",
+        "te": "ੴ సత నామ కరతా పురఖ నిరభఉ నిరవైర అకాల మూరత అజూనీ సైభం గుర ప్రసాద॥",
+        "kn": "ੴ ಸತ ನಾಮ ಕರತಾ ಪುರಖ ನಿರಭಉ ನಿರವೈರ ಅಕಾಲ ಮೂರತ ಅಜೂನೀ ಸೈಭಂ ಗುರ ಪ್ರಸಾದ॥",
+        "ml": "ੴ സത നാമ കരതാ പുരഖ നിരഭഉ നിരവൈര അകാല മൂരത അജൂനീ സൈഭം ഗുര പ്രസാദ॥",
+        "or": "ੴ ସତ ନାମ କରତା ପୁରଖ ନିରଭଉ ନିରବୈର ଅକାଲ ମୂରତ ଅଜୂନୀ ସୈଭଂ ଗୁର ପ୍ରସାଦ॥",
+        "ne": "ੴ सत नाम करता पुरख निरभउ निरवैर अकाल मूरत अजूनी सैभं गुर प्रसाद॥",
+        "fr": "Ik Onkar Sat Nam Karta Purakh Nirbhau Nirvair Akal Murat Ajuni Saibhang Gur Prasad",
+        "de": "Ik Onkar Sat Nam Karta Purakh Nirbhau Nirvair Akal Murat Ajuni Saibhang Gur Prasad",
+        "es": "Ik Onkar Sat Nam Karta Purakh Nirbhau Nirvair Akal Murat Ajuni Saibhang Gur Prasad",
+        "pt": "Ik Onkar Sat Nam Karta Purakh Nirbhau Nirvair Akal Murat Ajuni Saibhang Gur Prasad",
+        "id": "Ik Onkar Sat Nam Karta Purakh Nirbhau Nirvair Akal Murat Ajuni Saibhang Gur Prasad",
+        "th": "Ik Onkar Sat Nam Karta Purakh Nirbhau Nirvair Akal Murat Ajuni Saibhang Gur Prasad"
       },
       "description": {
         "hi": "सिख परंपरा का मूल उद्घोष, गुरु ग्रंथ साहिब के आरंभ में।",
-        "en": "The foundational Sikh invocation at the opening of the Guru Granth Sahib."
+        "en": "The foundational Sikh invocation at the opening of the Guru Granth Sahib.",
+        "sa": "श्रीगुरुग्रन्थसाहिबस्य आरम्भे विद्यमानः सिक्खपरम्परायाः आधारभूतः उद्घोषः।",
+        "pa": "ਸਿੱਖ ਪਰੰਪਰਾ ਦਾ ਮੂਲ ਉਚਾਰਨ, ਜੋ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਦੇ ਆਰੰਭ ਵਿੱਚ ਦਰਜ ਹੈ।",
+        "gu": "શ્રી ગુરુ ગ્રંથ સાહિબના પ્રારંભમાં આવતો શીખ પરંપરાનો મૂળ ઉદ્ઘોષ.",
+        "mr": "श्री गुरु ग्रंथ साहिबच्या सुरुवातीला असलेला शीख परंपरेचा मूलभूत उद्घोष.",
+        "bn": "শ্রী গুরু গ্রন্থ সাহিবের প্রারম্ভে অবস্থিত শিখ ঐতিহ্যের মৌলিক বাণী।",
+        "as": "গুৰু গ্ৰন্থ চাহিবৰ আৰম্ভণিতে থকা শিখ পৰম্পৰাৰ মূল উদ্ঘোষ।",
+        "ta": "குரு கிரந்த் சாஹிப்பின் தொடக்கத்தில் இடம்பெறும் சீக்கிய மரபின் அடிப்படைப் பிரார்த்தனை.",
+        "te": "గురు గ్రంథ్ సాహిబ్ ప్రారంభంలో ఉండే సిక్కు సంప్రదాయపు మూల మంత్రం.",
+        "kn": "ಗುರು ಗ್ರಂಥ್ ಸಾಹಿಬ್‌ನ ಆರಂಭದಲ್ಲಿರುವ ಸಿಖ್ ಪರಂಪರೆಯ ಮೂಲಭೂತ ಪ್ರಾರ್ಥನೆ.",
+        "ml": "ഗുരു ഗ്രന്ഥ് സാഹിബിന്റെ ആരംഭത്തിലുള്ള സിഖ് പാരമ്പര്യത്തിലെ അടിസ്ഥാന സ്തുതി.",
+        "or": "ଗୁରୁ ଗ୍ରନ୍ଥ ସାହିବର ଆରମ୍ଭରେ ଥିବା ଶିଖ ପରମ୍ପରାର ମୂଳ ଉଦ୍‌ଘୋଷ।",
+        "ne": "गुरु ग्रन्थ साहिबको आरम्भमा रहेको सिख परम्पराको आधारभूत उद्घोष।",
+        "fr": "Invocation fondamentale du sikhisme placée au tout début du Guru Granth Sahib.",
+        "de": "Die grundlegende Anrufung der Sikh-Tradition zu Beginn des Guru Granth Sahib.",
+        "es": "Invocación fundamental del sijismo situada al comienzo del Guru Granth Sahib.",
+        "pt": "Invocação fundamental do sikhismo presente na abertura do Guru Granth Sahib.",
+        "id": "Seruan dasar tradisi Sikh yang terdapat pada pembukaan Guru Granth Sahib.",
+        "th": "บทสวดพื้นฐานแห่งศาสนาซิกข์ซึ่งปรากฏอยู่ ณ จุดเริ่มต้นของคัมภีร์คุรุครันถสาหิบ"
       },
       "meaning": {
         "hi": "ईश्वर एक है, उसका नाम सत्य है, वह कर्ता है, वह निर्भय है, वह वैर-रहित है, वह अकाल मूरत है, वह अजन्मा है, स्वयंभू है, और गुरु की कृपा से प्राप्त होता है।",
-        "en": "There is one God, Truth is His name, He is the Creator, without fear, without hate, timeless in form, beyond birth, self-existent, known by the Grace of the Guru."
+        "en": "There is one God, Truth is His name, He is the Creator, without fear, without hate, timeless in form, beyond birth, self-existent, known by the Grace of the Guru.",
+        "sa": "ईश्वरः एकः अस्ति, तस्य नाम सत्यम्, सः कर्ता, निर्भयः, वैररहितः, अकालमूर्तिः, अजन्मा, स्वयम्भूः, गुरुप्रसादाच्च लभ्यते।",
+        "pa": "ਪਰਮਾਤਮਾ ਇੱਕ ਹੈ, ਉਸ ਦਾ ਨਾਮ ਸੱਚ ਹੈ, ਉਹ ਕਰਤਾ ਪੁਰਖ ਹੈ, ਨਿਰਭਉ ਹੈ, ਨਿਰਵੈਰ ਹੈ, ਅਕਾਲ ਮੂਰਤ ਹੈ, ਅਜੂਨੀ ਹੈ, ਸੈਭੰ ਹੈ, ਅਤੇ ਗੁਰੂ ਦੀ ਕਿਰਪਾ ਨਾਲ ਪ੍ਰਾਪਤ ਹੁੰਦਾ ਹੈ।",
+        "gu": "ઈશ્વર એક છે, તેનું નામ સત્ય છે, તે કર્તા છે, નિર્ભય છે, વૈરરહિત છે, અકાલ મૂરત છે, અજન્મા છે, સ્વયંભૂ છે, અને ગુરુની કૃપાથી પ્રાપ્ત થાય છે.",
+        "mr": "ईश्वर एक आहे, त्याचे नाव सत्य आहे, तो कर्ता आहे, निर्भय आहे, वैरविरहित आहे, अकाल मूरत आहे, अजन्मा आहे, स्वयंभू आहे, आणि गुरूंच्या कृपेने प्राप्त होतो.",
+        "bn": "ঈশ্বর এক, তাঁর নাম সত্য, তিনিই কর্তা, তিনি নির্ভয়, বৈরহীন, অকাল মূর্তি, অজন্মা, স্বয়ম্ভূ এবং গুরুর কৃপায় লভ্য।",
+        "as": "ঈশ্বৰ এক, তেওঁৰ নাম সত্য, তেওঁ কৰ্তা, নিৰ্ভয়, বৈৰবিহীন, অকাল মূৰ্তি, অজন্মা, স্বয়ম্ভূ আৰু গুৰুৰ কৃপাৰ দ্বাৰা লাভ হয়।",
+        "ta": "இறைவன் ஒருவரே, அவரது நாமம் சத்தியம், அவர் படைப்பாளர், அச்சமற்றவர், பகையற்றவர், காலாதீத வடிவினர், பிறப்பற்றவர், சுயம்பு, குருவின் அருளால் அறியப்படுபவர்.",
+        "te": "భగవంతుడు ఒక్కడే, ఆయన నామం సత్యం, ఆయన సృష్టికర్త, నిర్భయుడు, ద్వేషరహితుడు, కాలాతీత స్వరూపుడు, జన్మరహితుడు, స్వయంభువు మరియు గురుకృపతో పొందబడతాడు.",
+        "kn": "ದೇವರು ಒಬ್ಬನೇ, ಆತನ ಹೆಸರು ಸತ್ಯ, ಆತನು ಸೃಷ್ಟಿಕರ್ತ, ನಿರ್ಭಯನು, ದ್ವೇಷರಹಿತನು, ಕಾಲಾತೀತ ಸ್ವರೂಪನು, ಅಜನ್ಮನು, ಸ್ವಯಂಭುವು, ಮತ್ತು ಗುರುವಿನ ಕೃಪೆಯಿಂದ ಲಭಿಸುತ್ತಾನೆ.",
+        "ml": "ദൈവം ഒന്നാണ്, അവിടുത്തെ നാമം സത്യമാണ്, അവിടുന്ന് സ്രഷ്ടാവാണ്, നിർഭയനാണ്, വൈരമില്ലാത്തവനാണ്, കാലാതീതരൂപനാണ്, ജനനമില്ലാത്തവനാണ്, സ്വയംഭൂവാണ്, ഗുരുവിന്റെ കൃപയാൽ അറിയപ്പെടുന്നു.",
+        "or": "ଈଶ୍ୱର ଏକ, ତାଙ୍କର ନାମ ସତ୍ୟ, ସେ କର୍ତ୍ତା, ନିର୍ଭୟ, ବୈରରହିତ, ଅକାଳ ମୂର୍ତ୍ତି, ଅଜନ୍ମା, ସ୍ୱୟମ୍ଭୂ ଏବଂ ଗୁରୁଙ୍କ କୃପାରୁ ପ୍ରାପ୍ତ ହୁଅନ୍ତି।",
+        "ne": "ईश्वर एक हुनुहुन्छ, उहाँको नाम सत्य हो, उहाँ कर्ता हुनुहुन्छ, निर्भय, वैररहित, अकाल मूरत, अजन्मा, स्वयम्भू हुनुहुन्छ र गुरुको कृपाले प्राप्त हुनुहुन्छ।",
+        "fr": "Il n'y a qu'un seul Dieu, Son nom est Vérité, Il est le Créateur, sans peur, sans haine, de forme intemporelle, au-delà de la naissance, existant par Lui-même, connu par la grâce du Guru.",
+        "de": "Es gibt nur einen Gott, Wahrheit ist Sein Name, Er ist der Schöpfer, ohne Furcht, ohne Hass, zeitlos in der Gestalt, ungeboren, aus sich selbst bestehend, erkannt durch die Gnade des Guru.",
+        "es": "Hay un solo Dios, Su nombre es Verdad, Él es el Creador, sin temor, sin odio, de forma atemporal, más allá del nacimiento, existente por Sí mismo, conocido por la gracia del Gurú.",
+        "pt": "Há um só Deus, Verdade é o Seu nome, Ele é o Criador, sem medo, sem ódio, de forma atemporal, além do nascimento, autoexistente, conhecido pela graça do Guru.",
+        "id": "Tuhan itu Esa, Kebenaran adalah nama-Nya, Dia adalah Sang Pencipta, tanpa rasa takut, tanpa kebencian, berwujud abadi, melampaui kelahiran, ada dengan sendirinya, dan dikenal melalui rahmat Guru.",
+        "th": "มีพระเจ้าเพียงองค์เดียว พระนามของพระองค์คือสัจจะ พระองค์คือผู้สร้าง ปราศจากความกลัว ปราศจากความเกลียดชัง ทรงมีรูปอันเป็นนิรันดร์ เหนือการเกิด ทรงดำรงอยู่ด้วยพระองค์เอง และเข้าถึงได้ด้วยพระเมตตาแห่งคุรุ"
       },
       "keywords": {
         "hi": [
@@ -43,6 +133,168 @@
           "ik onkar",
           "nanak",
           "sikh"
+        ],
+        "sa": [
+          "मूलमन्त्रः",
+          "सतनाम",
+          "कर्ता पुरख",
+          "अकालमूरत",
+          "निरभउ",
+          "नानक",
+          "गुरुः"
+        ],
+        "pa": [
+          "ਮੂਲ ਮੰਤਰ",
+          "ਸਤਿਨਾਮ",
+          "ਕਰਤਾ ਪੁਰਖ",
+          "ਅਕਾਲ ਮੂਰਤ",
+          "ਨਿਰਭਉ",
+          "ਨਾਨਕ",
+          "ਗੁਰੂ",
+          "ਇੱਕ ਓਅੰਕਾਰ"
+        ],
+        "gu": [
+          "મૂળ મંત્ર",
+          "સતનામ",
+          "કરતા પુરખ",
+          "અકાલ મૂરત",
+          "નિરભઉ",
+          "નાનક",
+          "ગુરુ"
+        ],
+        "mr": [
+          "मूळ मंत्र",
+          "सतनाम",
+          "करता पुरख",
+          "अकाल मूरत",
+          "निरभउ",
+          "नानक",
+          "गुरु"
+        ],
+        "bn": [
+          "মূল মন্ত্র",
+          "সতনাম",
+          "করতা পুরখ",
+          "অকাল মূরত",
+          "নিরভউ",
+          "নানক",
+          "গুরু"
+        ],
+        "as": [
+          "মূল মন্ত্ৰ",
+          "সতনাম",
+          "কৰতা পুৰখ",
+          "অকাল মূৰত",
+          "নিৰভউ",
+          "নানক",
+          "গুৰু"
+        ],
+        "ta": [
+          "மூல மந்திரம்",
+          "சத் நாம்",
+          "கர்த்தா புரக்",
+          "அகால் மூரத்",
+          "நிர்பௌ",
+          "நானக்",
+          "குரு"
+        ],
+        "te": [
+          "మూల మంత్రం",
+          "సత్ నామ్",
+          "కర్తా పురఖ్",
+          "అకాల్ మూరత్",
+          "నిర్భౌ",
+          "నానక్",
+          "గురు"
+        ],
+        "kn": [
+          "ಮೂಲ ಮಂತ್ರ",
+          "ಸತ್ ನಾಮ್",
+          "ಕರ್ತಾ ಪುರಖ್",
+          "ಅಕಾಲ್ ಮೂರತ್",
+          "ನಿರ್ಭೌ",
+          "ನಾನಕ್",
+          "ಗುರು"
+        ],
+        "ml": [
+          "മൂല മന്ത്രം",
+          "സത് നാം",
+          "കർത്താ പുരഖ്",
+          "അകാൽ മൂരത്",
+          "നിർഭൗ",
+          "നാനക്",
+          "ഗുരു"
+        ],
+        "or": [
+          "ମୂଳ ମନ୍ତ୍ର",
+          "ସତନାମ",
+          "କରତା ପୁରଖ",
+          "ଅକାଳ ମୂରତ",
+          "ନିରଭଉ",
+          "ନାନକ",
+          "ଗୁରୁ"
+        ],
+        "ne": [
+          "मूल मन्त्र",
+          "सतनाम",
+          "करता पुरख",
+          "अकाल मूरत",
+          "निरभउ",
+          "नानक",
+          "गुरु"
+        ],
+        "fr": [
+          "mul mantar",
+          "satnam",
+          "waheguru",
+          "karta purakh",
+          "ik onkar",
+          "nanak",
+          "sikh"
+        ],
+        "de": [
+          "mul mantar",
+          "satnam",
+          "waheguru",
+          "karta purakh",
+          "ik onkar",
+          "nanak",
+          "sikh"
+        ],
+        "es": [
+          "mul mantar",
+          "satnam",
+          "waheguru",
+          "karta purakh",
+          "ik onkar",
+          "nanak",
+          "sij"
+        ],
+        "pt": [
+          "mul mantar",
+          "satnam",
+          "waheguru",
+          "karta purakh",
+          "ik onkar",
+          "nanak",
+          "sikh"
+        ],
+        "id": [
+          "mul mantar",
+          "satnam",
+          "waheguru",
+          "karta purakh",
+          "ik onkar",
+          "nanak",
+          "sikh"
+        ],
+        "th": [
+          "มูลมันตาร์",
+          "สัตย์นาม",
+          "วาเหคุรุ",
+          "อิ๊กโองการ์",
+          "นานัก",
+          "ซิกข์"
         ]
       },
       "audio": ""

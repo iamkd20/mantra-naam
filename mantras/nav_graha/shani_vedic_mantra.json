@@ -4,26 +4,116 @@
   "category": "nav_graha",
   "title": {
     "hi": "शनि वैदिक मंत्र",
-    "en": "Shani Vedic Mantra"
+    "en": "Shani Vedic Mantra",
+    "sa": "शनि वैदिकमन्त्रः",
+    "pa": "ਸ਼ਨੀ ਵੈਦਿਕ ਮੰਤਰ",
+    "gu": "શનિ વૈદિક મંત્ર",
+    "mr": "शनि वैदिक मंत्र",
+    "bn": "শনি বৈদিক মন্ত্র",
+    "as": "শনি বৈদিক মন্ত্ৰ",
+    "ta": "சனி வேத மந்திரம்",
+    "te": "శని వేద మంత్రం",
+    "kn": "ಶನಿ ವೇದ ಮಂತ್ರ",
+    "ml": "ശനി വൈദിക മന്ത്രം",
+    "or": "ଶନି ବୈଦିକ ମନ୍ତ୍ର",
+    "ne": "शनि वैदिक मन्त्र",
+    "fr": "Mantra Védique de Shani",
+    "de": "Vedisches Shani Mantra",
+    "es": "Mantra Védico de Shani",
+    "pt": "Mantra Védico de Shani",
+    "id": "Mantra Weda Shani",
+    "th": "พระเวทมนต์พระเสาร์"
   },
   "mantras": [
     {
       "id": "shani_vedic_mantra",
       "title": {
         "hi": "शनि वैदिक मंत्र",
-        "en": "Shani Vedic Mantra"
+        "en": "Shani Vedic Mantra",
+        "sa": "शनि वैदिकमन्त्रः",
+        "pa": "ਸ਼ਨੀ ਵੈਦਿਕ ਮੰਤਰ",
+        "gu": "શનિ વૈદિક મંત્ર",
+        "mr": "शनि वैदिक मंत्र",
+        "bn": "শনি বৈদিক মন্ত্র",
+        "as": "শনি বৈদিক মন্ত্ৰ",
+        "ta": "சனி வேத மந்திரம்",
+        "te": "శని వేద మంత్రం",
+        "kn": "ಶನಿ ವೇದ ಮಂತ್ರ",
+        "ml": "ശനി വൈദിക മന്ത്രം",
+        "or": "ଶନି ବୈଦିକ ମନ୍ତ୍ର",
+        "ne": "शनि वैदिक मन्त्र",
+        "fr": "Mantra Védique de Shani",
+        "de": "Vedisches Shani Mantra",
+        "es": "Mantra Védico de Shani",
+        "pt": "Mantra Védico de Shani",
+        "id": "Mantra Weda Shani",
+        "th": "พระเวทมนต์พระเสาร์"
       },
       "mantra": {
         "hi": "ॐ शन्नो देवीरभिष्टय आपो भवन्तु पीतये। शं योरभि स्रवन्तु नः॥",
-        "en": "Om Śanno Devīr Abhiṣṭaya Āpo Bhavantu Pītaye Śaṁ Yor Abhi Sravantu Naḥ"
+        "en": "Om Śanno Devīr Abhiṣṭaya Āpo Bhavantu Pītaye Śaṁ Yor Abhi Sravantu Naḥ",
+        "sa": "ॐ शन्नो देवीरभिष्टय आपो भवन्तु पीतये। शं योरभि स्रवन्तु नः॥",
+        "pa": "ॐ ਸ਼ਨ੍ਨੋ ਦੇਵੀਰਭਿਸ਼੍ਟਯ ਆਪੋ ਭਵਨ੍ਤੁ ਪੀਤਯੇ। ਸ਼ਂ ਯੋਰਭਿ ਸ੍ਰਵਨ੍ਤੁ ਨਹ॥",
+        "gu": "ૐ શન્નો દેવીરભિષ્ટય આપો ભવન્તુ પીતયે। શં યોરભિ સ્રવન્તુ નઃ॥",
+        "mr": "ॐ शन्नो देवीरभिष्टय आपो भवन्तु पीतये। शं योरभि स्रवन्तु नः॥",
+        "bn": "ॐ শন্নো দেবীরভিষ্টয আপো ভবন্তু পীতযে। শং যোরভি স্রবন্তু নঃ॥",
+        "as": "ॐ শন্নো দেৱীৰভিষ্টয আপো ভৱন্তু পীতযে। শং যোৰভি স্ৰৱন্তু নঃ॥",
+        "ta": "ஓம் ஶந்நோ தேவீரபிஷ்டய ஆபோ பவந்து பீதயே. ஶம் யோரபி ஸ்ரவந்து நஃ..",
+        "te": "ఓం శన్నో దేవీరభిష్టయ ఆపో భవన్తు పీతయే। శం యోరభి స్రవన్తు నః॥",
+        "kn": "ಓಂ ಶನ್ನೋ ದೇವೀರಭಿಷ್ಟಯ ಆಪೋ ಭವನ್ತು ಪೀತಯೇ। ಶಂ ಯೋರಭಿ ಸ್ರವನ್ತು ನಃ॥",
+        "ml": "ഓം ശന്നോ ദേവീരഭിഷ്ടയ ആപോ ഭവന്തു പീതയേ। ശം യോരഭി സ്രവന്തു നഃ॥",
+        "or": "ଓଁ ଶନ୍ନୋ ଦେବୀରଭିଷ୍ଟଯ ଆପୋ ଭବନ୍ତୁ ପୀତଯେ। ଶଂ ଯୋରଭି ସ୍ରବନ୍ତୁ ନଃ॥",
+        "ne": "ॐ शन्नो देवीरभिष्टय आपो भवन्तु पीतये। शं योरभि स्रवन्तु नः॥",
+        "fr": "Om Śanno Devīr Abhiṣṭaya Āpo Bhavantu Pītaye Śaṁ Yor Abhi Sravantu Naḥ",
+        "de": "Om Śanno Devīr Abhiṣṭaya Āpo Bhavantu Pītaye Śaṁ Yor Abhi Sravantu Naḥ",
+        "es": "Om Śanno Devīr Abhiṣṭaya Āpo Bhavantu Pītaye Śaṁ Yor Abhi Sravantu Naḥ",
+        "pt": "Om Śanno Devīr Abhiṣṭaya Āpo Bhavantu Pītaye Śaṁ Yor Abhi Sravantu Naḥ",
+        "id": "Om Śanno Devīr Abhiṣṭaya Āpo Bhavantu Pītaye Śaṁ Yor Abhi Sravantu Naḥ",
+        "th": "Om Śanno Devīr Abhiṣṭaya Āpo Bhavantu Pītaye Śaṁ Yor Abhi Sravantu Naḥ"
       },
       "description": {
         "hi": "शनि उपासना में प्रचलित वैदिक शांति मंत्र।",
-        "en": "A Vedic peace mantra traditionally recited during Shani worship."
+        "en": "A Vedic peace mantra traditionally recited during Shani worship.",
+        "sa": "शनि-उपासनायां प्रचलितः वैदिकः शान्तिमन्त्रः।",
+        "pa": "ਸ਼ਨੀ ਉਪਾਸਨਾ ਦੌਰਾਨ ਰਵਾਇਤੀ ਤੌਰ 'ਤੇ ਪੜ੍ਹਿਆ ਜਾਣ ਵਾਲਾ ਵੈਦਿਕ ਸ਼ਾਂਤੀ ਮੰਤਰ।",
+        "gu": "શનિ ઉપાસનામાં પરંપરાગત રીતે પઠન કરવામાં આવતો વૈદિક શાંતિ મંત્ર.",
+        "mr": "शनि उपासनेत प्रचलित असलेला वैदिक शांती मंत्र.",
+        "bn": "শনি উপাসনায় প্রচলিত বৈদিক শান্তি মন্ত্র।",
+        "as": "শনি উপাসনাত প্ৰচলিত বৈদিক শান্তি মন্ত্ৰ।",
+        "ta": "சனி வழிபாட்டின் போது பாரம்பரியமாக ஓதப்படும் வேத சாந்தி மந்திரம்.",
+        "te": "శని ఆరాధనలో సంప్రదాయబద్ధంగా పఠించే వేద శాంతి మంత్రం.",
+        "kn": "ಶನಿ ಆರಾಧನೆಯ ಸಮಯದಲ್ಲಿ ಸಾಂಪ್ರದಾಯಿಕವಾಗಿ ಪಠಿಸುವ ವೇದ ಶಾಂತಿ ಮಂತ್ರ.",
+        "ml": "ശനി പൂജാവേളയിൽ പരമ്പരാഗതമായി ജപിക്കുന്ന വൈദിക ശാന്തിമന്ത്രം.",
+        "or": "ଶନି ଉପାସନାରେ ପ୍ରଚଳିତ ବୈଦିକ ଶାନ୍ତି ମନ୍ତ୍ର।",
+        "ne": "शनि उपासनामा प्रचलित वैदिक शान्ति मन्त्र।",
+        "fr": "Un mantra de paix védique traditionnellement récité lors du culte de Shani.",
+        "de": "Ein vedisches Friedensmantra, das traditionell bei der Verehrung von Shani rezitiert wird.",
+        "es": "Un mantra védico de paz recitado tradicionalmente durante la adoración a Shani.",
+        "pt": "Um mantra védico de paz tradicionalmente recitado durante a adoração a Shani.",
+        "id": "Mantra kedamaian Weda yang secara tradisional dibacakan saat pemujaan Shani.",
+        "th": "มนต์พระเวทแห่งความสงบสุขที่นิยมสวดตามธรรมเนียมระหว่างการบูชาพระเสาร์"
       },
       "meaning": {
         "hi": "दैवी शक्तियाँ हमें कल्याण, शांति एवं मंगल प्रदान करें।",
-        "en": "May the divine powers bless us with peace, well-being, and auspiciousness."
+        "en": "May the divine powers bless us with peace, well-being, and auspiciousness.",
+        "sa": "दैव्यः शक्तयः अस्माकं शान्तिं कल्याणं मङ्गलं च प्रददतु।",
+        "pa": "ਦੈਵੀ ਸ਼ਕਤੀਆਂ ਸਾਨੂੰ ਸ਼ਾਂਤੀ, ਕਲਿਆਣ ਅਤੇ ਮੰਗਲ ਪ੍ਰਦਾਨ ਕਰਨ।",
+        "gu": "દૈવી શક્તિઓ અમને શાંતિ, કલ્યાણ અને મંગળ પ્રદાન કરે.",
+        "mr": "दैवी शक्ती आम्हाला शांती, कल्याण आणि मंगल प्रदान करोत.",
+        "bn": "দৈব শক্তি আমাদের শান্তি, কল্যাণ ও মঙ্গল প্রদান করুক।",
+        "as": "দৈৱিক শক্তিসমূহে আমাক শান্তি, কল্যাণ আৰু মঙ্গল প্ৰদান কৰক।",
+        "ta": "தெய்வீக சக்திகள் நமக்கு அமைதி, நலம் மற்றும் மங்களத்தை அருளட்டும்.",
+        "te": "దివ్య శక్తులు మనకు శాంతిని, క్షేమాన్ని మరియు శుభాన్ని ప్రసాదించుగాక.",
+        "kn": "ದೈವಿಕ ಶಕ್ತಿಗಳು ನಮಗೆ ಶಾಂತಿ, ಕಲ್ಯಾಣ ಮತ್ತು ಮಂಗಳವನ್ನು ಅನುಗ್ರಹಿಸಲಿ.",
+        "ml": "ദൈവിക ശക്തികൾ ഞങ്ങൾക്ക് സമാധാനവും ക്ഷേമവും മംഗളവും നൽകട്ടെ.",
+        "or": "ଦୈବୀ ଶକ୍ତି ଆମକୁ ଶାନ୍ତି, କଲ୍ୟାଣ ଓ ମଙ୍ଗଳ ପ୍ରଦାନ କରନ୍ତୁ।",
+        "ne": "दैवी शक्तिहरूले हामीलाई शान्ति, कल्याण र मङ्गल प्रदान गरून्।",
+        "fr": "Puissent les forces divines nous accorder la paix, le bien-être et la prospérité.",
+        "de": "Mögen die göttlichen Mächte uns Frieden, Wohlergehen und Glück schenken.",
+        "es": "Que los poderes divinos nos bendigan con paz, bienestar y prosperidad.",
+        "pt": "Que os poderes divinos nos abençoem com paz, bem-estar e auspiciosidade.",
+        "id": "Semoga kekuatan ilahi memberkati kita dengan kedamaian, kesejahteraan, dan keberuntungan.",
+        "th": "ขอพลังอันศักดิ์สิทธิ์จงประทานความสงบสุข ความผาสุก และความเป็นสิริมงคลแก่เรา"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,96 @@
           "shanno devir",
           "nav",
           "graha"
+        ],
+        "sa": [
+          "शनि वैदिकमन्त्रः",
+          "शन्नो देवीः",
+          "नवग्रह"
+        ],
+        "pa": [
+          "ਸ਼ਨੀ ਵੈਦਿਕ ਮੰਤਰ",
+          "ਸ਼ੰਨੋ ਦੇਵੀ",
+          "ਨਵਗ੍ਰਹਿ"
+        ],
+        "gu": [
+          "શનિ વૈદિક મંત્ર",
+          "શન્નો દેવી",
+          "નવગ્રહ"
+        ],
+        "mr": [
+          "शनि वैदिक मंत्र",
+          "शन्नो देवी",
+          "नवग्रह"
+        ],
+        "bn": [
+          "শনি বৈদিক মন্ত্র",
+          "শন্নো দেবী",
+          "নবগ্রহ"
+        ],
+        "as": [
+          "শনি বৈদিক মন্ত্ৰ",
+          "শন্নো দেৱী",
+          "নৱগ্ৰহ"
+        ],
+        "ta": [
+          "சனி வேத மந்திரம்",
+          "சன்னோ தேவீர்",
+          "நவக்கிரகம்"
+        ],
+        "te": [
+          "శని వేద మంత్రం",
+          "శన్నో దేవీర్",
+          "నవగ్రహాలు"
+        ],
+        "kn": [
+          "ಶನಿ ವೇದ ಮಂತ್ರ",
+          "ಶನ್ನೋ ದೇವೀರ್",
+          "ನವಗ್ರಹ"
+        ],
+        "ml": [
+          "ശനി വൈദിക മന്ത്രം",
+          "ശന്നോ ദേവീർ",
+          "നവഗ്രഹം"
+        ],
+        "or": [
+          "ଶନି ବୈଦିକ ମନ୍ତ୍ର",
+          "ଶନ୍ନୋ ଦେବୀ",
+          "ନବଗ୍ରହ"
+        ],
+        "ne": [
+          "शनि वैदिक मन्त्र",
+          "शन्नो देवी",
+          "नवग्रह"
+        ],
+        "fr": [
+          "shani vedic mantra",
+          "shanno devir",
+          "navagraha"
+        ],
+        "de": [
+          "shani vedic mantra",
+          "shanno devir",
+          "navagraha"
+        ],
+        "es": [
+          "shani vedic mantra",
+          "shanno devir",
+          "navagraha"
+        ],
+        "pt": [
+          "shani vedic mantra",
+          "shanno devir",
+          "navagraha"
+        ],
+        "id": [
+          "shani vedic mantra",
+          "shanno devir",
+          "nawagraha"
+        ],
+        "th": [
+          "พระเวทมนต์พระเสาร์",
+          "ชันโน เทวีร์",
+          "นวเคราะห์"
         ]
       },
       "audio": ""

@@ -4,26 +4,116 @@
   "category": "durga",
   "title": {
     "hi": "स्कन्दमाता मंत्र",
-    "en": "Skandamata Mantra"
+    "en": "Skandamata Mantra",
+    "sa": "स्कन्दमातामन्त्रः",
+    "pa": "ਸਕੰਦਮਾਤਾ ਮੰਤਰ",
+    "gu": "સ્કંદમાતા મંત્ર",
+    "mr": "स्कंदमाता मंत्र",
+    "bn": "স্কন্দমাতা মন্ত্র",
+    "as": "স্কন্দমাতা মন্ত্ৰ",
+    "ta": "ஸ்கந்தமாதா மந்திரம்",
+    "te": "స్కందమాతా మంత్రం",
+    "kn": "ಸ್ಕಂದಮಾತಾ ಮಂತ್ರ",
+    "ml": "സ്കന്ദമാതാ മന്ത്രം",
+    "or": "ସ୍କନ୍ଦମାତା ମନ୍ତ୍ର",
+    "ne": "स्कन्दमाता मन्त्र",
+    "fr": "Mantra de Skandamata",
+    "de": "Skandamata-Mantra",
+    "es": "Mantra de Skandamata",
+    "pt": "Mantra de Skandamata",
+    "id": "Mantra Skandamata",
+    "th": "มนต์พระแม่สกันทมาตา"
   },
   "mantras": [
     {
       "id": "skandamata_mantra",
       "title": {
         "hi": "स्कन्दमाता मंत्र",
-        "en": "Skandamata Mantra"
+        "en": "Skandamata Mantra",
+        "sa": "स्कन्दमातामन्त्रः",
+        "pa": "ਸਕੰਦਮਾਤਾ ਮੰਤਰ",
+        "gu": "સ્કંદમાતા મંત્ર",
+        "mr": "स्कंदमाता मंत्र",
+        "bn": "স্কন্দমাতা মন্ত্র",
+        "as": "স্কন্দমাতা মন্ত্ৰ",
+        "ta": "ஸ்கந்தமாதா மந்திரம்",
+        "te": "స్కందమాతా మంత్రం",
+        "kn": "ಸ್ಕಂದಮಾತಾ ಮಂತ್ರ",
+        "ml": "സ്കന്ദമാതാ മന്ത്രം",
+        "or": "ସ୍କନ୍ଦମାତା ମନ୍ତ୍ର",
+        "ne": "स्कन्दमाता मन्त्र",
+        "fr": "Mantra de Skandamata",
+        "de": "Skandamata-Mantra",
+        "es": "Mantra de Skandamata",
+        "pt": "Mantra de Skandamata",
+        "id": "Mantra Skandamata",
+        "th": "มนต์พระแม่สกันทมาตา"
       },
       "mantra": {
         "hi": "ॐ देवी स्कन्दमातायै नमः॥",
-        "en": "Om Devī Skandamātāyai Namaḥ"
+        "en": "Om Devī Skandamātāyai Namaḥ",
+        "sa": "ॐ देवी स्कन्दमातायै नमः॥",
+        "pa": "ॐ ਦੇਵੀ ਸ੍ਕਨ੍ਦਮਾਤਾਯੈ ਨਮਹ॥",
+        "gu": "ૐ દેવી સ્કન્દમાતાયૈ નમઃ॥",
+        "mr": "ॐ देवी स्कन्दमातायै नमः॥",
+        "bn": "ॐ দেবী স্কন্দমাতাযৈ নমঃ॥",
+        "as": "ॐ দেৱী স্কন্দমাতাযৈ নমঃ॥",
+        "ta": "ஓம் தேவீ ஸ்கந்தமாதாயை நமஃ..",
+        "te": "ఓం దేవీ స్కన్దమాతాయై నమః॥",
+        "kn": "ಓಂ ದೇವೀ ಸ್ಕನ್ದಮಾತಾಯೈ ನಮಃ॥",
+        "ml": "ഓം ദേവീ സ്കന്ദമാതായൈ നമഃ॥",
+        "or": "ଓଁ ଦେବୀ ସ୍କନ୍ଦମାତାଯୈ ନମଃ॥",
+        "ne": "ॐ देवी स्कन्दमातायै नमः॥",
+        "fr": "Om Devī Skandamātāyai Namaḥ",
+        "de": "Om Devī Skandamātāyai Namaḥ",
+        "es": "Om Devī Skandamātāyai Namaḥ",
+        "pt": "Om Devī Skandamātāyai Namaḥ",
+        "id": "Om Devī Skandamātāyai Namaḥ",
+        "th": "Om Devī Skandamātāyai Namaḥ"
       },
       "description": {
         "hi": "माँ स्कन्दमाता नवदुर्गा का पंचम स्वरूप हैं। वे मातृत्व, करुणा, संरक्षण एवं ज्ञान की अधिष्ठात्री हैं।",
-        "en": "Goddess Skandamata is the fifth form of Navadurga and symbolizes motherhood, compassion, protection, and wisdom."
+        "en": "Goddess Skandamata is the fifth form of Navadurga and symbolizes motherhood, compassion, protection, and wisdom.",
+        "sa": "माता स्कन्दमाता नवदुर्गायाः पञ्चमं स्वरूपम् अस्ति। सा मातृत्व-करुणा-संरक्षण-ज्ञानानाम् अधिष्ठात्री।",
+        "pa": "ਮਾਂ ਸਕੰਦਮਾਤਾ ਨਵਦੁਰਗਾ ਦਾ ਪੰਜਵਾਂ ਸਰੂਪ ਹਨ। ਉਹ ਮਾਤ੍ਰਤਵ, ਕਰੁਣਾ, ਰੱਖਿਆ ਅਤੇ ਗਿਆਨ ਦੀ ਅਧਿਸ਼ਠਾਤਰੀ ਹਨ।",
+        "gu": "માતા સ્કંદમાતા નવદુર્ગાનું પંચમ સ્વરૂપ છે. તેઓ માતૃત્વ, કરુણા, રક્ષા અને જ્ઞાનનાં અધિષ્ઠાત્રી છે.",
+        "mr": "माँ स्कंदमाता नवदुर्गाचे पाचवे रूप आहे. त्या मातृत्व, करुणा, संरक्षण आणि ज्ञानाच्या अधिष्ठात्री आहेत.",
+        "bn": "মা স্কন্দমাতা নবদুর্গার পঞ্চম স্বরূপ। তিনি মাতৃত্ব, করুণা, সুরক্ষা ও জ্ঞানের অধিষ্ঠাত্রী।",
+        "as": "মা স্কন্দমাতা নৱদুৰ্গাৰ পঞ্চম স্বৰূপ। তেওঁ মাতৃত্ব, কৰুণা, সুৰক্ষা আৰু জ্ঞানৰ অধিষ্ঠাত্ৰী।",
+        "ta": "அன்னை ஸ்கந்தமாதா நவதுர்கையின் ஐந்தாவது வடிவம் ஆவார். அவர் தாய்மை, கருணை, பாதுகாப்பு மற்றும் ஞானத்தைக் குறிக்கிறார்.",
+        "te": "స్కందమాత నవదుర్గలలో ఐదవ స్వరూపం. ఆమె మాతృత్వం, కరుణ, రక్షణ మరియు జ్ఞానానికి అధిష్ఠాత్రి.",
+        "kn": "ಮಾತೆ ಸ್ಕಂದಮಾತಾ ನವದುರ್ಗೆಯ ಐದನೆಯ ಸ್ವರೂಪ. ಆಕೆ ಮಾತೃತ್ವ, ಕರುಣೆ, ರಕ್ಷಣೆ ಮತ್ತು ಜ್ಞಾನದ ಅಧಿಷ್ಠಾತ್ರಿ.",
+        "ml": "മാതാ സ്കന്ദമാത നവദുർഗ്ഗയുടെ അഞ്ചാമത്തെ സ്വരൂപമാണ്. മാതൃത്വം, കരുണ, സംരക്ഷണം, ജ്ഞാനം എന്നിവയുടെ അധിഷ്ഠാത്രിയാണ് അവിടുന്ന്.",
+        "or": "ମାଆ ସ୍କନ୍ଦମାତା ନବଦୁର୍ଗାଙ୍କର ପଞ୍ଚମ ସ୍ୱରୂପ। ସେ ମାତୃତ୍ୱ, କରୁଣା, ସୁରକ୍ଷା ଏବଂ ଜ୍ଞାନର ଅଧିଷ୍ଠାତ୍ରୀ।",
+        "ne": "माँ स्कन्दमाता नवदुर्गाको पञ्चम स्वरूप हुन्। उनी मातृत्व, करुणा, संरक्षण र ज्ञानकी अधिष्ठात्री हुन्।",
+        "fr": "La Déesse Skandamata est la cinquième forme de Navadurga et symbolise la maternité, la compassion, la protection et la sagesse.",
+        "de": "Göttin Skandamata ist die fünfte Form der Navadurga und steht für Mütterlichkeit, Mitgefühl, Schutz und Weisheit.",
+        "es": "La Diosa Skandamata es la quinta forma de Navadurga y simboliza la maternidad, la compasión, la protección y la sabiduría.",
+        "pt": "A Deusa Skandamata é a quinta forma de Navadurga e simboliza a maternidade, a compaixão, a proteção e a sabedoria.",
+        "id": "Dewi Skandamata adalah wujud kelima Navadurga yang melambangkan kasih keibuan, welas asih, perlindungan, dan kebijaksanaan.",
+        "th": "พระแม่สกันทมาตาทรงเป็นปางที่ห้าของนวทุรคา และทรงเป็นสัญลักษณ์แห่งความเป็นมารดา ความเมตตากรุณา การคุ้มครอง และปัญญา"
       },
       "meaning": {
         "hi": "मैं भगवान स्कन्द की माता देवी स्कन्दमाता को प्रणाम करता हूँ।",
-        "en": "I bow to Goddess Skandamata, the divine mother of Lord Skanda."
+        "en": "I bow to Goddess Skandamata, the divine mother of Lord Skanda.",
+        "sa": "अहं भगवतः स्कन्दस्य मातरं देवीं स्कन्दमातां प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਸਕੰਦ ਦੀ ਮਾਤਾ ਦੇਵੀ ਸਕੰਦਮਾਤਾ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ભગવાન સ્કંદની માતા દેવી સ્કંદમાતાને પ્રણામ કરું છું.",
+        "mr": "मी भगवान स्कंदाची माता देवी स्कंदमातेला वंदन करतो.",
+        "bn": "আমি ভগবান স্কন্দের মাতা দেবী স্কন্দমাতাকে প্রণাম করি।",
+        "as": "মই ভগৱান স্কন্দৰ মাতা দেৱী স্কন্দমাতাক প্ৰণাম জনাইছোঁ।",
+        "ta": "ஸ்கந்தனின் தாயான அன்னை ஸ்கந்தமாதாவை நான் வணங்குகிறேன்.",
+        "te": "స్కందుని తల్లి అయిన స్కందమాతా దేవికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಭಗವಾನ್ ಸ್ಕಂದನ ಮಾತೆಯಾದ ದೇವಿ ಸ್ಕಂದಮಾತೆಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഭഗവാൻ സ്കന്ദന്റെ മാതാവായ ദേവി സ്കന്ദമാതയെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ଭଗବାନ ସ୍କନ୍ଦଙ୍କ ମାତା ଦେବୀ ସ୍କନ୍ଦମାତାଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म भगवान् स्कन्दकी माता देवी स्कन्दमातालाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant la Déesse Skandamata, la mère divine du Seigneur Skanda.",
+        "de": "Ich verneige mich vor Göttin Skandamata, der göttlichen Mutter des Herrn Skanda.",
+        "es": "Me inclino ante la Diosa Skandamata, la madre divina del Señor Skanda.",
+        "pt": "Eu me inclino diante da Deusa Skandamata, a mãe divina do Senhor Skanda.",
+        "id": "Aku bersujud kepada Dewi Skandamata, ibu suci bagi Dewa Skanda.",
+        "th": "ข้าพเจ้าขอน้อมสักการะพระแม่สกันทมาตา พระมารดาอันศักดิ์สิทธิ์แห่งพระขันทกุมาร"
       },
       "keywords": {
         "hi": [
@@ -45,6 +135,132 @@
           "ya devi sarva bhuteshu",
           "sarva mangal mangalye",
           "om aing hring kling"
+        ],
+        "sa": [
+          "स्कन्दमाता",
+          "पञ्चमनवरात्रः",
+          "देवीस्कन्दमाता",
+          "मन्त्रः",
+          "दुर्गा"
+        ],
+        "pa": [
+          "ਸਕੰਦਮਾਤਾ",
+          "ਪੰਜਵਾਂ ਨਵਰਾਤਰਾ",
+          "ਦੇਵੀ ਸਕੰਦਮਾਤਾ",
+          "ਮੰਤਰ",
+          "ਦੁਰਗਾ"
+        ],
+        "gu": [
+          "સ્કંદમાતા",
+          "પંચમ નવરાત્ર",
+          "દેવી સ્કંદમાતા",
+          "મંત્ર",
+          "દુર્ગા"
+        ],
+        "mr": [
+          "स्कंदमाता",
+          "पाचवे नवरात्र",
+          "देवी स्कंदमाता",
+          "मंत्र",
+          "दुर्गा"
+        ],
+        "bn": [
+          "স্কন্দমাতা",
+          "পঞ্চম নবরাত্র",
+          "দেবী স্কন্দমাতা",
+          "মন্ত্র",
+          "দুর্গা"
+        ],
+        "as": [
+          "স্কন্দমাতা",
+          "পঞ্চম নৱৰাত্ৰ",
+          "দেৱী স্কন্দমাতা",
+          "মন্ত্ৰ",
+          "দুৰ্গা"
+        ],
+        "ta": [
+          "ஸ்கந்தமாதா",
+          "ஐந்தாம் நவராத்திரி",
+          "தேவி ஸ்கந்தமாதா",
+          "மந்திரம்",
+          "துர்கா"
+        ],
+        "te": [
+          "స్కందమాత",
+          "ఐదవ నవదుర్గ",
+          "దేవి స్కందమాత",
+          "మంత్రం",
+          "దుర్గా"
+        ],
+        "kn": [
+          "ಸ್ಕಂದಮಾತಾ",
+          "ಐದನೇ ನವರಾತ್ರಿ",
+          "ದೇವಿ ಸ್ಕಂದಮಾತಾ",
+          "ಮಂತ್ರ",
+          "ದುರ್ಗಾ"
+        ],
+        "ml": [
+          "സ്കന്ദമാത",
+          "അഞ്ചാം നവദുർഗ്ഗ",
+          "ദേവി സ്കന്ദമാത",
+          "മന്ത്രം",
+          "ദുർഗ്ഗ"
+        ],
+        "or": [
+          "ସ୍କନ୍ଦମାତା",
+          "ପଞ୍ଚମ ନବରାତ୍ର",
+          "ଦେବୀ ସ୍କନ୍ଦମାତା",
+          "ମନ୍ତ୍ର",
+          "ଦୁର୍ଗା"
+        ],
+        "ne": [
+          "स्कन्दमाता",
+          "पञ्चम नवरात्र",
+          "देवी स्कन्दमाता",
+          "मन्त्र",
+          "दुर्गा"
+        ],
+        "fr": [
+          "skandamata",
+          "cinquième navadurga",
+          "déesse skandamata",
+          "durga",
+          "mantra"
+        ],
+        "de": [
+          "skandamata",
+          "fünfte navadurga",
+          "göttin skandamata",
+          "durga",
+          "mantra"
+        ],
+        "es": [
+          "skandamata",
+          "quinta navadurga",
+          "diosa skandamata",
+          "durga",
+          "mantra"
+        ],
+        "pt": [
+          "skandamata",
+          "quinta navadurga",
+          "deusa skandamata",
+          "durga",
+          "mantra"
+        ],
+        "id": [
+          "skandamata",
+          "navadurga kelima",
+          "dewi skandamata",
+          "durga",
+          "mantra"
+        ],
+        "th": [
+          "สกันทมาตา",
+          "นวทุรคา",
+          "นวราตรี",
+          "พระแม่ทุรคา",
+          "มนต์"
         ]
       },
       "audio": "",

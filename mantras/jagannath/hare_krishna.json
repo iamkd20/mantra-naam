@@ -4,26 +4,116 @@
   "category": "jagannath",
   "title": {
     "hi": "हरे कृष्ण महामंत्र",
-    "en": "Hare Krishna Mahamantra"
+    "en": "Hare Krishna Mahamantra",
+    "sa": "हरे कृष्ण महामन्त्रः",
+    "pa": "ਹਰੇ ਕ੍ਰਿਸ਼ਨ ਮਹਾਮੰਤਰ",
+    "gu": "હરે કૃષ્ણ મહામંત્ર",
+    "mr": "हरे कृष्ण महामंत्र",
+    "bn": "হরে কৃষ্ণ মহামন্ত্র",
+    "as": "হৰে কৃষ্ণ মহামন্ত্ৰ",
+    "ta": "ஹரே கிருஷ்ண மஹாமந்திரம்",
+    "te": "హరే కృష్ణ మహామంత్రం",
+    "kn": "ಹರೇ ಕೃಷ್ಣ ಮಹಾಮಂತ್ರ",
+    "ml": "ഹരേ കൃഷ്ണ മഹാമന്ത്രം",
+    "or": "ହରେ କୃଷ୍ଣ ମହାମନ୍ତ୍ର",
+    "ne": "हरे कृष्ण महामन्त्र",
+    "fr": "Mahamantra Hare Krishna",
+    "de": "Hare-Krishna-Mahamantra",
+    "es": "Mahamantra Hare Krishna",
+    "pt": "Mahamantra Hare Krishna",
+    "id": "Mahamantra Hare Krishna",
+    "th": "มหาามนต์หเรกฤษณะ (Hare Krishna Mahamantra)"
   },
   "mantras": [
     {
       "id": "hare_krishna",
       "title": {
         "hi": "हरे कृष्ण महामंत्र",
-        "en": "Hare Krishna Mahamantra"
+        "en": "Hare Krishna Mahamantra",
+        "sa": "हरे कृष्ण महामन्त्रः",
+        "pa": "ਹਰੇ ਕ੍ਰਿਸ਼ਨ ਮਹਾਮੰਤਰ",
+        "gu": "હરે કૃષ્ણ મહામંત્ર",
+        "mr": "हरे कृष्ण महामंत्र",
+        "bn": "হরে কৃষ্ণ মহামন্ত্র",
+        "as": "হৰে কৃষ্ণ মহামন্ত্ৰ",
+        "ta": "ஹரே கிருஷ்ண மஹாமந்திரம்",
+        "te": "హరే కృష్ణ మహామంత్రం",
+        "kn": "ಹರೇ ಕೃಷ್ಣ ಮಹಾಮಂತ್ರ",
+        "ml": "ഹരേ കൃഷ്ണ മഹാമന്ത്രം",
+        "or": "ହରେ କୃଷ୍ଣ ମହାମନ୍ତ୍ର",
+        "ne": "हरे कृष्ण महामन्त्र",
+        "fr": "Mahamantra Hare Krishna",
+        "de": "Hare-Krishna-Mahamantra",
+        "es": "Mahamantra Hare Krishna",
+        "pt": "Mahamantra Hare Krishna",
+        "id": "Mahamantra Hare Krishna",
+        "th": "มหาามนต์หเรกฤษณะ (Hare Krishna Mahamantra)"
       },
       "mantra": {
         "hi": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे। हरे राम हरे राम राम राम हरे हरे॥",
-        "en": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare, Hare Rama Hare Rama Rama Rama Hare Hare"
+        "en": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare, Hare Rama Hare Rama Rama Rama Hare Hare",
+        "sa": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे। हरे राम हरे राम राम राम हरे हरे॥",
+        "pa": "ਹਰੇ ਕ੍ਰਿਸ਼੍ਣ ਹਰੇ ਕ੍ਰਿਸ਼੍ਣ ਕ੍ਰਿਸ਼੍ਣ ਕ੍ਰਿਸ਼੍ਣ ਹਰੇ ਹਰੇ। ਹਰੇ ਰਾਮ ਹਰੇ ਰਾਮ ਰਾਮ ਰਾਮ ਹਰੇ ਹਰੇ॥",
+        "gu": "હરે કૃષ્ણ હરે કૃષ્ણ કૃષ્ણ કૃષ્ણ હરે હરે। હરે રામ હરે રામ રામ રામ હરે હરે॥",
+        "mr": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे। हरे राम हरे राम राम राम हरे हरे॥",
+        "bn": "হরে কৃষ্ণ হরে কৃষ্ণ কৃষ্ণ কৃষ্ণ হরে হরে। হরে রাম হরে রাম রাম রাম হরে হরে॥",
+        "as": "হৰে কৃষ্ণ হৰে কৃষ্ণ কৃষ্ণ কৃষ্ণ হৰে হৰে। হৰে ৰাম হৰে ৰাম ৰাম ৰাম হৰে হৰে॥",
+        "ta": "ஹரே க்ரிஷ்ண ஹரே க்ரிஷ்ண க்ரிஷ்ண க்ரிஷ்ண ஹரே ஹரே. ஹரே ராம ஹரே ராம ராம ராம ஹரே ஹரே..",
+        "te": "హరే కృష్ణ హరే కృష్ణ కృష్ణ కృష్ణ హరే హరే। హరే రామ హరే రామ రామ రామ హరే హరే॥",
+        "kn": "ಹರೇ ಕೃಷ್ಣ ಹರೇ ಕೃಷ್ಣ ಕೃಷ್ಣ ಕೃಷ್ಣ ಹರೇ ಹರೇ। ಹರೇ ರಾಮ ಹರೇ ರಾಮ ರಾಮ ರಾಮ ಹರೇ ಹರೇ॥",
+        "ml": "ഹരേ കൃഷ്ണ ഹരേ കൃഷ്ണ കൃഷ്ണ കൃഷ്ണ ഹരേ ഹരേ। ഹരേ രാമ ഹരേ രാമ രാമ രാമ ഹരേ ഹരേ॥",
+        "or": "ହରେ କୃଷ୍ଣ ହରେ କୃଷ୍ଣ କୃଷ୍ଣ କୃଷ୍ଣ ହରେ ହରେ। ହରେ ରାମ ହରେ ରାମ ରାମ ରାମ ହରେ ହରେ॥",
+        "ne": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे। हरे राम हरे राम राम राम हरे हरे॥",
+        "fr": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare, Hare Rama Hare Rama Rama Rama Hare Hare",
+        "de": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare, Hare Rama Hare Rama Rama Rama Hare Hare",
+        "es": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare, Hare Rama Hare Rama Rama Rama Hare Hare",
+        "pt": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare, Hare Rama Hare Rama Rama Rama Hare Hare",
+        "id": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare, Hare Rama Hare Rama Rama Rama Hare Hare",
+        "th": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare, Hare Rama Hare Rama Rama Rama Hare Hare"
       },
       "description": {
         "hi": "कलियुग का तारक महामंत्र।",
-        "en": "The great mantra for deliverance in Kali Yuga."
+        "en": "The great mantra for deliverance in Kali Yuga.",
+        "sa": "कलियुगस्य तारकः महामन्त्रः।",
+        "pa": "ਕਲਿਯੁਗ ਵਿੱਚ ਮੁਕਤੀ ਦਾ ਮਹਾਮੰਤਰ।",
+        "gu": "કલિયુગનો તારક મહામંત્ર.",
+        "mr": "कलियुगातील तारक महामंत्र.",
+        "bn": "কলিযুগের তারক মহামন্ত্র।",
+        "as": "কলিযুগৰ তাৰক মহামন্ত্ৰ।",
+        "ta": "கலியுகத்தில் முக்தி தரும் மஹாமந்திரம்.",
+        "te": "కలియుగంలో తరింపజేసే మహామంత్రం.",
+        "kn": "ಕಲಿಯುಗದ ತಾರಕ ಮಹಾಮಂತ್ರ.",
+        "ml": "കലിയുഗത്തിലെ മുക്തിദായകമായ മഹാമന്ത്രം.",
+        "or": "କଳିଯୁଗର ତାରକ ମହାମନ୍ତ୍ର।",
+        "ne": "कलियुगको तारक महामन्त्र।",
+        "fr": "Le grand mantra de délivrance pour l'ère du Kali Yuga.",
+        "de": "Das große Mantra zur Befreiung im Kali Yuga.",
+        "es": "El gran mantra para la liberación en el Kali Yuga.",
+        "pt": "O grande mantra para a libertação na era de Kali Yuga.",
+        "id": "Mantra agung pembebasan pada zaman Kali Yuga.",
+        "th": "มหามนต์แห่งการหลุดพ้นในยุคกลียุค"
       },
       "meaning": {
         "hi": "हे भगवान (कृष्ण/राम) और हे उनकी दिव्य शक्ति (राधा/सीता), कृपया मुझे अपनी सेवा में लगाएँ।",
-        "en": "O Lord (Krishna/Rama) and O Divine Energy (Radha/Sita), please engage me in Your service."
+        "en": "O Lord (Krishna/Rama) and O Divine Energy (Radha/Sita), please engage me in Your service.",
+        "sa": "हे भगवन् (कृष्ण/राम), हे तस्य दिव्यशक्ते (राधे/सीते), कृपया मां स्वसेवायां नियोजय।",
+        "pa": "ਹੇ ਪ੍ਰਭੂ (ਕ੍ਰਿਸ਼ਨ/ਰਾਮ) ਅਤੇ ਹੇ ਉਨ੍ਹਾਂ ਦੀ ਬ੍ਰਹਮ ਸ਼ਕਤੀ (ਰਾਧਾ/ਸੀਤਾ), ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਆਪਣੀ ਸੇਵਾ ਵਿੱਚ ਲਗਾਓ।",
+        "gu": "હે ભગવાન (કૃષ્ણ/રામ) અને હે તેમની દિવ્ય શક્તિ (રાધા/સીતા), કૃપા કરીને મને તમારી સેવામાં જોડો.",
+        "mr": "हे भगवान (कृष्ण/राम) आणि हे त्यांची दिव्य शक्ती (राधा/सीता), कृपया मला तुमच्या सेवेत सामावून घ्या.",
+        "bn": "হে ভগবান (কৃষ্ণ/রাম) এবং হে তাঁর দিব্য শক্তি (রাধা/সীতা), কৃপা করে আমাকে আপনার সেবায় নিযুক্ত করুন।",
+        "as": "হে ভগৱান (কৃষ্ণ/ৰাম) আৰু হে তেওঁৰ দিব্য শক্তি (ৰাধা/সীতা), অনুগ্ৰহ কৰি মোক আপোনাৰ সেৱাত নিযুক্ত কৰক।",
+        "ta": "ஓ இறைவா (கிருஷ்ணா/ராமா) மற்றும் அவரது தெய்வீக சக்தியே (ராதா/சீதா), தயவுசெய்து என்னை உமது சேவையில் ஈடுபடுத்துங்கள்.",
+        "te": "ఓ భగవంతుడా (కృష్ణ/రామ) మరియు ఓ దివ్య శక్తి (రాధ/సీత), దయచేసి నన్ను మీ సేవలో నియోగించండి.",
+        "kn": "ಓ ಭಗವಂತನೇ (ಕೃಷ್ಣ/ರಾಮ) ಮತ್ತು ಓ ದಿವ್ಯ ಶಕ್ತಿಯೇ (ರಾಧಾ/ಸೀತಾ), ದಯವಿಟ್ಟು ನನ್ನನ್ನು ನಿಮ್ಮ ಸೇವೆಯಲ್ಲಿ ತೊಡಗಿಸಿ.",
+        "ml": "അല്ലയോ ഭഗവാനേ (കൃഷ്ണ/രാമ), അല്ലയോ ദിവ്യശക്തിയേ (രാധ/സീത), ദയവായി എന്നെ അവിടുത്തെ സേവനത്തിൽ നിയോഗിക്കേണമേ.",
+        "or": "ହେ ଭଗବାନ (କୃଷ୍ଣ/ରାମ) ଏବଂ ହେ ତାଙ୍କର ଦିବ୍ୟ ଶକ୍ତି (ରାଧା/ସୀତା), ଦୟାକରି ମୋତେ ଆପଣଙ୍କ ସେବାରେ ନିୟୋଜିତ କରନ୍ତୁ।",
+        "ne": "हे भगवान् (कृष्ण/राम) र हे उहाँकी दिव्य शक्ति (राधा/सीता), कृपया मलाई हजुरको सेवामा लगाउनुहोस्।",
+        "fr": "Ô Seigneur (Krishna/Rama) et Ô Énergie Divine (Radha/Sita), veuillez m'engager à Votre service.",
+        "de": "O Herr (Krishna/Rama) und O Göttliche Energie (Radha/Sita), bitte nimm mich in Deinen Dienst auf.",
+        "es": "Oh Señor (Krishna/Rama) y Oh Energía Divina (Radha/Sita), por favor ocúpame en Tu servicio.",
+        "pt": "Ó Senhor (Krishna/Rama) e Ó Energia Divina (Radha/Sita), por favor, emprega-me em Teu serviço.",
+        "id": "Ya Tuhan (Krishna/Rama) dan Ya Energi Ilahi (Radha/Sita), mohon libatkanlah hamba dalam pelayanan kepada-Mu.",
+        "th": "ข้าแต่พระผู้เป็นเจ้า (พระกฤษณะ/พระราม) และพระพลังอันศักดิ์สิทธิ์ (พระราธา/พระสีดา) โปรดรับข้าพเจ้าไว้ในการรับใช้พระองค์ด้วยเถิด"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,96 @@
           "hare krishna",
           "hare rama",
           "mahamantra"
+        ],
+        "sa": [
+          "हरे कृष्ण",
+          "हरे राम",
+          "महामन्त्रः"
+        ],
+        "pa": [
+          "ਹਰੇ ਕ੍ਰਿਸ਼ਨ",
+          "ਹਰੇ ਰਾਮ",
+          "ਮਹਾਮੰਤਰ"
+        ],
+        "gu": [
+          "હરે કૃષ્ણ",
+          "હરે રામ",
+          "મહામંત્ર"
+        ],
+        "mr": [
+          "हरे कृष्ण",
+          "हरे राम",
+          "महामंत्र"
+        ],
+        "bn": [
+          "হরে কৃষ্ণ",
+          "হরে রাম",
+          "মহামন্ত্র"
+        ],
+        "as": [
+          "হৰে কৃষ্ণ",
+          "হৰে ৰাম",
+          "মহামন্ত্ৰ"
+        ],
+        "ta": [
+          "ஹரே கிருஷ்ணா",
+          "ஹரே ராமா",
+          "மஹாமந்திரம்"
+        ],
+        "te": [
+          "హరే కృష్ణ",
+          "హరే రామ",
+          "మహామంత్రం"
+        ],
+        "kn": [
+          "ಹರೇ ಕೃಷ್ಣ",
+          "ಹರೇ ರಾಮ",
+          "ಮಹಾಮಂತ್ರ"
+        ],
+        "ml": [
+          "ഹരേ കൃഷ്ണ",
+          "ഹരേ രാമ",
+          "മഹാമന്ത്രം"
+        ],
+        "or": [
+          "ହରେ କୃଷ୍ଣ",
+          "ହରେ ରାମ",
+          "ମହାମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "हरे कृष्ण",
+          "हरे राम",
+          "महामन्त्र"
+        ],
+        "fr": [
+          "hare krishna",
+          "hare rama",
+          "mahamantra"
+        ],
+        "de": [
+          "hare krishna",
+          "hare rama",
+          "mahamantra"
+        ],
+        "es": [
+          "hare krishna",
+          "hare rama",
+          "mahamantra"
+        ],
+        "pt": [
+          "hare krishna",
+          "hare rama",
+          "mahamantra"
+        ],
+        "id": [
+          "hare krishna",
+          "hare rama",
+          "mahamantra"
+        ],
+        "th": [
+          "หเรกฤษณะ",
+          "หเรรามะ",
+          "มหามนต์"
         ]
       },
       "audio": ""

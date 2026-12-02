@@ -4,26 +4,116 @@
   "category": "durga",
   "title": {
     "hi": "कात्यायनी मंत्र",
-    "en": "Katyayani Mantra"
+    "en": "Katyayani Mantra",
+    "sa": "कात्यायनीमन्त्रः",
+    "pa": "ਕਾਤਿਆਇਨੀ ਮੰਤਰ",
+    "gu": "કાત્યાયની મંત્ર",
+    "mr": "कात्यायनी मंत्र",
+    "bn": "কাত্যায়নী মন্ত্র",
+    "as": "কাত্যায়নী মন্ত্ৰ",
+    "ta": "காத்யாயனி மந்திரம்",
+    "te": "కాత్యాయనీ మంత్రం",
+    "kn": "ಕಾತ್ಯಾಯನಿ ಮಂತ್ರ",
+    "ml": "കാത്യായനി മന്ത്രം",
+    "or": "କାତ୍ୟାୟନୀ ମନ୍ତ୍ର",
+    "ne": "कात्यायनी मन्त्र",
+    "fr": "Mantra de Katyayani",
+    "de": "Katyayani-Mantra",
+    "es": "Mantra de Katyayani",
+    "pt": "Mantra de Katyayani",
+    "id": "Mantra Katyayani",
+    "th": "มนต์พระแม่กาตยายนี"
   },
   "mantras": [
     {
       "id": "katyayani_mantra",
       "title": {
         "hi": "कात्यायनी मंत्र",
-        "en": "Katyayani Mantra"
+        "en": "Katyayani Mantra",
+        "sa": "कात्यायनीमन्त्रः",
+        "pa": "ਕਾਤਿਆਇਨੀ ਮੰਤਰ",
+        "gu": "કાત્યાયની મંત્ર",
+        "mr": "कात्यायनी मंत्र",
+        "bn": "কাত্যায়নী মন্ত্র",
+        "as": "কাত্যায়নী মন্ত্ৰ",
+        "ta": "காத்யாயனி மந்திரம்",
+        "te": "కాత్యాయనీ మంత్రం",
+        "kn": "ಕಾತ್ಯಾಯನಿ ಮಂತ್ರ",
+        "ml": "കാത്യായനി മന്ത്രം",
+        "or": "କାତ୍ୟାୟନୀ ମନ୍ତ୍ର",
+        "ne": "कात्यायनी मन्त्र",
+        "fr": "Mantra de Katyayani",
+        "de": "Katyayani-Mantra",
+        "es": "Mantra de Katyayani",
+        "pt": "Mantra de Katyayani",
+        "id": "Mantra Katyayani",
+        "th": "มนต์พระแม่กาตยายนี"
       },
       "mantra": {
         "hi": "ॐ देवी कात्यायन्यै नमः॥",
-        "en": "Om Devī Kātyāyanyai Namaḥ"
+        "en": "Om Devī Kātyāyanyai Namaḥ",
+        "sa": "ॐ देवी कात्यायन्यै नमः॥",
+        "pa": "ॐ ਦੇਵੀ ਕਾਤ੍ਯਾਯਨ੍ਯੈ ਨਮਹ॥",
+        "gu": "ૐ દેવી કાત્યાયન્યૈ નમઃ॥",
+        "mr": "ॐ देवी कात्यायन्यै नमः॥",
+        "bn": "ॐ দেবী কাত্যাযন্যৈ নমঃ॥",
+        "as": "ॐ দেৱী কাত্যাযন্যৈ নমঃ॥",
+        "ta": "ஓம் தேவீ காத்யாயந்யை நமஃ..",
+        "te": "ఓం దేవీ కాత్యాయన్యై నమః॥",
+        "kn": "ಓಂ ದೇವೀ ಕಾತ್ಯಾಯನ್ಯೈ ನಮಃ॥",
+        "ml": "ഓം ദേവീ കാത്യായന്യൈ നമഃ॥",
+        "or": "ଓଁ ଦେବୀ କାତ୍ଯାଯନ୍ଯୈ ନମଃ॥",
+        "ne": "ॐ देवी कात्यायन्यै नमः॥",
+        "fr": "Om Devī Kātyāyanyai Namaḥ",
+        "de": "Om Devī Kātyāyanyai Namaḥ",
+        "es": "Om Devī Kātyāyanyai Namaḥ",
+        "pt": "Om Devī Kātyāyanyai Namaḥ",
+        "id": "Om Devī Kātyāyanyai Namaḥ",
+        "th": "Om Devī Kātyāyanyai Namaḥ"
       },
       "description": {
         "hi": "माँ कात्यायनी नवदुर्गा का षष्ठ स्वरूप हैं। वे साहस, धर्म की विजय और दुष्टों के विनाश की अधिष्ठात्री हैं।",
-        "en": "Goddess Katyayani is the sixth form of Navadurga and represents courage, righteousness, and victory over evil."
+        "en": "Goddess Katyayani is the sixth form of Navadurga and represents courage, righteousness, and victory over evil.",
+        "sa": "माता कात्यायनी नवदुर्गायाः षष्ठं स्वरूपम् अस्ति। सा साहस-धर्मविजय-दुष्टविनाशानाम् अधिष्ठात्री।",
+        "pa": "ਮਾਂ ਕਾਤਿਆਇਨੀ ਨਵਦੁਰਗਾ ਦਾ ਛੇਵਾਂ ਸਰੂਪ ਹਨ। ਉਹ ਸਾਹਸ, ਧਰਮ ਦੀ ਜਿੱਤ ਅਤੇ ਦੁਸ਼ਟਾਂ ਦੇ ਵਿਨਾਸ਼ ਦੀ ਅਧਿਸ਼ਠਾਤਰੀ ਹਨ।",
+        "gu": "માતા કાત્યાયની નવદુર્ગાનું ષષ્ઠ સ્વરૂપ છે. તેઓ સાહસ, ધર્મના વિજય અને દુષ્ટોના વિનાશનાં અધિષ્ઠાત્રી છે.",
+        "mr": "माँ कात्यायनी नवदुर्गाचे सहावे रूप आहे. त्या साहस, धर्माचा विजय आणि दुष्टांच्या विनाशाच्या अधिष्ठात्री आहेत.",
+        "bn": "মা কাত্যায়নী নবদুর্গার ষষ্ঠ স্বরূপ। তিনি সাহস, ধর্মের জয় ও দুষ্টের বিনাশের অধিষ্ঠাত্রী।",
+        "as": "মা কাত্যায়নী নৱদুৰ্গাৰ ষষ্ঠ স্বৰূপ। তেওঁ সাহস, ধৰ্মৰ বিজয় আৰু দুষ্টৰ বিনাশৰ অধিষ্ঠাত্ৰী।",
+        "ta": "அன்னை காத்யாயனி நவதுர்கையின் ஆறாவது வடிவம் ஆவார். அவர் துணிச்சல், தர்மம் மற்றும் தீமையின் மீதான வெற்றியைக் குறிக்கிறார்.",
+        "te": "కాత్యాయనీ మాత నవదుర్గలలో ఆరవ స్వరూపం. ఆమె ధైర్యం, ధర్మవిజయం మరియు దుష్ట సంహారానికి అధిష్ఠాత్రి.",
+        "kn": "ಮಾತೆ ಕಾತ್ಯಾಯನಿ ನವದುರ್ಗೆಯ ಆರನೆಯ ಸ್ವರೂಪ. ಆಕೆ ಸಾಹಸ, ಧರ್ಮದ ವಿಜಯ ಮತ್ತು ದುಷ್ಟರ ವಿನಾಶದ ಅಧಿಷ್ಠಾತ್ರಿ.",
+        "ml": "മാതാ കാത്യായനി നവദുർഗ്ഗയുടെ ആറാമത്തെ സ്വരൂപമാണ്. ധൈര്യം, ധർമ്മവിജയം, തിന്മയുടെ മേലുള്ള വിജയം എന്നിവയുടെ അധിഷ്ഠാത്രിയാണ് അവിടുന്ന്.",
+        "or": "ମାଆ କାତ୍ୟାୟନୀ ନବଦୁର୍ଗାଙ୍କର ଷଷ୍ଠ ସ୍ୱରୂପ। ସେ ସାହସ, ଧର୍ମର ବିଜୟ ଏବଂ ଦୁଷ୍ଟ ବିନାଶର ଅଧିଷ୍ଠାତ୍ରୀ।",
+        "ne": "माँ कात्यायनी नवदुर्गाको षष्ठ स्वरूप हुन्। उनी साहस, धर्मको विजय र दुष्टहरूको विनाशकी अधिष्ठात्री हुन्।",
+        "fr": "La Déesse Katyayani est la sixième forme de Navadurga et incarne le courage, la droiture et la victoire sur le mal.",
+        "de": "Göttin Katyayani ist die sechste Form der Navadurga und steht für Mut, Rechtschaffenheit und den Sieg über das Böse.",
+        "es": "La Diosa Katyayani es la sexta forma de Navadurga y representa el valor, la rectitud y la victoria sobre el mal.",
+        "pt": "A Deusa Katyayani é a sexta forma de Navadurga e representa a coragem, a retidão e a vitória sobre o mal.",
+        "id": "Dewi Katyayani adalah wujud keenam Navadurga yang melambangkan keberanian, kebenaran, dan kemenangan atas kejahatan.",
+        "th": "พระแม่กาตยายนีทรงเป็นปางที่หกของนวทุรคา และทรงเป็นสัญลักษณ์แห่งความกล้าหาญ ความชอบธรรม และชัยชนะเหนืออธรรม"
       },
       "meaning": {
         "hi": "मैं माँ कात्यायनी को प्रणाम करता हूँ जो धर्म की रक्षा करती हैं।",
-        "en": "I bow to Goddess Katyayani, who protects righteousness."
+        "en": "I bow to Goddess Katyayani, who protects righteousness.",
+        "sa": "अहं मातरं कात्यायनीं प्रणमामि या धर्मं रक्षति।",
+        "pa": "ਮੈਂ ਮਾਂ ਕਾਤਿਆਇਨੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ ਜੋ ਧਰਮ ਦੀ ਰੱਖਿਆ ਕਰਦੇ ਹਨ।",
+        "gu": "હું માતા કાત્યાયનીને પ્રણામ કરું છું જે ધર્મની રક્ષા કરે છે.",
+        "mr": "मी माँ कात्यायनीला वंदन करतो जी धर्माचे रक्षण करते.",
+        "bn": "আমি মা কাত্যায়নীকে প্রণাম করি যিনি ধর্ম রক্ষা করেন।",
+        "as": "মই মা কাত্যায়নীক প্ৰণাম জনাইছোঁ যিয়ে ধৰ্ম ৰক্ষা কৰে।",
+        "ta": "தர்மத்தைக் காக்கும் அன்னை காத்யாயனியை நான் வணங்குகிறேன்.",
+        "te": "ధర్మాన్ని రక్షించే కాత్యాయనీ మాతకు నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಧರ್ಮವನ್ನು ರಕ್ಷಿಸುವ ಮಾತೆ ಕಾತ್ಯಾಯನಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ധർമ്മത്തെ സംരക്ഷിക്കുന്ന മാതാ കാത്യായനിയെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ମାଆ କାତ୍ୟାୟନୀଙ୍କୁ ପ୍ରଣାମ କରୁଛି ଯିଏ ଧର୍ମର ରକ୍ଷା କରନ୍ତି।",
+        "ne": "म माँ कात्यायनीलाई प्रणाम गर्दछु जसले धर्मको रक्षा गर्छिन्।",
+        "fr": "Je m’incline devant la Déesse Katyayani, qui protège la droiture et le Dharma.",
+        "de": "Ich verneige mich vor Göttin Katyayani, die Rechtschaffenheit und Dharma beschützt.",
+        "es": "Me inclino ante la Diosa Katyayani, quien protege la rectitud.",
+        "pt": "Eu me inclino diante da Deusa Katyayani, que protege a retidão.",
+        "id": "Aku bersujud kepada Dewi Katyayani, yang menjaga kebenaran dan dharma.",
+        "th": "ข้าพเจ้าขอน้อมสักการะพระแม่กาตยายนี ผู้ทรงปกป้องรักษาธรรมะ"
       },
       "keywords": {
         "hi": [
@@ -45,6 +135,132 @@
           "ya devi sarva bhuteshu",
           "sarva mangal mangalye",
           "om aing hring kling"
+        ],
+        "sa": [
+          "कात्यायनी",
+          "षष्ठनवरात्रः",
+          "देवीकात्यायनी",
+          "मन्त्रः",
+          "दुर्गा"
+        ],
+        "pa": [
+          "ਕਾਤਿਆਇਨੀ",
+          "ਛੇਵਾਂ ਨਵਰਾਤਰਾ",
+          "ਦੇਵੀ ਕਾਤਿਆਇਨੀ",
+          "ਮੰਤਰ",
+          "ਦੁਰਗਾ"
+        ],
+        "gu": [
+          "કાત્યાયની",
+          "ષષ્ઠ નવરાત્ર",
+          "દેવી કાત્યાયની",
+          "મંત્ર",
+          "દુર્ગા"
+        ],
+        "mr": [
+          "कात्यायनी",
+          "सहावे नवरात्र",
+          "देवी कात्यायनी",
+          "मंत्र",
+          "दुर्गा"
+        ],
+        "bn": [
+          "কাত্যায়নী",
+          "ষষ্ঠ নবরাত্র",
+          "দেবী কাত্যায়নী",
+          "মন্ত্র",
+          "দুর্গা"
+        ],
+        "as": [
+          "কাত্যায়নী",
+          "ষষ্ঠ নৱৰাত্ৰ",
+          "দেৱী কাত্যায়নী",
+          "মন্ত্ৰ",
+          "দুৰ্গা"
+        ],
+        "ta": [
+          "காத்யாயனி",
+          "ஆறாம் நவராத்திரி",
+          "தேவி காத்யாயனி",
+          "மந்திரம்",
+          "துர்கா"
+        ],
+        "te": [
+          "కాత్యాయని",
+          "ఆరవ నవదుర్గ",
+          "దేవి కాత్యాయని",
+          "మంత్రం",
+          "దుర్గా"
+        ],
+        "kn": [
+          "ಕಾತ್ಯಾಯನಿ",
+          "ಆರನೇ ನವರಾತ್ರಿ",
+          "ದೇವಿ ಕಾತ್ಯಾಯನಿ",
+          "ಮಂತ್ರ",
+          "ದುರ್ಗಾ"
+        ],
+        "ml": [
+          "കാത്യായനി",
+          "ആറാം നവദുർഗ്ഗ",
+          "ദേവി കാത്യായനി",
+          "മന്ത്രം",
+          "ദുർഗ്ഗ"
+        ],
+        "or": [
+          "କାତ୍ୟାୟନୀ",
+          "ଷଷ୍ଠ ନବରାତ୍ର",
+          "ଦେବୀ କାତ୍ୟାୟନୀ",
+          "ମନ୍ତ୍ର",
+          "ଦୁର୍ଗା"
+        ],
+        "ne": [
+          "कात्यायनी",
+          "षष्ठ नवरात्र",
+          "देवी कात्यायनी",
+          "मन्त्र",
+          "दुर्गा"
+        ],
+        "fr": [
+          "katyayani",
+          "sixième navadurga",
+          "déesse katyayani",
+          "durga",
+          "mantra"
+        ],
+        "de": [
+          "katyayani",
+          "sechste navadurga",
+          "göttin katyayani",
+          "durga",
+          "mantra"
+        ],
+        "es": [
+          "katyayani",
+          "sexta navadurga",
+          "diosa katyayani",
+          "durga",
+          "mantra"
+        ],
+        "pt": [
+          "katyayani",
+          "sexta navadurga",
+          "deusa katyayani",
+          "durga",
+          "mantra"
+        ],
+        "id": [
+          "katyayani",
+          "navadurga keenam",
+          "dewi katyayani",
+          "durga",
+          "mantra"
+        ],
+        "th": [
+          "กาตยายนี",
+          "นวทุรคา",
+          "นวราตรี",
+          "พระแม่ทุรคา",
+          "มนต์"
         ]
       },
       "audio": "",

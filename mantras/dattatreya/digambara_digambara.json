@@ -3,29 +3,126 @@
   "id": "digambara_digambara",
   "category": "dattatreya",
   "title": {
+    "en": "Digambara Digambara",
     "hi": "दिगंबरा दिगंबरा श्रीपाद वल्लभ दिगंबरा",
-    "en": "Digambara Digambara"
+    "sa": "दिगम्बरा दिगम्बरा श्रीपादवल्लभ दिगम्बरा",
+    "pa": "ਦਿਗੰਬਰਾ ਦਿਗੰਬਰਾ ਸ਼੍ਰੀਪਾਦ ਵੱਲਭ ਦਿਗੰਬਰਾ",
+    "gu": "દિગંબરા દિગંબરા શ્રીપાદ વલ્લભ દિગંબરા",
+    "mr": "दिगंबरा दिगंबरा श्रीपाद वल्लभ दिगंबरा",
+    "bn": "দিগম্বরা দিগম্বরা শ্রীপাদ বল্লভ দিগম্বরা",
+    "as": "দিগম্বৰা দিগম্বৰা শ্ৰীপাদ বল্লভ দিগম্বৰা",
+    "ta": "திகம்பரா திகம்பரா ஸ்ரீபாத வல்லப திகம்பரா",
+    "te": "దిగంబరా దిగంబరా శ్రీపాద వల్లభ దిగంబరా",
+    "kn": "ದಿಗಂಬರಾ ದಿಗಂಬರಾ ಶ್ರೀಪಾದ ವಲ್ಲಭ ದಿಗಂಬರಾ",
+    "ml": "ദിഗംബരാ ദിഗംബരാ ശ്രീപാദ വല്ലഭ ദിഗംബരാ",
+    "or": "ଦିଗମ୍ବରା ଦିଗମ୍ବରା ଶ୍ରୀପାଦ ବଲ୍ଲଭ ଦିଗମ୍ବରା",
+    "ne": "दिगम्बरा दिगम्बरा श्रीपाद वल्लभ दिगम्बरा",
+    "fr": "Digambara Digambara",
+    "de": "Digambara Digambara",
+    "es": "Digambara Digambara",
+    "pt": "Digambara Digambara",
+    "id": "Digambara Digambara",
+    "th": "ทิคัมพรา ทิคัมพรา"
   },
   "mantras": [
     {
       "id": "digambara_digambara",
       "title": {
+        "en": "Digambara Digambara",
         "hi": "दिगंबरा दिगंबरा श्रीपाद वल्लभ दिगंबरा",
-        "en": "Digambara Digambara"
+        "sa": "दिगम्बरा दिगम्बरा श्रीपादवल्लभ दिगम्बरा",
+        "pa": "ਦਿਗੰਬਰਾ ਦਿਗੰਬਰਾ ਸ਼੍ਰੀਪਾਦ ਵੱਲਭ ਦਿਗੰਬਰਾ",
+        "gu": "દિગંબરા દિગંબરા શ્રીપાદ વલ્લભ દિગંબરા",
+        "mr": "दिगंबरा दिगंबरा श्रीपाद वल्लभ दिगंबरा",
+        "bn": "দিগম্বরা দিগম্বরা শ্রীপাদ বল্লভ দিগম্বরা",
+        "as": "দিগম্বৰা দিগম্বৰা শ্ৰীপাদ বল্লভ দিগম্বৰা",
+        "ta": "திகம்பரா திகம்பரா ஸ்ரீபாத வல்லப திகம்பரா",
+        "te": "దిగంబరా దిగంబరా శ్రీపాద వల్లభ దిగంబరా",
+        "kn": "ದಿಗಂಬರಾ ದಿಗಂಬರಾ ಶ್ರೀಪಾದ ವಲ್ಲಭ ದಿಗಂಬರಾ",
+        "ml": "ദിഗംബരാ ദിഗംബരാ ശ്രീപാദ വല്ലഭ ദിഗംബരാ",
+        "or": "ଦିଗମ୍ବରା ଦିଗମ୍ବରା ଶ୍ରୀପାଦ ବଲ୍ଲଭ ଦିଗମ୍ବରା",
+        "ne": "दिगम्बरा दिगम्बरा श्रीपाद वल्लभ दिगम्बरा",
+        "fr": "Digambara Digambara",
+        "de": "Digambara Digambara",
+        "es": "Digambara Digambara",
+        "pt": "Digambara Digambara",
+        "id": "Digambara Digambara",
+        "th": "ทิคัมพรา ทิคัมพรา"
       },
       "mantra": {
         "hi": "दिगंबरा दिगंबरा श्रीपाद वल्लभ दिगंबरा॥",
-        "en": "Digambarā Digambarā Śrīpāda Vallabha Digambarā"
+        "en": "Digambarā Digambarā Śrīpāda Vallabha Digambarā",
+        "sa": "दिगंबरा दिगंबरा श्रीपाद वल्लभ दिगंबरा॥",
+        "pa": "ਦਿਗਂਬਰਾ ਦਿਗਂਬਰਾ ਸ਼੍ਰੀਪਾਦ ਵਲ੍ਲਭ ਦਿਗਂਬਰਾ॥",
+        "gu": "દિગંબરા દિગંબરા શ્રીપાદ વલ્લભ દિગંબરા॥",
+        "mr": "दिगंबरा दिगंबरा श्रीपाद वल्लभ दिगंबरा॥",
+        "bn": "দিগংবরা দিগংবরা শ্রীপাদ বল্লভ দিগংবরা॥",
+        "as": "দিগংবৰা দিগংবৰা শ্ৰীপাদ ৱল্লভ দিগংবৰা॥",
+        "ta": "திகம்பரா திகம்பரா ஶ்ரீபாத வல்லப திகம்பரா..",
+        "te": "దిగంబరా దిగంబరా శ్రీపాద వల్లభ దిగంబరా॥",
+        "kn": "ದಿಗಂಬರಾ ದಿಗಂಬರಾ ಶ್ರೀಪಾದ ವಲ್ಲಭ ದಿಗಂಬರಾ॥",
+        "ml": "ദിഗംബരാ ദിഗംബരാ ശ്രീപാദ വല്ലഭ ദിഗംബരാ॥",
+        "or": "ଦିଗଂବରା ଦିଗଂବରା ଶ୍ରୀପାଦ ବଲ୍ଲଭ ଦିଗଂବରା॥",
+        "ne": "दिगंबरा दिगंबरा श्रीपाद वल्लभ दिगंबरा॥",
+        "fr": "Digambarā Digambarā Śrīpāda Vallabha Digambarā",
+        "de": "Digambarā Digambarā Śrīpāda Vallabha Digambarā",
+        "es": "Digambarā Digambarā Śrīpāda Vallabha Digambarā",
+        "pt": "Digambarā Digambarā Śrīpāda Vallabha Digambarā",
+        "id": "Digambarā Digambarā Śrīpāda Vallabha Digambarā",
+        "th": "Digambarā Digambarā Śrīpāda Vallabha Digambarā"
       },
       "description": {
+        "en": "A famous devotional chant dedicated to Sripada Srivallabha, an incarnation of Lord Dattatreya.",
         "hi": "श्रीपाद श्रीवल्लभ भगवान दत्तात्रेय की अत्यंत लोकप्रिय स्तुति।",
-        "en": "A famous devotional chant dedicated to Sripada Srivallabha, an incarnation of Lord Dattatreya."
+        "sa": "श्रीपादश्रीवल्लभस्य भगवतः दत्तात्रेयस्य अत्यन्तं लोकप्रिया स्तुतिः।",
+        "pa": "ਸ਼੍ਰੀਪਾਦ ਸ਼੍ਰੀਵੱਲਭ ਭਗਵਾਨ ਦੱਤਾਤ੍ਰੇਯ ਦੀ ਬਹੁਤ ਹੀ ਹਰਮਨਪਿਆਰੀ ਭਗਤੀ ਸਤੁਤੀ।",
+        "gu": "શ્રીપાદ શ્રીવલ્લભ ભગવાન દત્તાત્રેયની અત્યંત લોકપ્રિય સ્તુતિ.",
+        "mr": "श्रीपाद श्रीवल्लभ भगवान दत्तात्रेय यांची अत्यंत लोकप्रिय स्तुती.",
+        "bn": "ভগবান দত্তাত্রেয়ের অবতার শ্রীপাদ শ্রীবল্লভের উদ্দেশ্যে অত্যন্ত জনপ্রিয় ভক্তি স্তুতি।",
+        "as": "ভগৱান দত্তাত্ৰেয়ৰ অৱতাৰ শ্ৰীপাদ শ্ৰীবল্লভৰ উদ্দেশ্যে অত্যন্ত জনপ্ৰিয় ভক্তি স্তুতি।",
+        "ta": "பகவான் தத்தாத்ரேயரின் அவதாரமான ஸ்ரீபாத ஸ்ரீவல்லபருக்கு அர்ப்பணிக்கப்பட்ட புகழ்பெற்ற பக்தி மந்திரம்.",
+        "te": "శ్రీ దత్తాత్రేయ అవతారమైన శ్రీపాద శ్రీవల్లభ స్వామికి అంకితమైన ప్రసిద్ధ భక్తి కీర్తన.",
+        "kn": "ಭಗವಾನ್ ದತ್ತಾತ್ರೇಯರ ಅವತಾರವಾದ ಶ್ರೀಪಾದ ಶ್ರೀವಲ್ಲಭರಿಗೆ ಸಮರ್ಪಿತವಾದ ಪ್ರಸಿದ್ಧ ಭಕ್ತಿ ಸ್ತುತಿ.",
+        "ml": "ഭഗവാൻ ദത്താത്രേയന്റെ അവതാരമായ ശ്രീപാദ ശ്രീവല്ലഭന് സമർപ്പിച്ചിട്ടുള്ള പ്രശസ്തമായ ഭക്തിസ്തുതി.",
+        "or": "ଶ୍ରୀପାଦ ଶ୍ରୀବଲ୍ଲଭ ଭଗବାନ ଦତ୍ତାତ୍ରେୟଙ୍କ ଅତ୍ୟନ୍ତ ଲୋକପ୍ରିୟ ସ୍ତୁତି।",
+        "ne": "श्रीपाद श्रीवल्लभ भगवान् दत्तात्रेयको अत्यन्त लोकप्रिय स्तुति।",
+        "fr": "Un chant dévotionnel célèbre dédié à Sripada Srivallabha, une incarnation du Seigneur Dattatreya.",
+        "de": "Ein berühmter Andachtsgesang, der Sripada Srivallabha, einer Inkarnation von Lord Dattatreya, gewidmet ist.",
+        "es": "Un famoso canto devocional dedicado a Sripada Srivallabha, una encarnación del Señor Dattatreya.",
+        "pt": "Um famoso cântico devocional dedicado a Sripada Srivallabha, uma encarnação do Senhor Dattatreya.",
+        "id": "Nyanyian devosi terkenal yang dipersembahkan kepada Sripada Srivallabha, inkarnasi Dewa Dattatreya.",
+        "th": "บทสวดบูชาอันโด่งดังที่อุทิศแด่พระศรีปาทศรีวัลลภะ อวตารแห่งพระทัตตาเตรยะ"
       },
       "meaning": {
+        "en": "Salutations again and again to the divine Digambara Sripada Srivallabha.",
         "hi": "हे दिगंबर स्वरूप श्रीपाद श्रीवल्लभ! आपको बार-बार प्रणाम।",
-        "en": "Salutations again and again to the divine Digambara Sripada Srivallabha."
+        "sa": "हे दिगम्बरस्वरूप श्रीपादश्रीवल्लभ! तुभ्यं पुनः पुनः नमः।",
+        "pa": "ਹੇ ਦਿਗੰਬਰ ਸਰੂਪ ਸ਼੍ਰੀਪਾਦ ਸ਼੍ਰੀਵੱਲਭ! ਤੁਹਾਨੂੰ ਵਾਰ-ਵਾਰ ਪ੍ਰਣਾਮ।",
+        "gu": "હે દિગંબર સ્વરૂપ શ્રીપાદ શ્રીવલ્લભ! તમને વારંવાર પ્રણામ.",
+        "mr": "हे दिगंबर स्वरूप श्रीपाद श्रीवल्लभ! तुम्हाला वारंवार प्रणाम.",
+        "bn": "হে দিগম্বর স্বরূপ শ্রীপাদ শ্রীবল্লভ! আপনাকে বারবার প্রণাম।",
+        "as": "হে দিগম্বৰ স্বৰূপ শ্ৰীপাদ শ্ৰীবল্লভ! আপোনাক বাৰে বাৰে প্ৰণাম।",
+        "ta": "தெய்வீக திகம்பர வடிவான ஸ்ரீபாத ஸ்ரீவல்லபருக்கு மீண்டும் மீண்டும் நமஸ்காரம்.",
+        "te": "దివ్య దిగంబర స్వరూపుడైన శ్రీపాద శ్రీవల్లభునికి మరల మరల నమస్కారాలు.",
+        "kn": "ದಿವ್ಯ ದಿಗಂಬರ ಸ್ವರೂಪರಾದ ಶ್ರೀಪಾದ ಶ್ರೀವಲ್ಲಭರಿಗೆ ಮತ್ತೆ ಮತ್ತೆ ನಮನಗಳು.",
+        "ml": "ദിവ്യ ദിഗംബര സ്വരൂപനായ ശ്രീപാദ ശ്രീവല്ലഭന് വീണ്ടും വീണ്ടും പ്രണാമം.",
+        "or": "ହେ ଦିଗମ୍ବର ସ୍ୱରୂପ ଶ୍ରୀପାଦ ଶ୍ରୀବଲ୍ଲଭ! ଆପଣଙ୍କୁ ବାରମ୍ବାର ପ୍ରଣାମ।",
+        "ne": "हे दिगम्बर स्वरूप श्रीपाद श्रीवल्लभ! तपाईंलाई बारम्बार प्रणाम।",
+        "fr": "Salutations encore et encore au divin Digambara Sripada Srivallabha.",
+        "de": "Immer wieder Grüße an den göttlichen Digambara Sripada Srivallabha.",
+        "es": "Saludos una y otra vez al divino Digambara Sripada Srivallabha.",
+        "pt": "Saudações repetidas vezes ao divino Digambara Sripada Srivallabha.",
+        "id": "Salam hormat berulang kali kepada Digambara Sripada Srivallabha yang suci.",
+        "th": "ขอนอบน้อมวันทาซ้ำแล้วซ้ำเล่าแด่องค์พระทิคัมพร ศรีปาทศรีวัลลภะผู้ศักดิ์สิทธิ์"
       },
       "keywords": {
+        "en": [
+          "digambara",
+          "sripada",
+          "vallabha",
+          "om dram dattatreyaya",
+          "digambara digambara"
+        ],
         "hi": [
           "दिगंबरा",
           "श्रीपाद",
@@ -35,12 +132,118 @@
           "दतात्रेय",
           "दत्तात्रे"
         ],
-        "en": [
+        "sa": [
+          "दिगम्बरा",
+          "श्रीपादः",
+          "वल्लभः",
+          "दत्तात्रेयः"
+        ],
+        "pa": [
+          "ਦਿਗੰਬਰਾ",
+          "ਸ਼੍ਰੀਪਾਦ",
+          "ਵੱਲਭ",
+          "ਦੱਤਾਤ੍ਰੇਯ"
+        ],
+        "gu": [
+          "દિગંબરા",
+          "શ્રીપાદ",
+          "વલ્લભ",
+          "દત્તાત્રેય"
+        ],
+        "mr": [
+          "दिगंबरा",
+          "श्रीपाद",
+          "वल्लभ",
+          "दत्तात्रेय"
+        ],
+        "bn": [
+          "দিগম্বরা",
+          "শ্রীপাদ",
+          "বল্লভ",
+          "দত্তাত্রেয়"
+        ],
+        "as": [
+          "দিগম্বৰা",
+          "শ্ৰীপাদ",
+          "বল্লভ",
+          "দত্তাত্ৰেয়"
+        ],
+        "ta": [
+          "திகம்பரா",
+          "ஸ்ரீபாத",
+          "வல்லப",
+          "தத்தாத்ரேயர்"
+        ],
+        "te": [
+          "దిగంబరా",
+          "శ్రీపాద",
+          "వల్లభ",
+          "దత్తాత్రేయ"
+        ],
+        "kn": [
+          "ದಿಗಂಬರಾ",
+          "ಶ್ರೀಪಾದ",
+          "ವಲ್ಲಭ",
+          "ದತ್ತಾತ್ರೇಯ"
+        ],
+        "ml": [
+          "ദിഗംബരാ",
+          "ശ്രീപാദ",
+          "വല്ലഭ",
+          "ദത്താത്രേയൻ"
+        ],
+        "or": [
+          "ଦିଗମ୍ବରା",
+          "ଶ୍ରୀପାଦ",
+          "ବଲ୍ଲଭ",
+          "ଦତ୍ତାତ୍ରେୟ"
+        ],
+        "ne": [
+          "दिगम्बरा",
+          "श्रीपाद",
+          "वल्लभ",
+          "दत्तात्रेय"
+        ],
+        "fr": [
           "digambara",
           "sripada",
           "vallabha",
-          "om dram dattatreyaya",
-          "digambara digambara"
+          "dattatreya",
+          "om dram dattatreyaya"
+        ],
+        "de": [
+          "digambara",
+          "sripada",
+          "vallabha",
+          "dattatreya",
+          "om dram dattatreyaya"
+        ],
+        "es": [
+          "digambara",
+          "sripada",
+          "vallabha",
+          "dattatreya",
+          "om dram dattatreyaya"
+        ],
+        "pt": [
+          "digambara",
+          "sripada",
+          "vallabha",
+          "dattatreya",
+          "om dram dattatreyaya"
+        ],
+        "id": [
+          "digambara",
+          "sripada",
+          "vallabha",
+          "dattatreya",
+          "om dram dattatreyaya"
+        ],
+        "th": [
+          "ทิคัมพรา",
+          "ศรีปาท",
+          "วัลลภะ",
+          "พระทัตตาเตรยะ"
         ]
       },
       "audio": ""

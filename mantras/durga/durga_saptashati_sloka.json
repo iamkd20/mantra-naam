@@ -4,26 +4,116 @@
   "category": "durga",
   "title": {
     "hi": "दुर्गा सप्तशती श्लोक",
-    "en": "Durga Saptashati Sloka"
+    "en": "Durga Saptashati Sloka",
+    "sa": "दुर्गासप्तशतीश्लोकः",
+    "pa": "ਦੁਰਗਾ ਸਪਤਸ਼ਤੀ ਸ਼ਲੋਕ",
+    "gu": "દુર્ગા સપ્તશતી શ્લોક",
+    "mr": "दुर्गा सप्तशती श्लोक",
+    "bn": "দুর্গা সপ্তশতী শ্লোক",
+    "as": "দুৰ্গা সপ্তশতী শ্লোক",
+    "ta": "துர்கா சப்தசதி ஸ்லோகம்",
+    "te": "దుర్గా సప్తశతి శ్లోకం",
+    "kn": "ದುರ್ಗಾ ಸಪ್ತಶತಿ ಶ್ಲೋಕ",
+    "ml": "ദുർഗ്ഗാ സപ്തശതി ശ്ലോകം",
+    "or": "ଦୁର୍ଗା ସପ୍ତଶତୀ ଶ୍ଲୋକ",
+    "ne": "दुर्गा सप्तशती श्लोक",
+    "fr": "Shloka du Durga Saptashati",
+    "de": "Durga-Saptashati-Shloka",
+    "es": "Shloka del Durga Saptashati",
+    "pt": "Shloka do Durga Saptashati",
+    "id": "Sloka Durga Saptashati",
+    "th": "โศลกทุรคาสัปตศตี"
   },
   "mantras": [
     {
       "id": "durga_saptashati_sloka",
       "title": {
         "hi": "दुर्गा सप्तशती श्लोक",
-        "en": "Durga Saptashati Sloka"
+        "en": "Durga Saptashati Sloka",
+        "sa": "दुर्गासप्तशतीश्लोकः",
+        "pa": "ਦੁਰਗਾ ਸਪਤਸ਼ਤੀ ਸ਼ਲੋਕ",
+        "gu": "દુર્ગા સપ્તશતી શ્લોક",
+        "mr": "दुर्गा सप्तशती श्लोक",
+        "bn": "দুর্গা সপ্তশতী শ্লোক",
+        "as": "দুৰ্গা সপ্তশতী শ্লোক",
+        "ta": "துர்கா சப்தசதி ஸ்லோகம்",
+        "te": "దుర్గా సప్తశతి శ్లోకం",
+        "kn": "ದುರ್ಗಾ ಸಪ್ತಶತಿ ಶ್ಲೋಕ",
+        "ml": "ദുർഗ്ഗാ സപ്തശതി ശ്ലോകം",
+        "or": "ଦୁର୍ଗା ସପ୍ତଶତୀ ଶ୍ଲୋକ",
+        "ne": "दुर्गा सप्तशती श्लोक",
+        "fr": "Shloka du Durga Saptashati",
+        "de": "Durga-Saptashati-Shloka",
+        "es": "Shloka del Durga Saptashati",
+        "pt": "Shloka do Durga Saptashati",
+        "id": "Sloka Durga Saptashati",
+        "th": "โศลกทุรคาสัปตศตี"
       },
       "mantra": {
         "hi": "सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके। शरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते॥",
-        "en": "Sarva Mangala Mangalye Shive Sarvartha Sadhike Sharanye Tryambake Gauri Narayani Namostu Te"
+        "en": "Sarva Mangala Mangalye Shive Sarvartha Sadhike Sharanye Tryambake Gauri Narayani Namostu Te",
+        "sa": "सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके। शरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते॥",
+        "pa": "ਸਰ੍ਵਮਙ੍ਗਲਮਾਙ੍ਗਲ੍ਯੇ ਸ਼ਿਵੇ ਸਰ੍ਵਾਰ੍ਥਸਾਧਿਕੇ। ਸ਼ਰਣ੍ਯੇ ਤ੍ਰ੍ਯਮ੍ਬਕੇ ਗੌਰਿ ਨਾਰਾਯਣਿ ਨਮੋਸ੍ਤੁ ਤੇ॥",
+        "gu": "સર્વમઙ્ગલમાઙ્ગલ્યે શિવે સર્વાર્થસાધિકે। શરણ્યે ત્ર્યમ્બકે ગૌરિ નારાયણિ નમોઽસ્તુ તે॥",
+        "mr": "सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके। शरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते॥",
+        "bn": "সর্বমঙ্গলমাঙ্গল্যে শিবে সর্বার্থসাধিকে। শরণ্যে ত্র্যম্বকে গৌরি নারাযণি নমোস্তু তে॥",
+        "as": "সৰ্ৱমঙ্গলমাঙ্গল্যে শিৱে সৰ্ৱাৰ্থসাধিকে। শৰণ্যে ত্ৰ্যম্বকে গৌৰি নাৰাযণি নমোস্তু তে॥",
+        "ta": "ஸர்வமங்கலமாங்கல்யே ஶிவே ஸர்வார்தஸாதிகே. ஶரண்யே த்ர்யம்பகே கௌரி நாராயணி நமோஸ்து தே..",
+        "te": "సర్వమఙ్గలమాఙ్గల్యే శివే సర్వార్థసాధికే। శరణ్యే త్ర్యమ్బకే గౌరి నారాయణి నమోఽస్తు తే॥",
+        "kn": "ಸರ್ವಮಙ್ಗಲಮಾಙ್ಗಲ್ಯೇ ಶಿವೇ ಸರ್ವಾರ್ಥಸಾಧಿಕೇ। ಶರಣ್ಯೇ ತ್ರ್ಯಮ್ಬಕೇ ಗೌರಿ ನಾರಾಯಣಿ ನಮೋಽಸ್ತು ತೇ॥",
+        "ml": "സര്വമങ്ഗലമാങ്ഗല്യേ ശിവേ സര്വാര്ഥസാധികേ। ശരണ്യേ ത്ര്യമ്ബകേ ഗൌരി നാരായണി നമോഽസ്തു തേ॥",
+        "or": "ସର୍ବମଙ୍ଗଲମାଙ୍ଗଲ୍ଯେ ଶିବେ ସର୍ବାର୍ଥସାଧିକେ। ଶରଣ୍ଯେ ତ୍ର୍ଯମ୍ବକେ ଗୌରି ନାରାଯଣି ନମୋଽସ୍ତୁ ତେ॥",
+        "ne": "सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके। शरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते॥",
+        "fr": "Sarva Mangala Mangalye Shive Sarvartha Sadhike Sharanye Tryambake Gauri Narayani Namostu Te",
+        "de": "Sarva Mangala Mangalye Shive Sarvartha Sadhike Sharanye Tryambake Gauri Narayani Namostu Te",
+        "es": "Sarva Mangala Mangalye Shive Sarvartha Sadhike Sharanye Tryambake Gauri Narayani Namostu Te",
+        "pt": "Sarva Mangala Mangalye Shive Sarvartha Sadhike Sharanye Tryambake Gauri Narayani Namostu Te",
+        "id": "Sarva Mangala Mangalye Shive Sarvartha Sadhike Sharanye Tryambake Gauri Narayani Namostu Te",
+        "th": "Sarva Mangala Mangalye Shive Sarvartha Sadhike Sharanye Tryambake Gauri Narayani Namostu Te"
       },
       "description": {
         "hi": "माँ दुर्गा की स्तुति।",
-        "en": "Praise of Maa Durga."
+        "en": "Praise of Maa Durga.",
+        "sa": "मातुः दुर्गायाः स्तुतिः।",
+        "pa": "ਮਾਂ ਦੁਰਗਾ ਦੀ ਉਸਤਤ।",
+        "gu": "માતા દુર્ગાની સ્તુતિ.",
+        "mr": "माँ दुर्गेची स्तुती.",
+        "bn": "মা দুর্গার স্তুতি।",
+        "as": "মা দুৰ্গাৰ স্তুতি।",
+        "ta": "அன்னை துர்காவின் துதி.",
+        "te": "దుర్గా మాత స్తుతి.",
+        "kn": "ಮಾತೆ ದುರ್ಗೆಯ ಸ್ತುತಿ.",
+        "ml": "ദുർഗ്ഗാ മാതാവിന്റെ സ്തുതി.",
+        "or": "ମାଆ ଦୁର୍ଗାଙ୍କ ସ୍ତୁତି।",
+        "ne": "माँ दुर्गाको स्तुति।",
+        "fr": "Louange à Maa Durga.",
+        "de": "Lobpreisung von Maa Durga.",
+        "es": "Alabanza a Maa Durga.",
+        "pt": "Louvor a Maa Durga.",
+        "id": "Pujaan kepada Maa Durga.",
+        "th": "บทสรรเสริญพระแม่ทุรคา"
       },
       "meaning": {
         "hi": "हे नारायणी! तुम सब प्रकार का मंगल प्रदान करने वाली मंगलमयी हो।",
-        "en": "O Narayani! You are the auspicious one who bestows all auspiciousness."
+        "en": "O Narayani! You are the auspicious one who bestows all auspiciousness.",
+        "sa": "हे नारायणि! त्वं सर्वप्रकारमङ्गलप्रदायिनी मङ्गलमयी असि।",
+        "pa": "ਹੇ ਨਾਰਾਇਣੀ! ਤੁਸੀਂ ਹਰ ਪ੍ਰਕਾਰ ਦਾ ਮੰਗਲ ਪ੍ਰਦਾਨ ਕਰਨ ਵਾਲੇ ਮੰਗਲਮਈ ਹੋ।",
+        "gu": "હે નારાયણી! તમે સર્વ પ્રકારનું મંગળ પ્રદાન કરનારી મંગળમયી છો.",
+        "mr": "हे नारायणी! तू सर्व प्रकारचे मंगल प्रदान करणारी मंगलमयी आहेस.",
+        "bn": "হে নারায়ণী! তুমি সর্বপ্রকার মঙ্গল প্রদানকারিণী মঙ্গলময়ী।",
+        "as": "হে নাৰায়ণী! তুমি সকলো প্ৰকাৰৰ মংগল প্ৰদানকাৰিণী মংগলময়ী।",
+        "ta": "நாராயணி தாயே! நீ எல்லா நன்மைகளையும் அருளும் மங்கள வடிவினள்.",
+        "te": "ఓ నారాయణీ! నీవు సకల శుభాలను ప్రసాదించే మంగళ స్వరూపిణివి.",
+        "kn": "ಹೇ ನಾರಾಯಣಿ! ನೀನು ಸಕಲ ಮಂಗಳವನ್ನು ಕರುಣಿಸುವ ಮಂಗಳಮಯಿ.",
+        "ml": "അല്ലയോ നാരായണി! നീ സകല മംഗളങ്ങളും നൽകുന്ന മംഗളസ്വരൂപിണിയാണ്.",
+        "or": "ହେ ନାରାୟଣୀ! ତୁମେ ସବୁ ପ୍ରକାର ମଙ୍ଗଳ ପ୍ରଦାନକାରୀ ମଙ୍ଗଳମୟୀ।",
+        "ne": "हे नारायणी! तिमी सबै प्रकारका मङ्गल प्रदान गर्ने मङ्गलमयी हौ।",
+        "fr": "Ô Narayani ! Tu es la bienveillante qui accorde toute félicité et tout auspice.",
+        "de": "O Narayani! Du bist die Glückverheißende, die alles Heil und allen Segen schenkt.",
+        "es": "¡Oh Narayani! Tú eres la auspiciosa que concede toda dicha y bienestar.",
+        "pt": "Ó Narayani! Tu és a auspiciosa que concede toda ventura e bênção.",
+        "id": "Wahai Narayani! Engkaulah Sang Mahamulia yang menganugerahkan segala keberkahan.",
+        "th": "ข้าแต่พระแม่นารายณี พระองค์คือผู้ทรงสิริมงคลอันประเสริฐ ผู้ประทานความเจริญรุ่งเรืองทั้งปวง"
       },
       "keywords": {
         "hi": [
@@ -33,6 +123,103 @@
         "en": [
           "sarva mangala",
           "durga"
+        ],
+        "sa": [
+          "सर्वमङ्गलमाङ्गल्ये",
+          "दुर्गा",
+          "दुर्गासप्तशती",
+          "नारायणी"
+        ],
+        "pa": [
+          "ਸਰਵਮੰਗਲਮਾਂਗਲਯੇ",
+          "ਦੁਰਗਾ",
+          "ਦੁਰਗਾ ਸਪਤਸ਼ਤੀ"
+        ],
+        "gu": [
+          "સર્વમંગલમાંગલ્યે",
+          "દુર્ગા",
+          "દુર્ગા સપ્તશતી"
+        ],
+        "mr": [
+          "सर्वमंगलमांगल्ये",
+          "दुर्गा",
+          "दुर्गा सप्तशती"
+        ],
+        "bn": [
+          "সর্বমঙ্গলমাঙ্গল্যে",
+          "দুর্গা",
+          "দুর্গা সপ্তশতী"
+        ],
+        "as": [
+          "সৰ্বমংগলমাংগল্যে",
+          "দুৰ্গা",
+          "দুৰ্গা সপ্তশতী"
+        ],
+        "ta": [
+          "சர்வமங்கள மாங்கல்யே",
+          "துர்கா",
+          "துர்கா சப்தசதி"
+        ],
+        "te": [
+          "సర్వమంగళమాంగల్యే",
+          "దుర్గ",
+          "దుర్గా సప్తశతి"
+        ],
+        "kn": [
+          "ಸರ್ವಮಂಗಳಮಾಂಗಲ್ಯೇ",
+          "ದುರ್ಗಾ",
+          "ದುರ್ಗಾ ಸಪ್ತಶತಿ"
+        ],
+        "ml": [
+          "സർവ്വമംഗളമാംഗല്യേ",
+          "ദുർഗ്ഗ",
+          "ദുർഗ്ഗാ സപ്തശതി"
+        ],
+        "or": [
+          "ସର୍ବମଙ୍ଗଳମାଙ୍ଗଲ୍ୟେ",
+          "ଦୁର୍ଗା",
+          "ଦୁର୍ଗା ସପ୍ତଶତୀ"
+        ],
+        "ne": [
+          "सर्वमङ्गलमाङ्गल्ये",
+          "दुर्गा",
+          "दुर्गा सप्तशती"
+        ],
+        "fr": [
+          "sarva mangala",
+          "durga",
+          "durga saptashati",
+          "narayani"
+        ],
+        "de": [
+          "sarva mangala",
+          "durga",
+          "durga saptashati",
+          "narayani"
+        ],
+        "es": [
+          "sarva mangala",
+          "durga",
+          "durga saptashati",
+          "narayani"
+        ],
+        "pt": [
+          "sarva mangala",
+          "durga",
+          "durga saptashati",
+          "narayani"
+        ],
+        "id": [
+          "sarva mangala",
+          "durga",
+          "durga saptashati",
+          "narayani"
+        ],
+        "th": [
+          "สรวมังคละ",
+          "พระแม่ทุรคา",
+          "ทุรคาสัปตศตี",
+          "นารายณี"
         ]
       },
       "audio": "",

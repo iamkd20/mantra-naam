@@ -3,42 +3,119 @@
   "id": "om_hiranyagarbhaya_namah",
   "category": "brahma",
   "title": {
+    "en": "Om Hiranyagarbhaya Namah",
     "hi": "ॐ हिरण्यगर्भाय नमः",
-    "en": "Om Hiranyagarbhaya Namah"
+    "sa": "ॐ हिरण्यगर्भाय नमः",
+    "pa": "ਓਮ ਹਿਰਣਯਗਰਭਾਯ ਨਮਹ",
+    "gu": "ઓમ હિરણ્યગર્ભાય નમઃ",
+    "mr": "ॐ हिरण्यगर्भाय नमः",
+    "bn": "ওঁ হিরণ্যগর্ভায় নমঃ",
+    "as": "ওঁ হিৰণ্যগৰ্ভায নমঃ",
+    "ta": "ஓம் ஹிரண்யகர்பாய நமஹ",
+    "te": "ఓం హిరణ్యగర్భాయ నమః",
+    "kn": "ಓಂ ಹಿರಣ್ಯಗರ್ಭಾಯ ನಮಃ",
+    "ml": "ഓം ഹിരണ്യഗർഭായ നമഃ",
+    "or": "ଓଁ ହିରଣ୍ୟଗର୍ଭାୟ ନମଃ",
+    "ne": "ॐ हिरण्यगर्भाय नमः",
+    "fr": "Om Hiranyagarbhaya Namah",
+    "de": "Om Hiranyagarbhaya Namah",
+    "es": "Om Hiranyagarbhaya Namah",
+    "pt": "Om Hiranyagarbhaya Namah",
+    "id": "Om Hiranyagarbhaya Namah",
+    "th": "โอม หิรัณยครรภายะ นะมะห์"
   },
   "mantras": [
     {
       "id": "om_hiranyagarbhaya_namah",
       "title": {
+        "en": "Om Hiranyagarbhaya Namah",
         "hi": "ॐ हिरण्यगर्भाय नमः",
-        "en": "Om Hiranyagarbhaya Namah"
+        "sa": "ॐ हिरण्यगर्भाय नमः",
+        "pa": "ਓਮ ਹਿਰਣਯਗਰਭਾਯ ਨਮਹ",
+        "gu": "ઓમ હિરણ્યગર્ભાય નમઃ",
+        "mr": "ॐ हिरण्यगर्भाय नमः",
+        "bn": "ওঁ হিরণ্যগর্ভায় নমঃ",
+        "as": "ওঁ হিৰণ্যগৰ্ভায নমঃ",
+        "ta": "ஓம் ஹிரண்யகர்பாய நமஹ",
+        "te": "ఓం హిరణ్యగర్భాయ నమః",
+        "kn": "ಓಂ ಹಿರಣ್ಯಗರ್ಭಾಯ ನಮಃ",
+        "ml": "ഓം ഹിരണ്യഗർഭായ നമഃ",
+        "or": "ଓଁ ହିରଣ୍ୟଗର୍ଭାୟ ନମଃ",
+        "ne": "ॐ हिरण्यगर्भाय नमः",
+        "fr": "Om Hiranyagarbhaya Namah",
+        "de": "Om Hiranyagarbhaya Namah",
+        "es": "Om Hiranyagarbhaya Namah",
+        "pt": "Om Hiranyagarbhaya Namah",
+        "id": "Om Hiranyagarbhaya Namah",
+        "th": "โอม หิรัณยครรภายะ นะมะห์"
       },
       "mantra": {
         "hi": "ॐ हिरण्यगर्भाय नमः ॥",
-        "en": "Om Hiranyagarbhaya Namah."
+        "en": "Om Hiranyagarbhaya Namah.",
+        "sa": "ॐ हिरण्यगर्भाय नमः ॥",
+        "pa": "ॐ ਹਿਰਣ੍ਯਗਰ੍ਭਾਯ ਨਮਹ ॥",
+        "gu": "ૐ હિરણ્યગર્ભાય નમઃ ॥",
+        "mr": "ॐ हिरण्यगर्भाय नमः ॥",
+        "bn": "ॐ হিরণ্যগর্ভায নমঃ ॥",
+        "as": "ॐ হিৰণ্যগৰ্ভায নমঃ ॥",
+        "ta": "ஓம் ஹிரண்யகர்பாய நமஃ ..",
+        "te": "ఓం హిరణ్యగర్భాయ నమః ॥",
+        "kn": "ಓಂ ಹಿರಣ್ಯಗರ್ಭಾಯ ನಮಃ ॥",
+        "ml": "ഓം ഹിരണ്യഗര്ഭായ നമഃ ॥",
+        "or": "ଓଁ ହିରଣ୍ଯଗର୍ଭାଯ ନମଃ ॥",
+        "ne": "ॐ हिरण्यगर्भाय नमः ॥",
+        "fr": "Om Hiranyagarbhaya Namah.",
+        "de": "Om Hiranyagarbhaya Namah.",
+        "es": "Om Hiranyagarbhaya Namah.",
+        "pt": "Om Hiranyagarbhaya Namah.",
+        "id": "Om Hiranyagarbhaya Namah.",
+        "th": "Om Hiranyagarbhaya Namah."
       },
       "description": {
+        "en": "A devotional chant associated with Om Hiranyagarbhaya Namah, traditionally used for remembrance and spiritual practice.",
         "hi": "भगवान ब्रह्मा (ॐ हिरण्यगर्भाय नमः) को प्रणाम का मंत्र।",
-        "en": "A devotional chant associated with Om Hiranyagarbhaya Namah, traditionally used for remembrance and spiritual practice."
+        "sa": "भगवते ब्रह्मणे (ॐ हिरण्यगर्भाय नमः) प्रणाममन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਬ੍ਰਹਮਾ (ਓਮ ਹਿਰਣਯਗਰਭਾਯ ਨਮਹ) ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਨ ਵਾਲਾ ਭਗਤੀ ਮੰਤਰ।",
+        "gu": "ભગવાન બ્રહ્મા (ઓમ હિરણ્યગર્ભાય નમઃ) ને પ્રણામ કરવાનો ભક્તિ મંત્ર.",
+        "mr": "भगवान ब्रह्मा (ॐ हिरण्यगर्भाय नमः) यांना प्रणाम करण्याचा भक्तिपूर्ण मंत्र.",
+        "bn": "ভগবান ব্রহ্মাকে (ওঁ হিরণ্যগর্ভায় নমঃ) প্রণাম জানানোর ভক্তিমূলক মন্ত্র।",
+        "as": "ভগৱান ব্ৰহ্মাক (ওঁ হিৰণ্যগৰ্ভায নমঃ) প্ৰণাম জনোৱাৰ ভক্তি মন্ত্ৰ।",
+        "ta": "பகவான் பிரம்மனை (ஓம் ஹிரண்யகர்பாய நமஹ) போற்றித் துதிக்கும் பக்தி மந்திரம்.",
+        "te": "బ్రహ్మ దేవునికి (ఓం హిరణ్యగర్భాయ నమః) నమస్కరించే భక్తి మంత్రం.",
+        "kn": "ಭಗವಾನ್ ಬ್ರಹ್ಮನಿಗೆ (ಓಂ ಹಿರಣ್ಯಗರ್ಭಾಯ ನಮಃ) ನಮಸ್ಕರಿಸುವ ಭಕ್ತಿ ಮಂತ್ರ.",
+        "ml": "ഭഗവാൻ ബ്രഹ്മാവിനെ (ഓം ഹിരണ്യഗർഭായ നമഃ) വന്ദിക്കുന്ന ഭക്തിമന്ത്രം.",
+        "or": "ଭଗବାନ ବ୍ରହ୍ମାଙ୍କୁ (ଓଁ ହିରଣ୍ୟଗର୍ଭାୟ ନମଃ) ପ୍ରଣାମ କରିବାର ଭକ୍ତି ମନ୍ତ୍ର।",
+        "ne": "भगवान् ब्रह्मा (ॐ हिरण्यगर्भाय नमः) लाई प्रणाम गर्ने भक्ति मन्त्र।",
+        "fr": "Un chant dévotionnel associé à Om Hiranyagarbhaya Namah, utilisé traditionnellement pour le recueillement et la pratique spirituelle.",
+        "de": "Ein Andachtsgesang zu Om Hiranyagarbhaya Namah, der traditionell zur Erinnerung und spirituellen Praxis verwendet wird.",
+        "es": "Un canto devocional asociado con Om Hiranyagarbhaya Namah, utilizado tradicionalmente para el recuerdo y la práctica espiritual.",
+        "pt": "Um cântico devocional associado a Om Hiranyagarbhaya Namah, usado tradicionalmente para lembrança e prática espiritual.",
+        "id": "Nyanyian devosi yang terkait dengan Om Hiranyagarbhaya Namah, digunakan secara tradisional untuk pengingatan dan praktik spiritual.",
+        "th": "บทสวดบูชาอันเกี่ยวเนื่องกับ โอม หิรัณยครรภายะ นะมะห์ ใช้เพื่อการรำลึกและการปฏิบัติธรรม"
       },
       "meaning": {
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through Lord Brahma.",
         "hi": "यह जप भगवान ब्रह्मा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through Lord Brahma."
+        "sa": "अयं जपः भगवन्तं ब्रह्माणं प्रति श्रद्धां स्मरणम् आध्यात्मिकप्रेरणां च अभिव्यनक्ति।",
+        "pa": "ਇਹ ਜਾਪ ਭਗਵਾਨ ਬ੍ਰਹਮਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਣਾ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જાપ ભગવાન બ્રહ્મા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप भगवान ब्रह्मा यांच्याप्रती श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ ভগবান ব্রহ্মার প্রতি শ্রদ্ধা, স্মরণ এবং আধ্যাত্মিক প্রেরণার ভাব প্রকাশ করে।",
+        "as": "এই জপে ভগৱান ব্ৰহ্মাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱ প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம், பகவான் பிரம்ம தேவர் மீதான பக்தி, நினைவு மற்றும் ஆன்மீக உத்வேகத்தை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం బ్రహ్మ దేవుని పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణను వ్యక్తం చేస్తుంది.",
+        "kn": "ಈ ಜಪವು ಭಗವಾನ್ ಬ್ರಹ್ಮನ ಬಗ್ಗೆ ಭಕ್ತಿ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ഭഗവാൻ ബ്രഹ്മാവിനോടുള്ള ഭക്തിയും സ്മരണയും ആത്മീയ പ്രചോദനവും പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ଭଗବାନ ବ୍ରହ୍ମାଙ୍କ ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବନା ପ୍ରକାଶ କରେ।",
+        "ne": "यो जप भगवान् ब्रह्माप्रति श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime la révérence, le recueillement et une intention dévotionnelle de chercher l’inspiration auprès du Seigneur Brahma.",
+        "de": "Dieser Gesang drückt Ehrfurcht, Erinnerung und die hingebungsvolle Absicht aus, Inspiration durch Lord Brahma zu suchen.",
+        "es": "Este canto expresa reverencia, recuerdo y una intención devocional de buscar inspiración a través del Señor Brahma.",
+        "pt": "Este cântico expressa reverência, lembrança e uma intenção devocional de buscar inspiração por meio do Senhor Brahma.",
+        "id": "Nyanyian ini mengungkapkan rasa hormat, pengingatan, dan niat devosi untuk mencari inspirasi melalui Dewa Brahma.",
+        "th": "บทสวดนี้แสดงถึงความเคารพ การรำลึก และความตั้งใจอันเปี่ยมด้วยศรัทธาเพื่อแสวงหาแรงบันดาลใจจากพระพรหม"
       },
       "keywords": {
-        "hi": [
-          "ॐ हिरण्यगर्भाय नमः",
-          "om hiranyagarbhaya namah",
-          "brahma",
-          "मंत्र",
-          "जप",
-          "ध्यान",
-          "भक्ति",
-          "मंतर",
-          "मन्त्र",
-          "बरम्हा",
-          "ब्रम्हा"
-        ],
         "en": [
           "om hiranyagarbhaya namah",
           "brahma",
@@ -55,6 +132,144 @@
           "matra",
           "om vedatmane vidmahe",
           "gurur brahma"
+        ],
+        "hi": [
+          "ॐ हिरण्यगर्भाय नमः",
+          "om hiranyagarbhaya namah",
+          "brahma",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ति",
+          "मंतर",
+          "मन्त्र",
+          "बरम्हा",
+          "ब्रम्हा"
+        ],
+        "sa": [
+          "ॐ हिरण्यगर्भाय नमः",
+          "हिरण्यगर्भः",
+          "ब्रह्मा",
+          "मन्त्रः",
+          "जपः"
+        ],
+        "pa": [
+          "ਓਮ ਹਿਰਣਯਗਰਭਾਯ ਨਮਹ",
+          "ਹਿਰਣਯਗਰਭ",
+          "ਬ੍ਰਹਮਾ",
+          "ਮੰਤਰ",
+          "ਜਾਪ"
+        ],
+        "gu": [
+          "ઓમ હિરણ્યગર્ભાય નમઃ",
+          "હિરણ્યગર્ભ",
+          "બ્રહ્મા",
+          "મંત્ર",
+          "જાપ"
+        ],
+        "mr": [
+          "ॐ हिरण्यगर्भाय नमः",
+          "हिरण्यगर्भ",
+          "ब्रह्मा",
+          "मंत्र",
+          "जप"
+        ],
+        "bn": [
+          "ওঁ হিরণ্যগর্ভায় নমঃ",
+          "হিরণ্যগর্ভ",
+          "ব্রহ্মা",
+          "মন্ত্র",
+          "জপ"
+        ],
+        "as": [
+          "ওঁ হিৰণ্যগৰ্ভায নমঃ",
+          "হিৰণ্যগৰ্ভ",
+          "ব্ৰহ্মা",
+          "মন্ত্ৰ",
+          "জপ"
+        ],
+        "ta": [
+          "ஓம் ஹிரண்யகர்பாய நமஹ",
+          "ஹிரண்யகர்பன்",
+          "பிரம்மா",
+          "மந்திரம்",
+          "ஜபம்"
+        ],
+        "te": [
+          "ఓం హిరణ్యగర్భాయ నమః",
+          "హిరణ్యగర్భ",
+          "బ్రహ్మ",
+          "మంత్రం",
+          "జపం"
+        ],
+        "kn": [
+          "ಓಂ ಹಿರಣ್ಯಗರ್ಭಾಯ ನಮಃ",
+          "ಹಿರಣ್ಯಗರ್ಭ",
+          "ಬ್ರಹ್ಮ",
+          "ಮಂತ್ರ",
+          "ಜಪ"
+        ],
+        "ml": [
+          "ഓം ഹിരണ്യഗർഭായ നമഃ",
+          "ഹിരണ്യഗർഭൻ",
+          "ബ്രഹ്മാവ്",
+          "മന്ത്രം",
+          "ജപം"
+        ],
+        "or": [
+          "ଓଁ ହିରଣ୍ୟଗର୍ଭାୟ ନମଃ",
+          "ହିରଣ୍ୟଗର୍ଭ",
+          "ବ୍ରହ୍ମା",
+          "ମନ୍ତ୍ର",
+          "ଜପ"
+        ],
+        "ne": [
+          "ॐ हिरण्यगर्भाय नमः",
+          "हिरण्यगर्भ",
+          "ब्रह्मा",
+          "मन्त्र",
+          "जप"
+        ],
+        "fr": [
+          "om hiranyagarbhaya namah",
+          "hiranyagarbha",
+          "brahma",
+          "mantra",
+          "japa"
+        ],
+        "de": [
+          "om hiranyagarbhaya namah",
+          "hiranyagarbha",
+          "brahma",
+          "mantra",
+          "japa"
+        ],
+        "es": [
+          "om hiranyagarbhaya namah",
+          "hiranyagarbha",
+          "brahma",
+          "mantra",
+          "japa"
+        ],
+        "pt": [
+          "om hiranyagarbhaya namah",
+          "hiranyagarbha",
+          "brahma",
+          "mantra",
+          "japa"
+        ],
+        "id": [
+          "om hiranyagarbhaya namah",
+          "hiranyagarbha",
+          "brahma",
+          "mantra",
+          "japa"
+        ],
+        "th": [
+          "โอม หิรัณยครรภายะ นะมะห์",
+          "หิรัณยครรภ์",
+          "พระพรหม",
+          "มนตรา"
         ]
       },
       "audio": "om_hiranyagarbhaya_namah.mp3"

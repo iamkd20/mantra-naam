@@ -1,47 +1,121 @@
-﻿{
+{
   "version": 2,
   "id": "tri_sharan_mantra",
   "category": "buddha",
   "title": {
+    "en": "Tri Sharan Mantra",
     "hi": "त्रिशरण मंत्र",
-    "en": "Tri Sharan Mantra"
+    "sa": "त्रिशरणमन्त्रः",
+    "pa": "ਤ੍ਰਿਸ਼ਰਣ ਮੰਤਰ",
+    "gu": "ત્રિશરણ મંત્ર",
+    "mr": "त्रिशरण मंत्र",
+    "bn": "ত্রিশরণ মন্ত্র",
+    "as": "ত্ৰিশৰণ মন্ত্ৰ",
+    "ta": "திரிசரண மந்திரம்",
+    "te": "త్రిశరణ మంత్రం",
+    "kn": "ತ್ರಿಶರಣ ಮಂತ್ರ",
+    "ml": "ത്രിശരണ മന്ത്രം",
+    "or": "ତ୍ରିଶରଣ ମନ୍ତ୍ର",
+    "ne": "त्रिशरण मन्त्र",
+    "fr": "Mantra des Trois Refuges",
+    "de": "Tri-Sharan-Mantra",
+    "es": "Mantra de los Tres Refugios",
+    "pt": "Mantra dos Três Refúgios",
+    "id": "Mantra Tri Sarana",
+    "th": "มนตราไตรสรณคมน์"
   },
   "mantras": [
     {
       "id": "tri_sharan_mantra",
       "title": {
+        "en": "Tri Sharan Mantra",
         "hi": "त्रिशरण मंत्र",
-        "en": "Tri Sharan Mantra"
+        "sa": "त्रिशरणमन्त्रः",
+        "pa": "ਤ੍ਰਿਸ਼ਰਣ ਮੰਤਰ",
+        "gu": "ત્રિશરણ મંત્ર",
+        "mr": "त्रिशरण मंत्र",
+        "bn": "ত্রিশরণ মন্ত্র",
+        "as": "ত্ৰিশৰণ মন্ত্ৰ",
+        "ta": "திரிசரண மந்திரம்",
+        "te": "త్రిశరణ మంత్రం",
+        "kn": "ತ್ರಿಶರಣ ಮಂತ್ರ",
+        "ml": "ത്രിശരണ മന്ത്രം",
+        "or": "ତ୍ରିଶରଣ ମନ୍ତ୍ର",
+        "ne": "त्रिशरण मन्त्र",
+        "fr": "Mantra des Trois Refuges",
+        "de": "Tri-Sharan-Mantra",
+        "es": "Mantra de los Tres Refugios",
+        "pt": "Mantra dos Três Refúgios",
+        "id": "Mantra Tri Sarana",
+        "th": "มนตราไตรสรณคมน์"
       },
       "mantra": {
         "hi": "बुद्धं शरणं गच्छामि। धम्मं शरणं गच्छामि। संघं शरणं गच्छामि॥",
-        "en": "Buddham Saranam Gachchhami. Dhammam Saranam Gachchhami. Sangham Saranam Gachchhami."
+        "en": "Buddham Saranam Gachchhami. Dhammam Saranam Gachchhami. Sangham Saranam Gachchhami.",
+        "sa": "बुद्धं शरणं गच्छामि। धम्मं शरणं गच्छामि। संघं शरणं गच्छामि॥",
+        "pa": "ਬੁਦ੍ਧਂ ਸ਼ਰਣਂ ਗਚ੍ਛਾਮਿ। ਧਮ੍ਮਂ ਸ਼ਰਣਂ ਗਚ੍ਛਾਮਿ। ਸਂਘਂ ਸ਼ਰਣਂ ਗਚ੍ਛਾਮਿ॥",
+        "gu": "બુદ્ધં શરણં ગચ્છામિ। ધમ્મં શરણં ગચ્છામિ। સંઘં શરણં ગચ્છામિ॥",
+        "mr": "बुद्धं शरणं गच्छामि। धम्मं शरणं गच्छामि। संघं शरणं गच्छामि॥",
+        "bn": "বুদ্ধং শরণং গচ্ছামি। ধম্মং শরণং গচ্ছামি। সংঘং শরণং গচ্ছামি॥",
+        "as": "বুদ্ধং শৰণং গচ্ছামি। ধম্মং শৰণং গচ্ছামি। সংঘং শৰণং গচ্ছামি॥",
+        "ta": "புத்தம் ஶரணம் கச்சாமி. தம்மம் ஶரணம் கச்சாமி. ஸம்கம் ஶரணம் கச்சாமி..",
+        "te": "బుద్ధం శరణం గచ్ఛామి। ధమ్మం శరణం గచ్ఛామి। సంఘం శరణం గచ్ఛామి॥",
+        "kn": "ಬುದ್ಧಂ ಶರಣಂ ಗಚ್ಛಾಮಿ। ಧಮ್ಮಂ ಶರಣಂ ಗಚ್ಛಾಮಿ। ಸಂಘಂ ಶರಣಂ ಗಚ್ಛಾಮಿ॥",
+        "ml": "ബുദ്ധം ശരണം ഗച്ഛാമി। ധമ്മം ശരണം ഗച്ഛാമി। സംഘം ശരണം ഗച്ഛാമി॥",
+        "or": "ବୁଦ୍ଧଂ ଶରଣଂ ଗଚ୍ଛାମି। ଧମ୍ମଂ ଶରଣଂ ଗଚ୍ଛାମି। ସଂଘଂ ଶରଣଂ ଗଚ୍ଛାମି॥",
+        "ne": "बुद्धं शरणं गच्छामि। धम्मं शरणं गच्छामि। संघं शरणं गच्छामि॥",
+        "fr": "Buddham Saranam Gachchhami. Dhammam Saranam Gachchhami. Sangham Saranam Gachchhami.",
+        "de": "Buddham Saranam Gachchhami. Dhammam Saranam Gachchhami. Sangham Saranam Gachchhami.",
+        "es": "Buddham Saranam Gachchhami. Dhammam Saranam Gachchhami. Sangham Saranam Gachchhami.",
+        "pt": "Buddham Saranam Gachchhami. Dhammam Saranam Gachchhami. Sangham Saranam Gachchhami.",
+        "id": "Buddham Saranam Gachchhami. Dhammam Saranam Gachchhami. Sangham Saranam Gachchhami.",
+        "th": "Buddham Saranam Gachchhami. Dhammam Saranam Gachchhami. Sangham Saranam Gachchhami."
       },
       "description": {
+        "en": "The foundational Buddhist Three Refuges chant, expressing refuge in the Buddha, the Dhamma, and the Sangha.",
         "hi": "बौद्ध धर्म का मूल त्रिशरण मंत्र, जिसमें बुद्ध, धम्म और संघ की शरण ग्रहण की जाती है।",
-        "en": "The foundational Buddhist Three Refuges chant, expressing refuge in the Buddha, the Dhamma, and the Sangha."
+        "sa": "बौद्धधर्मस्य मूलत्रिशरणमन्त्रः, यस्मिन् बुद्धस्य धम्मस्य संघस्य च शरणं गृह्यते।",
+        "pa": "ਬੁੱਧ ਧਰਮ ਦਾ ਮੂਲ ਤ੍ਰਿਸ਼ਰਣ ਮੰਤਰ, ਜਿਸ ਵਿੱਚ ਬੁੱਧ, ਧੰਮ ਅਤੇ ਸੰਘ ਦੀ ਸ਼ਰਣ ਲਈ ਜਾਂਦੀ ਹੈ।",
+        "gu": "બૌદ્ધ ધર્મનો મૂળ ત્રિશરણ મંત્ર, જેમાં બુદ્ધ, ધમ્મ અને સંઘનું શરણ ગ્રહણ કરવામાં આવે છે.",
+        "mr": "बौद्ध धर्माचा मूळ त्रिशरण मंत्र, ज्यामध्ये बुद्ध, धम्म आणि संघाचा शरण स्वीकारला जातो.",
+        "bn": "বৌদ্ধ ধর্মের মূল ত্রিশরণ মন্ত্র, যেখানে বুদ্ধ, ধম্ম ও সংঘের শরণ গ্রহণ করা হয়।",
+        "as": "বৌদ্ধ ধৰ্মৰ মূল ত্ৰিশৰণ মন্ত্ৰ, য’ত বুদ্ধ, ধম্ম আৰু সংঘৰ শৰণ লোৱা হয়।",
+        "ta": "பௌத்த சமயத்தின் அடிப்படை மும்மணி சரணாகதி மந்திரம்; இதில் புத்தர், தம்மம் மற்றும் சங்கத்திடம் சரணடையப்படுகிறது.",
+        "te": "బౌద్ధ మతానికి మూలమైన త్రిశరణ మంత్రం; ఇందులో బుద్ధుడు, ధమ్మం మరియు సంఘాన్ని శరణు వేడతారు.",
+        "kn": "ಬೌದ್ಧ ಧರ್ಮದ ಮೂಲ ತ್ರಿಶರಣ ಮಂತ್ರ; ಇದರಲ್ಲಿ ಬುದ್ಧ, ಧಮ್ಮ ಮತ್ತು ಸಂಘದ ಶರಣು ಪಡೆಯಲಾಗುತ್ತದೆ.",
+        "ml": "ബുദ്ധമതത്തിന്റെ അടിസ്ഥാന ത്രിശരണ മന്ത്രം; ഇതിൽ ബുദ്ധൻ, ധമ്മം, സംഘം എന്നിവയിൽ ശരണം പ്രാപിക്കുന്നു.",
+        "or": "ବୌଦ୍ଧ ଧର୍ମର ମୂଳ ତ୍ରିଶରଣ ମନ୍ତ୍ର, ଯେଉଁଥିରେ ବୁଦ୍ଧ, ଧମ୍ମ ଏବଂ ସଂଘର ଶରଣ ଗ୍ରହଣ କରାଯାଏ।",
+        "ne": "बौद्ध धर्मको मूल त्रिशरण मन्त्र, जसमा बुद्ध, धम्म र संघको शरण ग्रहण गरिन्छ।",
+        "fr": "Le chant fondamental bouddhiste des Trois Refuges, exprimant le refuge dans le Bouddha, le Dhamma et le Sangha.",
+        "de": "Der grundlegende buddhistische Gesang der Drei Zufluchten, der die Zuflucht zu Buddha, Dhamma und Sangha ausdrückt.",
+        "es": "El canto fundamental budista de los Tres Refugios, que expresa el refugio en el Buda, el Dhamma y la Sangha.",
+        "pt": "O cântico budista fundamental dos Três Refúgios, expressando o refúgio no Buda, no Dhamma e na Sangha.",
+        "id": "Nyanyian dasar Tiga Perlindungan Buddhis, yang mengungkapkan perlindungan kepada Buddha, Dhamma, dan Sangha.",
+        "th": "บทสวดไตรสรณคมน์อันเป็นรากฐานแห่งพระพุทธศาสนา เพื่อน้อมถึงพระพุทธ พระธรรม และพระสงฆ์เป็นที่พึ่ง"
       },
       "meaning": {
+        "en": "I take refuge in the Buddha. I take refuge in the Dhamma. I take refuge in the Sangha.",
         "hi": "मैं बुद्ध की शरण में जाता हूँ। मैं धम्म की शरण में जाता हूँ। मैं संघ की शरण में जाता हूँ।",
-        "en": "I take refuge in the Buddha. I take refuge in the Dhamma. I take refuge in the Sangha."
+        "sa": "अहं बुद्धस्य शरणं गच्छामि। अहं धम्मस्य शरणं गच्छामि। अहं संघस्य शरणं गच्छामि।",
+        "pa": "ਮੈਂ ਬੁੱਧ ਦੀ ਸ਼ਰਣ ਵਿੱਚ ਜਾਂਦਾ ਹਾਂ। ਮੈਂ ਧੰਮ ਦੀ ਸ਼ਰਣ ਵਿੱਚ ਜਾਂਦਾ ਹਾਂ। ਮੈਂ ਸੰਘ ਦੀ ਸ਼ਰਣ ਵਿੱਚ ਜਾਂਦਾ ਹਾਂ।",
+        "gu": "હું બુદ્ધના શરણમાં જાઉં છું. હું ધમ્મના શરણમાં જાઉં છું. હું સંઘના શરણમાં જાઉં છું.",
+        "mr": "मी बुद्धाच्या शरण जातो. मी धम्माच्या शरण जातो. मी संघाच्या शरण जातो.",
+        "bn": "আমি বুদ্ধের শরণ গ্রহণ করি। আমি ধম্মের শরণ গ্রহণ করি। আমি সংঘের শরণ গ্রহণ করি।",
+        "as": "মই বুদ্ধৰ শৰণ লওঁ। মই ধম্মৰ শৰণ লওঁ। মই সংঘৰ শৰণ লওঁ।",
+        "ta": "நான் புத்தரைச் சரணடைகிறேன். நான் தம்மத்தைச் சரணடைகிறேன். நான் சங்கத்தைச் சரணடைகிறேன்.",
+        "te": "నేను బుద్ధుని శరణు వేడుతున్నాను. నేను ధమ్మాన్ని శరణు వేడుతున్నాను. నేను సంఘాన్ని శరణు వేడుతున్నాను.",
+        "kn": "ನಾನು ಬುದ್ಧನ ಶರಣು ಹೋಗುತ್ತೇನೆ. ನಾನು ಧಮ್ಮದ ಶರಣು ಹೋಗುತ್ತೇನೆ. ನಾನು ಸಂಘದ ಶರಣು ಹೋಗುತ್ತೇನೆ.",
+        "ml": "ഞാൻ ബുദ്ധനെ ശരണം പ്രാപിക്കുന്നു. ഞാൻ ധമ്മത്തെ ശരണം പ്രാപിക്കുന്നു. ഞാൻ സംഘത്തെ ശരണം പ്രാപിക്കുന്നു.",
+        "or": "ମୁଁ ବୁଦ୍ଧଙ୍କ ଶରଣରେ ଯାଉଛି। ମୁଁ ଧମ୍ମର ଶରଣରେ ଯାଉଛି। ମୁଁ ସଂଘର ଶରଣରେ ଯାଉଛି।",
+        "ne": "म बुद्धको शरणमा जान्छु। म धम्मको शरणमा जान्छु। म संघको शरणमा जान्छु।",
+        "fr": "Je prends refuge dans le Bouddha. Je prends refuge dans le Dhamma. Je prends refuge dans le Sangha.",
+        "de": "Ich nehme Zuflucht zum Buddha. Ich nehme Zuflucht zum Dhamma. Ich nehme Zuflucht zur Sangha.",
+        "es": "Tomo refugio en el Buda. Tomo refugio en el Dhamma. Tomo refugio en la Sangha.",
+        "pt": "Eu busco refúgio no Buda. Eu busco refúgio no Dhamma. Eu busco refúgio na Sangha.",
+        "id": "Aku berlindung kepada Buddha. Aku berlindung kepada Dhamma. Aku berlindung kepada Sangha.",
+        "th": "ข้าพเจ้าขอถึงซึ่งพระพุทธเจ้าเป็นที่พึ่ง ข้าพเจ้าขอถึงซึ่งพระธรรมเป็นที่พึ่ง ข้าพเจ้าขอถึงซึ่งพระสงฆ์เป็นที่พึ่ง"
       },
       "keywords": {
-        "hi": [
-          "त्रिशरण मंत्र",
-          "बुद्धं शरणं गच्छामि",
-          "धम्मं शरणं गच्छामि",
-          "संघं शरणं गच्छामि",
-          "बुद्ध",
-          "धम्म",
-          "संघ",
-          "तीन शरण",
-          "त्रिरत्न",
-          "बौद्ध मंत्र",
-          "बौद्ध प्रार्थना",
-          "गौतम बुद्ध",
-          "बुद्ध मंत्र",
-          "बौद्ध धर्म"
-        ],
         "en": [
           "tri sharan mantra",
           "three refuges",
@@ -58,6 +132,166 @@
           "gautama buddha",
           "buddha mantra",
           "buddhism"
+        ],
+        "hi": [
+          "त्रिशरण मंत्र",
+          "बुद्धं शरणं गच्छामि",
+          "धम्मं शरणं गच्छामि",
+          "संघं शरणं गच्छामि",
+          "बुद्ध",
+          "धम्म",
+          "संघ",
+          "तीन शरण",
+          "त्रिरत्न",
+          "बौद्ध मंत्र",
+          "बौद्ध प्रार्थना",
+          "गौतम बुद्ध",
+          "बुद्ध मंत्र",
+          "बौद्ध धर्म"
+        ],
+        "sa": [
+          "त्रिशरणमन्त्रः",
+          "बुद्धं शरणं गच्छामि",
+          "धम्मं शरणं गच्छामि",
+          "संघं शरणं गच्छामि",
+          "त्रिरत्नम्",
+          "बौद्धमन्त्रः"
+        ],
+        "pa": [
+          "ਤ੍ਰਿਸ਼ਰਣ ਮੰਤਰ",
+          "ਬੁੱਧੰ ਸ਼ਰਣੰ ਗੱਛਾਮਿ",
+          "ਧੰਮੰ ਸ਼ਰਣੰ ਗੱਛਾਮਿ",
+          "ਸੰਘੰ ਸ਼ਰਣੰ ਗੱਛਾਮਿ",
+          "ਤ੍ਰਿਰਤਨ",
+          "ਬੁੱਧ ਧਰਮ"
+        ],
+        "gu": [
+          "ત્રિશરણ મંત્ર",
+          "બુદ્ધં શરણં ગચ્છામિ",
+          "ધમ્મં શરણં ગચ્છામિ",
+          "સંઘં શરણં ગચ્છામિ",
+          "ત્રિરત્ન",
+          "બૌદ્ધ ધર્મ"
+        ],
+        "mr": [
+          "त्रिशरण मंत्र",
+          "बुद्धं शरणं गच्छामि",
+          "धम्मं शरणं गच्छामि",
+          "संघं शरणं गच्छामि",
+          "त्रिरत्न",
+          "बौद्ध धर्म"
+        ],
+        "bn": [
+          "ত্রিশরণ মন্ত্র",
+          "বুদ্ধং শরণং গচ্ছামি",
+          "ধম্মং শরণং গচ্ছামি",
+          "সংঘং শরণং গচ্ছামি",
+          "ত্রিরত্ন",
+          "বৌদ্ধ ধর্ম"
+        ],
+        "as": [
+          "ত্ৰিশৰণ মন্ত্ৰ",
+          "বুদ্ধং শৰণং গচ্ছামি",
+          "ধম্মং শৰণং গচ্ছামি",
+          "সংঘং শৰণং গচ্ছামি",
+          "ত্ৰিৰত্ন",
+          "বৌদ্ধ ধৰ্ম"
+        ],
+        "ta": [
+          "திரிசரண மந்திரம்",
+          "புத்தம் சரணம் கச்சாமி",
+          "தம்மம் சரணம் கச்சாமி",
+          "சங்கம் சரணம் கச்சாமி",
+          "மும்மணிகள்",
+          "பௌத்தம்"
+        ],
+        "te": [
+          "త్రిశరణ మంత్రం",
+          "బుద్ధం శరణం గచ్ఛామి",
+          "ధమ్మం శరణం గచ్ఛామి",
+          "సంఘం శరణం గచ్ఛామి",
+          "త్రిరత్నాలు",
+          "బౌద్ధ మతం"
+        ],
+        "kn": [
+          "ತ್ರಿಶರಣ ಮಂತ್ರ",
+          "ಬುದ್ಧಂ ಶರಣಂ ಗಚ್ಛಾಮಿ",
+          "ಧಮ್ಮಂ ಶರಣಂ ಗಚ್ಛಾಮಿ",
+          "ಸಂಘಂ ಶರಣಂ ಗಚ್ಛಾಮಿ",
+          "ತ್ರಿರತ್ನ",
+          "ಬೌದ್ಧ ಧರ್ಮ"
+        ],
+        "ml": [
+          "ത്രിശരണ മന്ത്രം",
+          "ബുദ്ധം ശരണം ഗച്ഛാമി",
+          "ധമ്മം ശരണം ഗച്ഛാമി",
+          "സംഘം ശരണം ഗച്ഛാമി",
+          "ത്രിരത്നം",
+          "ബുദ്ധമതം"
+        ],
+        "or": [
+          "ତ୍ରିଶରଣ ମନ୍ତ୍ର",
+          "ବୁଦ୍ଧଂ ଶରଣଂ ଗଚ୍ଛାମି",
+          "ଧମ୍ମଂ ଶରଣଂ ଗଚ୍ଛାମି",
+          "ସଂଘଂ ଶରଣଂ ଗଚ୍ଛାମି",
+          "ତ୍ରିରତ୍ନ",
+          "ବୌଦ୍ଧ ଧର୍ମ"
+        ],
+        "ne": [
+          "त्रिशरण मन्त्र",
+          "बुद्धं शरणं गच्छामि",
+          "धम्मं शरणं गच्छामि",
+          "संघं शरणं गच्छामि",
+          "त्रिरत्न",
+          "बौद्ध धर्म"
+        ],
+        "fr": [
+          "mantra trois refuges",
+          "buddham saranam gachchhami",
+          "dhammam saranam gachchhami",
+          "sangham saranam gachchhami",
+          "triratna",
+          "bouddhisme"
+        ],
+        "de": [
+          "tri sharan mantra",
+          "drei zufluchten",
+          "buddham saranam gachchhami",
+          "dhammam saranam gachchhami",
+          "sangham saranam gachchhami",
+          "buddhismus"
+        ],
+        "es": [
+          "mantra tres refugios",
+          "buddham saranam gachchhami",
+          "dhammam saranam gachchhami",
+          "sangham saranam gachchhami",
+          "triratna",
+          "budismo"
+        ],
+        "pt": [
+          "mantra três refúgios",
+          "buddham saranam gachchhami",
+          "dhammam saranam gachchhami",
+          "sangham saranam gachchhami",
+          "triratna",
+          "budismo"
+        ],
+        "id": [
+          "mantra tri sarana",
+          "buddham saranam gachchhami",
+          "dhammam saranam gachchhami",
+          "sangham saranam gachchhami",
+          "triratna",
+          "buddhisme"
+        ],
+        "th": [
+          "ไตรสรณคมน์",
+          "พุทธัง สะระณัง คัจฉามิ",
+          "ธัมมัง สะระณัง คัจฉามิ",
+          "สังฆัง สะระณัง คัจฉามิ",
+          "พระรัตนตรัย",
+          "พระพุทธศาสนา"
         ]
       },
       "audio": ""

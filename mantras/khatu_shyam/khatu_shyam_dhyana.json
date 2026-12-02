@@ -4,26 +4,116 @@
   "category": "khatu_shyam",
   "title": {
     "hi": "खाटू श्याम ध्यान",
-    "en": "Khatu Shyam Dhyana"
+    "en": "Khatu Shyam Dhyana",
+    "sa": "खाटूश्यामध्यानम्",
+    "pa": "ਖਾਟੂ ਸ਼ਿਆਮ ਧਿਆਨ",
+    "gu": "ખાટુ શ્યામ ધ્યાન",
+    "mr": "खाटू श्याम ध्यान",
+    "bn": "খাটু শ্যাম ধ্যান",
+    "as": "খাটু শ্যাম ধ্যান",
+    "ta": "காட்டு ஷ்யாம் தியானம்",
+    "te": "ఖాటూ శ్యామ్ ధ్యానం",
+    "kn": "ಖಾಟು ಶ್ಯಾಮ್ ಧ್ಯಾನ",
+    "ml": "ഖാട്ടു ശ്യാം ധ്യാനം",
+    "or": "ଖାଟୁ ଶ୍ୟାମ ଧ୍ୟାନ",
+    "ne": "खाटू श्याम ध्यान",
+    "fr": "Méditation de Khatu Shyam",
+    "de": "Khatu-Shyam-Meditation",
+    "es": "Meditación de Khatu Shyam",
+    "pt": "Meditação de Khatu Shyam",
+    "id": "Meditasi Khatu Shyam",
+    "th": "บทสมาธิพระขาฏุศยาม"
   },
   "mantras": [
     {
       "id": "khatu_shyam_dhyana",
       "title": {
         "hi": "खाटू श्याम ध्यान",
-        "en": "Khatu Shyam Dhyana"
+        "en": "Khatu Shyam Dhyana",
+        "sa": "खाटूश्यामध्यानम्",
+        "pa": "ਖਾਟੂ ਸ਼ਿਆਮ ਧਿਆਨ",
+        "gu": "ખાટુ શ્યામ ધ્યાન",
+        "mr": "खाटू श्याम ध्यान",
+        "bn": "খাটু শ্যাম ধ্যান",
+        "as": "খাটু শ্যাম ধ্যান",
+        "ta": "காட்டு ஷ்யாம் தியானம்",
+        "te": "ఖాటూ శ్యామ్ ధ్యానం",
+        "kn": "ಖಾಟು ಶ್ಯಾಮ್ ಧ್ಯಾನ",
+        "ml": "ഖാട്ടു ശ്യാം ധ്യാനം",
+        "or": "ଖାଟୁ ଶ୍ୟାମ ଧ୍ୟାନ",
+        "ne": "खाटू श्याम ध्यान",
+        "fr": "Méditation de Khatu Shyam",
+        "de": "Khatu-Shyam-Meditation",
+        "es": "Meditación de Khatu Shyam",
+        "pt": "Meditação de Khatu Shyam",
+        "id": "Meditasi Khatu Shyam",
+        "th": "บทสมาธิพระขาฏุศยาม"
       },
       "mantra": {
         "hi": "ध्यायेच्छ्यामं कमलनेत्रं पीताम्बरधरं विभुम्। भक्ताभीष्टप्रदातारं सर्वमङ्गलकारकम्॥",
-        "en": "Dhyāyec Chyāmaṁ Kamalanetraṁ Pītāmbaradharaṁ Vibhum Bhaktābhīṣṭapradātāraṁ Sarvamaṅgalakārakam"
+        "en": "Dhyāyec Chyāmaṁ Kamalanetraṁ Pītāmbaradharaṁ Vibhum Bhaktābhīṣṭapradātāraṁ Sarvamaṅgalakārakam",
+        "sa": "ध्यायेच्छ्यामं कमलनेत्रं पीताम्बरधरं विभुम्। भक्ताभीष्टप्रदातारं सर्वमङ्गलकारकम्॥",
+        "pa": "ਧ੍ਯਾਯੇਚ੍ਛ੍ਯਾਮਂ ਕਮਲਨੇਤ੍ਰਂ ਪੀਤਾਮ੍ਬਰਧਰਂ ਵਿਭੁਮ੍। ਭਕ੍ਤਾਭੀਸ਼੍ਟਪ੍ਰਦਾਤਾਰਂ ਸਰ੍ਵਮਙ੍ਗਲਕਾਰਕਮ੍॥",
+        "gu": "ધ્યાયેચ્છ્યામં કમલનેત્રં પીતામ્બરધરં વિભુમ્। ભક્તાભીષ્ટપ્રદાતારં સર્વમઙ્ગલકારકમ્॥",
+        "mr": "ध्यायेच्छ्यामं कमलनेत्रं पीताम्बरधरं विभुम्। भक्ताभीष्टप्रदातारं सर्वमङ्गलकारकम्॥",
+        "bn": "ধ্যাযেচ্ছ্যামং কমলনেত্রং পীতাম্বরধরং বিভুম্। ভক্তাভীষ্টপ্রদাতারং সর্বমঙ্গলকারকম্॥",
+        "as": "ধ্যাযেচ্ছ্যামং কমলনেত্ৰং পীতাম্বৰধৰং ৱিভুম্। ভক্তাভীষ্টপ্ৰদাতাৰং সৰ্ৱমঙ্গলকাৰকম্॥",
+        "ta": "த்யாயேச்ச்யாமம் கமலநேத்ரம் பீதாம்பரதரம் விபும். பக்தாபீஷ்டப்ரதாதாரம் ஸர்வமங்கலகாரகம்..",
+        "te": "ధ్యాయేచ్ఛ్యామం కమలనేత్రం పీతామ్బరధరం విభుమ్। భక్తాభీష్టప్రదాతారం సర్వమఙ్గలకారకమ్॥",
+        "kn": "ಧ್ಯಾಯೇಚ್ಛ್ಯಾಮಂ ಕಮಲನೇತ್ರಂ ಪೀತಾಮ್ಬರಧರಂ ವಿಭುಮ್। ಭಕ್ತಾಭೀಷ್ಟಪ್ರದಾತಾರಂ ಸರ್ವಮಙ್ಗಲಕಾರಕಮ್॥",
+        "ml": "ധ്യായേച്ഛ്യാമം കമലനേത്രം പീതാമ്ബരധരം വിഭുമ്। ഭക്താഭീഷ്ടപ്രദാതാരം സര്വമങ്ഗലകാരകമ്॥",
+        "or": "ଧ୍ଯାଯେଚ୍ଛ୍ଯାମଂ କମଲନେତ୍ରଂ ପୀତାମ୍ବରଧରଂ ବିଭୁମ୍। ଭକ୍ତାଭୀଷ୍ଟପ୍ରଦାତାରଂ ସର୍ବମଙ୍ଗଲକାରକମ୍॥",
+        "ne": "ध्यायेच्छ्यामं कमलनेत्रं पीताम्बरधरं विभुम्। भक्ताभीष्टप्रदातारं सर्वमङ्गलकारकम्॥",
+        "fr": "Dhyāyec Chyāmaṁ Kamalanetraṁ Pītāmbaradharaṁ Vibhum Bhaktābhīṣṭapradātāraṁ Sarvamaṅgalakārakam",
+        "de": "Dhyāyec Chyāmaṁ Kamalanetraṁ Pītāmbaradharaṁ Vibhum Bhaktābhīṣṭapradātāraṁ Sarvamaṅgalakārakam",
+        "es": "Dhyāyec Chyāmaṁ Kamalanetraṁ Pītāmbaradharaṁ Vibhum Bhaktābhīṣṭapradātāraṁ Sarvamaṅgalakārakam",
+        "pt": "Dhyāyec Chyāmaṁ Kamalanetraṁ Pītāmbaradharaṁ Vibhum Bhaktābhīṣṭapradātāraṁ Sarvamaṅgalakārakam",
+        "id": "Dhyāyec Chyāmaṁ Kamalanetraṁ Pītāmbaradharaṁ Vibhum Bhaktābhīṣṭapradātāraṁ Sarvamaṅgalakārakam",
+        "th": "Dhyāyec Chyāmaṁ Kamalanetraṁ Pītāmbaradharaṁ Vibhum Bhaktābhīṣṭapradātāraṁ Sarvamaṅgalakārakam"
       },
       "description": {
         "hi": "श्री खाटूश्याम बाबा के दिव्य स्वरूप का ध्यान श्लोक।",
-        "en": "A meditation verse describing the divine form of Khatu Shyam Ji."
+        "en": "A meditation verse describing the divine form of Khatu Shyam Ji.",
+        "sa": "श्रीखाटूश्यामबाबायाः दिव्यस्वरूपस्य ध्यानश्लोकः।",
+        "pa": "ਸ੍ਰੀ ਖਾਟੂ ਸ਼ਿਆਮ ਬਾਬਾ ਦੇ ਦਿੱਵਿਆ ਸਰੂਪ ਦਾ ਧਿਆਨ ਸ਼ਲੋਕ।",
+        "gu": "શ્રી ખાટુશ્યામ બાબાના દિવ્ય સ્વરૂપનો ધ્યાન શ્લોક.",
+        "mr": "श्री खाटूश्याम बाबांच्या दिव्य स्वरूपाचा ध्यान श्लोक.",
+        "bn": "শ্রী খাটুশ্যাম বাবার দিব্য স্বরূপের ধ্যান শ্লোক।",
+        "as": "শ্ৰী খাটুশ্যাম বাবাৰ দিব্য স্বৰূপৰ ধ্যান শ্লোক।",
+        "ta": "ஸ்ரீ காட்டு ஷ்யாம் பாபாவின் தெய்வீக வடிவத்தைத் தியானிக்கும் ஸ்லோகம்.",
+        "te": "శ్రీ ఖాటూ శ్యామ్ బాబా దివ్య స్వరూపాన్ని వర్ణించే ధ్యాన శ్లోకం.",
+        "kn": "ಶ್ರೀ ಖಾಟು ಶ್ಯಾಮ್ ಬಾಬಾರ ದಿವ್ಯ ಸ್ವರೂಪವನ್ನು ವರ್ಣಿಸುವ ಧ್ಯಾನ ಶ್ಲೋಕ.",
+        "ml": "ശ്രീ ഖാട്ടു ശ്യാം ബാബയുടെ ദിവ്യരൂപത്തെ ധ്യാനിക്കുന്ന ശ്ലോകം.",
+        "or": "ଶ୍ରୀ ଖାଟୁଶ୍ୟାମ ବାବାଙ୍କ ଦିବ୍ୟ ସ୍ୱରୂପର ଧ୍ୟାନ ଶ୍ଳୋକ।",
+        "ne": "श्री खाटूश्याम बाबाको दिव्य स्वरूपको ध्यान श्लोक।",
+        "fr": "Un verset de méditation décrivant la forme divine de Khatu Shyam Ji.",
+        "de": "Ein Meditationsvers, der die göttliche Gestalt von Khatu Shyam Ji beschreibt.",
+        "es": "Un verso de meditación que describe la forma divina de Khatu Shyam Ji.",
+        "pt": "Um verso de meditação que descreve a forma divina de Khatu Shyam Ji.",
+        "id": "Bait meditasi yang menggambarkan wujud ilahi Khatu Shyam Ji.",
+        "th": "โศลกภาวนาที่พรรณนาถึงพระรูปอันศักดิ์สิทธิ์ของพระขาฏุศยามจี"
       },
       "meaning": {
         "hi": "हम कमलनयन, पीताम्बरधारी एवं भक्तों की मनोकामना पूर्ण करने वाले श्याम बाबा का ध्यान करते हैं।",
-        "en": "We meditate upon Khatu Shyam Ji, the compassionate fulfiller of devotees' wishes."
+        "en": "We meditate upon Khatu Shyam Ji, the compassionate fulfiller of devotees' wishes.",
+        "sa": "कमलनयनं पीताम्बरधारिणं भक्तानां मनोकामनापूरकं श्यामबाबाणं वयं ध्यामः।",
+        "pa": "ਅਸੀਂ ਕਮਲਨੈਣ, ਪੀਤਾਂਬਰਧਾਰੀ ਅਤੇ ਭਗਤਾਂ ਦੀਆਂ ਮਨੋਕਾਮਨਾਵਾਂ ਪੂਰੀਆਂ ਕਰਨ ਵਾਲੇ ਸ਼ਿਆਮ ਬਾਬਾ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ।",
+        "gu": "અમે કમળનયન, પીતાંબરધારી અને ભક્તોની મનોકામના પૂર્ણ કરનાર શ્યામ બાબાનું ધ્યાન કરીએ છીએ.",
+        "mr": "आम्ही कमलनयन, पीतांबरधारी आणि भक्तांच्या मनोकामना पूर्ण करणाऱ्या श्याम बाबांचे ध्यान करतो.",
+        "bn": "আমরা কমলনয়ন, পীতাম্বরধারী এবং ভক্তদের মনোবাসনা পূর্ণকারী শ্যাম বাবার ধ্যান করি।",
+        "as": "আমি কমলনয়ন, পীতাম্বৰধাৰী আৰু ভক্তসকলৰ মনোবাঞ্ছা পূৰণকাৰী শ্যাম বাবাৰ ধ্যান কৰোঁ।",
+        "ta": "பக்தர்களின் விருப்பங்களை நிறைவேற்றும் கருணைமிகு காட்டு ஷ்யாம் ஜியை நாம் தியானிக்கிறோம்.",
+        "te": "భక్తుల కోరికలను నెరవేర్చే కరుణామయుడైన ఖాటూ శ్యామ్ జీని మేము ధ్యానిస్తున్నాము.",
+        "kn": "ಭಕ್ತರ ಇಷ್ಟಾರ್ಥಗಳನ್ನು ಪೂರೈಸುವ ಕರುಣಾಮಯಿ ಖಾಟು ಶ್ಯಾಮ್ ಜಿಯನ್ನು ನಾವು ಧ್ಯಾನಿಸುತ್ತೇವೆ.",
+        "ml": "ഭക്തരുടെ ആഗ്രഹങ്ങൾ സഫലമാക്കുന്ന കരുണാമയനായ ഖാട്ടു ശ്യാം ജിയെ നാം ധ്യാനിക്കുന്നു.",
+        "or": "ଆମେ କମଳନୟନ, ପୀତାମ୍ବରଧାରୀ ଏବଂ ଭକ୍ତଙ୍କ ମନୋସ୍କାମନା ପୂର୍ଣ୍ଣକାରୀ ଶ୍ୟାମ ବାବାଙ୍କୁ ଧ୍ଯାନ କରୁଛୁ।",
+        "ne": "हामी कमलनयन, पीताम्बरधारी र भक्तहरूको मनोकामना पूर्ण गर्ने श्याम बाबाको ध्यान गर्दछौँ।",
+        "fr": "Nous méditons sur Khatu Shyam Ji, le bienveillant qui exauce les vœux de ses fidèles.",
+        "de": "Wir meditieren über Khatu Shyam Ji, den mitfühlenden Erfüller der Wünsche der Gläubigen.",
+        "es": "Meditamos en Khatu Shyam Ji, el compasivo cumplidor de los deseos de los devotos.",
+        "pt": "Meditamos em Khatu Shyam Ji, o compassivo realizador dos desejos dos devotos.",
+        "id": "Kami bermeditasi kepada Khatu Shyam Ji, sang pengasih yang mengabulkan harapan para pemuja-Nya.",
+        "th": "เราทั้งหลายต่างทำสมาธิรำลึกถึงพระขาฏุศยามจี ผู้เปี่ยมด้วยความเมตตาและประทานพรตามปรารถนาแก่ผู้ศรัทธา"
       },
       "keywords": {
         "hi": [
@@ -41,6 +131,101 @@
           "khatushyam",
           "haare ka sahara",
           "syam"
+        ],
+        "sa": [
+          "खाटूश्यामध्यानम्",
+          "श्यामबाबा",
+          "खाटूश्यामः"
+        ],
+        "pa": [
+          "ਖਾਟੂ ਸ਼ਿਆਮ ਧਿਆਨ",
+          "ਸ਼ਿਆਮ ਬਾਬਾ",
+          "ਖਾਟੂ ਸ਼ਿਆਮ"
+        ],
+        "gu": [
+          "ખાટુ શ્યામ ધ્યાન",
+          "શ્યામ બાબા",
+          "ખાટુશ્યામ"
+        ],
+        "mr": [
+          "खाटू श्याम ध्यान",
+          "श्याम बाबा",
+          "खाटूश्याम"
+        ],
+        "bn": [
+          "খাটু শ্যাম ধ্যান",
+          "শ্যাম বাবা",
+          "খাটুশ্যাম"
+        ],
+        "as": [
+          "খাটু শ্যাম ধ্যান",
+          "শ্যাম বাবা",
+          "খাটুশ্যাম"
+        ],
+        "ta": [
+          "காட்டு ஷ்யாம் தியானம்",
+          "ஷ்யாம் பாபா",
+          "காட்டு ஷ்யாம்"
+        ],
+        "te": [
+          "ఖాటూ శ్యామ్ ధ్యానం",
+          "శ్యామ్ బాబా",
+          "ఖాటూ శ్యామ్"
+        ],
+        "kn": [
+          "ಖಾಟು ಶ್ಯಾಮ್ ಧ್ಯಾನ",
+          "ಶ್ಯಾಮ್ ಬಾಬಾ",
+          "ಖಾಟು ಶ್ಯಾಮ್"
+        ],
+        "ml": [
+          "ഖാട്ടു ശ്യാം ധ്യാനം",
+          "ശ്യാം ബാബ",
+          "ഖാട്ടു ശ്യാം"
+        ],
+        "or": [
+          "ଖାଟୁ ଶ୍ୟାମ ଧ୍ୟାନ",
+          "ଶ୍ୟାମ ବାବା",
+          "ଖାଟୁଶ୍ୟାମ"
+        ],
+        "ne": [
+          "खाटू श्याम ध्यान",
+          "श्याम बाबा",
+          "खाटूश्याम"
+        ],
+        "fr": [
+          "khatu shyam dhyana",
+          "shyam baba",
+          "khatushyam",
+          "méditation"
+        ],
+        "de": [
+          "khatu shyam dhyana",
+          "shyam baba",
+          "khatushyam",
+          "meditation"
+        ],
+        "es": [
+          "khatu shyam dhyana",
+          "shyam baba",
+          "khatushyam",
+          "meditación"
+        ],
+        "pt": [
+          "khatu shyam dhyana",
+          "shyam baba",
+          "khatushyam",
+          "meditação"
+        ],
+        "id": [
+          "khatu shyam dhyana",
+          "shyam baba",
+          "khatushyam",
+          "meditasi"
+        ],
+        "th": [
+          "สมาธิขาฏุศยาม",
+          "ศยาม บาบา",
+          "ขาฏุศยาม"
         ]
       },
       "audio": ""

@@ -3,29 +3,125 @@
   "id": "om_mahashastre_namah",
   "category": "ayyappa",
   "title": {
+    "en": "Om Mahashastre Namah",
     "hi": "ॐ महाशास्त्रे नमः",
-    "en": "Om Mahashastre Namah"
+    "sa": "ॐ महाशास्त्रे नमः",
+    "pa": "ਓਮ ਮਹਾਸ਼ਾਸਤ੍ਰੇ ਨਮਹ",
+    "gu": "ઓમ મહાશાસ્ત્રે નમઃ",
+    "mr": "ॐ महाशास्त्रे नमः",
+    "bn": "ওঁ মহাশাস্ত্রে নমঃ",
+    "as": "ওঁ মহাশাস্ত্ৰে নমঃ",
+    "ta": "ஓம் மஹாசாஸ்த்ரே நமஹ",
+    "te": "ఓం మహాశాస్త్రే నమః",
+    "kn": "ಓಂ ಮಹಾಶಾಸ್ತ್ರೇ ನಮಃ",
+    "ml": "ഓം മഹാശാസ്ത്രേ നമഃ",
+    "or": "ଓଁ ମହାଶାସ୍ତ୍ରେ ନମଃ",
+    "ne": "ॐ महाशास्त्रे नमः",
+    "fr": "Om Mahashastre Namah",
+    "de": "Om Mahashastre Namah",
+    "es": "Om Mahashastre Namah",
+    "pt": "Om Mahashastre Namah",
+    "id": "Om Mahashastre Namah",
+    "th": "โอม มหาศาสเตร นะมะห์"
   },
   "mantras": [
     {
       "id": "om_mahashastre_namah",
       "title": {
+        "en": "Om Mahashastre Namah",
         "hi": "ॐ महाशास्त्रे नमः",
-        "en": "Om Mahashastre Namah"
+        "sa": "ॐ महाशास्त्रे नमः",
+        "pa": "ਓਮ ਮਹਾਸ਼ਾਸਤ੍ਰੇ ਨਮਹ",
+        "gu": "ઓમ મહાશાસ્ત્રે નમઃ",
+        "mr": "ॐ महाशास्त्रे नमः",
+        "bn": "ওঁ মহাশাস্ত্রে নমঃ",
+        "as": "ওঁ মহাশাস্ত্ৰে নমঃ",
+        "ta": "ஓம் மஹாசாஸ்த்ரே நமஹ",
+        "te": "ఓం మహాశాస్త్రే నమః",
+        "kn": "ಓಂ ಮಹಾಶಾಸ್ತ್ರೇ ನಮಃ",
+        "ml": "ഓം മഹാശാസ്ത്രേ നമഃ",
+        "or": "ଓଁ ମହାଶାସ୍ତ୍ରେ ନମଃ",
+        "ne": "ॐ महाशास्त्रे नमः",
+        "fr": "Om Mahashastre Namah",
+        "de": "Om Mahashastre Namah",
+        "es": "Om Mahashastre Namah",
+        "pt": "Om Mahashastre Namah",
+        "id": "Om Mahashastre Namah",
+        "th": "โอม มหาศาสเตร นะมะห์"
       },
       "mantra": {
         "hi": "ॐ महाशास्त्रे नमः ॥",
-        "en": "Om Mahashastre Namah."
+        "en": "Om Mahashastre Namah.",
+        "sa": "ॐ महाशास्त्रे नमः ॥",
+        "pa": "ॐ ਮਹਾਸ਼ਾਸ੍ਤ੍ਰੇ ਨਮਹ ॥",
+        "gu": "ૐ મહાશાસ્ત્રે નમઃ ॥",
+        "mr": "ॐ महाशास्त्रे नमः ॥",
+        "bn": "ॐ মহাশাস্ত্রে নমঃ ॥",
+        "as": "ॐ মহাশাস্ত্ৰে নমঃ ॥",
+        "ta": "ஓம் மஹாஶாஸ்த்ரே நமஃ ..",
+        "te": "ఓం మహాశాస్త్రే నమః ॥",
+        "kn": "ಓಂ ಮಹಾಶಾಸ್ತ್ರೇ ನಮಃ ॥",
+        "ml": "ഓം മഹാശാസ്ത്രേ നമഃ ॥",
+        "or": "ଓଁ ମହାଶାସ୍ତ୍ରେ ନମଃ ॥",
+        "ne": "ॐ महाशास्त्रे नमः ॥",
+        "fr": "Om Mahashastre Namah.",
+        "de": "Om Mahashastre Namah.",
+        "es": "Om Mahashastre Namah.",
+        "pt": "Om Mahashastre Namah.",
+        "id": "Om Mahashastre Namah.",
+        "th": "Om Mahashastre Namah."
       },
       "description": {
+        "en": "This is one of the primary japa mantras from the 108 names (Ashtottara Shatanamavali) of Lord Ayyappa.",
         "hi": "यह भगवान अय्यप्पा के 108 नामों (अष्टोत्तर शतनामावली) में से एक प्रमुख जप मंत्र है।",
-        "en": "This is one of the primary japa mantras from the 108 names (Ashtottara Shatanamavali) of Lord Ayyappa."
+        "sa": "अयं भगवतः अय्यप्पायाः अष्टोत्तरशतनामावलीषु अन्यतमः प्रमुखः जपमन्त्रः अस्ति।",
+        "pa": "ਇਹ ਭਗਵਾਨ ਅਯੱਪਾ ਦੇ 108 ਨਾਮਾਂ (ਅਸ਼ਟੋਤਰ ਸ਼ਤਨਾਮਾਵਲੀ) ਵਿੱਚੋਂ ਇੱਕ ਪ੍ਰਮੁੱਖ ਜਾਪ ਮੰਤਰ ਹੈ।",
+        "gu": "આ ભગવાન અય્યપ્પાના 108 નામો (અષ્ટોત્તર શતનામાવલી) માંથી એક મુખ્ય જાપ મંત્ર છે.",
+        "mr": "हा भगवान अय्यप्पा यांच्या १०८ नावांपैकी (अष्टोत्तर शतनामावली) एक प्रमुख जप मंत्र आहे.",
+        "bn": "এটি ভগবান অয়্যপ্পার ১০৮ নামের (অষ্টোত্তর শতনামাবলী) অন্যতম প্রধান জপমন্ত্র।",
+        "as": "এইটো ভগৱান অয়্যপ্পাৰ ১০৮ নামৰ (অষ্টোত্তৰ শতনামাৱলী) অন্যতম প্ৰধান জপমন্ত্ৰ।",
+        "ta": "பகவான் ஐயப்பனின் 108 திருநாமங்களில் (அஷ்டோத்தர சதநாமாவளி) முதன்மையான ஜப மந்திரங்களில் இதுவும் ஒன்றாகும்.",
+        "te": "శ్రీ అయ్యప్ప స్వామి అష్టోత్తర శతనామావళిలోని ప్రధాన జప మంత్రాలలో ఇది ఒకటి.",
+        "kn": "ಭಗವಾನ್ ಅಯ್ಯಪ್ಪನ 108 ನಾಮಗಳಲ್ಲಿ (ಅಷ್ಟೋತ್ತರ ಶತನಾಮಾವಳಿ) ಪ್ರಮುಖವಾದ ಜಪ ಮಂತ್ರಗಳಲ್ಲಿ ಇದೂ ಒಂದಾಗಿದೆ.",
+        "ml": "ഭഗവാൻ അയ്യപ്പന്റെ അഷ്ടോത്തര ശതനാമാവലിയിലെ (108 നാമങ്ങൾ) പ്രധാന ജപമന്ത്രങ്ങളിൽ ഒന്നാണിത്.",
+        "or": "ଏହା ଭଗବାନ ଅୟ୍ୟପ୍ପାଙ୍କ ୧୦୮ ନାମ (ଅଷ୍ଟୋତ୍ତର ଶତନାମାବଳୀ) ମଧ୍ୟରୁ ଅନ୍ୟତମ ପ୍ରମୁଖ ଜପ ମନ୍ତ୍ର।",
+        "ne": "यो भगवान् अय्यप्पाको १०८ नाम (अष्टोत्तर शतनामावली) मध्ये एक प्रमुख जप मन्त्र हो।",
+        "fr": "C’est l’un des principaux mantras de japa issus des 108 noms (Ashtottara Shatanamavali) du Seigneur Ayyappa.",
+        "de": "Dies ist eines der wichtigsten Japa-Mantras aus den 108 Namen (Ashtottara Shatanamavali) von Lord Ayyappa.",
+        "es": "Este es uno de los principales mantras japa de los 108 nombres (Ashtottara Shatanamavali) del Señor Ayyappa.",
+        "pt": "Este é um dos principais mantras japa dos 108 nomes (Ashtottara Shatanamavali) do Senhor Ayyappa.",
+        "id": "Ini adalah salah satu mantra japa utama dari 108 nama (Ashtottara Shatanamavali) Dewa Ayyappa.",
+        "th": "นี่คือหนึ่งในบทสวดภาวนาหลักจากพระนามทั้ง 108 (อัษโฏตตรศตนามาวลี) ของพระอัยยัปปา"
       },
       "meaning": {
+        "en": "Salutations to the Great Teacher and Guide, Lord Ayyappa.",
         "hi": "महान शास्ता (मार्गदर्शक/शिक्षक) भगवान अय्यप्पा को प्रणाम।",
-        "en": "Salutations to the Great Teacher and Guide, Lord Ayyappa."
+        "sa": "महाशास्त्रे (परममार्गदर्शकाय शिक्षकाय) भगवते अय्यप्पाय नमः।",
+        "pa": "ਮਹਾਨ ਸ਼ਾਸਤਾ (ਮਾਰਗਦਰਸ਼ਕ/ਗੁਰੂ) ਭਗਵਾਨ ਅਯੱਪਾ ਨੂੰ ਪ੍ਰਣਾਮ।",
+        "gu": "મહાન શાસ્તા (માર્ગદર્શક/શિક્ષક) ભગવાન અય્યપ્પાને પ્રણામ.",
+        "mr": "महान शास्ता (मार्गदर्शक/गुरु) भगवान अय्यप्पा यांना प्रणाम.",
+        "bn": "মহান শাস্তা (পথপ্রদর্শক/গুরু) ভগবান অয়্যপ্পাকে প্রণাম।",
+        "as": "মহান শাস্তা (পথপ্ৰদৰ্শক/গুৰু) ভগৱান অয়্যপ্পাক প্ৰণাম।",
+        "ta": "மகா சாஸ்தாவாகிய (பெரும் குருவும் வழிகாட்டியுமான) பகவான் ஐயப்பனுக்கு நமஸ்காரம்.",
+        "te": "మహా శాస్తా (గొప్ప గురువు మరియు మార్గదర్శి) అయిన శ్రీ అయ్యప్ప స్వామికి నమస్కారం.",
+        "kn": "ಮಹಾನ್ ಶಾಸ್ತಾ (ಮಾರ್ಗದರ್ಶಕ ಮತ್ತು ಗುರು) ಆದ ಭಗವಾನ್ ಅಯ್ಯಪ್ಪನಿಗೆ ನಮಸ್ಕಾರ.",
+        "ml": "മഹാശാസ്താവായ (മഹാനായ ഗുരുവും വഴികാട്ടിയുമായ) അയ്യപ്പ ഭഗവാന് നമസ്കാരം.",
+        "or": "ମହାନ ଶାସ୍ତା (ମାର୍ଗଦର୍ଶକ/ଗୁରୁ) ଭଗବାନ ଅୟ୍ୟପ୍ପାଙ୍କୁ ପ୍ରଣାମ।",
+        "ne": "महान् शास्ता (मार्गदर्शक/गुरु) भगवान् अय्यप्पालाई प्रणाम।",
+        "fr": "Salutations au Grand Maître et Guide, le Seigneur Ayyappa.",
+        "de": "Grüße an den Großen Lehrer und Führer, Lord Ayyappa.",
+        "es": "Saludos al Gran Maestro y Guía, el Señor Ayyappa.",
+        "pt": "Saudações ao Grande Mestre e Guia, o Senhor Ayyappa.",
+        "id": "Salam hormat kepada Guru dan Pembimbing Agung, Dewa Ayyappa.",
+        "th": "ขอนอบน้อมแด่พระอัยยัปปา พระบรมครูและผู้นำทางผู้ยิ่งใหญ่"
       },
       "keywords": {
+        "en": [
+          "om mahashastre namah",
+          "mahashasta",
+          "swamiye sharanam ayyappa",
+          "om swamiye"
+        ],
         "hi": [
           "ॐ महाशास्त्रे नमः",
           "महाशास्ता",
@@ -34,11 +130,112 @@
           "अय्यपा",
           "अयप्पा"
         ],
-        "en": [
+        "sa": [
+          "ॐ महाशास्त्रे नमः",
+          "महाशास्ता",
+          "अय्यप्पा",
+          "मन्त्रः"
+        ],
+        "pa": [
+          "ਓਮ ਮਹਾਸ਼ਾਸਤ੍ਰੇ ਨਮਹ",
+          "ਮਹਾਸ਼ਾਸਤਾ",
+          "ਅਯੱਪਾ",
+          "ਮੰਤਰ"
+        ],
+        "gu": [
+          "ઓમ મહાશાસ્ત્રે નમઃ",
+          "મહાશાસ્તા",
+          "અય્યપ્પા",
+          "મંત્ર"
+        ],
+        "mr": [
+          "ॐ महाशास्त्रे नमः",
+          "महाशास्ता",
+          "अय्यप्पा",
+          "मंत्र"
+        ],
+        "bn": [
+          "ওঁ মহাশাস্ত্রে নমঃ",
+          "মহাশাস্তা",
+          "অয়্যপ্পা",
+          "মন্ত্র"
+        ],
+        "as": [
+          "ওঁ মহাশাস্ত্ৰে নমঃ",
+          "মহাশাস্তা",
+          "অয়্যপ্পা",
+          "মন্ত্ৰ"
+        ],
+        "ta": [
+          "ஓம் மஹாசாஸ்த்ரே நமஹ",
+          "மஹாசாஸ்தா",
+          "ஐயப்பன்",
+          "மந்திரம்"
+        ],
+        "te": [
+          "ఓం మహాశాస్త్రే నమః",
+          "మహాశాస్తా",
+          "అయ్యప్ప",
+          "మంత్రం"
+        ],
+        "kn": [
+          "ಓಂ ಮಹಾಶಾಸ್ತ್ರೇ ನಮಃ",
+          "ಮಹಾಶಾಸ್ತಾ",
+          "ಅಯ್ಯಪ್ಪ",
+          "ಮಂತ್ರ"
+        ],
+        "ml": [
+          "ഓം മഹാശാസ്ത്രേ നമഃ",
+          "മഹാശാസ്താവ്",
+          "അയ്യപ്പൻ",
+          "മന്ത്രം"
+        ],
+        "or": [
+          "ଓଁ ମହାଶାସ୍ତ୍ରେ ନମଃ",
+          "ମହାଶାସ୍ତା",
+          "ଅୟ୍ୟପ୍ପା",
+          "ମନ୍ତ୍ର"
+        ],
+        "ne": [
+          "ॐ महाशास्त्रे नमः",
+          "महाशास्ता",
+          "अय्यप्पा",
+          "मन्त्र"
+        ],
+        "fr": [
           "om mahashastre namah",
           "mahashasta",
-          "swamiye sharanam ayyappa",
-          "om swamiye"
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "de": [
+          "om mahashastre namah",
+          "mahashasta",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "es": [
+          "om mahashastre namah",
+          "mahashasta",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "pt": [
+          "om mahashastre namah",
+          "mahashasta",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "id": [
+          "om mahashastre namah",
+          "mahashasta",
+          "ayyappa",
+          "swamiye sharanam ayyappa"
+        ],
+        "th": [
+          "โอม มหาศาสเตร นะมะห์",
+          "มหาศาสตา",
+          "พระอัยยัปปา"
         ]
       },
       "audio": "om_mahashastre_namah.mp3"

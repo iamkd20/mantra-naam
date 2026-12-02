@@ -4,26 +4,116 @@
   "category": "guru_nanak",
   "title": {
     "hi": "सतनाम वाहेगुरु",
-    "en": "Satnam Waheguru"
+    "en": "Satnam Waheguru",
+    "sa": "सतनाम वाहेगुरु",
+    "pa": "ਸਤਿਨਾਮ ਵਾਹਿਗੁਰੂ",
+    "gu": "સતનામ વાહેગુરુ",
+    "mr": "सतनाम वाहेगुरु",
+    "bn": "সতনাম ওয়াহেগুরু",
+    "as": "সতনাম ৱাহেগুৰু",
+    "ta": "சத்நாம் வாஹேகுரு",
+    "te": "సత్నామ్ వాహేగురు",
+    "kn": "ಸತ್ನಾಮ್ ವಾಹೇಗುರು",
+    "ml": "സത്നാം വാഹേഗുരു",
+    "or": "ସତନାମ ୱାହେଗୁରୁ",
+    "ne": "सतनाम वाहेगुरु",
+    "fr": "Satnam Waheguru",
+    "de": "Satnam Waheguru",
+    "es": "Satnam Waheguru",
+    "pt": "Satnam Waheguru",
+    "id": "Satnam Waheguru",
+    "th": "สัตย์นาม วาเหคุรุ (Satnam Waheguru)"
   },
   "mantras": [
     {
       "id": "satnam_waheguru",
       "title": {
         "hi": "सतनाम वाहेगुरु",
-        "en": "Satnam Waheguru"
+        "en": "Satnam Waheguru",
+        "sa": "सतनाम वाहेगुरु",
+        "pa": "ਸਤਿਨਾਮ ਵਾਹਿਗੁਰੂ",
+        "gu": "સતનામ વાહેગુરુ",
+        "mr": "सतनाम वाहेगुरु",
+        "bn": "সতনাম ওয়াহেগুরু",
+        "as": "সতনাম ৱাহেগুৰু",
+        "ta": "சத்நாம் வாஹேகுரு",
+        "te": "సత్నామ్ వాహేగురు",
+        "kn": "ಸತ್ನಾಮ್ ವಾಹೇಗುರು",
+        "ml": "സത്നാം വാഹേഗുരു",
+        "or": "ସତନାମ ୱାହେଗୁରୁ",
+        "ne": "सतनाम वाहेगुरु",
+        "fr": "Satnam Waheguru",
+        "de": "Satnam Waheguru",
+        "es": "Satnam Waheguru",
+        "pt": "Satnam Waheguru",
+        "id": "Satnam Waheguru",
+        "th": "สัตย์นาม วาเหคุรุ (Satnam Waheguru)"
       },
       "mantra": {
         "hi": "सतनाम वाहेगुरु॥",
-        "en": "Satnam Waheguru"
+        "en": "Satnam Waheguru",
+        "sa": "सतनाम वाहेगुरु॥",
+        "pa": "ਸਤਨਾਮ ਵਾਹੇਗੁਰੁ॥",
+        "gu": "સતનામ વાહેગુરુ॥",
+        "mr": "सतनाम वाहेगुरु॥",
+        "bn": "সতনাম বাহেগুরু॥",
+        "as": "সতনাম ৱাহেগুৰু॥",
+        "ta": "ஸதநாம வாஹேகுரு..",
+        "te": "సతనామ వాహేగురు॥",
+        "kn": "ಸತನಾಮ ವಾಹೇಗುರು॥",
+        "ml": "സതനാമ വാഹേഗുരു॥",
+        "or": "ସତନାମ ବାହେଗୁରୁ॥",
+        "ne": "सतनाम वाहेगुरु॥",
+        "fr": "Satnam Waheguru",
+        "de": "Satnam Waheguru",
+        "es": "Satnam Waheguru",
+        "pt": "Satnam Waheguru",
+        "id": "Satnam Waheguru",
+        "th": "Satnam Waheguru"
       },
       "description": {
         "hi": "सिख धर्म में सबसे अधिक जपा जाने वाला नाम सिमरन।",
-        "en": "The most widely chanted Naam Simran in Sikhism."
+        "en": "The most widely chanted Naam Simran in Sikhism.",
+        "sa": "सिक्खधर्मे सर्वाधिकं जप्यमानं नामस्मरणम्।",
+        "pa": "ਸਿੱਖ ਧਰਮ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਜਪਿਆ ਜਾਣ ਵਾਲਾ ਨਾਮ ਸਿਮਰਨ।",
+        "gu": "શીખ ધર્મમાં સૌથી વધુ જપાતું નામ સિમરન.",
+        "mr": "शीख धर्मात सर्वाधिक जपले जाणारे नाम सिमरन.",
+        "bn": "শিখ ধর্মে সর্বাধিক জপ করা নাম সিমরণ।",
+        "as": "শিখ ধৰ্মত সৰ্বাধিক জপ কৰা নাম সিমৰণ।",
+        "ta": "சீக்கிய சமயத்தில் மிகவும் பரவலாக உச்சரிக்கப்படும் நாம சிம்ரன்.",
+        "te": "సిక్కు ధర్మంలో అత్యధికంగా జపించే నామ సిమ్రన్.",
+        "kn": "ಸಿಖ್ ಧರ್ಮದಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಜಪಿಸಲಾಗುವ ನಾಮ ಸಿಮ್ರನ್.",
+        "ml": "സിഖ് മതത്തിൽ ഏറ്റവും കൂടുതൽ ജപിക്കപ്പെടുന്ന നാമ സിമ്രൻ.",
+        "or": "ଶିଖ ଧର୍ମରେ ସର୍ବାଧିକ ଜପ କରାଯାଉଥିବା ନାମ ସିମରନ।",
+        "ne": "सिख धर्ममा सबैभन्दा बढी जपिने नाम सिमरन।",
+        "fr": "Le Naam Simran (répétition du nom divin) le plus largement chanté dans le sikhisme.",
+        "de": "Das am weitesten verbreitete Naam Simran im Sikhismus.",
+        "es": "El Naam Simran más cantado en el sijismo.",
+        "pt": "O Naam Simran mais amplamente entoado no sikhismo.",
+        "id": "Naam Simran yang paling banyak dilantunkan dalam agama Sikh.",
+        "th": "บทภาวนานามสิมรัน (Naam Simran) ที่นิยมสวดมากที่สุดในศาสนาซิกข์"
       },
       "meaning": {
         "hi": "सत्य ही नाम है, गुरु अद्भुत है।",
-        "en": "Truth is His Name, Wondrous is the Guru."
+        "en": "Truth is His Name, Wondrous is the Guru.",
+        "sa": "सत्यमेव नाम अस्ति, गुरुश्च अद्भुतः अस्ति।",
+        "pa": "ਸੱਚ ਹੀ ਉਸ ਦਾ ਨਾਮ ਹੈ, ਅਤੇ ਵਾਹਿਗੁਰੂ ਅਦਭੁਤ ਹੈ।",
+        "gu": "સત્ય જ તેમનું નામ છે, ગુરુ અદ્ભુત છે.",
+        "mr": "सत्य हेच त्यांचे नाव आहे, आणि गुरु अद्भुत आहेत.",
+        "bn": "সত্যই তাঁর নাম, গুরু অদ্ভুত ও মহান।",
+        "as": "সত্যই তেওঁৰ নাম, গুৰু অদ্ভুত।",
+        "ta": "சத்தியமே அவரது நாமம், குரு வியக்கத்தக்கவர்.",
+        "te": "సత్యమే ఆయన నామం, గురువు అద్భుతమైనవాడు.",
+        "kn": "ಸತ್ಯವೇ ಆತನ ನಾಮ, ಗುರುವು ಅದ್ಭುತನು.",
+        "ml": "സത്യമാണ് അവിടുത്തെ നാമം, ഗുരു വിസ്മയകരനാണ്.",
+        "or": "ସତ୍ୟ ହିଁ ତାଙ୍କର ନାମ, ଗୁରୁ ଅଦ୍ଭୁତ ଅଟନ୍ତି।",
+        "ne": "सत्य नै उहाँको नाम हो, र गुरु अद्भुत हुनुहुन्छ।",
+        "fr": "La Vérité est Son Nom, Merveilleux est le Guru.",
+        "de": "Wahrheit ist Sein Name, wunderbar ist der Guru.",
+        "es": "La Verdad es Su Nombre, Maravilloso es el Gurú.",
+        "pt": "A Verdade é o Seu Nome, Maravilhoso é o Guru.",
+        "id": "Kebenaran adalah Nama-Nya, Sungguh Menakjubkan Sang Guru.",
+        "th": "สัจจะคือพระนามของพระองค์ พระคุรุทรงอัศจรรย์ยิ่ง"
       },
       "keywords": {
         "hi": [
@@ -41,6 +131,113 @@
           "vaheguru",
           "sat naam",
           "satnaamm"
+        ],
+        "sa": [
+          "सतनाम",
+          "वाहेगुरु",
+          "नामस्मरणम्"
+        ],
+        "pa": [
+          "ਸਤਿਨਾਮ",
+          "ਵਾਹਿਗੁਰੂ",
+          "ਵਾਹਿ ਗੁਰੂ",
+          "ਸਤਿ ਨਾਮ",
+          "ਸਿਮਰਨ"
+        ],
+        "gu": [
+          "સતનામ",
+          "વાહેગુરુ",
+          "વાહે ગુરુ",
+          "સત નામ"
+        ],
+        "mr": [
+          "सतनाम",
+          "वाहेगुरु",
+          "वाहे गुरु",
+          "सत नाम"
+        ],
+        "bn": [
+          "সতনাম",
+          "ওয়াহেগুরু",
+          "ওয়াহে গুরু",
+          "সত নাম"
+        ],
+        "as": [
+          "সতনাম",
+          "ৱাহেগুৰু",
+          "ৱাহে গুৰু",
+          "সত নাম"
+        ],
+        "ta": [
+          "சத்நாம்",
+          "வாஹேகுரு",
+          "சிம்ரன்"
+        ],
+        "te": [
+          "సత్నామ్",
+          "వాహేగురు",
+          "సిమ్రన్"
+        ],
+        "kn": [
+          "ಸತ್ನಾಮ್",
+          "ವಾಹೇಗುರು",
+          "ಸಿಮ್ರನ್"
+        ],
+        "ml": [
+          "സത്നാം",
+          "വാഹേഗുരു",
+          "സിമ്രൻ"
+        ],
+        "or": [
+          "ସତନାମ",
+          "ୱାହେଗୁରୁ",
+          "ସିମରନ"
+        ],
+        "ne": [
+          "सतनाम",
+          "वाहेगुरु",
+          "सत नाम"
+        ],
+        "fr": [
+          "satnam",
+          "waheguru",
+          "sat naam",
+          "simran",
+          "sikh"
+        ],
+        "de": [
+          "satnam",
+          "waheguru",
+          "sat naam",
+          "simran",
+          "sikh"
+        ],
+        "es": [
+          "satnam",
+          "waheguru",
+          "sat naam",
+          "simran",
+          "sij"
+        ],
+        "pt": [
+          "satnam",
+          "waheguru",
+          "sat naam",
+          "simran",
+          "sikh"
+        ],
+        "id": [
+          "satnam",
+          "waheguru",
+          "sat naam",
+          "simran",
+          "sikh"
+        ],
+        "th": [
+          "สัตย์นาม",
+          "วาเหคุรุ",
+          "สิมรัน",
+          "ซิกข์"
         ]
       },
       "audio": ""

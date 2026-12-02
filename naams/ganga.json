@@ -5,35 +5,125 @@
       "id": "ga_ganga",
       "name": {
         "hi": "गंगा",
-        "en": "Ganga"
+        "en": "Ganga",
+        "sa": "गंगा",
+        "pa": "ਗਂਗਾ",
+        "gu": "ગંગા",
+        "mr": "गंगा",
+        "bn": "গংগা",
+        "as": "গংগা",
+        "ta": "கம்கா",
+        "te": "గంగా",
+        "kn": "ಗಂಗಾ",
+        "ml": "ഗംഗാ",
+        "or": "ଗଂଗା",
+        "ne": "गंगा",
+        "fr": "Ganga",
+        "de": "Ganga",
+        "es": "Ganga",
+        "pt": "Ganga",
+        "id": "Ganga",
+        "th": "Ganga"
       }
     },
     {
       "id": "ga_bhagirathi",
       "name": {
         "hi": "भागीरथी",
-        "en": "Bhagirathi"
+        "en": "Bhagirathi",
+        "sa": "भागीरथी",
+        "pa": "ਭਾਗੀਰਥੀ",
+        "gu": "ભાગીરથી",
+        "mr": "भागीरथी",
+        "bn": "ভাগীরথী",
+        "as": "ভাগীৰথী",
+        "ta": "பாகீரதீ",
+        "te": "భాగీరథీ",
+        "kn": "ಭಾಗೀರಥೀ",
+        "ml": "ഭാഗീരഥീ",
+        "or": "ଭାଗୀରଥୀ",
+        "ne": "भागीरथी",
+        "fr": "Bhagirathi",
+        "de": "Bhagirathi",
+        "es": "Bhagirathi",
+        "pt": "Bhagirathi",
+        "id": "Bhagirathi",
+        "th": "Bhagirathi"
       }
     },
     {
       "id": "ga_jahnavi",
       "name": {
         "hi": "जाह्नवी",
-        "en": "Jahnavi"
+        "en": "Jahnavi",
+        "sa": "जाह्नवी",
+        "pa": "ਜਾਹ੍ਨਵੀ",
+        "gu": "જાહ્નવી",
+        "mr": "जाह्नवी",
+        "bn": "জাহ্নবী",
+        "as": "জাহ্নৱী",
+        "ta": "ஜாஹ்நவீ",
+        "te": "జాహ్నవీ",
+        "kn": "ಜಾಹ್ನವೀ",
+        "ml": "ജാഹ്നവീ",
+        "or": "ଜାହ୍ନବୀ",
+        "ne": "जाह्नवी",
+        "fr": "Jahnavi",
+        "de": "Jahnavi",
+        "es": "Jahnavi",
+        "pt": "Jahnavi",
+        "id": "Jahnavi",
+        "th": "Jahnavi"
       }
     },
     {
       "id": "ga_mandakini",
       "name": {
         "hi": "मंदाकिनी",
-        "en": "Mandakini"
+        "en": "Mandakini",
+        "sa": "मंदाकिनी",
+        "pa": "ਮਂਦਾਕਿਨੀ",
+        "gu": "મંદાકિની",
+        "mr": "मंदाकिनी",
+        "bn": "মংদাকিনী",
+        "as": "মংদাকিনী",
+        "ta": "மம்தாகிநீ",
+        "te": "మందాకినీ",
+        "kn": "ಮಂದಾಕಿನೀ",
+        "ml": "മംദാകിനീ",
+        "or": "ମଂଦାକିନୀ",
+        "ne": "मंदाकिनी",
+        "fr": "Mandakini",
+        "de": "Mandakini",
+        "es": "Mandakini",
+        "pt": "Mandakini",
+        "id": "Mandakini",
+        "th": "Mandakini"
       }
     },
     {
       "id": "ga_vishnupadi",
       "name": {
         "hi": "विष्णुपदी",
-        "en": "Vishnupadi"
+        "en": "Vishnupadi",
+        "sa": "विष्णुपदी",
+        "pa": "ਵਿਸ਼੍ਣੁਪਦੀ",
+        "gu": "વિષ્ણુપદી",
+        "mr": "विष्णुपदी",
+        "bn": "বিষ্ণুপদী",
+        "as": "ৱিষ্ণুপদী",
+        "ta": "விஷ்ணுபதீ",
+        "te": "విష్ణుపదీ",
+        "kn": "ವಿಷ್ಣುಪದೀ",
+        "ml": "വിഷ്ണുപദീ",
+        "or": "ବିଷ୍ଣୁପଦୀ",
+        "ne": "विष्णुपदी",
+        "fr": "Vishnupadi",
+        "de": "Vishnupadi",
+        "es": "Vishnupadi",
+        "pt": "Vishnupadi",
+        "id": "Vishnupadi",
+        "th": "Vishnupadi"
       }
     }
   ]

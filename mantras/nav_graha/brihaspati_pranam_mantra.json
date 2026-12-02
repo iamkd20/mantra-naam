@@ -4,26 +4,116 @@
   "category": "nav_graha",
   "title": {
     "hi": "बृहस्पति प्रणाम मंत्र",
-    "en": "Brihaspati Pranam Mantra"
+    "en": "Brihaspati Pranam Mantra",
+    "sa": "बृहस्पति प्रणाममन्त्रः",
+    "pa": "ਬ੍ਰਿਹਸਪਤੀ ਪ੍ਰਣਾਮ ਮੰਤਰ",
+    "gu": "બૃહસ્પતિ પ્રણામ મંત્ર",
+    "mr": "बृहस्पती प्रणाम मंत्र",
+    "bn": "বৃহস্পতি প্রণাম মন্ত্র",
+    "as": "বৃহস্পতি প্ৰণাম মন্ত্ৰ",
+    "ta": "பிருஹஸ்பதி பிரணாம மந்திரம்",
+    "te": "బృహస్పతి ప్రణామ మంత్రం",
+    "kn": "ಬೃಹಸ್ಪತಿ ಪ್ರಣಾಮ ಮಂತ್ರ",
+    "ml": "ബൃഹസ്പതി പ്രണാമ മന്ത്രം",
+    "or": "ବୃହସ୍ପତି ପ୍ରଣାମ ମନ୍ତ୍ର",
+    "ne": "बृहस्पति प्रणाम मन्त्र",
+    "fr": "Mantra Brihaspati Pranam",
+    "de": "Brihaspati Pranam Mantra",
+    "es": "Mantra Brihaspati Pranam",
+    "pt": "Mantra Brihaspati Pranam",
+    "id": "Mantra Brihaspati Pranam",
+    "th": "มนต์ประณามพระพฤหัสบดี"
   },
   "mantras": [
     {
       "id": "brihaspati_pranam_mantra",
       "title": {
         "hi": "बृहस्पति प्रणाम मंत्र",
-        "en": "Brihaspati Pranam Mantra"
+        "en": "Brihaspati Pranam Mantra",
+        "sa": "बृहस्पति प्रणाममन्त्रः",
+        "pa": "ਬ੍ਰਿਹਸਪਤੀ ਪ੍ਰਣਾਮ ਮੰਤਰ",
+        "gu": "બૃહસ્પતિ પ્રણામ મંત્ર",
+        "mr": "बृहस्पती प्रणाम मंत्र",
+        "bn": "বৃহস্পতি প্রণাম মন্ত্র",
+        "as": "বৃহস্পতি প্ৰণাম মন্ত্ৰ",
+        "ta": "பிருஹஸ்பதி பிரணாம மந்திரம்",
+        "te": "బృహస్పతి ప్రణామ మంత్రం",
+        "kn": "ಬೃಹಸ್ಪತಿ ಪ್ರಣಾಮ ಮಂತ್ರ",
+        "ml": "ബൃഹസ്പതി പ്രണാമ മന്ത്രം",
+        "or": "ବୃହସ୍ପତି ପ୍ରଣାମ ମନ୍ତ୍ର",
+        "ne": "बृहस्पति प्रणाम मन्त्र",
+        "fr": "Mantra Brihaspati Pranam",
+        "de": "Brihaspati Pranam Mantra",
+        "es": "Mantra Brihaspati Pranam",
+        "pt": "Mantra Brihaspati Pranam",
+        "id": "Mantra Brihaspati Pranam",
+        "th": "มนต์ประณามพระพฤหัสบดี"
       },
       "mantra": {
         "hi": "देवतानां ऋषीणां च गुरुं काञ्चनसन्निभम्। बुद्धिभूतं त्रिलोकेशं तं नमामि बृहस्पतिम्॥",
-        "en": "Devatānāṁ Ṛṣīṇāṁ Ca Guruṁ Kāñcanasannibham Buddhibhūtaṁ Trilokeśaṁ Taṁ Namāmi Bṛhaspatim"
+        "en": "Devatānāṁ Ṛṣīṇāṁ Ca Guruṁ Kāñcanasannibham Buddhibhūtaṁ Trilokeśaṁ Taṁ Namāmi Bṛhaspatim",
+        "sa": "देवतानां ऋषीणां च गुरुं काञ्चनसन्निभम्। बुद्धिभूतं त्रिलोकेशं तं नमामि बृहस्पतिम्॥",
+        "pa": "ਦੇਵਤਾਨਾਂ ਰਿਸ਼ੀਣਾਂ ਚ ਗੁਰੁਂ ਕਾਞ੍ਚਨਸਨ੍ਨਿਭਮ੍। ਬੁਦ੍ਧਿਭੂਤਂ ਤ੍ਰਿਲੋਕੇਸ਼ਂ ਤਂ ਨਮਾਮਿ ਬ੍ਰਿਹਸ੍ਪਤਿਮ੍॥",
+        "gu": "દેવતાનાં ઋષીણાં ચ ગુરું કાઞ્ચનસન્નિભમ્। બુદ્ધિભૂતં ત્રિલોકેશં તં નમામિ બૃહસ્પતિમ્॥",
+        "mr": "देवतानां ऋषीणां च गुरुं काञ्चनसन्निभम्। बुद्धिभूतं त्रिलोकेशं तं नमामि बृहस्पतिम्॥",
+        "bn": "দেবতানাং ঋষীণাং চ গুরুং কাঞ্চনসন্নিভম্। বুদ্ধিভূতং ত্রিলোকেশং তং নমামি বৃহস্পতিম্॥",
+        "as": "দেৱতানাং ঋষীণাং চ গুৰুং কাঞ্চনসন্নিভম্। বুদ্ধিভূতং ত্ৰিলোকেশং তং নমামি বৃহস্পতিম্॥",
+        "ta": "தேவதாநாம் ரிஷீணாம் ச குரும் காஞ்சநஸந்நிபம். புத்திபூதம் த்ரிலோகேஶம் தம் நமாமி ப்ரிஹஸ்பதிம்..",
+        "te": "దేవతానాం ఋషీణాం చ గురుం కాఞ్చనసన్నిభమ్। బుద్ధిభూతం త్రిలోకేశం తం నమామి బృహస్పతిమ్॥",
+        "kn": "ದೇವತಾನಾಂ ಋಷೀಣಾಂ ಚ ಗುರುಂ ಕಾಞ್ಚನಸನ್ನಿಭಮ್। ಬುದ್ಧಿಭೂತಂ ತ್ರಿಲೋಕೇಶಂ ತಂ ನಮಾಮಿ ಬೃಹಸ್ಪತಿಮ್॥",
+        "ml": "ദേവതാനാം ഋഷീണാം ച ഗുരും കാഞ്ചനസന്നിഭമ്। ബുദ്ധിഭൂതം ത്രിലോകേശം തം നമാമി ബൃഹസ്പതിമ്॥",
+        "or": "ଦେବତାନାଂ ଋଷୀଣାଂ ଚ ଗୁରୁଂ କାଞ୍ଚନସନ୍ନିଭମ୍। ବୁଦ୍ଧିଭୂତଂ ତ୍ରିଲୋକେଶଂ ତଂ ନମାମି ବୃହସ୍ପତିମ୍॥",
+        "ne": "देवतानां ऋषीणां च गुरुं काञ्चनसन्निभम्। बुद्धिभूतं त्रिलोकेशं तं नमामि बृहस्पतिम्॥",
+        "fr": "Devatānāṁ Ṛṣīṇāṁ Ca Guruṁ Kāñcanasannibham Buddhibhūtaṁ Trilokeśaṁ Taṁ Namāmi Bṛhaspatim",
+        "de": "Devatānāṁ Ṛṣīṇāṁ Ca Guruṁ Kāñcanasannibham Buddhibhūtaṁ Trilokeśaṁ Taṁ Namāmi Bṛhaspatim",
+        "es": "Devatānāṁ Ṛṣīṇāṁ Ca Guruṁ Kāñcanasannibham Buddhibhūtaṁ Trilokeśaṁ Taṁ Namāmi Bṛhaspatim",
+        "pt": "Devatānāṁ Ṛṣīṇāṁ Ca Guruṁ Kāñcanasannibham Buddhibhūtaṁ Trilokeśaṁ Taṁ Namāmi Bṛhaspatim",
+        "id": "Devatānāṁ Ṛṣīṇāṁ Ca Guruṁ Kāñcanasannibham Buddhibhūtaṁ Trilokeśaṁ Taṁ Namāmi Bṛhaspatim",
+        "th": "Devatānāṁ Ṛṣīṇāṁ Ca Guruṁ Kāñcanasannibham Buddhibhūtaṁ Trilokeśaṁ Taṁ Namāmi Bṛhaspatim"
       },
       "description": {
         "hi": "देवगुरु बृहस्पति को प्रणाम करने का पारंपरिक मंत्र।",
-        "en": "A traditional salutation mantra dedicated to Brihaspati, the Guru of the Devas."
+        "en": "A traditional salutation mantra dedicated to Brihaspati, the Guru of the Devas.",
+        "sa": "देवगुरुं बृहस्पतिं प्रणन्तुं पारम्परिकः मन्त्रः।",
+        "pa": "ਦੇਵਗੁਰੂ ਬ੍ਰਿਹਸਪਤੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਨ ਦਾ ਰਵਾਇਤੀ ਮੰਤਰ।",
+        "gu": "દેવગુરુ બૃહસ્પતિને પ્રણામ કરવાનો પરંપરાગત મંત્ર.",
+        "mr": "देवगुरू बृहस्पतींना प्रणाम करण्याचा पारंपारिक मंत्र.",
+        "bn": "দেবগুরু বৃহস্পতিকে প্রণাম করার ঐতিহ্যবাহী মন্ত্র।",
+        "as": "দেৱগুৰু বৃহস্পতিক প্ৰণাম জনোৱাৰ পৰম্পৰাগত মন্ত্ৰ।",
+        "ta": "தேவர்களின் குருவான பிருஹஸ்பதியை வணங்கும் பாரம்பரிய பிரணாம மந்திரம்.",
+        "te": "దేవగురు బృహస్పతికి నమస్కరించే సంప్రదాయ ప్రణామ మంత్రం.",
+        "kn": "ದೇವತೆಗಳ ಗುರುವಾದ ಬೃಹಸ್ಪತಿಗೆ ನಮಸ್ಕರಿಸುವ ಸಾಂಪ್ರದಾಯಿಕ ಪ್ರಣಾಮ ಮಂತ್ರ.",
+        "ml": "ദേവഗുരുവായ ബൃഹസ്പതിയെ വന്ദിക്കുന്നതിനുള്ള പരമ്പരാഗത പ്രണാമ മന്ത്രം.",
+        "or": "ଦେବଗୁରୁ ବୃହସ୍ପତିଙ୍କୁ ପ୍ରଣାମ କରିବାର ପାରମ୍ପରିକ ମନ୍ତ୍ର।",
+        "ne": "देवगुरु बृहस्पतिलाई प्रणाम गर्ने परम्परागत मन्त्र।",
+        "fr": "Un mantra traditionnel de salutation dédié à Brihaspati, le Guru des Devas.",
+        "de": "Ein traditionelles Grußmantra, das Brihaspati, dem Guru der Devas, gewidmet ist.",
+        "es": "Un mantra tradicional de salutación dedicado a Brihaspati, el Gurú de los Devas.",
+        "pt": "Um mantra tradicional de saudação dedicado a Brihaspati, o Guru dos Devas.",
+        "id": "Mantra penghormatan tradisional yang dipersembahkan kepada Brihaspati, Guru para Dewa.",
+        "th": "มนต์ถวายความเคารพแบบดั้งเดิมแด่พระพฤหัสบดี คุรุแห่งทวยเทพ"
       },
       "meaning": {
         "hi": "मैं देवताओं के गुरु भगवान बृहस्पति को प्रणाम करता हूँ।",
-        "en": "I bow to Brihaspati, the divine Guru of the Devas."
+        "en": "I bow to Brihaspati, the divine Guru of the Devas.",
+        "sa": "देवानां गुरुं भगवन्तं बृहस्पतिं अहं प्रणमामि।",
+        "pa": "ਮੈਂ ਦੇਵਤਿਆਂ ਦੇ ਗੁਰੂ ਭਗਵਾਨ ਬ੍ਰਿਹਸਪਤੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું દેવોના ગુરુ ભગવાન બૃહસ્પતિને પ્રણામ કરું છું.",
+        "mr": "मी देवतांचे गुरू भगवान बृहस्पती यांना प्रणाम करतो.",
+        "bn": "আমি দেবতাদের গুরু ভগবান বৃহস্পতিকে প্রণাম করি।",
+        "as": "মই দেৱতাসকলৰ গুৰু ভগৱান বৃহস্পতিক প্ৰণাম কৰোঁ।",
+        "ta": "தேவர்களின் குருவான பகவான் பிருஹஸ்பதியை வணங்குகிறேன்.",
+        "te": "దేవతల గురువైన భగవాన్ బృహస్పతికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ದೇವತೆಗಳ ಗುರುವಾದ ಭಗವಾನ್ ಬೃಹಸ್ಪತಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ദേവന്മാരുടെ ദിവ്യഗുരുവായ ഭഗവാൻ ബൃഹസ്പതിയെ ഞാൻ പ്രണമിക്കുന്നു.",
+        "or": "ମୁଁ ଦେବତାମାନଙ୍କ ଗୁରୁ ଭଗବାନ ବୃହସ୍ପତିଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म देवताहरूका गुरु भगवान् बृहस्पतिलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant Brihaspati, le divin Guru des Devas.",
+        "de": "Ich verneige mich vor Brihaspati, dem göttlichen Guru der Devas.",
+        "es": "Me inclino ante Brihaspati, el divino Gurú de los Devas.",
+        "pt": "Eu me inclino diante de Brihaspati, o divino Guru dos Devas.",
+        "id": "Aku bersujud kepada Brihaspati, Guru suci para Dewa.",
+        "th": "ข้าพเจ้าขอน้อมสักการะพระพฤหัสบดี พระคุรุแห่งทวยเทพ"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,101 @@
           "deva guru",
           "nav",
           "graha"
+        ],
+        "sa": [
+          "बृहस्पति प्रणामः",
+          "देवगुरुः",
+          "नवग्रह"
+        ],
+        "pa": [
+          "ਬ੍ਰਿਹਸਪਤੀ ਪ੍ਰਣਾਮ",
+          "ਦੇਵਗੁਰੂ",
+          "ਨਵਗ੍ਰਹਿ"
+        ],
+        "gu": [
+          "બૃહસ્પતિ પ્રણામ",
+          "દેવગુરુ",
+          "નવગ્રહ"
+        ],
+        "mr": [
+          "बृहस्पती प्रणाम",
+          "देवगुरू",
+          "नवग्रह"
+        ],
+        "bn": [
+          "বৃহস্পতি প্রণাম",
+          "দেবগুরু",
+          "নবগ্রহ"
+        ],
+        "as": [
+          "বৃহস্পতি প্ৰণাম",
+          "দেৱগুৰু",
+          "নৱগ্ৰহ"
+        ],
+        "ta": [
+          "பிருஹஸ்பதி பிரணாமம்",
+          "தேவகுரு",
+          "நவக்கிரகம்"
+        ],
+        "te": [
+          "బృహస్పతి ప్రణామం",
+          "దేవగురువు",
+          "నవగ్రహాలు"
+        ],
+        "kn": [
+          "ಬೃಹಸ್ಪತಿ ಪ್ರಣಾಮ",
+          "ದೇವಗುರು",
+          "ನವಗ್ರಹ"
+        ],
+        "ml": [
+          "ബൃഹസ്പതി പ്രണാമം",
+          "ദേവഗുരു",
+          "നവഗ്രഹം"
+        ],
+        "or": [
+          "ବୃହସ୍ପତି ପ୍ରଣାମ",
+          "ଦେବଗୁରୁ",
+          "ନବଗ୍ରହ"
+        ],
+        "ne": [
+          "बृहस्पति प्रणाम",
+          "देवगुरु",
+          "नवग्रह"
+        ],
+        "fr": [
+          "brihaspati pranam",
+          "deva guru",
+          "navagraha",
+          "salutation"
+        ],
+        "de": [
+          "brihaspati pranam",
+          "deva guru",
+          "navagraha",
+          "verehrung"
+        ],
+        "es": [
+          "brihaspati pranam",
+          "deva guru",
+          "navagraha",
+          "reverencia"
+        ],
+        "pt": [
+          "brihaspati pranam",
+          "deva guru",
+          "navagraha",
+          "saudação"
+        ],
+        "id": [
+          "brihaspati pranam",
+          "dewa guru",
+          "nawagraha",
+          "penghormatan"
+        ],
+        "th": [
+          "ประณามพระพฤหัสบดี",
+          "เทวคุรุ",
+          "นวเคราะห์"
         ]
       },
       "audio": ""

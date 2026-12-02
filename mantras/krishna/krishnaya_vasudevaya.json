@@ -4,26 +4,116 @@
   "category": "krishna",
   "title": {
     "hi": "कृष्णाय वासुदेवाय",
-    "en": "Krishnaya Vasudevaya"
+    "en": "Krishnaya Vasudevaya",
+    "sa": "कृष्णाय वासुदेवाय",
+    "pa": "ਕ੍ਰਿਸ਼ਨਾਯ ਵਾਸੁਦੇਵਾਯ",
+    "gu": "કૃષ્ણાય વાસુદેવાય",
+    "mr": "कृष्णाय वासुदेवाय",
+    "bn": "কৃষ্ণায় বাসুদেবায়",
+    "as": "কৃষ্ণায় বাসুদেৱায়",
+    "ta": "கிருஷ்ணாய வாஸுதேவாய",
+    "te": "కృష్ణాయ వాసుదేవాయ",
+    "kn": "ಕೃಷ್ಣಾಯ ವಾಸುದೇವಾಯ",
+    "ml": "കൃഷ്ണായ വാസുദേവായ",
+    "or": "କୃଷ୍ଣାୟ ବାସୁଦେବାୟ",
+    "ne": "कृष्णाय वासुदेवाय",
+    "fr": "Krishnaya Vasudevaya",
+    "de": "Krishnaya Vasudevaya",
+    "es": "Krishnaya Vasudevaya",
+    "pt": "Krishnaya Vasudevaya",
+    "id": "Krishnaya Vasudevaya",
+    "th": "กฤษณายะ วาสุเทวายะ"
   },
   "mantras": [
     {
       "id": "krishnaya_vasudevaya",
       "title": {
         "hi": "कृष्णाय वासुदेवाय",
-        "en": "Krishnaya Vasudevaya"
+        "en": "Krishnaya Vasudevaya",
+        "sa": "कृष्णाय वासुदेवाय",
+        "pa": "ਕ੍ਰਿਸ਼ਨਾਯ ਵਾਸੁਦੇਵਾਯ",
+        "gu": "કૃષ્ણાય વાસુદેવાય",
+        "mr": "कृष्णाय वासुदेवाय",
+        "bn": "কৃষ্ণায় বাসুদেবায়",
+        "as": "কৃষ্ণায় বাসুদেৱায়",
+        "ta": "கிருஷ்ணாய வாஸுதேவாய",
+        "te": "కృష్ణాయ వాసుదేవాయ",
+        "kn": "ಕೃಷ್ಣಾಯ ವಾಸುದೇವಾಯ",
+        "ml": "കൃഷ്ണായ വാസുദേവായ",
+        "or": "କୃଷ୍ଣାୟ ବାସୁଦେବାୟ",
+        "ne": "कृष्णाय वासुदेवाय",
+        "fr": "Krishnaya Vasudevaya",
+        "de": "Krishnaya Vasudevaya",
+        "es": "Krishnaya Vasudevaya",
+        "pt": "Krishnaya Vasudevaya",
+        "id": "Krishnaya Vasudevaya",
+        "th": "กฤษณายะ วาสุเทวายะ"
       },
       "mantra": {
         "hi": "कृष्णाय वासुदेवाय हरये परमात्मने। प्रणतः क्लेशनाशाय गोविन्दाय नमो नमः॥",
-        "en": "Kṛṣṇāya Vāsudevāya Haraye Paramātmane Praṇataḥ Kleśanāśāya Govindāya Namo Namaḥ"
+        "en": "Kṛṣṇāya Vāsudevāya Haraye Paramātmane Praṇataḥ Kleśanāśāya Govindāya Namo Namaḥ",
+        "sa": "कृष्णाय वासुदेवाय हरये परमात्मने। प्रणतः क्लेशनाशाय गोविन्दाय नमो नमः॥",
+        "pa": "ਕ੍ਰਿਸ਼੍ਣਾਯ ਵਾਸੁਦੇਵਾਯ ਹਰਯੇ ਪਰਮਾਤ੍ਮਨੇ। ਪ੍ਰਣਤਹ ਕ੍ਲੇਸ਼ਨਾਸ਼ਾਯ ਗੋਵਿਨ੍ਦਾਯ ਨਮੋ ਨਮਹ॥",
+        "gu": "કૃષ્ણાય વાસુદેવાય હરયે પરમાત્મને। પ્રણતઃ ક્લેશનાશાય ગોવિન્દાય નમો નમઃ॥",
+        "mr": "कृष्णाय वासुदेवाय हरये परमात्मने। प्रणतः क्लेशनाशाय गोविन्दाय नमो नमः॥",
+        "bn": "কৃষ্ণায বাসুদেবায হরযে পরমাত্মনে। প্রণতঃ ক্লেশনাশায গোবিন্দায নমো নমঃ॥",
+        "as": "কৃষ্ণায ৱাসুদেৱায হৰযে পৰমাত্মনে। প্ৰণতঃ ক্লেশনাশায গোৱিন্দায নমো নমঃ॥",
+        "ta": "க்ரிஷ்ணாய வாஸுதேவாய ஹரயே பரமாத்மநே. ப்ரணதஃ க்லேஶநாஶாய கோவிந்தாய நமோ நமஃ..",
+        "te": "కృష్ణాయ వాసుదేవాయ హరయే పరమాత్మనే। ప్రణతః క్లేశనాశాయ గోవిన్దాయ నమో నమః॥",
+        "kn": "ಕೃಷ್ಣಾಯ ವಾಸುದೇವಾಯ ಹರಯೇ ಪರಮಾತ್ಮನೇ। ಪ್ರಣತಃ ಕ್ಲೇಶನಾಶಾಯ ಗೋವಿನ್ದಾಯ ನಮೋ ನಮಃ॥",
+        "ml": "കൃഷ്ണായ വാസുദേവായ ഹരയേ പരമാത്മനേ। പ്രണതഃ ക്ലേശനാശായ ഗോവിന്ദായ നമോ നമഃ॥",
+        "or": "କୃଷ୍ଣାଯ ବାସୁଦେବାଯ ହରଯେ ପରମାତ୍ମନେ। ପ୍ରଣତଃ କ୍ଲେଶନାଶାଯ ଗୋବିନ୍ଦାଯ ନମୋ ନମଃ॥",
+        "ne": "कृष्णाय वासुदेवाय हरये परमात्मने। प्रणतः क्लेशनाशाय गोविन्दाय नमो नमः॥",
+        "fr": "Kṛṣṇāya Vāsudevāya Haraye Paramātmane Praṇataḥ Kleśanāśāya Govindāya Namo Namaḥ",
+        "de": "Kṛṣṇāya Vāsudevāya Haraye Paramātmane Praṇataḥ Kleśanāśāya Govindāya Namo Namaḥ",
+        "es": "Kṛṣṇāya Vāsudevāya Haraye Paramātmane Praṇataḥ Kleśanāśāya Govindāya Namo Namaḥ",
+        "pt": "Kṛṣṇāya Vāsudevāya Haraye Paramātmane Praṇataḥ Kleśanāśāya Govindāya Namo Namaḥ",
+        "id": "Kṛṣṇāya Vāsudevāya Haraye Paramātmane Praṇataḥ Kleśanāśāya Govindāya Namo Namaḥ",
+        "th": "Kṛṣṇāya Vāsudevāya Haraye Paramātmane Praṇataḥ Kleśanāśāya Govindāya Namo Namaḥ"
       },
       "description": {
         "hi": "भगवान श्रीकृष्ण की स्तुति एवं शरणागति का प्रसिद्ध मंत्र।",
-        "en": "A renowned prayer praising Lord Krishna and seeking His protection."
+        "en": "A renowned prayer praising Lord Krishna and seeking His protection.",
+        "sa": "भगवतः श्रीकृष्णस्य स्तुतेः शरणागतेश्च प्रसिद्धः मन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ ਦੀ ਉਸਤਤ ਅਤੇ ਸ਼ਰਣਾਗਤੀ ਦਾ ਪ੍ਰਸਿੱਧ ਮੰਤਰ।",
+        "gu": "ભગવાન શ્રીકૃષ્ણની સ્તુતિ અને શરણાગતિનો પ્રસિદ્ધ મંત્ર.",
+        "mr": "भगवान श्रीकृष्णांची स्तुती आणि शरणागतीचा प्रसिद्ध मंत्र.",
+        "bn": "ভগবান শ্রীকৃষ্ণের স্তুতি ও শরণাগতির প্রসিদ্ধ মন্ত্র।",
+        "as": "ভগৱান শ্ৰীকৃষ্ণৰ স্তুতি আৰু শৰণাগতিৰ প্ৰসিদ্ধ মন্ত্ৰ।",
+        "ta": "பகவான் கிருஷ்ணரைப் போற்றி அவரிடம் அடைக்கலம் கோரும் புகழ்பெற்ற பிரார்த்தனை மந்திரம்.",
+        "te": "భగవాన్ కృష్ణుని కీర్తిస్తూ ఆయన రక్షణను కోరే ప్రసిద్ధ ప్రార్థనా మంత్రం.",
+        "kn": "ಭಗವಾನ್ ಕೃಷ್ಣನನ್ನು ಸ್ತುತಿಸುವ ಮತ್ತು ಆತನ ರಕ್ಷಣೆಯನ್ನು ಕೋರುವ ಪ್ರಸಿದ್ಧ ಪ್ರಾರ್ಥನಾ ಮಂತ್ರ.",
+        "ml": "ഭഗവാൻ കൃഷ്ണനെ സ്തുതിക്കുകയും അവിടുത്തെ സംരക്ഷണം തേടുകയും ചെയ്യുന്ന പ്രശസ്തമായ പ്രാർത്ഥനാ മന്ത്രം.",
+        "or": "ଭଗବାନ ଶ୍ରୀକୃଷ୍ଣଙ୍କ ସ୍ତୁତି ଓ ଶରଣାଗତିର ପ୍ରସିଦ୍ଧ ମନ୍ତ୍ର।",
+        "ne": "भगवान् श्रीकृष्णको स्तुति र शरणागतिको प्रसिद्ध मन्त्र।",
+        "fr": "Une prière renommée louant le Seigneur Krishna et implorant Sa protection.",
+        "de": "Ein bekanntes Gebet zum Lobpreis des Herrn Krishna und zur Bitte um Seinen Schutz.",
+        "es": "Una célebre oración que alaba al Señor Krishna y busca Su protección.",
+        "pt": "Uma renomada oração louvando o Senhor Krishna e buscando Sua proteção.",
+        "id": "Doa terkenal yang memuji Dewa Krishna dan memohon perlindungan-Nya.",
+        "th": "บทสวดอันเลื่องชื่อเพื่อสรรเสริญพระกฤษณะและขอความคุ้มครองจากพระองค์"
       },
       "meaning": {
         "hi": "मैं भगवान श्रीकृष्ण, वासुदेव, हरि एवं गोविन्द को बार-बार प्रणाम करता हूँ, जो सभी कष्टों का नाश करते हैं।",
-        "en": "I repeatedly bow to Lord Krishna, Vasudeva, Hari, and Govinda, who remove all suffering."
+        "en": "I repeatedly bow to Lord Krishna, Vasudeva, Hari, and Govinda, who remove all suffering.",
+        "sa": "सर्वक्लेशनाशकं भगवन्तं श्रीकृष्णं वासुदेवं हरिं गोविन्दं च अहं पुनः पुनः प्रणमामि।",
+        "pa": "ਮੈਂ ਭਗਵਾਨ ਸ੍ਰੀ ਕ੍ਰਿਸ਼ਨ, ਵਾਸੁਦੇਵ, ਹਰੀ ਅਤੇ ਗੋਵਿੰਦ ਨੂੰ ਵਾਰ-ਵਾਰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ, ਜੋ ਸਾਰੇ ਦੁੱਖਾਂ ਦਾ ਨਾਸ਼ ਕਰਦੇ ਹਨ।",
+        "gu": "હું સર્વ કષ્ટોનો નાશ કરનાર ભગવાન શ્રીકૃષ્ણ, વાસુદેવ, હરિ અને ગોવિંદને વારંવાર પ્રણામ કરું છું.",
+        "mr": "सर्व कष्टांचा नाश करणाऱ्या भगवान श्रीकृष्ण, वासुदेव, हरी आणि गोविंद यांना मी वारंवार प्रणाम करतो.",
+        "bn": "যিনি সকল দুঃখ-কষ্ট বিনাশ করেন, সেই ভগবান শ্রীকৃষ্ণ, বাসুদেব, হরি ও গোবিন্দকে আমি বারবার প্রণাম জানাই।",
+        "as": "যিয়ে সকলো দুখ-কষ্ট নাশ কৰে, সেই ভগৱান শ্ৰীকৃষ্ণ, বাসুদেৱ, হৰি আৰু গোবিন্দক মই বাৰম্বাৰ প্ৰণাম জনাইছোঁ।",
+        "ta": "எல்லாத் துன்பங்களையும் நீக்கும் பகவான் கிருஷ்ணர், வாசுதேவர், ஹரி மற்றும் கோவிந்தருக்கு நான் மீண்டும் மீண்டும் வணக்கம் செலுத்துகிறேன்.",
+        "te": "సకల కష్టాలను తొలగించే భగవాన్ కృష్ణుడు, వాసుదేవుడు, హరి మరియు గోవిందునికి నేను మాటిమాటికీ నమస్కరిస్తున్నాను.",
+        "kn": "ಎಲ್ಲಾ ದುಃಖಗಳನ್ನು ನಿವಾರಿಸುವ ಭಗವಾನ್ ಕೃಷ್ಣ, ವಾಸುದೇವ, ಹರಿ ಮತ್ತು ಗೋವಿಂದನಿಗೆ ನಾನು ಪದೇ ಪದೇ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "എല്ലാ ദുഃഖങ്ങളും അകറ്റുന്ന ഭഗവാൻ കൃഷ്ണൻ, വാസുദേവൻ, ഹരി, ഗോവിന്ദൻ എന്നിവരെ ഞാൻ വീണ്ടും വീണ്ടും നമസ്കരിക്കുന്നു.",
+        "or": "ସମସ୍ତ କଷ୍ଟ ନାଶ କରୁଥିବା ଭଗବାନ ଶ୍ରୀକୃଷ୍ଣ, ବାସୁଦେବ, ହରି ଏବଂ ଗୋବିନ୍ଦଙ୍କୁ ମୁଁ ବାରମ୍ବାର ପ୍ରଣାମ କରୁଛି।",
+        "ne": "सबै कष्ट नाश गर्ने भगवान् श्रीकृष्ण, वासुदेव, हरि र गोविन्दलाई म बारम्बार प्रणाम गर्दछु।",
+        "fr": "Je m'incline maintes fois devant le Seigneur Krishna, Vasudeva, Hari et Govinda, qui dissipent toute souffrance.",
+        "de": "Ich verneige mich immer wieder vor dem Herrn Krishna, Vasudeva, Hari und Govinda, die alles Leid beseitigen.",
+        "es": "Me inclino repetidamente ante el Señor Krishna, Vasudeva, Hari y Govinda, quienes eliminan todo sufrimiento.",
+        "pt": "Eu me curvo repetidamente diante do Senhor Krishna, Vasudeva, Hari e Govinda, que removem todo sofrimento.",
+        "id": "Saya berulang kali bersujud kepada Dewa Krishna, Vasudeva, Hari, dan Govinda, yang melenyapkan segala penderitaan.",
+        "th": "ข้าพเจ้าขอนอบน้อมซ้ำแล้วซ้ำเล่าแด่พระกฤษณะ พระวาสุเทพ พระหริ และพระโควินทะ ผู้ทรงขจัดความทุกข์ทั้งปวง"
       },
       "keywords": {
         "hi": [
@@ -45,6 +135,114 @@
           "kishen",
           "krsna",
           "radhe krishan"
+        ],
+        "sa": [
+          "कृष्णाय वासुदेवाय",
+          "गोविन्दः",
+          "हरिः",
+          "कृष्णः"
+        ],
+        "pa": [
+          "ਕ੍ਰਿਸ਼ਨਾਯ ਵਾਸੁਦੇਵਾਯ",
+          "ਗੋਵਿੰਦ",
+          "ਹਰੀ",
+          "ਕ੍ਰਿਸ਼ਨ"
+        ],
+        "gu": [
+          "કૃષ્ણાય વાસુદેવાય",
+          "ગોવિંદ",
+          "હરિ",
+          "કૃષ્ણ"
+        ],
+        "mr": [
+          "कृष्णाय वासुदेवाय",
+          "गोविंद",
+          "हरी",
+          "कृष्ण"
+        ],
+        "bn": [
+          "কৃষ্ণায় বাসুদেবায়",
+          "গোবিন্দ",
+          "হরি",
+          "কৃষ্ণ"
+        ],
+        "as": [
+          "কৃষ্ণায় বাসুদেৱায়",
+          "গোবিন্দ",
+          "হৰি",
+          "কৃষ্ণ"
+        ],
+        "ta": [
+          "கிருஷ்ணாய வாஸுதேவாய",
+          "கோவிந்தர்",
+          "ஹரி",
+          "கிருஷ்ணர்"
+        ],
+        "te": [
+          "కృష్ణాయ వాసుదేవాయ",
+          "గోవింద",
+          "హరి",
+          "కృష్ణ"
+        ],
+        "kn": [
+          "ಕೃಷ್ಣಾಯ ವಾಸುದೇವಾಯ",
+          "ಗೋವಿಂದ",
+          "ಹರಿ",
+          "ಕೃಷ್ಣ"
+        ],
+        "ml": [
+          "കൃഷ്ണായ വാസുദേവായ",
+          "ഗോവിന്ദൻ",
+          "ഹരി",
+          "കൃഷ്ണൻ"
+        ],
+        "or": [
+          "କୃଷ୍ଣାୟ ବାସୁଦେବାୟ",
+          "ଗୋବିନ୍ଦ",
+          "ହରି",
+          "କୃଷ୍ଣ"
+        ],
+        "ne": [
+          "कृष्णाय वासुदेवाय",
+          "गोविन्द",
+          "हरि",
+          "कृष्ण"
+        ],
+        "fr": [
+          "krishnaya vasudevaya",
+          "govinda",
+          "hari",
+          "krishna"
+        ],
+        "de": [
+          "krishnaya vasudevaya",
+          "govinda",
+          "hari",
+          "krishna"
+        ],
+        "es": [
+          "krishnaya vasudevaya",
+          "govinda",
+          "hari",
+          "krishna"
+        ],
+        "pt": [
+          "krishnaya vasudevaya",
+          "govinda",
+          "hari",
+          "krishna"
+        ],
+        "id": [
+          "krishnaya vasudevaya",
+          "govinda",
+          "hari",
+          "krishna"
+        ],
+        "th": [
+          "กฤษณายะ วาสุเทวายะ",
+          "โควินทะ",
+          "หริ",
+          "พระกฤษณะ"
         ]
       },
       "audio": ""

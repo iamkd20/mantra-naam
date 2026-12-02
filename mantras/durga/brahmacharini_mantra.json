@@ -4,26 +4,116 @@
   "category": "durga",
   "title": {
     "hi": "ब्रह्मचारिणी मंत्र",
-    "en": "Brahmacharini Mantra"
+    "en": "Brahmacharini Mantra",
+    "sa": "ब्रह्मचारिणीमन्त्रः",
+    "pa": "ਬ੍ਰਹਮਚਾਰਿਣੀ ਮੰਤਰ",
+    "gu": "બ્રહ્મચારિણી મંત્ર",
+    "mr": "ब्रह्मचारिणी मंत्र",
+    "bn": "ব্রহ্মচারিণী মন্ত্র",
+    "as": "ব্ৰহ্মচাৰিণী মন্ত্ৰ",
+    "ta": "பிரம்மசாரிணி மந்திரம்",
+    "te": "బ్రహ్మచారిణీ మంత్రం",
+    "kn": "ಬ್ರಹ್ಮಚಾರಿಣಿ ಮಂತ್ರ",
+    "ml": "ബ്രഹ്മചാരിണി മന്ത്രം",
+    "or": "ବ୍ରହ୍ମଚାରିଣୀ ମନ୍ତ୍ର",
+    "ne": "ब्रह्मचारिणी मन्त्र",
+    "fr": "Mantra de Brahmacharini",
+    "de": "Brahmacharini-Mantra",
+    "es": "Mantra de Brahmacharini",
+    "pt": "Mantra de Brahmacharini",
+    "id": "Mantra Brahmacharini",
+    "th": "มนต์พระแม่พรหมจาริณี"
   },
   "mantras": [
     {
       "id": "brahmacharini_mantra",
       "title": {
         "hi": "ब्रह्मचारिणी मंत्र",
-        "en": "Brahmacharini Mantra"
+        "en": "Brahmacharini Mantra",
+        "sa": "ब्रह्मचारिणीमन्त्रः",
+        "pa": "ਬ੍ਰਹਮਚਾਰਿਣੀ ਮੰਤਰ",
+        "gu": "બ્રહ્મચારિણી મંત્ર",
+        "mr": "ब्रह्मचारिणी मंत्र",
+        "bn": "ব্রহ্মচারিণী মন্ত্র",
+        "as": "ব্ৰহ্মচাৰিণী মন্ত্ৰ",
+        "ta": "பிரம்மசாரிணி மந்திரம்",
+        "te": "బ్రహ్మచారిణీ మంత్రం",
+        "kn": "ಬ್ರಹ್ಮಚಾರಿಣಿ ಮಂತ್ರ",
+        "ml": "ബ്രഹ്മചാരിണി മന്ത്രം",
+        "or": "ବ୍ରହ୍ମଚାରିଣୀ ମନ୍ତ୍ର",
+        "ne": "ब्रह्मचारिणी मन्त्र",
+        "fr": "Mantra de Brahmacharini",
+        "de": "Brahmacharini-Mantra",
+        "es": "Mantra de Brahmacharini",
+        "pt": "Mantra de Brahmacharini",
+        "id": "Mantra Brahmacharini",
+        "th": "มนต์พระแม่พรหมจาริณี"
       },
       "mantra": {
         "hi": "ॐ देवी ब्रह्मचारिण्यै नमः॥",
-        "en": "Om Devī Brahmacāriṇyai Namaḥ"
+        "en": "Om Devī Brahmacāriṇyai Namaḥ",
+        "sa": "ॐ देवी ब्रह्मचारिण्यै नमः॥",
+        "pa": "ॐ ਦੇਵੀ ਬ੍ਰਹ੍ਮਚਾਰਿਣ੍ਯੈ ਨਮਹ॥",
+        "gu": "ૐ દેવી બ્રહ્મચારિણ્યૈ નમઃ॥",
+        "mr": "ॐ देवी ब्रह्मचारिण्यै नमः॥",
+        "bn": "ॐ দেবী ব্রহ্মচারিণ্যৈ নমঃ॥",
+        "as": "ॐ দেৱী ব্ৰহ্মচাৰিণ্যৈ নমঃ॥",
+        "ta": "ஓம் தேவீ ப்ரஹ்மசாரிண்யை நமஃ..",
+        "te": "ఓం దేవీ బ్రహ్మచారిణ్యై నమః॥",
+        "kn": "ಓಂ ದೇವೀ ಬ್ರಹ್ಮಚಾರಿಣ್ಯೈ ನಮಃ॥",
+        "ml": "ഓം ദേവീ ബ്രഹ്മചാരിണ്യൈ നമഃ॥",
+        "or": "ଓଁ ଦେବୀ ବ୍ରହ୍ମଚାରିଣ୍ଯୈ ନମଃ॥",
+        "ne": "ॐ देवी ब्रह्मचारिण्यै नमः॥",
+        "fr": "Om Devī Brahmacāriṇyai Namaḥ",
+        "de": "Om Devī Brahmacāriṇyai Namaḥ",
+        "es": "Om Devī Brahmacāriṇyai Namaḥ",
+        "pt": "Om Devī Brahmacāriṇyai Namaḥ",
+        "id": "Om Devī Brahmacāriṇyai Namaḥ",
+        "th": "Om Devī Brahmacāriṇyai Namaḥ"
       },
       "description": {
         "hi": "माँ ब्रह्मचारिणी नवदुर्गा का द्वितीय स्वरूप हैं। वे तप, संयम, ज्ञान और साधना की अधिष्ठात्री हैं।",
-        "en": "Goddess Brahmacharini is the second form of Navadurga and symbolizes penance, discipline, wisdom, and spiritual practice."
+        "en": "Goddess Brahmacharini is the second form of Navadurga and symbolizes penance, discipline, wisdom, and spiritual practice.",
+        "sa": "माता ब्रह्मचारिणी नवदुर्गायाः द्वितीयं स्वरूपम् अस्ति। सा तपसः, संयमस्य, ज्ञानस्य, साधनायाश्च अधिष्ठात्री।",
+        "pa": "ਮਾਂ ਬ੍ਰਹਮਚਾਰਿਣੀ ਨਵਦੁਰਗਾ ਦਾ ਦੂਜਾ ਸਰੂਪ ਹਨ। ਉਹ ਤਪ, ਸੰਜਮ, ਗਿਆਨ ਅਤੇ ਸਾਧਨਾ ਦੀ ਅਧਿਸ਼ਠਾਤਰੀ ਹਨ।",
+        "gu": "માતા બ્રહ્મચારિણી નવદુર્ગાનું દ્વિતીય સ્વરૂપ છે. તેઓ તપ, સંયમ, જ્ઞાન અને સાધનાનાં અધિષ્ઠાત્રી છે.",
+        "mr": "माँ ब्रह्मचारिणी नवदुर्गाचे द्वितीय रूप आहे. त्या तप, संयम, ज्ञान आणि साधनेच्या अधिष्ठात्री आहेत.",
+        "bn": "মা ব্রহ্মচারিণী নবদুর্গার দ্বিতীয় স্বরূপ। তিনি তপ, সংযম, জ্ঞান ও সাধনার অধিষ্ঠাত্রী।",
+        "as": "মা ব্ৰহ্মচাৰিণী নৱদুৰ্গাৰ দ্বিতীয় স্বৰূপ। তেওঁ তপ, সংযম, জ্ঞান আৰু সাধনাৰ অধিষ্ঠাত্ৰী।",
+        "ta": "அன்னை பிரம்மசாரிணி நவதுர்கையின் இரண்டாவது வடிவம் ஆவார். அவர் தவம், கட்டுப்பாடு, ஞானம் மற்றும் ஆன்மீக சாதனையின் அதிபதி.",
+        "te": "బ్రహ్మచారిణీ మాత నవదుర్గలలో రెండవ స్వరూపం. ఆమె తపస్సు, సంయమనం, జ్ఞానం మరియు సాధనకు అధిష్ఠాత్రి.",
+        "kn": "ಮಾತೆ ಬ್ರಹ್ಮಚಾರಿಣಿ ನವದುರ್ಗೆಯ ಎರಡನೆಯ ಸ್ವರೂಪ. ಆಕೆ ತಪಸ್ಸು, ಸಂಯಮ, ಜ್ಞಾನ ಮತ್ತು ಸಾಧನೆಯ ಅಧಿಷ್ಠಾತ್ರಿ.",
+        "ml": "മാതാ ബ്രഹ്മചാരിണി നവദുർഗ്ഗയുടെ രണ്ടാമത്തെ സ്വരൂപമാണ്. തപസ്സ്, സംയമനം, ജ്ഞാനം, സാധന എന്നിവയുടെ അധിഷ്ഠാത്രിയാണ് അവിടുന്ന്.",
+        "or": "ମାଆ ବ୍ରହ୍ମଚାରିଣୀ ନବଦୁର୍ଗାଙ୍କର ଦ୍ୱିତୀୟ ସ୍ୱରୂପ। ସେ ତପ, ସଂଯମ, ଜ୍ଞାନ ଏବଂ ସାଧନାର ଅଧିଷ୍ଠାତ୍ରୀ।",
+        "ne": "माँ ब्रह्मचारिणी नवदुर्गाको द्वितीय स्वरूप हुन्। उनी तप, संयम, ज्ञान र साधनाकी अधिष्ठात्री हुन्।",
+        "fr": "La Déesse Brahmacharini est la deuxième forme de Navadurga et symbolise l’ascèse, la discipline, la sagesse et la pratique spirituelle.",
+        "de": "Göttin Brahmacharini ist die zweite Form der Navadurga und steht für Askese, Selbstbeherrschung, Weisheit und spirituelle Übung.",
+        "es": "La Diosa Brahmacharini es la segunda forma de Navadurga y simboliza la penitencia, la disciplina, la sabiduría y la práctica espiritual.",
+        "pt": "A Deusa Brahmacharini é a segunda forma de Navadurga e simboliza a penitência, a disciplina, a sabedoria e a prática espiritual.",
+        "id": "Dewi Brahmacharini adalah wujud kedua Navadurga yang melambangkan tapa, pengendalian diri, kebijaksanaan, dan laku spiritual.",
+        "th": "พระแม่พรหมจาริณีทรงเป็นปางที่สองของนวทุรคา และทรงเป็นสัญลักษณ์แห่งตบะ วินัย ปัญญา และการบำเพ็ญเพียรทางจิตวิญญาณ"
       },
       "meaning": {
         "hi": "मैं तपस्विनी माँ ब्रह्मचारिणी को प्रणाम करता हूँ।",
-        "en": "I bow to Goddess Brahmacharini, the embodiment of penance and austerity."
+        "en": "I bow to Goddess Brahmacharini, the embodiment of penance and austerity.",
+        "sa": "अहं तपस्विनीं मातरं ब्रह्मचारिणीं प्रणमामि।",
+        "pa": "ਮੈਂ ਤਪੱਸਵਿਨੀ ਮਾਂ ਬ੍ਰਹਮਚਾਰਿਣੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું તપસ્વિની માતા બ્રહ્મચારિણીને પ્રણામ કરું છું.",
+        "mr": "मी तपस्विनी माँ ब्रह्मचारिणीला वंदन करतो.",
+        "bn": "আমি তপস্বিনী মা ব্রহ্মচারিণীকে প্রণাম করি।",
+        "as": "মই তপস্বিনী মা ব্ৰহ্মচাৰিণীক প্ৰণাম জনাইছোঁ।",
+        "ta": "தவத்தின் வடிவான அன்னை பிரம்மசாரிணியை நான் வணங்குகிறேன்.",
+        "te": "తపస్విని అయిన బ్రహ్మచారిణీ మాతకు నేను నమస్కరిస్తున్నాను.",
+        "kn": "ತಪಸ್ವಿನಿಯಾದ ಮಾತೆ ಬ್ರಹ್ಮಚಾರಿಣಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "തപസ്വിനിയായ മാതാ ബ്രഹ്മചാരിണിയെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ତପସ୍ୱିନୀ ମାଆ ବ୍ରହ୍ମଚାରିଣୀଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म तपस्विनी माँ ब्रह्मचारिणीलाई प्रणाम गर्दछु।",
+        "fr": "Je m’incline devant la Déesse Brahmacharini, incarnation de l’ascèse et de la dévotion.",
+        "de": "Ich verneige mich vor Göttin Brahmacharini, der Verkörperung von Askese und Entsagung.",
+        "es": "Me inclino ante la Diosa Brahmacharini, encarnación de la penitencia y la austeridad.",
+        "pt": "Eu me inclino diante da Deusa Brahmacharini, a personificação da penitência e da austeridade.",
+        "id": "Aku bersujud kepada Dewi Brahmacharini, perwujudan ketekunan tapa dan kesucian.",
+        "th": "ข้าพเจ้าขอน้อมสักการะพระแม่พรหมจาริณี ผู้ทรงเป็นองค์แห่งตบะและความเพียรอันบริสุทธิ์"
       },
       "keywords": {
         "hi": [
@@ -48,6 +138,132 @@
           "ya devi sarva bhuteshu",
           "sarva mangal mangalye",
           "om aing hring kling"
+        ],
+        "sa": [
+          "ब्रह्मचारिणी",
+          "द्वितीयनवरात्रः",
+          "तपस्विनी",
+          "मन्त्रः",
+          "दुर्गा"
+        ],
+        "pa": [
+          "ਬ੍ਰਹਮਚਾਰਿਣੀ",
+          "ਦੂਜਾ ਨਵਰਾਤਰਾ",
+          "ਤਪੱਸਵਿਨੀ",
+          "ਮੰਤਰ",
+          "ਦੁਰਗਾ"
+        ],
+        "gu": [
+          "બ્રહ્મચારિણી",
+          "દ્વિતીય નવરાત્ર",
+          "તપસ્વિની",
+          "મંત્ર",
+          "દુર્ગા"
+        ],
+        "mr": [
+          "ब्रह्मचारिणी",
+          "द्वितीय नवरात्र",
+          "तपस्विनी",
+          "मंत्र",
+          "दुर्गा"
+        ],
+        "bn": [
+          "ব্রহ্মচারিণী",
+          "দ্বিতীয় নবরাত্র",
+          "তপস্বিনী",
+          "মন্ত্র",
+          "দুর্গা"
+        ],
+        "as": [
+          "ব্ৰহ্মচাৰিণী",
+          "দ্বিতীয় নৱৰাত্ৰ",
+          "তপস্বিনী",
+          "মন্ত্ৰ",
+          "দুৰ্গা"
+        ],
+        "ta": [
+          "பிரம்மசாரிணி",
+          "இரண்டாம் நவராத்திரி",
+          "தவ வடிவம்",
+          "மந்திரம்",
+          "துர்கா"
+        ],
+        "te": [
+          "బ్రహ్మచారిణి",
+          "రెండవ నవదుర్గ",
+          "తపస్విని",
+          "మంత్రం",
+          "దుర్గా"
+        ],
+        "kn": [
+          "ಬ್ರಹ್ಮಚಾರಿಣಿ",
+          "ಎರಡನೇ ನವರಾತ್ರಿ",
+          "ತಪಸ್ವಿನಿ",
+          "ಮಂತ್ರ",
+          "ದುರ್ಗಾ"
+        ],
+        "ml": [
+          "ബ്രഹ്മചാരിണി",
+          "രണ്ടാം നവദുർഗ്ഗ",
+          "തപസ്വിനി",
+          "മന്ത്രം",
+          "ദുർഗ്ഗ"
+        ],
+        "or": [
+          "ବ୍ରହ୍ମଚାରିଣୀ",
+          "ଦ୍ୱିତୀୟ ନବରାତ୍ର",
+          "ତପସ୍ୱିନୀ",
+          "ମନ୍ତ୍ର",
+          "ଦୁର୍ଗା"
+        ],
+        "ne": [
+          "ब्रह्मचारिणी",
+          "द्वितीय नवरात्र",
+          "तपस्विनी",
+          "मन्त्र",
+          "दुर्गा"
+        ],
+        "fr": [
+          "brahmacharini",
+          "deuxième navadurga",
+          "pénitence",
+          "durga",
+          "mantra"
+        ],
+        "de": [
+          "brahmacharini",
+          "zweite navadurga",
+          "askese",
+          "durga",
+          "mantra"
+        ],
+        "es": [
+          "brahmacharini",
+          "segunda navadurga",
+          "penitencia",
+          "durga",
+          "mantra"
+        ],
+        "pt": [
+          "brahmacharini",
+          "segunda navadurga",
+          "penitência",
+          "durga",
+          "mantra"
+        ],
+        "id": [
+          "brahmacharini",
+          "navadurga kedua",
+          "tapa",
+          "durga",
+          "mantra"
+        ],
+        "th": [
+          "พรหมจาริณี",
+          "นวทุรคา",
+          "นวราตรี",
+          "พระแม่ทุรคา",
+          "มนต์"
         ]
       },
       "audio": "",

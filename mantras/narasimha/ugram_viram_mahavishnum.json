@@ -4,26 +4,116 @@
   "category": "narasimha",
   "title": {
     "hi": "उग्रं वीरं महाविष्णुं",
-    "en": "Ugram Viram Mahavishnum"
+    "en": "Ugram Viram Mahavishnum",
+    "sa": "उग्रं वीरं महाविष्णुम्",
+    "pa": "ਉਗਰੰ ਵੀਰੰ ਮਹਾਵਿਸ਼ਨੁਮ",
+    "gu": "ઉગ્રં વીરં મહાવિષ્ણુમ્",
+    "mr": "उग्रं वीरं महाविष्णुं",
+    "bn": "উগ্রং বীরং মহাবিষ্ণুং",
+    "as": "উগ্ৰং বীৰং মহাবিষ্ণুং",
+    "ta": "உக்ரம் வீரம் மஹாவிஷ்ணும்",
+    "te": "ఉగ్రం వీరం మహావిష్ణుం",
+    "kn": "ಉಗ್ರಂ ವೀರಂ ಮಹಾವಿಷ್ಣುಂ",
+    "ml": "ഉഗ്രം വീരം മഹാവിഷ്ണും",
+    "or": "ଉଗ୍ରଂ ବୀରଂ ମହାବିଷ୍ଣୁଂ",
+    "ne": "उग्रं वीरं महाविष्णुं",
+    "fr": "Ugram Viram Mahavishnum",
+    "de": "Ugram Viram Mahavishnum",
+    "es": "Ugram Viram Mahavishnum",
+    "pt": "Ugram Viram Mahavishnum",
+    "id": "Ugram Viram Mahavishnum",
+    "th": "อุครัม วีรัม มหาวิษณุม"
   },
   "mantras": [
     {
       "id": "ugram_viram_mahavishnum",
       "title": {
         "hi": "उग्रं वीरं महाविष्णुं",
-        "en": "Ugram Viram Mahavishnum"
+        "en": "Ugram Viram Mahavishnum",
+        "sa": "उग्रं वीरं महाविष्णुम्",
+        "pa": "ਉਗਰੰ ਵੀਰੰ ਮਹਾਵਿਸ਼ਨੁਮ",
+        "gu": "ઉગ્રં વીરં મહાવિષ્ણુમ્",
+        "mr": "उग्रं वीरं महाविष्णुं",
+        "bn": "উগ্রং বীরং মহাবিষ্ণুং",
+        "as": "উগ্ৰং বীৰং মহাবিষ্ণুং",
+        "ta": "உக்ரம் வீரம் மஹாவிஷ்ணும்",
+        "te": "ఉగ్రం వీరం మహావిష్ణుం",
+        "kn": "ಉಗ್ರಂ ವೀರಂ ಮಹಾವಿಷ್ಣುಂ",
+        "ml": "ഉഗ്രം വീരം മഹാവിഷ്ണും",
+        "or": "ଉଗ୍ରଂ ବୀରଂ ମହାବିଷ୍ଣୁଂ",
+        "ne": "उग्रं वीरं महाविष्णुं",
+        "fr": "Ugram Viram Mahavishnum",
+        "de": "Ugram Viram Mahavishnum",
+        "es": "Ugram Viram Mahavishnum",
+        "pt": "Ugram Viram Mahavishnum",
+        "id": "Ugram Viram Mahavishnum",
+        "th": "อุครัม วีรัม มหาวิษณุม"
       },
       "mantra": {
         "hi": "उग्रं वीरं महाविष्णुं ज्वलन्तं सर्वतोमुखम्। नृसिंहं भीषणं भद्रं मृत्युर्मृत्युं नमाम्यहम्॥",
-        "en": "Ugraṁ Vīraṁ Mahāviṣṇuṁ Jvalantaṁ Sarvatomukham Nṛsiṁhaṁ Bhīṣaṇaṁ Bhadraṁ Mṛtyor Mṛtyuṁ Namāmyaham"
+        "en": "Ugraṁ Vīraṁ Mahāviṣṇuṁ Jvalantaṁ Sarvatomukham Nṛsiṁhaṁ Bhīṣaṇaṁ Bhadraṁ Mṛtyor Mṛtyuṁ Namāmyaham",
+        "sa": "उग्रं वीरं महाविष्णुं ज्वलन्तं सर्वतोमुखम्। नृसिंहं भीषणं भद्रं मृत्युर्मृत्युं नमाम्यहम्॥",
+        "pa": "ਉਗ੍ਰਂ ਵੀਰਂ ਮਹਾਵਿਸ਼੍ਣੁਂ ਜ੍ਵਲਨ੍ਤਂ ਸਰ੍ਵਤੋਮੁਖਮ੍। ਨ੍ਰਿਸਿਂਹਂ ਭੀਸ਼ਣਂ ਭਦ੍ਰਂ ਮ੍ਰਿਤ੍ਯੁਰ੍ਮ੍ਰਿਤ੍ਯੁਂ ਨਮਾਮ੍ਯਹਮ੍॥",
+        "gu": "ઉગ્રં વીરં મહાવિષ્ણું જ્વલન્તં સર્વતોમુખમ્। નૃસિંહં ભીષણં ભદ્રં મૃત્યુર્મૃત્યું નમામ્યહમ્॥",
+        "mr": "उग्रं वीरं महाविष्णुं ज्वलन्तं सर्वतोमुखम्। नृसिंहं भीषणं भद्रं मृत्युर्मृत्युं नमाम्यहम्॥",
+        "bn": "উগ্রং বীরং মহাবিষ্ণুং জ্বলন্তং সর্বতোমুখম্। নৃসিংহং ভীষণং ভদ্রং মৃত্যুর্মৃত্যুং নমাম্যহম্॥",
+        "as": "উগ্ৰং ৱীৰং মহাৱিষ্ণুং জ্ৱলন্তং সৰ্ৱতোমুখম্। নৃসিংহং ভীষণং ভদ্ৰং মৃত্যুৰ্মৃত্যুং নমাম্যহম্॥",
+        "ta": "உக்ரம் வீரம் மஹாவிஷ்ணும் ஜ்வலந்தம் ஸர்வதோமுகம். ந்ரிஸிம்ஹம் பீஷணம் பத்ரம் ம்ரித்யுர்ம்ரித்யும் நமாம்யஹம்..",
+        "te": "ఉగ్రం వీరం మహావిష్ణుం జ్వలన్తం సర్వతోముఖమ్। నృసింహం భీషణం భద్రం మృత్యుర్మృత్యుం నమామ్యహమ్॥",
+        "kn": "ಉಗ್ರಂ ವೀರಂ ಮಹಾವಿಷ್ಣುಂ ಜ್ವಲನ್ತಂ ಸರ್ವತೋಮುಖಮ್। ನೃಸಿಂಹಂ ಭೀಷಣಂ ಭದ್ರಂ ಮೃತ್ಯುರ್ಮೃತ್ಯುಂ ನಮಾಮ್ಯಹಮ್॥",
+        "ml": "ഉഗ്രം വീരം മഹാവിഷ്ണും ജ്വലന്തം സര്വതോമുഖമ്। നൃസിംഹം ഭീഷണം ഭദ്രം മൃത്യുര്മൃത്യും നമാമ്യഹമ്॥",
+        "or": "ଉଗ୍ରଂ ବୀରଂ ମହାବିଷ୍ଣୁଂ ଜ୍ବଲନ୍ତଂ ସର୍ବତୋମୁଖମ୍। ନୃସିଂହଂ ଭୀଷଣଂ ଭଦ୍ରଂ ମୃତ୍ଯୁର୍ମୃତ୍ଯୁଂ ନମାମ୍ଯହମ୍॥",
+        "ne": "उग्रं वीरं महाविष्णुं ज्वलन्तं सर्वतोमुखम्। नृसिंहं भीषणं भद्रं मृत्युर्मृत्युं नमाम्यहम्॥",
+        "fr": "Ugraṁ Vīraṁ Mahāviṣṇuṁ Jvalantaṁ Sarvatomukham Nṛsiṁhaṁ Bhīṣaṇaṁ Bhadraṁ Mṛtyor Mṛtyuṁ Namāmyaham",
+        "de": "Ugraṁ Vīraṁ Mahāviṣṇuṁ Jvalantaṁ Sarvatomukham Nṛsiṁhaṁ Bhīṣaṇaṁ Bhadraṁ Mṛtyor Mṛtyuṁ Namāmyaham",
+        "es": "Ugraṁ Vīraṁ Mahāviṣṇuṁ Jvalantaṁ Sarvatomukham Nṛsiṁhaṁ Bhīṣaṇaṁ Bhadraṁ Mṛtyor Mṛtyuṁ Namāmyaham",
+        "pt": "Ugraṁ Vīraṁ Mahāviṣṇuṁ Jvalantaṁ Sarvatomukham Nṛsiṁhaṁ Bhīṣaṇaṁ Bhadraṁ Mṛtyor Mṛtyuṁ Namāmyaham",
+        "id": "Ugraṁ Vīraṁ Mahāviṣṇuṁ Jvalantaṁ Sarvatomukham Nṛsiṁhaṁ Bhīṣaṇaṁ Bhadraṁ Mṛtyor Mṛtyuṁ Namāmyaham",
+        "th": "Ugraṁ Vīraṁ Mahāviṣṇuṁ Jvalantaṁ Sarvatomukham Nṛsiṁhaṁ Bhīṣaṇaṁ Bhadraṁ Mṛtyor Mṛtyuṁ Namāmyaham"
       },
       "description": {
         "hi": "भगवान नृसिंह का अत्यंत प्रसिद्ध रक्षा एवं अभय प्रदान करने वाला स्तोत्र मंत्र।",
-        "en": "A renowned protective mantra of Lord Narasimha invoking courage, protection, and fearlessness."
+        "en": "A renowned protective mantra of Lord Narasimha invoking courage, protection, and fearlessness.",
+        "sa": "भगवतः नृसिंहस्य अत्यन्तं प्रसिद्धः रक्षाम् अभयं च प्रदः स्तोत्रमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਨਰਸਿੰਘ ਦਾ ਬਹੁਤ ਹੀ ਪ੍ਰਸਿੱਧ ਰੱਖਿਆ ਅਤੇ ਨਿਰਭੈਤਾ ਪ੍ਰਦਾਨ ਕਰਨ ਵਾਲਾ ਸਤੋਤਰ ਮੰਤਰ।",
+        "gu": "ભગવાન નૃસિંહનો અત્યંત પ્રસિદ્ધ રક્ષણ અને અભય પ્રદાન કરતો સ્તોત્ર મંત્ર.",
+        "mr": "भगवान नृसिंहांचा अत्यंत प्रसिद्ध रक्षण आणि अभय देणारा स्तोत्र मंत्र.",
+        "bn": "ভগবান নৃসিংহের অত্যন্ত প্রসিদ্ধ রক্ষা ও অভয় প্রদানকারী স্তোত্র মন্ত্র।",
+        "as": "ভগৱান নৃসিংহৰ অত্যন্ত প্ৰসিদ্ধ সুৰক্ষা আৰু অভয় প্ৰদানকাৰী স্তোত্ৰ মন্ত্ৰ।",
+        "ta": "துணிச்சல், பாதுகாப்பு மற்றும் அச்சமின்மையை அருளும் பகவான் நரசிம்மரின் புகழ்பெற்ற கவச மந்திரம்.",
+        "te": "ధైర్యం, రక్షణ మరియు అభయాన్ని ప్రసాదించే భగవాన్ నరసింహుని ప్రసిద్ధ రక్షా మంత్రం.",
+        "kn": "ಧೈರ್ಯ, ರಕ್ಷಣೆ ಮತ್ತು ಅಭಯವನ್ನು ನೀಡುವ ಭಗವಾನ್ ನರಸಿಂಹನ ಪ್ರಸಿದ್ಧ ರಕ್ಷಣಾ ಮಂತ್ರ.",
+        "ml": "ധൈര്യവും സംരക്ഷണവും നിർഭയത്വവും നൽകുന്ന ഭഗവാൻ നരസിംഹത്തിന്റെ പ്രശസ്തമായ രക്ഷാമന്ത്രം.",
+        "or": "ଭଗବାନ ନୃସିଂହଙ୍କ ଅତ୍ୟନ୍ତ ପ୍ରସିଦ୍ଧ ସୁରକ୍ଷା ଏବଂ ଅଭୟ ପ୍ରଦାନକାରୀ ସ୍ତୋତ୍ର ମନ୍ତ୍ର।",
+        "ne": "भगवान् नृसिंहको अत्यन्त प्रसिद्ध रक्षा र अभय प्रदान गर्ने स्तोत्र मन्त्र।",
+        "fr": "Un mantra protecteur renommé du Seigneur Narasimha invoquant le courage, la protection et l'intrépidité.",
+        "de": "Ein bekanntes Schutzmantra des Herrn Narasimha, das Mut, Schutz und Furchtlosigkeit herbeiruft.",
+        "es": "Un célebre mantra protector del Señor Narasimha que invoca el valor, la protección y la ausencia de miedo.",
+        "pt": "Um renomado mantra protetor do Senhor Narasimha invocando coragem, proteção e destemor.",
+        "id": "Mantra pelindung terkenal dari Dewa Narasimha yang memohon keberanian, perlindungan, dan ketiadaan rasa takut.",
+        "th": "มนต์คุ้มครองอันเลื่องชื่อของพระนรสิงห์ เพื่ออัญเชิญความกล้าหาญ ความคุ้มครอง และความปราศจากความกลัว"
       },
       "meaning": {
         "hi": "मैं उग्र, वीर, सर्वव्यापक, तेजस्वी एवं मृत्यु के भी मृत्यु भगवान नृसिंह को प्रणाम करता हूँ।",
-        "en": "I bow to Lord Narasimha, the fierce and radiant Mahavishnu, who is the conqueror of death itself."
+        "en": "I bow to Lord Narasimha, the fierce and radiant Mahavishnu, who is the conqueror of death itself.",
+        "sa": "उग्रं वीरं सर्वव्यापकं तेजस्विनं मृत्योरपि मृत्युं भगवन्तं नृसिंहम् अहं प्रणमामि।",
+        "pa": "ਮੈਂ ਉਗਰ, ਵੀਰ, ਸਰਵ-ਵਿਆਪਕ, ਤੇਜੱਸਵੀ ਅਤੇ ਮੌਤ ਦੀ ਵੀ ਮੌਤ ਭਗਵਾਨ ਨਰਸਿੰਘ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું ઉગ્ર, વીર, સર્વવ્યાપક, તેજસ્વી અને મૃત્યુના પણ મૃત્યુ એવા ભગવાન નૃસિંહને પ્રણામ કરું છું.",
+        "mr": "मी उग्र, वीर, सर्वव्यापक, तेजस्वी आणि मृत्यूचाही मृत्यू असणाऱ्या भगवान नृसिंहांना प्रणाम करतो.",
+        "bn": "আমি উগ্র, বীর, সর্বব্যাপী, তেজস্বী এবং মৃত্যুরও মৃত্যুস্বরূপ ভগবান নৃসিংহকে প্রণাম জানাই।",
+        "as": "মই উগ্ৰ, বীৰ, সৰ্বব্যাপী, তেজস্বী আৰু মৃত্যুৰো মৃত্যুস্বৰূপ ভগৱান নৃসিংহক প্ৰণাম জনাইছোঁ।",
+        "ta": "உக்கிரமும் வீரமும் ஒளியும் கொண்டவராகவும், மரணத்திற்கே மரணமாகவும் விளங்கும் பகவான் நரசிம்மரை நான் வணங்குகிறேன்.",
+        "te": "ఉగ్రుడూ, వీరుడూ, తేజోమయుడూ మరియు మృత్యువుకే మృత్యువైన మహావిష్ణు స్వరూపుడైన భగవాన్ నరసింహునికి నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಉಗ್ರನೂ ವೀರನೂ ತೇಜಸ್ವಿಯೂ ಮೃತ್ಯುವಿಗೇ ಮೃತ್ಯುವಾದ ಮಹಾವಿಷ್ಣು ಸ್ವರೂಪಿ ಭಗವಾನ್ ನರಸಿಂಹನಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഉഗ്രനും വീരനും തേജസ്വിയും മരണത്തിന് പോലും മരണവുമായ മഹാവിഷ്ണുസ്വരൂപനായ ഭഗവാൻ നരസിംഹത്തെ ഞാൻ നമസ്കരിക്കുന്നു.",
+        "or": "ମୁଁ ଉଗ୍ର, ବୀର, ସର୍ବବ୍ୟାପକ, ତେଜସ୍ୱୀ ଏବଂ ମୃତ୍ୟୁର ମଧ୍ୟ ମୃତ୍ୟୁ ଭଗବାନ ନୃସିଂହଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म उग्र, वीर, सर्वव्यापक, तेजस्वी र मृत्युको पनि मृत्यु भगवान् नृसिंहलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le Seigneur Narasimha, le farouche et rayonnant Mahavishnu, qui est le vainqueur de la mort elle-même.",
+        "de": "Ich verneige mich vor dem Herrn Narasimha, dem grimmigen und strahlenden Mahavishnu, dem Bezwinger des Todes selbst.",
+        "es": "Me inclino ante el Señor Narasimha, el feroz y radiante Mahavishnu, quien es el vencedor de la muerte misma.",
+        "pt": "Eu me curvo diante do Senhor Narasimha, o feroz e radiante Mahavishnu, que é o conquistador da própria morte.",
+        "id": "Saya bersujud kepada Dewa Narasimha, Mahavishnu yang gagah perkasa dan bercahaya, sang penakluk kematian itu sendiri.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พระนรสิงห์ พระมหาวิษณุผู้ทรงฤทธิ์และเปล่งประกาย ผู้ทรงพิชิตแม้กระทั่งความตาย"
       },
       "keywords": {
         "hi": [
@@ -41,6 +131,114 @@
           "lakshmi narasimha",
           "prahlada",
           "ugra"
+        ],
+        "sa": [
+          "उग्रं वीरम्",
+          "नृसिंहः",
+          "महाविष्णुः",
+          "प्रह्लादः"
+        ],
+        "pa": [
+          "ਉਗਰੰ ਵੀਰਮ",
+          "ਨਰਸਿੰਘ",
+          "ਮਹਾਵਿਸ਼ਨੁ",
+          "ਪ੍ਰਹਿਲਾਦ"
+        ],
+        "gu": [
+          "ઉગ્રં વીરમ્",
+          "નૃસિંહ",
+          "મહાવિષ્ણુ",
+          "પ્રહલાદ"
+        ],
+        "mr": [
+          "उग्रं वीरम्",
+          "नृसिंह",
+          "महाविष्णू",
+          "प्रल्हाद"
+        ],
+        "bn": [
+          "উগ্রং বীরম্",
+          "নৃসিংহ",
+          "মহাবিষ্ণু",
+          "প্রহ্লাদ"
+        ],
+        "as": [
+          "উগ্ৰং বীৰম্",
+          "নৃসিংহ",
+          "মহাবিষ্ণু",
+          "প্ৰহ্লাদ"
+        ],
+        "ta": [
+          "உக்ரம் வீரம்",
+          "நரசிம்மர்",
+          "மஹாவிஷ்ணு",
+          "பிரகலாதன்"
+        ],
+        "te": [
+          "ఉగ్రం వీరం",
+          "నరసింహ",
+          "మహావిష్ణు",
+          "ప్రహ్లాద"
+        ],
+        "kn": [
+          "ಉಗ್ರಂ ವೀರಂ",
+          "ನರಸಿಂಹ",
+          "ಮಹಾವಿಷ್ಣು",
+          "ಪ್ರಹ್ಲಾದ"
+        ],
+        "ml": [
+          "ഉഗ്രം വീരം",
+          "നരസിംഹം",
+          "മഹാവിഷ്ണു",
+          "പ്രഹ്ലാദൻ"
+        ],
+        "or": [
+          "ଉଗ୍ରଂ ବୀରମ୍",
+          "ନୃସିଂହ",
+          "ମହାବିଷ୍ଣୁ",
+          "ପ୍ରହ୍ଲାଦ"
+        ],
+        "ne": [
+          "उग्रं वीरम्",
+          "नृसिंह",
+          "महाविष्णु",
+          "प्रह्लाद"
+        ],
+        "fr": [
+          "ugram viram",
+          "narasimha",
+          "mahavishnu",
+          "prahlada"
+        ],
+        "de": [
+          "ugram viram",
+          "narasimha",
+          "mahavishnu",
+          "prahlada"
+        ],
+        "es": [
+          "ugram viram",
+          "narasimha",
+          "mahavishnu",
+          "prahlada"
+        ],
+        "pt": [
+          "ugram viram",
+          "narasimha",
+          "mahavishnu",
+          "prahlada"
+        ],
+        "id": [
+          "ugram viram",
+          "narasimha",
+          "mahavishnu",
+          "prahlada"
+        ],
+        "th": [
+          "อุครัม วีรัม",
+          "พระนรสิงห์",
+          "พระมหาวิษณุ",
+          "ประหลาท"
         ]
       },
       "audio": ""

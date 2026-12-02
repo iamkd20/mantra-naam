@@ -4,26 +4,116 @@
   "category": "durga",
   "title": {
     "hi": "कालरात्रि मंत्र",
-    "en": "Kalaratri Mantra"
+    "en": "Kalaratri Mantra",
+    "sa": "कालरात्रिमन्त्रः",
+    "pa": "ਕਾਲਰਾਤਰੀ ਮੰਤਰ",
+    "gu": "કાલરાત્રિ મંત્ર",
+    "mr": "कालरात्री मंत्र",
+    "bn": "কালরাত্রি মন্ত্র",
+    "as": "কালৰাত্ৰি মন্ত্ৰ",
+    "ta": "காளராத்திரி மந்திரம்",
+    "te": "కాళరాత్రి మంత్రం",
+    "kn": "ಕಾಳರಾತ್ರಿ ಮಂತ್ರ",
+    "ml": "കാളരാത്രി മന്ത്രം",
+    "or": "କାଳରାତ୍ରି ମନ୍ତ୍ର",
+    "ne": "कालरात्रि मन्त्र",
+    "fr": "Mantra de Kalaratri",
+    "de": "Kalaratri-Mantra",
+    "es": "Mantra de Kalaratri",
+    "pt": "Mantra de Kalaratri",
+    "id": "Mantra Kalaratri",
+    "th": "มนต์พระแม่กาลราตรี"
   },
   "mantras": [
     {
       "id": "kalaratri_mantra",
       "title": {
         "hi": "कालरात्रि मंत्र",
-        "en": "Kalaratri Mantra"
+        "en": "Kalaratri Mantra",
+        "sa": "कालरात्रिमन्त्रः",
+        "pa": "ਕਾਲਰਾਤਰੀ ਮੰਤਰ",
+        "gu": "કાલરાત્રિ મંત્ર",
+        "mr": "कालरात्री मंत्र",
+        "bn": "কালরাত্রি মন্ত্র",
+        "as": "কালৰাত্ৰি মন্ত্ৰ",
+        "ta": "காளராத்திரி மந்திரம்",
+        "te": "కాళరాత్రి మంత్రం",
+        "kn": "ಕಾಳರಾತ್ರಿ ಮಂತ್ರ",
+        "ml": "കാളരാത്രി മന്ത്രം",
+        "or": "କାଳରାତ୍ରି ମନ୍ତ୍ର",
+        "ne": "कालरात्रि मन्त्र",
+        "fr": "Mantra de Kalaratri",
+        "de": "Kalaratri-Mantra",
+        "es": "Mantra de Kalaratri",
+        "pt": "Mantra de Kalaratri",
+        "id": "Mantra Kalaratri",
+        "th": "มนต์พระแม่กาลราตรี"
       },
       "mantra": {
         "hi": "ॐ देवी कालरात्र्यै नमः॥",
-        "en": "Om Devī Kālarātryai Namaḥ"
+        "en": "Om Devī Kālarātryai Namaḥ",
+        "sa": "ॐ देवी कालरात्र्यै नमः॥",
+        "pa": "ॐ ਦੇਵੀ ਕਾਲਰਾਤ੍ਰ੍ਯੈ ਨਮਹ॥",
+        "gu": "ૐ દેવી કાલરાત્ર્યૈ નમઃ॥",
+        "mr": "ॐ देवी कालरात्र्यै नमः॥",
+        "bn": "ॐ দেবী কালরাত্র্যৈ নমঃ॥",
+        "as": "ॐ দেৱী কালৰাত্ৰ্যৈ নমঃ॥",
+        "ta": "ஓம் தேவீ காலராத்ர்யை நமஃ..",
+        "te": "ఓం దేవీ కాలరాత్ర్యై నమః॥",
+        "kn": "ಓಂ ದೇವೀ ಕಾಲರಾತ್ರ್ಯೈ ನಮಃ॥",
+        "ml": "ഓം ദേവീ കാലരാത്ര്യൈ നമഃ॥",
+        "or": "ଓଁ ଦେବୀ କାଲରାତ୍ର୍ଯୈ ନମଃ॥",
+        "ne": "ॐ देवी कालरात्र्यै नमः॥",
+        "fr": "Om Devī Kālarātryai Namaḥ",
+        "de": "Om Devī Kālarātryai Namaḥ",
+        "es": "Om Devī Kālarātryai Namaḥ",
+        "pt": "Om Devī Kālarātryai Namaḥ",
+        "id": "Om Devī Kālarātryai Namaḥ",
+        "th": "Om Devī Kālarātryai Namaḥ"
       },
       "description": {
         "hi": "माँ कालरात्रि नवदुर्गा का सप्तम स्वरूप हैं। वे भय, अज्ञान और नकारात्मक शक्तियों का नाश करती हैं।",
-        "en": "Goddess Kalaratri is the seventh form of Navadurga and destroys fear, ignorance, and negative forces."
+        "en": "Goddess Kalaratri is the seventh form of Navadurga and destroys fear, ignorance, and negative forces.",
+        "sa": "माता कालरात्रिः नवदुर्गायाः सप्तमं स्वरूपम् अस्ति। सा भयं, अज्ञानं, नकारात्मकशक्तीश्च नाशयति।",
+        "pa": "ਮਾਂ ਕਾਲਰਾਤਰੀ ਨਵਦੁਰਗਾ ਦਾ ਸੱਤਵਾਂ ਸਰੂਪ ਹਨ। ਉਹ ਡਰ, ਅਗਿਆਨ ਅਤੇ ਨਕਾਰਾਤਮਕ ਸ਼ਕਤੀਆਂ ਦਾ ਨਾਸ਼ ਕਰਦੇ ਹਨ।",
+        "gu": "માતા કાલરાત્રિ નવદુર્ગાનું સપ્તમ સ્વરૂપ છે. તેઓ ભય, અજ્ઞાન અને નકારાત્મક શક્તિઓનો નાશ કરે છે.",
+        "mr": "माँ कालरात्री नवदुर्गाचे सप्तम रूप आहे. त्या भय, अज्ञान आणि नकारात्मक शक्तींचा नाश करतात.",
+        "bn": "মা কালরাত্রি নবদুর্গার সপ্তম স্বরূপ। তিনি ভয়, অজ্ঞানতা ও নেতিবাচক শক্তির বিনাশ করেন।",
+        "as": "মা কালৰাত্ৰি নৱদুৰ্গাৰ সপ্তম স্বৰূপ। তেওঁ ভয়, অজ্ঞানতা আৰু নেতিবাচক শক্তিসমূহ নাশ কৰে।",
+        "ta": "அன்னை காளராத்திரி நவதுர்கையின் ஏழாவது வடிவம் ஆவார். அவர் அச்சம், அறியாமை மற்றும் எதிர்மறை சக்திகளை அழிக்கிறார்.",
+        "te": "కాళరాత్రి మాత నవదుర్గలలో ఏడవ స్వరూపం. ఆమె భయం, అజ్ఞానం మరియు ప్రతికూల శక్తులను నాశనం చేస్తుంది.",
+        "kn": "ಮಾತೆ ಕಾಳರಾತ್ರಿ ನವದುರ್ಗೆಯ ಏಳನೆಯ ಸ್ವರೂಪ. ಆಕೆ ಭಯ, ಅಜ್ಞಾನ ಮತ್ತು ನಕಾರಾತ್ಮಕ ಶಕ್ತಿಗಳನ್ನು ನಾಶಮಾಡುತ್ತಾಳೆ.",
+        "ml": "മാതാ കാളരാത്രി നവദുർഗ്ഗയുടെ ഏഴാമത്തെ സ്വരൂപമാണ്. അവിടുന്ന് ഭയവും അജ്ഞാനവും ദുഷ്ടശക്തികളും നശിപ്പിക്കുന്നു.",
+        "or": "ମାଆ କାଳରାତ୍ରି ନବଦୁର୍ଗାଙ୍କର ସପ୍ତମ ସ୍ୱରୂପ। ସେ ଭୟ, ଅଜ୍ଞାନ ଏବଂ ନକାରାତ୍ମକ ଶକ୍ତିର ବିନାଶ କରନ୍ତି।",
+        "ne": "माँ कालरात्रि नवदुर्गाको सप्तम स्वरूप हुन्। उनी भय, अज्ञान र नकारात्मक शक्तिहरूको नाश गर्छिन्।",
+        "fr": "La Déesse Kalaratri est la septième forme de Navadurga et détruit la peur, l’ignorance et les forces négatives.",
+        "de": "Göttin Kalaratri ist die siebte Form der Navadurga und zerstört Furcht, Unwissenheit und negative Kräfte.",
+        "es": "La Diosa Kalaratri es la séptima forma de Navadurga y destruye el miedo, la ignorancia y las fuerzas negativas.",
+        "pt": "A Deusa Kalaratri é a sétima forma de Navadurga e destrói o medo, a ignorância e as forças negativas.",
+        "id": "Dewi Kalaratri adalah wujud ketujuh Navadurga yang memusnahkan ketakutan, kebodohan batin, dan kekuatan negatif.",
+        "th": "พระแม่กาลราตรีทรงเป็นปางที่เจ็ดของนวทุรคา ผู้ทรงทำลายความหวาดกลัว อวิชชา และพลังด้านลบทั้งปวง"
       },
       "meaning": {
         "hi": "मैं माँ कालरात्रि को प्रणाम करता हूँ जो सभी भय का नाश करती हैं।",
-        "en": "I bow to Goddess Kalaratri, who removes all fear and darkness."
+        "en": "I bow to Goddess Kalaratri, who removes all fear and darkness.",
+        "sa": "अहं मातरं कालरात्रिं प्रणमामि या सर्वं भयं नाशयति।",
+        "pa": "ਮੈਂ ਮਾਂ ਕਾਲਰਾਤਰੀ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ ਜੋ ਸਾਰੇ ਡਰ ਦਾ ਨਾਸ਼ ਕਰਦੇ ਹਨ।",
+        "gu": "હું માતા કાલરાત્રિને પ્રણામ કરું છું જે સર્વ ભયનો નાશ કરે છે.",
+        "mr": "मी माँ कालरात्रीला वंदन करतो जी सर्व भयाचा नाश करते.",
+        "bn": "আমি মা কালরাত্রিকে প্রণাম করি যিনি সমস্ত ভয় বিনাশ করেন।",
+        "as": "মই মা কালৰাত্ৰিক প্ৰণাম জনাইছোঁ যিয়ে সকলো ভয় নাশ কৰে।",
+        "ta": "எல்லா அச்சத்தையும் இருளையும் நீக்கும் அன்னை காளராத்திரியை நான் வணங்குகிறேன்.",
+        "te": "సకల భయాలను మరియు అంధకారాన్ని తొలగించే కాళరాత్రి మాతకు నేను నమస్కరిస్తున్నాను.",
+        "kn": "ಸಕಲ ಭಯ ಮತ್ತು ಅಂಧಕಾರವನ್ನು ನಾಶಮಾಡುವ ಮಾತೆ ಕಾಳರಾತ್ರಿಗೆ ನಾನು ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "എല്ലാ ഭയവും അന്ധകാരവും നശിപ്പിക്കുന്ന മാതാ കാളരാത്രിയെ ഞാൻ നമിക്കുന്നു.",
+        "or": "ମୁଁ ମାଆ କାଳରାତ୍ରିଙ୍କୁ ପ୍ରଣାମ କରୁଛି ଯିଏ ସମସ୍ତ ଭୟର ବିନାଶ କରନ୍ତି।",
+        "ne": "म माँ कालरात्रिलाई प्रणाम गर्दछु जसले सबै भयको नाश गर्छिन्।",
+        "fr": "Je m’incline devant la Déesse Kalaratri, qui dissipe toute peur et toute obscurité.",
+        "de": "Ich verneige mich vor Göttin Kalaratri, die alle Furcht und Dunkelheit vertreibt.",
+        "es": "Me inclino ante la Diosa Kalaratri, quien elimina todo temor y oscuridad.",
+        "pt": "Eu me inclino diante da Deusa Kalaratri, que remove todo medo e escuridão.",
+        "id": "Aku bersujud kepada Dewi Kalaratri, yang melenyapkan segala rasa takut dan kegelapan.",
+        "th": "ข้าพเจ้าขอน้อมสักการะพระแม่กาลราตรี ผู้ทรงขจัดความกลัวและความมืดมนทั้งปวง"
       },
       "keywords": {
         "hi": [
@@ -45,6 +135,132 @@
           "ya devi sarva bhuteshu",
           "sarva mangal mangalye",
           "om aing hring kling"
+        ],
+        "sa": [
+          "कालरात्रिः",
+          "सप्तमनवरात्रः",
+          "देवीकालरात्रिः",
+          "मन्त्रः",
+          "दुर्गा"
+        ],
+        "pa": [
+          "ਕਾਲਰਾਤਰੀ",
+          "ਸੱਤਵਾਂ ਨਵਰਾਤਰਾ",
+          "ਦੇਵੀ ਕਾਲਰਾਤਰੀ",
+          "ਮੰਤਰ",
+          "ਦੁਰਗਾ"
+        ],
+        "gu": [
+          "કાલરાત્રિ",
+          "સપ્તમ નવરાત્ર",
+          "દેવી કાલરાત્રિ",
+          "મંત્ર",
+          "દુર્ગા"
+        ],
+        "mr": [
+          "कालरात्री",
+          "सप्तम नवरात्र",
+          "देवी कालरात्री",
+          "मंत्र",
+          "दुर्गा"
+        ],
+        "bn": [
+          "কালরাত্রি",
+          "সপ্তম নবরাত্র",
+          "দেবী কালরাত্রি",
+          "মন্ত্র",
+          "দুর্গা"
+        ],
+        "as": [
+          "কালৰাত্ৰি",
+          "সপ্তম নৱৰাত্ৰ",
+          "দেৱী কালৰাত্ৰি",
+          "মন্ত্ৰ",
+          "দুৰ্গা"
+        ],
+        "ta": [
+          "காளராத்திரி",
+          "ஏழாம் நவராத்திரி",
+          "தேவி காளராத்திரி",
+          "மந்திரம்",
+          "துர்கா"
+        ],
+        "te": [
+          "కాళరాత్రి",
+          "ఏడవ నవదుర్గ",
+          "దేవి కాళరాత్రి",
+          "మంత్రం",
+          "దుర్గా"
+        ],
+        "kn": [
+          "ಕಾಳರಾತ್ರಿ",
+          "ಏಳನೇ ನವರಾತ್ರಿ",
+          "ದೇವಿ ಕಾಳರಾತ್ರಿ",
+          "ಮಂತ್ರ",
+          "ದುರ್ಗಾ"
+        ],
+        "ml": [
+          "കാളരാത്രി",
+          "ഏഴാം നവദുർഗ്ഗ",
+          "ദേവി കാളരാത്രി",
+          "മന്ത്രം",
+          "ദുർഗ്ഗ"
+        ],
+        "or": [
+          "କାଳରାତ୍ରି",
+          "ସପ୍ତମ ନବରାତ୍ର",
+          "ଦେବୀ କାଳରାତ୍ରି",
+          "ମନ୍ତ୍ର",
+          "ଦୁର୍ଗା"
+        ],
+        "ne": [
+          "कालरात्रि",
+          "सप्तम नवरात्र",
+          "देवी कालरात्रि",
+          "मन्त्र",
+          "दुर्गा"
+        ],
+        "fr": [
+          "kalaratri",
+          "septième navadurga",
+          "déesse kalaratri",
+          "durga",
+          "mantra"
+        ],
+        "de": [
+          "kalaratri",
+          "siebte navadurga",
+          "göttin kalaratri",
+          "durga",
+          "mantra"
+        ],
+        "es": [
+          "kalaratri",
+          "séptima navadurga",
+          "diosa kalaratri",
+          "durga",
+          "mantra"
+        ],
+        "pt": [
+          "kalaratri",
+          "sétima navadurga",
+          "deusa kalaratri",
+          "durga",
+          "mantra"
+        ],
+        "id": [
+          "kalaratri",
+          "navadurga ketujuh",
+          "dewi kalaratri",
+          "durga",
+          "mantra"
+        ],
+        "th": [
+          "กาลราตรี",
+          "นวทุรคา",
+          "นวราตรี",
+          "พระแม่ทุรคา",
+          "มนต์"
         ]
       },
       "audio": "",

@@ -4,26 +4,116 @@
   "category": "shiva",
   "title": {
     "hi": "महा रुद्र मंत्र",
-    "en": "Maha Rudra Mantra"
+    "en": "Maha Rudra Mantra",
+    "sa": "महारुद्रमन्त्रः",
+    "pa": "ਮਹਾ ਰੁਦਰ ਮੰਤਰ",
+    "gu": "મહા રુદ્ર મંત્ર",
+    "mr": "महा रुद्र मंत्र",
+    "bn": "মহা রুদ্র মন্ত্র",
+    "as": "মহা ৰুদ্ৰ মন্ত্ৰ",
+    "ta": "மஹா ருத்ர மந்திரம்",
+    "te": "మహా రుద్ర మంత్రం",
+    "kn": "ಮಹಾ ರುದ್ರ ಮಂತ್ರ",
+    "ml": "മഹാ രുദ്ര മന്ത്രം",
+    "or": "ମହା ରୁଦ୍ର ମନ୍ତ୍ର",
+    "ne": "महा रुद्र मन्त्र",
+    "fr": "Mantra de Maha Rudra",
+    "de": "Maha-Rudra-Mantra",
+    "es": "Mantra de Maha Rudra",
+    "pt": "Mantra de Maha Rudra",
+    "id": "Mantra Maha Rudra",
+    "th": "มนต์มหารุทระ"
   },
   "mantras": [
     {
       "id": "maha_rudra_mantra",
       "title": {
         "hi": "महा रुद्र मंत्र",
-        "en": "Maha Rudra Mantra"
+        "en": "Maha Rudra Mantra",
+        "sa": "महारुद्रमन्त्रः",
+        "pa": "ਮਹਾ ਰੁਦਰ ਮੰਤਰ",
+        "gu": "મહા રુદ્ર મંત્ર",
+        "mr": "महा रुद्र मंत्र",
+        "bn": "মহা রুদ্র মন্ত্র",
+        "as": "মহা ৰুদ্ৰ মন্ত্ৰ",
+        "ta": "மஹா ருத்ர மந்திரம்",
+        "te": "మహా రుద్ర మంత్రం",
+        "kn": "ಮಹಾ ರುದ್ರ ಮಂತ್ರ",
+        "ml": "മഹാ രുദ്ര മന്ത്രം",
+        "or": "ମହା ରୁଦ୍ର ମନ୍ତ୍ର",
+        "ne": "महा रुद्र मन्त्र",
+        "fr": "Mantra de Maha Rudra",
+        "de": "Maha-Rudra-Mantra",
+        "es": "Mantra de Maha Rudra",
+        "pt": "Mantra de Maha Rudra",
+        "id": "Mantra Maha Rudra",
+        "th": "มนต์มหารุทระ"
       },
       "mantra": {
         "hi": "ॐ ह्रौं जूं सः रुद्राय नमः ॥",
-        "en": "Om Hroum Joom Sah Rudraya Namah."
+        "en": "Om Hroum Joom Sah Rudraya Namah.",
+        "sa": "ॐ ह्रौं जूं सः रुद्राय नमः ॥",
+        "pa": "ॐ ਹ੍ਰੌਂ ਜੂਂ ਸਹ ਰੁਦ੍ਰਾਯ ਨਮਹ ॥",
+        "gu": "ૐ હ્રૌં જૂં સઃ રુદ્રાય નમઃ ॥",
+        "mr": "ॐ ह्रौं जूं सः रुद्राय नमः ॥",
+        "bn": "ॐ হ্রৌং জূং সঃ রুদ্রায নমঃ ॥",
+        "as": "ॐ হ্ৰৌং জূং সঃ ৰুদ্ৰায নমঃ ॥",
+        "ta": "ஓம் ஹ்ரௌம் ஜூம் ஸஃ ருத்ராய நமஃ ..",
+        "te": "ఓం హ్రౌం జూం సః రుద్రాయ నమః ॥",
+        "kn": "ಓಂ ಹ್ರೌಂ ಜೂಂ ಸಃ ರುದ್ರಾಯ ನಮಃ ॥",
+        "ml": "ഓം ഹ്രൌം ജൂം സഃ രുദ്രായ നമഃ ॥",
+        "or": "ଓଁ ହ୍ରୌଂ ଜୂଂ ସଃ ରୁଦ୍ରାଯ ନମଃ ॥",
+        "ne": "ॐ ह्रौं जूं सः रुद्राय नमः ॥",
+        "fr": "Om Hroum Joom Sah Rudraya Namah.",
+        "de": "Om Hroum Joom Sah Rudraya Namah.",
+        "es": "Om Hroum Joom Sah Rudraya Namah.",
+        "pt": "Om Hroum Joom Sah Rudraya Namah.",
+        "id": "Om Hroum Joom Sah Rudraya Namah.",
+        "th": "Om Hroum Joom Sah Rudraya Namah."
       },
       "description": {
         "hi": "भगवान रुद्र का एक शक्तिशाली तांत्रिक मंत्र।",
-        "en": "A powerful tantrik mantra of Lord Rudra."
+        "en": "A powerful tantrik mantra of Lord Rudra.",
+        "sa": "भगवतः रुद्रस्य एकः शक्तिशाली तान्त्रिकमन्त्रः।",
+        "pa": "ਭਗਵਾਨ ਰੁਦਰ ਦਾ ਇੱਕ ਸ਼ਕਤੀਸ਼ਾਲੀ ਤਾਂਤਰਿਕ ਮੰਤਰ।",
+        "gu": "ભગવાન રુદ્રનો એક શક્તિશાળી તાંત્રિક મંત્ર.",
+        "mr": "भगवान रुद्रांचा एक शक्तिशाली तांत्रिक मंत्र.",
+        "bn": "ভগবান রুদ্রের একটি শক্তিশালী তান্ত্রিক মন্ত্র।",
+        "as": "ভগৱান ৰুদ্ৰৰ এটা শক্তিশালী তান্ত্ৰিক মন্ত্ৰ।",
+        "ta": "பகவான் ருத்ரரின் சக்திவாய்ந்த தாந்திரீக மந்திரம்.",
+        "te": "భగవాన్ రుద్రుని శక్తివంతమైన తాంత్రిక మంత్రం.",
+        "kn": "ಭಗವಾನ್ ರುದ್ರರ ಶಕ್ತಿಶಾಲಿ ತಾಂತ್ರಿಕ ಮಂತ್ರ.",
+        "ml": "ഭഗവാൻ രുദ്രന്റെ ശക്തമായ താന്ത്രിക മന്ത്രം.",
+        "or": "ଭଗବାନ ରୁଦ୍ରଙ୍କର ଏକ ଶକ୍ତିଶାଳୀ ତାନ୍ତ୍ରିକ ମନ୍ତ୍ର।",
+        "ne": "भगवान् रुद्रको एक शक्तिशाली तान्त्रिक मन्त्र।",
+        "fr": "Un puissant mantra tantrique du Seigneur Rudra.",
+        "de": "Ein kraftvolles tantrisches Mantra des Herrn Rudra.",
+        "es": "Un poderoso mantra tántrico del Señor Rudra.",
+        "pt": "Um poderoso mantra tántrico do Senhor Rudra.",
+        "id": "Mantra tantra yang kuat dari Dewa Rudra.",
+        "th": "มนต์ตันตระอันทรงพลังแห่งพระรุทระ"
       },
       "meaning": {
         "hi": "महा रुद्र को नमन।",
-        "en": "Salutations to Maha Rudra."
+        "en": "Salutations to Maha Rudra.",
+        "sa": "महारुद्राय नमः।",
+        "pa": "ਮਹਾ ਰੁਦਰ ਨੂੰ ਨਮਨ।",
+        "gu": "મહા રુદ્રને નમન.",
+        "mr": "महा रुद्राला वंदन.",
+        "bn": "মহা রুদ্রকে প্রণাম।",
+        "as": "মহা ৰুদ্ৰক প্ৰণাম।",
+        "ta": "மஹா ருத்ரருக்கு வணக்கம்.",
+        "te": "మహా రుద్రునికి నమస్కారాలు.",
+        "kn": "ಮಹಾ ರುದ್ರರಿಗೆ ನಮನಗಳು.",
+        "ml": "മഹാ രുദ്രന് നമസ്കാരം.",
+        "or": "ମହା ରୁଦ୍ରଙ୍କୁ ନମସ୍କାର।",
+        "ne": "महा रुद्रलाई नमन।",
+        "fr": "Salutations à Maha Rudra.",
+        "de": "Ehrerbietung an Maha Rudra.",
+        "es": "Saludos a Maha Rudra.",
+        "pt": "Saudações a Maha Rudra.",
+        "id": "Sembah sujud kepada Maha Rudra.",
+        "th": "ขอนอบน้อมแด่พระมหารุทระ"
       },
       "keywords": {
         "hi": [
@@ -43,6 +133,133 @@
           "har har mahadev",
           "mahamrityunjay",
           "om triyambakam yajamahe"
+        ],
+        "sa": [
+          "महारुद्रः",
+          "रुद्रः",
+          "रुद्रमन्त्रः",
+          "तान्त्रिकमन्त्रः",
+          "शिवः",
+          "महादेवः"
+        ],
+        "pa": [
+          "ਮਹਾ ਰੁਦਰ",
+          "ਰੁਦਰ",
+          "ਰੁਦਰ ਮੰਤਰ",
+          "ਸ਼ਿਵ",
+          "ਮਹਾਦੇਵ"
+        ],
+        "gu": [
+          "મહા રુદ્ર",
+          "રુદ્ર",
+          "રુદ્ર મંત્ર",
+          "શિવ",
+          "મહાદેવ"
+        ],
+        "mr": [
+          "महा रुद्र",
+          "रुद्र",
+          "रुद्र मंत्र",
+          "शिव",
+          "महादेव"
+        ],
+        "bn": [
+          "মহা রুদ্র",
+          "রুদ্র",
+          "রুদ্র মন্ত্র",
+          "শিব",
+          "মহাদেব"
+        ],
+        "as": [
+          "মহা ৰুদ্ৰ",
+          "ৰুদ্ৰ",
+          "ৰুদ্ৰ মন্ত্ৰ",
+          "শিৱ",
+          "মহাদেৱ"
+        ],
+        "ta": [
+          "மஹா ருத்ரர்",
+          "ருத்ரர்",
+          "ருத்ர மந்திரம்",
+          "சிவன்",
+          "மகாதேவன்"
+        ],
+        "te": [
+          "మహా రుద్ర",
+          "రుద్ర",
+          "రుద్ర మంత్రం",
+          "శివ",
+          "మహాదేవ"
+        ],
+        "kn": [
+          "ಮಹಾ ರುದ್ರ",
+          "ರುದ್ರ",
+          "ರುದ್ರ ಮಂತ್ರ",
+          "ಶಿವ",
+          "ಮಹಾದೇವ"
+        ],
+        "ml": [
+          "മഹാ രുദ്രൻ",
+          "രുദ്രൻ",
+          "രുദ്ര മന്ത്രം",
+          "ശിവൻ",
+          "മഹാദേവൻ"
+        ],
+        "or": [
+          "ମହା ରୁଦ୍ର",
+          "ରୁଦ୍ର",
+          "ରୁଦ୍ର ମନ୍ତ୍ର",
+          "ଶିବ",
+          "ମହାଦେବ"
+        ],
+        "ne": [
+          "महा रुद्र",
+          "रुद्र",
+          "रुद्र मन्त्र",
+          "शिव",
+          "महादेव"
+        ],
+        "fr": [
+          "maha rudra",
+          "rudra",
+          "mantra rudra",
+          "shiva",
+          "mahadev"
+        ],
+        "de": [
+          "maha rudra",
+          "rudra",
+          "rudra mantra",
+          "shiva",
+          "mahadev"
+        ],
+        "es": [
+          "maha rudra",
+          "rudra",
+          "mantra rudra",
+          "shiva",
+          "mahadev"
+        ],
+        "pt": [
+          "maha rudra",
+          "rudra",
+          "mantra rudra",
+          "shiva",
+          "mahadev"
+        ],
+        "id": [
+          "maha rudra",
+          "rudra",
+          "mantra rudra",
+          "siwa",
+          "mahadewa"
+        ],
+        "th": [
+          "มหารุทระ",
+          "พระรุทระ",
+          "มนต์รุทระ",
+          "พระศิวะ",
+          "มหาเทพ"
         ]
       },
       "audio": "maha_rudra_mantra.mp3"

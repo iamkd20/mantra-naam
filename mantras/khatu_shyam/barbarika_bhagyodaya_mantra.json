@@ -4,26 +4,116 @@
   "category": "khatu_shyam",
   "title": {
     "hi": "बर्बरीक भाग्योदय मंत्र",
-    "en": "Barbarika Bhagyodaya Mantra"
+    "en": "Barbarika Bhagyodaya Mantra",
+    "sa": "बर्बरीकभाग्योदयमन्त्रः",
+    "pa": "ਬਰਬਰੀਕ ਭਾਗ੍ਯੋਦਯ ਮੰਤਰ",
+    "gu": "બર્બરીક ભાગ્યોદય મંત્ર",
+    "mr": "बर्बरीक भाग्योदय मंत्र",
+    "bn": "বর্বরীক ভাগ্যোদয় মন্ত্র",
+    "as": "বৰ্বৰীক ভাগ্যোদয় মন্ত্ৰ",
+    "ta": "பர்பரீக பாக்யோதய மந்திரம்",
+    "te": "బర్బరీక భాగ్యోదయ మంత్రం",
+    "kn": "ಬರ್ಬರೀಕ ಭಾಗ್ಯೋದಯ ಮಂತ್ರ",
+    "ml": "ബർബരീക ഭാഗ്യോദയ മന്ത്രം",
+    "or": "ବର୍ବରୀକ ଭାଗ୍ୟୋଦୟ ମନ୍ତ୍ର",
+    "ne": "बर्बरीक भाग्योदय मन्त्र",
+    "fr": "Mantra Barbarika Bhagyodaya",
+    "de": "Barbarika-Bhagyodaya-Mantra",
+    "es": "Mantra Barbarika Bhagyodaya",
+    "pt": "Mantra Barbarika Bhagyodaya",
+    "id": "Mantra Barbarika Bhagyodaya",
+    "th": "มนต์พรพะริกะ ภาโคทยะ"
   },
   "mantras": [
     {
       "id": "barbarika_bhagyodaya_mantra",
       "title": {
         "hi": "बर्बरीक भाग्योदय मंत्र",
-        "en": "Barbarika Bhagyodaya Mantra"
+        "en": "Barbarika Bhagyodaya Mantra",
+        "sa": "बर्बरीकभाग्योदयमन्त्रः",
+        "pa": "ਬਰਬਰੀਕ ਭਾਗ੍ਯੋਦਯ ਮੰਤਰ",
+        "gu": "બર્બરીક ભાગ્યોદય મંત્ર",
+        "mr": "बर्बरीक भाग्योदय मंत्र",
+        "bn": "বর্বরীক ভাগ্যোদয় মন্ত্র",
+        "as": "বৰ্বৰীক ভাগ্যোদয় মন্ত্ৰ",
+        "ta": "பர்பரீக பாக்யோதய மந்திரம்",
+        "te": "బర్బరీక భాగ్యోదయ మంత్రం",
+        "kn": "ಬರ್ಬರೀಕ ಭಾಗ್ಯೋದಯ ಮಂತ್ರ",
+        "ml": "ബർബരീക ഭാഗ്യോദയ മന്ത്രം",
+        "or": "ବର୍ବରୀକ ଭାଗ୍ୟୋଦୟ ମନ୍ତ୍ର",
+        "ne": "बर्बरीक भाग्योदय मन्त्र",
+        "fr": "Mantra Barbarika Bhagyodaya",
+        "de": "Barbarika-Bhagyodaya-Mantra",
+        "es": "Mantra Barbarika Bhagyodaya",
+        "pt": "Mantra Barbarika Bhagyodaya",
+        "id": "Mantra Barbarika Bhagyodaya",
+        "th": "มนต์พรพะริกะ ภาโคทยะ"
       },
       "mantra": {
         "hi": "ॐ बर्बरीकाय नमः॥",
-        "en": "Om Barbarīkāya Namaḥ"
+        "en": "Om Barbarīkāya Namaḥ",
+        "sa": "ॐ बर्बरीकाय नमः॥",
+        "pa": "ॐ ਬਰ੍ਬਰੀਕਾਯ ਨਮਹ॥",
+        "gu": "ૐ બર્બરીકાય નમઃ॥",
+        "mr": "ॐ बर्बरीकाय नमः॥",
+        "bn": "ॐ বর্বরীকায নমঃ॥",
+        "as": "ॐ বৰ্বৰীকায নমঃ॥",
+        "ta": "ஓம் பர்பரீகாய நமஃ..",
+        "te": "ఓం బర్బరీకాయ నమః॥",
+        "kn": "ಓಂ ಬರ್ಬರೀಕಾಯ ನಮಃ॥",
+        "ml": "ഓം ബര്ബരീകായ നമഃ॥",
+        "or": "ଓଁ ବର୍ବରୀକାଯ ନମଃ॥",
+        "ne": "ॐ बर्बरीकाय नमः॥",
+        "fr": "Om Barbarīkāya Namaḥ",
+        "de": "Om Barbarīkāya Namaḥ",
+        "es": "Om Barbarīkāya Namaḥ",
+        "pt": "Om Barbarīkāya Namaḥ",
+        "id": "Om Barbarīkāya Namaḥ",
+        "th": "Om Barbarīkāya Namaḥ"
       },
       "description": {
         "hi": "वीर बर्बरीक (खाटूश्याम) को समर्पित सरल नाम मंत्र।",
-        "en": "A simple nama mantra dedicated to the heroic Barbarika, worshipped as Khatu Shyam Ji."
+        "en": "A simple nama mantra dedicated to the heroic Barbarika, worshipped as Khatu Shyam Ji.",
+        "sa": "वीरबर्बरीकाय (खाटूश्यामाय) समर्पितः सरलः नाममन्त्रः।",
+        "pa": "ਵੀਰ ਬਰਬਰੀਕ (ਖਾਟੂ ਸ਼ਿਆਮ) ਨੂੰ ਸਮਰਪਿਤ ਸਰਲ ਨਾਮ ਮੰਤਰ।",
+        "gu": "વીર બર્બરીક (ખાટુ શ્યામ) ને સમર્પિત સરળ નામ મંત્ર.",
+        "mr": "वीर बर्बरीक (खाटूश्याम) यांना समर्पित सोपा नाम मंत्र.",
+        "bn": "বীর বর্বরীককে (খাটু শ্যাম) সমর্পিত সরল নাম মন্ত্র।",
+        "as": "বীৰ বৰ্বৰীকক (খাটু শ্যাম) সমৰ্পিত সৰল নাম মন্ত্ৰ।",
+        "ta": "வீர பர்பரீகருக்கு (காட்டு ஷ்யாம் ஜி) அர்ப்பணிக்கப்பட்ட எளிய நாம மந்திரம்.",
+        "te": "వీర బర్బరీకునికి (ఖాటూ శ్యామ్ జీ) అంకితమైన సరళ నామ మంత్రం.",
+        "kn": "ವೀರ ಬರ್ಬರೀಕನಿಗೆ (ಖಾಟು ಶ್ಯಾಮ್ ಜಿ) ಸಮರ್ಪಿತವಾದ ಸರಳ ನಾಮ ಮಂತ್ರ.",
+        "ml": "വീര ബർബരീകന് (ഖാട്ടു ശ്യാം ജി) സമർപ്പിച്ച ലളിതമായ നാമ മന്ത്രം.",
+        "or": "ବୀର ବର୍ବରୀକ (ଖାଟୁ ଶ୍ୟାମ)ଙ୍କୁ ସମର୍ପିତ ସରଳ ନାମ ମନ୍ତ୍ର।",
+        "ne": "वीर बर्बरीक (खाटूश्याम) लाई समर्पित सरल नाम मन्त्र।",
+        "fr": "Un simple mantra de nom dédié à l'héroïque Barbarika, vénéré sous le nom de Khatu Shyam Ji.",
+        "de": "Ein einfaches Namensmantra für den heldenhaften Barbarika, verehrt als Khatu Shyam Ji.",
+        "es": "Un sencillo mantra de nombre dedicado al heroico Barbarika, venerado como Khatu Shyam Ji.",
+        "pt": "Um simples mantra de nome dedicado ao heroico Barbarika, venerado como Khatu Shyam Ji.",
+        "id": "Mantra nama sederhana yang dipersembahkan kepada Barbarika yang gagah berani, dipuja sebagai Khatu Shyam Ji.",
+        "th": "มนต์พระนามอันเรียบง่ายเพื่อบูชาพรพะริกะผู้กล้าหาญ หรือพระขาฏุศยามจี"
       },
       "meaning": {
         "hi": "मैं वीर बर्बरीक को प्रणाम करता हूँ।",
-        "en": "I bow to the noble Barbarika."
+        "en": "I bow to the noble Barbarika.",
+        "sa": "अहं वीरं बर्बरीकं प्रणमामि।",
+        "pa": "ਮੈਂ ਵੀਰ ਬਰਬਰੀਕ ਨੂੰ ਪ੍ਰਣਾਮ ਕਰਦਾ ਹਾਂ।",
+        "gu": "હું વીર બર્બરીકને પ્રણામ કરું છું.",
+        "mr": "मी वीर बर्बरीक यांना प्रणाम करतो.",
+        "bn": "আমি বীর বর্বরীককে প্রণাম জানাই।",
+        "as": "মই বীৰ বৰ্বৰীকক প্ৰণাম জনাইছোঁ।",
+        "ta": "நான் மகான் பர்பரீகரை வணங்குகிறேன்.",
+        "te": "నేను వీర బర్బరీకునికి నమస్కరిస్తున్నాను.",
+        "kn": "ನಾನು ವೀರ ಬರ್ಬರೀಕನಿಗೆ ನಮಸ್ಕರಿಸುತ್ತೇನೆ.",
+        "ml": "ഞാൻ മഹാനായ ബർബരീകനെ നമസ്കരിക്കുന്നു.",
+        "or": "ମୁଁ ବୀର ବର୍ବରୀକଙ୍କୁ ପ୍ରଣାମ କରୁଛି।",
+        "ne": "म वीर बर्बरीकलाई प्रणाम गर्दछु।",
+        "fr": "Je m'incline devant le noble Barbarika.",
+        "de": "Ich verneige mich vor dem edlen Barbarika.",
+        "es": "Me inclino ante el noble Barbarika.",
+        "pt": "Eu me curvo diante do nobre Barbarika.",
+        "id": "Saya bersujud kepada Barbarika yang mulia.",
+        "th": "ข้าพเจ้าขอนอบน้อมแด่พรพะริกะผู้ทรงเกียรติ"
       },
       "keywords": {
         "hi": [
@@ -37,6 +127,114 @@
           "fortune",
           "shyam",
           "syam"
+        ],
+        "sa": [
+          "बर्बरीकः",
+          "भाग्योदयः",
+          "श्यामः",
+          "खाटूश्यामः"
+        ],
+        "pa": [
+          "ਬਰਬਰੀਕ",
+          "ਭਾਗ੍ਯੋਦਯ",
+          "ਸ਼ਿਆਮ",
+          "ਖਾਟੂ ਸ਼ਿਆਮ"
+        ],
+        "gu": [
+          "બર્બરીક",
+          "ભાગ્યોદય",
+          "શ્યામ",
+          "ખાટુ શ્યામ"
+        ],
+        "mr": [
+          "बर्बरीक",
+          "भाग्योदय",
+          "श्याम",
+          "खाटूश्याम"
+        ],
+        "bn": [
+          "বর্বরীক",
+          "ভাগ্যোদয়",
+          "শ্যাম",
+          "খাটু শ্যাম"
+        ],
+        "as": [
+          "বৰ্বৰীক",
+          "ভাগ্যোদয়",
+          "শ্যাম",
+          "খাটু শ্যাম"
+        ],
+        "ta": [
+          "பர்பரீகர்",
+          "பாக்யோதயம்",
+          "ஷ்யாம்",
+          "காட்டு ஷ்யாம்"
+        ],
+        "te": [
+          "బర్బరీక",
+          "భాగ్యోదయ",
+          "శ్యామ్",
+          "ఖాటూ శ్యామ్"
+        ],
+        "kn": [
+          "ಬರ್ಬರೀಕ",
+          "ಭಾಗ್ಯೋದಯ",
+          "ಶ್ಯಾಮ್",
+          "ಖಾಟು ಶ್ಯಾಮ್"
+        ],
+        "ml": [
+          "ബർബരീകൻ",
+          "ഭാഗ്യോദയം",
+          "ശ്യാം",
+          "ഖാട്ടു ശ്യാം"
+        ],
+        "or": [
+          "ବର୍ବରୀକ",
+          "ଭାଗ୍ୟୋଦୟ",
+          "ଶ୍ୟାମ",
+          "ଖାଟୁ ଶ୍ୟାମ"
+        ],
+        "ne": [
+          "बर्बरीक",
+          "भाग्योदय",
+          "श्याम",
+          "खाटूश्याम"
+        ],
+        "fr": [
+          "barbarika",
+          "fortune",
+          "shyam",
+          "khatu shyam"
+        ],
+        "de": [
+          "barbarika",
+          "glück",
+          "shyam",
+          "khatu shyam"
+        ],
+        "es": [
+          "barbarika",
+          "fortuna",
+          "shyam",
+          "khatu shyam"
+        ],
+        "pt": [
+          "barbarika",
+          "fortuna",
+          "shyam",
+          "khatu shyam"
+        ],
+        "id": [
+          "barbarika",
+          "keberuntungan",
+          "shyam",
+          "khatu shyam"
+        ],
+        "th": [
+          "พรพะริกะ",
+          "โชคลาภ",
+          "ศยาม",
+          "ขาฏุศยาม"
         ]
       },
       "audio": ""

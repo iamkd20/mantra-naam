@@ -4,26 +4,116 @@
   "category": "shiva_parvati",
   "title": {
     "hi": "ॐ पार्वतीपतये नमः",
-    "en": "Om Parvatipataye Namah"
+    "en": "Om Parvatipataye Namah",
+    "sa": "ॐ पार्वतीपतये नमः",
+    "pa": "ਓਮ ਪਾਰਵਤੀਪਤਯੇ ਨਮਹ",
+    "gu": "ૐ પાર્વતીપતયે નમઃ",
+    "mr": "ॐ पार्वतीपतये नमः",
+    "bn": "ওঁ পার্বতীপতয়ে নমঃ",
+    "as": "ওঁ পাৰ্বতীপতয়ে নমঃ",
+    "ta": "ஓம் பார்வதிபதயே நமஃ",
+    "te": "ఓం పార్వతీపతయే నమః",
+    "kn": "ಓಂ ಪಾರ್ವತೀಪತಯೇ ನಮಃ",
+    "ml": "ഓം പാർവ്വതീപതയേ നമഃ",
+    "or": "ଓଁ ପାର୍ବତୀପତୟେ ନମଃ",
+    "ne": "ॐ पार्वतीपतये नमः",
+    "fr": "Om Parvatipataye Namah",
+    "de": "Om Parvatipataye Namah",
+    "es": "Om Parvatipataye Namah",
+    "pt": "Om Parvatipataye Namah",
+    "id": "Om Parvatipataye Namah",
+    "th": "โอม ปารวตีปะตะเย นะมะห์"
   },
   "mantras": [
     {
       "id": "om_parvatipataye_namah",
       "title": {
         "hi": "ॐ पार्वतीपतये नमः",
-        "en": "Om Parvatipataye Namah"
+        "en": "Om Parvatipataye Namah",
+        "sa": "ॐ पार्वतीपतये नमः",
+        "pa": "ਓਮ ਪਾਰਵਤੀਪਤਯੇ ਨਮਹ",
+        "gu": "ૐ પાર્વતીપતયે નમઃ",
+        "mr": "ॐ पार्वतीपतये नमः",
+        "bn": "ওঁ পার্বতীপতয়ে নমঃ",
+        "as": "ওঁ পাৰ্বতীপতয়ে নমঃ",
+        "ta": "ஓம் பார்வதிபதயே நமஃ",
+        "te": "ఓం పార్వతీపతయే నమః",
+        "kn": "ಓಂ ಪಾರ್ವತೀಪತಯೇ ನಮಃ",
+        "ml": "ഓം പാർവ്വതീപതയേ നമഃ",
+        "or": "ଓଁ ପାର୍ବତୀପତୟେ ନମଃ",
+        "ne": "ॐ पार्वतीपतये नमः",
+        "fr": "Om Parvatipataye Namah",
+        "de": "Om Parvatipataye Namah",
+        "es": "Om Parvatipataye Namah",
+        "pt": "Om Parvatipataye Namah",
+        "id": "Om Parvatipataye Namah",
+        "th": "โอม ปารวตีปะตะเย นะมะห์"
       },
       "mantra": {
         "hi": "ॐ पार्वतीपतये नमः ॥",
-        "en": "Om Parvatipataye Namah."
+        "en": "Om Parvatipataye Namah.",
+        "sa": "ॐ पार्वतीपतये नमः ॥",
+        "pa": "ॐ ਪਾਰ੍ਵਤੀਪਤਯੇ ਨਮਹ ॥",
+        "gu": "ૐ પાર્વતીપતયે નમઃ ॥",
+        "mr": "ॐ पार्वतीपतये नमः ॥",
+        "bn": "ॐ পার্বতীপতযে নমঃ ॥",
+        "as": "ॐ পাৰ্ৱতীপতযে নমঃ ॥",
+        "ta": "ஓம் பார்வதீபதயே நமஃ ..",
+        "te": "ఓం పార్వతీపతయే నమః ॥",
+        "kn": "ಓಂ ಪಾರ್ವತೀಪತಯೇ ನಮಃ ॥",
+        "ml": "ഓം പാര്വതീപതയേ നമഃ ॥",
+        "or": "ଓଁ ପାର୍ବତୀପତଯେ ନମଃ ॥",
+        "ne": "ॐ पार्वतीपतये नमः ॥",
+        "fr": "Om Parvatipataye Namah.",
+        "de": "Om Parvatipataye Namah.",
+        "es": "Om Parvatipataye Namah.",
+        "pt": "Om Parvatipataye Namah.",
+        "id": "Om Parvatipataye Namah.",
+        "th": "Om Parvatipataye Namah."
       },
       "description": {
         "hi": "यह शिव-पार्वती का एक सरल और अत्यंत प्रिय नाम-मंत्र है, जिसका नित्य स्मरण करने से घर में सुख-शांति का वास होता है।",
-        "en": "This is a simple and beloved nama-mantra of Shiva-Parvati. Chanting it daily brings peace and happiness to the home."
+        "en": "This is a simple and beloved nama-mantra of Shiva-Parvati. Chanting it daily brings peace and happiness to the home.",
+        "sa": "शिवपार्वत्योः अयं सरलः अत्यन्तप्रियश्च नाममन्त्रः अस्ति, यस्य नित्यस्मरणेन गृहे सुखशान्त्योः वासः भवति।",
+        "pa": "ਇਹ ਸ਼ਿਵ-ਪਾਰਵਤੀ ਦਾ ਇੱਕ ਸਰਲ ਅਤੇ ਬਹੁਤ ਪਿਆਰਾ ਨਾਮ-ਮੰਤਰ ਹੈ, ਜਿਸ ਦਾ ਨਿੱਤ ਸਿਮਰਨ ਕਰਨ ਨਾਲ ਘਰ ਵਿੱਚ ਸੁੱਖ-ਸ਼ਾਂਤੀ ਦਾ ਵਾਸ ਹੁੰਦਾ ਹੈ।",
+        "gu": "આ શિવ-પાર્વતીનો એક સરળ અને અત્યંત પ્રિય નામ-મંત્ર છે, જેનું નિત્ય સ્મરણ કરવાથી ઘરમાં સુખ-શાંતિનો વાસ થાય છે.",
+        "mr": "हा शिव-पार्वतीचा एक सोपा आणि अत्यंत प्रिय नाममंत्र आहे, ज्याच्या नित्य स्मरणाने घरात सुख-शांती नांदते.",
+        "bn": "এটি শিব-পার্বতীর একটি সরল ও অত্যন্ত প্রিয় নাম-মন্ত্র, যার নিত্য স্মরণে গৃহে সুখ-শান্তির বসবাস হয়।",
+        "as": "এইটো শিৱ-পাৰ্বতীৰ এটা সৰল আৰু অতি প্ৰিয় নাম-মন্ত্ৰ, যাৰ নিত্য স্মৰণত ঘৰত সুখ-শান্তি বিৰাজ কৰে।",
+        "ta": "சிவன்-பார்வதியின் எளிய மற்றும் அன்பிற்குரிய நாம மந்திரம்; இதைத் தினமும் ஜபிப்பது இல்லத்தில் அமைதியையும் மகிழ்ச்சியையும் தரும்.",
+        "te": "శివపార్వతుల సరళమైన మరియు ప్రియమైన నామ మంత్రం; దీనిని నిత్యం జపించడం వల్ల ఇంట్లో సుఖశాంతులు వెల్లివిరుస్తాయి.",
+        "kn": "ಶಿವ-ಪಾರ್ವತಿಯರ ಸರಳ ಮತ್ತು ಪ್ರಿಯವಾದ ನಾಮಮಂತ್ರ; ಇದನ್ನು ಪ್ರತಿನಿತ್ಯ ಜಪಿಸುವುದರಿಂದ ಮನೆಯಲ್ಲಿ ಸುಖ-ಶಾಂತಿ ನೆಲೆಸುತ್ತದೆ.",
+        "ml": "ശിവ-പാർവ്വതിമാരുടെ ലളിതവും പ്രിയപ്പെട്ടതുമായ നാമമന്ത്രം; ഇത് നിത്യവും ജപിക്കുന്നത് വീട്ടിൽ സുഖവും സമാധാനവും നൽകുന്നു.",
+        "or": "ଏହା ଶିବ-ପାର୍ବତୀଙ୍କର ଏକ ସରଳ ଏବଂ ଅତ୍ୟନ୍ତ ପ୍ରିୟ ନାମମନ୍ତ୍ର, ଯାହାର ନିତ୍ୟ ସ୍ମରଣ ଦ୍ୱାରା ଘରେ ସୁଖ-ଶାନ୍ତିର ବାସ ହୁଏ।",
+        "ne": "यो शिव-पार्वतीको एक सरल र अत्यन्त प्रिय नाम-मन्त्र हो, जसको नित्य स्मरण गर्नाले घरमा सुख-शान्तिको वास हुन्छ।",
+        "fr": "Un nama-mantra simple et très aimé de Shiva-Parvati. Le réciter chaque jour apporte paix et bonheur au foyer.",
+        "de": "Ein einfaches und beliebtes Namen-Mantra von Shiva und Parvati. Tägliches Rezitieren bringt Frieden und Glück ins Haus.",
+        "es": "Un nama-mantra sencillo y muy querido de Shiva y Parvati. Recitarlo a diario trae paz y felicidad al hogar.",
+        "pt": "Um nama-mantra simples e muito amado de Shiva e Parvati. Recitá-lo diariamente traz paz e felicidade ao lar.",
+        "id": "Nama-mantra Siwa-Parvati yang sederhana dan sangat dicintai; melafalkannya setiap hari membawa kedamaian dan kebahagiaan di rumah.",
+        "th": "มนตรานามอันเรียบง่ายและเป็นที่รักยิ่งแห่งพระศิวะและพระแม่ปารวตี การสวดเป็นประจำนำมาซึ่งความสงบสุขและความเจริญในบ้าน"
       },
       "meaning": {
         "hi": "माता पार्वती के पति, भगवान शिव को मेरा प्रणाम है।",
-        "en": "My salutations to Lord Shiva, the consort of Mother Parvati."
+        "en": "My salutations to Lord Shiva, the consort of Mother Parvati.",
+        "sa": "मातुः पार्वत्याः पतये भगवते शिवाय मम प्रणामः।",
+        "pa": "ਮਾਤਾ ਪਾਰਵਤੀ ਦੇ ਪਤੀ, ਭਗਵਾਨ ਸ਼ਿਵ ਨੂੰ ਮੇਰਾ ਪ੍ਰਣਾਮ ਹੈ।",
+        "gu": "માતા પાર્વતીના પતિ, ભગવાન શિવને મારા પ્રણામ છે.",
+        "mr": "माता पार्वतीचे पती भगवान शिव यांना माझा प्रणाम.",
+        "bn": "মাতা পার্বতীর পতি ভগবান শিবকে আমার প্রণাম।",
+        "as": "মাতা পাৰ্বতীৰ পতি ভগৱান শিৱলৈ মোৰ প্ৰণাম।",
+        "ta": "அன்னை பார்வதியின் மணாளனான சிவபெருமானுக்கு எனது வணக்கம்.",
+        "te": "పార్వతీ మాత పతి అయిన పరమశివునికి నా ప్రణామములు.",
+        "kn": "ಮಾತೆ ಪಾರ್ವತಿಯ ಪತಿಯಾದ ಭಗವಾನ್ ಶಿವನಿಗೆ ನನ್ನ ಪ್ರಣಾಮಗಳು.",
+        "ml": "പാർവ്വതീ മാതാവിന്റെ പതിയായ ഭഗവാൻ ശിവന് എന്റെ പ്രണാമം.",
+        "or": "ମାତା ପାର୍ବତୀଙ୍କ ପତି, ଭଗବାନ ଶିବଙ୍କୁ ମୋର ପ୍ରଣାମ।",
+        "ne": "माता पार्वतीका पति, भगवान् शिवलाई मेरो प्रणाम छ।",
+        "fr": "Mes salutations au Seigneur Shiva, l'époux de la Mère Parvati.",
+        "de": "Meine Ehrerbietung gilt Gott Shiva, dem Gemahl von Mutter Parvati.",
+        "es": "Mis saludos al Señor Shiva, el consorte de la Madre Parvati.",
+        "pt": "Minhas saudações ao Senhor Shiva, o consorte da Mãe Parvati.",
+        "id": "Sembah sujudku kepada Dewa Siwa, suami Ibu Parvati.",
+        "th": "ข้าพเจ้าขอน้อมกราบแด่พระศิวะ พระสวามีแห่งพระแม่ปารวตี"
       },
       "keywords": {
         "hi": [
@@ -53,6 +143,126 @@
           "shiva parbati",
           "om namah shivay",
           "har har mahadev"
+        ],
+        "sa": [
+          "ॐ पार्वतीपतये नमः",
+          "पार्वतीपतिः",
+          "शिवपार्वती",
+          "पार्वती",
+          "शिवः"
+        ],
+        "pa": [
+          "ਓਮ ਪਾਰਵਤੀਪਤਯੇ ਨਮਹ",
+          "ਪਾਰਵਤੀ ਪਤੀ",
+          "ਸ਼ਿਵ ਪਾਰਵਤੀ",
+          "ਪਾਰਵਤੀ",
+          "ਸ਼ਿਵ"
+        ],
+        "gu": [
+          "ૐ પાર્વતીપતયે નમઃ",
+          "પાર્વતી પતિ",
+          "શિવ પાર્વતી",
+          "પાર્વતી",
+          "શિવ"
+        ],
+        "mr": [
+          "ॐ पार्वतीपतये नमः",
+          "पार्वती पती",
+          "शिव पार्वती",
+          "पार्वती",
+          "शिव"
+        ],
+        "bn": [
+          "ওঁ পার্বতীপতয়ে নমঃ",
+          "পার্বতী পতি",
+          "শিব পার্বতী",
+          "পার্বতী",
+          "শিব"
+        ],
+        "as": [
+          "ওঁ পাৰ্বতীপতয়ে নমঃ",
+          "পাৰ্বতী পতি",
+          "শিৱ পাৰ্বতী",
+          "পাৰ্বতী",
+          "শিৱ"
+        ],
+        "ta": [
+          "ஓம் பார்வதிபதயே நமஃ",
+          "பார்வதி பதி",
+          "சிவன் பார்வதி",
+          "பார்வதி",
+          "சிவன்"
+        ],
+        "te": [
+          "ఓం పార్వతీపతయే నమః",
+          "పార్వతి పతి",
+          "శివ పార్వతి",
+          "పార్వతి",
+          "శివుడు"
+        ],
+        "kn": [
+          "ಓಂ ಪಾರ್ವತೀಪತಯೇ ನಮಃ",
+          "ಪಾರ್ವತಿ ಪತಿ",
+          "ಶಿವ ಪಾರ್ವತಿ",
+          "ಪಾರ್ವತಿ",
+          "ಶಿವ"
+        ],
+        "ml": [
+          "ഓം പാർവ്വതീപതയേ നമഃ",
+          "പാർവ്വതി പതി",
+          "ശിവ പാർവ്വതി",
+          "പാർവ്വതി",
+          "ശിവൻ"
+        ],
+        "or": [
+          "ଓଁ ପାର୍ବତୀପତୟେ ନମଃ",
+          "ପାର୍ବତୀ ପତି",
+          "ଶିବ ପାର୍ବତୀ",
+          "ପାର୍ବତୀ",
+          "ଶିବ"
+        ],
+        "ne": [
+          "ॐ पार्वतीपतये नमः",
+          "पार्वती पति",
+          "शिव पार्वती",
+          "पार्वती",
+          "शिव"
+        ],
+        "fr": [
+          "om parvatipataye namah",
+          "parvati pati",
+          "shiva parvati",
+          "om namah shivay"
+        ],
+        "de": [
+          "om parvatipataye namah",
+          "parvati pati",
+          "shiva parvati",
+          "om namah shivay"
+        ],
+        "es": [
+          "om parvatipataye namah",
+          "parvati pati",
+          "shiva parvati",
+          "om namah shivay"
+        ],
+        "pt": [
+          "om parvatipataye namah",
+          "parvati pati",
+          "shiva parvati",
+          "om namah shivay"
+        ],
+        "id": [
+          "om parvatipataye namah",
+          "parvati pati",
+          "siwa parvati",
+          "om namah shivay"
+        ],
+        "th": [
+          "โอม ปารวตีปะตะเย นะมะห์",
+          "ปารวตีปติ",
+          "พระศิวะ พระแม่ปารวตี",
+          "โอม นะมะห์ ศิวายะ"
         ]
       },
       "audio": "om_parvatipataye_namah.mp3"

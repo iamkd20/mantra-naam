@@ -4,26 +4,116 @@
   "category": "vaishno_devi",
   "title": {
     "hi": "वैष्णो देवी गायत्री मंत्र",
-    "en": "Vaishno Devi Gayatri Mantra"
+    "en": "Vaishno Devi Gayatri Mantra",
+    "sa": "वैष्णोदेवीगायत्रीमन्त्रः",
+    "pa": "ਵੈਸ਼ਨੋ ਦੇਵੀ ਗਾਇਤਰੀ ਮੰਤਰ",
+    "gu": "વૈષ્ણો દેવી ગાયત્રી મંત્ર",
+    "mr": "वैष्णोदेवी गायत्री मंत्र",
+    "bn": "বৈষ্ণো দেবী গায়ত্রী মন্ত্র",
+    "as": "বৈষ্ণো দেৱী গায়ত্ৰী মন্ত্ৰ",
+    "ta": "வைஷ்ணோ தேவி காயத்ரி மந்திரம்",
+    "te": "వైష్ణో దేవి గాయత్రీ మంత్రం",
+    "kn": "ವೈಷ್ಣೋದೇವಿ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+    "ml": "വൈഷ്ണോദേവി ഗായത്രി മന്ത്രം",
+    "or": "ବୈଷ୍ଣୋ ଦେବୀ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+    "ne": "वैष्णो देवी गायत्री मन्त्र",
+    "fr": "Mantra Gayatri de Vaishno Devi",
+    "de": "Vaishno Devi Gayatri Mantra",
+    "es": "Mantra Gayatri de Vaishno Devi",
+    "pt": "Mantra Gayatri de Vaishno Devi",
+    "id": "Mantra Gayatri Vaishno Devi",
+    "th": "ไวษโณเทวี คายัตรี มันตรา"
   },
   "mantras": [
     {
       "id": "vaishno_devi_gayatri",
       "title": {
         "hi": "वैष्णो देवी गायत्री मंत्र",
-        "en": "Vaishno Devi Gayatri Mantra"
+        "en": "Vaishno Devi Gayatri Mantra",
+        "sa": "वैष्णोदेवीगायत्रीमन्त्रः",
+        "pa": "ਵੈਸ਼ਨੋ ਦੇਵੀ ਗਾਇਤਰੀ ਮੰਤਰ",
+        "gu": "વૈષ્ણો દેવી ગાયત્રી મંત્ર",
+        "mr": "वैष्णोदेवी गायत्री मंत्र",
+        "bn": "বৈষ্ণো দেবী গায়ত্রী মন্ত্র",
+        "as": "বৈষ্ণো দেৱী গায়ত্ৰী মন্ত্ৰ",
+        "ta": "வைஷ்ணோ தேவி காயத்ரி மந்திரம்",
+        "te": "వైష్ణో దేవి గాయత్రీ మంత్రం",
+        "kn": "ವೈಷ್ಣೋದೇವಿ ಗಾಯತ್ರಿ ಮಂತ್ರ",
+        "ml": "വൈഷ്ണോദേവി ഗായത്രി മന്ത്രം",
+        "or": "ବୈଷ୍ଣୋ ଦେବୀ ଗାୟତ୍ରୀ ମନ୍ତ୍ର",
+        "ne": "वैष्णो देवी गायत्री मन्त्र",
+        "fr": "Mantra Gayatri de Vaishno Devi",
+        "de": "Vaishno Devi Gayatri Mantra",
+        "es": "Mantra Gayatri de Vaishno Devi",
+        "pt": "Mantra Gayatri de Vaishno Devi",
+        "id": "Mantra Gayatri Vaishno Devi",
+        "th": "ไวษโณเทวี คายัตรี มันตรา"
       },
       "mantra": {
         "hi": "ॐ वैष्णव्यै विद्महे महालक्ष्म्यै धीमहि। तन्नो देवी प्रचोदयात्॥",
-        "en": "Om Vaishnavyai Vidmahe Mahalakshmyai Dhimahi Tanno Devi Prachodayat"
+        "en": "Om Vaishnavyai Vidmahe Mahalakshmyai Dhimahi Tanno Devi Prachodayat",
+        "sa": "ॐ वैष्णव्यै विद्महे महालक्ष्म्यै धीमहि। तन्नो देवी प्रचोदयात्॥",
+        "pa": "ॐ ਵੈਸ਼੍ਣਵ੍ਯੈ ਵਿਦ੍ਮਹੇ ਮਹਾਲਕ੍ਸ਼੍ਮ੍ਯੈ ਧੀਮਹਿ। ਤਨ੍ਨੋ ਦੇਵੀ ਪ੍ਰਚੋਦਯਾਤ੍॥",
+        "gu": "ૐ વૈષ્ણવ્યૈ વિદ્મહે મહાલક્ષ્મ્યૈ ધીમહિ। તન્નો દેવી પ્રચોદયાત્॥",
+        "mr": "ॐ वैष्णव्यै विद्महे महालक्ष्म्यै धीमहि। तन्नो देवी प्रचोदयात्॥",
+        "bn": "ॐ বৈষ্ণব্যৈ বিদ্মহে মহালক্ষ্ম্যৈ ধীমহি। তন্নো দেবী প্রচোদযাত্॥",
+        "as": "ॐ ৱৈষ্ণৱ্যৈ ৱিদ্মহে মহালক্ষ্ম্যৈ ধীমহি। তন্নো দেৱী প্ৰচোদযাত্॥",
+        "ta": "ஓம் வைஷ்ணவ்யை வித்மஹே மஹாலக்ஷ்ம்யை தீமஹி. தந்நோ தேவீ ப்ரசோதயாத்..",
+        "te": "ఓం వైష్ణవ్యై విద్మహే మహాలక్ష్మ్యై ధీమహి। తన్నో దేవీ ప్రచోదయాత్॥",
+        "kn": "ಓಂ ವೈಷ್ಣವ್ಯೈ ವಿದ್ಮಹೇ ಮಹಾಲಕ್ಷ್ಮ್ಯೈ ಧೀಮಹಿ। ತನ್ನೋ ದೇವೀ ಪ್ರಚೋದಯಾತ್॥",
+        "ml": "ഓം വൈഷ്ണവ്യൈ വിദ്മഹേ മഹാലക്ഷ്മ്യൈ ധീമഹി। തന്നോ ദേവീ പ്രചോദയാത്॥",
+        "or": "ଓଁ ବୈଷ୍ଣବ୍ଯୈ ବିଦ୍ମହେ ମହାଲକ୍ଷ୍ମ୍ଯୈ ଧୀମହି। ତନ୍ନୋ ଦେବୀ ପ୍ରଚୋଦଯାତ୍॥",
+        "ne": "ॐ वैष्णव्यै विद्महे महालक्ष्म्यै धीमहि। तन्नो देवी प्रचोदयात्॥",
+        "fr": "Om Vaishnavyai Vidmahe Mahalakshmyai Dhimahi Tanno Devi Prachodayat",
+        "de": "Om Vaishnavyai Vidmahe Mahalakshmyai Dhimahi Tanno Devi Prachodayat",
+        "es": "Om Vaishnavyai Vidmahe Mahalakshmyai Dhimahi Tanno Devi Prachodayat",
+        "pt": "Om Vaishnavyai Vidmahe Mahalakshmyai Dhimahi Tanno Devi Prachodayat",
+        "id": "Om Vaishnavyai Vidmahe Mahalakshmyai Dhimahi Tanno Devi Prachodayat",
+        "th": "Om Vaishnavyai Vidmahe Mahalakshmyai Dhimahi Tanno Devi Prachodayat"
       },
       "description": {
         "hi": "वैष्णो देवी का गायत्री मंत्र।",
-        "en": "Gayatri mantra of Maa Vaishno Devi."
+        "en": "Gayatri mantra of Maa Vaishno Devi.",
+        "sa": "मातुः वैष्णोदेव्याः गायत्रीमन्त्रः।",
+        "pa": "ਮਾਂ ਵੈਸ਼ਨੋ ਦੇਵੀ ਦਾ ਗਾਇਤਰੀ ਮੰਤਰ।",
+        "gu": "માતા વૈષ્ણો દેવીનો ગાયત્રી મંત્ર.",
+        "mr": "आई वैष्णोदेवीचा गायत्री मंत्र.",
+        "bn": "মা বৈষ্ণো দেবীর গায়ত্রী মন্ত্র।",
+        "as": "মা বৈষ্ণো দেৱীৰ গায়ত্ৰী মন্ত্ৰ।",
+        "ta": "அன்னை வைஷ்ணோ தேவியின் காயத்ரி மந்திரம்.",
+        "te": "మాతా వైష్ణో దేవి గాయత్రీ మంత్రం.",
+        "kn": "ಮಾತೆ ವೈಷ್ಣೋದೇವಿಯ ಗಾಯತ್ರಿ ಮಂತ್ರ.",
+        "ml": "വൈഷ്ണോദേവി മാതാവിന്റെ ഗായത്രി മന്ത്രം.",
+        "or": "ମାଆ ବୈଷ୍ଣୋ ଦେବୀଙ୍କର ଗାୟତ୍ରୀ ମନ୍ତ୍ର।",
+        "ne": "माता वैष्णो देवीको गायत्री मन्त्र।",
+        "fr": "Mantra Gayatri de Maa Vaishno Devi.",
+        "de": "Gayatri-Mantra von Maa Vaishno Devi.",
+        "es": "El mantra Gayatri de Maa Vaishno Devi.",
+        "pt": "O mantra Gayatri de Maa Vaishno Devi.",
+        "id": "Mantra Gayatri untuk Maa Vaishno Devi.",
+        "th": "บทสวดคายัตรีของพระแม่ไวษโณเทวี"
       },
       "meaning": {
         "hi": "हम माँ वैष्णवी को जानते हैं, महालक्ष्मी का ध्यान करते हैं, वह देवी हमें प्रेरित करें।",
-        "en": "We know Maa Vaishnavi, meditate on Mahalakshmi, may that Goddess inspire us."
+        "en": "We know Maa Vaishnavi, meditate on Mahalakshmi, may that Goddess inspire us.",
+        "sa": "वयं मातरं वैष्णवीं जानीमहे, महालक्ष्मीं धीमहि, सा देवी नः प्रचोदयात्।",
+        "pa": "ਅਸੀਂ ਮਾਂ ਵੈਸ਼ਨਵੀ ਨੂੰ ਜਾਣਦੇ ਹਾਂ, ਮਹਾਲਕਸ਼ਮੀ ਦਾ ਧਿਆਨ ਕਰਦੇ ਹਾਂ, ਉਹ ਦੇਵੀ ਸਾਨੂੰ ਪ੍ਰੇਰਿਤ ਕਰੇ।",
+        "gu": "અમે માતા વૈષ્ણવીને જાણીએ છીએ, મહાલક્ષ્મીનું ધ્યાન ધરીએ છીએ, તે દેવી અમને પ્રેરણા આપે.",
+        "mr": "आम्ही आई वैष्णवीला जाणतो, महालक्ष्मीचे ध्यान करतो; ती देवी आम्हाला प्रेरित करो.",
+        "bn": "আমরা মা বৈষ্ণবীকে জানি, মহালক্ষ্মীর ধ্যান করি, সেই দেবী আমাদের অনুপ্রাণিত করুন।",
+        "as": "আমি মা বৈষ্ণৱীক জানো, মহালক্ষ্মীৰ ধ্যান কৰোঁ, সেই দেৱীয়ে আমাক অনুপ্ৰাণিত কৰক।",
+        "ta": "அன்னை வைஷ்ணவியை அறிவோம், மகாலட்சுமியை தியானிக்கிறோம், அந்த தேவி நம்மை நல்வழிப்படுத்தட்டும்.",
+        "te": "మేము వైష్ణవి మాతను ఎరుగుదుము, మహాలక్ష్మిని ధ్యానించుచున్నాము, ఆ దేవి మమ్ము ప్రేరేపించుగాక.",
+        "kn": "ನಾವು ಮಾತೆ ವೈಷ್ಣವಿಯನ್ನು ತಿಳಿದಿದ್ದೇವೆ, ಮಹಾಲಕ್ಷ್ಮಿಯನ್ನು ಧ್ಯಾನಿಸುತ್ತೇವೆ; ಆ ದೇವಿ ನಮಗೆ ಪ್ರೇರಣೆ ನೀಡಲಿ.",
+        "ml": "ഞങ്ങൾ വൈഷ്ണവി മാതാവിനെ അറിയുന്നു, മഹാലക്ഷ്മിയെ ധ്യാനിക്കുന്നു; ആ ദേവി ഞങ്ങളെ പ്രചോദിപ്പിക്കട്ടെ.",
+        "or": "ଆମେ ମାଆ ବୈଷ୍ଣବୀଙ୍କୁ ଜାଣୁ, ମହାଲକ୍ଷ୍ମୀଙ୍କୁ ଧ୍ୟାନ କରୁ, ସେହି ଦେବୀ ଆମକୁ ପ୍ରେରଣା ଦିଅନ୍ତୁ।",
+        "ne": "हामी माता वैष्णवीलाई चिन्दछौं, महालक्ष्मीको ध्यान गर्दछौं; ती देवीले हामीलाई प्रेरित गरून्।",
+        "fr": "Nous connaissons Maa Vaishnavi, nous méditons sur Mahalakshmi ; puisse cette Déesse nous inspirer.",
+        "de": "Wir erkennen Maa Vaishnavi und meditieren über Mahalakshmi; möge diese Göttin uns erleuchten.",
+        "es": "Conocemos a Maa Vaishnavi y meditamos en Mahalakshmi; que esa Diosa nos inspire.",
+        "pt": "Conhecemos Maa Vaishnavi e meditamos em Mahalakshmi; que essa Deusa nos inspire.",
+        "id": "Kami mengenal Maa Vaishnavi, kami bermeditasi pada Mahalakshmi; semoga Dewi itu mengilhami kami.",
+        "th": "ข้าพเจ้าทั้งหลายรู้แจ้งในพระแม่ไวษณวี และเจริญสมาธิระลึกถึงพระแม่มหาลักษมี ขอพระแม่จงทรงดลบันดาลปัญญาแก่ข้าพเจ้า"
       },
       "keywords": {
         "hi": [
@@ -35,6 +125,96 @@
           "gayatri",
           "vaishno",
           "devi"
+        ],
+        "sa": [
+          "गायत्री",
+          "वैष्णोदेवी",
+          "महालक्ष्मीः"
+        ],
+        "pa": [
+          "ਗਾਇਤਰੀ",
+          "ਵੈਸ਼ਨੋ ਦੇਵੀ",
+          "ਮਹਾਲਕਸ਼ਮੀ"
+        ],
+        "gu": [
+          "ગાયત્રી",
+          "વૈષ્ણો દેવી",
+          "મહાલક્ષ્મી"
+        ],
+        "mr": [
+          "गायत्री",
+          "वैष्णोदेवी",
+          "महालक्ष्मी"
+        ],
+        "bn": [
+          "গায়ত্রী",
+          "বৈষ্ণো দেবী",
+          "মহালক্ষ্মী"
+        ],
+        "as": [
+          "গায়ত্ৰী",
+          "বৈষ্ণো দেৱী",
+          "মহালক্ষ্মী"
+        ],
+        "ta": [
+          "காயத்ரி",
+          "வைஷ்ணோ தேவி",
+          "மகாலட்சுமி"
+        ],
+        "te": [
+          "గాయత్రీ",
+          "వైష్ణో దేవి",
+          "మహాలక్ష్మి"
+        ],
+        "kn": [
+          "ಗಾಯತ್ರಿ",
+          "ವೈಷ್ಣೋದೇವಿ",
+          "ಮಹಾಲಕ್ಷ್ಮಿ"
+        ],
+        "ml": [
+          "ഗായത്രി",
+          "വൈഷ്ണോദേവി",
+          "മഹാലക്ഷ്മി"
+        ],
+        "or": [
+          "ଗାୟତ୍ରୀ",
+          "ବୈଷ୍ଣୋ ଦେବୀ",
+          "ମହାଲକ୍ଷ୍ମୀ"
+        ],
+        "ne": [
+          "गायत्री",
+          "वैष्णो देवी",
+          "महालक्ष्मी"
+        ],
+        "fr": [
+          "gayatri",
+          "vaishno devi",
+          "mahalakshmi"
+        ],
+        "de": [
+          "gayatri",
+          "vaishno devi",
+          "mahalakshmi"
+        ],
+        "es": [
+          "gayatri",
+          "vaishno devi",
+          "mahalakshmi"
+        ],
+        "pt": [
+          "gayatri",
+          "vaishno devi",
+          "mahalakshmi"
+        ],
+        "id": [
+          "gayatri",
+          "vaishno devi",
+          "mahalakshmi"
+        ],
+        "th": [
+          "คายัตรี",
+          "พระแม่ไวษโณเทวี",
+          "พระแม่มหาลักษมี"
         ]
       },
       "audio": ""

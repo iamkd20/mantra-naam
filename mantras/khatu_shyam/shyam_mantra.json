@@ -4,26 +4,116 @@
   "category": "khatu_shyam",
   "title": {
     "hi": "श्याम मंत्र",
-    "en": "Shyam Mantra"
+    "en": "Shyam Mantra",
+    "sa": "श्याममन्त्रः",
+    "pa": "ਸ਼ਿਆਮ ਮੰਤਰ",
+    "gu": "શ્યામ મંત્ર",
+    "mr": "श्याम मंत्र",
+    "bn": "শ্যাম মন্ত্র",
+    "as": "শ্যাম মন্ত্ৰ",
+    "ta": "ஷ்யாம் மந்திரம்",
+    "te": "శ్యామ్ మంత్రం",
+    "kn": "ಶ್ಯಾಮ್ ಮಂತ್ರ",
+    "ml": "ശ്യാം മന്ത്രം",
+    "or": "ଶ୍ୟାମ ମନ୍ତ୍ର",
+    "ne": "श्याम मन्त्र",
+    "fr": "Mantra de Shyam",
+    "de": "Shyam-Mantra",
+    "es": "Mantra de Shyam",
+    "pt": "Mantra de Shyam",
+    "id": "Mantra Shyam",
+    "th": "มนต์พระศยาม"
   },
   "mantras": [
     {
       "id": "shyam_mantra",
       "title": {
         "hi": "श्याम मंत्र",
-        "en": "Shyam Mantra"
+        "en": "Shyam Mantra",
+        "sa": "श्याममन्त्रः",
+        "pa": "ਸ਼ਿਆਮ ਮੰਤਰ",
+        "gu": "શ્યામ મંત્ર",
+        "mr": "श्याम मंत्र",
+        "bn": "শ্যাম মন্ত্র",
+        "as": "শ্যাম মন্ত্ৰ",
+        "ta": "ஷ்யாம் மந்திரம்",
+        "te": "శ్యామ్ మంత్రం",
+        "kn": "ಶ್ಯಾಮ್ ಮಂತ್ರ",
+        "ml": "ശ്യാം മന്ത്രം",
+        "or": "ଶ୍ୟାମ ମନ୍ତ୍ର",
+        "ne": "श्याम मन्त्र",
+        "fr": "Mantra de Shyam",
+        "de": "Shyam-Mantra",
+        "es": "Mantra de Shyam",
+        "pt": "Mantra de Shyam",
+        "id": "Mantra Shyam",
+        "th": "มนต์พระศยาม"
       },
       "mantra": {
         "hi": "हारे का सहारा बाबा श्याम हमारा ॥",
-        "en": "Hare Ka Sahara Baba Shyam Hamara."
+        "en": "Hare Ka Sahara Baba Shyam Hamara.",
+        "sa": "हारे का सहारा बाबा श्याम हमारा ॥",
+        "pa": "ਹਾਰੇ ਕਾ ਸਹਾਰਾ ਬਾਬਾ ਸ਼੍ਯਾਮ ਹਮਾਰਾ ॥",
+        "gu": "હારે કા સહારા બાબા શ્યામ હમારા ॥",
+        "mr": "हारे का सहारा बाबा श्याम हमारा ॥",
+        "bn": "হারে কা সহারা বাবা শ্যাম হমারা ॥",
+        "as": "হাৰে কা সহাৰা বাবা শ্যাম হমাৰা ॥",
+        "ta": "ஹாரே கா ஸஹாரா பாபா ஶ்யாம ஹமாரா ..",
+        "te": "హారే కా సహారా బాబా శ్యామ హమారా ॥",
+        "kn": "ಹಾರೇ ಕಾ ಸಹಾರಾ ಬಾಬಾ ಶ್ಯಾಮ ಹಮಾರಾ ॥",
+        "ml": "ഹാരേ കാ സഹാരാ ബാബാ ശ്യാമ ഹമാരാ ॥",
+        "or": "ହାରେ କା ସହାରା ବାବା ଶ୍ଯାମ ହମାରା ॥",
+        "ne": "हारे का सहारा बाबा श्याम हमारा ॥",
+        "fr": "Hare Ka Sahara Baba Shyam Hamara.",
+        "de": "Hare Ka Sahara Baba Shyam Hamara.",
+        "es": "Hare Ka Sahara Baba Shyam Hamara.",
+        "pt": "Hare Ka Sahara Baba Shyam Hamara.",
+        "id": "Hare Ka Sahara Baba Shyam Hamara.",
+        "th": "Hare Ka Sahara Baba Shyam Hamara."
       },
       "description": {
         "hi": "श्याम भक्तों में अत्यंत लोकप्रिय श्रद्धामय उद्घोष।",
-        "en": "A devotional chant associated with Shyam Mantra, traditionally used for remembrance, reflection, and focused spiritual practice."
+        "en": "A devotional chant associated with Shyam Mantra, traditionally used for remembrance, reflection, and focused spiritual practice.",
+        "sa": "श्यामभक्तेषु अत्यन्तं लोकप्रियः श्रद्धामयः उद्घोषः।",
+        "pa": "ਸ਼ਿਆਮ ਭਗਤਾਂ ਵਿੱਚ ਬਹੁਤ ਹੀ ਪ੍ਰਸਿੱਧ ਸ਼ਰਧਾਮਈ ਜੈਕਾਰਾ।",
+        "gu": "શ્યામ ભક્તોમાં અત્યંત લોકપ્રિય શ્રદ્ધામય ઉદ્ઘોષ.",
+        "mr": "श्याम भक्तांमध्ये अत्यंत लोकप्रिय श्रद्धामय उद्घोष.",
+        "bn": "শ্যাম ভক্তদের মধ্যে অত্যন্ত জনপ্রিয় শ্রদ্ধাময় উদ্ঘোষ।",
+        "as": "শ্যাম ভক্তসকলৰ মাজত অত্যন্ত জনপ্ৰিয় শ্ৰদ্ধাময় উদ্ঘোষ।",
+        "ta": "நினைவுகூரல், சிந்தனை மற்றும் ஆன்மிகப் பயிற்சிக்காக பாரம்பரியமாகப் பயன்படுத்தப்படும் ஷ்யாம் மந்திர பக்தி முழக்கம்.",
+        "te": "స్మరణ, ధ్యానం మరియు ఆధ్యాత్మిక సాధన కోసం సంప్రదాయబద్ధంగా జపించే శ్యామ్ మంత్ర భక్తి నినాదం.",
+        "kn": "ಸ್ಮರಣೆ, ಚಿಂತನೆ ಮತ್ತು ಏಕಾಗ್ರ ಆಧ್ಯಾತ್ಮಿಕ ಅಭ್ಯಾಸಕ್ಕಾಗಿ ಸಾಂಪ್ರದಾಯಿಕವಾಗಿ ಬಳಸುವ ಶ್ಯಾಮ್ ಮಂತ್ರದ ಭಕ್ತಿ ಪಠಣ.",
+        "ml": "സ്മരണയ്ക്കും ധ്യാനത്തിനും ആത്മീയ സാധനയ്ക്കുമായി പരമ്പരാഗതമായി ജപിക്കുന്ന ശ്യാം മന്ത്ര ഭക്തിജപം.",
+        "or": "ଶ୍ୟାମ ଭକ୍ତମାନଙ୍କ ମଧ୍ୟରେ ଅତ୍ୟନ୍ତ ଲୋକପ୍ରିୟ ଶ୍ରଦ୍ଧାମୟ ଉଦ୍‌ଘୋଷ।",
+        "ne": "श्याम भक्तहरूमा अत्यन्त लोकप्रिय श्रद्धामय उद्घोष।",
+        "fr": "Un chant dévotionnel associé au Mantra de Shyam, traditionnellement utilisé pour le recueillement, la réflexion et la pratique spirituelle.",
+        "de": "Ein mit dem Shyam-Mantra verbundener Andachtsruf, der traditionell für Besinnung, Einkehr und konzentrierte spirituelle Praxis verwendet wird.",
+        "es": "Un canto devocional asociado con el Mantra de Shyam, utilizado tradicionalmente para el recogimiento, la reflexión y la práctica espiritual.",
+        "pt": "Um cântico devocional associado ao Mantra de Shyam, tradicionalmente usado para lembrança, reflexão e prática espiritual concentrada.",
+        "id": "Seruan bakti yang terkait dengan Mantra Shyam, secara tradisional digunakan untuk perenungan dan latihan spiritual yang terpusat.",
+        "th": "บทสวดแห่งความศรัทธาที่เกี่ยวข้องกับมนต์พระศยาม ใช้เพื่อการรำลึก การใคร่ครวญ และการปฏิบัติธรรมอย่างมีสมาธิ"
       },
       "meaning": {
         "hi": "यह जप संबंधित आराध्य या आध्यात्मिक परंपरा के प्रति श्रद्धा, स्मरण और आध्यात्मिक प्रेरणा की भावना व्यक्त करता है।",
-        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity."
+        "en": "This chant expresses reverence, remembrance, and a devotional intention to seek inspiration through the associated spiritual tradition or deity.",
+        "sa": "एषः जपः संबद्धायाः आध्यात्मिकपरम्परायाः आराध्यदेवस्य वा प्रति श्रद्धां स्मरणं प्रेरणां च व्यञ्जयति।",
+        "pa": "ਇਹ ਜਪ ਸਬੰਧਤ ਆਰਾਧਿਆ ਜਾਂ ਅਧਿਆਤਮਿਕ ਪਰੰਪਰਾ ਪ੍ਰਤੀ ਸ਼ਰਧਾ, ਸਿਮਰਨ ਅਤੇ ਅਧਿਆਤਮਿਕ ਪ੍ਰੇਰਨਾ ਦੀ ਭਾਵਨਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।",
+        "gu": "આ જપ સંબંધિત આરાધ્ય અથવા આધ્યાત્મિક પરંપરા પ્રત્યે શ્રદ્ધા, સ્મરણ અને આધ્યાત્મિક પ્રેરણાની ભાવના વ્યક્ત કરે છે.",
+        "mr": "हा जप संबंधित आराध्य किंवा आध्यात्मिक परंपरेबद्दल श्रद्धा, स्मरण आणि आध्यात्मिक प्रेरणेची भावना व्यक्त करतो.",
+        "bn": "এই জপ সংশ্লিষ্ট আরাধ্য বা আধ্যাত্মিক ঐতিহ্যের প্রতি শ্রদ্ধা, স্মরণ ও আধ্যাত্মিক প্রেরণার ভাব প্রকাশ করে।",
+        "as": "এই জপে সংশ্লিষ্ট আৰাধ্য বা আধ্যাত্মিক পৰম্পৰাৰ প্ৰতি শ্ৰদ্ধা, স্মৰণ আৰু আধ্যাত্মিক প্ৰেৰণাৰ ভাৱ প্ৰকাশ কৰে।",
+        "ta": "இந்த ஜபம் தொடர்புடைய இறைவன் அல்லது ஆன்மிக மரபின் மீதான பக்தி, நினைவுகூரல் மற்றும் ஆன்மிக உத்வேக உணர்வை வெளிப்படுத்துகிறது.",
+        "te": "ఈ జపం సంబంధిత ఆరాధ్య దైవం లేదా ఆధ్యాత్మిక సంప్రదాయం పట్ల భక్తి, స్మరణ మరియు ఆధ్యాత్మిక ప్రేరణ భావాన్ని వ్యక్తపరుస్తుంది.",
+        "kn": "ಈ ಜಪವು ಸಂಬಂಧಿತ ಆರಾಧ್ಯ ದೈವ ಅಥವಾ ಆಧ್ಯಾತ್ಮಿಕ ಪರಂಪರೆಯ ಬಗ್ಗೆ ಭಕ್ತಿ, ಸ್ಮರಣೆ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರೇರಣೆಯ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತದೆ.",
+        "ml": "ഈ ജപം ബന്ധപ്പെട്ട ആരാധ്യദൈവത്തോടോ ആത്മീയ പാരമ്പര്യത്തോടോ ഉള്ള ഭക്തിയും സ്മരണയും ആത്മീയ പ്രചോദനവും പ്രകടിപ്പിക്കുന്നു.",
+        "or": "ଏହି ଜପ ସମ୍ବନ୍ଧିତ ଆରାଧ୍ୟ ବା ଆଧ୍ୟାତ୍ମିକ ପରମ୍ପରା ପ୍ରତି ଶ୍ରଦ୍ଧା, ସ୍ମରଣ ଓ ଆଧ୍ୟାତ୍ମିକ ପ୍ରେରଣାର ଭାବନା ବ୍ୟକ୍ତ କରେ।",
+        "ne": "यो जप सम्बन्धित आराध्य वा आध्यात्मिक परम्पराप्रतिको श्रद्धा, स्मरण र आध्यात्मिक प्रेरणाको भावना व्यक्त गर्दछ।",
+        "fr": "Ce chant exprime le respect, le recueillement et une intention dévotionnelle visant à trouver l'inspiration auprès de la divinité ou tradition spirituelle associée.",
+        "de": "Dieser Gesang drückt Ehrfurcht, Erinnerung und die hingebungsvolle Absicht aus, Inspiration durch die jeweilige spirituelle Tradition oder Gottheit zu erlangen.",
+        "es": "Este canto expresa reverencia, recuerdo y una intención devocional de buscar inspiración a través de la deidad o tradición espiritual asociada.",
+        "pt": "Este cântico expressa reverência, lembrança e uma intenção devocional de buscar inspiração por meio da divindade ou tradição espiritual associada.",
+        "id": "Lantunan ini mengungkapkan rasa hormat, pengingatan, dan niat bakti untuk memohon inspirasi melalui dewa atau tradisi spiritual terkait.",
+        "th": "บทสวดนี้แสดงถึงความเคารพ การรำลึก และความตั้งใจอันเปี่ยมศรัทธาเพื่อแสวงหาแรงบันดาลใจจากเทพเจ้าหรือธรรมเนียมปฏิบัติทางจิตวิญญาณ"
       },
       "keywords": {
         "hi": [
@@ -55,6 +145,150 @@
           "shyam baba",
           "haare ka sahara",
           "syam"
+        ],
+        "sa": [
+          "श्याममन्त्रः",
+          "खाटूश्यामः",
+          "मन्त्रः",
+          "जपः",
+          "ध्यानम्",
+          "भक्तिः"
+        ],
+        "pa": [
+          "ਸ਼ਿਆਮ ਮੰਤਰ",
+          "ਖਾਟੂ ਸ਼ਿਆਮ",
+          "ਮੰਤਰ",
+          "ਜਪ",
+          "ਧਿਆਨ",
+          "ਭਗਤੀ"
+        ],
+        "gu": [
+          "શ્યામ મંત્ર",
+          "ખાટુ શ્યામ",
+          "મંત્ર",
+          "જપ",
+          "ધ્યાન",
+          "ભક્તિ"
+        ],
+        "mr": [
+          "श्याम मंत्र",
+          "खाटू श्याम",
+          "मंत्र",
+          "जप",
+          "ध्यान",
+          "भक्ती"
+        ],
+        "bn": [
+          "শ্যাম মন্ত্র",
+          "খাটু শ্যাম",
+          "মন্ত্র",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "as": [
+          "শ্যাম মন্ত্ৰ",
+          "খাটু শ্যাম",
+          "মন্ত্ৰ",
+          "জপ",
+          "ধ্যান",
+          "ভক্তি"
+        ],
+        "ta": [
+          "ஷ்யாம் மந்திரம்",
+          "காட்டு ஷ்யாம்",
+          "மந்திரம்",
+          "ஜபம்",
+          "தியானம்",
+          "பக்தி"
+        ],
+        "te": [
+          "శ్యామ్ మంత్రం",
+          "ఖాటూ శ్యామ్",
+          "మంత్రం",
+          "జపం",
+          "ధ్యానం",
+          "భక్తి"
+        ],
+        "kn": [
+          "ಶ್ಯಾಮ್ ಮಂತ್ರ",
+          "ಖಾಟು ಶ್ಯಾಮ್",
+          "ಮಂತ್ರ",
+          "ಜಪ",
+          "ಧ್ಯಾನ",
+          "ಭಕ್ತಿ"
+        ],
+        "ml": [
+          "ശ്യാം മന്ത്രം",
+          "ഖാട്ടു ശ്യാം",
+          "മന്ത്രം",
+          "ജപം",
+          "ധ്യാനം",
+          "ഭക്തി"
+        ],
+        "or": [
+          "ଶ୍ୟାମ ମନ୍ତ୍ର",
+          "ଖାଟୁ ଶ୍ୟାମ",
+          "ମନ୍ତ୍ର",
+          "ଜପ",
+          "ଧ୍ୟାନ",
+          "ଭକ୍ତି"
+        ],
+        "ne": [
+          "श्याम मन्त्र",
+          "खाटू श्याम",
+          "मन्त्र",
+          "जप",
+          "ध्यान",
+          "भक्ति"
+        ],
+        "fr": [
+          "mantra shyam",
+          "khatu shyam",
+          "mantra",
+          "japa",
+          "méditation",
+          "dévotion"
+        ],
+        "de": [
+          "shyam mantra",
+          "khatu shyam",
+          "mantra",
+          "japa",
+          "meditation",
+          "hingabe"
+        ],
+        "es": [
+          "mantra shyam",
+          "khatu shyam",
+          "mantra",
+          "japa",
+          "meditación",
+          "devoción"
+        ],
+        "pt": [
+          "mantra shyam",
+          "khatu shyam",
+          "mantra",
+          "japa",
+          "meditação",
+          "devoção"
+        ],
+        "id": [
+          "mantra shyam",
+          "khatu shyam",
+          "mantra",
+          "japa",
+          "meditasi",
+          "bakti"
+        ],
+        "th": [
+          "มนต์ศยาม",
+          "ขาฏุศยาม",
+          "มนต์",
+          "สวดมนต์",
+          "สมาธิ",
+          "ภักติ"
         ]
       },
       "audio": "shyam_mantra.mp3"
